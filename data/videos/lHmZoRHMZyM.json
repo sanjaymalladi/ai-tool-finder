@@ -149,8 +149,4481 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/lHmZoRHMZyM/hqdefault.jpg",
  "view_count": 376088,
- "transcript": null,
- "transcript_tries": 1,
+ "transcript": [
+  [
+   0.5,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.9,
+   "absolutely insane. Anthropic releases"
+  ],
+  [
+   7.8,
+   "their latest clawed model which you can"
+  ],
+  [
+   10.0,
+   "use for free. OpenAI held their annual"
+  ],
+  [
+   12.6,
+   "dev day event this week with some"
+  ],
+  [
+   14.6,
+   "exciting new announcements. Google"
+  ],
+  [
+   16.7,
+   "finally unleashes their Frontier model"
+  ],
+  [
+   19.0,
+   "Gemini 4 Argon and it's an absolute"
+  ],
+  [
+   21.8,
+   "beast. We have some super tiny speechto"
+  ],
+  [
+   24.4,
+   "text generators that are only megabytes"
+  ],
+  [
+   26.4,
+   "in size. So, this can easily fit on your"
+  ],
+  [
+   28.7,
+   "phone or other edge devices. We have not"
+  ],
+  [
+   31.1,
+   "one but two new state-of-the-art image"
+  ],
+  [
+   33.8,
+   "generators and editors. This AI lets you"
+  ],
+  [
+   36.9,
+   "take an image and control the camera"
+  ],
+  [
+   38.9,
+   "path in this scene. Humanoid robots can"
+  ],
+  [
+   41.3,
+   "now autonomously play badminton. We have"
+  ],
+  [
+   43.8,
+   "a ton of new open-source models and a"
+  ],
+  [
+   46.6,
+   "lot more. So, let's jump right in. First"
+  ],
+  [
+   49.3,
+   "up, we have a new AI called in spatial"
+  ],
+  [
+   51.6,
+   "world 1.5. This can basically take any"
+  ],
+  [
+   54.6,
+   "image plus a camera path and it'll"
+  ],
+  [
+   57.0,
+   "generate a video walking in the scene"
+  ],
+  [
+   59.0,
+   "through that camera path. Now, I"
+  ],
+  [
+   60.7,
+   "featured version one a few weeks ago,"
+  ],
+  [
+   62.6,
+   "but version five is even better quality."
+  ],
+  [
+   65.1,
+   "And this can start with just a single"
+  ],
+  [
+   66.8,
+   "image or multiple images to give it even"
+  ],
+  [
+   69.3,
+   "more consistency and accuracy. Or you"
+  ],
+  [
+   71.3,
+   "can even input a panorama or a full"
+  ],
+  [
+   73.8,
+   "video. And if you input a video, then it"
+  ],
+  [
+   75.8,
+   "also is able to capture the motion of"
+  ],
+  [
+   78.4,
+   "the original video as you walk across"
+  ],
+  [
+   80.6,
+   "the scene. So, this gives you ultimate"
+  ],
+  [
+   82.9,
+   "control of how you want to view the"
+  ],
+  [
+   85.3,
+   "scene based on a certain camera"
+  ],
+  [
+   87.0,
+   "trajectory. And of course, you can also"
+  ],
+  [
+   88.7,
+   "like freeze the frame at any time to do"
+  ],
+  [
+   90.8,
+   "some really cool bullet time effects."
+  ],
+  [
+   92.9,
+   "Now, at the top, they've released the"
+  ],
+  [
+   94.4,
+   "code to this already. So, if you click"
+  ],
+  [
+   96.1,
+   "on this code button and you scroll down"
+  ],
+  [
+   98.0,
+   "a bit here, it contains all the"
+  ],
+  [
+   99.4,
+   "instructions on how to download and run"
+  ],
+  [
+   101.5,
+   "this. Note that this is based off of one"
+  ],
+  [
+   104.2,
+   "2.1. I'm surprised they haven't used"
+  ],
+  [
+   106.5,
+   "Miniax H3 for this, but anyway, this is"
+  ],
+  [
+   108.8,
+   "based off of 1 1.3b. And this is only"
+  ],
+  [
+   111.4,
+   "less than 6 GB in size, so you should be"
+  ],
+  [
+   113.8,
+   "able to fit this on most consumer GPUs."
+  ],
+  [
+   116.5,
+   "If you're interested, I will link to"
+  ],
+  [
+   118.4,
+   "this main page in the description below."
+  ],
+  [
+   120.6,
+   "Also, this week, we have a new AI called"
+  ],
+  [
+   122.9,
+   "Soul Refiner by Nvidia, and this takes"
+  ],
+  [
+   125.4,
+   "lowresolution video and upscales it into"
+  ],
+  [
+   128.4,
+   "a sharper highresolution video up to 4K"
+  ],
+  [
+   131.6,
+   "in a single step. Note that here, if you"
+  ],
+  [
+   133.6,
+   "zoom in on specific sections, it's a lot"
+  ],
+  [
+   136.0,
+   "more detailed than the original video."
+  ],
+  [
+   137.8,
+   "The nice thing is this is model agnostic"
+  ],
+  [
+   140.2,
+   "so you can use any video model including"
+  ],
+  [
+   142.6,
+   "the best open one Miniax H3. So here are"
+  ],
+  [
+   145.6,
+   "some examples. Note that with Soul"
+  ],
+  [
+   147.8,
+   "Refiner it is a lot more sharper but it"
+  ],
+  [
+   150.0,
+   "does tend to change some of the details"
+  ],
+  [
+   152.3,
+   "quite a bit. Or here's another example"
+  ],
+  [
+   154.0,
+   "for your reference. Note that the"
+  ],
+  [
+   155.7,
+   "details of this barn are slightly"
+  ],
+  [
+   158.0,
+   "different after going through the"
+  ],
+  [
+   159.5,
+   "refiner. So this is not really faithful."
+  ],
+  [
+   161.5,
+   "Here's another example for your"
+  ],
+  [
+   162.7,
+   "reference. Again not entirely faithful"
+  ],
+  [
+   165.0,
+   "to the original video. So, that's the"
+  ],
+  [
+   166.8,
+   "main problem I have with this. Instead"
+  ],
+  [
+   168.6,
+   "of Miniax H3, you can also use another"
+  ],
+  [
+   171.3,
+   "video model like Nvidia's Cosmos or"
+  ],
+  [
+   173.5,
+   "Alibaba 1. The nice thing is they've"
+  ],
+  [
+   175.6,
+   "released this already. So, at the top of"
+  ],
+  [
+   177.4,
+   "the page, if you click on this code"
+  ],
+  [
+   179.0,
+   "button and you scroll down a bit here,"
+  ],
+  [
+   180.9,
+   "it contains all the instructions on how"
+  ],
+  [
+   182.8,
+   "to run this locally on your computer."
+  ],
+  [
+   184.7,
+   "Note that this is borrowed from the LTX"
+  ],
+  [
+   187.0,
+   "Refiner, but they fine-tuned it to just"
+  ],
+  [
+   188.8,
+   "do the upscaling in one step. If you're"
+  ],
+  [
+   191.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   192.7,
+   "to this main page in the description"
+  ],
+  [
+   194.6,
+   "below. Also this week, we have a super"
+  ],
+  [
+   197.5,
+   "tiny speech to text model. In other"
+  ],
+  [
+   199.5,
+   "words, an audio transcription model. I"
+  ],
+  [
+   201.6,
+   "think it's the smallest one I've seen so"
+  ],
+  [
+   203.1,
+   "far. So, this is only like 16.9"
+  ],
+  [
+   205.8,
+   "megabytes in size. Keep in mind, the"
+  ],
+  [
+   208.0,
+   "other ones are at least several"
+  ],
+  [
+   209.6,
+   "gigabytes in size. So, this is really"
+  ],
+  [
+   211.6,
+   "small. Now, because of its size, this"
+  ],
+  [
+   213.4,
+   "can run on just a CPU with no"
+  ],
+  [
+   215.6,
+   "dependencies. You don't even need a GPU"
+  ],
+  [
+   217.8,
+   "to run this. In fact, let's test this"
+  ],
+  [
+   219.6,
+   "out right now. So, I'm going to speak"
+  ],
+  [
+   221.6,
+   "and let's see it transcribe this. So"
+  ],
+  [
+   224.0,
+   "this can transcribe up to 30 seconds of"
+  ],
+  [
+   226.8,
+   "audio and it can automatically detect"
+  ],
+  [
+   228.8,
+   "the language and also give you the"
+  ],
+  [
+   230.6,
+   "timestamps for each word. All right. So"
+  ],
+  [
+   233.0,
+   "afterwards here is the transcription of"
+  ],
+  [
+   235.2,
+   "what I just said. So like I said you can"
+  ],
+  [
+   237.3,
+   "insert up to 30 seconds in one pass and"
+  ],
+  [
+   239.6,
+   "it supports all these languages which"
+  ],
+  [
+   241.8,
+   "are automatically detected. It's not"
+  ],
+  [
+   243.8,
+   "shown in this demo but you can also get"
+  ],
+  [
+   246.1,
+   "it to give you the timestamps for the"
+  ],
+  [
+   248.5,
+   "start and end of each word. And look at"
+  ],
+  [
+   250.7,
+   "the insane speed of this. Because it's"
+  ],
+  [
+   253.0,
+   "so small, it's also way faster at"
+  ],
+  [
+   255.4,
+   "transcription compared to Whisper Bass."
+  ],
+  [
+   257.8,
+   "It also decodes like six times faster."
+  ],
+  [
+   260.2,
+   "Now, here's the error rate between"
+  ],
+  [
+   261.9,
+   "Whistle and Whisper Bass and another"
+  ],
+  [
+   263.9,
+   "tiny transcription model. You can see,"
+  ],
+  [
+   265.8,
+   "at least for some of these benchmarks,"
+  ],
+  [
+   267.3,
+   "it does have a lower error rate compared"
+  ],
+  [
+   269.0,
+   "to Whisper Base. Now, at the bottom of"
+  ],
+  [
+   271.2,
+   "this page, it contains the instructions"
+  ],
+  [
+   273.0,
+   "on how to install and run this locally"
+  ],
+  [
+   275.0,
+   "on your computer. It's just a really"
+  ],
+  [
+   276.7,
+   "simple pip install command. Plus, the"
+  ],
+  [
+   278.8,
+   "models are on hugging face. This is like"
+  ],
+  [
+   281.0,
+   "the smallest transcription model I've"
+  ],
+  [
+   282.6,
+   "seen so far. So, you can even use this"
+  ],
+  [
+   284.2,
+   "on like really small devices like phones"
+  ],
+  [
+   286.4,
+   "or other edge devices that don't have"
+  ],
+  [
+   288.6,
+   "GPUs. If you're interested, I will link"
+  ],
+  [
+   291.1,
+   "to this page in the description below."
+  ],
+  [
+   293.4,
+   "Now, that wasn't the only tiny"
+  ],
+  [
+   295.0,
+   "texttospech model we have this week. So,"
+  ],
+  [
+   297.0,
+   "here's another one called Phon 2. This"
+  ],
+  [
+   299.1,
+   "is a bit larger, so it's under 900"
+  ],
+  [
+   301.4,
+   "megabytes, which is still really small"
+  ],
+  [
+   303.4,
+   "compared to other TTS models that are at"
+  ],
+  [
+   305.3,
+   "least gigabytes in size. So, here it"
+  ],
+  [
+   307.4,
+   "says this can turn an hour of audio into"
+  ],
+  [
+   309.6,
+   "text in about only 20 seconds. The nice"
+  ],
+  [
+   312.2,
+   "thing is this is open source. Plus,"
+  ],
+  [
+   314.6,
+   "there are also some free hugging face"
+  ],
+  [
+   316.9,
+   "spaces for you to try this out online."
+  ],
+  [
+   319.0,
+   "So, here's an example of me using this"
+  ],
+  [
+   321.0,
+   "right now. And as you can see, here's"
+  ],
+  [
+   322.6,
+   "the transcript. Now, if you look at"
+  ],
+  [
+   324.0,
+   "these benchmarks, it still performs very"
+  ],
+  [
+   326.2,
+   "well compared to other models which are"
+  ],
+  [
+   328.4,
+   "way larger. On average, it gets the"
+  ],
+  [
+   330.6,
+   "second lowest error rate. So, at the"
+  ],
+  [
+   332.6,
+   "bottom, they released the model for you"
+  ],
+  [
+   334.2,
+   "to download. If you're interested in"
+  ],
+  [
+   335.9,
+   "reading further, I'll link to this main"
+  ],
+  [
+   337.8,
+   "page in the description below. Now,"
+  ],
+  [
+   339.8,
+   "earlier this week, Anthropic dropped"
+  ],
+  [
+   341.9,
+   "their latest model, Claude Sonnet 5.5."
+  ],
+  [
+   344.7,
+   "Now, Sonnet is their smaller model,"
+  ],
+  [
+   346.7,
+   "whereas Opus is the larger, more"
+  ],
+  [
+   349.0,
+   "intelligent model, but this new Sonnet"
+  ],
+  [
+   351.0,
+   "5.5 punches well above its weight. If"
+  ],
+  [
+   353.6,
+   "you compare this with the previous"
+  ],
+  [
+   355.1,
+   "version of Sonnet, it has massive"
+  ],
+  [
+   357.1,
+   "improvements over a ton of different"
+  ],
+  [
+   358.7,
+   "agentic coding and knowledge work tasks,"
+  ],
+  [
+   361.2,
+   "and it even scores pretty close to Opus"
+  ],
+  [
+   363.3,
+   "5.5. Here's its terminal bench score for"
+  ],
+  [
+   365.8,
+   "your reference. Now, even though Sonnet"
+  ],
+  [
+   367.7,
+   "5.5 is a smaller model, it's not"
+  ],
+  [
+   369.9,
+   "necessarily cheaper to run. We'll talk"
+  ],
+  [
+   372.0,
+   "more about that in a second. And then"
+  ],
+  [
+   373.5,
+   "here's another chart showing Sonnet 5.5"
+  ],
+  [
+   376.1,
+   "via the blue line. And as you can see,"
+  ],
+  [
+   378.3,
+   "this is slightly lower intelligence than"
+  ],
+  [
+   380.3,
+   "Opus 5.5. And it's not necessarily"
+  ],
+  [
+   382.7,
+   "cheaper to run. Here are some other"
+  ],
+  [
+   384.4,
+   "charts. If you look at this intelligence"
+  ],
+  [
+   386.2,
+   "index by artificial analysis, then the"
+  ],
+  [
+   388.2,
+   "impressive thing is Sonet 5.5 is number"
+  ],
+  [
+   391.3,
+   "two, even beating GPT6 Astra. But as you"
+  ],
+  [
+   394.2,
+   "can see here, because it's slightly"
+  ],
+  [
+   395.9,
+   "dumber than Opus 5.5, the amount of"
+  ],
+  [
+   398.4,
+   "tokens or cost it takes to complete a"
+  ],
+  [
+   400.6,
+   "task is actually even higher than Claude"
+  ],
+  [
+   403.5,
+   "Fable or Claude Opus. In fact, here they"
+  ],
+  [
+   405.9,
+   "ranked it as the most expensive model"
+  ],
+  [
+   408.1,
+   "out there to complete a certain task."
+  ],
+  [
+   410.3,
+   "And one of the reasons is that it tends"
+  ],
+  [
+   412.3,
+   "to produce the most output tokens per"
+  ],
+  [
+   415.0,
+   "task compared to any other model. So"
+  ],
+  [
+   417.1,
+   "honestly, it's not very impressive in"
+  ],
+  [
+   419.1,
+   "terms of efficiency. If you want the"
+  ],
+  [
+   421.1,
+   "best intelligence, I would actually go"
+  ],
+  [
+   422.6,
+   "with Opus or Fable. And if you want the"
+  ],
+  [
+   424.8,
+   "best performance per cost, then I would"
+  ],
+  [
+   426.9,
+   "go with the much cheaper GPT 6.1 Soul or"
+  ],
+  [
+   430.1,
+   "GPT6 Astra. But the nice thing about"
+  ],
+  [
+   432.2,
+   "this new Sonet 5.5 model is that it's"
+  ],
+  [
+   435.0,
+   "now the default model on the free plan."
+  ],
+  [
+   437.5,
+   "If you're interested in reading further,"
+  ],
+  [
+   439.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   441.1,
+   "description below. Also, this week,"
+  ],
+  [
+   443.1,
+   "OpenAI held their annual Dev Day event"
+  ],
+  [
+   445.8,
+   "with some noteworthy updates. So, let's"
+  ],
+  [
+   448.0,
+   "go over the main ones. Now, one of the"
+  ],
+  [
+   450.0,
+   "main announcements from OpenAI's Devday"
+  ],
+  [
+   452.7,
+   "is their new Dots product. This is"
+  ],
+  [
+   455.3,
+   "basically like a persistent AI agent"
+  ],
+  [
+   457.6,
+   "that has its own computer and it can"
+  ],
+  [
+   459.4,
+   "keep working even when you're not"
+  ],
+  [
+   460.9,
+   "actively chatting with it. So, unlike a"
+  ],
+  [
+   463.0,
+   "normal chatbot where you just give it a"
+  ],
+  [
+   465.0,
+   "prompt and wait for an answer, a dot has"
+  ],
+  [
+   467.6,
+   "its own cloud computer and browser. So,"
+  ],
+  [
+   470.1,
+   "it can connect to thousands of apps"
+  ],
+  [
+   471.9,
+   "through plugins. It can keep working"
+  ],
+  [
+   473.8,
+   "towards your goal 24/7. So you can have"
+  ],
+  [
+   476.7,
+   "one continuously watching customer"
+  ],
+  [
+   478.7,
+   "feedback, fixing bugs, testing the"
+  ],
+  [
+   480.7,
+   "changes, and preparing pull requests"
+  ],
+  [
+   482.9,
+   "while you work on something else. Your"
+  ],
+  [
+   485.0,
+   "dot can just take a project and run with"
+  ],
+  [
+   487.1,
+   "it even while it's working on other"
+  ],
+  [
+   488.7,
+   "projects. So you can just give it new"
+  ],
+  [
+   490.6,
+   "tasks and new projects without having to"
+  ],
+  [
+   492.6,
+   "spin up separate threads. And dots can"
+  ],
+  [
+   494.8,
+   "work across chatgpt, slack, and teams."
+  ],
+  [
+   497.9,
+   "So you can even chat with it on your"
+  ],
+  [
+   499.5,
+   "phone or any other device. And if this"
+  ],
+  [
+   501.8,
+   "sounds familiar to you, well, it's"
+  ],
+  [
+   503.5,
+   "basically like OpenClaw, but here"
+  ],
+  [
+   505.4,
+   "Opening II just wrapped it into a much"
+  ],
+  [
+   507.1,
+   "easier to use consumer product. And by"
+  ],
+  [
+   509.3,
+   "the way, this is also kind of what Meta"
+  ],
+  [
+   511.6,
+   "is doing with Muse and Grock with"
+  ],
+  [
+   513.5,
+   "Grockbot. Here they say that DOTs are"
+  ],
+  [
+   515.6,
+   "rolling out today for pro and business"
+  ],
+  [
+   517.8,
+   "premium users in eligible markets. In"
+  ],
+  [
+   520.6,
+   "other words, not in the EU. So if you"
+  ],
+  [
+   522.6,
+   "are on one of those plans, then in the"
+  ],
+  [
+   524.5,
+   "left menu of Chat GPT, you should see"
+  ],
+  [
+   526.7,
+   "your DOT over here. Note that you can"
+  ],
+  [
+   528.9,
+   "call your DOT or just send it a message"
+  ],
+  [
+   530.9,
+   "on Slack. And it has a cloud computer"
+  ],
+  [
+   533.4,
+   "that's always on. And here they say that"
+  ],
+  [
+   535.5,
+   "DOTS is powered by GPT6 Astra. Now the"
+  ],
+  [
+   538.7,
+   "nice thing about the current state of AI"
+  ],
+  [
+   540.7,
+   "is that you can just give it any product"
+  ],
+  [
+   542.9,
+   "and get it to vibe clone the product in"
+  ],
+  [
+   545.8,
+   "a matter of hours. So literally just a"
+  ],
+  [
+   548.2,
+   "few hours after OpenAI releases dots, we"
+  ],
+  [
+   551.3,
+   "already have an open alternative called"
+  ],
+  [
+   553.8,
+   "Open Dots. So this is an open-source"
+  ],
+  [
+   556.4,
+   "alternative which you can self-host and"
+  ],
+  [
+   558.8,
+   "you could link it to any model or even"
+  ],
+  [
+   560.7,
+   "run the model locally if you have good"
+  ],
+  [
+   562.6,
+   "enough hardware. So this is basically an"
+  ],
+  [
+   564.7,
+   "alternative to OpenAI's dots or Metamuse"
+  ],
+  [
+   567.4,
+   "Grockbot etc. So if you're interested in"
+  ],
+  [
+   569.6,
+   "an open and local option on this page it"
+  ],
+  [
+   572.3,
+   "contains all the instructions on how to"
+  ],
+  [
+   574.2,
+   "download and run this locally. Of course"
+  ],
+  [
+   576.1,
+   "this is just a framework and you still"
+  ],
+  [
+   577.8,
+   "need to link your own LLM to this. So"
+  ],
+  [
+   580.6,
+   "that's one open- source example. We have"
+  ],
+  [
+   582.9,
+   "yet another one that was also released"
+  ],
+  [
+   585.0,
+   "shortly after the OpenAI's release. And"
+  ],
+  [
+   587.0,
+   "this is also called Open Dots. It's the"
+  ],
+  [
+   589.1,
+   "exact name as the previous tool. And"
+  ],
+  [
+   590.7,
+   "like the name implies, this is also an"
+  ],
+  [
+   592.4,
+   "open- source dot alternative. So you can"
+  ],
+  [
+   594.9,
+   "self-host this and you can assign agents"
+  ],
+  [
+   597.2,
+   "to do various things. And just like"
+  ],
+  [
+   599.7,
+   "OpenAI's dots, you can also text or call"
+  ],
+  [
+   602.8,
+   "a DOT and give it instructions on what"
+  ],
+  [
+   604.8,
+   "to do. Or you can also ping them on"
+  ],
+  [
+   607.1,
+   "Slack. So it's basically the same thing"
+  ],
+  [
+   609.0,
+   "as OpenAI's dots, but just open source."
+  ],
+  [
+   611.8,
+   "If you're interested in reading further,"
+  ],
+  [
+   613.4,
+   "I'll link to this main page in the"
+  ],
+  [
+   615.4,
+   "description below. Now, in addition to"
+  ],
+  [
+   617.8,
+   "DOTS, OpenAI also releases GPT 6.1 Soul"
+  ],
+  [
+   622.2,
+   "this week. This is an upgraded version"
+  ],
+  [
+   624.2,
+   "of GPT6 Soul, which was only released"
+  ],
+  [
+   626.7,
+   "last week. So, I mean, now we're getting"
+  ],
+  [
+   628.7,
+   "model upgrades in just 1 week instead of"
+  ],
+  [
+   630.9,
+   "months. And here they claim that this"
+  ],
+  [
+   632.7,
+   "new 6.1 soul is near Astra intelligence"
+  ],
+  [
+   635.8,
+   "for a fifth of the price. If we look at"
+  ],
+  [
+   638.3,
+   "various agentic coding benchmarks like"
+  ],
+  [
+   640.3,
+   "deep suite, you can see that GPT 6.1"
+  ],
+  [
+   642.7,
+   "soul is a lot more efficient. So the"
+  ],
+  [
+   645.3,
+   "X-axis is cost per task. Ideally, you"
+  ],
+  [
+   648.2,
+   "want to be in the upper left corner."
+  ],
+  [
+   650.2,
+   "Same with automation bench. You can see"
+  ],
+  [
+   652.0,
+   "that it's a lot more efficient and just"
+  ],
+  [
+   653.9,
+   "slightly less intelligent than GBT6"
+  ],
+  [
+   656.4,
+   "Astro, which is the blue line. Here's a"
+  ],
+  [
+   658.2,
+   "benchmark testing how good it is at"
+  ],
+  [
+   659.8,
+   "operating different interfaces. And as"
+  ],
+  [
+   661.6,
+   "you can see, again, GPT6.1 is just way"
+  ],
+  [
+   664.3,
+   "more efficient. And then here's a"
+  ],
+  [
+   665.8,
+   "benchmark on its scientific research"
+  ],
+  [
+   667.5,
+   "capabilities. Now, if you look at this"
+  ],
+  [
+   669.4,
+   "independent evaluator artificial"
+  ],
+  [
+   671.1,
+   "analysis, you can see that GPT 6.1 is"
+  ],
+  [
+   674.1,
+   "just one point less intelligent than"
+  ],
+  [
+   676.6,
+   "GPT6 Astra. Definitely among the"
+  ],
+  [
+   679.0,
+   "Frontier models out there. And if you"
+  ],
+  [
+   680.6,
+   "look at the cost per task, you can see"
+  ],
+  [
+   682.3,
+   "that it's much cheaper than GPT6 Astra"
+  ],
+  [
+   684.9,
+   "and the overpriced clawed models. So,"
+  ],
+  [
+   687.1,
+   "this is definitely the most"
+  ],
+  [
+   688.2,
+   "costefficient Frontier model out there."
+  ],
+  [
+   690.6,
+   "Now, at the bottom, it says GPT 6.1 Soul"
+  ],
+  [
+   693.6,
+   "is available today to all paid plans in"
+  ],
+  [
+   696.2,
+   "GPT work and codecs. It's not available"
+  ],
+  [
+   699.3,
+   "in chat yet. So, if you're on a paid"
+  ],
+  [
+   701.4,
+   "plan, then if you click on this work"
+  ],
+  [
+   703.0,
+   "tab, you should be able to access 6.1"
+  ],
+  [
+   705.4,
+   "Soul over here. Now, here's the thing."
+  ],
+  [
+   707.7,
+   "While this new GPT 6.1 Soul is a lot"
+  ],
+  [
+   711.4,
+   "cheaper, one of the other updates from"
+  ],
+  [
+   713.6,
+   "OpenAI that's easy to miss is this. So"
+  ],
+  [
+   716.2,
+   "basically for the $200 Pro plan, instead"
+  ],
+  [
+   719.7,
+   "of having 20 times more usage compared"
+  ],
+  [
+   721.8,
+   "to the cheaper plus plan, soon they're"
+  ],
+  [
+   723.8,
+   "going to slash it down to just 10 times"
+  ],
+  [
+   725.5,
+   "more usage. Basically, your usage is"
+  ],
+  [
+   727.9,
+   "reduced by half. And by the way, they're"
+  ],
+  [
+   729.8,
+   "also introducing a new plan which will"
+  ],
+  [
+   732.2,
+   "cost $500, which will give you even more"
+  ],
+  [
+   735.3,
+   "usage. If you're interested in reading"
+  ],
+  [
+   737.2,
+   "further, I'll link to this main page in"
+  ],
+  [
+   739.4,
+   "the description below. If you want to"
+  ],
+  [
+   741.2,
+   "supercharge your creative workflows,"
+  ],
+  [
+   743.2,
+   "definitely check out Luma, the sponsor"
+  ],
+  [
+   745.0,
+   "of this video. Normally, creating with"
+  ],
+  [
+   747.0,
+   "AI means constantly jumping between"
+  ],
+  [
+   749.2,
+   "models, writing new prompts, generating"
+  ],
+  [
+   751.2,
+   "assets, and trying to keep everything"
+  ],
+  [
+   753.2,
+   "consistent. Luma takes a different"
+  ],
+  [
+   755.0,
+   "approach by giving you AI agents that"
+  ],
+  [
+   757.3,
+   "can work with you across the entire"
+  ],
+  [
+   759.2,
+   "project. You can start with a rough idea"
+  ],
+  [
+   761.2,
+   "and have Luma help turn it into an"
+  ],
+  [
+   763.3,
+   "actual creative direction. From there,"
+  ],
+  [
+   765.2,
+   "you can generate images and videos, test"
+  ],
+  [
+   767.4,
+   "different concepts, make changes, and"
+  ],
+  [
+   769.4,
+   "continuously iterate in the same place."
+  ],
+  [
+   771.4,
+   "More importantly, the agent remembers"
+  ],
+  [
+   773.2,
+   "what you're working on, so I can give it"
+  ],
+  [
+   775.0,
+   "an idea, generate something, tell it"
+  ],
+  [
+   777.0,
+   "what I like or don't like, and keep"
+  ],
+  [
+   778.7,
+   "developing the project from there"
+  ],
+  [
+   780.3,
+   "instead of resetting the context every"
+  ],
+  [
+   782.2,
+   "time. And when it's time to actually"
+  ],
+  [
+   783.9,
+   "generate your assets, you get access to"
+  ],
+  [
+   786.0,
+   "some of the best image and video models"
+  ],
+  [
+   788.2,
+   "available. That includes Ray 3.2, Luma's"
+  ],
+  [
+   791.5,
+   "latest video model. Ray 3.2 2 is"
+  ],
+  [
+   794.0,
+   "particularly good at understanding"
+  ],
+  [
+   795.7,
+   "motion, physics, and 3D space. You can"
+  ],
+  [
+   798.5,
+   "have characters moving through a scene,"
+  ],
+  [
+   800.6,
+   "objects interacting with each other, and"
+  ],
+  [
+   802.6,
+   "the camera moving at the same time,"
+  ],
+  [
+   804.3,
+   "while the model keeps everything"
+  ],
+  [
+   806.1,
+   "surprisingly coherent. That makes it"
+  ],
+  [
+   808.3,
+   "especially useful when you're trying to"
+  ],
+  [
+   810.0,
+   "create cinematic sequences rather than"
+  ],
+  [
+   812.1,
+   "just isolated AI generated clips. So, if"
+  ],
+  [
+   815.0,
+   "AI is already part of your creative"
+  ],
+  [
+   817.1,
+   "process, Luma brings the different"
+  ],
+  [
+   819.0,
+   "pieces together into one workflow with"
+  ],
+  [
+   821.3,
+   "an AI agent helping you along the way,"
+  ],
+  [
+   823.8,
+   "try Luma today using the link in the"
+  ],
+  [
+   825.8,
+   "description below or you can scan the QR"
+  ],
+  [
+   828.0,
+   "code here. Also, this week we have a new"
+  ],
+  [
+   830.2,
+   "update from Comfy UI. If you haven't"
+  ],
+  [
+   832.5,
+   "heard of Comfy UI, this is one of the"
+  ],
+  [
+   834.2,
+   "most popular interfaces for running"
+  ],
+  [
+   836.2,
+   "image, video, and audio models locally."
+  ],
+  [
+   839.0,
+   "But at a first glance, this interface"
+  ],
+  [
+   840.9,
+   "seems super complicated, right? with a"
+  ],
+  [
+   843.0,
+   "ton of nodes and noodles and it's"
+  ],
+  [
+   844.7,
+   "sometimes a pain to use. Well, this week"
+  ],
+  [
+   847.2,
+   "they introduced something called Comfy"
+  ],
+  [
+   849.0,
+   "Agent. It's basically an agent built"
+  ],
+  [
+   851.3,
+   "into Comfy UI. So, you can just prompt"
+  ],
+  [
+   853.4,
+   "it on what you want and it'll plan the"
+  ],
+  [
+   855.4,
+   "steps. It'll create and connect the"
+  ],
+  [
+   857.3,
+   "nodes and run the workflow. So, you"
+  ],
+  [
+   859.5,
+   "don't have to like manually drag and"
+  ],
+  [
+   861.5,
+   "drop nodes and noodles yourself. I think"
+  ],
+  [
+   863.5,
+   "this is especially helpful for technical"
+  ],
+  [
+   866.1,
+   "stuff. So if you ever get stuck on"
+  ],
+  [
+   867.8,
+   "something, if you hit an error message,"
+  ],
+  [
+   869.4,
+   "then you can just prompt this agent"
+  ],
+  [
+   871.4,
+   "right inside Comui to hopefully"
+  ],
+  [
+   873.9,
+   "autonomously fix it for you. Or it can"
+  ],
+  [
+   876.1,
+   "just automatically build or edit a"
+  ],
+  [
+   878.2,
+   "workflow for you and also run the"
+  ],
+  [
+   880.2,
+   "workflow. So you can just ask it to for"
+  ],
+  [
+   882.6,
+   "example generate a video using Miniax"
+  ],
+  [
+   885.0,
+   "and it can automatically pick the right"
+  ],
+  [
+   886.7,
+   "workflow and run it for you. Now,"
+  ],
+  [
+   888.2,
+   "currently this is available in Comfy"
+  ],
+  [
+   890.5,
+   "Cloud, which is their paid online"
+  ],
+  [
+   892.6,
+   "service, but they will also add this"
+  ],
+  [
+   894.3,
+   "agent feature to Comfy Desktop in a few"
+  ],
+  [
+   896.6,
+   "weeks. So, stay tuned for that. If"
+  ],
+  [
+   898.6,
+   "you're interested in reading further,"
+  ],
+  [
+   900.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   901.9,
+   "description below. Also, this week, we"
+  ],
+  [
+   903.9,
+   "have new AI called Pixelumm."
+  ],
+  [
+   906.5,
+   "This is a model that can both understand"
+  ],
+  [
+   908.5,
+   "and generate images and videos. But"
+  ],
+  [
+   911.0,
+   "here's the interesting part. It doesn't"
+  ],
+  [
+   913.0,
+   "use a decoder. It works directly in"
+  ],
+  [
+   915.4,
+   "pixel space instead of using an encoder."
+  ],
+  [
+   918.3,
+   "If you have no idea what I'm talking"
+  ],
+  [
+   919.7,
+   "about, basically for most image and"
+  ],
+  [
+   921.5,
+   "video models, they actually generate the"
+  ],
+  [
+   924.1,
+   "content in what is called latent space."
+  ],
+  [
+   926.5,
+   "This is a more condensed mathematical"
+  ],
+  [
+   928.6,
+   "dimension that makes it easier to work"
+  ],
+  [
+   930.3,
+   "with and then it plugs it through what's"
+  ],
+  [
+   932.3,
+   "called an encoder component to basically"
+  ],
+  [
+   934.7,
+   "convert that into pixel space which you"
+  ],
+  [
+   937.5,
+   "and I can see. Now the interesting thing"
+  ],
+  [
+   939.3,
+   "about pixelm is that it just completely"
+  ],
+  [
+   942.0,
+   "removes this step. Instead, it does the"
+  ],
+  [
+   944.6,
+   "generation in pixel space, which you and"
+  ],
+  [
+   946.6,
+   "I can see. So, here are some examples of"
+  ],
+  [
+   949.0,
+   "its generations for your reference. I"
+  ],
+  [
+   951.0,
+   "would say the quality and consistency"
+  ],
+  [
+   953.0,
+   "aren't as good as the frontier models"
+  ],
+  [
+   955.0,
+   "out there, but note that this is just a"
+  ],
+  [
+   956.7,
+   "research preview of a new architecture."
+  ],
+  [
+   958.6,
+   "At the top, they have released the code"
+  ],
+  [
+   960.3,
+   "and the model to this. So, if you click"
+  ],
+  [
+   961.8,
+   "on this link and you scroll down a bit"
+  ],
+  [
+   963.7,
+   "here, it contains all the instructions"
+  ],
+  [
+   965.3,
+   "on how to download and run this locally"
+  ],
+  [
+   967.5,
+   "on your computer. And note that most of"
+  ],
+  [
+   969.7,
+   "the source files are under the Apache 2"
+  ],
+  [
+   972.0,
+   "license, which is very permissive. If"
+  ],
+  [
+   974.4,
+   "you're interested in reading further,"
+  ],
+  [
+   975.9,
+   "I'll link to this main page in the"
+  ],
+  [
+   977.8,
+   "description below. Also, this week, we"
+  ],
+  [
+   979.9,
+   "have a new image model called Aiogram"
+  ],
+  [
+   982.0,
+   "4.5. And this is what they call the most"
+  ],
+  [
+   984.5,
+   "precise edit model ever. And as you can"
+  ],
+  [
+   986.7,
+   "see from these examples, you're able to"
+  ],
+  [
+   989.2,
+   "edit existing images with natural"
+  ],
+  [
+   991.2,
+   "language. and it'll only edit specific"
+  ],
+  [
+   993.3,
+   "parts of the image while keeping the"
+  ],
+  [
+   995.1,
+   "rest of the image the same like its"
+  ],
+  [
+   997.3,
+   "pixel level consistent. In fact, if you"
+  ],
+  [
+   1000.0,
+   "compare audiogram 4.5 with other image"
+  ],
+  [
+   1002.9,
+   "models like GPT image or Nano Banana,"
+  ],
+  [
+   1006.0,
+   "you can see that after a ton of"
+  ],
+  [
+   1007.6,
+   "different edits, the other competitors"
+  ],
+  [
+   1009.4,
+   "just start to introduce a ton of noise"
+  ],
+  [
+   1011.4,
+   "in the image. The image distorts quite a"
+  ],
+  [
+   1013.8,
+   "lot. But with audiogram, it stays super"
+  ],
+  [
+   1016.3,
+   "consistent even across all these edits."
+  ],
+  [
+   1018.8,
+   "The cool thing with audiogram as with"
+  ],
+  [
+   1020.8,
+   "the previous version 4 is you can draw"
+  ],
+  [
+   1023.4,
+   "bounding boxes across the canvas to"
+  ],
+  [
+   1026.0,
+   "determine what goes in what region. So"
+  ],
+  [
+   1028.2,
+   "here's an example where we can draw a"
+  ],
+  [
+   1029.6,
+   "bounding box here and only edit that"
+  ],
+  [
+   1031.5,
+   "region while keeping the rest of the"
+  ],
+  [
+   1033.3,
+   "image completely the same as before. Now"
+  ],
+  [
+   1035.7,
+   "currently you can try audiogram on their"
+  ],
+  [
+   1037.7,
+   "online platform but they are also"
+  ],
+  [
+   1039.8,
+   "planning to open source ideoggram 4.5 so"
+  ],
+  [
+   1042.8,
+   "you can run this locally which is"
+  ],
+  [
+   1044.6,
+   "fantastic. I think once they open source"
+  ],
+  [
+   1046.8,
+   "this, it will be the best local image"
+  ],
+  [
+   1048.8,
+   "editor. If you're interested in reading"
+  ],
+  [
+   1050.6,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1052.8,
+   "the description below. Now, in addition"
+  ],
+  [
+   1054.7,
+   "to ideoggram 4.5, we have yet another"
+  ],
+  [
+   1057.9,
+   "new image model this week called Flux 3"
+  ],
+  [
+   1060.2,
+   "image. Now, this also has a ton of"
+  ],
+  [
+   1062.7,
+   "really cool features. Just like I v4,"
+  ],
+  [
+   1066.1,
+   "you can draw bounding boxes across your"
+  ],
+  [
+   1068.6,
+   "canvas and describe what goes in each"
+  ],
+  [
+   1071.0,
+   "place. So this allows you to have very"
+  ],
+  [
+   1073.7,
+   "granular control over the composition of"
+  ],
+  [
+   1076.2,
+   "the image as you can see from these"
+  ],
+  [
+   1078.2,
+   "examples. Now you don't have to use"
+  ],
+  [
+   1080.1,
+   "these bounding boxes. You can just use a"
+  ],
+  [
+   1082.0,
+   "regular text prompt to generate an"
+  ],
+  [
+   1083.8,
+   "image. And this is also super versatile."
+  ],
+  [
+   1086.2,
+   "This can handle a ton of different"
+  ],
+  [
+   1087.6,
+   "images including realistic photos or"
+  ],
+  [
+   1090.2,
+   "posters with a ton of different elements"
+  ],
+  [
+   1091.9,
+   "and text. This can also do reference to"
+  ],
+  [
+   1094.5,
+   "image. So you can plug in up to 10"
+  ],
+  [
+   1097.0,
+   "reference images for it to use in its"
+  ],
+  [
+   1099.4,
+   "generation as you can see here. So a"
+  ],
+  [
+   1101.7,
+   "very flexible tool and of course this"
+  ],
+  [
+   1103.8,
+   "can also edit images with natural"
+  ],
+  [
+   1105.9,
+   "language. So you can take any photo and"
+  ],
+  [
+   1108.0,
+   "add or remove or replace objects or"
+  ],
+  [
+   1110.6,
+   "change the color of things or upscale an"
+  ],
+  [
+   1112.8,
+   "image, colorize a black and white photo"
+  ],
+  [
+   1115.0,
+   "and other use cases. Now currently this"
+  ],
+  [
+   1117.0,
+   "is closed source, but you can try it"
+  ],
+  [
+   1118.6,
+   "using their online platform. They claim"
+  ],
+  [
+   1120.6,
+   "that they will open source the weights"
+  ],
+  [
+   1122.4,
+   "to this in the future, which is great."
+  ],
+  [
+   1124.2,
+   "But note that they also said this for"
+  ],
+  [
+   1126.2,
+   "Flux 3 video, which was already months"
+  ],
+  [
+   1128.7,
+   "ago, and there's still no sign of an"
+  ],
+  [
+   1130.7,
+   "open model. So, it's not a good track"
+  ],
+  [
+   1132.8,
+   "record so far. Hopefully, they will"
+  ],
+  [
+   1134.6,
+   "stick to their word and open source both"
+  ],
+  [
+   1136.5,
+   "Flux 3 video and Flux 3 image. For now,"
+  ],
+  [
+   1139.4,
+   "if you're interested in reading further,"
+  ],
+  [
+   1140.9,
+   "I'll link to this page in the"
+  ],
+  [
+   1142.6,
+   "description below. Also, this week,"
+  ],
+  [
+   1144.6,
+   "Google is finally back. So, they just"
+  ],
+  [
+   1147.4,
+   "unveiled Gemini for Argon. their best"
+  ],
+  [
+   1150.5,
+   "and latest model and this thing is an"
+  ],
+  [
+   1152.6,
+   "absolute beast. So across various"
+  ],
+  [
+   1154.8,
+   "benchmarks on like aentic coding and"
+  ],
+  [
+   1157.0,
+   "knowledge work, science and math,"
+  ],
+  [
+   1158.9,
+   "computer use, etc. It on average beats"
+  ],
+  [
+   1161.5,
+   "GP6 Astra as well as the best clawed"
+  ],
+  [
+   1164.4,
+   "models. That's pretty impressive. If you"
+  ],
+  [
+   1166.4,
+   "look at this deep benchmark on long"
+  ],
+  [
+   1169.0,
+   "horizon agentic coding, then you can see"
+  ],
+  [
+   1170.9,
+   "that Gemini 4 is actually ranked number"
+  ],
+  [
+   1173.6,
+   "one. Same with Val's index which"
+  ],
+  [
+   1175.6,
+   "measures its performance on a diverse"
+  ],
+  [
+   1177.8,
+   "set of knowledge work tasks. Gemini"
+  ],
+  [
+   1180.0,
+   "ranks number one. Same with financial"
+  ],
+  [
+   1181.9,
+   "research and analysis as well as long"
+  ],
+  [
+   1184.0,
+   "horizon legal work. Now if you look at"
+  ],
+  [
+   1186.1,
+   "this independent leaderboard by"
+  ],
+  [
+   1187.5,
+   "artificial analysis, then you can see"
+  ],
+  [
+   1189.0,
+   "that Gemini 4 is not ranked number one"
+  ],
+  [
+   1191.8,
+   "but tied for second place with GPT6"
+  ],
+  [
+   1194.5,
+   "Astra and Claude Fable. Still a few"
+  ],
+  [
+   1196.7,
+   "points behind Claude Opus 5.5. However,"
+  ],
+  [
+   1199.4,
+   "if you look at the cost of this, then"
+  ],
+  [
+   1201.0,
+   "this is way cheaper than the other"
+  ],
+  [
+   1203.0,
+   "competitors that have roughly the same"
+  ],
+  [
+   1205.3,
+   "intelligence. So, this is actually very"
+  ],
+  [
+   1207.3,
+   "costefficient. Now, what I think is the"
+  ],
+  [
+   1209.9,
+   "biggest feature of Gemini 4 Argon is"
+  ],
+  [
+   1212.6,
+   "that it can output 1 million tokens."
+  ],
+  [
+   1215.7,
+   "That is pretty insane. Like, for your"
+  ],
+  [
+   1217.8,
+   "reference, other Frontier models can"
+  ],
+  [
+   1219.6,
+   "only output like 64K to 128K tokens."
+  ],
+  [
+   1223.0,
+   "This is basically like how many words it"
+  ],
+  [
+   1225.0,
+   "can output in its response. And 1"
+  ],
+  [
+   1227.0,
+   "million tokens is like 700,000 words in"
+  ],
+  [
+   1229.5,
+   "just one output. By the way, this is not"
+  ],
+  [
+   1231.8,
+   "the context window or how much"
+  ],
+  [
+   1233.4,
+   "information you can feed it, right? All"
+  ],
+  [
+   1235.1,
+   "the Frontier models already have a"
+  ],
+  [
+   1236.6,
+   "million token context window, but here"
+  ],
+  [
+   1238.5,
+   "we're talking about something completely"
+  ],
+  [
+   1240.1,
+   "different, which is its output tokens."
+  ],
+  [
+   1242.1,
+   "So, imagine Gemini 4 being able to just"
+  ],
+  [
+   1244.4,
+   "output an entire novel or series of"
+  ],
+  [
+   1247.0,
+   "novels or an entire codebase in just one"
+  ],
+  [
+   1249.6,
+   "answer. That's pretty crazy. Another"
+  ],
+  [
+   1251.7,
+   "thing that I find super impressive about"
+  ],
+  [
+   1254.1,
+   "Gemini 4 Argon is it has the lowest"
+  ],
+  [
+   1257.4,
+   "omniscience hallucination rate compared"
+  ],
+  [
+   1259.4,
+   "to all the other models out there. It"
+  ],
+  [
+   1261.0,
+   "only hallucinates 15% of the time"
+  ],
+  [
+   1263.2,
+   "according to this benchmark whereas the"
+  ],
+  [
+   1265.0,
+   "other models like GPT6 are like 50% and"
+  ],
+  [
+   1268.0,
+   "the claw models are all the way over"
+  ],
+  [
+   1269.8,
+   "here at around 60 to 70%. So this is"
+  ],
+  [
+   1272.8,
+   "super impressive. Now, one caveat to"
+  ],
+  [
+   1274.8,
+   "this benchmark is it's basically"
+  ],
+  [
+   1276.5,
+   "measuring when a model fails to answer a"
+  ],
+  [
+   1278.7,
+   "question, does it give you a wrong"
+  ],
+  [
+   1280.6,
+   "answer or a partial answer or just admit"
+  ],
+  [
+   1283.2,
+   "that it doesn't know? All right, so it's"
+  ],
+  [
+   1284.9,
+   "not getting the answer correct here."
+  ],
+  [
+   1286.6,
+   "It's basically measuring if it doesn't"
+  ],
+  [
+   1288.2,
+   "know the answer, will it just be honest"
+  ],
+  [
+   1289.8,
+   "and say it doesn't know rather than make"
+  ],
+  [
+   1292.0,
+   "stuff up. So, from this chart, you can"
+  ],
+  [
+   1293.7,
+   "kind of view Gemini 4 as being the most"
+  ],
+  [
+   1296.2,
+   "honest if it doesn't know an answer."
+  ],
+  [
+   1298.1,
+   "Now, before you get too excited here,"
+  ],
+  [
+   1300.0,
+   "they say that they're rolling out Gemini"
+  ],
+  [
+   1302.6,
+   "4 Argon only to a set of trusted cyber"
+  ],
+  [
+   1306.2,
+   "defenders through their private program."
+  ],
+  [
+   1308.6,
+   "So, plebs like you and I won't have"
+  ],
+  [
+   1310.5,
+   "access to this yet. And once they do"
+  ],
+  [
+   1312.6,
+   "roll it out, it's going to start with"
+  ],
+  [
+   1314.6,
+   "paid API customers and Google Aai Ultra"
+  ],
+  [
+   1317.4,
+   "subscribers. So, this will likely be"
+  ],
+  [
+   1319.6,
+   "paid and only available via the most"
+  ],
+  [
+   1321.8,
+   "expensive plan. Hopefully, they will"
+  ],
+  [
+   1323.6,
+   "release this soon to the public so I can"
+  ],
+  [
+   1325.7,
+   "test the hell out of it and see how it"
+  ],
+  [
+   1327.2,
+   "compares with the other Frontier models."
+  ],
+  [
+   1329.1,
+   "For now, if you're interested, I'll link"
+  ],
+  [
+   1330.7,
+   "to this main release page in the"
+  ],
+  [
+   1332.6,
+   "description below. Also, this week, Bite"
+  ],
+  [
+   1334.8,
+   "Dance releases not one but two new ways"
+  ],
+  [
+   1337.5,
+   "to speed up video and image generation."
+  ],
+  [
+   1339.9,
+   "So, the first way is called DMAD, which"
+  ],
+  [
+   1342.4,
+   "stands for distribution matching as"
+  ],
+  [
+   1344.5,
+   "adversarial distillation. So how this"
+  ],
+  [
+   1346.6,
+   "works is you can now use a video model"
+  ],
+  [
+   1348.6,
+   "like Miniax to generate videos in just"
+  ],
+  [
+   1351.0,
+   "four steps instead of the regular 20 to"
+  ],
+  [
+   1353.4,
+   "30 steps. So here are some examples of"
+  ],
+  [
+   1355.7,
+   "its generations with the four-step"
+  ],
+  [
+   1357.9,
+   "model. And then here are some other"
+  ],
+  [
+   1359.6,
+   "additional examples for your reference."
+  ],
+  [
+   1361.8,
+   "Now the interesting part is how they"
+  ],
+  [
+   1363.9,
+   "train this. So they used the base model"
+  ],
+  [
+   1366.3,
+   "to train a new model called the student"
+  ],
+  [
+   1368.8,
+   "on how to generate videos on just four"
+  ],
+  [
+   1371.0,
+   "steps. And it uses something called"
+  ],
+  [
+   1372.8,
+   "discriminator heads to compare the"
+  ],
+  [
+   1375.0,
+   "teacher's outputs and the students"
+  ],
+  [
+   1377.1,
+   "outputs. And then it uses those"
+  ],
+  [
+   1378.6,
+   "differences to figure out how the"
+  ],
+  [
+   1380.2,
+   "student should improve. And this same"
+  ],
+  [
+   1382.3,
+   "architecture works not only on Miniax"
+  ],
+  [
+   1384.6,
+   "but also across other video and image"
+  ],
+  [
+   1387.2,
+   "models. Now at the top of the page,"
+  ],
+  [
+   1388.9,
+   "they've released this already. So if you"
+  ],
+  [
+   1390.9,
+   "click on this code button and you scroll"
+  ],
+  [
+   1393.0,
+   "down a bit here, it contains all the"
+  ],
+  [
+   1394.7,
+   "instructions on how to run this locally"
+  ],
+  [
+   1397.0,
+   "on your computer. So, you'll need to"
+  ],
+  [
+   1398.7,
+   "download the base miniax model, but then"
+  ],
+  [
+   1400.8,
+   "these luras are just 1.4 GB each. Now,"
+  ],
+  [
+   1403.8,
+   "that wasn't the only four-step"
+  ],
+  [
+   1405.6,
+   "distillation method from Bite Dance this"
+  ],
+  [
+   1408.0,
+   "week. So, they also released another one"
+  ],
+  [
+   1409.9,
+   "called PDMD. Pretty confusing cuz the"
+  ],
+  [
+   1412.3,
+   "previous one is also four letters. Now,"
+  ],
+  [
+   1414.3,
+   "like the previous method, this one also"
+  ],
+  [
+   1417.1,
+   "allows you to generate videos in just"
+  ],
+  [
+   1419.4,
+   "four steps instead of the regular 20 to"
+  ],
+  [
+   1421.9,
+   "30 steps required from Miniax H3. And if"
+  ],
+  [
+   1424.8,
+   "you compare this with other distillation"
+  ],
+  [
+   1426.7,
+   "methods, you can see that this new PDMD"
+  ],
+  [
+   1429.6,
+   "on the far right does perform a lot"
+  ],
+  [
+   1431.8,
+   "better compared to the other methods."
+  ],
+  [
+   1433.6,
+   "Here are some other examples for your"
+  ],
+  [
+   1435.3,
+   "reference. You can see the motion, the"
+  ],
+  [
+   1437.2,
+   "details, and the consistency are a lot"
+  ],
+  [
+   1439.3,
+   "better than the other distillation"
+  ],
+  [
+   1440.7,
+   "methods. Now, how this works is also"
+  ],
+  [
+   1443.0,
+   "quite interesting. So, for the previous"
+  ],
+  [
+   1444.8,
+   "method, we mentioned that we used a"
+  ],
+  [
+   1446.5,
+   "critic to tell the differences between"
+  ],
+  [
+   1448.3,
+   "the students generation and the"
+  ],
+  [
+   1449.7,
+   "teacher's generation and then fix those"
+  ],
+  [
+   1451.7,
+   "parts. Well, sometimes the critic isn't"
+  ],
+  [
+   1454.0,
+   "perfect, so some of its own errors get"
+  ],
+  [
+   1456.2,
+   "passed into the student. And what PDMD"
+  ],
+  [
+   1459.0,
+   "does is it looks at that part of the"
+  ],
+  [
+   1461.0,
+   "training signal that comes from the"
+  ],
+  [
+   1462.6,
+   "critic error and projects it away. And"
+  ],
+  [
+   1465.1,
+   "as you can see from these video and"
+  ],
+  [
+   1466.8,
+   "audio quality benchmarks, on average,"
+  ],
+  [
+   1469.0,
+   "this PDMD does perform better than other"
+  ],
+  [
+   1471.6,
+   "distillation methods. Now, at the top"
+  ],
+  [
+   1473.6,
+   "here, they've released the code and the"
+  ],
+  [
+   1475.2,
+   "models to this. So, if you click on this"
+  ],
+  [
+   1477.1,
+   "code button and you scroll down a bit"
+  ],
+  [
+   1478.8,
+   "here, it contains all the instructions"
+  ],
+  [
+   1480.5,
+   "on how to download and run this"
+  ],
+  [
+   1482.2,
+   "yourself. Now, here they've actually"
+  ],
+  [
+   1484.1,
+   "released two different things. They've"
+  ],
+  [
+   1485.8,
+   "released a modified base model, so it's"
+  ],
+  [
+   1488.4,
+   "the full miniax model, which is 66 GB,"
+  ],
+  [
+   1491.2,
+   "but you can just run this with four"
+  ],
+  [
+   1492.6,
+   "steps now instead of 20 steps. Now, if"
+  ],
+  [
+   1494.7,
+   "that's too big for you, they also"
+  ],
+  [
+   1496.1,
+   "released a Loa for this. So, you can use"
+  ],
+  [
+   1497.9,
+   "a smaller quantized miniax model and"
+  ],
+  [
+   1500.2,
+   "then just put this Loa on top. And this"
+  ],
+  [
+   1502.2,
+   "Loa is only like 1.4 4 GB. If you're"
+  ],
+  [
+   1505.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1506.7,
+   "to this main page in the description"
+  ],
+  [
+   1508.6,
+   "below. Also, this week, we have a pretty"
+  ],
+  [
+   1510.9,
+   "wild example of AI being used in real"
+  ],
+  [
+   1513.4,
+   "theoretical physics. So, this has to do"
+  ],
+  [
+   1516.0,
+   "with plasma, which is basically an"
+  ],
+  [
+   1518.1,
+   "extremely hot gas made of charged"
+  ],
+  [
+   1520.2,
+   "particles. Now, fusion reactors need to"
+  ],
+  [
+   1522.7,
+   "keep this plasma trapped in place using"
+  ],
+  [
+   1525.1,
+   "magnetic fields. And one type of fusion"
+  ],
+  [
+   1527.6,
+   "reactor called a stellarator uses very"
+  ],
+  [
+   1530.3,
+   "complicated three-dimensional magnetic"
+  ],
+  [
+   1532.4,
+   "fields to do this. But there's been a"
+  ],
+  [
+   1534.5,
+   "mathematical question that's been"
+  ],
+  [
+   1536.4,
+   "unsolved in plasma physics since like"
+  ],
+  [
+   1539.0,
+   "1967. Basically, scientists wondered"
+  ],
+  [
+   1541.9,
+   "whether plasma could sit in a perfectly"
+  ],
+  [
+   1544.5,
+   "stable and smooth arrangement inside a"
+  ],
+  [
+   1546.9,
+   "3D magnetic field, even when the"
+  ],
+  [
+   1549.0,
+   "pressure changes from place to place."
+  ],
+  [
+   1551.1,
+   "And for decades, we thought that this"
+  ],
+  [
+   1552.9,
+   "might only be possible if the magnetic"
+  ],
+  [
+   1555.2,
+   "field had certain kinds of symmetry. But"
+  ],
+  [
+   1557.6,
+   "this week, we had not one but two papers"
+  ],
+  [
+   1560.2,
+   "disproving this. Apparently, they used"
+  ],
+  [
+   1562.2,
+   "GPT6 Astra to find two different"
+  ],
+  [
+   1565.0,
+   "examples showing that other unusual"
+  ],
+  [
+   1567.2,
+   "configurations of plasma can exist where"
+  ],
+  [
+   1569.9,
+   "they still remain stable and smooth. And"
+  ],
+  [
+   1572.2,
+   "this isn't the first time that AI has"
+  ],
+  [
+   1574.1,
+   "helped solved a problem that has"
+  ],
+  [
+   1575.7,
+   "remained unsolved for decades. So a few"
+  ],
+  [
+   1577.8,
+   "weeks ago I mentioned OpenAI being able"
+  ],
+  [
+   1579.7,
+   "to solve this Navier Stokes Millennium"
+  ],
+  [
+   1581.8,
+   "Prize problem where it was able to show"
+  ],
+  [
+   1583.8,
+   "that a fluid under this certain"
+  ],
+  [
+   1585.8,
+   "condition where it spirals like this can"
+  ],
+  [
+   1588.2,
+   "achieve singularity. In other words, the"
+  ],
+  [
+   1590.2,
+   "middle part, this vortex is able to"
+  ],
+  [
+   1592.5,
+   "stretch into an infinite velocity at"
+  ],
+  [
+   1595.0,
+   "least for a short amount of time. Well,"
+  ],
+  [
+   1597.0,
+   "this week AI has disproven another"
+  ],
+  [
+   1599.3,
+   "problem that has been hanging for"
+  ],
+  [
+   1601.0,
+   "decades. This time in plasma physics."
+  ],
+  [
+   1603.4,
+   "And I'm sure more of these problems are"
+  ],
+  [
+   1605.2,
+   "going to get disproven or solved with"
+  ],
+  [
+   1607.0,
+   "the help of AI, especially problems that"
+  ],
+  [
+   1609.3,
+   "have to do with pure math. And once it"
+  ],
+  [
+   1611.4,
+   "finds the solution, it's really easy to"
+  ],
+  [
+   1613.4,
+   "verify that the solution is indeed"
+  ],
+  [
+   1615.4,
+   "correct. So, another pretty cool example"
+  ],
+  [
+   1617.3,
+   "this week of AI helping researchers"
+  ],
+  [
+   1619.5,
+   "discover some new mathematics in an"
+  ],
+  [
+   1621.8,
+   "extremely specialized field of physics."
+  ],
+  [
+   1624.4,
+   "If you're interested, I will link to the"
+  ],
+  [
+   1626.0,
+   "GitHubs of both papers in the"
+  ],
+  [
+   1627.9,
+   "description below. Also, this week, we"
+  ],
+  [
+   1630.0,
+   "have a new robot system called Tactile"
+  ],
+  [
+   1632.2,
+   "Step. This basically gives humanoid"
+  ],
+  [
+   1634.2,
+   "robots a better sense of touch through"
+  ],
+  [
+   1636.4,
+   "their feet. You see, most robot walking"
+  ],
+  [
+   1638.9,
+   "systems mainly care about whether the"
+  ],
+  [
+   1640.7,
+   "robot can successfully cross the"
+  ],
+  [
+   1642.5,
+   "terrain. But sometimes that can still"
+  ],
+  [
+   1644.5,
+   "lead to some unwanted behavior like"
+  ],
+  [
+   1647.1,
+   "slamming its feet into the ground or"
+  ],
+  [
+   1649.4,
+   "landing on edges or standing with"
+  ],
+  [
+   1651.4,
+   "unstable contact. Well, for humans, we"
+  ],
+  [
+   1653.8,
+   "can of course feel pressure under our"
+  ],
+  [
+   1655.9,
+   "feet and adjust how we land. So, Tactile"
+  ],
+  [
+   1658.6,
+   "Step tries to give robots something"
+  ],
+  [
+   1660.3,
+   "similar. The researchers equipped the"
+  ],
+  [
+   1662.4,
+   "robot with pressure sensing insoles and"
+  ],
+  [
+   1664.6,
+   "then they trained the robot model"
+  ],
+  [
+   1666.2,
+   "further to understand where and how"
+  ],
+  [
+   1668.4,
+   "strongly each foot is touching the"
+  ],
+  [
+   1670.2,
+   "ground. And after training this"
+  ],
+  [
+   1671.6,
+   "unitriot, it was able to land more"
+  ],
+  [
+   1674.2,
+   "gently and create more stable support"
+  ],
+  [
+   1676.4,
+   "while landing. So you can see in these"
+  ],
+  [
+   1678.6,
+   "demos, it's able to walk quite gently"
+  ],
+  [
+   1681.2,
+   "across stairs, slopes, and platforms and"
+  ],
+  [
+   1683.7,
+   "of course flat ground. In fact, here"
+  ],
+  [
+   1685.5,
+   "they report up to almost a 50% reduction"
+  ],
+  [
+   1689.0,
+   "in the peak touchdown force as well as"
+  ],
+  [
+   1691.3,
+   "reduction in the impact noise and up to"
+  ],
+  [
+   1694.1,
+   "24% more contact area. So, this system"
+  ],
+  [
+   1697.2,
+   "allows robots to walk more stably and"
+  ],
+  [
+   1700.1,
+   "gently across terrain. If you're"
+  ],
+  [
+   1702.0,
+   "interested, I will link to this main"
+  ],
+  [
+   1704.1,
+   "page in the description below. Also,"
+  ],
+  [
+   1706.2,
+   "this week, this has got to be one of the"
+  ],
+  [
+   1707.8,
+   "most impressive humanoid robot demos"
+  ],
+  [
+   1710.0,
+   "I've seen so far. So researchers from"
+  ],
+  [
+   1712.6,
+   "Ting Hua and other universities have now"
+  ],
+  [
+   1714.7,
+   "trained a humanoid robot, specifically"
+  ],
+  [
+   1716.9,
+   "the Unitere G1, to autonomously play"
+  ],
+  [
+   1719.9,
+   "Bminton. As you can see from this demo,"
+  ],
+  [
+   1722.2,
+   "it's able to do forehands or even"
+  ],
+  [
+   1724.3,
+   "backhands and jumping returns. And this"
+  ],
+  [
+   1726.6,
+   "can autonomously rally against the human"
+  ],
+  [
+   1729.0,
+   "player for multiple rounds. Now, bminton"
+  ],
+  [
+   1731.8,
+   "is an extremely difficult sport for"
+  ],
+  [
+   1734.2,
+   "humanoid robots because, well, the"
+  ],
+  [
+   1736.1,
+   "shuttle moves extremely quickly and the"
+  ],
+  [
+   1738.5,
+   "robot only has a really small window to"
+  ],
+  [
+   1741.2,
+   "hit it. Like, it needs to do a ton of"
+  ],
+  [
+   1743.1,
+   "decision-m within a few seconds,"
+  ],
+  [
+   1745.1,
+   "including how to coordinate its legs,"
+  ],
+  [
+   1747.2,
+   "how to run towards the shuttle, and then"
+  ],
+  [
+   1749.4,
+   "how to also twist its torso and swing"
+  ],
+  [
+   1751.9,
+   "its arm and hand and the racket to hit"
+  ],
+  [
+   1754.4,
+   "the shuttle in the right direction. The"
+  ],
+  [
+   1756.4,
+   "problem is that there isn't much"
+  ],
+  [
+   1758.1,
+   "highquality human motion data for"
+  ],
+  [
+   1760.5,
+   "training a robot on bamin. So the"
+  ],
+  [
+   1762.9,
+   "researchers had to take a limited number"
+  ],
+  [
+   1764.7,
+   "of real hitting motion and then"
+  ],
+  [
+   1766.6,
+   "automatically turn them into different"
+  ],
+  [
+   1768.5,
+   "variations of synthetic data. And then"
+  ],
+  [
+   1770.8,
+   "this becomes the data set that was used"
+  ],
+  [
+   1773.0,
+   "to train the robot. Anyway, a very"
+  ],
+  [
+   1775.0,
+   "impressive demo. If you're interested in"
+  ],
+  [
+   1776.9,
+   "the technical details, I'll link to this"
+  ],
+  [
+   1779.0,
+   "main page in the description below. Also"
+  ],
+  [
+   1781.2,
+   "this week, 11 Labs just released their"
+  ],
+  [
+   1783.8,
+   "latest texttospech model, V4, and they"
+  ],
+  [
+   1786.4,
+   "claim this is the most emotive voice"
+  ],
+  [
+   1788.6,
+   "model so far. In fact, you can do a ton"
+  ],
+  [
+   1791.0,
+   "of things in your prompt to customize"
+  ],
+  [
+   1792.6,
+   "the generation. For example, you can add"
+  ],
+  [
+   1794.5,
+   "metatags in your prompt that dictate the"
+  ],
+  [
+   1797.3,
+   "direction or sound effect or tone that"
+  ],
+  [
+   1799.6,
+   "you want. Here are some examples."
+  ],
+  [
+   1801.1,
+   ">> You hear that?"
+  ],
+  [
+   1803.0,
+   "No, no, no. Don't turn around. I told"
+  ],
+  [
+   1805.4,
+   "you not to. [laughter]"
+  ],
+  [
+   1807.8,
+   "You know, I've lived in these walls"
+  ],
+  [
+   1810.9,
+   "since before the paint, before this"
+  ],
+  [
+   1813.8,
+   "house, before even you."
+  ],
+  [
+   1817.2,
+   "And every night while you sleep, well, I"
+  ],
+  [
+   1821.9,
+   "count your little breaths."
+  ],
+  [
+   1824.5,
+   "One, two,"
+  ],
+  [
+   1827.2,
+   "three."
+  ],
+  [
+   1829.8,
+   "You know, your mama would be so proud of"
+  ],
+  [
+   1832.7,
+   "the young man you've become. She always"
+  ],
+  [
+   1835.4,
+   "told me how much she admired you and ah"
+  ],
+  [
+   1839.3,
+   "[sighs] it's just it's just I miss her"
+  ],
+  [
+   1842.4,
+   "so so much. [sighs]"
+  ],
+  [
+   1846.6,
+   "Come closer son. Will you promise me"
+  ],
+  [
+   1851.0,
+   "promise me that you'll never forget"
+  ],
+  [
+   1853.8,
+   "where you came from? You here?"
+  ],
+  [
+   1857.2,
+   "Swing and a foul out of play. Yeah. So,"
+  ],
+  [
+   1860.9,
+   "you and I were talking uh a bit during"
+  ],
+  [
+   1862.7,
+   "the break, and you said something that"
+  ],
+  [
+   1864.6,
+   "just really blew my hair back."
+  ],
+  [
+   1866.8,
+   ">> Don't do it."
+  ],
+  [
+   1867.6,
+   ">> Yeah. So, Jason here, ladies and"
+  ],
+  [
+   1869.4,
+   "gentlemen."
+  ],
+  [
+   1870.0,
+   ">> Oh gosh."
+  ],
+  [
+   1870.6,
+   ">> Was actually the choreographer for the"
+  ],
+  [
+   1872.2,
+   "Backstreet Boys, if you can believe it,"
+  ],
+  [
+   1874.1,
+   "back in the 90s. Is that right, Jason?"
+  ],
+  [
+   1875.6,
+   ">> Oh god, Parker, you're making me feel"
+  ],
+  [
+   1877.0,
+   "old, buddy."
+  ],
+  [
+   1877.6,
+   ">> Well, I'm just giving the people the"
+  ],
+  [
+   1878.7,
+   "stats. You know, that's what I'm hired"
+  ],
+  [
+   1880.5,
+   "to do, boss."
+  ],
+  [
+   1881.4,
+   ">> Well, okay. Yeah, I can groove. I can"
+  ],
+  [
+   1883.5,
+   "get down. You know, I've got the RZ, as"
+  ],
+  [
+   1885.4,
+   "the kids like to say."
+  ],
+  [
+   1886.4,
+   ">> Ah, yeah. Yeah, the Riz. Yeah, I got"
+  ],
+  [
+   1889.0,
+   "that for sure, bud. You wish straight up"
+  ],
+  [
+   1891.9,
+   "full count here. Otani with that"
+  ],
+  [
+   1893.8,
+   "patented stance and he cracks IT HARD TO"
+  ],
+  [
+   1895.8,
+   "LEFT FIELD. IT IS GOING GOING"
+  ],
+  [
+   1899.5,
+   "ME. OH MY OTANI with his second homer of"
+  ],
+  [
+   1902.8,
+   "the game. Woo. So really versatile voice"
+  ],
+  [
+   1906.5,
+   "model which allows you to sprinkle in"
+  ],
+  [
+   1908.6,
+   "metatags throughout the transcript to"
+  ],
+  [
+   1910.6,
+   "control the generation however you want."
+  ],
+  [
+   1912.7,
+   "Now currently this is available even on"
+  ],
+  [
+   1914.5,
+   "the free plan. you get like 10,000"
+  ],
+  [
+   1916.2,
+   "credits to start and at least according"
+  ],
+  [
+   1918.2,
+   "to this leaderboard then 11 Labs V4 is"
+  ],
+  [
+   1921.0,
+   "the best texttospech model out there"
+  ],
+  [
+   1922.9,
+   "right now. So definitely give this a"
+  ],
+  [
+   1924.9,
+   "try. It's even available on the free"
+  ],
+  [
+   1926.6,
+   "plan. If you're interested I'll link to"
+  ],
+  [
+   1928.2,
+   "this main page in the description below."
+  ],
+  [
+   1930.1,
+   "Also this week GPT6 Astra apparently"
+  ],
+  [
+   1933.0,
+   "helped crack a coded letter from"
+  ],
+  [
+   1934.8,
+   "Napoleon which looks like this which has"
+  ],
+  [
+   1937.5,
+   "been unsolved for like 217 years. So"
+  ],
+  [
+   1941.0,
+   "this person called Carter Church started"
+  ],
+  [
+   1943.2,
+   "with this lowresolution image. He fed it"
+  ],
+  [
+   1945.6,
+   "to Astra which basically split the image"
+  ],
+  [
+   1947.8,
+   "into rows and it was able to recognize"
+  ],
+  [
+   1950.4,
+   "roughly 1,300 handwritten cipher units"
+  ],
+  [
+   1953.6,
+   "and then figure out which slightly"
+  ],
+  [
+   1955.4,
+   "different looking marks were actually"
+  ],
+  [
+   1956.8,
+   "the same symbol. For your reference, a"
+  ],
+  [
+   1958.9,
+   "previously published table only gave"
+  ],
+  [
+   1961.2,
+   "values for 33 letters covering about a"
+  ],
+  [
+   1964.0,
+   "third of the message. From there, GPT"
+  ],
+  [
+   1966.4,
+   "built a solver that tested possible"
+  ],
+  [
+   1968.6,
+   "mappings by asking whether the resulting"
+  ],
+  [
+   1970.8,
+   "text looked like actual French. And"
+  ],
+  [
+   1973.0,
+   "after testing this for a few rounds, it"
+  ],
+  [
+   1975.2,
+   "eventually reconstructed the rest of the"
+  ],
+  [
+   1977.1,
+   "key, which looks like this. It also"
+  ],
+  [
+   1979.1,
+   "discovered that some letters actually"
+  ],
+  [
+   1981.0,
+   "represented entire words rather than"
+  ],
+  [
+   1983.1,
+   "just individual letters. So, the whole"
+  ],
+  [
+   1985.0,
+   "process took around 6 hours, but"
+  ],
+  [
+   1987.0,
+   "eventually it was able to decode the"
+  ],
+  [
+   1989.2,
+   "entire letter. And here is the answer."
+  ],
+  [
+   1991.3,
+   "It turns out to be a military briefing"
+  ],
+  [
+   1993.6,
+   "to General Marmmont describing the troop"
+  ],
+  [
+   1996.3,
+   "positions just before Austria went to"
+  ],
+  [
+   1998.5,
+   "war with France. So if you're interested"
+  ],
+  [
+   2000.4,
+   "in like history or cryp analysis, here's"
+  ],
+  [
+   2003.0,
+   "a pretty fascinating read on how AI can"
+  ],
+  [
+   2005.2,
+   "help. If you're interested in the"
+  ],
+  [
+   2006.6,
+   "technical details, I'll link to this"
+  ],
+  [
+   2008.5,
+   "main page in the description below."
+  ],
+  [
+   2010.4,
+   "Also, this week we have a new AI called"
+  ],
+  [
+   2012.6,
+   "Pammy. So, this just takes any text"
+  ],
+  [
+   2015.0,
+   "prompt plus any object and it can output"
+  ],
+  [
+   2017.7,
+   "a 3D animation of a person interacting"
+  ],
+  [
+   2020.4,
+   "with that object. So, it can do a ton of"
+  ],
+  [
+   2022.4,
+   "things like picking up objects or moving"
+  ],
+  [
+   2024.2,
+   "it, spinning it, etc. And as you can"
+  ],
+  [
+   2026.3,
+   "see, the person actually holds and moves"
+  ],
+  [
+   2028.5,
+   "the objects naturally. You can see for"
+  ],
+  [
+   2030.4,
+   "the other ones, the hands aren't really"
+  ],
+  [
+   2032.0,
+   "touching the object. They're not really"
+  ],
+  [
+   2033.6,
+   "connected properly. So, Pammy looks a"
+  ],
+  [
+   2035.8,
+   "lot more realistic. Now, here's how it"
+  ],
+  [
+   2037.7,
+   "works. It basically lets different body"
+  ],
+  [
+   2039.6,
+   "parts like the hands, feet and hips each"
+  ],
+  [
+   2042.2,
+   "vote on where the object should move."
+  ],
+  [
+   2044.6,
+   "Then it generates a rough interaction"
+  ],
+  [
+   2046.3,
+   "from your text and a refiner cleans up"
+  ],
+  [
+   2049.0,
+   "the contact points so the hands actually"
+  ],
+  [
+   2051.6,
+   "properly touch the object. Now if you"
+  ],
+  [
+   2053.7,
+   "scroll up they have released a GitHub to"
+  ],
+  [
+   2055.8,
+   "this and here they do plan to release"
+  ],
+  [
+   2057.9,
+   "the models so stay tuned for that. Note"
+  ],
+  [
+   2060.0,
+   "that this is under the MIT license which"
+  ],
+  [
+   2061.9,
+   "is very permissive. If you're interested"
+  ],
+  [
+   2063.8,
+   "in reading further, I'll link to this"
+  ],
+  [
+   2065.7,
+   "main page in the description below."
+  ],
+  [
+   2067.8,
+   "Also, this week, we have a new AI called"
+  ],
+  [
+   2069.9,
+   "point to part. And this takes a single"
+  ],
+  [
+   2072.3,
+   "image or a 3D mesh as input, and you can"
+  ],
+  [
+   2075.0,
+   "place a point on each part that you want"
+  ],
+  [
+   2076.8,
+   "to separate. And then this AI basically"
+  ],
+  [
+   2078.9,
+   "outputs the whole object into these"
+  ],
+  [
+   2081.0,
+   "separate parts. So, here's an example of"
+  ],
+  [
+   2083.1,
+   "this in action. As you can see, it can"
+  ],
+  [
+   2085.3,
+   "take an image or a mesh and break it"
+  ],
+  [
+   2087.2,
+   "into clean separate parts, which you can"
+  ],
+  [
+   2089.1,
+   "then explode. Now, how this works is"
+  ],
+  [
+   2091.3,
+   "quite interesting. instead of generating"
+  ],
+  [
+   2093.1,
+   "each part on its own, it decomposes the"
+  ],
+  [
+   2095.7,
+   "entire shape based on your point"
+  ],
+  [
+   2097.8,
+   "prompts. So the parts never overlap and"
+  ],
+  [
+   2100.5,
+   "never leave gaps. And if you place these"
+  ],
+  [
+   2102.6,
+   "parts together, they make up the"
+  ],
+  [
+   2104.2,
+   "complete object as before. And if you"
+  ],
+  [
+   2106.2,
+   "look at various benchmarks in regards to"
+  ],
+  [
+   2108.6,
+   "part quality, you can see that this new"
+  ],
+  [
+   2110.6,
+   "model on average even beats other"
+  ],
+  [
+   2112.7,
+   "similar segmentation tools. Now, at the"
+  ],
+  [
+   2115.0,
+   "top, they have released a GitHub to"
+  ],
+  [
+   2117.0,
+   "this. And here it says they do plan to"
+  ],
+  [
+   2119.1,
+   "release the models as well as the"
+  ],
+  [
+   2121.1,
+   "training code, so stay tuned for that."
+  ],
+  [
+   2123.4,
+   "For now, if you're interested in reading"
+  ],
+  [
+   2125.1,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2127.1,
+   "the description below. Also, this week,"
+  ],
+  [
+   2129.1,
+   "we have a ton of new and noteworthy"
+  ],
+  [
+   2131.0,
+   "small to medium-sized open- source"
+  ],
+  [
+   2132.6,
+   "models. So, let me rapid fire through"
+  ],
+  [
+   2134.5,
+   "them. The first one is called Astro"
+  ],
+  [
+   2136.4,
+   "Brief by Alan AI. This is based off of"
+  ],
+  [
+   2139.6,
+   "Quen 38B. So, this is a pretty small 8"
+  ],
+  [
+   2142.4,
+   "billion parameter model. And this is"
+  ],
+  [
+   2144.5,
+   "designed to turn scientific literature"
+  ],
+  [
+   2146.6,
+   "into properly cited research reports. So"
+  ],
+  [
+   2149.4,
+   "as to brief just takes in your prompt"
+  ],
+  [
+   2151.4,
+   "plus relevant papers and it can produce"
+  ],
+  [
+   2153.4,
+   "an entire cited report in just one pass."
+  ],
+  [
+   2156.1,
+   "Now as you can see from these benchmarks"
+  ],
+  [
+   2158.2,
+   "on report quality. You can see that it"
+  ],
+  [
+   2160.6,
+   "performs much better than just the Quen"
+  ],
+  [
+   2162.4,
+   "3 base model and it edges pretty close"
+  ],
+  [
+   2164.6,
+   "to another competitor called Dr. Tulu."
+  ],
+  [
+   2167.1,
+   "Here are some other scores for your"
+  ],
+  [
+   2168.7,
+   "reference. Now, the nice thing about the"
+  ],
+  [
+   2170.2,
+   "Allen Institute is that they fully open"
+  ],
+  [
+   2172.6,
+   "source everything. So, here they"
+  ],
+  [
+   2174.2,
+   "released the model and the data sets to"
+  ],
+  [
+   2176.1,
+   "this. The full 8B model is like 32 GB in"
+  ],
+  [
+   2179.6,
+   "size, so you'll still need a high-end"
+  ],
+  [
+   2181.2,
+   "GPU to run this, but if you do have the"
+  ],
+  [
+   2183.2,
+   "hardware, this is a decent local option"
+  ],
+  [
+   2185.6,
+   "for generating reports from scientific"
+  ],
+  [
+   2187.8,
+   "research. Now, in addition to the brief,"
+  ],
+  [
+   2190.4,
+   "here's another model released by the"
+  ],
+  [
+   2192.7,
+   "Allen Institute this week. So it's"
+  ],
+  [
+   2194.9,
+   "called OML core 3 and this actually"
+  ],
+  [
+   2197.6,
+   "isn't a new chatbot. It's a new training"
+  ],
+  [
+   2199.8,
+   "system that they are using to build"
+  ],
+  [
+   2201.9,
+   "mixture of experts models. Basically a"
+  ],
+  [
+   2204.2,
+   "mixture of experts model is like a team"
+  ],
+  [
+   2206.5,
+   "of specialist AIs working together. And"
+  ],
+  [
+   2208.9,
+   "when you use it only a few of these"
+  ],
+  [
+   2211.0,
+   "experts are active at a given time. So"
+  ],
+  [
+   2213.5,
+   "this gives you a huge model without"
+  ],
+  [
+   2215.3,
+   "paying for the full compute cost of"
+  ],
+  [
+   2217.1,
+   "running the entire thing every time. The"
+  ],
+  [
+   2219.3,
+   "problem is that once these models get"
+  ],
+  [
+   2220.8,
+   "really large, moving data between"
+  ],
+  [
+   2222.5,
+   "hundreds of GPUs becomes a major"
+  ],
+  [
+   2224.7,
+   "bottleneck. So, OMO Core 3 is designed"
+  ],
+  [
+   2227.4,
+   "to fix this problem. The main fix was to"
+  ],
+  [
+   2229.9,
+   "keep each expert in its own GPU and send"
+  ],
+  [
+   2232.5,
+   "the work to it instead of repeatedly"
+  ],
+  [
+   2234.2,
+   "moving the expert itself, like sending"
+  ],
+  [
+   2236.5,
+   "jobs to workers who stay at their desks."
+  ],
+  [
+   2239.0,
+   "They also spread the model and its"
+  ],
+  [
+   2241.0,
+   "training data across GPUs to save memory"
+  ],
+  [
+   2243.4,
+   "and grouped smaller calculations"
+  ],
+  [
+   2245.3,
+   "together so that the chips could work"
+  ],
+  [
+   2247.4,
+   "more efficiently. And together with this"
+  ],
+  [
+   2249.3,
+   "framework, it actually made training"
+  ],
+  [
+   2251.1,
+   "like 2.7 times faster compared to their"
+  ],
+  [
+   2254.0,
+   "previous system. Now, the nice thing is"
+  ],
+  [
+   2255.8,
+   "they've open sourced how they did this."
+  ],
+  [
+   2257.7,
+   "So, if you're interested, they released"
+  ],
+  [
+   2259.2,
+   "a technical report as well as this"
+  ],
+  [
+   2260.9,
+   "GitHub which contains the documentation"
+  ],
+  [
+   2263.1,
+   "on how they ran this. So, you can"
+  ],
+  [
+   2264.9,
+   "inspect these links up here to learn"
+  ],
+  [
+   2266.5,
+   "more. If you're interested, I will link"
+  ],
+  [
+   2268.4,
+   "to this main page in the description"
+  ],
+  [
+   2270.3,
+   "below. Also this week we have another AI"
+  ],
+  [
+   2273.0,
+   "called iquest Q1 and this is a new"
+  ],
+  [
+   2275.8,
+   "agentic model for CLI systems. So"
+  ],
+  [
+   2278.5,
+   "command line tools like cloud code and"
+  ],
+  [
+   2280.5,
+   "codecs. The goal for this model is to"
+  ],
+  [
+   2282.8,
+   "work through long software tasks like"
+  ],
+  [
+   2285.2,
+   "inspecting repos, running commands,"
+  ],
+  [
+   2287.0,
+   "debugging failures, using tools, etc."
+  ],
+  [
+   2289.3,
+   "and keep iterating until the task is"
+  ],
+  [
+   2291.3,
+   "finished. Now this is quite huge at 320"
+  ],
+  [
+   2294.2,
+   "billion parameters. This is a mixture of"
+  ],
+  [
+   2295.8,
+   "experts models. So only 15 billion"
+  ],
+  [
+   2297.9,
+   "parameters are active when you use it."
+  ],
+  [
+   2299.6,
+   "And as you can see from these"
+  ],
+  [
+   2300.8,
+   "benchmarks, it actually performs pretty"
+  ],
+  [
+   2302.7,
+   "well given its size. Now, at the bottom,"
+  ],
+  [
+   2305.0,
+   "they released the code to this already."
+  ],
+  [
+   2306.7,
+   "So, if you click on this link, it"
+  ],
+  [
+   2308.3,
+   "contains all the instructions on how to"
+  ],
+  [
+   2310.2,
+   "download and run this. If you're"
+  ],
+  [
+   2311.8,
+   "interested, I'll link to this page in"
+  ],
+  [
+   2313.6,
+   "the description below. Also, this week,"
+  ],
+  [
+   2315.2,
+   "we have a new model called Ax 2, which"
+  ],
+  [
+   2317.6,
+   "is a pretty tiny 27 billion parameter"
+  ],
+  [
+   2320.2,
+   "model based off of Quinn, and it has a"
+  ],
+  [
+   2322.6,
+   "pretty interesting design. So, instead"
+  ],
+  [
+   2324.4,
+   "of trying to solve a problem once, it"
+  ],
+  [
+   2326.2,
+   "learns to repeatedly improve its own"
+  ],
+  [
+   2328.2,
+   "answer. Basically, the model proposes a"
+  ],
+  [
+   2330.7,
+   "solution. It then tests or measures how"
+  ],
+  [
+   2332.9,
+   "well it worked. It looks at the"
+  ],
+  [
+   2334.2,
+   "feedback, figures out what went wrong,"
+  ],
+  [
+   2335.9,
+   "and then it tries again. So, think of it"
+  ],
+  [
+   2338.1,
+   "less as like asking the AI a question"
+  ],
+  [
+   2340.4,
+   "once, and more like giving it several"
+  ],
+  [
+   2342.5,
+   "rounds to think through and debug its"
+  ],
+  [
+   2345.3,
+   "own work. In fact, ARX 2 was trained"
+  ],
+  [
+   2347.6,
+   "heavily on machine learning and"
+  ],
+  [
+   2349.4,
+   "algorithmic programming tasks where the"
+  ],
+  [
+   2351.5,
+   "result can actually be checked. And if"
+  ],
+  [
+   2353.4,
+   "you look at these benchmarks, it's even"
+  ],
+  [
+   2355.0,
+   "able to perform on par with models that"
+  ],
+  [
+   2357.5,
+   "are much larger. It's also super"
+  ],
+  [
+   2359.5,
+   "efficient. So, for example, if you look"
+  ],
+  [
+   2361.4,
+   "at its performance versus the number of"
+  ],
+  [
+   2363.3,
+   "parameters, it performs even better than"
+  ],
+  [
+   2365.4,
+   "like Kimmy K3 or GPT 5.6 Soul. Same with"
+  ],
+  [
+   2368.9,
+   "these Deep Research benchmarks. The nice"
+  ],
+  [
+   2370.9,
+   "thing is they've released this already."
+  ],
+  [
+   2372.4,
+   "So, if you click on this models link at"
+  ],
+  [
+   2374.4,
+   "the top, it takes you to their hugging"
+  ],
+  [
+   2375.9,
+   "face where you can download the model."
+  ],
+  [
+   2377.4,
+   "Now, at 27 billion parameters, this is"
+  ],
+  [
+   2379.5,
+   "still quite huge at 55 GB in size. If"
+  ],
+  [
+   2382.7,
+   "you're interested, I'll link to this"
+  ],
+  [
+   2384.2,
+   "page in the description below. And that"
+  ],
+  [
+   2386.1,
+   "sums up all the highlights in AI this"
+  ],
+  [
+   2388.6,
+   "week. Let me know in the comments what"
+  ],
+  [
+   2390.6,
+   "you think of all of this. Which piece of"
+  ],
+  [
+   2392.6,
+   "news was your favorite? And which tool"
+  ],
+  [
+   2394.9,
+   "are you most looking forward to trying"
+  ],
+  [
+   2397.0,
+   "out? As always, I will be on the lookout"
+  ],
+  [
+   2399.9,
+   "for the top AI news and tools to share"
+  ],
+  [
+   2402.7,
+   "with you. So, if you enjoyed this video,"
+  ],
+  [
+   2405.0,
+   "remember to like, share, subscribe, and"
+  ],
+  [
+   2407.0,
+   "stay tuned for more content. Also,"
+  ],
+  [
+   2409.3,
+   "there's just so much happening in the"
+  ],
+  [
+   2411.0,
+   "world of AI every week. I can't possibly"
+  ],
+  [
+   2413.3,
+   "cover everything on my YouTube channel."
+  ],
+  [
+   2415.6,
+   "So, to really stay up to date with all"
+  ],
+  [
+   2418.2,
+   "that's going on in AI, be sure to"
+  ],
+  [
+   2420.5,
+   "subscribe to my free weekly newsletter."
+  ],
+  [
+   2423.0,
+   "The link to that will be in the"
+  ],
+  [
+   2424.3,
+   "description below. Thanks for watching"
+  ],
+  [
+   2426.2,
+   "and I'll see you in the next one."
+  ]
+ ],
+ "transcript_tries": 2,
  "mentions": [
   {
    "name": "Inspatio World 1.5",
@@ -160,7 +4633,7 @@
    "start": 50,
    "end": 120,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This can basically take any image plus a camera path and it'll generate a video walking in the scene through that camera path. Now, I featured version one a few weeks ago, but version five is even better quality. And this can start with just a single image or multiple images to give it even more consistency and accuracy. Or you can even input a panorama or a full video. And if you input a video, then it also is able to capture the motion of the original video as you walk across the scene. So, this gives you ultimate control of how you want to view the scene based on a certain camera trajectory. And of course, you can also like freeze the frame at any time to do some really cool bullet time effects. Now, at the top, they've released the code to this already. So, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to download and run this. Note that this is based off of one 2.1. I'm surprised they haven't used Miniax H3 for this, but anyway, this is based off of 1 1.3b. And this is only less than 6 GB in size, so you should be able to fit this on most consumer GPUs. If you're interested, I will link to this main page in the description below."
   },
   {
    "name": "Sol Refiner",
@@ -170,7 +4643,7 @@
    "start": 120,
    "end": 196,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, we have a new AI called Soul Refiner by Nvidia, and this takes lowresolution video and upscales it into a sharper highresolution video up to 4K in a single step. Note that here, if you zoom in on specific sections, it's a lot more detailed than the original video. The nice thing is this is model agnostic so you can use any video model including the best open one Miniax H3. So here are some examples. Note that with Soul Refiner it is a lot more sharper but it does tend to change some of the details quite a bit. Or here's another example for your reference. Note that the details of this barn are slightly different after going through the refiner. So this is not really faithful. Here's another example for your reference. Again not entirely faithful to the original video. So, that's the main problem I have with this. Instead of Miniax H3, you can also use another video model like Nvidia's Cosmos or Alibaba 1. The nice thing is they've released this already. So, at the top of the page, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to run this locally on your computer. Note that this is borrowed from the LTX Refiner, but they fine-tuned it to just do the upscaling in one step. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a super"
   },
   {
    "name": "Whistle",
@@ -180,7 +4653,7 @@
    "start": 196,
    "end": 293,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "In other words, an audio transcription model. I think it's the smallest one I've seen so far. So, this is only like 16.9 megabytes in size. Keep in mind, the other ones are at least several gigabytes in size. So, this is really small. Now, because of its size, this can run on just a CPU with no dependencies. You don't even need a GPU to run this. In fact, let's test this out right now. So, I'm going to speak and let's see it transcribe this. So this can transcribe up to 30 seconds of audio and it can automatically detect the language and also give you the timestamps for each word. All right. So afterwards here is the transcription of what I just said. So like I said you can insert up to 30 seconds in one pass and it supports all these languages which are automatically detected. It's not shown in this demo but you can also get it to give you the timestamps for the start and end of each word. And look at the insane speed of this. Because it's so small, it's also way faster at transcription compared to Whisper Bass. It also decodes like six times faster. Now, here's the error rate between Whistle and Whisper Bass and another tiny transcription model. You can see, at least for some of these benchmarks, it does have a lower error rate compared to Whisper Base. Now, at the bottom of this page, it contains the instructions on how to install and run this locally on your computer. It's just a really simple pip install command. Plus, the models are on hugging face. This is like the smallest transcription model I've seen so far. So, you can even use this on like really small devices like phones or other edge devices that don't have GPUs. If you're interested, I will link to this page in the description below."
   },
   {
    "name": "Phonon 2",
@@ -190,7 +4663,7 @@
    "start": 293,
    "end": 340,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now, that wasn't the only tiny texttospech model we have this week. So, here's another one called Phon 2. This is a bit larger, so it's under 900 megabytes, which is still really small compared to other TTS models that are at least gigabytes in size. So, here it says this can turn an hour of audio into text in about only 20 seconds. The nice thing is this is open source. Plus, there are also some free hugging face spaces for you to try this out online. So, here's an example of me using this right now. And as you can see, here's the transcript. Now, if you look at these benchmarks, it still performs very well compared to other models which are way larger. On average, it gets the second lowest error rate. So, at the bottom, they released the model for you to download. If you're interested in reading further, I'll link to this main page in the description below. Now, earlier this week, Anthropic dropped"
   },
   {
    "name": "Claude Sonnet 5.5",
@@ -200,7 +4673,7 @@
    "start": 340,
    "end": 442,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now, Sonnet is their smaller model, whereas Opus is the larger, more intelligent model, but this new Sonnet 5.5 punches well above its weight. If you compare this with the previous version of Sonnet, it has massive improvements over a ton of different agentic coding and knowledge work tasks, and it even scores pretty close to Opus 5.5. Here's its terminal bench score for your reference. Now, even though Sonnet 5.5 is a smaller model, it's not necessarily cheaper to run. We'll talk more about that in a second. And then here's another chart showing Sonnet 5.5 via the blue line. And as you can see, this is slightly lower intelligence than Opus 5.5. And it's not necessarily cheaper to run. Here are some other charts. If you look at this intelligence index by artificial analysis, then the impressive thing is Sonet 5.5 is number two, even beating GPT6 Astra. But as you can see here, because it's slightly dumber than Opus 5.5, the amount of tokens or cost it takes to complete a task is actually even higher than Claude Fable or Claude Opus. In fact, here they ranked it as the most expensive model out there to complete a certain task. And one of the reasons is that it tends to produce the most output tokens per task compared to any other model. So honestly, it's not very impressive in terms of efficiency. If you want the best intelligence, I would actually go with Opus or Fable. And if you want the best performance per cost, then I would go with the much cheaper GPT 6.1 Soul or GPT6 Astra. But the nice thing about this new Sonet 5.5 model is that it's now the default model on the free plan. If you're interested in reading further, I'll link to this main page in the description below. Also, this week,"
   },
   {
    "name": "Dots",
@@ -210,7 +4683,7 @@
    "start": 442,
    "end": 539,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "OpenAI held their annual Dev Day event with some noteworthy updates. So, let's go over the main ones. Now, one of the main announcements from OpenAI's Devday is their new Dots product. This is basically like a persistent AI agent that has its own computer and it can keep working even when you're not actively chatting with it. So, unlike a normal chatbot where you just give it a prompt and wait for an answer, a dot has its own cloud computer and browser. So, it can connect to thousands of apps through plugins. It can keep working towards your goal 24/7. So you can have one continuously watching customer feedback, fixing bugs, testing the changes, and preparing pull requests while you work on something else. Your dot can just take a project and run with it even while it's working on other projects. So you can just give it new tasks and new projects without having to spin up separate threads. And dots can work across chatgpt, slack, and teams. So you can even chat with it on your phone or any other device. And if this sounds familiar to you, well, it's basically like OpenClaw, but here Opening II just wrapped it into a much easier to use consumer product. And by the way, this is also kind of what Meta is doing with Muse and Grock with Grockbot. Here they say that DOTs are rolling out today for pro and business premium users in eligible markets. In other words, not in the EU. So if you are on one of those plans, then in the left menu of Chat GPT, you should see your DOT over here. Note that you can call your DOT or just send it a message on Slack. And it has a cloud computer that's always on. And here they say that DOTS is powered by GPT6 Astra. Now the nice thing about the current state of AI"
   },
   {
    "name": "Open Dots",
@@ -221,7 +4694,7 @@
    "start": 539,
    "end": 615,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Is that you can just give it any product and get it to vibe clone the product in a matter of hours. So literally just a few hours after OpenAI releases dots, we already have an open alternative called Open Dots. So this is an open-source alternative which you can self-host and you could link it to any model or even run the model locally if you have good enough hardware. So this is basically an alternative to OpenAI's dots or Metamuse Grockbot etc. So if you're interested in an open and local option on this page it contains all the instructions on how to download and run this locally. Of course this is just a framework and you still need to link your own LLM to this. So that's one open- source example. We have yet another one that was also released shortly after the OpenAI's release. And this is also called Open Dots. It's the exact name as the previous tool. And like the name implies, this is also an open- source dot alternative. So you can self-host this and you can assign agents to do various things. And just like OpenAI's dots, you can also text or call a DOT and give it instructions on what to do. Or you can also ping them on Slack. So it's basically the same thing as OpenAI's dots, but just open source. If you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "GPT 6.1 Sol",
@@ -231,7 +4704,7 @@
    "start": 615,
    "end": 740,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now, in addition to DOTS, OpenAI also releases GPT 6.1 Soul this week. This is an upgraded version of GPT6 Soul, which was only released last week. So, I mean, now we're getting model upgrades in just 1 week instead of months. And here they claim that this new 6.1 soul is near Astra intelligence for a fifth of the price. If we look at various agentic coding benchmarks like deep suite, you can see that GPT 6.1 soul is a lot more efficient. So the X-axis is cost per task. Ideally, you want to be in the upper left corner. Same with automation bench. You can see that it's a lot more efficient and just slightly less intelligent than GBT6 Astro, which is the blue line. Here's a benchmark testing how good it is at operating different interfaces. And as you can see, again, GPT6.1 is just way more efficient. And then here's a benchmark on its scientific research capabilities. Now, if you look at this independent evaluator artificial analysis, you can see that GPT 6.1 is just one point less intelligent than GPT6 Astra. Definitely among the Frontier models out there. And if you look at the cost per task, you can see that it's much cheaper than GPT6 Astra and the overpriced clawed models. So, this is definitely the most costefficient Frontier model out there. Now, at the bottom, it says GPT 6.1 Soul is available today to all paid plans in GPT work and codecs. It's not available in chat yet. So, if you're on a paid plan, then if you click on this work tab, you should be able to access 6.1 Soul over here. Now, here's the thing. While this new GPT 6.1 Soul is a lot cheaper, one of the other updates from OpenAI that's easy to miss is this. So basically for the $200 Pro plan, instead of having 20 times more usage compared to the cheaper plus plan, soon they're going to slash it down to just 10 times more usage. Basically, your usage is reduced by half. And by the way, they're also introducing a new plan which will cost $500, which will give you even more usage. If you're interested in reading further, I'll link to this main page in the description below. If you want to"
   },
   {
    "name": "Comfy Agent",
@@ -241,7 +4714,7 @@
    "start": 829,
    "end": 902,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "If you haven't heard of Comfy UI, this is one of the most popular interfaces for running image, video, and audio models locally. But at a first glance, this interface seems super complicated, right? with a ton of nodes and noodles and it's sometimes a pain to use. Well, this week they introduced something called Comfy Agent. It's basically an agent built into Comfy UI. So, you can just prompt it on what you want and it'll plan the steps. It'll create and connect the nodes and run the workflow. So, you don't have to like manually drag and drop nodes and noodles yourself. I think this is especially helpful for technical stuff. So if you ever get stuck on something, if you hit an error message, then you can just prompt this agent right inside Comui to hopefully autonomously fix it for you. Or it can just automatically build or edit a workflow for you and also run the workflow. So you can just ask it to for example generate a video using Miniax and it can automatically pick the right workflow and run it for you. Now, currently this is available in Comfy Cloud, which is their paid online service, but they will also add this agent feature to Comfy Desktop in a few weeks. So, stay tuned for that. If you're interested in reading further, I'll link to this main page in the description below. Also, this week, we"
   },
   {
    "name": "PixelUMM",
@@ -251,7 +4724,7 @@
    "start": 902,
    "end": 978,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is a model that can both understand and generate images and videos. But here's the interesting part. It doesn't use a decoder. It works directly in pixel space instead of using an encoder. If you have no idea what I'm talking about, basically for most image and video models, they actually generate the content in what is called latent space. This is a more condensed mathematical dimension that makes it easier to work with and then it plugs it through what's called an encoder component to basically convert that into pixel space which you and I can see. Now the interesting thing about pixelm is that it just completely removes this step. Instead, it does the generation in pixel space, which you and I can see. So, here are some examples of its generations for your reference. I would say the quality and consistency aren't as good as the frontier models out there, but note that this is just a research preview of a new architecture. At the top, they have released the code and the model to this. So, if you click on this link and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. And note that most of the source files are under the Apache 2 license, which is very permissive. If you're interested in reading further, I'll link to this main page in the description below. Also, this week, we"
   },
   {
    "name": "Ideogram 4.5",
@@ -261,7 +4734,7 @@
    "start": 978,
    "end": 1054,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new image model called Aiogram 4.5. And this is what they call the most precise edit model ever. And as you can see from these examples, you're able to edit existing images with natural language. and it'll only edit specific parts of the image while keeping the rest of the image the same like its pixel level consistent. In fact, if you compare audiogram 4.5 with other image models like GPT image or Nano Banana, you can see that after a ton of different edits, the other competitors just start to introduce a ton of noise in the image. The image distorts quite a lot. But with audiogram, it stays super consistent even across all these edits. The cool thing with audiogram as with the previous version 4 is you can draw bounding boxes across the canvas to determine what goes in what region. So here's an example where we can draw a bounding box here and only edit that region while keeping the rest of the image completely the same as before. Now currently you can try audiogram on their online platform but they are also planning to open source ideoggram 4.5 so you can run this locally which is fantastic. I think once they open source this, it will be the best local image editor. If you're interested in reading further, I'll link to this main page in the description below. Now, in addition"
   },
   {
    "name": "Flux 3",
@@ -271,7 +4744,7 @@
    "start": 1054,
    "end": 1142,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "To ideoggram 4.5, we have yet another new image model this week called Flux 3 image. Now, this also has a ton of really cool features. Just like I v4, you can draw bounding boxes across your canvas and describe what goes in each place. So this allows you to have very granular control over the composition of the image as you can see from these examples. Now you don't have to use these bounding boxes. You can just use a regular text prompt to generate an image. And this is also super versatile. This can handle a ton of different images including realistic photos or posters with a ton of different elements and text. This can also do reference to image. So you can plug in up to 10 reference images for it to use in its generation as you can see here. So a very flexible tool and of course this can also edit images with natural language. So you can take any photo and add or remove or replace objects or change the color of things or upscale an image, colorize a black and white photo and other use cases. Now currently this is closed source, but you can try it using their online platform. They claim that they will open source the weights to this in the future, which is great. But note that they also said this for Flux 3 video, which was already months ago, and there's still no sign of an open model. So, it's not a good track record so far. Hopefully, they will stick to their word and open source both Flux 3 video and Flux 3 image. For now, if you're interested in reading further, I'll link to this page in the"
   },
   {
    "name": "Gemini 4 Argon",
@@ -281,7 +4754,7 @@
    "start": 1142,
    "end": 1332,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Google is finally back. So, they just unveiled Gemini for Argon. their best and latest model and this thing is an absolute beast. So across various benchmarks on like aentic coding and knowledge work, science and math, computer use, etc. It on average beats GP6 Astra as well as the best clawed models. That's pretty impressive. If you look at this deep benchmark on long horizon agentic coding, then you can see that Gemini 4 is actually ranked number one. Same with Val's index which measures its performance on a diverse set of knowledge work tasks. Gemini ranks number one. Same with financial research and analysis as well as long horizon legal work. Now if you look at this independent leaderboard by artificial analysis, then you can see that Gemini 4 is not ranked number one but tied for second place with GPT6 Astra and Claude Fable. Still a few points behind Claude Opus 5.5. However, if you look at the cost of this, then this is way cheaper than the other competitors that have roughly the same intelligence. So, this is actually very costefficient. Now, what I think is the biggest feature of Gemini 4 Argon is that it can output 1 million tokens. That is pretty insane. Like, for your reference, other Frontier models can only output like 64K to 128K tokens. This is basically like how many words it can output in its response. And 1 million tokens is like 700,000 words in just one output. By the way, this is not the context window or how much information you can feed it, right? All the Frontier models already have a million token context window, but here we're talking about something completely different, which is its output tokens. So, imagine Gemini 4 being able to just output an entire novel or series of novels or an entire codebase in just one answer. That's pretty crazy. Another thing that I find super impressive about Gemini 4 Argon is it has the lowest omniscience hallucination rate compared to all the other models out there. It only hallucinates 15% of the time according to this benchmark whereas the other models like GPT6 are like 50% and the claw models are all the way over here at around 60 to 70%. So this is super impressive. Now, one caveat to this benchmark is it's basically measuring when a model fails to answer a question, does it give you a wrong answer or a partial answer or just admit that it doesn't know? All right, so it's"
   },
   {
    "name": "DMAD",
@@ -291,7 +4764,7 @@
    "start": 1332,
    "end": 1405,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Bite Dance releases not one but two new ways to speed up video and image generation. So, the first way is called DMAD, which stands for distribution matching as adversarial distillation. So how this works is you can now use a video model like Miniax to generate videos in just four steps instead of the regular 20 to 30 steps. So here are some examples of its generations with the four-step model. And then here are some other additional examples for your reference. Now the interesting part is how they train this. So they used the base model to train a new model called the student on how to generate videos on just four steps. And it uses something called discriminator heads to compare the teacher's outputs and the students outputs. And then it uses those differences to figure out how the student should improve. And this same architecture works not only on Miniax but also across other video and image models. Now at the top of the page, they've released this already. So if you click on this code button and you scroll down a bit here, it contains all the instructions on how to run this locally on your computer. So, you'll need to download the base miniax model, but then these luras are just 1.4 GB each. Now, that wasn't the only four-step"
   },
   {
    "name": "PDMD",
@@ -301,7 +4774,7 @@
    "start": 1405,
    "end": 1508,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Distillation method from Bite Dance this week. So, they also released another one called PDMD. Pretty confusing cuz the previous one is also four letters. Now, like the previous method, this one also allows you to generate videos in just four steps instead of the regular 20 to 30 steps required from Miniax H3. And if you compare this with other distillation methods, you can see that this new PDMD on the far right does perform a lot better compared to the other methods. Here are some other examples for your reference. You can see the motion, the details, and the consistency are a lot better than the other distillation methods. Now, how this works is also quite interesting. So, for the previous method, we mentioned that we used a critic to tell the differences between the students generation and the teacher's generation and then fix those parts. Well, sometimes the critic isn't perfect, so some of its own errors get passed into the student. And what PDMD does is it looks at that part of the training signal that comes from the critic error and projects it away. And as you can see from these video and audio quality benchmarks, on average, this PDMD does perform better than other distillation methods. Now, at the top here, they've released the code and the models to this. So, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to download and run this yourself. Now, here they've actually released two different things. They've released a modified base model, so it's the full miniax model, which is 66 GB, but you can just run this with four steps now instead of 20 steps. Now, if that's too big for you, they also released a Loa for this. So, you can use a smaller quantized miniax model and then just put this Loa on top. And this Loa is only like 1.4 4 GB. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Plasma conjecture",
@@ -312,7 +4785,7 @@
    "start": 1508,
    "end": 1629,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, we have a pretty wild example of AI being used in real theoretical physics. So, this has to do with plasma, which is basically an extremely hot gas made of charged particles. Now, fusion reactors need to keep this plasma trapped in place using magnetic fields. And one type of fusion reactor called a stellarator uses very complicated three-dimensional magnetic fields to do this. But there's been a mathematical question that's been unsolved in plasma physics since like 1967. Basically, scientists wondered whether plasma could sit in a perfectly stable and smooth arrangement inside a 3D magnetic field, even when the pressure changes from place to place. And for decades, we thought that this might only be possible if the magnetic field had certain kinds of symmetry. But this week, we had not one but two papers disproving this. Apparently, they used GPT6 Astra to find two different examples showing that other unusual configurations of plasma can exist where they still remain stable and smooth. And this isn't the first time that AI has helped solved a problem that has remained unsolved for decades. So a few weeks ago I mentioned OpenAI being able to solve this Navier Stokes Millennium Prize problem where it was able to show that a fluid under this certain condition where it spirals like this can achieve singularity. In other words, the middle part, this vortex is able to stretch into an infinite velocity at least for a short amount of time. Well, this week AI has disproven another problem that has been hanging for decades. This time in plasma physics. And I'm sure more of these problems are going to get disproven or solved with the help of AI, especially problems that have to do with pure math. And once it finds the solution, it's really easy to verify that the solution is indeed correct. So, another pretty cool example this week of AI helping researchers discover some new mathematics in an extremely specialized field of physics. If you're interested, I will link to the GitHubs of both papers in the description below. Also, this week, we"
   },
   {
    "name": "Tactile Step",
@@ -322,7 +4795,7 @@
    "start": 1629,
    "end": 1710,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new robot system called Tactile Step. This basically gives humanoid robots a better sense of touch through their feet. You see, most robot walking systems mainly care about whether the robot can successfully cross the terrain. But sometimes that can still lead to some unwanted behavior like slamming its feet into the ground or landing on edges or standing with unstable contact. Well, for humans, we can of course feel pressure under our feet and adjust how we land. So, Tactile Step tries to give robots something similar. The researchers equipped the robot with pressure sensing insoles and then they trained the robot model further to understand where and how strongly each foot is touching the ground. And after training this unitriot, it was able to land more gently and create more stable support while landing. So you can see in these demos, it's able to walk quite gently across stairs, slopes, and platforms and of course flat ground. In fact, here they report up to almost a 50% reduction in the peak touchdown force as well as reduction in the impact noise and up to 24% more contact area. So, this system allows robots to walk more stably and gently across terrain. If you're interested, I will link to this main page in the description below. Also, this week, this has got to be one of the most impressive humanoid robot demos"
   },
   {
    "name": "Robot badminton",
@@ -332,7 +4805,7 @@
    "start": 1710,
    "end": 1780,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "I've seen so far. So researchers from Ting Hua and other universities have now trained a humanoid robot, specifically the Unitere G1, to autonomously play Bminton. As you can see from this demo, it's able to do forehands or even backhands and jumping returns. And this can autonomously rally against the human player for multiple rounds. Now, bminton is an extremely difficult sport for humanoid robots because, well, the shuttle moves extremely quickly and the robot only has a really small window to hit it. Like, it needs to do a ton of decision-m within a few seconds, including how to coordinate its legs, how to run towards the shuttle, and then how to also twist its torso and swing its arm and hand and the racket to hit the shuttle in the right direction. The problem is that there isn't much highquality human motion data for training a robot on bamin. So the researchers had to take a limited number of real hitting motion and then automatically turn them into different variations of synthetic data. And then this becomes the data set that was used to train the robot. Anyway, a very impressive demo. If you're interested in the technical details, I'll link to this main page in the description below. Also"
   },
   {
    "name": "Elevenlabs V4",
@@ -342,7 +4815,7 @@
    "start": 1780,
    "end": 1930,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This week, 11 Labs just released their latest texttospech model, V4, and they claim this is the most emotive voice model so far. In fact, you can do a ton of things in your prompt to customize the generation. For example, you can add metatags in your prompt that dictate the direction or sound effect or tone that you want. Here are some examples. >> You hear that? No, no, no. Don't turn around. I told you not to. You know, I've lived in these walls since before the paint, before this house, before even you. And every night while you sleep, well, I count your little breaths. One, two, three. You know, your mama would be so proud of the young man you've become. She always told me how much she admired you and ah [sighs] it's just it's just I miss her so so much. [sighs] Come closer son. Will you promise me promise me that you'll never forget where you came from? You here? Swing and a foul out of play. Yeah. So, you and I were talking uh a bit during the break, and you said something that just really blew my hair back. >> Don't do it. >> Yeah. So, Jason here, ladies and gentlemen. >> Oh gosh. >> Was actually the choreographer for the Backstreet Boys, if you can believe it, back in the 90s. Is that right, Jason? >> Oh god, Parker, you're making me feel old, buddy. >> Well, I'm just giving the people the stats. You know, that's what I'm hired to do, boss. >> Well, okay. Yeah, I can groove. I can get down. You know, I've got the RZ, as the kids like to say. >> Ah, yeah. Yeah, the Riz. Yeah, I got that for sure, bud. You wish straight up full count here. Otani with that patented stance and he cracks IT HARD TO LEFT FIELD. IT IS GOING GOING ME. OH MY OTANI with his second homer of the game. Woo. So really versatile voice model which allows you to sprinkle in metatags throughout the transcript to control the generation however you want. Now currently this is available even on the free plan. you get like 10,000 credits to start and at least according to this leaderboard then 11 Labs V4 is the best texttospech model out there right now. So definitely give this a try. It's even available on the free plan. If you're interested I'll link to this main page in the description below."
   },
   {
    "name": "Napoleon code cracked",
@@ -352,7 +4825,7 @@
    "start": 1930,
    "end": 2010,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week GPT6 Astra apparently helped crack a coded letter from Napoleon which looks like this which has been unsolved for like 217 years. So this person called Carter Church started with this lowresolution image. He fed it to Astra which basically split the image into rows and it was able to recognize roughly 1,300 handwritten cipher units and then figure out which slightly different looking marks were actually the same symbol. For your reference, a previously published table only gave values for 33 letters covering about a third of the message. From there, GPT built a solver that tested possible mappings by asking whether the resulting text looked like actual French. And after testing this for a few rounds, it eventually reconstructed the rest of the key, which looks like this. It also discovered that some letters actually represented entire words rather than just individual letters. So, the whole process took around 6 hours, but eventually it was able to decode the entire letter. And here is the answer. It turns out to be a military briefing to General Marmmont describing the troop positions just before Austria went to war with France. So if you're interested in like history or cryp analysis, here's a pretty fascinating read on how AI can help. If you're interested in the technical details, I'll link to this main page in the description below."
   },
   {
    "name": "PAMI",
@@ -362,7 +4835,7 @@
    "start": 2010,
    "end": 2067,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week we have a new AI called Pammy. So, this just takes any text prompt plus any object and it can output a 3D animation of a person interacting with that object. So, it can do a ton of things like picking up objects or moving it, spinning it, etc. And as you can see, the person actually holds and moves the objects naturally. You can see for the other ones, the hands aren't really touching the object. They're not really connected properly. So, Pammy looks a lot more realistic. Now, here's how it works. It basically lets different body parts like the hands, feet and hips each vote on where the object should move. Then it generates a rough interaction from your text and a refiner cleans up the contact points so the hands actually properly touch the object. Now if you scroll up they have released a GitHub to this and here they do plan to release the models so stay tuned for that. Note that this is under the MIT license which is very permissive. If you're interested in reading further, I'll link to this main page in the description below."
   },
   {
    "name": "Point2Part",
@@ -372,7 +4845,7 @@
    "start": 2067,
    "end": 2128,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, we have a new AI called point to part. And this takes a single image or a 3D mesh as input, and you can place a point on each part that you want to separate. And then this AI basically outputs the whole object into these separate parts. So, here's an example of this in action. As you can see, it can take an image or a mesh and break it into clean separate parts, which you can then explode. Now, how this works is quite interesting. instead of generating each part on its own, it decomposes the entire shape based on your point prompts. So the parts never overlap and never leave gaps. And if you place these parts together, they make up the complete object as before. And if you look at various benchmarks in regards to part quality, you can see that this new model on average even beats other similar segmentation tools. Now, at the top, they have released a GitHub to this. And here it says they do plan to release the models as well as the training code, so stay tuned for that. For now, if you're interested in reading further, I'll link to this main page in the description below. Also, this week,"
   },
   {
    "name": "AstaBrief",
@@ -382,7 +4855,7 @@
    "start": 2128,
    "end": 2190,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a ton of new and noteworthy small to medium-sized open- source models. So, let me rapid fire through them. The first one is called Astro Brief by Alan AI. This is based off of Quen 38B. So, this is a pretty small 8 billion parameter model. And this is designed to turn scientific literature into properly cited research reports. So as to brief just takes in your prompt plus relevant papers and it can produce an entire cited report in just one pass. Now as you can see from these benchmarks on report quality. You can see that it performs much better than just the Quen 3 base model and it edges pretty close to another competitor called Dr. Tulu. Here are some other scores for your reference. Now, the nice thing about the Allen Institute is that they fully open source everything. So, here they released the model and the data sets to this. The full 8B model is like 32 GB in size, so you'll still need a high-end GPU to run this, but if you do have the hardware, this is a decent local option for generating reports from scientific research. Now, in addition to the brief,"
   },
   {
    "name": "Olmo Core 3",
@@ -392,7 +4865,7 @@
    "start": 2190,
    "end": 2270,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Here's another model released by the Allen Institute this week. So it's called OML core 3 and this actually isn't a new chatbot. It's a new training system that they are using to build mixture of experts models. Basically a mixture of experts model is like a team of specialist AIs working together. And when you use it only a few of these experts are active at a given time. So this gives you a huge model without paying for the full compute cost of running the entire thing every time. The problem is that once these models get really large, moving data between hundreds of GPUs becomes a major bottleneck. So, OMO Core 3 is designed to fix this problem. The main fix was to keep each expert in its own GPU and send the work to it instead of repeatedly moving the expert itself, like sending jobs to workers who stay at their desks. They also spread the model and its training data across GPUs to save memory and grouped smaller calculations together so that the chips could work more efficiently. And together with this framework, it actually made training like 2.7 times faster compared to their previous system. Now, the nice thing is they've open sourced how they did this. So, if you're interested, they released a technical report as well as this GitHub which contains the documentation on how they ran this. So, you can inspect these links up here to learn more. If you're interested, I will link to this main page in the description"
   },
   {
    "name": "IQuest Q1",
@@ -402,7 +4875,7 @@
    "start": 2270,
    "end": 2315,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week we have another AI called iquest Q1 and this is a new agentic model for CLI systems. So command line tools like cloud code and codecs. The goal for this model is to work through long software tasks like inspecting repos, running commands, debugging failures, using tools, etc. and keep iterating until the task is finished. Now this is quite huge at 320 billion parameters. This is a mixture of experts models. So only 15 billion parameters are active when you use it. And as you can see from these benchmarks, it actually performs pretty well given its size. Now, at the bottom, they released the code to this already. So, if you click on this link, it contains all the instructions on how to download and run this. If you're interested, I'll link to this page in the description below. Also, this week,"
   },
   {
    "name": "Arex 2",
@@ -412,7 +4885,351 @@
    "start": 2315,
    "end": 2429,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a new model called Ax 2, which is a pretty tiny 27 billion parameter model based off of Quinn, and it has a pretty interesting design. So, instead of trying to solve a problem once, it learns to repeatedly improve its own answer. Basically, the model proposes a solution. It then tests or measures how well it worked. It looks at the feedback, figures out what went wrong, and then it tries again. So, think of it less as like asking the AI a question once, and more like giving it several rounds to think through and debug its own work. In fact, ARX 2 was trained heavily on machine learning and algorithmic programming tasks where the result can actually be checked. And if you look at these benchmarks, it's even able to perform on par with models that are much larger. It's also super efficient. So, for example, if you look at its performance versus the number of parameters, it performs even better than like Kimmy K3 or GPT 5.6 Soul. Same with these Deep Research benchmarks. The nice thing is they've released this already. So, if you click on this models link at the top, it takes you to their hugging face where you can download the model. Now, at 27 billion parameters, this is still quite huge at 55 GB in size. If you're interested, I'll link to this page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite? And which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797244012,
+  "results": [
+   {
+    "does": "Generates explorable video scenes from a single image, multiple images, panorama, or video following a specified camera path.",
+    "said": "Shows walking through scenes along camera trajectories, preserving motion from input video and enabling bullet-time freezes. Says code is released, model under 6GB based on Wan 2.1 1.3B, so runnable locally.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "image-to-video",
+     "camera control",
+     "novel view",
+     "video generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Upscales low-resolution video to sharp high-resolution up to 4K in one step using any base video generator.",
+    "said": "Shows zoomed details much sharper than originals from models like MiniMax H3, Cosmos, or Wan. Says results often change details and are not faithful to source video.",
+    "category": "Video",
+    "tags": [
+     "video upscaling",
+     "video refinement",
+     "4k",
+     "one-step",
+     "super-resolution"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Transcribes speech to text on-device in a 16.9 MB model supporting seven languages with word timestamps.",
+    "said": "Shows live demo transcribing 30-second speech with automatic language detection and word timestamps. Says it runs on CPU without GPU, is far smaller and about six times faster decoding than Whisper base.",
+    "category": "Voice & Speech",
+    "tags": [
+     "speech-to-text",
+     "transcription",
+     "on-device",
+     "cpu",
+     "multilingual"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Transcribes English speech to text accurately in a 164 MB open model, converting an hour of audio in about 20 seconds.",
+    "said": "Shows demo transcription and benchmarks with second-lowest error rate versus larger models. Says it is open-source, available via free Hugging Face Spaces, and downloadable at page bottom.",
+    "category": "Voice & Speech",
+    "tags": [
+     "speech-to-text",
+     "transcription",
+     "open-source",
+     "low word error",
+     "fast inference"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Provides a faster, lower-cost LLM for well-scoped everyday tasks, agentic coding, bug fixing, and polished documents.",
+    "said": "Says it massively improves over Sonnet 5 on agentic coding and knowledge work, scoring close to Opus 5.5 and second on Artificial Analysis intelligence index. Notes it can cost more per task due to token use.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "reasoning",
+     "knowledge work",
+     "chatbot"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Provides persistent proactive AI agents with their own cloud computer and browser that work continuously across projects and apps.",
+    "said": "Says unlike chatbots, a Dot keeps working 24/7 on goals like monitoring feedback, fixing bugs, testing, and preparing pull requests. Shows it works across ChatGPT, Slack, and Teams on any device.",
+    "category": "Agents & Automation",
+    "tags": [
+     "ai agent",
+     "persistent agent",
+     "cloud computer",
+     "automation",
+     "proactive assistant"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Provides an open-source self-hosted framework for named AI coworker agents with memory, routines, and isolated computers.",
+    "said": "Says it appeared hours after OpenAI Dots as a self-hostable alternative linking to any model or local model with good hardware. Notes it is only a framework requiring your own LLM.",
+    "category": "Agents & Automation",
+    "tags": [
+     "open-source agent",
+     "self-hosted",
+     "ai coworkers",
+     "automation",
+     "local llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Delivers near-Astra intelligence for agentic coding, computer use, and professional work at one-fifth of Astra's token prices.",
+    "said": "Shows benchmarks where it is far more cost-efficient, slightly below GPT-6 Astra, across coding, automation, interfaces, and science. Says Artificial Analysis ranks it one point below Astra among frontier models.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "computer use",
+     "reasoning",
+     "frontier model"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Builds, runs, and iterates ComfyUI workflows from natural-language descriptions inside ComfyUI.",
+    "said": "Shows prompting it to create and connect nodes, run workflows, or fix errors without manual drag-and-drop. Says it is currently in paid Comfy Cloud, coming to Desktop in a few weeks.",
+    "category": "Agents & Automation",
+    "tags": [
+     "comfyui agent",
+     "workflow automation",
+     "node graph",
+     "image generation",
+     "video generation"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Understands and generates images and videos directly in pixel space without an encoder or latent decoder.",
+    "said": "Shows example generations and explains removing latent-space encoding step. Says quality and consistency trail frontier models, but it is a research preview with code and model released.",
+    "category": "Image",
+    "tags": [
+     "image generation",
+     "video generation",
+     "pixel space",
+     "encoder-free",
+     "multimodal"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Edits images precisely with natural language over many turns while preserving untouched pixels and preventing artifact buildup.",
+    "said": "Shows targeted edits staying pixel-consistent across many turns versus GPT Image and Nano Banana distorting. Says bounding boxes control regions, available online now, with open-source release planned for local use.",
+    "category": "Image",
+    "tags": [
+     "image editing",
+     "text-to-image",
+     "bounding box",
+     "inpainting",
+     "precise editing"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Generates and edits images with bounding-box layout control, text prompts, and up to ten reference images.",
+    "said": "Shows examples of posters, realistic photos, and text-heavy layouts with precise composition. Says it can add, remove, replace, recolor, upscale, and colorize, but is currently closed-source via online platform.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "image editing",
+     "bounding box",
+     "reference image",
+     "image generation"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Delivers frontier reasoning for long-horizon coding, enterprise knowledge work, and cyber defense with a one-million-token context.",
+    "said": "Says it ranks first on long-horizon agentic coding and knowledge-work benchmarks, beating Astra on average in Google charts. Notes Artificial Analysis ties it second behind Opus 5.5, but at much lower cost.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "reasoning",
+     "enterprise",
+     "long context"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Distills image and video models to generate in one to four steps using adversarial distribution matching with discriminator heads.",
+    "said": "Shows four-step MiniMax-H3 generations and other examples. Says a student model learns from teacher differences via discriminator heads, works across models, and code is released.",
+    "category": "Video",
+    "tags": [
+     "video generation",
+     "distillation",
+     "four-step",
+     "fast generation",
+     "image generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Improves four-step diffusion distillation by projecting away critic errors from the student's training signal.",
+    "said": "Shows four-step MiniMax-H3 examples with better motion, details, and consistency than other distillation methods. Says it filters critic error from training signal with a one-line projection.",
+    "category": "Video",
+    "tags": [
+     "video generation",
+     "distillation",
+     "four-step",
+     "diffusion",
+     "fast generation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Formalizes in Lean 4 counterexamples disproving Grad's plasma conjecture about stable smooth plasma equilibria in stellarators.",
+    "said": "Says GPT-6 Astra helped find two examples showing unusual stable smooth plasma configurations exist without symmetry. Shows this as a wild real theoretical physics breakthrough unsolved since 1967.",
+    "category": "Research & Science",
+    "tags": [
+     "plasma physics",
+     "theorem proving",
+     "lean",
+     "fusion",
+     "mathematics"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Trains humanoid robots with pressure-sensing insoles to regulate foot-terrain contact and land more gently and stably.",
+    "said": "Shows demos walking gently across stairs, slopes, platforms, and flat ground. Says it cuts peak touchdown force by almost 50% and reduces impact noise versus baselines without soft-landing rewards.",
+    "category": "Robotics",
+    "tags": [
+     "humanoid robot",
+     "locomotion",
+     "tactile sensing",
+     "soft landing",
+     "reinforcement learning"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Trains a Unitree G1 humanoid to autonomously rally in badminton with forehands, backhands, and jumping returns.",
+    "said": "Shows sustained human-robot rallies despite fast shuttle and tight decision windows for legs, torso, and racket. Says researchers augmented limited human hitting motion into synthetic variations for training.",
+    "category": "Robotics",
+    "tags": [
+     "humanoid robot",
+     "badminton",
+     "reinforcement learning",
+     "motion imitation",
+     "sports robot"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Generates controllable expressive text-to-speech with emotion, audio events, and soundscapes, plus a real-time Turbo variant.",
+    "said": "Shows dramatic acted examples using metatags for direction, tone, sighs, and sound effects. Says V4 is ElevenLabs' most emotive model yet, available in apps, API, and agents.",
+    "category": "Voice & Speech",
+    "tags": [
+     "text-to-speech",
+     "voice generation",
+     "expressive speech",
+     "emotion",
+     "tts"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Decodes a 217-year-old Napoleonic cipher letter by recognizing handwritten symbols and reconstructing its substitution key.",
+    "said": "Says GPT-6 Astra recognized about 1,300 cipher units, built a solver testing French plausibility, and found some symbols meant whole words. Shows full decoding took about six hours revealing a military briefing.",
+    "category": "Research & Science",
+    "tags": [
+     "cipher cracking",
+     "handwriting recognition",
+     "historical document",
+     "gpt-6 astra",
+     "cryptanalysis"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Generates text-conditioned 3D animations of full-body human-object interactions with precise hand-object contact.",
+    "said": "Shows realistic picking up, moving, and spinning objects with hands properly touching, unlike baselines. Says body-part anchors vote on object motion and a refiner cleans contacts; models planned under MIT license.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "text-to-motion",
+     "human-object interaction",
+     "3d animation",
+     "motion generation",
+     "contact"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Partitions a 3D mesh or single image into complete non-overlapping parts specified by one point prompt per part.",
+    "said": "Shows an image or mesh broken into clean separable parts that can be exploded apart. Says joint partitioning avoids gaps and overlaps, beats similar segmentation tools, with models planned for release.",
+    "category": "3D",
+    "tags": [
+     "3d segmentation",
+     "part decomposition",
+     "point prompt",
+     "mesh partitioning",
+     "image segmentation"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Generates cited scientific research reports in one pass from a prompt and relevant papers using an 8B open-weights model.",
+    "said": "Shows benchmarks beating Qwen3 base and approaching DR Tulu on report quality. Says model and datasets are fully open, but 32GB size needs a high-end GPU locally.",
+    "category": "Research & Science",
+    "tags": [
+     "scientific reports",
+     "citations",
+     "literature synthesis",
+     "open weights",
+     "research assistant"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Provides open training infrastructure for efficiently scaling mixture-of-experts models into the trillion-parameter range.",
+    "said": "Says it fixes GPU data-movement bottlenecks by keeping experts stationary and sending work to them, plus sharding and grouping calculations. Shows training about 2.7 times faster than previous system.",
+    "category": "Other",
+    "tags": [
+     "moe training",
+     "llm training",
+     "open source",
+     "gpu scaling",
+     "training infrastructure"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Performs long-horizon agentic coding tasks in CLI tools by inspecting repositories, running commands, debugging, and using tools iteratively.",
+    "said": "Shows benchmarks performing pretty well for its size on agentic coding tasks. Says code is released with download and run instructions, despite 320B total parameters with 15B active.",
+    "category": "Coding",
+    "tags": [
+     "agentic coding",
+     "cli agent",
+     "mixture of experts",
+     "tool use",
+     "code agent"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Improves its own answers iteratively through feedback on verifiable tasks, performing like larger models at 27B parameters.",
+    "said": "Says it proposes, tests, critiques, and retries solutions rather than answering once, trained on checkable ML and programming tasks. Shows efficiency beating larger models like Kimi K3 on parameter-performance charts.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "self-improvement",
+     "reasoning",
+     "programming",
+     "deep research"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

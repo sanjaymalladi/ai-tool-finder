@@ -64,68 +64,2277 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/BaE6UBfNdQk/hqdefault.jpg",
  "view_count": 381385,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "Finally, we have a new open-source image"
+  ],
+  [
+   3.2,
+   "generator and editor. So, Alibaba just"
+  ],
+  [
+   5.9,
+   "dropped Kolors Image 2.1 and this is an"
+  ],
+  [
+   8.5,
+   "extremely flexible and powerful tool. In"
+  ],
+  [
+   11.5,
+   "this video, we're going to go over all"
+  ],
+  [
+   13.0,
+   "the incredible things that it can do"
+  ],
+  [
+   14.4,
+   "plus, of course, I'm going to show you"
+  ],
+  [
+   16.1,
+   "how to install this on your computer so"
+  ],
+  [
+   18.2,
+   "you can run it for free and unlimited"
+  ],
+  [
+   20.4,
+   "times offline. The awesome thing is this"
+  ],
+  [
+   23.0,
+   "can even run on very low VRAM. Let's"
+  ],
+  [
+   25.3,
+   "jump right in. First, let's go over its"
+  ],
+  [
+   28.1,
+   "capabilities. Not only can it generate"
+  ],
+  [
+   30.0,
+   "some super realistic photos, it's also"
+  ],
+  [
+   32.5,
+   "great at anatomy and prompt"
+  ],
+  [
+   34.4,
+   "understanding, as you can see from these"
+  ],
+  [
+   36.6,
+   "comparisons. It's also really good at"
+  ],
+  [
+   39.0,
+   "even creating some super complex stuff"
+  ],
+  [
+   41.0,
+   "like diagrams and infographics with a"
+  ],
+  [
+   43.3,
+   "ton of different elements. What you see"
+  ],
+  [
+   45.2,
+   "here is just one text-to-image"
+  ],
+  [
+   47.1,
+   "generation from Kolors Image 2.1. Here's"
+  ],
+  [
+   49.8,
+   "another example. It's also great at"
+  ],
+  [
+   51.7,
+   "designing interfaces, so here are some"
+  ],
+  [
+   53.8,
+   "examples for your reference. Now,"
+  ],
+  [
+   55.6,
+   "probably the most powerful feature about"
+  ],
+  [
+   58.0,
+   "Kolors Image 2.1 is that it can generate"
+  ],
+  [
+   60.4,
+   "transparent images. In other words, this"
+  ],
+  [
+   62.8,
+   "can also output an alpha channel. So,"
+  ],
+  [
+   65.1,
+   "here are some examples of different"
+  ],
+  [
+   67.0,
+   "generations with transparency built in."
+  ],
+  [
+   69.7,
+   "Now, not only can this do text-to-image,"
+  ],
+  [
+   71.7,
+   "but the really nice thing about this is"
+  ],
+  [
+   73.6,
+   "it can also take in images as reference"
+  ],
+  [
+   76.4,
+   "for you to edit further. I don't know"
+  ],
+  [
+   78.1,
+   "about you, but I've been waiting like"
+  ],
+  [
+   79.6,
+   "months for another new image editor. The"
+  ],
+  [
+   82.7,
+   "previous models that we got like Creatus"
+  ],
+  [
+   85.1,
+   "and Ideogram were only text-to-image, so"
+  ],
+  [
+   87.4,
+   "you can't really edit existing images"
+  ],
+  [
+   89.7,
+   "using natural language like Nano Banana."
+  ],
+  [
+   91.8,
+   "But finally, for Kolors Image 2.1, this"
+  ],
+  [
+   94.2,
+   "is possible. So, for example, you can"
+  ],
+  [
+   96.1,
+   "input the same transparent image and"
+  ],
+  [
+   97.9,
+   "then just prompt it to change the text"
+  ],
+  [
+   100.1,
+   "of the image, and here's our result on"
+  ],
+  [
+   102.0,
+   "the right. Or here's an even cooler"
+  ],
+  [
+   104.1,
+   "example where we can input a photo like"
+  ],
+  [
+   106.5,
+   "this and get it to extract only the"
+  ],
+  [
+   108.7,
+   "branches and leaves in the foreground as"
+  ],
+  [
+   110.9,
+   "a transparent layer. And as you can see,"
+  ],
+  [
+   112.7,
+   "it can do a pretty good job of this."
+  ],
+  [
+   115.0,
+   "This can also take in up to 10 reference"
+  ],
+  [
+   117.7,
+   "images for you to insert into your"
+  ],
+  [
+   120.0,
+   "photos. here's an example of this in"
+  ],
+  [
+   122.0,
+   "action. As you can see, it's great with"
+  ],
+  [
+   124.5,
+   "facial and character consistency. Here's"
+  ],
+  [
+   126.7,
+   "another awesome"
+  ],
+  [
+   132.5,
+   "what out of each photo we want to"
+  ],
+  [
+   134.4,
+   "extract. For example, we want the woman"
+  ],
+  [
+   136.8,
+   "in the first image wearing the pink"
+  ],
+  [
+   138.4,
+   "jacket in the second image and the shoes"
+  ],
+  [
+   140.4,
+   "from the third image and this handbag"
+  ],
+  [
+   142.0,
+   "and also wearing the hat from the last"
+  ],
+  [
+   144.1,
+   "image. And it's able to combine whatever"
+  ],
+  [
+   146.3,
+   "you specify into one seamless photo. Or"
+  ],
+  [
+   149.3,
+   "here's another example where we can"
+  ],
+  [
+   150.8,
+   "combine a ton of different furniture"
+  ],
+  [
+   152.9,
+   "photos and add them into the same room."
+  ],
+  [
+   155.3,
+   "Or you can also just annotate directly"
+  ],
+  [
+   157.8,
+   "on the photo that you want to edit. For"
+  ],
+  [
+   159.5,
+   "example, we can draw over these items"
+  ],
+  [
+   161.8,
+   "that we want to change or remove. Or"
+  ],
+  [
+   164.1,
+   "here's an example where we can draw"
+  ],
+  [
+   165.7,
+   "directly over the image and get it to"
+  ],
+  [
+   167.8,
+   "add something there. This is also great"
+  ],
+  [
+   169.9,
+   "at character consistency as you can see"
+  ],
+  [
+   171.9,
+   "from this example. Or here's a really"
+  ],
+  [
+   174.0,
+   "complicated outfit. Well, we can get it"
+  ],
+  [
+   176.4,
+   "to generate a model wearing this outfit"
+  ],
+  [
+   178.3,
+   "and as you can see, it's able to"
+  ],
+  [
+   179.7,
+   "preserve the design of the outfit very"
+  ],
+  [
+   181.8,
+   "well. Or here's another cool example"
+  ],
+  [
+   183.6,
+   "where we could input this selfie photo"
+  ],
+  [
+   186.0,
+   "and get it to generate a panorama from"
+  ],
+  [
+   188.1,
+   "the photo. And after generating this"
+  ],
+  [
+   189.9,
+   "panorama, you can then basically explore"
+  ],
+  [
+   192.2,
+   "the scene in 3D. So, those are just some"
+  ],
+  [
+   194.8,
+   "quick examples of all the cool things"
+  ],
+  [
+   197.4,
+   "that Quin Image 2.1 can do. The best"
+  ],
+  [
+   199.6,
+   "thing is this is open source, so you can"
+  ],
+  [
+   201.8,
+   "download and run this locally. So, if"
+  ],
+  [
+   203.9,
+   "you're interested, next let's go over"
+  ],
+  [
+   205.5,
+   "how to install this. Now, for this"
+  ],
+  [
+   207.3,
+   "tutorial, we are going to use an"
+  ],
+  [
+   209.1,
+   "interface called ComfyUI, which is like"
+  ],
+  [
+   211.3,
+   "the most popular platform for running"
+  ],
+  [
+   213.0,
+   "open source image and video generators"
+  ],
+  [
+   215.1,
+   "offline. It's completely free for you to"
+  ],
+  [
+   217.4,
+   "install and use and you can customize a"
+  ],
+  [
+   219.6,
+   "ton of things with it, which is why I"
+  ],
+  [
+   221.1,
+   "highly recommend you use ComfyUI for"
+  ],
+  [
+   223.4,
+   "Quin Image 2.1. Now, if you're not"
+  ],
+  [
+   225.1,
+   "familiar with ComfyUI, see this video"
+  ],
+  [
+   227.3,
+   "first where I go over a full"
+  ],
+  [
+   228.9,
+   "installation tutorial. All right, so"
+  ],
+  [
+   230.7,
+   "assuming you do have ComfyUI installed,"
+  ],
+  [
+   232.9,
+   "the first step is to update this to the"
+  ],
+  [
+   234.8,
+   "latest version. So, simply double-click"
+  ],
+  [
+   236.6,
+   "into this update folder and then"
+  ],
+  [
+   238.0,
+   "double-click on update ComfyUI.bat. So,"
+  ],
+  [
+   240.6,
+   "this will proceed to update your ComfyUI"
+  ],
+  [
+   243.0,
+   "to the latest version. All right."
+  ],
+  [
+   244.9,
+   "Afterwards, let's press any key to exit"
+  ],
+  [
+   246.7,
+   "this window and then next we can start"
+  ],
+  [
+   248.5,
+   "up ComfyUI. So let me start this up. All"
+  ],
+  [
+   250.7,
+   "right. Once you open up ComfyUI, if you"
+  ],
+  [
+   252.7,
+   "click on templates in the left sidebar"
+  ],
+  [
+   255.1,
+   "and you search for Cuen Image 2.1, you"
+  ],
+  [
+   258.8,
+   "should see several workflows. Text to"
+  ],
+  [
+   260.6,
+   "image, remove background, and image"
+  ],
+  [
+   262.9,
+   "edit. So let's go over the text to image"
+  ],
+  [
+   264.9,
+   "workflow first. Once you click on it, it"
+  ],
+  [
+   267.0,
+   "should look like this. By the way, if"
+  ],
+  [
+   269.3,
+   "you don't see these workflows, I will"
+  ],
+  [
+   271.4,
+   "also link to this page where at the"
+  ],
+  [
+   273.5,
+   "bottom you can download the workflow"
+  ],
+  [
+   274.9,
+   "files and then just drag and drop them"
+  ],
+  [
+   276.8,
+   "onto your ComfyUI interface. All right."
+  ],
+  [
+   278.8,
+   "Now once you open this up, you might get"
+  ],
+  [
+   280.7,
+   "this red outline with some missing"
+  ],
+  [
+   282.7,
+   "models. So let's also proceed to"
+  ],
+  [
+   285.0,
+   "download the models. A link to this page"
+  ],
+  [
+   287.3,
+   "in the description below. If you click"
+  ],
+  [
+   288.9,
+   "on files and versions, here are the"
+  ],
+  [
+   290.7,
+   "models that you need to download. First,"
+  ],
+  [
+   292.4,
+   "let's click into diffusion models and"
+  ],
+  [
+   294.4,
+   "here you are given the option of either"
+  ],
+  [
+   296.3,
+   "the full BF16 one, which is 14.2 GB in"
+  ],
+  [
+   299.5,
+   "size, or this smaller int8 convert"
+  ],
+  [
+   302.3,
+   "version, which is 7.2 GB in size. This"
+  ],
+  [
+   305.2,
+   "will fit on 8 GB of VRAM or even"
+  ],
+  [
+   307.6,
+   "potentially less. Now if you have lower"
+  ],
+  [
+   309.8,
+   "than this, if you have like 4 GB of"
+  ],
+  [
+   311.6,
+   "VRAM, don't worry. Later in the video,"
+  ],
+  [
+   313.3,
+   "I'm also going to show you another"
+  ],
+  [
+   314.5,
+   "method to run this with even just 4 GB"
+  ],
+  [
+   316.8,
+   "of VRAM. So I'm going to download this"
+  ],
+  [
+   318.7,
+   "one and this goes in ComfyUI in models"
+  ],
+  [
+   321.8,
+   "and then diffusion models. Let's click"
+  ],
+  [
+   323.9,
+   "save. And then afterwards, we also need"
+  ],
+  [
+   325.9,
+   "to download a text encoder. Now the"
+  ],
+  [
+   328.0,
+   "first two files here are used to enhance"
+  ],
+  [
+   330.5,
+   "your prompt. So this is an additional AI"
+  ],
+  [
+   333.1,
+   "model which takes your prompt and"
+  ],
+  [
+   334.9,
+   "enhances it further before it plugs it"
+  ],
+  [
+   336.7,
+   "into the image generation node. It's"
+  ],
+  [
+   338.3,
+   "supposed to make your image quality"
+  ],
+  [
+   339.7,
+   "better, but note that each file is like"
+  ],
+  [
+   341.8,
+   "almost 9.5 GB in size. So especially if"
+  ],
+  [
+   344.7,
+   "you're running low on VRAM, I would not"
+  ],
+  [
+   346.8,
+   "recommend this step. It's better if you"
+  ],
+  [
+   348.6,
+   "just, you know, manually write a good"
+  ],
+  [
+   350.2,
+   "prompt. So the bare minimum that we need"
+  ],
+  [
+   352.3,
+   "to download is one of these text"
+  ],
+  [
+   353.9,
+   "encoders down here. Now there's"
+  ],
+  [
+   355.6,
+   "different compression levels here. The"
+  ],
+  [
+   357.3,
+   "full BF16 one is 17.5 GB in size. We"
+  ],
+  [
+   360.8,
+   "also have a W488 one, which is the"
+  ],
+  [
+   363.2,
+   "smallest. This is only 6.3 GB in size."
+  ],
+  [
+   366.3,
+   "If you have low VRAM, then this is"
+  ],
+  [
+   368.0,
+   "highly recommended. So, let's click on"
+  ],
+  [
+   369.8,
+   "download, and this goes in ComfyUI in"
+  ],
+  [
+   372.5,
+   "models and then text encoders. Let's"
+  ],
+  [
+   375.1,
+   "click save. All right. Afterwards, we"
+  ],
+  [
+   376.6,
+   "also need to download the VAE for this."
+  ],
+  [
+   379.2,
+   "Now, this is fairly tiny at only 676 MB"
+  ],
+  [
+   383.2,
+   "in size. Let's click download, and this"
+  ],
+  [
+   385.7,
+   "goes in ComfyUI in models and then VAE."
+  ],
+  [
+   389.0,
+   "Let's click save. All right. After"
+  ],
+  [
+   390.7,
+   "you've downloaded all the models, going"
+  ],
+  [
+   392.4,
+   "back to our ComfyUI workflow, simply"
+  ],
+  [
+   394.3,
+   "press R to refresh our model list. And"
+  ],
+  [
+   396.7,
+   "then down here is where we select the"
+  ],
+  [
+   398.8,
+   "downloaded models. So, first of all, for"
+  ],
+  [
+   401.1,
+   "the UNET, let's select this Qwen image"
+  ],
+  [
+   403.4,
+   "model that I just downloaded. And then"
+  ],
+  [
+   405.2,
+   "for the clip, I will select this Qwen 3"
+  ],
+  [
+   408.8,
+   "VL W 4 A 8 model which I just"
+  ],
+  [
+   411.6,
+   "downloaded. And then for the VAE, yes,"
+  ],
+  [
+   413.7,
+   "I'm going to select the VAE that I just"
+  ],
+  [
+   415.7,
+   "downloaded. And that's pretty much it."
+  ],
+  [
+   417.4,
+   "So, let's go over how to run this. It's"
+  ],
+  [
+   419.7,
+   "pretty straightforward. So, here is"
+  ],
+  [
+   421.5,
+   "where you would choose the aspect ratio."
+  ],
+  [
+   423.4,
+   "Here are the options you can choose"
+  ],
+  [
+   424.7,
+   "from. Here are the megapixels. So, you"
+  ],
+  [
+   426.7,
+   "can increase this for a higher"
+  ],
+  [
+   428.2,
+   "resolution. Here is where you would"
+  ],
+  [
+   430.1,
+   "enter a positive prompt or an optional"
+  ],
+  [
+   432.4,
+   "negative prompt. Here's the CFG. So,"
+  ],
+  [
+   434.4,
+   "this is like how literally you want the"
+  ],
+  [
+   436.0,
+   "AI to follow your prompt. If you find"
+  ],
+  [
+   438.1,
+   "that it's not following everything you"
+  ],
+  [
+   439.9,
+   "specified in the prompt, you could try"
+  ],
+  [
+   441.8,
+   "increasing this value a bit more. Or"
+  ],
+  [
+   443.8,
+   "conversely, if you want it to be more"
+  ],
+  [
+   445.5,
+   "creative and do its own thing and"
+  ],
+  [
+   447.0,
+   "introduce some variation, then you could"
+  ],
+  [
+   448.9,
+   "decrease this value. Note that if you"
+  ],
+  [
+   450.8,
+   "set the CFG to one, then the negative"
+  ],
+  [
+   452.9,
+   "prompt won't actually work. You'll need"
+  ],
+  [
+   454.8,
+   "to set the CFG to a slightly higher"
+  ],
+  [
+   456.6,
+   "value for the negative prompt to take"
+  ],
+  [
+   458.8,
+   "effect. And then this is the number of"
+  ],
+  [
+   460.7,
+   "steps it takes to generate your image."
+  ],
+  [
+   463.4,
+   "The more steps you have, the higher"
+  ],
+  [
+   464.9,
+   "quality it will be, but it'll also take"
+  ],
+  [
+   466.9,
+   "longer to generate and vice versa. And"
+  ],
+  [
+   468.8,
+   "then here's the algorithm that's used to"
+  ],
+  [
+   471.2,
+   "generate the image. The seed is like the"
+  ],
+  [
+   473.4,
+   "unique ID of the image. So, if you keep"
+  ],
+  [
+   475.7,
+   "all the settings the same and you use"
+  ],
+  [
+   477.2,
+   "the same prompt and the same seed,"
+  ],
+  [
+   478.9,
+   "you're going to get the exact same image"
+  ],
+  [
+   480.7,
+   "as before. So, if you want to use the"
+  ],
+  [
+   482.3,
+   "same prompt but get a slightly different"
+  ],
+  [
+   484.1,
+   "image, then you'll need to change up the"
+  ],
+  [
+   485.7,
+   "seed. And that's pretty much it. So"
+  ],
+  [
+   487.9,
+   "let's click run and see how long it"
+  ],
+  [
+   489.9,
+   "takes for me to generate an image."
+  ],
+  [
+   492.1,
+   "Perfect. So here's what we got. And if I"
+  ],
+  [
+   494.3,
+   "pull up my window here, you can see that"
+  ],
+  [
+   496.1,
+   "it only took like 29 seconds to generate"
+  ],
+  [
+   498.7,
+   "this image. Note that I'm using an RTX"
+  ],
+  [
+   500.9,
+   "5000 Ada which has 16 GB of VRAM and I'm"
+  ],
+  [
+   504.5,
+   "just running this on my laptop. So it's"
+  ],
+  [
+   506.3,
+   "a pretty fast and lightweight model. So"
+  ],
+  [
+   508.4,
+   "that's text to image. Next, let's go"
+  ],
+  [
+   510.6,
+   "over image editing. Again, I'm going to"
+  ],
+  [
+   512.7,
+   "click on templates and then at the top"
+  ],
+  [
+   515.1,
+   "search for Coin Image 2.1. And then here"
+  ],
+  [
+   518.0,
+   "is the image edit option. So let's click"
+  ],
+  [
+   520.5,
+   "on this and it's going to open up a new"
+  ],
+  [
+   522.6,
+   "workflow like this. So same as before,"
+  ],
+  [
+   525.2,
+   "down here we need to load the models"
+  ],
+  [
+   527.1,
+   "that we just downloaded. So for UNET,"
+  ],
+  [
+   529.4,
+   "I'm going to select this one. For Clip,"
+  ],
+  [
+   531.9,
+   "I will select the W488 one which I just"
+  ],
+  [
+   534.5,
+   "downloaded. And then for VAE, I'm going"
+  ],
+  [
+   537.0,
+   "to select this one. Over here is where"
+  ],
+  [
+   539.5,
+   "we can choose to load different"
+  ],
+  [
+   541.7,
+   "reference images for it to edit or refer"
+  ],
+  [
+   544.1,
+   "to. And note that here you can input up"
+  ],
+  [
+   546.1,
+   "to 10 images. Let's do a simple one. I'm"
+  ],
+  [
+   548.8,
+   "just going to upload one image. So to"
+  ],
+  [
+   551.3,
+   "remove the second image, I can either"
+  ],
+  [
+   553.4,
+   "click on it and press control B to"
+  ],
+  [
+   554.9,
+   "bypass it or I can just click on it and"
+  ],
+  [
+   557.2,
+   "delete this altogether. And if I need to"
+  ],
+  [
+   559.3,
+   "add a new image, I can just double click"
+  ],
+  [
+   561.2,
+   "anywhere on the interface and then type"
+  ],
+  [
+   563.8,
+   "load image to insert a load image node."
+  ],
+  [
+   566.7,
+   "And then I just need to connect the"
+  ],
+  [
+   568.1,
+   "output to over here. It's as simple as"
+  ],
+  [
+   570.4,
+   "that. So again, I'm going to just use"
+  ],
+  [
+   573.3,
+   "one input image for my demo here. I'm"
+  ],
+  [
+   575.6,
+   "going to upload this car image. And then"
+  ],
+  [
+   577.4,
+   "here is where again we would set the"
+  ],
+  [
+   579.6,
+   "positive prompt and the negative prompt."
+  ],
+  [
+   581.6,
+   "Here are the same settings as what we"
+  ],
+  [
+   583.3,
+   "saw from the text to image workflow. And"
+  ],
+  [
+   585.8,
+   "then down here, I don't know why it's"
+  ],
+  [
+   587.4,
+   "like hanging all the way down here. So"
+  ],
+  [
+   589.1,
+   "let me drag this up a bit. Here is where"
+  ],
+  [
+   590.9,
+   "you would select the aspect ratio and"
+  ],
+  [
+   593.1,
+   "the resolution. But here we have this"
+  ],
+  [
+   595.2,
+   "extra toggle called custom size. Right"
+  ],
+  [
+   597.8,
+   "now it's set to false. So what'll happen"
+  ],
+  [
+   599.9,
+   "is it'll actually ignore this and use"
+  ],
+  [
+   602.3,
+   "the size of your input image. If you"
+  ],
+  [
+   604.4,
+   "want to use this specified aspect ratio"
+  ],
+  [
+   607.1,
+   "and size, then you'll need to turn this"
+  ],
+  [
+   608.9,
+   "on. All right, so now it's going to set"
+  ],
+  [
+   611.4,
+   "my image at one to one aspect ratio at 1"
+  ],
+  [
+   614.0,
+   "megapixel instead of this original"
+  ],
+  [
+   616.5,
+   "resolution over here. Now, for my"
+  ],
+  [
+   618.2,
+   "positive prompt, let's do something"
+  ],
+  [
+   619.9,
+   "simple like make this car drive down a"
+  ],
+  [
+   621.8,
+   "windy forest road, motion blur,"
+  ],
+  [
+   624.0,
+   "professional photo. Down here, all the"
+  ],
+  [
+   625.9,
+   "settings are the same as before, and"
+  ],
+  [
+   628.0,
+   "that's pretty much it. Let's click run."
+  ],
+  [
+   630.1,
+   "All right, and here's our result. If I"
+  ],
+  [
+   632.2,
+   "pull up my stats, note that this took"
+  ],
+  [
+   634.2,
+   "around 81 seconds. I would say it's a"
+  ],
+  [
+   636.7,
+   "bit slower than Flux Klein, which is the"
+  ],
+  [
+   638.8,
+   "previous best edit model. All right, so"
+  ],
+  [
+   641.0,
+   "that's how you can do image editing. If"
+  ],
+  [
+   643.2,
+   "you want to supercharge your content"
+  ],
+  [
+   644.7,
+   "creation, definitely check out Luma, the"
+  ],
+  [
+   646.7,
+   "sponsor of this video. Instead of"
+  ],
+  [
+   648.6,
+   "manually doing everything one prompt at"
+  ],
+  [
+   650.7,
+   "a time, Luma agents can autonomously"
+  ],
+  [
+   652.7,
+   "work with you across entire creative"
+  ],
+  [
+   654.8,
+   "workflows. You can start with an idea"
+  ],
+  [
+   656.7,
+   "and have Luma help you develop the"
+  ],
+  [
+   658.4,
+   "concept, generate assets, experiment"
+  ],
+  [
+   660.5,
+   "with different directions, and iterate"
+  ],
+  [
+   662.3,
+   "on everything in one place. For example,"
+  ],
+  [
+   664.9,
+   "I can give Luma the initial idea and"
+  ],
+  [
+   666.9,
+   "then work with the agent to actually"
+  ],
+  [
+   668.4,
+   "develop it step by step. It remembers"
+  ],
+  [
+   670.5,
+   "the context of the project, so I can"
+  ],
+  [
+   672.4,
+   "keep refining the results instead of"
+  ],
+  [
+   674.3,
+   "starting over with a new prompt every"
+  ],
+  [
+   676.0,
+   "time. You can access the best image"
+  ],
+  [
+   677.9,
+   "generators and the best video generators"
+  ],
+  [
+   680.1,
+   "out there. In fact, one of the most"
+  ],
+  [
+   681.5,
+   "impressive ones is Ray 3.2, Luma's"
+  ],
+  [
+   684.4,
+   "latest video model. What really stands"
+  ],
+  [
+   686.5,
+   "out about Ray 3.2 is its understanding"
+  ],
+  [
+   688.8,
+   "of motion, physics, and 3D space. As you"
+  ],
+  [
+   691.5,
+   "can see, it can handle complex movement,"
+  ],
+  [
+   693.6,
+   "camera motion, and interactions between"
+  ],
+  [
+   695.7,
+   "objects while keeping the scene"
+  ],
+  [
+   697.3,
+   "coherent. So instead of just generating"
+  ],
+  [
+   699.3,
+   "everything that looks good in a single"
+  ],
+  [
+   701.3,
+   "frame, you can create genuinely"
+  ],
+  [
+   703.2,
+   "cinematic sequences where everything"
+  ],
+  [
+   705.1,
+   "actually moves through the scene in a"
+  ],
+  [
+   706.6,
+   "believable way. If you're doing any type"
+  ],
+  [
+   708.5,
+   "of content creation, Luma is basically"
+  ],
+  [
+   710.8,
+   "like an AI co-pilot that can work with"
+  ],
+  [
+   713.1,
+   "you across your creative workflows. Try"
+  ],
+  [
+   715.5,
+   "Luma today using the link in the"
+  ],
+  [
+   716.9,
+   "description below or by scanning the QR"
+  ],
+  [
+   719.0,
+   "code here. Next, let's pull up the third"
+  ],
+  [
+   721.4,
+   "workflow. Again, I'm going to type Quen"
+  ],
+  [
+   724.2,
+   "Image 2.1, and then let's select this"
+  ],
+  [
+   726.7,
+   "remove background workflow. Now, once we"
+  ],
+  [
+   728.7,
+   "start this again, it's going to say we"
+  ],
+  [
+   731.2,
+   "have a few missing models, so I 'm to"
+  ],
+  [
+   733.7,
+   "click on each dropdown and select the"
+  ],
+  [
+   735.8,
+   "appropriate model. right. After that's"
+  ],
+  [
+   737.8,
+   "done, over here is where we would input"
+  ],
+  [
+   740.3,
+   "an image which we want to remove the"
+  ],
+  [
+   742.1,
+   "background of. So let me upload this"
+  ],
+  [
+   744.3,
+   "image and then here is where we would"
+  ],
+  [
+   746.4,
+   "enter the positive prompt. So let's"
+  ],
+  [
+   748.7,
+   "write remove the background, keep only"
+  ],
+  [
+   750.5,
+   "the woman, and output a PNG image. All"
+  ],
+  [
+   753.2,
+   "the settings are the same as before."
+  ],
+  [
+   755.0,
+   "Again, here we have this custom size"
+  ],
+  [
+   757.1,
+   "toggle. If we set this to false, it's"
+  ],
+  [
+   759.1,
+   "going to use the same dimensions as our"
+  ],
+  [
+   761.3,
+   "input image. If we set this to true,"
+  ],
+  [
+   763.5,
+   "then it's going to use the width and"
+  ],
+  [
+   764.9,
+   "height that we specified down here. This"
+  ],
+  [
+   767.2,
+   "time, let's set this to false, so it's"
+  ],
+  [
+   769.1,
+   "just going to use the original"
+  ],
+  [
+   770.9,
+   "resolution. And then let's click run."
+  ],
+  [
+   773.1,
+   "All right, here's what we got. And this"
+  ],
+  [
+   775.4,
+   "took around 116 seconds. So by default,"
+  ],
+  [
+   778.5,
+   "this is saved into my output folder. If"
+  ],
+  [
+   781.1,
+   "I drag this into like a photo editing"
+  ],
+  [
+   782.9,
+   "tool, you can see that indeed it gives"
+  ],
+  [
+   785.2,
+   "me a transparent background. So for"
+  ],
+  [
+   787.3,
+   "example, let me change the background to"
+  ],
+  [
+   789.9,
+   "red. And here's what we get. All right,"
+  ],
+  [
+   791.9,
+   "so that's how you can remove the"
+  ],
+  [
+   793.4,
+   "background of any image using Comfy"
+  ],
+  [
+   795.6,
+   "Image 2.1. All right, so that sums up"
+  ],
+  [
+   797.8,
+   "the three standard workflows that are"
+  ],
+  [
+   799.5,
+   "available right now. Next, let's go over"
+  ],
+  [
+   801.8,
+   "how to load LoRAs to this. If you're not"
+  ],
+  [
+   804.5,
+   "familiar with LoRAs, these are like"
+  ],
+  [
+   806.3,
+   "fine-tuned models which you can add on"
+  ],
+  [
+   808.1,
+   "top of your workflow to generate a"
+  ],
+  [
+   809.9,
+   "certain effect or character or action."
+  ],
+  [
+   812.2,
+   "For example, there's one for like grainy"
+  ],
+  [
+   814.2,
+   "photography, there's one for phone"
+  ],
+  [
+   815.9,
+   "photography, one to enhance the details"
+  ],
+  [
+   818.4,
+   "of skin. Now for Comfy Image 2.1, since"
+  ],
+  [
+   821.0,
+   "we are really early to this, this has"
+  ],
+  [
+   822.7,
+   "only been out for a day, there aren't"
+  ],
+  [
+   824.3,
+   "LoRAs available yet. The only one I can"
+  ],
+  [
+   826.4,
+   "find so far is this one, Comfy 2.1 anime"
+  ],
+  [
+   829.0,
+   "consistency, and this is supposed to"
+  ],
+  [
+   830.8,
+   "enhance character consistency during"
+  ],
+  [
+   832.6,
+   "anime style image editing. So just to"
+  ],
+  [
+   834.8,
+   "show you a quick example of how to load"
+  ],
+  [
+   836.6,
+   "a LoRA to your workflow, I'm just going"
+  ],
+  [
+   838.7,
+   "to download and try out this LoRA. So"
+  ],
+  [
+   840.7,
+   "let's click download. So this goes in"
+  ],
+  [
+   842.6,
+   "Comfy UI in models and then in LoRAs."
+  ],
+  [
+   845.9,
+   "Let's click save. Now it depends on the"
+  ],
+  [
+   847.6,
+   "use case of your LoRA. Here it says this"
+  ],
+  [
+   849.5,
+   "one is for image editing. So I 'm going"
+  ],
+  [
+   852.0,
+   "to pull up my image editing workflow"
+  ],
+  [
+   854.0,
+   "again. And to load the LoRA, what you"
+  ],
+  [
+   855.8,
+   "need to do is actually click on this"
+  ],
+  [
+   858.5,
+   "button at the top here to open up this"
+  ],
+  [
+   860.6,
+   "workflow. And you need to place a load"
+  ],
+  [
+   862.8,
+   "LoRA node between this node and what"
+  ],
+  [
+   865.2,
+   "comes after it. So let me double click"
+  ],
+  [
+   866.9,
+   "anywhere on the interface and type in"
+  ],
+  [
+   868.7,
+   "load LoRA. And let's just select this"
+  ],
+  [
+   871.2,
+   "one by Comfy and place it over here. And"
+  ],
+  [
+   874.4,
+   "if we click on this drop down, here's"
+  ],
+  [
+   875.8,
+   "where we would select the LoRA that we"
+  ],
+  [
+   877.3,
+   "just downloaded. Here is the strength of"
+  ],
+  [
+   878.9,
+   "this, so how much influence you want the"
+  ],
+  [
+   880.6,
+   "LoRA to have on your image. Right now"
+  ],
+  [
+   882.7,
+   "it's set at 100%. Let's set this to"
+  ],
+  [
+   884.8,
+   "something like 0.8. And then I just need"
+  ],
+  [
+   886.6,
+   "to connect the output from this load"
+  ],
+  [
+   888.3,
+   "diffusion model over here and then this"
+  ],
+  [
+   890.8,
+   "output to over here. And that's pretty"
+  ],
+  [
+   893.5,
+   "much it. So if we press on escape to go"
+  ],
+  [
+   896.1,
+   "back to the original workflow, here let"
+  ],
+  [
+   898.0,
+   "me upload an anime character. In fact,"
+  ],
+  [
+   900.4,
+   "what I'm going to do is set the aspect"
+  ],
+  [
+   902.4,
+   "ratio to 16 to 9. Let's increase the"
+  ],
+  [
+   905.2,
+   "megapixels to two. And for the prompt,"
+  ],
+  [
+   907.0,
+   "let's write make a character reference"
+  ],
+  [
+   908.6,
+   "sheet with the front, back, and side"
+  ],
+  [
+   910.4,
+   "view of this character. And let's press"
+  ],
+  [
+   912.4,
+   "run and see how good this LoRA is at"
+  ],
+  [
+   914.8,
+   "preserving the consistency of this"
+  ],
+  [
+   916.8,
+   "character. All right, here's what we"
+  ],
+  [
+   918.6,
+   "got. Let me pull up the stats for you."
+  ],
+  [
+   920.3,
+   "So this took 128 seconds. So that's how"
+  ],
+  [
+   922.6,
+   "you can load a LoRA into this workflow."
+  ],
+  [
+   925.0,
+   "By the way, if you need to stack"
+  ],
+  [
+   926.2,
+   "multiple LoRAs together, then you can"
+  ],
+  [
+   927.8,
+   "just click on this node and copy and"
+  ],
+  [
+   929.4,
+   "paste it and then just string them"
+  ],
+  [
+   930.9,
+   "together like this. Or there are also"
+  ],
+  [
+   933.2,
+   "some other LoRA stacker nodes like this"
+  ],
+  [
+   935.5,
+   "which allow you to stack multiple LoRAs"
+  ],
+  [
+   937.7,
+   "in the same node. Now, like I said, for"
+  ],
+  [
+   940.0,
+   "this quantized coin image model, you"
+  ],
+  [
+   941.8,
+   "should be able to run this with like 8"
+  ],
+  [
+   943.5,
+   "GB of VRAM or potentially even lower."
+  ],
+  [
+   945.7,
+   "But what if your poor as hell and you"
+  ],
+  [
+   947.4,
+   "only have like 4 GB? Well, in that case,"
+  ],
+  [
+   950.4,
+   "maybe this con raw version might not"
+  ],
+  [
+   952.3,
+   "even work. The good news is you can"
+  ],
+  [
+   954.1,
+   "still run coin 2.1 using more compressed"
+  ],
+  [
+   957.2,
+   "models called GGUFs. So there's already"
+  ],
+  [
+   959.6,
+   "a ton of coin image 2.1 GGUFs out there."
+  ],
+  [
+   962.3,
+   "I'm just going to show you this one by"
+  ],
+  [
+   963.9,
+   "Abbey Ray. Here they released multiple"
+  ],
+  [
+   966.3,
+   "compressed versions of this. And the"
+  ],
+  [
+   967.9,
+   "smallest one is only 3.19 GB in size. So"
+  ],
+  [
+   971.9,
+   "if you have less than 4 GB of VRAM, I"
+  ],
+  [
+   974.4,
+   "would suggest you download this one."
+  ],
+  [
+   976.3,
+   "Note that for these ones like Q6 and Q8,"
+  ],
+  [
+   979.1,
+   "they're not actually significantly"
+  ],
+  [
+   981.0,
+   "smaller than this int8 conv-rot version."
+  ],
+  [
+   983.5,
+   "So if you have like six to eight"
+  ],
+  [
+   985.2,
+   "gigabytes, I would actually recommend"
+  ],
+  [
+   986.7,
+   "you try this conv-rot version first. But"
+  ],
+  [
+   989.0,
+   "if you have like four gigabytes of VRAM,"
+  ],
+  [
+   991.1,
+   "then you can download one of these. So"
+  ],
+  [
+   993.1,
+   "I'm just going to show you an example"
+  ],
+  [
+   994.6,
+   "with this Q3 one. Let's click download"
+  ],
+  [
+   996.8,
+   "and this goes in ComfyUI in models and"
+  ],
+  [
+   999.5,
+   "then in unit. Let's click save."
+  ],
+  [
+   1001.5,
+   "Afterwards, back into our workflow, you"
+  ],
+  [
+   1003.8,
+   "can use this GGUF for all three"
+  ],
+  [
+   1006.0,
+   "workflows, text to image, image editing,"
+  ],
+  [
+   1008.1,
+   "or background removal. I'm just going to"
+  ],
+  [
+   1009.9,
+   "show you an example with text to image."
+  ],
+  [
+   1012.1,
+   "What you need to do is at the top"
+  ],
+  [
+   1013.8,
+   "corner, click on this button and over"
+  ],
+  [
+   1016.1,
+   "here, instead of load diffusion model,"
+  ],
+  [
+   1018.7,
+   "you need to replace it with a GGUF"
+  ],
+  [
+   1021.0,
+   "loader. So simply double click anywhere"
+  ],
+  [
+   1023.0,
+   "on the interface and then type unit"
+  ],
+  [
+   1025.2,
+   "loader and you should see this unit"
+  ],
+  [
+   1027.1,
+   "loader GGUF node. So let's insert this"
+  ],
+  [
+   1030.4,
+   "somewhere here. By the way, if you don't"
+  ],
+  [
+   1032.4,
+   "see this option, what you need to do is"
+  ],
+  [
+   1034.5,
+   "click on this extensions button at the"
+  ],
+  [
+   1036.3,
+   "top and then type in GGUF and you'll"
+  ],
+  [
+   1039.3,
+   "need to install this one, ComfyUI GGUF"
+  ],
+  [
+   1042.2,
+   "by City96. Afterwards, you should see"
+  ],
+  [
+   1045.1,
+   "this node. All right, so after placing"
+  ],
+  [
+   1047.3,
+   "this node here, we just need to take"
+  ],
+  [
+   1049.4,
+   "this input and drag it here and then I'm"
+  ],
+  [
+   1051.5,
+   "going to hold down shift to take this"
+  ],
+  [
+   1053.7,
+   "output and drag it here. So right now,"
+  ],
+  [
+   1055.8,
+   "this is going to load our GGUF instead"
+  ],
+  [
+   1058.6,
+   "of the diffusion model. In fact, for"
+  ],
+  [
+   1060.5,
+   "this node, I can just click on it and"
+  ],
+  [
+   1062.2,
+   "then press control B to bypass this"
+  ],
+  [
+   1064.4,
+   "model. And then let me press escape to"
+  ],
+  [
+   1066.2,
+   "go back to our main workflow. Down here"
+  ],
+  [
+   1069.1,
+   "for the unit name, instead of the main"
+  ],
+  [
+   1071.1,
+   "Qwen image model, we need to click on"
+  ],
+  [
+   1072.7,
+   "this dropdown and select the GGUF that"
+  ],
+  [
+   1075.2,
+   "we just downloaded. And that's pretty"
+  ],
+  [
+   1076.8,
+   "much it. Let's click run. All right, so"
+  ],
+  [
+   1079.2,
+   "here's our result. As you can see, even"
+  ],
+  [
+   1081.2,
+   "the most quantized Q3 GGUF isn't too"
+  ],
+  [
+   1084.3,
+   "bad. You still get a similar quality to"
+  ],
+  [
+   1086.3,
+   "the full model. Finally, it's also"
+  ],
+  [
+   1088.0,
+   "important to mention the license of"
+  ],
+  [
+   1089.7,
+   "this. So here, at least for their"
+  ],
+  [
+   1091.6,
+   "official license agreement, here it says"
+  ],
+  [
+   1094.1,
+   "this cannot be used for any commercial"
+  ],
+  [
+   1096.2,
+   "purpose without obtaining a separate"
+  ],
+  [
+   1098.4,
+   "commercial license. Now this has raised"
+  ],
+  [
+   1100.4,
+   "a lot of questions and concerns from the"
+  ],
+  [
+   1102.3,
+   "community, but the good news is Kuen has"
+  ],
+  [
+   1104.4,
+   "replied back and they said that outputs,"
+  ],
+  [
+   1106.6,
+   "in other words, your image generations"
+  ],
+  [
+   1108.4,
+   "are not part of the licensed materials."
+  ],
+  [
+   1110.9,
+   "So you retain the rights to the images"
+  ],
+  [
+   1113.1,
+   "and other content they generate using"
+  ],
+  [
+   1115.0,
+   "the model. So at least from this post,"
+  ],
+  [
+   1117.3,
+   "it seems like you can use your"
+  ],
+  [
+   1119.5,
+   "generations even for commercial"
+  ],
+  [
+   1121.3,
+   "purposes. All right, so that sums up my"
+  ],
+  [
+   1123.5,
+   "review and tutorial of Kuen Image 2.1."
+  ],
+  [
+   1126.7,
+   "It's a really flexible tool and I really"
+  ],
+  [
+   1128.3,
+   "love how they included the ability to"
+  ],
+  [
+   1130.5,
+   "create transparent images. And I also"
+  ],
+  [
+   1132.4,
+   "love that we finally have a new image"
+  ],
+  [
+   1134.8,
+   "editing model. Let me know in the"
+  ],
+  [
+   1136.0,
+   "comments what you think of this and if"
+  ],
+  [
+   1137.9,
+   "you run into any errors during the"
+  ],
+  [
+   1139.5,
+   "installation, welcome to copy and paste"
+  ],
+  [
+   1141.8,
+   "the exact error message in the comments"
+  ],
+  [
+   1143.6,
+   "below and I'll try to help you"
+  ],
+  [
+   1144.8,
+   "troubleshoot as much as possible. As"
+  ],
+  [
+   1147.1,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1149.4,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1152.3,
+   "So if you enjoyed this video, remember"
+  ],
+  [
+   1154.3,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1156.3,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1158.7,
+   "just so much happening in the world of"
+  ],
+  [
+   1160.5,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1162.9,
+   "everything on my YouTube channel. So to"
+  ],
+  [
+   1165.3,
+   "really stay up to date with all that's"
+  ],
+  [
+   1167.7,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1170.3,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1172.6,
+   "that will be in the description below."
+  ],
+  [
+   1174.6,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   1176.7,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Workflows and models",
    "links": [
     "https://huggingface.co/Comfy-Org/Qwen-Image-2.1"
    ],
-   "start": null,
-   "end": null,
+   "start": 255,
+   "end": 330,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Text to image, remove background, and image edit. So let's go over the text to image workflow first. Once you click on it, it should look like this. By the way, if you don't see these workflows, I will also link to this page where at the bottom you can download the workflow files and then just drag and drop them onto your ComfyUI interface. All right. Now once you open this up, you might get this red outline with some missing models. So let's also proceed to download the models. A link to this page in the description below. If you click on files and versions, here are the models that you need to download. First, let's click into diffusion models and here you are given the option of either the full BF16 one, which is 14.2 GB in size, or this smaller int8 convert version, which is 7.2 GB in size. This will fit on 8 GB of VRAM or even potentially less. Now if you have lower than this, if you have like 4 GB of VRAM, don't worry. Later in the video, I'm also going to show you another method to run this with even just 4 GB of VRAM. So I'm going to download this one and this goes in ComfyUI in models and then diffusion models. Let's click save. And then afterwards, we also need to download a text encoder. Now the first two files here are used to enhance your prompt. So this is an additional AI"
   },
   {
    "name": "Anime consistency lora",
    "links": [
     "https://huggingface.co/WarmBloodAban/Qwen-Image-2.1-LoRAs"
    ],
-   "start": null,
-   "end": null,
+   "start": 121,
+   "end": 196,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "As you can see, it's great with facial and character consistency. Here's another awesome what out of each photo we want to extract. For example, we want the woman in the first image wearing the pink jacket in the second image and the shoes from the third image and this handbag and also wearing the hat from the last image. And it's able to combine whatever you specify into one seamless photo. Or here's another example where we can combine a ton of different furniture photos and add them into the same room. Or you can also just annotate directly on the photo that you want to edit. For example, we can draw over these items that we want to change or remove. Or here's an example where we can draw directly over the image and get it to add something there. This is also great at character consistency as you can see from this example. Or here's a really complicated outfit. Well, we can get it to generate a model wearing this outfit and as you can see, it's able to preserve the design of the outfit very well. Or here's another cool example where we could input this selfie photo and get it to generate a panorama from the photo. And after generating this panorama, you can then basically explore the scene in 3D. So, those are just some quick examples of all the cool things"
   },
   {
    "name": "GGUFs",
    "links": [
     "https://huggingface.co/Abiray/Qwen-Image-2.1-GGUF"
    ],
-   "start": null,
-   "end": null,
+   "start": 954,
+   "end": 1029,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "So there's already a ton of coin image 2.1 GGUFs out there. I'm just going to show you this one by Abbey Ray. Here they released multiple compressed versions of this. And the smallest one is only 3.19 GB in size. So if you have less than 4 GB of VRAM, I would suggest you download this one. Note that for these ones like Q6 and Q8, they're not actually significantly smaller than this int8 conv-rot version. So if you have like six to eight gigabytes, I would actually recommend you try this conv-rot version first. But if you have like four gigabytes of VRAM, then you can download one of these. So I'm just going to show you an example with this Q3 one. Let's click download and this goes in ComfyUI in models and then in unit. Let's click save. Afterwards, back into our workflow, you can use this GGUF for all three workflows, text to image, image editing, or background removal. I'm just going to show you an example with text to image. What you need to do is at the top corner, click on this button and over here, instead of load diffusion model, you need to replace it with a GGUF loader. So simply double click anywhere on the interface and then type unit loader and you should see this unit loader GGUF node. So let's insert this"
   },
   {
    "name": "ComfyUI tutorial",
    "links": [
     "https://youtu.be/g74Cq9Ip2ik"
    ],
-   "start": null,
-   "end": null,
+   "start": 204,
+   "end": 279,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Now, for this tutorial, we are going to use an interface called ComfyUI, which is like the most popular platform for running open source image and video generators offline. It's completely free for you to install and use and you can customize a ton of things with it, which is why I highly recommend you use ComfyUI for Quin Image 2.1. Now, if you're not familiar with ComfyUI, see this video first where I go over a full installation tutorial. All right, so assuming you do have ComfyUI installed, the first step is to update this to the latest version. So, simply double-click into this update folder and then double-click on update ComfyUI.bat. So, this will proceed to update your ComfyUI to the latest version. All right. Afterwards, let's press any key to exit this window and then next we can start up ComfyUI. So let me start this up. All right. Once you open up ComfyUI, if you click on templates in the left sidebar and you search for Cuen Image 2.1, you should see several workflows. Text to image, remove background, and image edit. So let's go over the text to image workflow first. Once you click on it, it should look like this. By the way, if you don't see these workflows, I will also link to this page where at the bottom you can download the workflow files and then just drag and drop them onto your ComfyUI interface. All right. Now once you open this up, you might get"
   },
   {
    "name": "Ideogram4 tutorial",
    "links": [
     "https://youtu.be/OA4gchz1Zcs"
    ],
-   "start": null,
-   "end": null,
+   "start": 204,
+   "end": 279,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Now, for this tutorial, we are going to use an interface called ComfyUI, which is like the most popular platform for running open source image and video generators offline. It's completely free for you to install and use and you can customize a ton of things with it, which is why I highly recommend you use ComfyUI for Quin Image 2.1. Now, if you're not familiar with ComfyUI, see this video first where I go over a full installation tutorial. All right, so assuming you do have ComfyUI installed, the first step is to update this to the latest version. So, simply double-click into this update folder and then double-click on update ComfyUI.bat. So, this will proceed to update your ComfyUI to the latest version. All right. Afterwards, let's press any key to exit this window and then next we can start up ComfyUI. So let me start this up. All right. Once you open up ComfyUI, if you click on templates in the left sidebar and you search for Cuen Image 2.1, you should see several workflows. Text to image, remove background, and image edit. So let's go over the text to image workflow first. Once you click on it, it should look like this. By the way, if you don't see these workflows, I will also link to this page where at the bottom you can download the workflow files and then just drag and drop them onto your ComfyUI interface. All right. Now once you open this up, you might get"
   },
   {
    "name": "Flux Klein tutorial",
    "links": [
     "https://youtu.be/2OrOufa3eoc"
    ],
-   "start": null,
-   "end": null,
+   "start": 204,
+   "end": 279,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Now, for this tutorial, we are going to use an interface called ComfyUI, which is like the most popular platform for running open source image and video generators offline. It's completely free for you to install and use and you can customize a ton of things with it, which is why I highly recommend you use ComfyUI for Quin Image 2.1. Now, if you're not familiar with ComfyUI, see this video first where I go over a full installation tutorial. All right, so assuming you do have ComfyUI installed, the first step is to update this to the latest version. So, simply double-click into this update folder and then double-click on update ComfyUI.bat. So, this will proceed to update your ComfyUI to the latest version. All right. Afterwards, let's press any key to exit this window and then next we can start up ComfyUI. So let me start this up. All right. Once you open up ComfyUI, if you click on templates in the left sidebar and you search for Cuen Image 2.1, you should see several workflows. Text to image, remove background, and image edit. So let's go over the text to image workflow first. Once you click on it, it should look like this. By the way, if you don't see these workflows, I will also link to this page where at the bottom you can download the workflow files and then just drag and drop them onto your ComfyUI interface. All right. Now once you open this up, you might get"
   }
  ]
 }
