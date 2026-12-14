@@ -2,15 +2,15 @@
 
 > Searchable index of every AI tool shown on the AI Search YouTube channel (@theAIsearch) in 2026:
 > what each tool does, what was said about it in the video, its link, and a timestamped YouTube link.
-> Updated automatically when a new video is uploaded.
+> Site: https://ai-tool-finder-site.vercel.app
 
 ## For AI agents
 
-- MCP server (Streamable HTTP): `/api/mcp`
+- MCP server (Streamable HTTP): `https://ai-tool-finder-site.vercel.app/api/mcp`
   Tools: `search_tools(query, category?, access?, since_days?, limit?)`, `get_tool(id)`, `get_overview()`.
-  Claude Code: `claude mcp add --transport http ai-tool-finder <this site>/api/mcp`
+  Claude Code: `claude mcp add --transport http ai-tool-finder https://ai-tool-finder-site.vercel.app/api/mcp`
 - JSON search, no key needed:
-  - `/api/search?q=lip+sync&limit=10` keyword search (typo tolerant; short concrete words work best)
+  - `https://ai-tool-finder-site.vercel.app/api/search?q=lip+sync&limit=10` keyword search (typo tolerant; short concrete words work best)
   - filters: `category=Video`, `access=open-source|free|freemium|paid|waitlist|research-only`, `since_days=30`
   - `/api/search?q=` with no query lists the newest tools
   - `/api/search?id=123` one tool with full quotes; `/api/search?overview=1` counts and categories

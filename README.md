@@ -3,6 +3,8 @@
 Search every AI tool shown on the [AI Search](https://www.youtube.com/@theAIsearch) YouTube channel in 2026:
 what each tool does, what was said about it, and the exact moment in the video.
 
+**Live: [ai-tool-finder-site.vercel.app](https://ai-tool-finder-site.vercel.app)**
+
 - Search by name or by what you need ("make music from humming", "lip sync", "text to 3d").
 - Filter by category, open source / free, or the last 30 days.
 - Copy tool names or links, one at a time or in batches.
@@ -43,7 +45,7 @@ These are the methods we use and tested, in the order the pipeline should try th
 |---|---|---|---|---|
 | `youtube-transcript-api`, direct | Yes | Home IP | **In use** | First try. A home IP gets blocked (429 / `IpBlocked`) after roughly 20 videos in a row, for hours. |
 | `yt-dlp` subtitles (`--sub-langs en-orig,en`, json3) | Yes | Home IP | **In use** (fallback) | Blocked by the same rate limit as above. |
-| Public **Invidious** server, `/api/v1/captions/<id>` | Yes | Anywhere | Tested, planned for GitHub Actions | The Invidious server fetches from YouTube, so our IP does not matter. Matched our stored transcripts 100% (2 videos, 1,350 lines). Pick live servers from `api.invidious.io` (only one had captions working when tested). Keep volume low: these are volunteer servers. |
+| Public **Invidious** server, `/api/v1/captions/` + video id | Yes | Anywhere | Tested, planned for GitHub Actions | The Invidious server fetches from YouTube, so our IP does not matter. Matched our stored transcripts 100% (2 videos, 1,350 lines). Pick live servers from `api.invidious.io` (only one had captions working when tested). Keep volume low: these are volunteer servers. |
 | Free public proxies, rotated | Yes | Anywhere | Tested, optional | About 1 in 100 proxies works (2 of 3 test videos fetched from 300 proxies in 2.5 min). Lists go stale quickly. TLS is still verified. |
 | `yt-dlp` + PO token (`bgutil-ytdlp-pot-provider`, `player_client=web`) | Yes | Home IP | Tested, **not used** | The token is generated, but subtitles still return 429: the block is on the IP, not the token. |
 | Piped servers | Yes | — | Tested, **not used** | All 15 public servers were dead or blocked by YouTube's bot check. |
@@ -57,12 +59,12 @@ All of these use YouTube's unofficial endpoints, which YouTube's terms do not al
 
 ## For AI agents
 
-The deployed site has two Vercel functions (free plan), reading the same `site/data/tools.json` as the page.
+The site has two Vercel functions (free plan), reading the same `site/data/tools.json` as the page.
 
-**MCP server** at `/api/mcp` (Streamable HTTP, stateless):
+**MCP server** at `https://ai-tool-finder-site.vercel.app/api/mcp` (Streamable HTTP, stateless). Add it to Claude Code:
 
 ```
-claude mcp add --transport http ai-tool-finder https://<your-site>/api/mcp
+claude mcp add --transport http ai-tool-finder https://ai-tool-finder-site.vercel.app/api/mcp
 ```
 
 | Tool | What it returns |
@@ -74,11 +76,11 @@ claude mcp add --transport http ai-tool-finder https://<your-site>/api/mcp
 **JSON search**, no key needed:
 
 ```
-/api/search?q=lip+sync&limit=10
-/api/search?q=video&access=open-source&since_days=30
-/api/search?q=                 # newest tools
-/api/search?id=123             # one tool, full quotes
-/api/search?overview=1         # counts and categories
+https://ai-tool-finder-site.vercel.app/api/search?q=lip+sync&limit=10
+https://ai-tool-finder-site.vercel.app/api/search?q=video&access=open-source&since_days=30
+https://ai-tool-finder-site.vercel.app/api/search?q=                 # newest tools
+https://ai-tool-finder-site.vercel.app/api/search?id=123             # one tool, full quotes
+https://ai-tool-finder-site.vercel.app/api/search?overview=1         # counts and categories
 ```
 
 `access` is one of `open-source`, `free`, `freemium`, `paid`, `waitlist`, `research-only`, `unknown`;
@@ -108,23 +110,30 @@ uv run pipeline/update.py --build-only           # only rebuild site/data
 | `--no-youtube` | off | Skip discover and transcripts |
 | `--build-only` | off | Only rebuild `site/data` |
 
-Optional `.env` in the project root, never committed:
+### OpenRouter key (optional)
 
-```
-OPENROUTER_API_KEY=...
-```
+Summaries use free OpenRouter models. Get a key at [openrouter.ai/keys](https://openrouter.ai/keys), then:
 
-Without it, descriptions and categories come from the transcript and the tool's website. With it, a free model
+- **Locally**: create a `.env` file in the project root with one line, `OPENROUTER_API_KEY=` followed by the key.
+  `.env` is in `.gitignore` and never committed.
+- **GitHub Actions**: the same key is stored as the repository secret `OPENROUTER_API_KEY`
+  (set with `gh secret set OPENROUTER_API_KEY`, which reads it without printing).
+
+Vercel needs no environment variables.
+
+Without the key, descriptions and categories come from the transcript and the tool's website. With it, a free model
 is picked at run time from OpenRouter's `:free` list; if the daily limit is hit, summaries wait for the next run.
 
 To preview the site: `cd site && python3 -m http.server`, then open http://localhost:8000.
 
 ## Deploy
 
-- **Vercel**: import the repo, set the root directory to `site`, no build command. `site/api/` becomes the agent
-  functions; everything else is served as static files.
-- **Updates**: on the Windows laptop, `run.bat` runs the pipeline and logs to `data/run.log`. A scheduled task
-  ("AI Tool Finder update") runs it hourly. Planned: a GitHub Actions job that does the same without the laptop,
+- **Vercel** ([ai-tool-finder-site.vercel.app](https://ai-tool-finder-site.vercel.app)): project imported from this repo with root directory `site`, framework
+  "Other", no build command and no environment variables. Every push to `main` redeploys. `site/api/` becomes
+  the agent functions; everything else is served as static files.
+- **Updates**: on the Windows laptop, `run.bat` runs the pipeline and logs to `data/run.log`, and a scheduled task
+  ("AI Tool Finder update") runs it hourly. It rebuilds `site/data` locally; the live site changes when that is
+  pushed to `main`. Next step: a GitHub Actions job that does the whole update and push without the laptop,
   using Invidious for transcripts.
 
 ## Files
@@ -134,6 +143,6 @@ pipeline/          update.py (stages + CLI), parse.py, sites.py, llm.py, build.p
 site/              index.html, app.js, styles.css, vendor/minisearch.js, llms.txt
 site/api/          mcp.js, search.js, _search.js (shared search)
 site/data/         tools.json, vectors.bin (built, committed so the site can deploy)
-data/              videos/<id>.json with full transcripts, caches, run.log (local only, not committed)
+data/              videos/ (one JSON per video, with the full transcript), cache/, run.log (local only, not committed)
 run.bat            Windows runner for the scheduled task
 ```

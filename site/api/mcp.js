@@ -1,5 +1,5 @@
 // MCP server (Streamable HTTP, stateless, JSON responses) at /api/mcp
-// Add to Claude Code:  claude mcp add --transport http ai-tool-finder https://<site>/api/mcp
+// Add to Claude Code:  claude mcp add --transport http ai-tool-finder https://ai-tool-finder-site.vercel.app/api/mcp
 import { search, getTool, overview, ACCESS, siteOf } from "./_search.js";
 
 const PROTOCOLS = ["2025-06-18", "2025-03-26", "2024-11-05"];
