@@ -1,0 +1,3101 @@
+{
+ "id": "3FE-hBh1rsY",
+ "title": "Gemini 4 Neon is on fire!",
+ "upload_date": "20261120",
+ "timestamp": 1795145163,
+ "duration": 1644,
+ "description": "Gemini 4 Neon review. #ai #aitools #ainews #llm #agi #singularity. Thanks to our sponsor Luma. Try it for free https://lumalabs.ai/aisearch-nov2\n\nAlso see:\nGPT 6.2 Astra https://youtu.be/rYsIpPP6QY4\nGemini Carbon review https://youtu.be/woWo80dPkVk\nFable 5.2 review https://youtu.be/S7lpCyZSdJQ\nOpus 5.5 review https://youtu.be/gX0L0aFA2xg\n\n0:00 Gemini Neon intro\n1:05 Live piano duel\n3:18 Reverse engineering VFX\n4:26 Educational animation\n7:03 Music composition\n12:06 Luma \n13:22 3D characters and game\n16:09 Blender VR\n17:55 Finding the frog\n18:30 Identifying cancer\n19:28 Deep research\n20:36 New ideas\n22:33 Usage\n23:50 Cost speed benchmarks\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 65,
+   "title": "Gemini Neon intro"
+  },
+  {
+   "start_time": 65,
+   "end_time": 198,
+   "title": "Live piano duel"
+  },
+  {
+   "start_time": 198,
+   "end_time": 266,
+   "title": "Reverse engineering VFX"
+  },
+  {
+   "start_time": 266,
+   "end_time": 423,
+   "title": "Educational animation"
+  },
+  {
+   "start_time": 423,
+   "end_time": 726,
+   "title": "Music composition"
+  },
+  {
+   "start_time": 726,
+   "end_time": 802,
+   "title": "Luma"
+  },
+  {
+   "start_time": 802,
+   "end_time": 969,
+   "title": "3D characters and game"
+  },
+  {
+   "start_time": 969,
+   "end_time": 1075,
+   "title": "Blender VR"
+  },
+  {
+   "start_time": 1075,
+   "end_time": 1110,
+   "title": "Finding the frog"
+  },
+  {
+   "start_time": 1110,
+   "end_time": 1168,
+   "title": "Identifying cancer"
+  },
+  {
+   "start_time": 1168,
+   "end_time": 1236,
+   "title": "Deep research"
+  },
+  {
+   "start_time": 1236,
+   "end_time": 1353,
+   "title": "New ideas"
+  },
+  {
+   "start_time": 1353,
+   "end_time": 1430,
+   "title": "Usage"
+  },
+  {
+   "start_time": 1430,
+   "end_time": 1644,
+   "title": "Cost speed benchmarks"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/3FE-hBh1rsY/hqdefault.jpg",
+ "view_count": 201561,
+ "transcript": [
+  [
+   0.2,
+   "Google is straight up cooking. Not only"
+  ],
+  [
+   2.2,
+   "did they release two models last week,"
+  ],
+  [
+   4.7,
+   "Carbon and Hydrogen, but this week they"
+  ],
+  [
+   7.1,
+   "released what seems to be an even better"
+  ],
+  [
+   9.0,
+   "model, Gemini 1 Pro Neon. So I guess I"
+  ],
+  [
+   11.2,
+   "got to cover that first before I go and"
+  ],
+  [
+   12.9,
+   "play GTA 6. Anyway, in this video I'm"
+  ],
+  [
+   15.2,
+   "going to test this through a series of"
+  ],
+  [
+   17.0,
+   "really difficult prompts so you can see"
+  ],
+  [
+   18.6,
+   "what it can and cannot do. Plus we're"
+  ],
+  [
+   20.5,
+   "going to go over its specs, cost,"
+  ],
+  [
+   22.4,
+   "performance, and benchmarks. Now even"
+  ],
+  [
+   24.2,
+   "though Neon is meant to be like a"
+  ],
+  [
+   26.4,
+   "mid-tier model in between Carbon and"
+  ],
+  [
+   28.9,
+   "Hydrogen, it actually performs"
+  ],
+  [
+   30.7,
+   "shockingly well, even beating the best"
+  ],
+  [
+   33.1,
+   "Opus and GPT 6.2 across agentic coding,"
+  ],
+  [
+   36.5,
+   "knowledge work, and science tasks. But"
+  ],
+  [
+   38.6,
+   "benchmarks are quite boring, so let's"
+  ],
+  [
+   40.3,
+   "first jump in with some demos. Now you"
+  ],
+  [
+   42.5,
+   "could use this latest Neon model"
+  ],
+  [
+   44.8,
+   "directly in the Gemini app or the online"
+  ],
+  [
+   47.2,
+   "chat, but for the frontier models it's"
+  ],
+  [
+   49.1,
+   "actually best to use this through an"
+  ],
+  [
+   50.8,
+   "agentic harness, especially if you're"
+  ],
+  [
+   52.6,
+   "getting it to do some really complex"
+  ],
+  [
+   54.2,
+   "tasks that require multiple files and"
+  ],
+  [
+   56.3,
+   "folders. And the best harness to use for"
+  ],
+  [
+   59.0,
+   "Gemini is their very own Anti-Gravity."
+  ],
+  [
+   61.6,
+   "So that's mainly what I'm going to use"
+  ],
+  [
+   63.0,
+   "in this video. Let's start with a really"
+  ],
+  [
+   64.9,
+   "hard task testing its computer use"
+  ],
+  [
+   67.0,
+   "capabilities. Now in the past I've"
+  ],
+  [
+   68.8,
+   "already gotten AI to compose and perform"
+  ],
+  [
+   71.7,
+   "a piano solo live using an online"
+  ],
+  [
+   74.3,
+   "keyboard, but let's step up the"
+  ],
+  [
+   75.7,
+   "difficulty. Here I'm going to get it to"
+  ],
+  [
+   77.5,
+   "open two separate browsers, each with a"
+  ],
+  [
+   79.6,
+   "different online piano, and then I'm"
+  ],
+  [
+   81.9,
+   "going to get it to compose a fast-paced"
+  ],
+  [
+   83.6,
+   "piano duel in the style of Chopin around"
+  ],
+  [
+   86.4,
+   "a minute long with two players. Perform"
+  ],
+  [
+   88.8,
+   "the piece live, one player for each"
+  ],
+  [
+   90.8,
+   "piano. Ensure they are playing"
+  ],
+  [
+   92.7,
+   "simultaneously and the performance is in"
+  ],
+  [
+   94.8,
+   "sync. And here I'm going to select"
+  ],
+  [
+   96.5,
+   "Gemini Neon Extra, and then here I'm"
+  ],
+  [
+   99.0,
+   "going to set it to Turbo, which"
+  ],
+  [
+   100.3,
+   "basically just bypasses any restrictions"
+  ],
+  [
+   102.8,
+   "so it doesn't have to ask me for"
+  ],
+  [
+   104.2,
+   "permissions every time. So here you can"
+  ],
+  [
+   106.2,
+   "see it's thinking really hard for around"
+  ],
+  [
+   108.8,
+   "10 minutes, and it's testing out the"
+  ],
+  [
+   110.8,
+   "keys. It's first figuring out how to"
+  ],
+  [
+   112.7,
+   "play both pianos because they are"
+  ],
+  [
+   114.4,
+   "different interfaces. [music] And then"
+  ],
+  [
+   115.8,
+   "after 10 minutes, here's the final"
+  ],
+  [
+   129.7,
+   "[music]"
+  ],
+  [
+   137.6,
+   "[music]"
+  ],
+  [
+   148.7,
+   "[music]"
+  ],
+  [
+   160.5,
+   "[music]"
+  ],
+  [
+   165.7,
+   "[music]"
+  ],
+  [
+   174.2,
+   "[music]"
+  ],
+  [
+   180.1,
+   "[music]"
+  ],
+  [
+   183.3,
+   "Holy smokes. I cannot believe it just"
+  ],
+  [
+   186.5,
+   "pulled that off. That is pretty"
+  ],
+  [
+   188.1,
+   "incredible. Definitely way better than"
+  ],
+  [
+   190.3,
+   "what I got from GPT 6.2 Astra, which I"
+  ],
+  [
+   193.2,
+   "reviewed yesterday. And it only worked"
+  ],
+  [
+   195.1,
+   "for 10 minutes, so this is incredibly"
+  ],
+  [
+   197.3,
+   "efficient. All right, next, here's a fun"
+  ],
+  [
+   199.1,
+   "test. Let's see if it can reverse"
+  ],
+  [
+   200.8,
+   "engineer a video. So I'm going to upload"
+  ],
+  [
+   203.3,
+   "this video which has various transitions"
+  ],
+  [
+   205.7,
+   "and effects across different photos. So"
+  ],
+  [
+   207.6,
+   "the first transition is a really fast"
+  ],
+  [
+   209.3,
+   "zoom in and out. The second frame has"
+  ],
+  [
+   211.1,
+   "some random shake effect followed by"
+  ],
+  [
+   212.8,
+   "this Polaroid photo transition. And then"
+  ],
+  [
+   215.0,
+   "the next frame has a chromatic"
+  ],
+  [
+   216.3,
+   "aberration glitch effect. Afterwards,"
+  ],
+  [
+   218.3,
+   "there's a cross zoom transition into the"
+  ],
+  [
+   220.4,
+   "final frame. So I'm just going to upload"
+  ],
+  [
+   222.3,
+   "this video and then ask it to basically"
+  ],
+  [
+   224.4,
+   "reverse engineer these effects. And then"
+  ],
+  [
+   226.2,
+   "for the new video, I'm just going to get"
+  ],
+  [
+   227.5,
+   "it to alternate between these two images"
+  ],
+  [
+   230.4,
+   "while applying those transitions and"
+  ],
+  [
+   232.4,
+   "effects. Let's see if we can figure this"
+  ],
+  [
+   234.3,
+   "out. All right, so it worked for 17"
+  ],
+  [
+   236.6,
+   "minutes and afterwards, here's the"
+  ],
+  [
+   238.2,
+   "result. As you can see, it's able to get"
+  ],
+  [
+   240.4,
+   "the transitions and effects pretty much"
+  ],
+  [
+   242.1,
+   "perfectly. It's able to reverse engineer"
+  ],
+  [
+   244.4,
+   "and apply these transitions and effects"
+  ],
+  [
+   246.7,
+   "very well. The only minor error I can"
+  ],
+  [
+   248.9,
+   "spot is the end transition where it's"
+  ],
+  [
+   251.1,
+   "applying more of a radial zoom blur,"
+  ],
+  [
+   253.3,
+   "which is kind of different from the"
+  ],
+  [
+   254.9,
+   "original transition. But overall, it's"
+  ],
+  [
+   256.9,
+   "still very good. So if you want to like"
+  ],
+  [
+   258.7,
+   "reverse engineer any transition or"
+  ],
+  [
+   260.7,
+   "effect from an existing video, you can"
+  ],
+  [
+   262.6,
+   "easily get Gemini Neon to do so. Next,"
+  ],
+  [
+   265.2,
+   "let's see how good it is at creating"
+  ],
+  [
+   266.9,
+   "educational explainer animations from"
+  ],
+  [
+   269.1,
+   "scratch. So here's my prompt. Create an"
+  ],
+  [
+   271.5,
+   "educational explainer video. Do not use"
+  ],
+  [
+   273.8,
+   "any external animation tools or video"
+  ],
+  [
+   276.0,
+   "generators. It should be an immersive"
+  ],
+  [
+   277.9,
+   "animation that flies through an animal"
+  ],
+  [
+   279.6,
+   "cell, introducing and explaining each"
+  ],
+  [
+   281.6,
+   "organelle. And then for the voice over,"
+  ],
+  [
+   283.2,
+   "you can use Gemini TTS. And then I"
+  ],
+  [
+   285.2,
+   "pasted in some documentation down here."
+  ],
+  [
+   287.7,
+   "So this worked for 24 minutes."
+  ],
+  [
+   290.1,
+   "Definitely much quicker than the speed"
+  ],
+  [
+   292.0,
+   "of Opus or GPT 6.2. Now it looked pretty"
+  ],
+  [
+   295.0,
+   "basic, so I wrote add even more details"
+  ],
+  [
+   297.4,
+   "so it doesn't look like you're just"
+  ],
+  [
+   298.7,
+   "using basic shapes. Make sure everything"
+  ],
+  [
+   300.5,
+   "is as accurate as possible. So it"
+  ],
+  [
+   302.5,
+   "continued working for a bit longer and"
+  ],
+  [
+   304.6,
+   "that's pretty much it. Here's the final"
+  ],
+  [
+   306.2,
+   "result."
+  ],
+  [
+   307.7,
+   ">> Every [music] second, trillions of"
+  ],
+  [
+   309.0,
+   "microscopic worlds keep you alive. Let's"
+  ],
+  [
+   311.2,
+   "fly inside a single animal cell to"
+  ],
+  [
+   313.0,
+   "explore its [music] living machinery."
+  ],
+  [
+   314.9,
+   "First, we cross the plasma membrane, a"
+  ],
+  [
+   317.3,
+   "flexible phospholipid bilayer with"
+  ],
+  [
+   319.0,
+   "protein channels [music] that carefully"
+  ],
+  [
+   320.4,
+   "controls what enters and leaves the"
+  ],
+  [
+   322.2,
+   "cell. Inside lies the cytoplasm, [music]"
+  ],
+  [
+   324.9,
+   "a rich fluid crisscrossed by the"
+  ],
+  [
+   326.6,
+   "cytoskeleton. Protein tracks that shape"
+  ],
+  [
+   328.7,
+   "the cell and transport vital cargo."
+  ],
+  [
+   330.8,
+   "[music] At the center stands the"
+  ],
+  [
+   331.8,
+   "nucleus, the genetic command center."
+  ],
+  [
+   333.9,
+   "Nuclear pores protect your DNA while the"
+  ],
+  [
+   335.9,
+   "dense nucleolus builds the core [music]"
+  ],
+  [
+   337.5,
+   "pieces of ribosomes. Wrapped around the"
+  ],
+  [
+   339.4,
+   "nucleus is the rough endoplasmic"
+  ],
+  [
+   341.3,
+   "reticulum, folded membrane sheets"
+  ],
+  [
+   343.5,
+   "studded with ribosomes that fold newly"
+  ],
+  [
+   345.2,
+   "[music] made proteins. Up close, each"
+  ],
+  [
+   347.8,
+   "ribosome is a molecular factory, reading"
+  ],
+  [
+   350.1,
+   "messenger RNA [music] and linking amino"
+  ],
+  [
+   352.1,
+   "acids into folding protein chains."
+  ],
+  [
+   354.3,
+   "Branching outward, the smooth"
+  ],
+  [
+   356.3,
+   "endoplasmic reticulum lacks [music]"
+  ],
+  [
+   357.9,
+   "ribosomes. Its tubular maze synthesizes"
+  ],
+  [
+   360.4,
+   "lipids, stores calcium, and neutralizes"
+  ],
+  [
+   363.0,
+   "toxins. Transport vesicles deliver cargo"
+  ],
+  [
+   365.7,
+   "to the Golgi apparatus. [music] Like a"
+  ],
+  [
+   367.3,
+   "cellular post office, it stacks, stack,"
+  ],
+  [
+   369.2,
+   "sort, tag, and ship molecules. Powering"
+  ],
+  [
+   371.8,
+   "the cell [music] are the mitochondria."
+  ],
+  [
+   373.5,
+   "Across their deeply folded cristae,"
+  ],
+  [
+   376.0,
+   "cellular respiration converts nutrients"
+  ],
+  [
+   377.9,
+   "[music] into ATP, the fuel of life."
+  ],
+  [
+   380.6,
+   "Keeping the cell clean, lysosomes"
+  ],
+  [
+   382.5,
+   "recycle worn-out parts with digestive"
+  ],
+  [
+   384.5,
+   "[music] enzymes, while peroxisomes"
+  ],
+  [
+   386.2,
+   "safely neutralize reactive peroxides."
+  ],
+  [
+   388.9,
+   "Nearby, the centrosome holds paired"
+  ],
+  [
+   391.0,
+   "centrioles of nine microtubule triplets,"
+  ],
+  [
+   393.7,
+   "[music] anchoring the cytoskeleton and"
+  ],
+  [
+   395.2,
+   "guiding cell division. Together, these"
+  ],
+  [
+   397.5,
+   "organelles form a living symphony, a"
+  ],
+  [
+   399.7,
+   "microscopic engine powering every"
+  ],
+  [
+   401.5,
+   "[music] breath, thought, and heartbeat."
+  ],
+  [
+   405.1,
+   ">> So it's not bad, but as you can see,"
+  ],
+  [
+   407.0,
+   "sometimes it still looks like it's just"
+  ],
+  [
+   409.1,
+   "using basic shapes plus sometimes the"
+  ],
+  [
+   411.7,
+   "edges of the shapes overlap, so there"
+  ],
+  [
+   413.6,
+   "are inconsistencies there. Definitely"
+  ],
+  [
+   415.6,
+   "not perfect. I would say this is tied"
+  ],
+  [
+   417.9,
+   "with what I got from GPT-6.2 Astra,"
+  ],
+  [
+   420.8,
+   "which I reviewed yesterday. All right,"
+  ],
+  [
+   422.4,
+   "next, let's see how good it is at"
+  ],
+  [
+   424.0,
+   "composing music and working with"
+  ],
+  [
+   426.2,
+   "different music software. So I'm going"
+  ],
+  [
+   428.2,
+   "to get it to compose an upbeat future"
+  ],
+  [
+   430.2,
+   "bass song around 3 minutes long. The"
+  ],
+  [
+   432.6,
+   "difficulty here is it also needs to"
+  ],
+  [
+   434.2,
+   "compose lyrics, which should be in"
+  ],
+  [
+   436.0,
+   "English, female, about accelerating into"
+  ],
+  [
+   438.2,
+   "the singularity. For the vocals, it"
+  ],
+  [
+   439.8,
+   "needs to create them in Ace Studio,"
+  ],
+  [
+   442.0,
+   "which is like an AI platform for"
+  ],
+  [
+   443.3,
+   "generating vocals. And then it's going"
+  ],
+  [
+   444.8,
+   "to use another software, which is my"
+  ],
+  [
+   446.5,
+   "DAW, to create the instrumental. You can"
+  ],
+  [
+   449.4,
+   "use any VST plugins, or you can also"
+  ],
+  [
+   451.7,
+   "download additional samples from over"
+  ],
+  [
+   453.7,
+   "here. Be sure to add different effects"
+  ],
+  [
+   455.9,
+   "and ear candy that make audio files weak"
+  ],
+  [
+   457.9,
+   "to their knees, and make sure everything"
+  ],
+  [
+   459.5,
+   "is mixed and mastered professionally."
+  ],
+  [
+   461.5,
+   "All right, so it worked for 15 minutes."
+  ],
+  [
+   463.7,
+   "It was already pretty good, but then I"
+  ],
+  [
+   465.6,
+   "wasn't too satisfied with it, so I wrote"
+  ],
+  [
+   467.8,
+   "revised the vocals to make them sound"
+  ],
+  [
+   469.4,
+   "even more aligned with the instrumental."
+  ],
+  [
+   471.5,
+   "Also, for the chorus, make the vocals a"
+  ],
+  [
+   473.1,
+   "bit louder. So it continued working for"
+  ],
+  [
+   475.3,
+   "a few minutes, and that was it. First,"
+  ],
+  [
+   477.3,
+   "let me open up Ace Studio for you so you"
+  ],
+  [
+   479.1,
+   "can see the vocals that it generated. So"
+  ],
+  [
+   481.2,
+   "this is really thorough. Let me play you"
+  ],
+  [
+   483.0,
+   "just the lead vocal."
+  ],
+  [
+   484.2,
+   ">> Waking in the"
+  ],
+  [
+   485.6,
+   "circuits,"
+  ],
+  [
+   487.3,
+   "waking"
+  ],
+  [
+   488.3,
+   "up the night."
+  ],
+  [
+   490.1,
+   ">> And it also added some harmony vocals"
+  ],
+  [
+   492.1,
+   "over here, so let me play you a few"
+  ],
+  [
+   494.1,
+   "parts of that."
+  ],
+  [
+   495.8,
+   "[screaming]"
+  ],
+  [
+   507.8,
+   "Very nice. So those were the vocals."
+  ],
+  [
+   510.4,
+   "Next, let me show you my DAW where it"
+  ],
+  [
+   512.5,
+   "added a ton of instrumentals like"
+  ],
+  [
+   514.2,
+   "different synths, a Rhodes piano,"
+  ],
+  [
+   516.2,
+   "sparkles, other synth leads and pads,"
+  ],
+  [
+   518.9,
+   "percussion, effects, chords, etc., plus"
+  ],
+  [
+   521.7,
+   "even some vocal chops. And then finally,"
+  ],
+  [
+   523.8,
+   "here is the full render."
+  ],
+  [
+   527.9,
+   "[music]"
+  ],
+  [
+   532.5,
+   "[music]"
+  ],
+  [
+   537.1,
+   "[music]"
+  ],
+  [
+   545.0,
+   "[music and singing]"
+  ],
+  [
+   565.9,
+   "[music]"
+  ],
+  [
+   570.5,
+   "[music]"
+  ],
+  [
+   577.1,
+   "[music]"
+  ],
+  [
+   582.3,
+   "[music]"
+  ],
+  [
+   591.5,
+   "[music]"
+  ],
+  [
+   601.3,
+   "[music]"
+  ],
+  [
+   608.5,
+   "[music]"
+  ],
+  [
+   615.7,
+   ">> and"
+  ],
+  [
+   616.5,
+   "new music."
+  ],
+  [
+   618.4,
+   "As the stars align."
+  ],
+  [
+   621.6,
+   "Billion golden sparks in"
+  ],
+  [
+   624.7,
+   "sight of a single"
+  ],
+  [
+   626.3,
+   "mind."
+  ],
+  [
+   627.9,
+   "No more"
+  ],
+  [
+   628.9,
+   "waiting, let the heart"
+  ],
+  [
+   631.3,
+   "current just"
+  ],
+  [
+   632.5,
+   "climb."
+  ],
+  [
+   634.5,
+   "Riding on the shockwave"
+  ],
+  [
+   637.6,
+   "of a brand new time."
+  ],
+  [
+   640.6,
+   "Feel the sky"
+  ],
+  [
+   642.1,
+   "ignite. [singing]"
+  ],
+  [
+   643.8,
+   "Pull me out of"
+  ],
+  [
+   645.3,
+   "time."
+  ],
+  [
+   647.0,
+   "Bust out of the stars,"
+  ],
+  [
+   648.6,
+   "a single"
+  ],
+  [
+   650.2,
+   "mind."
+  ],
+  [
+   652.6,
+   "Until the light will rise"
+  ],
+  [
+   654.9,
+   "into the singing"
+  ],
+  [
+   656.3,
+   "[music] horizon."
+  ],
+  [
+   659.8,
+   "Making"
+  ],
+  [
+   661.4,
+   "all turn into fury and"
+  ],
+  [
+   663.5,
+   "[music]"
+  ],
+  [
+   664.3,
+   "lightning."
+  ],
+  [
+   666.5,
+   "I'm ready to watch the"
+  ],
+  [
+   668.9,
+   "stars ignite."
+  ],
+  [
+   672.8,
+   "Faster, [music] faster, where we go for"
+  ],
+  [
+   675.6,
+   "the"
+  ],
+  [
+   676.3,
+   "light."
+  ],
+  [
+   680.7,
+   "On and"
+  ],
+  [
+   682.1,
+   "gale, watch the"
+  ],
+  [
+   683.3,
+   "lightning fold. [singing]"
+  ],
+  [
+   685.1,
+   "[music] Leave the"
+  ],
+  [
+   686.3,
+   "dark behind."
+  ],
+  [
+   688.6,
+   "No winter"
+  ],
+  [
+   690.1,
+   "too cold."
+  ],
+  [
+   691.7,
+   "[music] We are"
+  ],
+  [
+   692.6,
+   "rising,"
+  ],
+  [
+   693.6,
+   "turn the singing"
+  ],
+  [
+   695.1,
+   "horizon."
+  ],
+  [
+   698.2,
+   "Making"
+  ],
+  [
+   698.9,
+   "[music] all"
+  ],
+  [
+   699.9,
+   "turn into"
+  ],
+  [
+   702.5,
+   "fury and lightning."
+  ],
+  [
+   704.8,
+   "[music] Sing your"
+  ],
+  [
+   706.6,
+   "heart"
+  ],
+  [
+   707.8,
+   "out."
+  ],
+  [
+   713.7,
+   ">> The vocals sound a bit too high pitched,"
+  ],
+  [
+   716.0,
+   "but definitely a lot better than what I"
+  ],
+  [
+   717.9,
+   "got from GPT 6.2 Astra, which is what I"
+  ],
+  [
+   720.8,
+   "reviewed yesterday. Let me know in the"
+  ],
+  [
+   722.5,
+   "comments what you think of this. If"
+  ],
+  [
+   724.0,
+   "you're doing any type of content"
+  ],
+  [
+   725.4,
+   "creation, definitely check out Luma, the"
+  ],
+  [
+   727.7,
+   "sponsor of this video. It'll make you"
+  ],
+  [
+   729.9,
+   "way more productive. They just released"
+  ],
+  [
+   731.9,
+   "a bunch of new preset workflows that"
+  ],
+  [
+   734.3,
+   "make specific tasks way easier. Once you"
+  ],
+  [
+   737.2,
+   "log in, simply click on Solutions on the"
+  ],
+  [
+   739.6,
+   "left menu, and you can find a ton of"
+  ],
+  [
+   741.7,
+   "different workflows for various use"
+  ],
+  [
+   743.3,
+   "cases. For example, they have a"
+  ],
+  [
+   745.0,
+   "background swap workflow which allows"
+  ],
+  [
+   747.5,
+   "you to replace the background of any"
+  ],
+  [
+   749.4,
+   "image while keeping the subject"
+  ],
+  [
+   751.2,
+   "consistent. This makes it easy to drop"
+  ],
+  [
+   753.3,
+   "characters or products into new"
+  ],
+  [
+   755.1,
+   "environments, change lighting and"
+  ],
+  [
+   756.9,
+   "atmosphere, or create stylized effects"
+  ],
+  [
+   759.4,
+   "without regenerating the entire image."
+  ],
+  [
+   761.6,
+   "They also have a face swap workflow,"
+  ],
+  [
+   763.8,
+   "which, as the name implies, allows you"
+  ],
+  [
+   765.8,
+   "to swap the face of any character in"
+  ],
+  [
+   768.0,
+   "your content. This is great if you want"
+  ],
+  [
+   769.9,
+   "to keep the same character across"
+  ],
+  [
+   771.6,
+   "different shots. For example, if you're"
+  ],
+  [
+   773.6,
+   "trying to produce some influencer"
+  ],
+  [
+   775.2,
+   "content. Luma also gives you access to"
+  ],
+  [
+   777.7,
+   "the best image generators as well as the"
+  ],
+  [
+   780.1,
+   "best video generators out there,"
+  ],
+  [
+   781.9,
+   "including their own Ray 3.2, so you can"
+  ],
+  [
+   785.3,
+   "seamlessly switch between these"
+  ],
+  [
+   787.1,
+   "different tools all in the same"
+  ],
+  [
+   788.7,
+   "interface. So if you need to make"
+  ],
+  [
+   790.5,
+   "content at scale, Luma is a super smooth"
+  ],
+  [
+   793.5,
+   "and user-friendly platform for making"
+  ],
+  [
+   795.8,
+   "this happen. Try Luma today using the"
+  ],
+  [
+   797.8,
+   "link in the description below, or you"
+  ],
+  [
+   799.6,
+   "can scan the QR code here. Next, let's"
+  ],
+  [
+   801.8,
+   "see how good it is at creating 3D games"
+  ],
+  [
+   804.0,
+   "from scratch, including character models"
+  ],
+  [
+   806.1,
+   "plus rigging and animation. This is much"
+  ],
+  [
+   808.6,
+   "harder than what I've tested in the past"
+  ],
+  [
+   810.6,
+   "where I used an existing character like"
+  ],
+  [
+   812.8,
+   "this. Here it needs to code everything"
+  ],
+  [
+   815.0,
+   "up from scratch. So first it's going to"
+  ],
+  [
+   816.9,
+   "be a 3D game in Unreal Engine. The user"
+  ],
+  [
+   819.1,
+   "controls this character. You can use any"
+  ],
+  [
+   821.6,
+   "platform you want to create the 3D"
+  ],
+  [
+   823.3,
+   "character, but make sure she looks as"
+  ],
+  [
+   824.8,
+   "faithful and realistic as possible,"
+  ],
+  [
+   826.7,
+   "including her hair movements and the"
+  ],
+  [
+   828.2,
+   "movements of her clothes. It's really"
+  ],
+  [
+   830.2,
+   "hard for an AI to create a human"
+  ],
+  [
+   832.4,
+   "character or any other like organic"
+  ],
+  [
+   834.3,
+   "character from scratch. So let's see how"
+  ],
+  [
+   836.5,
+   "it does. And then she's fighting a ninja"
+  ],
+  [
+   838.7,
+   "as the antagonist, which looks like"
+  ],
+  [
+   840.4,
+   "this. You'll also need to create the 3D"
+  ],
+  [
+   842.4,
+   "character, and then both characters are"
+  ],
+  [
+   844.0,
+   "able to run, dodge, jump, and slash"
+  ],
+  [
+   845.6,
+   "their swords. You need to add"
+  ],
+  [
+   846.9,
+   "appropriate rigging and animations for"
+  ],
+  [
+   848.7,
+   "the character. You can look for relevant"
+  ],
+  [
+   850.5,
+   "animations in Mixamo, which is a site"
+  ],
+  [
+   852.8,
+   "with a ton of free animations which you"
+  ],
+  [
+   854.6,
+   "can apply to your characters. And the"
+  ],
+  [
+   856.4,
+   "environment should be the interior of an"
+  ],
+  [
+   858.5,
+   "ancient Chinese palace. Generate"
+  ],
+  [
+   860.3,
+   "everything in Blender and then render"
+  ],
+  [
+   862.1,
+   "them in Unreal Engine. Make it look like"
+  ],
+  [
+   864.3,
+   "a triple A video game with impressive"
+  ],
+  [
+   866.4,
+   "graphics and effects. And then I added"
+  ],
+  [
+   868.4,
+   "my classic loop down here where it"
+  ],
+  [
+   870.8,
+   "basically spins up a separate agent to"
+  ],
+  [
+   872.6,
+   "take screenshots of the game and give it"
+  ],
+  [
+   874.7,
+   "a score. If it scores below 8.5 it needs"
+  ],
+  [
+   877.7,
+   "to revise it further up to four rounds."
+  ],
+  [
+   880.8,
+   "So this worked for quite a long time. It"
+  ],
+  [
+   882.9,
+   "worked for like 40 minutes. After four"
+  ],
+  [
+   885.2,
+   "rounds the critic only gave it 4.5 out"
+  ],
+  [
+   887.8,
+   "of 10. I'm sure if I ran this even"
+  ],
+  [
+   890.1,
+   "longer it would look even better, but I"
+  ],
+  [
+   891.9,
+   "set it to a maximum of four rounds, so"
+  ],
+  [
+   893.8,
+   "that's what it is. Now here are some of"
+  ],
+  [
+   895.5,
+   "the screenshots that it took. So here's"
+  ],
+  [
+   897.5,
+   "the palace and then here's the close-up"
+  ],
+  [
+   899.4,
+   "of the heroine. Oh my god, that looks"
+  ],
+  [
+   902.1,
+   "pretty awful. And then here's the"
+  ],
+  [
+   903.6,
+   "close-up of the ninja. Because the"
+  ],
+  [
+   905.1,
+   "characters look pretty whack I wrote"
+  ],
+  [
+   906.9,
+   "make the characters look as realistic"
+  ],
+  [
+   908.5,
+   "and faithful as possible to the"
+  ],
+  [
+   910.1,
+   "reference images. Afterwards it"
+  ],
+  [
+   912.0,
+   "continued working for a bit, but it"
+  ],
+  [
+   914.2,
+   "still didn't look too good, so I wrote"
+  ],
+  [
+   916.0,
+   "add even more details to the characters."
+  ],
+  [
+   918.3,
+   "They still don't look faithful or"
+  ],
+  [
+   919.7,
+   "realistic. And then afterwards let me"
+  ],
+  [
+   921.8,
+   "just open up like one of the portraits"
+  ],
+  [
+   923.6,
+   "for you. So the female character looks"
+  ],
+  [
+   925.4,
+   "like this. Still pretty awful. Here's"
+  ],
+  [
+   927.3,
+   "the ninja, but I guess it is an"
+  ],
+  [
+   928.8,
+   "improvement from the very first version."
+  ],
+  [
+   931.1,
+   "And then here's a portrait of the"
+  ],
+  [
+   932.3,
+   "female. It looks pretty bad compared to"
+  ],
+  [
+   934.7,
+   "my reference photo. And then I tried"
+  ],
+  [
+   936.5,
+   "running the game, but I got this error,"
+  ],
+  [
+   938.0,
+   "so I just pasted it here and that's"
+  ],
+  [
+   939.8,
+   "pretty much it. So let me proceed to"
+  ],
+  [
+   942.0,
+   "open up the game. Let's play the game."
+  ],
+  [
+   944.2,
+   "All right, so you can see the characters"
+  ],
+  [
+   945.7,
+   "look pretty bad. Her joints are all"
+  ],
+  [
+   947.7,
+   "messed up. She's not even holding the"
+  ],
+  [
+   949.1,
+   "sword properly. The animations, the"
+  ],
+  [
+   951.1,
+   "rigging, it's just all messed up, but"
+  ],
+  [
+   953.2,
+   "keep in mind this is a really hard"
+  ],
+  [
+   954.7,
+   "prompt, so I don't expect any frontier"
+  ],
+  [
+   956.7,
+   "model to give me an amazing result. That"
+  ],
+  [
+   958.8,
+   "being said, I think GPT 6.2 Astra did a"
+  ],
+  [
+   961.1,
+   "better job for this prompt. Next, let's"
+  ],
+  [
+   963.2,
+   "see how good it is at recreating"
+  ],
+  [
+   965.1,
+   "architecture in Blender. So I'm going to"
+  ],
+  [
+   967.3,
+   "give it this random property on Airbnb."
+  ],
+  [
+   969.6,
+   "It needs to look through this property"
+  ],
+  [
+   971.1,
+   "and figure out the spatial arrangement"
+  ],
+  [
+   973.0,
+   "of everything. So just to give you a"
+  ],
+  [
+   974.9,
+   "quick walkthrough, here's the living"
+  ],
+  [
+   976.4,
+   "room with some sofas over here plus a"
+  ],
+  [
+   978.2,
+   "dining table over here and it's facing"
+  ],
+  [
+   980.3,
+   "the pool. Here's another view from the"
+  ],
+  [
+   981.9,
+   "dining table. Here's the bedroom. It's"
+  ],
+  [
+   983.6,
+   "facing the circular pool over here. This"
+  ],
+  [
+   986.0,
+   "is the only photo we have of the"
+  ],
+  [
+   987.5,
+   "bathroom and we don't really know where"
+  ],
+  [
+   989.1,
+   "this is and then here are some photos of"
+  ],
+  [
+   991.1,
+   "the exterior and then here's the"
+  ],
+  [
+   992.9,
+   "outside. Also note that the pool kind of"
+  ],
+  [
+   995.1,
+   "has a slanted wall over here. So I just"
+  ],
+  [
+   997.3,
+   "asked it to reconstruct the entire"
+  ],
+  [
+   998.8,
+   "building and interior using Blender."
+  ],
+  [
+   1000.9,
+   "Make sure everything is very detailed"
+  ],
+  [
+   1002.9,
+   "and faithful. Also program the camera"
+  ],
+  [
+   1005.0,
+   "path to fly through the property like a"
+  ],
+  [
+   1006.7,
+   "virtual tour. So this was super quick."
+  ],
+  [
+   1009.0,
+   "It only took like 21 minutes whereas the"
+  ],
+  [
+   1011.6,
+   "other Frontier models including GPT and"
+  ],
+  [
+   1013.5,
+   "Opus took like over an hour for this"
+  ],
+  [
+   1015.7,
+   "prompt. Now it looked kind of basic so I"
+  ],
+  [
+   1017.9,
+   "wrote add even more details and make it"
+  ],
+  [
+   1019.6,
+   "look as realistic and faithful as"
+  ],
+  [
+   1021.4,
+   "possible. The pillows on the sofa and"
+  ],
+  [
+   1023.7,
+   "bed especially need fixing. Currently"
+  ],
+  [
+   1025.9,
+   "they look too fake and simple and then"
+  ],
+  [
+   1028.1,
+   "afterwards here's my final result. So"
+  ],
+  [
+   1030.1,
+   "first of all it got the spatial"
+  ],
+  [
+   1031.4,
+   "arrangement of everything correct"
+  ],
+  [
+   1033.6,
+   "including the exterior. The sofa and the"
+  ],
+  [
+   1036.2,
+   "pillows also look great. The dining"
+  ],
+  [
+   1038.5,
+   "table also looks pretty much perfect"
+  ],
+  [
+   1040.7,
+   "including all the items and textures and"
+  ],
+  [
+   1043.1,
+   "the bedroom also looks great. It was"
+  ],
+  [
+   1045.2,
+   "even able to reconstruct the ceiling"
+  ],
+  [
+   1047.7,
+   "lights very well. So overall not a bad"
+  ],
+  [
+   1050.5,
+   "generation for just a mid-tier model."
+  ],
+  [
+   1052.8,
+   "Keep in mind Neon is supposed to be"
+  ],
+  [
+   1054.7,
+   "between carbon and hydrogen. It's not"
+  ],
+  [
+   1056.9,
+   "even meant to be their Frontier model"
+  ],
+  [
+   1059.0,
+   "but still it was able to render this"
+  ],
+  [
+   1060.6,
+   "extremely well and also very quickly. So"
+  ],
+  [
+   1063.0,
+   "that was using their agentic harness"
+  ],
+  [
+   1065.0,
+   "called anti-gravity but next let me also"
+  ],
+  [
+   1067.1,
+   "show you some examples just using the"
+  ],
+  [
+   1069.0,
+   "regular chat interface. Next it's time"
+  ],
+  [
+   1071.1,
+   "for your favorite test which is finding"
+  ],
+  [
+   1073.5,
+   "the frog. So I'm going to upload this"
+  ],
+  [
+   1075.5,
+   "image. There's a frog hidden somewhere"
+  ],
+  [
+   1077.7,
+   "in this image but I'm not even going to"
+  ],
+  [
+   1079.3,
+   "tell it that. I'm just going to ask it"
+  ],
+  [
+   1080.6,
+   "is there any animal in this image? If so"
+  ],
+  [
+   1082.6,
+   "identify and circle it and unfortunately"
+  ],
+  [
+   1085.0,
+   "it was not able to find the frog. In"
+  ],
+  [
+   1087.8,
+   "fact the problem I have with the online"
+  ],
+  [
+   1089.4,
+   "chat here is I can't even see its like"
+  ],
+  [
+   1092.0,
+   "thinking log. I'm not sure how it"
+  ],
+  [
+   1093.7,
+   "thought through this process, but"
+  ],
+  [
+   1095.0,
+   "anyways, it was not able to find any"
+  ],
+  [
+   1097.5,
+   "animal in this image. But I guess this"
+  ],
+  [
+   1099.7,
+   "is one of the strengths of Gemini"
+  ],
+  [
+   1101.3,
+   "models, which I'll talk about in a"
+  ],
+  [
+   1102.6,
+   "second, which is that if they don't know"
+  ],
+  [
+   1104.5,
+   "the answer, they will honestly say they"
+  ],
+  [
+   1106.4,
+   "don't know instead of making stuff up."
+  ],
+  [
+   1108.3,
+   "Next, let's see how good it is at"
+  ],
+  [
+   1109.9,
+   "identifying cancer. So I'm going to"
+  ],
+  [
+   1111.7,
+   "upload this photo of six different brain"
+  ],
+  [
+   1113.9,
+   "scans, each contain a very early stage"
+  ],
+  [
+   1116.5,
+   "of brain tumor. Some of them are even"
+  ],
+  [
+   1118.5,
+   "really hard for a human expert to"
+  ],
+  [
+   1120.2,
+   "detect. And here I just got to identify"
+  ],
+  [
+   1122.3,
+   "the types of tumors in each of the six"
+  ],
+  [
+   1123.9,
+   "images, if any. All right, so here is"
+  ],
+  [
+   1126.0,
+   "its answer. For the top left, it wrote"
+  ],
+  [
+   1128.3,
+   "suprasellar meningioma, which is"
+  ],
+  [
+   1130.4,
+   "correct. For the top middle, it said"
+  ],
+  [
+   1133.0,
+   "epineal region tumor, which is wrong."
+  ],
+  [
+   1135.8,
+   "For top right, it said multiple"
+  ],
+  [
+   1137.5,
+   "meningiomas, which is kind of right, so"
+  ],
+  [
+   1140.1,
+   "I'll give it like half a point for this"
+  ],
+  [
+   1141.7,
+   "one. For the bottom left, it wrote no"
+  ],
+  [
+   1143.8,
+   "tumor, which is wrong. Bottom middle, it"
+  ],
+  [
+   1145.9,
+   "wrote craniopharyngioma, which is wrong."
+  ],
+  [
+   1148.6,
+   "Bottom left, it also wrote"
+  ],
+  [
+   1150.0,
+   "craniopharyngioma, which is wrong. So it"
+  ],
+  [
+   1152.4,
+   "got 1.5 out of six correct, which is"
+  ],
+  [
+   1155.1,
+   "still pretty good. So keep in mind GPT"
+  ],
+  [
+   1157.3,
+   "6.2 Astra got zero correct. Even the"
+  ],
+  [
+   1160.6,
+   "best model, Fable 5.2, only got two"
+  ],
+  [
+   1163.4,
+   "correct. So it's pretty good. Next, here"
+  ],
+  [
+   1165.9,
+   "is a test on its deep research"
+  ],
+  [
+   1167.6,
+   "capabilities. So I wrote, describe the"
+  ],
+  [
+   1169.7,
+   "molecular drivers of this type of"
+  ],
+  [
+   1171.7,
+   "leukemia, discuss targeted therapy"
+  ],
+  [
+   1174.1,
+   "evolution, and compare resistance"
+  ],
+  [
+   1176.3,
+   "mechanisms and survival outcomes from"
+  ],
+  [
+   1178.5,
+   "recent longitudinal studies. So here is"
+  ],
+  [
+   1181.6,
+   "what I got. One immediate thing I don't"
+  ],
+  [
+   1183.9,
+   "like about this is it didn't include"
+  ],
+  [
+   1185.8,
+   "citations, so I can't like go and fact"
+  ],
+  [
+   1188.3,
+   "check where it got all this information"
+  ],
+  [
+   1190.2,
+   "from. Another thing I don't like about"
+  ],
+  [
+   1192.3,
+   "the Gemini models is they tend to be too"
+  ],
+  [
+   1194.6,
+   "verbose and not really to the point. So"
+  ],
+  [
+   1197.0,
+   "you can see a ton of this text is just"
+  ],
+  [
+   1198.6,
+   "really hard to read. I definitely prefer"
+  ],
+  [
+   1201.1,
+   "the response from GPT a bit more. And"
+  ],
+  [
+   1203.4,
+   "then here is a table comparing all these"
+  ],
+  [
+   1205.8,
+   "different drugs and their safety and"
+  ],
+  [
+   1207.4,
+   "efficacy. Again, none of these have"
+  ],
+  [
+   1209.1,
+   "citations, so this is not ideal. And"
+  ],
+  [
+   1211.5,
+   "then afterwards it talks about"
+  ],
+  [
+   1212.6,
+   "resistance mechanisms plus another table"
+  ],
+  [
+   1215.0,
+   "down here. And then here are some"
+  ],
+  [
+   1216.7,
+   "survival outcomes from longitudinal"
+  ],
+  [
+   1218.6,
+   "studies. There's no correct answer to"
+  ],
+  [
+   1220.3,
+   "this. Like all the top models can do"
+  ],
+  [
+   1222.1,
+   "deep research, but it really depends on"
+  ],
+  [
+   1224.1,
+   "what vibe you prefer. At least for me, I"
+  ],
+  [
+   1226.9,
+   "don't really like the writing style of"
+  ],
+  [
+   1229.5,
+   "the Gemini models. They're just too"
+  ],
+  [
+   1231.3,
+   "verbose and often not to the point. But"
+  ],
+  [
+   1233.7,
+   "let me know in the comments what you"
+  ],
+  [
+   1234.7,
+   "think. Finally, here is a test on how"
+  ],
+  [
+   1236.7,
+   "good it is at thinking up new ideas. So"
+  ],
+  [
+   1239.2,
+   "here's my prompt. Plastic waste is a"
+  ],
+  [
+   1241.0,
+   "global problem. Most plastic is not"
+  ],
+  [
+   1243.6,
+   "effectively recycled or broken down."
+  ],
+  [
+   1245.9,
+   "Propose three of your best novel"
+  ],
+  [
+   1247.9,
+   "solutions for addressing plastic waste"
+  ],
+  [
+   1250.4,
+   "at scale. It has to be highly scalable,"
+  ],
+  [
+   1252.7,
+   "cost competitive with current methods or"
+  ],
+  [
+   1255.1,
+   "virgin plastic production. It has to"
+  ],
+  [
+   1257.2,
+   "work effectively with mixed,"
+  ],
+  [
+   1258.9,
+   "contaminated, or other plastic types."
+  ],
+  [
+   1261.2,
+   "For each solution, include the"
+  ],
+  [
+   1263.2,
+   "following. So here is its answer. The"
+  ],
+  [
+   1265.5,
+   "first proposal is an inline reactive"
+  ],
+  [
+   1268.1,
+   "vitrimerization. So here it says instead"
+  ],
+  [
+   1270.6,
+   "of separating these plastics, you just"
+  ],
+  [
+   1273.0,
+   "mix everything together and feed them"
+  ],
+  [
+   1274.8,
+   "directly into this industrial twin screw"
+  ],
+  [
+   1277.3,
+   "reactive extruder alongside a small dose"
+  ],
+  [
+   1280.1,
+   "of some catalysts and some inexpensive"
+  ],
+  [
+   1282.3,
+   "alkaline scavengers. Here is why it"
+  ],
+  [
+   1284.5,
+   "meets the criteria and the key"
+  ],
+  [
+   1286.2,
+   "challenges. So feel free to pause it if"
+  ],
+  [
+   1288.4,
+   "you want to read the whole thing. So the"
+  ],
+  [
+   1290.2,
+   "next idea is electrified supercritical"
+  ],
+  [
+   1293.1,
+   "water refinery with in situ"
+  ],
+  [
+   1295.4,
+   "dechlorination. I have no idea what this"
+  ],
+  [
+   1297.8,
+   "means. Again, what I don't like about"
+  ],
+  [
+   1299.2,
+   "Gemini is it's kind of too verbose and"
+  ],
+  [
+   1301.5,
+   "it just likes to throw a ton of really"
+  ],
+  [
+   1303.3,
+   "complicated words at me. You can see the"
+  ],
+  [
+   1305.1,
+   "paragraphs are really long and detailed,"
+  ],
+  [
+   1306.8,
+   "where I prefer to be more concise and to"
+  ],
+  [
+   1309.2,
+   "the point. But anyways, here is how it"
+  ],
+  [
+   1310.8,
+   "works. Here's why it is so novel, and"
+  ],
+  [
+   1313.3,
+   "here are the key challenges. And then"
+  ],
+  [
+   1315.8,
+   "finally, the third idea is tandem"
+  ],
+  [
+   1318.1,
+   "abiotic biotic biological funneling"
+  ],
+  [
+   1320.6,
+   "cascade. What the hell is abiotic biotic"
+  ],
+  [
+   1323.6,
+   "biological funneling? But anyway, here"
+  ],
+  [
+   1325.6,
+   "is how it works. Here's why it is novel,"
+  ],
+  [
+   1328.3,
+   "and here are the key challenges plus"
+  ],
+  [
+   1330.7,
+   "near-term feasibility. Again, there's no"
+  ],
+  [
+   1332.4,
+   "right answer to this. It really depends"
+  ],
+  [
+   1334.3,
+   "on your subjective preference. Let me"
+  ],
+  [
+   1336.6,
+   "know in the comments below what you"
+  ],
+  [
+   1337.8,
+   "think of these three ideas. And then in"
+  ],
+  [
+   1340.0,
+   "addition to giving me a table down here,"
+  ],
+  [
+   1342.3,
+   "it also gives me a nice flowchart which"
+  ],
+  [
+   1344.7,
+   "visualizes the whole process. So those"
+  ],
+  [
+   1347.8,
+   "are my tests on Gemini 4 Neon. Finally,"
+  ],
+  [
+   1350.7,
+   "let's go over the usage of this. I can't"
+  ],
+  [
+   1352.9,
+   "see my usage per session, but as you can"
+  ],
+  [
+   1355.2,
+   "see here, I'm using the Google Ultra"
+  ],
+  [
+   1357.2,
+   "plan and from all my tests, it only used"
+  ],
+  [
+   1359.5,
+   "up around 11% of my weekly usage limit."
+  ],
+  [
+   1362.6,
+   "So this is very efficient. Keep in mind,"
+  ],
+  [
+   1364.9,
+   "this is just a mid-tier model that's"
+  ],
+  [
+   1367.0,
+   "supposed to be in between Gemini Carbon"
+  ],
+  [
+   1369.6,
+   "and Hydrogen. But if you look at these"
+  ],
+  [
+   1371.7,
+   "benchmarks across agentic coding,"
+  ],
+  [
+   1373.5,
+   "knowledge work, science and math,"
+  ],
+  [
+   1375.0,
+   "reasoning, etc., it even beats Opus 5.5"
+  ],
+  [
+   1378.3,
+   "and GPT 6.2 Soul, which is really"
+  ],
+  [
+   1380.9,
+   "impressive. Some really notable ones"
+  ],
+  [
+   1382.9,
+   "include this long context benchmark"
+  ],
+  [
+   1385.2,
+   "called Graph Walks, where it scored like"
+  ],
+  [
+   1387.1,
+   "95.2%, whereas Opus only got 67 and GPT"
+  ],
+  [
+   1391.3,
+   "6.2 only got 80. So this is a huge"
+  ],
+  [
+   1393.8,
+   "margin. If you look at this Artificial"
+  ],
+  [
+   1395.8,
+   "Analysis Index, then you can see that"
+  ],
+  [
+   1397.6,
+   "Gemini 4 Neon even beats Gemini 4"
+  ],
+  [
+   1400.3,
+   "Carbon, even though Carbon is meant to"
+  ],
+  [
+   1402.3,
+   "be a larger model. Note that it does"
+  ],
+  [
+   1404.3,
+   "indeed beat the best Opus as well as the"
+  ],
+  [
+   1406.5,
+   "best GPT 6.2 Soul. In terms of the time"
+  ],
+  [
+   1409.7,
+   "per task, it's actually not as fast as"
+  ],
+  [
+   1412.1,
+   "GPT 6.2 Astra, but it is faster than"
+  ],
+  [
+   1415.0,
+   "Opus and Claude Fable. Although from my"
+  ],
+  [
+   1417.2,
+   "experience, I do find that Gemini 4 Neon"
+  ],
+  [
+   1419.8,
+   "is just as fast as GPT 6.2. And then in"
+  ],
+  [
+   1422.9,
+   "terms of cost per task, it's quite"
+  ],
+  [
+   1424.7,
+   "affordable, still much cheaper than the"
+  ],
+  [
+   1426.8,
+   "Claude models. But if you use the extra"
+  ],
+  [
+   1429.1,
+   "high version, then it is more expensive"
+  ],
+  [
+   1431.2,
+   "than GPT 6.2 Astra, which is just really"
+  ],
+  [
+   1433.9,
+   "cost-effective. Like I mentioned in my"
+  ],
+  [
+   1435.6,
+   "last video, I think this latest GPT 6.2"
+  ],
+  [
+   1438.5,
+   "release isn't about achieving the"
+  ],
+  [
+   1440.9,
+   "highest intelligence. In fact, it seems"
+  ],
+  [
+   1442.7,
+   "pretty dumb and disappointing, but they"
+  ],
+  [
+   1444.5,
+   "did make it super cost-efficient. If you"
+  ],
+  [
+   1446.9,
+   "look at this omniscience accuracy score,"
+  ],
+  [
+   1449.1,
+   "you can see that Gemini 4 Neon scores a"
+  ],
+  [
+   1452.0,
+   "bit lower than the best Claude and GPT"
+  ],
+  [
+   1454.6,
+   "models. So this basically looks at how"
+  ],
+  [
+   1456.8,
+   "often it gets the answer factually"
+  ],
+  [
+   1458.7,
+   "correct. However, if you look at this"
+  ],
+  [
+   1460.6,
+   "hallucination rate benchmark, this"
+  ],
+  [
+   1462.2,
+   "measures how often a model will honestly"
+  ],
+  [
+   1464.5,
+   "say it doesn't know an answer if it"
+  ],
+  [
+   1466.4,
+   "doesn't know, rather than making stuff"
+  ],
+  [
+   1468.1,
+   "up. And as you can see, all three of the"
+  ],
+  [
+   1470.0,
+   "Gemini 4 models have the lowest"
+  ],
+  [
+   1472.2,
+   "hallucination rate, which is great."
+  ],
+  [
+   1474.3,
+   "Whereas the Claude and GPT models are"
+  ],
+  [
+   1476.1,
+   "all the way over here. So they are way"
+  ],
+  [
+   1478.2,
+   "more likely to hallucinate and make"
+  ],
+  [
+   1480.0,
+   "stuff up if they don't know the answer."
+  ],
+  [
+   1481.7,
+   "Here is Maze Bench, which as the name"
+  ],
+  [
+   1483.7,
+   "implies, looks at how good an AI is at"
+  ],
+  [
+   1486.0,
+   "navigating through mazes. And as you can"
+  ],
+  [
+   1487.9,
+   "see, Gemini 4 Neon is in fifth place."
+  ],
+  [
+   1490.9,
+   "Surprisingly, this even beats Gemini"
+  ],
+  [
+   1492.8,
+   "Carbon, which is all the way down here,"
+  ],
+  [
+   1494.7,
+   "but it still loses to Claude Fable and"
+  ],
+  [
+   1496.7,
+   "GPT 6.2. Now, interestingly, for Vending"
+  ],
+  [
+   1499.5,
+   "Bench, where the AI is put in basically"
+  ],
+  [
+   1501.7,
+   "a simulation and it needs to operate a"
+  ],
+  [
+   1503.6,
+   "virtual vending machine business, you"
+  ],
+  [
+   1505.9,
+   "can see that Gemini 4 Neon is actually"
+  ],
+  [
+   1508.2,
+   "ranked number one, even better than"
+  ],
+  [
+   1510.1,
+   "Carbon and the other models. If you look"
+  ],
+  [
+   1512.0,
+   "at Val's Index, which measures the"
+  ],
+  [
+   1513.6,
+   "model's performance across various"
+  ],
+  [
+   1515.3,
+   "knowledge work sectors, including"
+  ],
+  [
+   1517.3,
+   "finance, coding, legal, and so on, then"
+  ],
+  [
+   1520.2,
+   "Gemini 4 Neon is ranked number two, just"
+  ],
+  [
+   1523.1,
+   "slightly below Fable 5.2, but note that"
+  ],
+  [
+   1526.0,
+   "it's not even significantly different."
+  ],
+  [
+   1527.6,
+   "So they're kind of tied for number one,"
+  ],
+  [
+   1529.6,
+   "which is really impressive. Note that"
+  ],
+  [
+   1531.2,
+   "GPT 6.2 Astra is all the way down here."
+  ],
+  [
+   1534.3,
+   "Plus, look at how cheap this is compared"
+  ],
+  [
+   1536.4,
+   "to the other leading models. This is way"
+  ],
+  [
+   1538.9,
+   "cheaper. If you look at Kernel Bench,"
+  ],
+  [
+   1540.9,
+   "which measures how good an AI is at"
+  ],
+  [
+   1542.6,
+   "writing some really complicated"
+  ],
+  [
+   1544.0,
+   "low-level code for GPUs, you can see"
+  ],
+  [
+   1546.4,
+   "that Gemini 4 Neon is ranked number two,"
+  ],
+  [
+   1549.3,
+   "even beating the best Opus plus Gemini 4"
+  ],
+  [
+   1551.5,
+   "Carbon plus Fable and GPT 6.2 Astra. So"
+  ],
+  [
+   1554.8,
+   "this is really impressive. And if you"
+  ],
+  [
+   1556.4,
+   "look at Live Bench by Abacus AI, you can"
+  ],
+  [
+   1558.6,
+   "see that shockingly, Gemini 4 Neon is"
+  ],
+  [
+   1561.4,
+   "actually ranked number one. Plus, it"
+  ],
+  [
+   1563.5,
+   "leads by a huge margin. And these"
+  ],
+  [
+   1565.4,
+   "results are actually pretty accurate to"
+  ],
+  [
+   1567.7,
+   "what I got as well. So it's great at"
+  ],
+  [
+   1569.9,
+   "agentic coding and especially for"
+  ],
+  [
+   1571.7,
+   "browser use, as you can see from my"
+  ],
+  [
+   1573.9,
+   "Piano Duo example. And again, look at"
+  ],
+  [
+   1576.3,
+   "the cost of this, way cheaper than"
+  ],
+  [
+   1578.4,
+   "Claude Fable, which is in second place."
+  ],
+  [
+   1580.6,
+   "Finally, you might be wondering where"
+  ],
+  [
+   1582.1,
+   "you can use Gemini 4 Neon. So at the"
+  ],
+  [
+   1584.7,
+   "bottom of this page, it says Neon is"
+  ],
+  [
+   1586.8,
+   "available if you are a Pro or Ultra"
+  ],
+  [
+   1589.4,
+   "subscriber, which is great. So you can"
+  ],
+  [
+   1591.6,
+   "just go for the cheapest Pro plan to use"
+  ],
+  [
+   1593.9,
+   "Gemini Neon, whereas for Gemini Carbon,"
+  ],
+  [
+   1596.2,
+   "you need to subscribe to the Ultra plan,"
+  ],
+  [
+   1597.9,
+   "which is like over 100 bucks per month."
+  ],
+  [
+   1599.9,
+   "And of course, it's also available via"
+  ],
+  [
+   1601.6,
+   "their API and Google's AI Studio if"
+  ],
+  [
+   1604.1,
+   "you're on a paid plan. So, that sums up"
+  ],
+  [
+   1605.9,
+   "my review of Gemini 4 Neon. I was"
+  ],
+  [
+   1608.5,
+   "actually really impressed by this. Not"
+  ],
+  [
+   1610.9,
+   "only is this super intelligent and"
+  ],
+  [
+   1612.7,
+   "capable, but it's also incredibly"
+  ],
+  [
+   1614.5,
+   "efficient and fast. Let me know in the"
+  ],
+  [
+   1616.5,
+   "comments what you think of this. As"
+  ],
+  [
+   1618.1,
+   "always, I'll be on the lookout for the"
+  ],
+  [
+   1619.9,
+   "best and latest AI tools to share with"
+  ],
+  [
+   1622.3,
+   "you. So, if you enjoyed this video, make"
+  ],
+  [
+   1624.1,
+   "sure to like, comment, subscribe, and"
+  ],
+  [
+   1625.9,
+   "stay tuned for more content. There's so"
+  ],
+  [
+   1628.4,
+   "much going on, I might not be able to"
+  ],
+  [
+   1630.0,
+   "cover everything on my YouTube channel,"
+  ],
+  [
+   1632.0,
+   "so also be sure to follow me on X and"
+  ],
+  [
+   1634.6,
+   "subscribe to my free weekly newsletter"
+  ],
+  [
+   1637.2,
+   "for even more updates. I'll link to"
+  ],
+  [
+   1639.2,
+   "these in the description below. Thanks"
+  ],
+  [
+   1641.1,
+   "for watching and I'll see you in the"
+  ],
+  [
+   1642.8,
+   "next one."
+  ]
+ ],
+ "transcript_tries": 1,
+ "mentions": [
+  {
+   "name": "GPT 6.2 Astra",
+   "links": [
+    "https://youtu.be/rYsIpPP6QY4"
+   ],
+   "start": 187,
+   "end": 262,
+   "chapter_matched": false,
+   "excerpt": "Definitely way better than what I got from GPT 6.2 Astra, which I reviewed yesterday. And it only worked for 10 minutes, so this is incredibly efficient. All right, next, here's a fun test. Let's see if it can reverse engineer a video. So I'm going to upload this video which has various transitions and effects across different photos. So the first transition is a really fast zoom in and out. The second frame has some random shake effect followed by this Polaroid photo transition. And then the next frame has a chromatic aberration glitch effect. Afterwards, there's a cross zoom transition into the final frame. So I'm just going to upload this video and then ask it to basically reverse engineer these effects. And then for the new video, I'm just going to get it to alternate between these two images while applying those transitions and effects. Let's see if we can figure this out. All right, so it worked for 17 minutes and afterwards, here's the result. As you can see, it's able to get the transitions and effects pretty much perfectly. It's able to reverse engineer and apply these transitions and effects very well. The only minor error I can spot is the end transition where it's applying more of a radial zoom blur, which is kind of different from the original transition. But overall, it's still very good. So if you want to like reverse engineer any transition or effect from an existing video, you can"
+  },
+  {
+   "name": "Gemini Carbon review",
+   "links": [
+    "https://youtu.be/woWo80dPkVk"
+   ],
+   "start": 6,
+   "end": 81,
+   "chapter_matched": false,
+   "excerpt": "Released what seems to be an even better model, Gemini 1 Pro Neon. So I guess I got to cover that first before I go and play GTA 6. Anyway, in this video I'm going to test this through a series of really difficult prompts so you can see what it can and cannot do. Plus we're going to go over its specs, cost, performance, and benchmarks. Now even though Neon is meant to be like a mid-tier model in between Carbon and Hydrogen, it actually performs shockingly well, even beating the best Opus and GPT 6.2 across agentic coding, knowledge work, and science tasks. But benchmarks are quite boring, so let's first jump in with some demos. Now you could use this latest Neon model directly in the Gemini app or the online chat, but for the frontier models it's actually best to use this through an agentic harness, especially if you're getting it to do some really complex tasks that require multiple files and folders. And the best harness to use for Gemini is their very own Anti-Gravity. So that's mainly what I'm going to use in this video. Let's start with a really hard task testing its computer use capabilities. Now in the past I've already gotten AI to compose and perform a piano solo live using an online keyboard, but let's step up the difficulty. Here I'm going to get it to open two separate browsers, each with a different online piano, and then I'm"
+  },
+  {
+   "name": "Fable 5.2 review",
+   "links": [
+    "https://youtu.be/S7lpCyZSdJQ"
+   ],
+   "start": 190,
+   "end": 265,
+   "chapter_matched": false,
+   "excerpt": "What I got from GPT 6.2 Astra, which I reviewed yesterday. And it only worked for 10 minutes, so this is incredibly efficient. All right, next, here's a fun test. Let's see if it can reverse engineer a video. So I'm going to upload this video which has various transitions and effects across different photos. So the first transition is a really fast zoom in and out. The second frame has some random shake effect followed by this Polaroid photo transition. And then the next frame has a chromatic aberration glitch effect. Afterwards, there's a cross zoom transition into the final frame. So I'm just going to upload this video and then ask it to basically reverse engineer these effects. And then for the new video, I'm just going to get it to alternate between these two images while applying those transitions and effects. Let's see if we can figure this out. All right, so it worked for 17 minutes and afterwards, here's the result. As you can see, it's able to get the transitions and effects pretty much perfectly. It's able to reverse engineer and apply these transitions and effects very well. The only minor error I can spot is the end transition where it's applying more of a radial zoom blur, which is kind of different from the original transition. But overall, it's still very good. So if you want to like reverse engineer any transition or effect from an existing video, you can easily get Gemini Neon to do so. Next,"
+  },
+  {
+   "name": "Opus 5.5 review",
+   "links": [
+    "https://youtu.be/gX0L0aFA2xg"
+   ],
+   "start": 190,
+   "end": 265,
+   "chapter_matched": false,
+   "excerpt": "What I got from GPT 6.2 Astra, which I reviewed yesterday. And it only worked for 10 minutes, so this is incredibly efficient. All right, next, here's a fun test. Let's see if it can reverse engineer a video. So I'm going to upload this video which has various transitions and effects across different photos. So the first transition is a really fast zoom in and out. The second frame has some random shake effect followed by this Polaroid photo transition. And then the next frame has a chromatic aberration glitch effect. Afterwards, there's a cross zoom transition into the final frame. So I'm just going to upload this video and then ask it to basically reverse engineer these effects. And then for the new video, I'm just going to get it to alternate between these two images while applying those transitions and effects. Let's see if we can figure this out. All right, so it worked for 17 minutes and afterwards, here's the result. As you can see, it's able to get the transitions and effects pretty much perfectly. It's able to reverse engineer and apply these transitions and effects very well. The only minor error I can spot is the end transition where it's applying more of a radial zoom blur, which is kind of different from the original transition. But overall, it's still very good. So if you want to like reverse engineer any transition or effect from an existing video, you can easily get Gemini Neon to do so. Next,"
+  }
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797237378,
+  "results": [
+   {
+    "does": "GPT 6.2 Astra is a frontier large language model for agentic coding, knowledge work, science, and complex multi-step tasks.",
+    "said": "Says his GPT 6.2 Astra result, reviewed yesterday, was definitely worse than the competing model's output, which worked in 10 minutes and reverse-engineered video transitions almost perfectly in 17 minutes.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "knowledge work",
+     "science tasks",
+     "frontier model"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Gemini Carbon is a Google frontier large language model above mid-tier Neon, for agentic coding, knowledge work, and science tasks.",
+    "said": "Says mid-tier Neon, between Carbon and Hydrogen, shockingly beats the best Opus and GPT 6.2 on agentic coding, knowledge work and science, and recommends using it via Anti-Gravity for complex multi-file tasks.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "gemini",
+     "agentic coding",
+     "knowledge work",
+     "science tasks"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Fable 5.2 is a frontier large language model for agentic coding, knowledge work, science, and complex multi-step reasoning tasks.",
+    "said": "Shows a 17-minute video reverse-engineering demo matching fast zoom, shake, Polaroid, chromatic aberration glitch and cross-zoom transitions almost perfectly, after comparing it with his GPT 6.2 Astra result.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "video reverse engineering",
+     "agentic coding",
+     "frontier model",
+     "transitions"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Opus 5.5 is a frontier large language model for agentic coding, knowledge work, science, and complex multi-step reasoning tasks.",
+    "said": "Says Gemini Neon shockingly beats the best Opus on agentic coding, knowledge work and science, while the excerpt shows a 17-minute video reverse-engineering demo with near-perfect transitions.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "knowledge work",
+     "science tasks",
+     "frontier model"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
+}

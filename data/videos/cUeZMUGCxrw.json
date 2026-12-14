@@ -1,0 +1,2624 @@
+{
+ "id": "cUeZMUGCxrw",
+ "title": "New top local AI image generator is here!",
+ "upload_date": "20261020",
+ "timestamp": 1792466648,
+ "duration": 1315,
+ "description": "MOSS Image review & tutorial. How to use MOSS Image in ComfyUI. How to edit images with MOSS. Thanks to our sponsor Higgsfield. Try it today https://higgsfield.ai/s/theaisearch-rxYPHC\n\n#ai #aiart #imagegenerator #aitools #ainews #agi\n\nhttps://huggingface.co/Comfy-Org/MOSS-Image\nhttps://huggingface.co/lodestones/MOSS-Image-SFT-8-steps-dmd/blob/main/lora.safetensors\nhttps://huggingface.co/lodestones/Kromoss\nhttps://github.com/ostris/ai-toolkit\n\nAlso see\nComfyUI tutorial: https://youtu.be/g74Cq9Ip2ik\nKrea2 tutorial: https://x.com/aisearchio/status/2075660074308313598\nIdeogram4 tutorial: https://youtu.be/OA4gchz1Zcs\n\n00:00 MOSS Image intro\n00:37 Specs and demos\n02:14 MOSS Image vs Krea 2\n03:01 How to use MOSS in ComfyUI\n08:33 How to use layout control\n11:03 Higgsfield\n12:30 How to add loras\n15:20 Better checkpoints\n16:05 How to make it faster\n17:50 How to edit images\n20:28 How to train loras\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 37,
+   "title": "MOSS Image intro"
+  },
+  {
+   "start_time": 37,
+   "end_time": 134,
+   "title": "Specs and demos"
+  },
+  {
+   "start_time": 134,
+   "end_time": 181,
+   "title": "MOSS Image vs Krea 2"
+  },
+  {
+   "start_time": 181,
+   "end_time": 513,
+   "title": "How to use MOSS in ComfyUI"
+  },
+  {
+   "start_time": 513,
+   "end_time": 663,
+   "title": "How to use layout control"
+  },
+  {
+   "start_time": 663,
+   "end_time": 750,
+   "title": "Higgsfield"
+  },
+  {
+   "start_time": 750,
+   "end_time": 920,
+   "title": "How to add loras"
+  },
+  {
+   "start_time": 920,
+   "end_time": 965,
+   "title": "Better checkpoints"
+  },
+  {
+   "start_time": 965,
+   "end_time": 1070,
+   "title": "How to make it faster"
+  },
+  {
+   "start_time": 1070,
+   "end_time": 1228,
+   "title": "How to edit images"
+  },
+  {
+   "start_time": 1228,
+   "end_time": 1315,
+   "title": "How to train loras"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/cUeZMUGCxrw/hqdefault.jpg",
+ "view_count": 435202,
+ "transcript": [
+  [
+   0.0,
+   "Folks, we have a new open-source image"
+  ],
+  [
+   2.7,
+   "generator, and this is by far the best"
+  ],
+  [
+   5.2,
+   "image model in its weight class. This"
+  ],
+  [
+   7.5,
+   "has a ton of knowledge. It can generate"
+  ],
+  [
+   9.2,
+   "a ton of different things, including"
+  ],
+  [
+   10.6,
+   "really complex infographics and diagrams"
+  ],
+  [
+   13.1,
+   "with text. Plus, you can also generate"
+  ],
+  [
+   15.6,
+   "certain [clears throat] crops with this."
+  ],
+  [
+   16.9,
+   "And the best thing is this is really"
+  ],
+  [
+   18.5,
+   "tiny. You can even run this with 4 GB of"
+  ],
+  [
+   21.1,
+   "VRAM or less. So, it's called Moss"
+  ],
+  [
+   23.3,
+   "Image, and in this video, we're going to"
+  ],
+  [
+   24.8,
+   "go over some demos. And of course, I'm"
+  ],
+  [
+   26.3,
+   "going to show you how to install it,"
+  ],
+  [
+   27.7,
+   "plus how to customize it even further,"
+  ],
+  [
+   29.5,
+   "how to make this faster, how to make it"
+  ],
+  [
+   31.1,
+   "even better quality, how to even use"
+  ],
+  [
+   32.9,
+   "this for image editing, and more. So,"
+  ],
+  [
+   35.1,
+   "let's jump right in. First of all, let's"
+  ],
+  [
+   37.2,
+   "go over the specs of this. So, this is a"
+  ],
+  [
+   39.1,
+   "really small 5 billion parameter image"
+  ],
+  [
+   41.9,
+   "generator. So, the quantized versions of"
+  ],
+  [
+   44.0,
+   "this are small enough to fit on even"
+  ],
+  [
+   46.0,
+   "low-end consumer GPUs. Now, keep in mind"
+  ],
+  [
+   48.5,
+   "that this is just a text-to-image"
+  ],
+  [
+   50.3,
+   "generator, so you can't edit images"
+  ],
+  [
+   52.8,
+   "semantically using natural language like"
+  ],
+  [
+   55.4,
+   "when image 2.1 or Nano Banana. But later"
+  ],
+  [
+   58.2,
+   "in the video, I'm going to show you some"
+  ],
+  [
+   59.4,
+   "hacks to still get Moss to edit images."
+  ],
+  [
+   62.1,
+   "And the nice thing is this also supports"
+  ],
+  [
+   64.2,
+   "layout control. So, you can draw boxes"
+  ],
+  [
+   66.6,
+   "over your canvas to control the exact"
+  ],
+  [
+   69.0,
+   "composition of where things are in the"
+  ],
+  [
+   71.1,
+   "image. So, first of all, here are some"
+  ],
+  [
+   72.8,
+   "examples for your reference. Note that"
+  ],
+  [
+   74.6,
+   "this can generate very realistic images."
+  ],
+  [
+   77.2,
+   "It's also great at generating anime."
+  ],
+  [
+   79.4,
+   "It's also really good at different"
+  ],
+  [
+   81.4,
+   "artistic styles. You can also get it to"
+  ],
+  [
+   83.7,
+   "generate some super wide or tall images,"
+  ],
+  [
+   86.3,
+   "so it doesn't have to follow"
+  ],
+  [
+   87.5,
+   "conventional aspect ratios. Now, this"
+  ],
+  [
+   89.8,
+   "Moss image has incredible knowledge"
+  ],
+  [
+   92.1,
+   "packed in. So, here are some examples of"
+  ],
+  [
+   94.4,
+   "different celebrities that it knows"
+  ],
+  [
+   96.3,
+   "right out of the box. You don't even"
+  ],
+  [
+   97.8,
+   "need to add Laura's or reference images"
+  ],
+  [
+   99.6,
+   "for this. Or here are some examples of"
+  ],
+  [
+   102.2,
+   "anime characters that it knows. And then"
+  ],
+  [
+   104.4,
+   "here are some other examples of video"
+  ],
+  [
+   106.6,
+   "game characters. And then finally, here"
+  ],
+  [
+   108.6,
+   "are also some of my tests on various"
+  ],
+  [
+   111.1,
+   "brand names and car models. So, it's"
+  ],
+  [
+   113.4,
+   "really impressive how they jam-packed"
+  ],
+  [
+   115.3,
+   "all this knowledge into just 5 billion"
+  ],
+  [
+   117.6,
+   "parameters, and it's absolutely"
+  ],
+  [
+   119.9,
+   "incredible at generating text. So, the"
+  ],
+  [
+   122.8,
+   "following examples are completely"
+  ],
+  [
+   124.8,
+   "generated with Moss. So, you can easily"
+  ],
+  [
+   127.0,
+   "get it to generate like text diagrams or"
+  ],
+  [
+   129.1,
+   "infographics or other images with a ton"
+  ],
+  [
+   131.2,
+   "of different elements. Now, if we"
+  ],
+  [
+   133.1,
+   "compare this to the current leading open"
+  ],
+  [
+   136.0,
+   "text-to-image generator, Crea 2, then at"
+  ],
+  [
+   138.7,
+   "least from my initial tests, Crea 2 does"
+  ],
+  [
+   141.4,
+   "perform better, but this is expected"
+  ],
+  [
+   143.7,
+   "because Crea 2 is like more than twice"
+  ],
+  [
+   145.8,
+   "the size of Moss image. So, of course,"
+  ],
+  [
+   148.4,
+   "it'll be slightly better quality. But,"
+  ],
+  [
+   150.6,
+   "if you can't fit Crea 2 on your GPU, or"
+  ],
+  [
+   153.4,
+   "if you want to run images even faster,"
+  ],
+  [
+   155.3,
+   "then Moss image is by far the best model"
+  ],
+  [
+   158.2,
+   "in its weight class. It just seems to"
+  ],
+  [
+   159.8,
+   "have much better understanding and a lot"
+  ],
+  [
+   161.8,
+   "more flexibility than the closest"
+  ],
+  [
+   163.7,
+   "competitor, which is Z image, which is"
+  ],
+  [
+   165.7,
+   "still bigger at 6 billion parameters."
+  ],
+  [
+   168.0,
+   "But, at 5 billion parameters, you can"
+  ],
+  [
+   169.8,
+   "see that Moss image is incredibly"
+  ],
+  [
+   171.9,
+   "capable. So, if this is of interest to"
+  ],
+  [
+   174.1,
+   "you, next we are going to go over how to"
+  ],
+  [
+   176.6,
+   "install this and run it for free and"
+  ],
+  [
+   178.3,
+   "unlimited times offline on your"
+  ],
+  [
+   180.0,
+   "computer. Now, there are many ways you"
+  ],
+  [
+   182.1,
+   "can use Moss image locally on your"
+  ],
+  [
+   184.5,
+   "computer. But, one of the easiest and"
+  ],
+  [
+   186.3,
+   "most customizable ways to use it is with"
+  ],
+  [
+   188.5,
+   "a platform called ComfyUI. If you"
+  ],
+  [
+   190.4,
+   "haven't heard of this, this is like one"
+  ],
+  [
+   191.8,
+   "of the most popular and free platforms"
+  ],
+  [
+   193.9,
+   "for running open-source image, video,"
+  ],
+  [
+   195.7,
+   "and audio generators on your computer."
+  ],
+  [
+   198.0,
+   "In fact, if you're not familiar with it,"
+  ],
+  [
+   199.7,
+   "see this video first where I go over how"
+  ],
+  [
+   201.9,
+   "to install and use ComfyUI. Now,"
+  ],
+  [
+   204.3,
+   "assuming you do have ComfyUI installed,"
+  ],
+  [
+   206.4,
+   "the first step is to update it to the"
+  ],
+  [
+   208.2,
+   "latest version. Now, for me, I'm using"
+  ],
+  [
+   209.9,
+   "the Windows portable version, which is"
+  ],
+  [
+   211.4,
+   "the recommended version, and I'm simply"
+  ],
+  [
+   213.5,
+   "going to click into this update folder,"
+  ],
+  [
+   215.4,
+   "and then click on update comfyui.bat,"
+  ],
+  [
+   217.6,
+   "and this is going to open up a terminal"
+  ],
+  [
+   219.4,
+   "to update my ComfyUI to the latest"
+  ],
+  [
+   221.5,
+   "version. So, let's give it a few minutes"
+  ],
+  [
+   223.1,
+   "to run this. All right, afterwards,"
+  ],
+  [
+   224.7,
+   "let's press any key to continue to"
+  ],
+  [
+   227.0,
+   "automatically exit the terminal, and"
+  ],
+  [
+   228.8,
+   "next we can proceed to open up ComfyUI."
+  ],
+  [
+   231.2,
+   "So, let me start that up. Afterwards,"
+  ],
+  [
+   233.4,
+   "simply click on templates in the left"
+  ],
+  [
+   235.8,
+   "sidebar and then at the top here type in"
+  ],
+  [
+   237.8,
+   "moss and you should see these moss image"
+  ],
+  [
+   240.6,
+   "workflows. Now, note that there are"
+  ],
+  [
+   242.2,
+   "actually two different versions of moss"
+  ],
+  [
+   244.6,
+   "image. There's a moss image SFT which is"
+  ],
+  [
+   247.3,
+   "specialized for image generation and"
+  ],
+  [
+   249.3,
+   "then there's also a moss image base"
+  ],
+  [
+   251.5,
+   "which is more for training and"
+  ],
+  [
+   253.2,
+   "fine-tuning it further. So, if you're"
+  ],
+  [
+   255.0,
+   "just generating images, I would highly"
+  ],
+  [
+   256.9,
+   "recommend you just go with this moss"
+  ],
+  [
+   258.8,
+   "image workflow. So, let me show you that"
+  ],
+  [
+   260.3,
+   "really quickly. I'm also going to go"
+  ],
+  [
+   261.7,
+   "over this layout guided workflow"
+  ],
+  [
+   264.2,
+   "afterwards which allows you to control"
+  ],
+  [
+   266.6,
+   "the composition of your image with"
+  ],
+  [
+   268.0,
+   "bounding boxes. But for now, let's just"
+  ],
+  [
+   270.0,
+   "click on this text-to-image workflow and"
+  ],
+  [
+   272.4,
+   "you should see this. Now, at the start"
+  ],
+  [
+   274.8,
+   "you might see some missing models. So,"
+  ],
+  [
+   277.3,
+   "you can simply click on download over"
+  ],
+  [
+   279.3,
+   "here for it to automatically download"
+  ],
+  [
+   281.1,
+   "the model. But what I like to do instead"
+  ],
+  [
+   282.7,
+   "is actually go to the folder and"
+  ],
+  [
+   284.4,
+   "manually select the right model to"
+  ],
+  [
+   286.1,
+   "download. So, let me show you that"
+  ],
+  [
+   287.4,
+   "really quickly. I'm going to link to"
+  ],
+  [
+   289.0,
+   "this page in the description below."
+  ],
+  [
+   291.0,
+   "First, we need to click into diffusion"
+  ],
+  [
+   292.6,
+   "models and again, note that here there"
+  ],
+  [
+   294.4,
+   "are two types of moss image models."
+  ],
+  [
+   296.4,
+   "There's the base model which is mostly"
+  ],
+  [
+   298.0,
+   "used for training and fine-tuning. So,"
+  ],
+  [
+   300.3,
+   "if you're just using it for image"
+  ],
+  [
+   302.1,
+   "generation, I would highly recommend the"
+  ],
+  [
+   303.9,
+   "SFT models instead. There are two"
+  ],
+  [
+   306.0,
+   "different versions of this. There's a"
+  ],
+  [
+   307.3,
+   "full BF16 version which is 10 GB."
+  ],
+  [
+   310.0,
+   "So, this would be higher quality but"
+  ],
+  [
+   311.7,
+   "it's also like almost two times larger"
+  ],
+  [
+   313.8,
+   "than the other one which is a more"
+  ],
+  [
+   315.3,
+   "compressed int8 conv rot version. This"
+  ],
+  [
+   317.6,
+   "has slightly lower quality but this can"
+  ],
+  [
+   319.8,
+   "fit with lower VRAM. So, it depends how"
+  ],
+  [
+   321.5,
+   "much VRAM you have. If you have over 8"
+  ],
+  [
+   323.9,
+   "GB, then you could try this full BF16"
+  ],
+  [
+   326.7,
+   "version for better quality. Anyway, for"
+  ],
+  [
+   328.8,
+   "me I'm going to download this int8 conv"
+  ],
+  [
+   331.0,
+   "rot version. So, let me click download"
+  ],
+  [
+   333.3,
+   "and this goes in ComfyUI in models and"
+  ],
+  [
+   336.2,
+   "then in diffusion models. Let's click"
+  ],
+  [
+   338.2,
+   "save. All right, afterwards we also need"
+  ],
+  [
+   340.1,
+   "to download the text encoder. So, let me"
+  ],
+  [
+   342.0,
+   "click on that. And then here we are"
+  ],
+  [
+   343.8,
+   "given three different versions. There's"
+  ],
+  [
+   345.8,
+   "a full BF16 one followed by a"
+  ],
+  [
+   347.8,
+   "medium-sized INT8 one, and then an even"
+  ],
+  [
+   350.1,
+   "smaller W4A8 one. Now, of course, the"
+  ],
+  [
+   353.2,
+   "biggest one gives you the best quality,"
+  ],
+  [
+   355.3,
+   "but you'll need more VRAM to fit this."
+  ],
+  [
+   357.3,
+   "For me, I'm just going to go with the"
+  ],
+  [
+   358.4,
+   "smallest one. This is still pretty good"
+  ],
+  [
+   360.4,
+   "quality. So, I'm going to click on"
+  ],
+  [
+   361.8,
+   "download, and this goes in ComfyUI in"
+  ],
+  [
+   364.4,
+   "models, and then in text encoders. Let's"
+  ],
+  [
+   367.2,
+   "click save. And then finally, we also"
+  ],
+  [
+   369.2,
+   "need to download the VAE for this. So,"
+  ],
+  [
+   371.4,
+   "let me click into this folder, and"
+  ],
+  [
+   373.3,
+   "again, we have two different versions."
+  ],
+  [
+   375.0,
+   "There's a full version, and then a"
+  ],
+  [
+   376.3,
+   "smaller version, which is 250 MB. I'm"
+  ],
+  [
+   378.8,
+   "just going to download the smaller one."
+  ],
+  [
+   380.2,
+   "So, this goes in ComfyUI in models, and"
+  ],
+  [
+   383.1,
+   "then in VAE. Let's click save. All"
+  ],
+  [
+   385.4,
+   "right, after downloading everything,"
+  ],
+  [
+   387.0,
+   "simply press R to refresh your model"
+  ],
+  [
+   389.5,
+   "list, and then down here, let's click on"
+  ],
+  [
+   391.8,
+   "the drop down and select the appropriate"
+  ],
+  [
+   393.8,
+   "model. So, for the first drop down, let"
+  ],
+  [
+   395.6,
+   "me select a MOS image model that I"
+  ],
+  [
+   397.3,
+   "downloaded, and then for the clip, I'm"
+  ],
+  [
+   399.6,
+   "going to select this coin 3.5 9B, and"
+  ],
+  [
+   403.2,
+   "then for the VAE, I'm going to select"
+  ],
+  [
+   405.4,
+   "flux to small. And that's pretty much"
+  ],
+  [
+   407.5,
+   "it. So, let's walk through this really"
+  ],
+  [
+   409.0,
+   "quickly. Here is where we set the aspect"
+  ],
+  [
+   411.2,
+   "ratio, and then here's the megapixels."
+  ],
+  [
+   413.1,
+   "So, a square image at 1 megapixel is"
+  ],
+  [
+   415.6,
+   "roughly 1024 by 1024. And then over here"
+  ],
+  [
+   418.7,
+   "is where we would enter your prompt"
+  ],
+  [
+   421.0,
+   "describing the image. And if we set this"
+  ],
+  [
+   423.4,
+   "toggle to true, it's basically going to"
+  ],
+  [
+   425.5,
+   "enhance your prompt further, and in"
+  ],
+  [
+   427.4,
+   "theory, this should help you generate a"
+  ],
+  [
+   429.1,
+   "better looking image. And then over here"
+  ],
+  [
+   431.3,
+   "is where we would enter a negative"
+  ],
+  [
+   433.0,
+   "prompt describing all the things you"
+  ],
+  [
+   434.5,
+   "want to exclude from your image. And"
+  ],
+  [
+   437.3,
+   "then down here are the standard sampler"
+  ],
+  [
+   439.6,
+   "settings. So, the first one is the seed."
+  ],
+  [
+   441.9,
+   "This is basically the unique ID of your"
+  ],
+  [
+   443.9,
+   "image. If you set all the settings the"
+  ],
+  [
+   445.6,
+   "same, plus you use the same prompt, and"
+  ],
+  [
+   447.6,
+   "the same seed, you're going to get the"
+  ],
+  [
+   448.9,
+   "exact same image as before. If you want"
+  ],
+  [
+   451.1,
+   "to keep the exact same prompt, but"
+  ],
+  [
+   452.8,
+   "generate a different looking image, then"
+  ],
+  [
+   454.8,
+   "you can just change the seed to another"
+  ],
+  [
+   456.1,
+   "number to generate a slightly different"
+  ],
+  [
+   458.0,
+   "image. And then the number of steps is"
+  ],
+  [
+   459.5,
+   "basically how many, well, steps it takes"
+  ],
+  [
+   461.8,
+   "to generate the image. In general, the"
+  ],
+  [
+   463.6,
+   "more steps you use, the higher quality"
+  ],
+  [
+   466.1,
+   "it'll get, but it tends to not make much"
+  ],
+  [
+   468.0,
+   "difference after like 40 to 50 steps."
+  ],
+  [
+   470.5,
+   "And of course, the more steps you use,"
+  ],
+  [
+   472.0,
+   "the longer it'll take to generate the"
+  ],
+  [
+   473.6,
+   "image. And then the CFG is basically how"
+  ],
+  [
+   475.6,
+   "literally you want the AI to follow your"
+  ],
+  [
+   478.0,
+   "prompts. So, if you find that your image"
+  ],
+  [
+   480.1,
+   "is not following your prompt exactly,"
+  ],
+  [
+   482.1,
+   "you can try bumping up the CFG to a"
+  ],
+  [
+   484.3,
+   "higher value. And then for the sampler"
+  ],
+  [
+   486.1,
+   "and scheduler, this is basically the"
+  ],
+  [
+   487.8,
+   "algorithm used to generate the image."
+  ],
+  [
+   490.1,
+   "There are a ton of different sampler and"
+  ],
+  [
+   491.8,
+   "scheduler types, so feel free to play"
+  ],
+  [
+   493.8,
+   "around with these. I'm just going to go"
+  ],
+  [
+   495.2,
+   "with the default, and that's about it."
+  ],
+  [
+   497.2,
+   "So, let me press run, and let's see how"
+  ],
+  [
+   499.7,
+   "long this takes on my GPU. Note that I'm"
+  ],
+  [
+   501.9,
+   "using an RTX 5000 data, which only has"
+  ],
+  [
+   504.4,
+   "16 GB of VRAM. All right, that was"
+  ],
+  [
+   506.7,
+   "pretty quick. It only took around 25"
+  ],
+  [
+   508.8,
+   "seconds to generate this. And here's our"
+  ],
+  [
+   510.8,
+   "result. So, pretty simple, that's text"
+  ],
+  [
+   512.9,
+   "to image. Next, let me pull up templates"
+  ],
+  [
+   514.9,
+   "again, and again at the top, I'm going"
+  ],
+  [
+   516.5,
+   "to type in moss, and next I'm going to"
+  ],
+  [
+   518.7,
+   "show you how to control"
+  ],
+  [
+   520.8,
+   "using bounding boxes. Again, there are"
+  ],
+  [
+   522.8,
+   "two different workflows you can choose"
+  ],
+  [
+   524.2,
+   "from. One is using the base model, which"
+  ],
+  [
+   526.2,
+   "is mostly used for fine-tuning, so if"
+  ],
+  [
+   528.0,
+   "you just want to generate images, then I"
+  ],
+  [
+   530.0,
+   "would go with this one. So, let me click"
+  ],
+  [
+   532.0,
+   "on this. Here's what the workflow looks"
+  ],
+  [
+   533.7,
+   "like. If you followed my instructions"
+  ],
+  [
+   535.8,
+   "for the previous workflow, then you"
+  ],
+  [
+   537.3,
+   "should already have all the models"
+  ],
+  [
+   538.8,
+   "downloaded over here. Now, one thing to"
+  ],
+  [
+   540.8,
+   "note is that some of you might see this"
+  ],
+  [
+   543.0,
+   "message, bounding boxes node 2.0 only."
+  ],
+  [
+   546.0,
+   "So, if you see this, what you need to do"
+  ],
+  [
+   547.5,
+   "is to click on settings in the lower"
+  ],
+  [
+   549.5,
+   "left corner, and then at the top here,"
+  ],
+  [
+   551.4,
+   "toggle this to enable nodes 2.0. So, let"
+  ],
+  [
+   554.5,
+   "me toggle this, and then afterwards, you"
+  ],
+  [
+   556.7,
+   "should see this bounding box layout like"
+  ],
+  [
+   559.1,
+   "this. All right, next let's go over the"
+  ],
+  [
+   561.0,
+   "settings. So, let's start with this one."
+  ],
+  [
+   563.6,
+   "Again, here's where we would select the"
+  ],
+  [
+   565.0,
+   "resolution in megapixels. And then over"
+  ],
+  [
+   567.5,
+   "here is where we can control the"
+  ],
+  [
+   570.2,
+   "composition of your image using bounding"
+  ],
+  [
+   572.0,
+   "boxes. So, after you draw a box, you can"
+  ],
+  [
+   574.1,
+   "also move elements around, or click on"
+  ],
+  [
+   576.4,
+   "it and press delete to delete the"
+  ],
+  [
+   577.9,
+   "element. In fact, let me press on clear"
+  ],
+  [
+   580.0,
+   "all so we can start from scratch. Let me"
+  ],
+  [
+   582.3,
+   "draw something over here and then write"
+  ],
+  [
+   585.0,
+   "a beautiful woman wearing a bikini"
+  ],
+  [
+   586.8,
+   "sitting on a sofa. So, let's have a red"
+  ],
+  [
+   589.1,
+   "sofa over here. I'm going to write red"
+  ],
+  [
+   592.2,
+   "sofa and then let me draw another"
+  ],
+  [
+   594.2,
+   "element over here. Let's write coffee"
+  ],
+  [
+   596.8,
+   "table with house plants. Let me drag"
+  ],
+  [
+   599.9,
+   "another element over here and write her"
+  ],
+  [
+   602.9,
+   "right foot lifted up. And then let me"
+  ],
+  [
+   605.4,
+   "drag another element over here and let's"
+  ],
+  [
+   608.2,
+   "write a window with a T-Rex outside. Let"
+  ],
+  [
+   613.2,
+   "me also drag another one here and let me"
+  ],
+  [
+   615.8,
+   "put it here and then write her hand"
+  ],
+  [
+   618.1,
+   "holding a can of Coke. And then let's"
+  ],
+  [
+   621.1,
+   "also add a Naruto poster on the wall."
+  ],
+  [
+   624.8,
+   "Let's write a Naruto poster on the wall"
+  ],
+  [
+   627.0,
+   "and then over here is where we would add"
+  ],
+  [
+   629.0,
+   "a description of the entire image. So,"
+  ],
+  [
+   631.3,
+   "I'm going to write something like this"
+  ],
+  [
+   633.0,
+   "and that's pretty much it. And then here"
+  ],
+  [
+   634.6,
+   "we have the same settings as before such"
+  ],
+  [
+   636.4,
+   "as the seed, number of steps, CFG, etc."
+  ],
+  [
+   639.1,
+   "So, let me press run and let's see what"
+  ],
+  [
+   641.5,
+   "we get. All right, and here's what we"
+  ],
+  [
+   643.8,
+   "get. Indeed, we have a woman wearing a"
+  ],
+  [
+   645.8,
+   "bikini. She is holding a can of Coke. By"
+  ],
+  [
+   648.0,
+   "the way, the Coke logo is actually"
+  ],
+  [
+   649.2,
+   "correct, but it's just in Chinese. Her"
+  ],
+  [
+   651.2,
+   "right foot is over here plus we have a"
+  ],
+  [
+   652.7,
+   "red sofa, a coffee table with house"
+  ],
+  [
+   654.6,
+   "plants, Naruto poster in the background"
+  ],
+  [
+   656.6,
+   "plus a T-Rex outside the window."
+  ],
+  [
+   658.6,
+   "Everything is exactly as I prompted. So,"
+  ],
+  [
+   661.5,
+   "that's how you can use Moss image with"
+  ],
+  [
+   663.8,
+   "this layout control. If you're doing any"
+  ],
+  [
+   666.1,
+   "type of content creation, definitely"
+  ],
+  [
+   668.2,
+   "check out Higgsfield, the sponsor of"
+  ],
+  [
+   670.3,
+   "this video. They just launched"
+  ],
+  [
+   672.0,
+   "Higgsfield Katana, which is a new AI"
+  ],
+  [
+   674.0,
+   "video editing tool that works directly"
+  ],
+  [
+   676.2,
+   "inside Cloud, allowing you to recreate"
+  ],
+  [
+   678.4,
+   "almost any viral video with your own"
+  ],
+  [
+   680.2,
+   "characters, products, or footage. And"
+  ],
+  [
+   682.2,
+   "the best part is you don't need any"
+  ],
+  [
+   683.6,
+   "video editing skills. For example, let's"
+  ],
+  [
+   685.9,
+   "say you find a really cool clip on"
+  ],
+  [
+   687.8,
+   "TikTok or Instagram and you want to"
+  ],
+  [
+   689.6,
+   "recreate it with yourself as the main"
+  ],
+  [
+   691.4,
+   "character. Simply upload the reference"
+  ],
+  [
+   693.4,
+   "video along with a few photos of"
+  ],
+  [
+   695.1,
+   "yourself and tell Claude to recreate it"
+  ],
+  [
+   697.3,
+   "using Katana. It automatically recreates"
+  ],
+  [
+   699.5,
+   "the original video shot by shot,"
+  ],
+  [
+   701.5,
+   "including the camera movements,"
+  ],
+  [
+   702.9,
+   "transitions, colors, text, and even the"
+  ],
+  [
+   705.0,
+   "audio. But, you can swap the character,"
+  ],
+  [
+   706.8,
+   "objects, or background, or edit whatever"
+  ],
+  [
+   708.9,
+   "you want. What's really impressive is"
+  ],
+  [
+   710.8,
+   "how it works behind the scenes. Claude"
+  ],
+  [
+   712.8,
+   "analyzes the reference video and figures"
+  ],
+  [
+   715.0,
+   "out how to recreate every shot."
+  ],
+  [
+   717.0,
+   "Higgsfield then generates any missing"
+  ],
+  [
+   718.8,
+   "footage and automatically puts"
+  ],
+  [
+   720.5,
+   "everything together into a finished"
+  ],
+  [
+   722.2,
+   "video. You can also choose from a"
+  ],
+  [
+   723.8,
+   "library of ready-made presets, including"
+  ],
+  [
+   726.2,
+   "cinematic action scenes, anime style"
+  ],
+  [
+   728.4,
+   "edits, travel montages, and more. And if"
+  ],
+  [
+   731.1,
+   "you want to experiment, you can create"
+  ],
+  [
+   732.8,
+   "multiple versions of the same video"
+  ],
+  [
+   734.6,
+   "using different people, products, or"
+  ],
+  [
+   736.4,
+   "images. So, if you want to create"
+  ],
+  [
+   738.1,
+   "content at scale, Higgsfield Katana"
+  ],
+  [
+   740.4,
+   "makes the entire process incredibly"
+  ],
+  [
+   742.5,
+   "easy. Just connect Higgsfield to Claude,"
+  ],
+  [
+   744.9,
+   "type {slash} Katana, and start creating."
+  ],
+  [
+   747.6,
+   "Check it out using the link in the"
+  ],
+  [
+   749.0,
+   "description below. Now, Moss image is"
+  ],
+  [
+   751.4,
+   "already really flexible. It has an"
+  ],
+  [
+   753.3,
+   "incredible understanding of different"
+  ],
+  [
+   755.1,
+   "art styles and characters, but you can"
+  ],
+  [
+   757.1,
+   "also add Laura's on top of this for even"
+  ],
+  [
+   759.5,
+   "more flexibility. If you're not familiar"
+  ],
+  [
+   761.7,
+   "with the term Laura, it's basically a"
+  ],
+  [
+   763.3,
+   "smaller fine-tune that you add on top of"
+  ],
+  [
+   765.7,
+   "your workflow to, for example, add a"
+  ],
+  [
+   767.7,
+   "certain character or effect or art style"
+  ],
+  [
+   770.4,
+   "to your image. For example, there's a"
+  ],
+  [
+   772.6,
+   "Laura for Chainsaw Man, there's another"
+  ],
+  [
+   774.5,
+   "Laura for this Re:Zero anime style,"
+  ],
+  [
+   776.7,
+   "there's a Laura for pale skin and"
+  ],
+  [
+   778.2,
+   "redheads, another one for realistic"
+  ],
+  [
+   780.3,
+   "skin, and then here are some different"
+  ],
+  [
+   782.1,
+   "anime styles. For me, I'm going to try"
+  ],
+  [
+   784.0,
+   "this ink style Laura, so let me first"
+  ],
+  [
+   786.6,
+   "click on download, and this goes in"
+  ],
+  [
+   788.4,
+   "ComfyUI in models, and then in Laura's."
+  ],
+  [
+   791.6,
+   "Let's click save. Now, you can add"
+  ],
+  [
+   793.4,
+   "Laura's to both the regular"
+  ],
+  [
+   795.9,
+   "text-to-image workflow, as well as this"
+  ],
+  [
+   798.0,
+   "layout control workflow. So, I'm going"
+  ],
+  [
+   799.8,
+   "to show you how to do it for both. Let"
+  ],
+  [
+   802.0,
+   "me just show you the regular"
+  ],
+  [
+   803.4,
+   "text-to-image workflow first, so over"
+  ],
+  [
+   805.6,
+   "here, simply click on enter subgraph,"
+  ],
+  [
+   807.9,
+   "and you should see this. Basically, you"
+  ],
+  [
+   809.8,
+   "just need to place the Laura load before"
+  ],
+  [
+   812.4,
+   "this model input for the case sampler."
+  ],
+  [
+   814.7,
+   "So, I'm going to click anywhere on the"
+  ],
+  [
+   816.0,
+   "interface and then type in Laura and I'm"
+  ],
+  [
+   818.8,
+   "just going to choose this first load"
+  ],
+  [
+   820.2,
+   "Laura node. And let me place it here and"
+  ],
+  [
+   822.8,
+   "then I'm just going to drag this over"
+  ],
+  [
+   825.5,
+   "here and then connect the output back to"
+  ],
+  [
+   827.6,
+   "the case sampler. And then here I can"
+  ],
+  [
+   829.2,
+   "click on the drop down and select this"
+  ],
+  [
+   831.1,
+   "ink Laura which I just downloaded. And"
+  ],
+  [
+   833.0,
+   "then here I can select the strength or"
+  ],
+  [
+   835.2,
+   "basically how much influence I want the"
+  ],
+  [
+   837.0,
+   "Laura to have on the image. Let's set it"
+  ],
+  [
+   839.4,
+   "to 100%. Now, to go back to the"
+  ],
+  [
+   841.4,
+   "workflow, simply press the escape key"
+  ],
+  [
+   843.6,
+   "and that's pretty much it. One last"
+  ],
+  [
+   845.4,
+   "thing is that for most Laura's, it"
+  ],
+  [
+   847.6,
+   "actually requires some trigger words. In"
+  ],
+  [
+   850.0,
+   "this case for the ink Laura, I need to"
+  ],
+  [
+   852.0,
+   "enter these trigger words into my prompt"
+  ],
+  [
+   854.7,
+   "in order to actually, well, trigger the"
+  ],
+  [
+   856.7,
+   "Laura. So, back here in my prompt, let"
+  ],
+  [
+   858.8,
+   "me paste in the trigger words over here."
+  ],
+  [
+   860.9,
+   "Let me also get rid of any related"
+  ],
+  [
+   862.8,
+   "photography keywords down here. And then"
+  ],
+  [
+   865.1,
+   "let's press run. All right, here's what"
+  ],
+  [
+   866.9,
+   "we got. Now, we can also do the same"
+  ],
+  [
+   868.9,
+   "thing for this layout control workflow."
+  ],
+  [
+   871.8,
+   "So, again, for this node, simply click"
+  ],
+  [
+   874.0,
+   "on enter subgraph and then again, we"
+  ],
+  [
+   875.8,
+   "just need to add a load Laura node"
+  ],
+  [
+   878.6,
+   "before this model input in the case"
+  ],
+  [
+   880.3,
+   "sampler. So, I'm going to double click"
+  ],
+  [
+   882.2,
+   "anywhere and then type in Laura and then"
+  ],
+  [
+   884.4,
+   "I'm going to select load Laura and let"
+  ],
+  [
+   886.0,
+   "me just place it here and then connect"
+  ],
+  [
+   888.2,
+   "the model to here and then connect this"
+  ],
+  [
+   890.7,
+   "back to the case sampler. And again, I'm"
+  ],
+  [
+   892.3,
+   "going to select this Sumi ink one. And"
+  ],
+  [
+   895.1,
+   "then back here, instead of realistic"
+  ],
+  [
+   897.0,
+   "photo, I'm going to paste in these"
+  ],
+  [
+   898.8,
+   "trigger words and then press run. And"
+  ],
+  [
+   900.8,
+   "here is what we get. So, you can see how"
+  ],
+  [
+   903.4,
+   "it applied this ink splatter art style"
+  ],
+  [
+   906.0,
+   "from the Laura on to my photo. Now, not"
+  ],
+  [
+   908.3,
+   "only can you add Laura's, but if you"
+  ],
+  [
+   909.8,
+   "want even better image quality and"
+  ],
+  [
+   911.8,
+   "consistency, keep in mind that these"
+  ],
+  [
+   913.9,
+   "original moss image models are the worst"
+  ],
+  [
+   916.4,
+   "it's going to get. In fact, people are"
+  ],
+  [
+   918.3,
+   "already fine tuning full moss"
+  ],
+  [
+   920.4,
+   "checkpoints. For example, we have this"
+  ],
+  [
+   922.4,
+   "new one called Chromos, and as you can"
+  ],
+  [
+   924.4,
+   "see from some of these examples, it just"
+  ],
+  [
+   926.3,
+   "looks a lot better and more consistent"
+  ],
+  [
+   928.6,
+   "than the base Moss image model. So, to"
+  ],
+  [
+   931.2,
+   "use this, you just need to download the"
+  ],
+  [
+   933.0,
+   "checkpoint for this. So, for example,"
+  ],
+  [
+   934.7,
+   "let me click into files and versions,"
+  ],
+  [
+   936.5,
+   "and then diffusion models. And again, we"
+  ],
+  [
+   938.6,
+   "can choose between the full BF16 one or"
+  ],
+  [
+   940.8,
+   "this smaller INT8 version. So, I'm going"
+  ],
+  [
+   943.2,
+   "to download this one, and like the full"
+  ],
+  [
+   945.5,
+   "Moss model, this also goes in models and"
+  ],
+  [
+   948.1,
+   "then in diffusion models. Let's click"
+  ],
+  [
+   950.1,
+   "save. And then afterwards, back in your"
+  ],
+  [
+   952.6,
+   "ComfyUI workflow, for the unit model,"
+  ],
+  [
+   954.6,
+   "simply select this new Chromos model."
+  ],
+  [
+   957.4,
+   "It's as simple as that. So, those were"
+  ],
+  [
+   959.0,
+   "some ways to use some custom models to"
+  ],
+  [
+   961.0,
+   "improve the quality of your generations."
+  ],
+  [
+   963.8,
+   "Now, for me, Moss image already runs"
+  ],
+  [
+   965.6,
+   "really quickly. It only takes me like 30"
+  ],
+  [
+   967.6,
+   "seconds to generate an image, but let me"
+  ],
+  [
+   969.4,
+   "show you how to speed this up even more"
+  ],
+  [
+   971.3,
+   "by like three to four times. So, what we"
+  ],
+  [
+   973.5,
+   "actually need to do is download this"
+  ],
+  [
+   975.8,
+   "eight-step DMD Laura. I'm going to link"
+  ],
+  [
+   978.0,
+   "to it in the description below. Simply"
+  ],
+  [
+   979.6,
+   "click on download over here, and let's"
+  ],
+  [
+   982.0,
+   "name this something nicer, like Moss DMD"
+  ],
+  [
+   986.1,
+   "eight-step. So, this goes in ComfyUI, in"
+  ],
+  [
+   989.6,
+   "models, and then in Lauras. Let's click"
+  ],
+  [
+   992.2,
+   "save. Now, again, we can apply this to"
+  ],
+  [
+   994.6,
+   "either the regular text-to-image"
+  ],
+  [
+   996.3,
+   "workflow or the layout control workflow."
+  ],
+  [
+   998.8,
+   "Let me just show you how to use it for"
+  ],
+  [
+   1000.6,
+   "text-to-image. So, all the settings are"
+  ],
+  [
+   1002.5,
+   "the same as before, but what we need to"
+  ],
+  [
+   1004.2,
+   "do is click on this to expand the"
+  ],
+  [
+   1006.6,
+   "workflow, and you should see this again."
+  ],
+  [
+   1008.6,
+   "And like before, we just need to add a"
+  ],
+  [
+   1010.9,
+   "Laura before this case sampler. So, let"
+  ],
+  [
+   1013.9,
+   "me double click anywhere and then type"
+  ],
+  [
+   1015.4,
+   "in Laura, and I'm going to select load"
+  ],
+  [
+   1017.7,
+   "Laura, and then place it here. I'm going"
+  ],
+  [
+   1019.4,
+   "to take this noodle and connect it over"
+  ],
+  [
+   1021.3,
+   "here, and then connect the output back"
+  ],
+  [
+   1023.3,
+   "to the case sampler. And this time, I'm"
+  ],
+  [
+   1025.3,
+   "going to click on the drop-down and"
+  ],
+  [
+   1026.6,
+   "select this Moss eight-step Laura. And"
+  ],
+  [
+   1029.7,
+   "at least for this one, it's recommended"
+  ],
+  [
+   1031.6,
+   "to set this at a strength of one. So,"
+  ],
+  [
+   1033.6,
+   "let's press escape to go back to our"
+  ],
+  [
+   1035.9,
+   "workflow. And the last thing we need to"
+  ],
+  [
+   1037.5,
+   "do is instead of 25 steps, we just need"
+  ],
+  [
+   1040.2,
+   "to set this to eight steps. And then for"
+  ],
+  [
+   1042.3,
+   "the CFG, we need to set this to one."
+  ],
+  [
+   1044.7,
+   "Also note that if we set the CFG to one,"
+  ],
+  [
+   1047.0,
+   "this negative prompt won't actually have"
+  ],
+  [
+   1049.2,
+   "any effect. So, that's kind of the"
+  ],
+  [
+   1051.0,
+   "trade-off. If you do want your negative"
+  ],
+  [
+   1053.3,
+   "prompt to have some effect, then you can"
+  ],
+  [
+   1054.9,
+   "like bump this up by a few decimal"
+  ],
+  [
+   1056.6,
+   "points. And that's pretty much it."
+  ],
+  [
+   1058.3,
+   "Again, let's press run. And now this"
+  ],
+  [
+   1060.9,
+   "should run like three to four times"
+  ],
+  [
+   1062.6,
+   "faster. All right, and here's my result."
+  ],
+  [
+   1065.2,
+   "So, that's how you can use a turbo Laura"
+  ],
+  [
+   1067.3,
+   "to speed this up even more. Now, MOSS is"
+  ],
+  [
+   1069.7,
+   "just a text-to-image generator, so you"
+  ],
+  [
+   1072.4,
+   "can't edit images semantically using"
+  ],
+  [
+   1075.1,
+   "natural language like when image 2.1 or"
+  ],
+  [
+   1077.8,
+   "Nano Banana. But, you can still input"
+  ],
+  [
+   1080.1,
+   "images for it to edit using plain"
+  ],
+  [
+   1082.2,
+   "traditional image in painting. So, let"
+  ],
+  [
+   1084.2,
+   "me show you how to do that really"
+  ],
+  [
+   1085.4,
+   "quickly. So, let's say I input this"
+  ],
+  [
+   1087.1,
+   "image and I want to replace this"
+  ],
+  [
+   1089.4,
+   "notebook with a sleeping cat. Here's how"
+  ],
+  [
+   1091.7,
+   "to do so. I'm just on the default"
+  ],
+  [
+   1093.3,
+   "text-to-image workflow. Down here, let's"
+  ],
+  [
+   1095.4,
+   "click on enter a subgraph. And what we"
+  ],
+  [
+   1097.3,
+   "need to do is basically edit and"
+  ],
+  [
+   1099.2,
+   "customize some stuff down here to be"
+  ],
+  [
+   1101.5,
+   "plugged into the K sampler. Now, of"
+  ],
+  [
+   1103.3,
+   "course, the first thing we need to do is"
+  ],
+  [
+   1105.0,
+   "to upload our image into the workflow."
+  ],
+  [
+   1107.4,
+   "So, let me double-click anywhere on the"
+  ],
+  [
+   1108.9,
+   "canvas and then type in load image and"
+  ],
+  [
+   1111.9,
+   "then select this one. And let me click"
+  ],
+  [
+   1114.3,
+   "on this to upload my image. Now, I can"
+  ],
+  [
+   1117.0,
+   "hover over this image and then click on"
+  ],
+  [
+   1119.0,
+   "this icon to draw a mask over the image."
+  ],
+  [
+   1122.5,
+   "Here, I can edit like the thickness,"
+  ],
+  [
+   1124.4,
+   "opacity, hardness, etc. So, let me play"
+  ],
+  [
+   1127.0,
+   "around with these settings and then let"
+  ],
+  [
+   1128.7,
+   "me draw a mask over this notebook, which"
+  ],
+  [
+   1131.9,
+   "I will replace with a sleeping cat. So,"
+  ],
+  [
+   1134.6,
+   "after I draw the mask, let's click on"
+  ],
+  [
+   1136.4,
+   "save up here. And then the next step is"
+  ],
+  [
+   1138.8,
+   "we need to convert this image into"
+  ],
+  [
+   1140.8,
+   "latent space. So, let me double-click"
+  ],
+  [
+   1142.7,
+   "anywhere on the canvas and then type VAE"
+  ],
+  [
+   1145.2,
+   "at the top and we need to select this"
+  ],
+  [
+   1147.5,
+   "one. VAE encode for in painting. So, let"
+  ],
+  [
+   1150.0,
+   "me click on this and then just place it"
+  ],
+  [
+   1151.9,
+   "anywhere here. I'm going to connect this"
+  ],
+  [
+   1153.8,
+   "image to over here. And then for the"
+  ],
+  [
+   1156.2,
+   "VAE, I'm going to draw a noodle from"
+  ],
+  [
+   1158.3,
+   "this node and connect it over here. And"
+  ],
+  [
+   1160.6,
+   "then for the mask, I'm going to connect"
+  ],
+  [
+   1162.8,
+   "the mask from the image over here. And"
+  ],
+  [
+   1164.8,
+   "then afterwards, I just need to link"
+  ],
+  [
+   1167.6,
+   "this latent output all the way to the K"
+  ],
+  [
+   1169.7,
+   "sampler over here. Note that once I drop"
+  ],
+  [
+   1172.2,
+   "this, it's going to disconnect the"
+  ],
+  [
+   1174.1,
+   "noodle of this one. In fact, I can just"
+  ],
+  [
+   1176.3,
+   "press control B to disable or bypass"
+  ],
+  [
+   1178.7,
+   "this. So, note that this is connected to"
+  ],
+  [
+   1181.0,
+   "the width and height, which we set over"
+  ],
+  [
+   1183.6,
+   "here. But since now this is disconnected"
+  ],
+  [
+   1186.0,
+   "and disabled, it's not actually going to"
+  ],
+  [
+   1188.4,
+   "use that width and height anymore."
+  ],
+  [
+   1190.1,
+   "Instead, it's going to use the width and"
+  ],
+  [
+   1191.9,
+   "height of my input image. And that's"
+  ],
+  [
+   1193.7,
+   "pretty much it. So, let's press escape."
+  ],
+  [
+   1196.0,
+   "And then back here, I just need to enter"
+  ],
+  [
+   1198.6,
+   "what I want to generate in the mask that"
+  ],
+  [
+   1200.2,
+   "I drew. So, let's just write something"
+  ],
+  [
+   1202.5,
+   "like a sleeping cat."
+  ],
+  [
+   1205.6,
+   "And then for this, I'm just going to"
+  ],
+  [
+   1207.0,
+   "turn off the prompt upscaler to make"
+  ],
+  [
+   1208.8,
+   "this a bit faster, and then press run."
+  ],
+  [
+   1210.9,
+   "All right, and here's what we got."
+  ],
+  [
+   1212.6,
+   "Indeed, it was able to add a sleeping"
+  ],
+  [
+   1214.6,
+   "cat into my image. So, that's how you"
+  ],
+  [
+   1216.8,
+   "can edit images with moss image. It's"
+  ],
+  [
+   1219.1,
+   "not great. It's not as flexible as like"
+  ],
+  [
+   1221.6,
+   "when image 2.1 or nano banana. This is"
+  ],
+  [
+   1224.2,
+   "just traditional inpainting, but that's"
+  ],
+  [
+   1226.0,
+   "currently how you can edit images with"
+  ],
+  [
+   1227.8,
+   "moss. Finally, if you're wondering how"
+  ],
+  [
+   1229.6,
+   "to fine-tune your own LoRAs for moss"
+  ],
+  [
+   1232.5,
+   "image, one of the best tools to use is"
+  ],
+  [
+   1234.3,
+   "this Ostrich AI toolkit. So, I'll link"
+  ],
+  [
+   1236.6,
+   "to this in the description below as"
+  ],
+  [
+   1237.8,
+   "well. They've already added support for"
+  ],
+  [
+   1240.2,
+   "training LoRAs with moss image. Now,"
+  ],
+  [
+   1242.2,
+   "this is a bit too technical for this"
+  ],
+  [
+   1244.0,
+   "video, but at the bottom here, it"
+  ],
+  [
+   1245.3,
+   "contains all the instructions on how to"
+  ],
+  [
+   1247.3,
+   "run this. And this even works with Mac"
+  ],
+  [
+   1249.1,
+   "OS. So, that sums up my review and"
+  ],
+  [
+   1251.8,
+   "tutorial of moss image. This is"
+  ],
+  [
+   1254.0,
+   "definitely the best image generator in"
+  ],
+  [
+   1256.4,
+   "its weight class. There's so much"
+  ],
+  [
+   1258.2,
+   "knowledge jam-packed into it. It's super"
+  ],
+  [
+   1260.2,
+   "flexible. It can generate a ton of"
+  ],
+  [
+   1261.7,
+   "stuff. And this is the worst it's going"
+  ],
+  [
+   1263.4,
+   "to get. I'm sure in the next few days,"
+  ],
+  [
+   1265.2,
+   "we're going to get some even"
+  ],
+  [
+   1266.4,
+   "better-looking checkpoints or fine-tunes"
+  ],
+  [
+   1269.0,
+   "for MOSS. It's kind of like the SDXL era"
+  ],
+  [
+   1271.5,
+   "all over again, if you know what I'm"
+  ],
+  [
+   1273.0,
+   "talking about. Let me know in the"
+  ],
+  [
+   1274.1,
+   "comments what you think of this, and if"
+  ],
+  [
+   1275.8,
+   "you run into any errors during the"
+  ],
+  [
+   1277.2,
+   "installation, welcome to paste the exact"
+  ],
+  [
+   1279.7,
+   "error message in the comments below, and"
+  ],
+  [
+   1281.5,
+   "I'll try to help you troubleshoot as"
+  ],
+  [
+   1283.0,
+   "much as possible. As always, I will be"
+  ],
+  [
+   1285.4,
+   "on the lookout for the top AI news and"
+  ],
+  [
+   1288.2,
+   "tools to share with you. So, if you"
+  ],
+  [
+   1290.1,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1292.0,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1294.1,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1296.8,
+   "happening in the world of AI every week,"
+  ],
+  [
+   1298.6,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1301.0,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1303.2,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   1305.5,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1308.2,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1310.2,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1312.1,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1314.2,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
+ "mentions": [
+  {
+   "name": "ComfyUI tutorial",
+   "links": [
+    "https://youtu.be/g74Cq9Ip2ik"
+   ],
+   "start": 1248,
+   "end": 1315,
+   "chapter_matched": false,
+   "excerpt": "So, that sums up my review and tutorial of moss image. This is definitely the best image generator in its weight class. There's so much knowledge jam-packed into it. It's super flexible. It can generate a ton of stuff. And this is the worst it's going to get. I'm sure in the next few days, we're going to get some even better-looking checkpoints or fine-tunes for MOSS. It's kind of like the SDXL era all over again, if you know what I'm talking about. Let me know in the comments what you think of this, and if you run into any errors during the installation, welcome to paste the exact error message in the comments below, and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
+  },
+  {
+   "name": "Ideogram4 tutorial",
+   "links": [
+    "https://youtu.be/OA4gchz1Zcs"
+   ],
+   "start": 1248,
+   "end": 1315,
+   "chapter_matched": false,
+   "excerpt": "So, that sums up my review and tutorial of moss image. This is definitely the best image generator in its weight class. There's so much knowledge jam-packed into it. It's super flexible. It can generate a ton of stuff. And this is the worst it's going to get. I'm sure in the next few days, we're going to get some even better-looking checkpoints or fine-tunes for MOSS. It's kind of like the SDXL era all over again, if you know what I'm talking about. Let me know in the comments what you think of this, and if you run into any errors during the installation, welcome to paste the exact error message in the comments below, and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
+  }
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797237717,
+  "results": [
+   {
+    "does": "ComfyUI is a node-based interface for building and running local text-to-image generation workflows.",
+    "said": "Says the MOSS image review and tutorial shows the best generator in its weight class, super flexible and knowledge-packed. Says better checkpoints and fine-tunes will likely arrive soon, like the SDXL era, and offers installation troubleshooting help.",
+    "category": "Image",
+    "tags": [
+     "comfyui",
+     "node-based workflow",
+     "local image generation",
+     "text-to-image",
+     "stable diffusion"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Ideogram 4 is a text-to-image model that generates detailed images, including accurate text and graphic design elements, from prompts.",
+    "said": "Says the tutorial sums up a review showing MOSS image as the best generator in its weight class, super flexible and knowledge-packed. Says even better checkpoints and fine-tunes are expected soon, reminiscent of the SDXL era.",
+    "category": "Image",
+    "tags": [
+     "ideogram 4",
+     "text-to-image",
+     "image generation",
+     "typography",
+     "local ai"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
+}

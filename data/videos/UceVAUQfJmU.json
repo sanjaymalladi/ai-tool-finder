@@ -1,0 +1,2389 @@
+{
+ "id": "UceVAUQfJmU",
+ "title": "New FREE local \"Nanobanana\" is here. 4K + precise editing",
+ "upload_date": "20261211",
+ "timestamp": 1796958660,
+ "duration": 1133,
+ "description": "Ideogram 4.6 dev review & tutorial. How to use Ideogram 4.6 in ComfyUI. Free offline image generator & editor. Thanks to our sponsor Abacus AI. Try their ChatLLM platform here: http://chatllm.abacus.ai/?token=aisearch\n\nIdeogram for ComfyUI https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy\nGGUFs https://huggingface.co/Abiray/Ideogram-4.6-dev-GGUF\n\nAlso see\nComfyUI tutorial: https://youtu.be/g74Cq9Ip2ik\nMOSS image tutorial: https://youtu.be/cUeZMUGCxrw \nKrea2 tutorial: https://x.com/aisearchio/status/2075660074308313598\nIdeogram4 tutorial: https://youtu.be/OA4gchz1Zcs\nFlux Klein tutorial: https://youtu.be/2OrOufa3eoc\n\n\n00:00 Ideogram 4.6 dev\n01:40 Knowledge test\n02:31 Ideogram 4.6 vs Krea 2\n04:47 Image editing tests\n06:50 How to install\n07:34 ChatLLM\n09:21 Downloading the models\n11:44 Text to image\n13:13 Image edit\n14:55 Multi reference\n16:32 For lower vram\n\n\n#ai #aiart #imagegenerator #aitools #singularity #agi\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 100,
+   "title": "Ideogram 4.6 dev"
+  },
+  {
+   "start_time": 100,
+   "end_time": 151,
+   "title": "Knowledge test"
+  },
+  {
+   "start_time": 151,
+   "end_time": 287,
+   "title": "Ideogram 4.6 vs Krea 2"
+  },
+  {
+   "start_time": 287,
+   "end_time": 410,
+   "title": "Image editing tests"
+  },
+  {
+   "start_time": 410,
+   "end_time": 454,
+   "title": "How to install"
+  },
+  {
+   "start_time": 454,
+   "end_time": 561,
+   "title": "ChatLLM"
+  },
+  {
+   "start_time": 561,
+   "end_time": 704,
+   "title": "Downloading the models"
+  },
+  {
+   "start_time": 704,
+   "end_time": 793,
+   "title": "Text to image"
+  },
+  {
+   "start_time": 793,
+   "end_time": 895,
+   "title": "Image edit"
+  },
+  {
+   "start_time": 895,
+   "end_time": 992,
+   "title": "Multi reference"
+  },
+  {
+   "start_time": 992,
+   "end_time": 1133,
+   "title": "For lower vram"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/UceVAUQfJmU/hqdefault.jpg",
+ "view_count": 212558,
+ "transcript": [
+  [
+   0.2,
+   "Folks, we have a new open image"
+  ],
+  [
+   2.7,
+   "generator and editor. It's called"
+  ],
+  [
+   4.8,
+   "Audiogram 4.6 Dev, and this is super"
+  ],
+  [
+   8.0,
+   "flexible and powerful. It has the same"
+  ],
+  [
+   10.1,
+   "capabilities as Nano Banana, plus you"
+  ],
+  [
+   12.3,
+   "can run it offline with just 4 GB of"
+  ],
+  [
+   14.8,
+   "VRAM. So in this video, we're going to"
+  ],
+  [
+   16.8,
+   "go over its features. I'm going to test"
+  ],
+  [
+   18.5,
+   "the hell out of it and compare it with"
+  ],
+  [
+   20.0,
+   "the leading image generators and"
+  ],
+  [
+   21.9,
+   "editors, plus, of course, I'm going to"
+  ],
+  [
+   23.4,
+   "show you how to install and run this"
+  ],
+  [
+   25.5,
+   "locally and even use it with low VRAM."
+  ],
+  [
+   27.9,
+   "Let's jump right in. First of all, one"
+  ],
+  [
+   30.2,
+   "of the most attractive features of"
+  ],
+  [
+   31.9,
+   "Audiogram 4.6 Dev is that it offers very"
+  ],
+  [
+   35.2,
+   "precise image editing. So you can just"
+  ],
+  [
+   37.1,
+   "edit an image with natural language like"
+  ],
+  [
+   39.2,
+   "Nano Banana, but it knows to only edit"
+  ],
+  [
+   41.5,
+   "the part of the image that you specify"
+  ],
+  [
+   43.4,
+   "while keeping the rest of the image"
+  ],
+  [
+   44.9,
+   "consistent to the pixel level. So this"
+  ],
+  [
+   47.1,
+   "allows you to do multiple turns of"
+  ],
+  [
+   49.3,
+   "editing without really degrading the"
+  ],
+  [
+   51.4,
+   "quality of the image or adding a lot of"
+  ],
+  [
+   53.2,
+   "noise or distortion. Now, as with the"
+  ],
+  [
+   55.2,
+   "previous Audiogram models, this is great"
+  ],
+  [
+   57.2,
+   "at generating a ton of different images,"
+  ],
+  [
+   58.9,
+   "including photorealistic images, images"
+  ],
+  [
+   61.2,
+   "with a ton of different elements and"
+  ],
+  [
+   62.7,
+   "characters and compositions. It's also"
+  ],
+  [
+   64.9,
+   "great at generating text, infographics,"
+  ],
+  [
+   67.1,
+   "and posters and different artistic"
+  ],
+  [
+   69.1,
+   "styles. And the nice thing is this can"
+  ],
+  [
+   71.1,
+   "do up to 4K in resolution, and this also"
+  ],
+  [
+   74.2,
+   "supports pretty extreme aspect ratios up"
+  ],
+  [
+   76.8,
+   "to 6 to 1 or 1 to 6. And like Nano"
+  ],
+  [
+   79.5,
+   "Banana, you can just edit images using"
+  ],
+  [
+   81.8,
+   "natural language. Not only can you edit"
+  ],
+  [
+   83.6,
+   "existing images, but you can also feed"
+  ],
+  [
+   85.6,
+   "it multiple reference images for it to"
+  ],
+  [
+   88.0,
+   "use in its generation. Plus, this is"
+  ],
+  [
+   90.2,
+   "pretty fast, so it only requires like 12"
+  ],
+  [
+   92.8,
+   "sampling steps, whereas other open image"
+  ],
+  [
+   95.4,
+   "models require like over 20 to sometimes"
+  ],
+  [
+   97.8,
+   "even 50 steps. Next, here is a series of"
+  ],
+  [
+   100.6,
+   "prompts testing its built-in knowledge"
+  ],
+  [
+   102.9,
+   "of the world. So for the first prompt, I"
+  ],
+  [
+   104.6,
+   "got it to generate a 4x4 grid with"
+  ],
+  [
+   106.9,
+   "portraits of different celebrities. You"
+  ],
+  [
+   109.0,
+   "can see that it kind of has some"
+  ],
+  [
+   110.7,
+   "understanding of how some people look"
+  ],
+  [
+   112.7,
+   "like, but all of their faces look kind"
+  ],
+  [
+   114.6,
+   "of off. Like none of them look exactly"
+  ],
+  [
+   116.8,
+   "like the real person. Here's its"
+  ],
+  [
+   118.6,
+   "knowledge on anime characters. You see"
+  ],
+  [
+   120.5,
+   "that it has a basic understanding of"
+  ],
+  [
+   122.5,
+   "some of the popular characters, but not"
+  ],
+  [
+   124.4,
+   "all of them, and sometimes it's missing"
+  ],
+  [
+   126.6,
+   "some of their subtle details. That being"
+  ],
+  [
+   128.8,
+   "said, because this is an edit model, you"
+  ],
+  [
+   130.5,
+   "can always just give it an image of the"
+  ],
+  [
+   132.6,
+   "character for it to use as reference."
+  ],
+  [
+   134.6,
+   "And then here's a test on its"
+  ],
+  [
+   135.7,
+   "understanding of video game characters."
+  ],
+  [
+   137.7,
+   "This one is pretty good. And then here's"
+  ],
+  [
+   139.3,
+   "its understanding on various brand"
+  ],
+  [
+   141.1,
+   "logos. It seems to have a built-in"
+  ],
+  [
+   142.7,
+   "knowledge of all these logos. And then"
+  ],
+  [
+   144.5,
+   "finally, here is a test on its car"
+  ],
+  [
+   146.4,
+   "knowledge. Some of them are just"
+  ],
+  [
+   148.1,
+   "completely wrong. Next, here are some"
+  ],
+  [
+   150.3,
+   "text to image comparisons between"
+  ],
+  [
+   152.6,
+   "Ideogram 4.6 dev and the leading open"
+  ],
+  [
+   155.4,
+   "text to image model, Crea 2. Here's a"
+  ],
+  [
+   157.8,
+   "test on its anatomy understanding. So"
+  ],
+  [
+   159.8,
+   "the prompt is a woman wearing a white"
+  ],
+  [
+   161.3,
+   "bikini doing a king pigeon yoga pose. In"
+  ],
+  [
+   164.3,
+   "terms of the yoga pose, then Crea 2 is"
+  ],
+  [
+   166.8,
+   "more correct. And also the quality and"
+  ],
+  [
+   168.9,
+   "realism and the texture of the skin"
+  ],
+  [
+   171.0,
+   "looks much better in Crea 2 compared to"
+  ],
+  [
+   173.1,
+   "Ideogram. And then here's a test with a"
+  ],
+  [
+   174.9,
+   "ton of different elements and text. Both"
+  ],
+  [
+   177.0,
+   "were able to get everything correct, but"
+  ],
+  [
+   179.8,
+   "I do like the generation from Crea 2 a"
+  ],
+  [
+   182.1,
+   "bit more. It just looks a lot more"
+  ],
+  [
+   183.6,
+   "realistic, whereas the text from"
+  ],
+  [
+   185.5,
+   "Ideogram looks a bit too perfect. Here's"
+  ],
+  [
+   188.0,
+   "another test on its knowledge of"
+  ],
+  [
+   189.8,
+   "different characters. So here's a group"
+  ],
+  [
+   191.7,
+   "of cosplayers dressed like various"
+  ],
+  [
+   193.6,
+   "characters. And as you can see here,"
+  ],
+  [
+   195.5,
+   "Crea 2 does a much better job. And then"
+  ],
+  [
+   198.1,
+   "here's a test on its text rendering. It"
+  ],
+  [
+   200.0,
+   "needs to output this handwritten text on"
+  ],
+  [
+   202.0,
+   "the page, and neither are perfect. So"
+  ],
+  [
+   204.3,
+   "for example, Crea 2 had an error for"
+  ],
+  [
+   206.3,
+   "typical and accurately, but Ideogram"
+  ],
+  [
+   208.8,
+   "also had an error over here. Here's a"
+  ],
+  [
+   211.3,
+   "test on its manga capabilities. Here is"
+  ],
+  [
+   213.5,
+   "where Ideogram shines. It's able to"
+  ],
+  [
+   215.7,
+   "generate the Chinese text correctly,"
+  ],
+  [
+   217.4,
+   "whereas for Crea 2, a ton of these"
+  ],
+  [
+   219.2,
+   "characters are wrong. And then here's a"
+  ],
+  [
+   220.8,
+   "fashion magazine cover. In this case,"
+  ],
+  [
+   222.9,
+   "Ideogram looks a bit better. Here's a"
+  ],
+  [
+   224.7,
+   "test to see how good it is at generating"
+  ],
+  [
+   226.4,
+   "some low quality amateur casual photos."
+  ],
+  [
+   229.1,
+   "And again, you can see that Crea 2 is"
+  ],
+  [
+   231.1,
+   "slightly better. It looks a lot more"
+  ],
+  [
+   233.1,
+   "spontaneous with a lot more motion blur,"
+  ],
+  [
+   235.2,
+   "whereas for Ideogram 4.6, it still kind"
+  ],
+  [
+   237.7,
+   "of has that AI look. The skin kind of"
+  ],
+  [
+   240.0,
+   "looks plasticky and everything looks a"
+  ],
+  [
+   241.7,
+   "bit too perfect. Here is a woman showing"
+  ],
+  [
+   244.0,
+   "her palms and soles of feet, and as you"
+  ],
+  [
+   246.4,
+   "can see here, Ideogram really messed up"
+  ],
+  [
+   248.7,
+   "the anatomy here, whereas Crea 2 looks"
+  ],
+  [
+   251.1,
+   "really good. Here's a test on its UI"
+  ],
+  [
+   252.9,
+   "design. Both of them are pretty decent."
+  ],
+  [
+   254.9,
+   "Here, I got it to make a flat"
+  ],
+  [
+   256.3,
+   "illustration of a deer in a forest, but"
+  ],
+  [
+   258.3,
+   "everything is made of dots, and as you"
+  ],
+  [
+   259.9,
+   "can see, both are pretty good. Like"
+  ],
+  [
+   261.7,
+   "everything is indeed made of dots. And"
+  ],
+  [
+   263.8,
+   "then here's a Monet style impressionist"
+  ],
+  [
+   266.0,
+   "painting of a busy train station, and"
+  ],
+  [
+   268.1,
+   "Ideogram is not bad, but Crea 2 looks a"
+  ],
+  [
+   270.3,
+   "lot better. Monet style paintings kind"
+  ],
+  [
+   272.0,
+   "of have this like really abstract look,"
+  ],
+  [
+   273.7,
+   "whereas for Ideogram, everything looks a"
+  ],
+  [
+   275.7,
+   "bit too defined. Plus, this train should"
+  ],
+  [
+   278.1,
+   "not be over here. And then here's a"
+  ],
+  [
+   279.8,
+   "minimalist Chinese watercolor painting."
+  ],
+  [
+   282.0,
+   "Now, those were some text to image"
+  ],
+  [
+   283.5,
+   "tests. Next, here are some image editing"
+  ],
+  [
+   285.8,
+   "tests. So, here's a test with multiple"
+  ],
+  [
+   287.9,
+   "reference images. I want the woman in"
+  ],
+  [
+   289.8,
+   "photo one wearing this dress in the pose"
+  ],
+  [
+   292.6,
+   "of photo three with the background of"
+  ],
+  [
+   294.7,
+   "photo four. Unfortunately, Ideogram was"
+  ],
+  [
+   297.0,
+   "not able to actually generate the person"
+  ],
+  [
+   299.4,
+   "from photo one. And then same with Cuen"
+  ],
+  [
+   301.4,
+   "image 2.1. But then for the rest of the"
+  ],
+  [
+   303.4,
+   "details like this really complicated"
+  ],
+  [
+   305.3,
+   "dress plus the pose and the background,"
+  ],
+  [
+   307.3,
+   "all three image editors were able to get"
+  ],
+  [
+   309.4,
+   "those elements correct. Next, here is"
+  ],
+  [
+   311.6,
+   "the Obama test. So, I gave it a really"
+  ],
+  [
+   313.8,
+   "low resolution and pixelated photo of"
+  ],
+  [
+   316.3,
+   "Obama and I told it to upscale this"
+  ],
+  [
+   318.7,
+   "image. Honestly, here Ideogram looks the"
+  ],
+  [
+   321.2,
+   "worst. I think Cuen image 2.1 did the"
+  ],
+  [
+   323.5,
+   "best job here. All right, next I gave it"
+  ],
+  [
+   325.4,
+   "a photo of this character with a really"
+  ],
+  [
+   327.2,
+   "complicated design and I got it to"
+  ],
+  [
+   329.1,
+   "generate a character sheet containing a"
+  ],
+  [
+   330.8,
+   "front, side, and back view. And"
+  ],
+  [
+   332.5,
+   "honestly, the generation from Ideogram"
+  ],
+  [
+   334.7,
+   "is pretty good. It was actually able to"
+  ],
+  [
+   337.2,
+   "follow all the details plus extrapolate"
+  ],
+  [
+   339.6,
+   "to kind of guess what her legs would"
+  ],
+  [
+   341.6,
+   "look like. Plus, the spear actually"
+  ],
+  [
+   343.9,
+   "looks pretty correct, even though, you"
+  ],
+  [
+   345.4,
+   "know, some of the details are kind of"
+  ],
+  [
+   346.8,
+   "truncated from the original photo. And"
+  ],
+  [
+   348.8,
+   "then here's the result from Midjourney."
+  ],
+  [
+   350.5,
+   "It's also pretty good. And then here's"
+  ],
+  [
+   352.6,
+   "Cuen image 2.1, which I would say looks"
+  ],
+  [
+   355.2,
+   "the worst. All right, next I gave it"
+  ],
+  [
+   357.0,
+   "this really old photo with a ton of"
+  ],
+  [
+   359.3,
+   "folds and damages and I asked it to"
+  ],
+  [
+   361.3,
+   "restore and colorize this photo and fix"
+  ],
+  [
+   364.0,
+   "any imperfections. And honestly, three"
+  ],
+  [
+   366.4,
+   "of them are pretty good. Audiogram tends"
+  ],
+  [
+   368.5,
+   "to add a bit more color and saturation"
+  ],
+  [
+   370.4,
+   "to the photo, whereas for Quinn image,"
+  ],
+  [
+   372.8,
+   "it's a bit less saturated. For Mini Max,"
+  ],
+  [
+   375.1,
+   "it tends to add a ton of additional"
+  ],
+  [
+   377.0,
+   "details to the faces, so it's not as"
+  ],
+  [
+   379.4,
+   "faithful as the original photo. Here,"
+  ],
+  [
+   381.4,
+   "I'd have to say it's a tie between"
+  ],
+  [
+   382.9,
+   "Audiogram and Quinn. Next, I gave it a"
+  ],
+  [
+   384.9,
+   "photo where I completely destroyed the"
+  ],
+  [
+   387.1,
+   "brightness, contrast, white balance,"
+  ],
+  [
+   388.9,
+   "saturation, etc. And I asked it to"
+  ],
+  [
+   391.4,
+   "correct this. Now, the original photo is"
+  ],
+  [
+   394.0,
+   "on the right here, so you can see that"
+  ],
+  [
+   395.7,
+   "Minimax actually got the colors the most"
+  ],
+  [
+   398.1,
+   "correct. Audiogram kind of made the"
+  ],
+  [
+   400.0,
+   "image a bit too bright, and then for"
+  ],
+  [
+   402.2,
+   "Quinn image, it was a bit too dim, plus"
+  ],
+  [
+   404.5,
+   "the white balance was kind of off. All"
+  ],
+  [
+   406.1,
+   "right, so those are my tests and"
+  ],
+  [
+   407.8,
+   "comparisons with the other top open"
+  ],
+  [
+   410.1,
+   "image models. Hopefully, that gives you"
+  ],
+  [
+   411.6,
+   "a sense of what Audiogram can do."
+  ],
+  [
+   413.5,
+   "Overall, this is a very strong and"
+  ],
+  [
+   415.2,
+   "flexible model. Next, let's go over how"
+  ],
+  [
+   417.5,
+   "to install this. For this tutorial, we"
+  ],
+  [
+   419.6,
+   "are going to use a platform called"
+  ],
+  [
+   420.9,
+   "ComfyUI. This is one of the most popular"
+  ],
+  [
+   423.3,
+   "platforms for running open image, video,"
+  ],
+  [
+   425.4,
+   "and other generative models offline."
+  ],
+  [
+   427.3,
+   "It's free for you to download and use."
+  ],
+  [
+   429.0,
+   "If you're not familiar with it, see this"
+  ],
+  [
+   431.2,
+   "video first where I do a full"
+  ],
+  [
+   432.7,
+   "installation tutorial. All right,"
+  ],
+  [
+   434.4,
+   "assuming you do have ComfyUI installed,"
+  ],
+  [
+   436.8,
+   "the first step is to update it to the"
+  ],
+  [
+   438.5,
+   "latest version. So, at least for me, I'm"
+  ],
+  [
+   440.2,
+   "using the Windows portable version, so"
+  ],
+  [
+   442.3,
+   "in your root folder, you should see this"
+  ],
+  [
+   444.2,
+   "update folder. Simply double-click into"
+  ],
+  [
+   446.3,
+   "it and then click on this"
+  ],
+  [
+   447.6,
+   "update_comfyui.bat file, and it would"
+  ],
+  [
+   450.0,
+   "pull up this terminal to update it to"
+  ],
+  [
+   451.9,
+   "the latest version."
+  ],
+  [
+   453.1,
+   "As someone who uses a ton of different"
+  ],
+  [
+   455.0,
+   "AI tools for everyday tasks, all these"
+  ],
+  [
+   457.3,
+   "subscriptions can get pretty expensive."
+  ],
+  [
+   459.7,
+   "Well, instead of paying for each of them"
+  ],
+  [
+   461.5,
+   "separately, you can access pretty much"
+  ],
+  [
+   463.3,
+   "all the top AI models for just 10 bucks"
+  ],
+  [
+   465.4,
+   "a month with Chat LLM by Abacus AI, the"
+  ],
+  [
+   468.6,
+   "sponsor of this video."
+  ],
+  [
+   470.1,
+   "This includes the latest ChatGPT,"
+  ],
+  [
+   472.0,
+   "Claude, Fable, and Opus, Gemini, Grok,"
+  ],
+  [
+   474.8,
+   "DeepSeek, and a ton of other models."
+  ],
+  [
+   477.1,
+   "Plus, whenever new models come out,"
+  ],
+  [
+   478.8,
+   "they're constantly adding them to the"
+  ],
+  [
+   480.2,
+   "platform. And if you're not sure which"
+  ],
+  [
+   481.9,
+   "model to use, simply select Route LLM,"
+  ],
+  [
+   484.8,
+   "which automatically picks the best model"
+  ],
+  [
+   486.8,
+   "for your particular prompt. You also get"
+  ],
+  [
+   489.3,
+   "access to some of the best image and"
+  ],
+  [
+   491.3,
+   "video generation models, including Nano,"
+  ],
+  [
+   493.7,
+   "Banana, Flux, Seeddance, Kling, and"
+  ],
+  [
+   496.5,
+   "more. So whether you want to generate"
+  ],
+  [
+   498.2,
+   "photorealistic images, cinematic videos,"
+  ],
+  [
+   500.8,
+   "or even product commercials, you can do"
+  ],
+  [
+   502.7,
+   "all of this within the same platform."
+  ],
+  [
+   504.7,
+   "What's especially impressive is its"
+  ],
+  [
+   506.9,
+   "ability to build fully functional apps"
+  ],
+  [
+   509.3,
+   "and websites. Simply describe what you"
+  ],
+  [
+   511.4,
+   "want to build and its AI agents can"
+  ],
+  [
+   513.7,
+   "autonomously create the interface, set"
+  ],
+  [
+   516.1,
+   "up the database, integrate user accounts"
+  ],
+  [
+   518.3,
+   "and payments, and even deploy the entire"
+  ],
+  [
+   520.6,
+   "app for you. You can even get it to"
+  ],
+  [
+   522.3,
+   "build fully playable 3D games from a"
+  ],
+  [
+   524.9,
+   "single prompt using the Abacus AI"
+  ],
+  [
+   527.1,
+   "supercomputer. It also has a really"
+  ],
+  [
+   529.4,
+   "powerful presentation generation"
+  ],
+  [
+   531.2,
+   "feature. It automatically researches the"
+  ],
+  [
+   533.3,
+   "topic, pulls in relevant data, and"
+  ],
+  [
+   535.4,
+   "creates beautiful slides with charts,"
+  ],
+  [
+   537.6,
+   "infographics, and even animations. You"
+  ],
+  [
+   539.8,
+   "can then edit everything directly within"
+  ],
+  [
+   541.8,
+   "your browser and export it as a"
+  ],
+  [
+   543.6,
+   "PowerPoint or Google Slides. And again,"
+  ],
+  [
+   546.1,
+   "all of this starts at just $10 per"
+  ],
+  [
+   548.0,
+   "month, which is a fraction of what you'd"
+  ],
+  [
+   549.9,
+   "pay for all these AI subscriptions"
+  ],
+  [
+   552.0,
+   "separately. So if you want to save money"
+  ],
+  [
+   553.8,
+   "while getting access to the latest and"
+  ],
+  [
+   555.6,
+   "greatest AI tools, definitely check out"
+  ],
+  [
+   557.8,
+   "ChatLLM by Abacus AI using the link in"
+  ],
+  [
+   560.9,
+   "the description below. Afterwards, press"
+  ],
+  [
+   562.9,
+   "any key to exit out of this, and then"
+  ],
+  [
+   565.1,
+   "next we can proceed to Startup ComfyUI."
+  ],
+  [
+   567.8,
+   "So let's start this up. After you open"
+  ],
+  [
+   569.9,
+   "it up, simply click the templates button"
+  ],
+  [
+   572.0,
+   "on the left sidebar, and then at the top"
+  ],
+  [
+   574.1,
+   "search for Audiogram 4.6 and you should"
+  ],
+  [
+   577.2,
+   "see these two workflows, text to image"
+  ],
+  [
+   579.7,
+   "and image edit. Be sure you don't click"
+  ],
+  [
+   581.6,
+   "on these other ones that have this API"
+  ],
+  [
+   583.8,
+   "tag because this requires a paid API key"
+  ],
+  [
+   586.2,
+   "and this connects to the cloud instead"
+  ],
+  [
+   587.9,
+   "of running the models locally. So first,"
+  ],
+  [
+   589.7,
+   "let's go over the text to image"
+  ],
+  [
+   591.1,
+   "workflow. And by the way, if you don't"
+  ],
+  [
+   592.8,
+   "see these workflows for whatever reason,"
+  ],
+  [
+   594.9,
+   "I'm also going to link to this Hugging"
+  ],
+  [
+   596.5,
+   "Face page where if you scroll down a"
+  ],
+  [
+   598.1,
+   "bit, you can also download the workflow"
+  ],
+  [
+   600.0,
+   "files over here. Anyway, let me click"
+  ],
+  [
+   602.1,
+   "into the text to image one, which looks"
+  ],
+  [
+   604.3,
+   "like this. Now, at first you might see"
+  ],
+  [
+   606.3,
+   "some missing model errors, so you could"
+  ],
+  [
+   608.3,
+   "either download them automatically using"
+  ],
+  [
+   610.2,
+   "this right sidebar over here, or what"
+  ],
+  [
+   612.4,
+   "I'd like to do is download them manually"
+  ],
+  [
+   614.8,
+   "so that I can select the exact version"
+  ],
+  [
+   616.8,
+   "that I want. So I will link to this page"
+  ],
+  [
+   618.9,
+   "which contains all the models. First,"
+  ],
+  [
+   620.5,
+   "let's click into the diffusion models"
+  ],
+  [
+   622.1,
+   "folder, and here they offer two"
+  ],
+  [
+   623.7,
+   "different versions. One is the full BF16"
+  ],
+  [
+   626.1,
+   "one, which is like 19 gigabytes. There's"
+  ],
+  [
+   628.4,
+   "a much smaller int8 conrot version,"
+  ],
+  [
+   630.3,
+   "which is only 9.59 gigabytes. So for"
+  ],
+  [
+   632.8,
+   "this one, you'll be able to fit it"
+  ],
+  [
+   634.5,
+   "within 12 gigabytes of VRAM or even"
+  ],
+  [
+   636.8,
+   "lower. Comfy UI has a pretty good"
+  ],
+  [
+   638.8,
+   "automatic offloading feature, so this"
+  ],
+  [
+   640.6,
+   "might still work even if you have lower"
+  ],
+  [
+   642.3,
+   "VRAM. Anyway, I'm going to download this"
+  ],
+  [
+   644.2,
+   "smaller version, so let me click on"
+  ],
+  [
+   645.7,
+   "download and this goes in Comfy UI in"
+  ],
+  [
+   648.4,
+   "models and then diffusion models. All"
+  ],
+  [
+   650.6,
+   "right, next there's also an optional"
+  ],
+  [
+   652.8,
+   "Laura which you can add to help you"
+  ],
+  [
+   654.6,
+   "rewrite your prompt better. This is"
+  ],
+  [
+   656.4,
+   "optional, but if you want to download"
+  ],
+  [
+   657.8,
+   "it, simply click into this Laura's"
+  ],
+  [
+   659.3,
+   "folder and this Laura is like 840"
+  ],
+  [
+   661.7,
+   "megabytes. Let's click download. So this"
+  ],
+  [
+   663.7,
+   "goes in models and then Laurass. All"
+  ],
+  [
+   666.1,
+   "right, next we need to download the text"
+  ],
+  [
+   667.9,
+   "encoder, so let's click into this and"
+  ],
+  [
+   670.1,
+   "here they offer two different versions."
+  ],
+  [
+   672.0,
+   "Again, I'm going to go with the smaller"
+  ],
+  [
+   673.4,
+   "one, which is like 9 gigabytes. So this"
+  ],
+  [
+   675.7,
+   "goes in Comfy UI in models and then text"
+  ],
+  [
+   678.9,
+   "encoders. Let's click save. And finally,"
+  ],
+  [
+   681.5,
+   "we need to download the VAE. So let's"
+  ],
+  [
+   683.4,
+   "click into this and here there's just"
+  ],
+  [
+   685.2,
+   "one option, which is around 300"
+  ],
+  [
+   686.8,
+   "megabytes. So let's click download and"
+  ],
+  [
+   689.0,
+   "this goes in Comfy UI in models and then"
+  ],
+  [
+   691.7,
+   "VAE. Let's click save. All right, so"
+  ],
+  [
+   693.8,
+   "those are all the models you need. So"
+  ],
+  [
+   695.4,
+   "back in your Comfy UI, after you've"
+  ],
+  [
+   696.9,
+   "downloaded all the models, simply press"
+  ],
+  [
+   698.7,
+   "the R key to refresh your model list."
+  ],
+  [
+   701.2,
+   "And then afterwards, let's go over this"
+  ],
+  [
+   703.2,
+   "workflow. So this component on the top"
+  ],
+  [
+   705.6,
+   "left is where you load all the models"
+  ],
+  [
+   707.5,
+   "that you just downloaded. So let's click"
+  ],
+  [
+   709.4,
+   "on each of these drop downs and select"
+  ],
+  [
+   711.3,
+   "the appropriate model. So the diffusion"
+  ],
+  [
+   713.1,
+   "model would be this one. The magic Laura"
+  ],
+  [
+   715.4,
+   "would be this. The text encoder would be"
+  ],
+  [
+   717.7,
+   "this one and VAE would be this. Now,"
+  ],
+  [
+   720.1,
+   "down here is where you would enter your"
+  ],
+  [
+   721.9,
+   "prompt. Let's just leave it at the"
+  ],
+  [
+   723.5,
+   "default. And then over here is where you"
+  ],
+  [
+   725.4,
+   "can choose the aspect ratio as well as"
+  ],
+  [
+   727.4,
+   "the resolution in megapixels. So for"
+  ],
+  [
+   729.5,
+   "your reference, one megapixel would be"
+  ],
+  [
+   731.5,
+   "1024 by 1024. And then down here is"
+  ],
+  [
+   734.6,
+   "where you would choose to use or not use"
+  ],
+  [
+   737.1,
+   "this magic prompt Laura, which helps you"
+  ],
+  [
+   739.4,
+   "rewrite your prompt a bit better. But of"
+  ],
+  [
+   741.5,
+   "course, this does take more time and"
+  ],
+  [
+   743.3,
+   "compute and memory, so I just tend to"
+  ],
+  [
+   745.3,
+   "turn this off. And then afterwards, it"
+  ],
+  [
+   747.3,
+   "goes through this K sampler with all the"
+  ],
+  [
+   749.4,
+   "standard settings. And then here's the"
+  ],
+  [
+   751.1,
+   "batch size, so how many images you want"
+  ],
+  [
+   753.0,
+   "it to generate at once. If you wanted to"
+  ],
+  [
+   754.8,
+   "generate multiple images, you can set"
+  ],
+  [
+   756.5,
+   "the number here. But for me, I'm just"
+  ],
+  [
+   758.0,
+   "going to leave it at one image. And"
+  ],
+  [
+   759.9,
+   "that's pretty much it. Let's press run"
+  ],
+  [
+   762.1,
+   "and see how long this takes. Keep in"
+  ],
+  [
+   763.9,
+   "mind that I'm running an RTX 5000 Ada on"
+  ],
+  [
+   766.3,
+   "my laptop, which only has 16 gigabytes"
+  ],
+  [
+   768.7,
+   "of VRAM. Again, note that Ideogram 4 is"
+  ],
+  [
+   771.1,
+   "designed to be really fast. The base"
+  ],
+  [
+   773.3,
+   "model only requires like 12 generation"
+  ],
+  [
+   775.6,
+   "steps, which is much lower than other"
+  ],
+  [
+   777.6,
+   "image models which require like 20 to 50"
+  ],
+  [
+   780.1,
+   "steps. All right, and here is our"
+  ],
+  [
+   782.8,
+   "result. Pretty good. And if I open up my"
+  ],
+  [
+   785.2,
+   "terminal, you can see that those 12"
+  ],
+  [
+   787.1,
+   "steps only took like 25 seconds to"
+  ],
+  [
+   789.1,
+   "generate the image. So that is text to"
+  ],
+  [
+   791.4,
+   "image. Next, let me click into templates"
+  ],
+  [
+   793.5,
+   "again and then search for Ideogram 4.6"
+  ],
+  [
+   796.5,
+   "at the top. And then next, let's go over"
+  ],
+  [
+   798.4,
+   "this image edit workflow. So here's what"
+  ],
+  [
+   800.9,
+   "the workflow looks like. It's pretty"
+  ],
+  [
+   802.6,
+   "similar to the text image one. So over"
+  ],
+  [
+   804.4,
+   "here is where you would load all the"
+  ],
+  [
+   806.0,
+   "models that you just downloaded. And"
+  ],
+  [
+   807.6,
+   "then here is where you would enter the"
+  ],
+  [
+   809.4,
+   "prompt. Again, here is where you would"
+  ],
+  [
+   811.0,
+   "select to either use or not use the"
+  ],
+  [
+   813.4,
+   "magic prompt Laura to rewrite your"
+  ],
+  [
+   815.4,
+   "prompt better. For me, I just tend to"
+  ],
+  [
+   817.4,
+   "leave this off. Over here is where you"
+  ],
+  [
+   819.2,
+   "would upload your reference image for it"
+  ],
+  [
+   821.5,
+   "to edit. Now, by default, what this does"
+  ],
+  [
+   824.1,
+   "is it just looks at your uploaded image"
+  ],
+  [
+   826.2,
+   "and uses the same width and height in"
+  ],
+  [
+   828.2,
+   "the output image. If that's not what you"
+  ],
+  [
+   830.2,
+   "want, I'll show you what to do in a"
+  ],
+  [
+   831.5,
+   "second. But anyway, that's pretty much"
+  ],
+  [
+   833.4,
+   "it. Let's press run and see how long"
+  ],
+  [
+   835.2,
+   "this takes. All right, so that was"
+  ],
+  [
+   836.7,
+   "surprisingly fast. It only took like 10"
+  ],
+  [
+   839.4,
+   "seconds. And here's the result. Indeed,"
+  ],
+  [
+   841.7,
+   "it was able to change the background to"
+  ],
+  [
+   843.6,
+   "a blurred city street at golden hour."
+  ],
+  [
+   845.6,
+   "And then by default, it also shows you a"
+  ],
+  [
+   847.6,
+   "nice slider comparison for your"
+  ],
+  [
+   849.1,
+   "reference. You can see that indeed it"
+  ],
+  [
+   850.9,
+   "only changes the background, but it"
+  ],
+  [
+   852.4,
+   "keeps the dude pretty much consistent to"
+  ],
+  [
+   854.2,
+   "the pixel level. All right, now what if"
+  ],
+  [
+   856.2,
+   "you don't want to use the same width and"
+  ],
+  [
+   858.3,
+   "height in your output image? Well, to do"
+  ],
+  [
+   860.5,
+   "that, simply double-click anywhere on"
+  ],
+  [
+   862.4,
+   "the canvas and then search for empty"
+  ],
+  [
+   864.4,
+   "flux. And you need to select this empty"
+  ],
+  [
+   866.6,
+   "flux to latent node. You can place this"
+  ],
+  [
+   868.9,
+   "anywhere and then here is where you"
+  ],
+  [
+   870.7,
+   "would set the width and height of your"
+  ],
+  [
+   872.5,
+   "final image. So for example, let's set"
+  ],
+  [
+   874.6,
+   "it to 1024 by 1024 and we would need to"
+  ],
+  [
+   877.7,
+   "connect this node over to the latent"
+  ],
+  [
+   880.5,
+   "image input over here. So now if I press"
+  ],
+  [
+   883.2,
+   "run again, note that the output image is"
+  ],
+  [
+   885.6,
+   "not going to be 1360 by 768, but instead"
+  ],
+  [
+   889.1,
+   "it's going to be 1024 by 1024. Now,"
+  ],
+  [
+   892.1,
+   "that's just using one reference image."
+  ],
+  [
+   894.5,
+   "What if you want to use multiple"
+  ],
+  [
+   895.9,
+   "reference images? Well, next that's what"
+  ],
+  [
+   897.7,
+   "I'm going to show you. So for the first"
+  ],
+  [
+   899.3,
+   "image, let me use this car. And then for"
+  ],
+  [
+   901.7,
+   "the second image, simply double click on"
+  ],
+  [
+   903.6,
+   "any empty space on the canvas and then"
+  ],
+  [
+   906.1,
+   "search for load image. You can place"
+  ],
+  [
+   908.6,
+   "this node anywhere and then over here it"
+  ],
+  [
+   910.7,
+   "says you need to wire every picture into"
+  ],
+  [
+   913.2,
+   "all these places. So if you do intend to"
+  ],
+  [
+   915.8,
+   "use this magic prompt, which helps you"
+  ],
+  [
+   917.8,
+   "rewrite your prompt, then for your"
+  ],
+  [
+   919.8,
+   "second image, you'll need to connect it"
+  ],
+  [
+   922.1,
+   "to over here in this magic prompt node."
+  ],
+  [
+   924.7,
+   "You also need to connect it to the set"
+  ],
+  [
+   926.3,
+   "reference multi-latent node. So let me"
+  ],
+  [
+   928.3,
+   "move this down here and then let me drag"
+  ],
+  [
+   930.6,
+   "another connector over to here. And then"
+  ],
+  [
+   933.6,
+   "for audiogram snapback, this is if you"
+  ],
+  [
+   936.1,
+   "want to edit an existing photo, like in"
+  ],
+  [
+   938.5,
+   "the previous example. So the snapback"
+  ],
+  [
+   940.6,
+   "node basically makes sure that"
+  ],
+  [
+   942.3,
+   "everything else that's not relevant to"
+  ],
+  [
+   944.0,
+   "your edit stays consistent at the pixel"
+  ],
+  [
+   946.5,
+   "level. But if you're generating a"
+  ],
+  [
+   948.2,
+   "completely new image just based on these"
+  ],
+  [
+   950.7,
+   "reference objects, for example, for my"
+  ],
+  [
+   952.9,
+   "prompt, if I just want to generate an"
+  ],
+  [
+   954.6,
+   "image of the woman standing beside the"
+  ],
+  [
+   956.7,
+   "car in a dark misty forest, in that"
+  ],
+  [
+   958.9,
+   "case, this snapback feature wouldn't"
+  ],
+  [
+   960.7,
+   "make any sense. So I wouldn't need to"
+  ],
+  [
+   962.9,
+   "connect any of these images to this"
+  ],
+  [
+   965.2,
+   "snapback node. In fact, if I'm"
+  ],
+  [
+   967.0,
+   "generating a completely new image, what"
+  ],
+  [
+   968.7,
+   "I tend to do is just click on this node"
+  ],
+  [
+   970.6,
+   "and press control B to bypass the node."
+  ],
+  [
+   973.2,
+   "And then like before, here is where we"
+  ],
+  [
+   975.2,
+   "would specify the width and height of"
+  ],
+  [
+   977.2,
+   "our final image. And that's pretty much"
+  ],
+  [
+   979.1,
+   "it. Let's press run. All right. And"
+  ],
+  [
+   981.5,
+   "here's our result. Look at how"
+  ],
+  [
+   983.3,
+   "consistent everything is. It's really"
+  ],
+  [
+   985.4,
+   "good at capturing all the details. So"
+  ],
+  [
+   987.5,
+   "anyway, that is how you would use this"
+  ],
+  [
+   989.6,
+   "image edit workflow. Now, even the"
+  ],
+  [
+   991.6,
+   "smaller int8 conrot version is quite"
+  ],
+  [
+   994.3,
+   "bulky at like 9.59 gigabytes. So if you"
+  ],
+  [
+   997.5,
+   "have even lower VRAM, like lower than 4"
+  ],
+  [
+   999.9,
+   "gigabytes, fortunately, there are even"
+  ],
+  [
+   1001.9,
+   "more compressed versions which you can"
+  ],
+  [
+   1003.9,
+   "download. Now, of course, the more"
+  ],
+  [
+   1005.5,
+   "compressed it is, the lower quality it"
+  ],
+  [
+   1007.5,
+   "will be, so don't expect it to be as"
+  ],
+  [
+   1009.8,
+   "good as the full model. But if you are"
+  ],
+  [
+   1012.2,
+   "running low on VRAM, here are some GGUFs"
+  ],
+  [
+   1014.9,
+   "by this user called Abby Ray, and you"
+  ],
+  [
+   1016.8,
+   "can see that the smallest Q2 one is less"
+  ],
+  [
+   1019.3,
+   "than 4 gigabytes in size. So next, I'm"
+  ],
+  [
+   1021.6,
+   "going to show you how to load this."
+  ],
+  [
+   1023.1,
+   "Simply download whatever GGUF fits on"
+  ],
+  [
+   1025.4,
+   "your hardware. I'm going to select this"
+  ],
+  [
+   1027.0,
+   "one, and this goes in comfy UI in models"
+  ],
+  [
+   1030.1,
+   "and then unit. Now, on the same page,"
+  ],
+  [
+   1032.4,
+   "which I'll link to in the description"
+  ],
+  [
+   1033.8,
+   "below, they also provide pre-built"
+  ],
+  [
+   1035.6,
+   "workflows for both text to image and"
+  ],
+  [
+   1037.9,
+   "image edit. So let me just quickly show"
+  ],
+  [
+   1039.9,
+   "you the text to image workflow. Let's"
+  ],
+  [
+   1041.8,
+   "click download, and this can go"
+  ],
+  [
+   1043.6,
+   "anywhere. I'm just going to save it in"
+  ],
+  [
+   1044.9,
+   "my root ComfyUI folder. And then back in"
+  ],
+  [
+   1047.1,
+   "ComfyUI, simply drag and drop the"
+  ],
+  [
+   1049.1,
+   "workflow file onto your interface, and"
+  ],
+  [
+   1051.2,
+   "you should see this. And all you need to"
+  ],
+  [
+   1053.0,
+   "do is click on this drop down and select"
+  ],
+  [
+   1055.3,
+   "the GGUF that you just downloaded. Now,"
+  ],
+  [
+   1057.4,
+   "if you get an error when you try to load"
+  ],
+  [
+   1059.4,
+   "this GGUF, then chances are you don't"
+  ],
+  [
+   1061.7,
+   "have the right unit loader. So simply"
+  ],
+  [
+   1063.8,
+   "click on this extensions button at the"
+  ],
+  [
+   1065.6,
+   "top left and then search for ComfyUI"
+  ],
+  [
+   1068.1,
+   "GGUF, and you'll need to install this"
+  ],
+  [
+   1070.3,
+   "one. After installing, you'll also need"
+  ],
+  [
+   1072.4,
+   "to restart ComfyUI. So after installing"
+  ],
+  [
+   1075.3,
+   "those nodes, you should be able to load"
+  ],
+  [
+   1077.7,
+   "the model without any errors. And that's"
+  ],
+  [
+   1079.8,
+   "pretty much it. So let's press run to"
+  ],
+  [
+   1082.0,
+   "make sure everything works. Perfect. So"
+  ],
+  [
+   1084.3,
+   "that is how you can use audiogram with"
+  ],
+  [
+   1086.6,
+   "even lower VRAM. So that sums up my"
+  ],
+  [
+   1089.4,
+   "review and tutorial of Audiogram 4.6"
+  ],
+  [
+   1092.3,
+   "dev. It's definitely one of the best and"
+  ],
+  [
+   1094.3,
+   "most flexible open image models out"
+  ],
+  [
+   1096.4,
+   "there. Let me know in the comments what"
+  ],
+  [
+   1097.7,
+   "you think of this, and if you run into"
+  ],
+  [
+   1099.3,
+   "any errors during the installation,"
+  ],
+  [
+   1100.9,
+   "welcome to paste the exact error message"
+  ],
+  [
+   1103.5,
+   "in the comments below and I'll try to"
+  ],
+  [
+   1104.9,
+   "help you troubleshoot as much as"
+  ],
+  [
+   1106.6,
+   "possible. As always, I'll be on the"
+  ],
+  [
+   1108.2,
+   "lookout for the best and latest AI tools"
+  ],
+  [
+   1110.9,
+   "to share with you. So if you enjoyed"
+  ],
+  [
+   1112.7,
+   "this video, make sure to like, comment,"
+  ],
+  [
+   1114.5,
+   "subscribe, and stay tuned for more"
+  ],
+  [
+   1116.5,
+   "content. There's so much going on, I"
+  ],
+  [
+   1118.5,
+   "might not be able to cover everything on"
+  ],
+  [
+   1120.3,
+   "my YouTube channel, so also be sure to"
+  ],
+  [
+   1122.7,
+   "follow me on X and subscribe to my free"
+  ],
+  [
+   1125.3,
+   "weekly newsletter for even more updates."
+  ],
+  [
+   1128.0,
+   "I'll link to these in the description"
+  ],
+  [
+   1129.5,
+   "below. Thanks for watching and I'll see"
+  ],
+  [
+   1131.6,
+   "you in the next one."
+  ]
+ ],
+ "transcript_tries": 1,
+ "mentions": [
+  {
+   "name": "Ideogram for ComfyUI",
+   "links": [
+    "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy"
+   ],
+   "start": 149,
+   "end": 224,
+   "chapter_matched": false,
+   "excerpt": "Text to image comparisons between Ideogram 4.6 dev and the leading open text to image model, Crea 2. Here's a test on its anatomy understanding. So the prompt is a woman wearing a white bikini doing a king pigeon yoga pose. In terms of the yoga pose, then Crea 2 is more correct. And also the quality and realism and the texture of the skin looks much better in Crea 2 compared to Ideogram. And then here's a test with a ton of different elements and text. Both were able to get everything correct, but I do like the generation from Crea 2 a bit more. It just looks a lot more realistic, whereas the text from Ideogram looks a bit too perfect. Here's another test on its knowledge of different characters. So here's a group of cosplayers dressed like various characters. And as you can see here, Crea 2 does a much better job. And then here's a test on its text rendering. It needs to output this handwritten text on the page, and neither are perfect. So for example, Crea 2 had an error for typical and accurately, but Ideogram also had an error over here. Here's a test on its manga capabilities. Here is where Ideogram shines. It's able to generate the Chinese text correctly, whereas for Crea 2, a ton of these characters are wrong. And then here's a fashion magazine cover. In this case, Ideogram looks a bit better. Here's a"
+  },
+  {
+   "name": "GGUFs",
+   "links": [
+    "https://huggingface.co/Abiray/Ideogram-4.6-dev-GGUF"
+   ],
+   "start": 1009,
+   "end": 1084,
+   "chapter_matched": false,
+   "excerpt": "But if you are running low on VRAM, here are some GGUFs by this user called Abby Ray, and you can see that the smallest Q2 one is less than 4 gigabytes in size. So next, I'm going to show you how to load this. Simply download whatever GGUF fits on your hardware. I'm going to select this one, and this goes in comfy UI in models and then unit. Now, on the same page, which I'll link to in the description below, they also provide pre-built workflows for both text to image and image edit. So let me just quickly show you the text to image workflow. Let's click download, and this can go anywhere. I'm just going to save it in my root ComfyUI folder. And then back in ComfyUI, simply drag and drop the workflow file onto your interface, and you should see this. And all you need to do is click on this drop down and select the GGUF that you just downloaded. Now, if you get an error when you try to load this GGUF, then chances are you don't have the right unit loader. So simply click on this extensions button at the top left and then search for ComfyUI GGUF, and you'll need to install this one. After installing, you'll also need to restart ComfyUI. So after installing those nodes, you should be able to load the model without any errors. And that's pretty much it. So let's press run to make sure everything works. Perfect. So"
+  },
+  {
+   "name": "ComfyUI tutorial",
+   "links": [
+    "https://youtu.be/g74Cq9Ip2ik"
+   ],
+   "start": 414,
+   "end": 489,
+   "chapter_matched": false,
+   "excerpt": "Next, let's go over how to install this. For this tutorial, we are going to use a platform called ComfyUI. This is one of the most popular platforms for running open image, video, and other generative models offline. It's free for you to download and use. If you're not familiar with it, see this video first where I do a full installation tutorial. All right, assuming you do have ComfyUI installed, the first step is to update it to the latest version. So, at least for me, I'm using the Windows portable version, so in your root folder, you should see this update folder. Simply double-click into it and then click on this update_comfyui.bat file, and it would pull up this terminal to update it to the latest version. As someone who uses a ton of different AI tools for everyday tasks, all these subscriptions can get pretty expensive. Well, instead of paying for each of them separately, you can access pretty much all the top AI models for just 10 bucks a month with Chat LLM by Abacus AI, the sponsor of this video. This includes the latest ChatGPT, Claude, Fable, and Opus, Gemini, Grok, DeepSeek, and a ton of other models. Plus, whenever new models come out, they're constantly adding them to the platform. And if you're not sure which model to use, simply select Route LLM, which automatically picks the best model for your particular prompt. You also get access to some of the best image and"
+  },
+  {
+   "name": "MOSS image tutorial",
+   "links": [
+    "https://youtu.be/cUeZMUGCxrw"
+   ],
+   "start": 414,
+   "end": 489,
+   "chapter_matched": false,
+   "excerpt": "Next, let's go over how to install this. For this tutorial, we are going to use a platform called ComfyUI. This is one of the most popular platforms for running open image, video, and other generative models offline. It's free for you to download and use. If you're not familiar with it, see this video first where I do a full installation tutorial. All right, assuming you do have ComfyUI installed, the first step is to update it to the latest version. So, at least for me, I'm using the Windows portable version, so in your root folder, you should see this update folder. Simply double-click into it and then click on this update_comfyui.bat file, and it would pull up this terminal to update it to the latest version. As someone who uses a ton of different AI tools for everyday tasks, all these subscriptions can get pretty expensive. Well, instead of paying for each of them separately, you can access pretty much all the top AI models for just 10 bucks a month with Chat LLM by Abacus AI, the sponsor of this video. This includes the latest ChatGPT, Claude, Fable, and Opus, Gemini, Grok, DeepSeek, and a ton of other models. Plus, whenever new models come out, they're constantly adding them to the platform. And if you're not sure which model to use, simply select Route LLM, which automatically picks the best model for your particular prompt. You also get access to some of the best image and"
+  },
+  {
+   "name": "Ideogram4 tutorial",
+   "links": [
+    "https://youtu.be/OA4gchz1Zcs"
+   ],
+   "start": 414,
+   "end": 489,
+   "chapter_matched": false,
+   "excerpt": "Next, let's go over how to install this. For this tutorial, we are going to use a platform called ComfyUI. This is one of the most popular platforms for running open image, video, and other generative models offline. It's free for you to download and use. If you're not familiar with it, see this video first where I do a full installation tutorial. All right, assuming you do have ComfyUI installed, the first step is to update it to the latest version. So, at least for me, I'm using the Windows portable version, so in your root folder, you should see this update folder. Simply double-click into it and then click on this update_comfyui.bat file, and it would pull up this terminal to update it to the latest version. As someone who uses a ton of different AI tools for everyday tasks, all these subscriptions can get pretty expensive. Well, instead of paying for each of them separately, you can access pretty much all the top AI models for just 10 bucks a month with Chat LLM by Abacus AI, the sponsor of this video. This includes the latest ChatGPT, Claude, Fable, and Opus, Gemini, Grok, DeepSeek, and a ton of other models. Plus, whenever new models come out, they're constantly adding them to the platform. And if you're not sure which model to use, simply select Route LLM, which automatically picks the best model for your particular prompt. You also get access to some of the best image and"
+  },
+  {
+   "name": "Flux Klein tutorial",
+   "links": [
+    "https://youtu.be/2OrOufa3eoc"
+   ],
+   "start": 414,
+   "end": 489,
+   "chapter_matched": false,
+   "excerpt": "Next, let's go over how to install this. For this tutorial, we are going to use a platform called ComfyUI. This is one of the most popular platforms for running open image, video, and other generative models offline. It's free for you to download and use. If you're not familiar with it, see this video first where I do a full installation tutorial. All right, assuming you do have ComfyUI installed, the first step is to update it to the latest version. So, at least for me, I'm using the Windows portable version, so in your root folder, you should see this update folder. Simply double-click into it and then click on this update_comfyui.bat file, and it would pull up this terminal to update it to the latest version. As someone who uses a ton of different AI tools for everyday tasks, all these subscriptions can get pretty expensive. Well, instead of paying for each of them separately, you can access pretty much all the top AI models for just 10 bucks a month with Chat LLM by Abacus AI, the sponsor of this video. This includes the latest ChatGPT, Claude, Fable, and Opus, Gemini, Grok, DeepSeek, and a ton of other models. Plus, whenever new models come out, they're constantly adding them to the platform. And if you're not sure which model to use, simply select Route LLM, which automatically picks the best model for your particular prompt. You also get access to some of the best image and"
+  }
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797237161,
+  "results": [
+   {
+    "does": "Ideogram 4.6 dev is a text-to-image and image-to-image model packaged for local use in ComfyUI.",
+    "said": "Shows comparisons against Crea 2 where Ideogram loses on yoga pose anatomy, skin realism, and character knowledge, ties on multi-element text, and errs on handwritten text rendering.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "image-to-image",
+     "comfyui",
+     "ideogram",
+     "local generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Quantized GGUF conversions of Ideogram 4.6 dev for running the 9B text-to-image model locally in ComfyUI with lower VRAM.",
+    "said": "Says smallest Q2 GGUF is under 4GB for low VRAM, shows downloading it to ComfyUI models/unet, dragging in prebuilt text-to-image or image-edit workflows, and installing ComfyUI-GGUF loader if errors occur.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "gguf",
+     "quantized",
+     "comfyui",
+     "low vram",
+     "ideogram"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "YouTube tutorial video explaining how to install ComfyUI for running open generative models offline locally.",
+    "said": "Says ComfyUI is a popular free platform for offline image and video models, links his full installation tutorial, and shows updating the Windows portable version via update_comfyui.bat.",
+    "category": "Other",
+    "tags": [
+     "comfyui",
+     "tutorial",
+     "installation",
+     "offline generation",
+     "windows"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "YouTube tutorial video for installing and using the MOSS image model with ComfyUI locally.",
+    "said": "Says ComfyUI is a popular free platform for offline image and video models, links his full installation tutorial, and shows updating the Windows portable version via update_comfyui.bat.",
+    "category": "Image",
+    "tags": [
+     "moss image",
+     "tutorial",
+     "comfyui",
+     "installation",
+     "text-to-image"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "YouTube tutorial video for installing and using Ideogram 4 with ComfyUI locally.",
+    "said": "Says ComfyUI is a popular free platform for offline image and video models, links his full installation tutorial, and shows updating the Windows portable version via update_comfyui.bat.",
+    "category": "Image",
+    "tags": [
+     "ideogram 4",
+     "tutorial",
+     "comfyui",
+     "installation",
+     "text-to-image"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "YouTube tutorial video for installing and using Flux Klein with ComfyUI locally.",
+    "said": "Says ComfyUI is a popular free platform for offline image and video models, links his full installation tutorial, and shows updating the Windows portable version via update_comfyui.bat.",
+    "category": "Image",
+    "tags": [
+     "flux klein",
+     "tutorial",
+     "comfyui",
+     "installation",
+     "text-to-image"
+    ],
+    "access": "free"
+   }
+  ]
+ }
+}

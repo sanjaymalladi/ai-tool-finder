@@ -1,0 +1,71 @@
+name: Update tools
+
+# AI Search uploads between 02:00 and 04:00 UTC (108 of 111 videos in 2026 at 03:xx UTC), every 1-7 days.
+# 04:25 picks up the new video; the later runs catch auto-captions that appear late, retry transcripts,
+# and spend the free OpenRouter quota on the backlog. Each run only does missing work.
+on:
+  schedule:
+    - cron: "25 4 * * *"
+    - cron: "25 9 * * *"
+    - cron: "25 17 * * *"
+  workflow_dispatch:
+    inputs:
+      transcripts:
+        description: "Max transcripts this run"
+        default: "10"
+      summaries:
+        description: "Max videos to summarise this run"
+        default: "25"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: astral-sh/setup-uv@v10
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: pipeline/package-lock.json
+
+      - run: npm ci --prefix pipeline
+
+      - name: Cache the embedding model
+        uses: actions/cache@v6
+        with:
+          path: data/cache/models
+          key: embed-model-bge-small-en-v1.5
+
+      - name: Run pipeline
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: >
+          uv run pipeline/update.py
+          --transcripts ${{ inputs.transcripts || '10' }}
+          --transcript-gap 8
+          --summaries ${{ inputs.summaries || '25' }}
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data site/data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          tools=$(python3 -c "import json;print(len(json.load(open('site/data/tools.json'))['tools']))")
+          git commit -q -m "Update index: $tools tools"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1

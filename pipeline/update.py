@@ -31,6 +31,7 @@ from pathlib import Path
 import requests
 
 sys.path.insert(0, str(Path(__file__).parent))
+import invidious  # noqa: E402
 import llm  # noqa: E402
 import parse  # noqa: E402
 import sites  # noqa: E402
@@ -42,8 +43,10 @@ CACHE = ROOT / "data" / "cache"
 CHANNEL_ID = "UCIgnGlGkVRhd4qNFcEwLL4A"
 CHANNEL_URL = "https://www.youtube.com/@theAIsearch/videos"
 RSS = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
-MAX_TRANSCRIPT_TRIES = 6
-BLOCKED = "blocked"  # YouTube is rate limiting this IP; try again in a later run
+MAX_TRANSCRIPT_TRIES = 6   # answers of "no transcript"
+MAX_BLOCKED_TRIES = 30     # runs where no source could answer (about 10 days at 3 runs a day)
+BLOCKED = invidious.BLOCKED  # YouTube is rate limiting this IP; try again in a later run
+ON_CI = bool(os.environ.get("GITHUB_ACTIONS"))  # datacenter IP: YouTube blocks direct requests
 
 
 def log(*a):
@@ -96,11 +99,64 @@ def ytdlp(*args, timeout=180):
                           capture_output=True, text=True, encoding="utf-8", timeout=timeout)
 
 
+RSS_NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
+          "m": "http://search.yahoo.com/mrss/"}
+_rss: dict[str, dict] = {}
+
+
 def rss_ids() -> list[str]:
     r = requests.get(RSS, timeout=30)
     r.raise_for_status()
-    ns = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015"}
-    return [e.findtext("yt:videoId", namespaces=ns) for e in ET.fromstring(r.content).findall("a:entry", ns)]
+    ids = []
+    for e in ET.fromstring(r.content).findall("a:entry", RSS_NS):
+        vid = e.findtext("yt:videoId", namespaces=RSS_NS)
+        stats = e.find("m:group/m:community/m:statistics", RSS_NS)
+        _rss[vid] = {
+            "title": e.findtext("a:title", "", RSS_NS),
+            "published": e.findtext("a:published", "", RSS_NS),
+            "description": e.find("m:group", RSS_NS).findtext("m:description", "", RSS_NS),
+            "views": int(stats.get("views")) if stats is not None and stats.get("views") else None,
+        }
+        ids.append(vid)
+    return ids
+
+
+CHAPTER_LINE = re.compile(r"^\s*(?:(\d+):)?(\d{1,2}):(\d{2})\s+(.+?)\s*$", re.M)
+
+
+def chapters_from_description(description: str, duration: int | None) -> list[dict]:
+    """YouTube makes chapters from description timestamps (first one 0:00); same rule here."""
+    found = [(int(h or 0) * 3600 + int(m) * 60 + int(s), t) for h, m, s, t in CHAPTER_LINE.findall(description)
+             if int(s) < 60 and (not h or int(m) < 60)]  # YouTube skips impossible times like 27:65
+    if not found or found[0][0] != 0:
+        return []
+    out = []
+    for i, (start, title) in enumerate(found):
+        end = found[i + 1][0] if i + 1 < len(found) else (duration or start + 600)
+        out.append({"start_time": start, "end_time": end, "title": title})
+    return out
+
+
+def info_from_rss(vid: str) -> dict | None:
+    r = _rss.get(vid)
+    if not r:
+        return None
+    import datetime as dt
+    when = dt.datetime.fromisoformat(r["published"])
+    length = invidious.duration(vid)
+    return {
+        "id": vid,
+        "title": r["title"],
+        "upload_date": when.strftime("%Y%m%d"),
+        "timestamp": int(when.timestamp()),
+        "duration": length,
+        "description": r["description"],
+        "chapters": chapters_from_description(r["description"], length),
+        "thumbnail": f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg",
+        "view_count": r["views"],
+        "transcript": None,
+        "transcript_tries": 0,
+    }
 
 
 def channel_ids() -> list[str]:
@@ -111,9 +167,14 @@ def channel_ids() -> list[str]:
 
 
 def fetch_info(vid: str) -> dict | None:
+    if ON_CI and vid in _rss:  # yt-dlp is blocked on GitHub's IPs; RSS has everything we need
+        return info_from_rss(vid)
     p = ytdlp("-j", "--skip-download", f"https://www.youtube.com/watch?v={vid}")
     if p.returncode != 0:
         log(f"  ! info failed {vid}: {p.stderr.strip()[-200:]}")
+        if vid in _rss:
+            log("    using the RSS feed instead")
+            return info_from_rss(vid)
         return None
     d = json.loads(p.stdout)
     if d.get("live_status") in ("is_upcoming", "is_live"):
@@ -135,7 +196,11 @@ def fetch_info(vid: str) -> dict | None:
 
 
 def fetch_transcript(vid: str):
-    """Segments, None if the video has no transcript, or BLOCKED if YouTube is rate limiting us."""
+    """Segments, None if the video has no transcript, or BLOCKED if no source could answer.
+
+    Order: direct (home IP only), Invidious (works anywhere), yt-dlp (home IP only)."""
+    if ON_CI:
+        return invidious.transcript(vid)
     blocked = False
     try:
         from youtube_transcript_api import YouTubeTranscriptApi
@@ -143,7 +208,11 @@ def fetch_transcript(vid: str):
         return [[round(s.start, 1), s.text] for s in t]
     except Exception as e:  # noqa: BLE001
         blocked = type(e).__name__ in ("IpBlocked", "RequestBlocked", "TooManyRequests")
-        log(f"  · transcript api failed ({type(e).__name__}), trying yt-dlp")
+        log(f"  · transcript api failed ({type(e).__name__}), trying Invidious")
+    segs = invidious.transcript(vid)
+    if segs != BLOCKED:
+        return segs
+    log("  · Invidious could not answer, trying yt-dlp")
     pause(3, 6)
     with tempfile.TemporaryDirectory() as tmp:
         p = ytdlp("--skip-download", "--write-auto-subs", "--write-subs", "--sub-langs", "en-orig,en",
@@ -198,16 +267,24 @@ def transcripts(limit: int, gap: float) -> None:
     todo = []
     for p in sorted(VIDEOS.glob("*.json")):
         v = read_json(p, {})
-        if v.get("transcript") is None and v.get("transcript_tries", 0) < MAX_TRANSCRIPT_TRIES:
+        if v.get("transcript") is None and not gave_up(v):
             todo.append(v)
     todo.sort(key=lambda v: v.get("upload_date", ""), reverse=True)
     log(f"transcripts: {len(todo)} missing, doing up to {limit}")
-    fails_in_row = 0
+    fails_in_row = blocked_in_row = 0
     for v in todo[:limit]:
         segs = fetch_transcript(v["id"])
         if segs == BLOCKED:
-            log("  YouTube is rate limiting this IP; leaving the rest for a later run")
-            return
+            v["transcript_blocked"] = v.get("transcript_blocked", 0) + 1
+            write_json(vpath(v["id"]), v)
+            blocked_in_row += 1
+            log(f"  · {v['id']} no source could answer (blocked run {v['transcript_blocked']})")
+            if blocked_in_row >= 3:
+                log("  3 blocked in a row; leaving the rest for a later run")
+                return
+            pause(gap, gap * 1.8)
+            continue
+        blocked_in_row = 0
         v["transcript_tries"] = v.get("transcript_tries", 0) + 1
         if segs:
             v["transcript"] = segs
@@ -221,6 +298,10 @@ def transcripts(limit: int, gap: float) -> None:
             log("  3 failures in a row, YouTube is probably rate limiting; stopping transcripts for now")
             break
         pause(gap, gap * 1.8)
+
+
+def gave_up(v: dict) -> bool:
+    return v.get("transcript_tries", 0) >= MAX_TRANSCRIPT_TRIES or v.get("transcript_blocked", 0) >= MAX_BLOCKED_TRIES
 
 
 def mentions() -> None:
@@ -265,7 +346,7 @@ def summaries(site_cache: dict, limit: int) -> None:
     todo = []
     for p in VIDEOS.glob("*.json"):
         v = read_json(p, {})
-        if v.get("mentions") and not v.get("llm") and (v.get("transcript") or v.get("transcript_tries", 0) >= MAX_TRANSCRIPT_TRIES):
+        if v.get("mentions") and not v.get("llm") and (v.get("transcript") or gave_up(v)):
             todo.append(v)
     todo.sort(key=lambda v: v.get("upload_date", ""), reverse=True)
     log(f"summaries: {len(todo)} videos waiting, doing up to {limit}")

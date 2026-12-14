@@ -1,0 +1,2520 @@
+{
+ "id": "Er0740eVIEw",
+ "title": "New top local AI image editor is here! Fast & 4K",
+ "upload_date": "20261112",
+ "timestamp": 1794454312,
+ "duration": 1228,
+ "description": "Minimax H3 Image review & tutorial. How to use Minimax image in ComfyUI. Thanks to our sponsor Higgsfield. The biggest discount of the year - up to 60% OFF. Try it today https://higgsfield.ai/s/theaisearch-gZKvHd\n\n#ai #aitools #aiart #imagegenerator #agi #ainews \n\nTry Minimax online: https://hailuoai.video/\nModels to download: https://huggingface.co/Comfy-Org/MiniMax-H3-Image/tree/main\nT2i workflow https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_minimax_h3_image_t2i.json\nEdit workflow https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_minimax_h3_image_edit.json\nGGUFs https://huggingface.co/Abiray/MiniMax-H3-Image-GGUF/tree/main\n\nAlso see\nComfyUI tutorial: https://youtu.be/g74Cq9Ip2ik\nMOSS image tutorial: https://youtu.be/cUeZMUGCxrw \nKrea2 tutorial: https://x.com/aisearchio/status/2075660074308313598\nIdeogram4 tutorial: https://youtu.be/OA4gchz1Zcs\nFlux Klein tutorial: https://youtu.be/2OrOufa3eoc\n\n0:00 Minimax H3 Image intro\n0:36 Minimax image specs\n1:40 Minimax vs Qwen Image\n3:33 Minimax vs Krea 2\n5:40 How to install Minimax\n9:03 Higgsfield Seedance 4K\n10:12 Text to image workflow\n12:20 Edit workflow\n14:38 Reference inputs\n16:32 For low vram\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 36,
+   "title": "Minimax H3 Image intro"
+  },
+  {
+   "start_time": 36,
+   "end_time": 100,
+   "title": "Minimax image specs"
+  },
+  {
+   "start_time": 100,
+   "end_time": 213,
+   "title": "Minimax vs Qwen Image"
+  },
+  {
+   "start_time": 213,
+   "end_time": 340,
+   "title": "Minimax vs Krea 2"
+  },
+  {
+   "start_time": 340,
+   "end_time": 543,
+   "title": "How to install Minimax"
+  },
+  {
+   "start_time": 543,
+   "end_time": 612,
+   "title": "Higgsfield Seedance 4K"
+  },
+  {
+   "start_time": 612,
+   "end_time": 740,
+   "title": "Text to image workflow"
+  },
+  {
+   "start_time": 740,
+   "end_time": 878,
+   "title": "Edit workflow"
+  },
+  {
+   "start_time": 878,
+   "end_time": 992,
+   "title": "Reference inputs"
+  },
+  {
+   "start_time": 992,
+   "end_time": 1228,
+   "title": "For low vram"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/Er0740eVIEw/hqdefault.jpg",
+ "view_count": 208571,
+ "transcript": [
+  [
+   0.1,
+   "The Goat MiniMax is back again. Now"
+  ],
+  [
+   2.9,
+   "previously they released by far the best"
+  ],
+  [
+   5.6,
+   "open video model out there, and now they"
+  ],
+  [
+   8.1,
+   "just dropped one of the most powerful"
+  ],
+  [
+   10.1,
+   "open image models out there, MiniMax H3"
+  ],
+  [
+   12.7,
+   "image. So in this video I'm going to go"
+  ],
+  [
+   14.8,
+   "over all the impressive things it can"
+  ],
+  [
+   16.2,
+   "do. I'm going to compare it with the"
+  ],
+  [
+   17.7,
+   "other leading image generators and"
+  ],
+  [
+   20.1,
+   "editors, and of course I'm going to show"
+  ],
+  [
+   21.6,
+   "you how to install and run this for free"
+  ],
+  [
+   23.8,
+   "offline on your computer. Let's jump"
+  ],
+  [
+   26.3,
+   "right in. First of all, let's go over"
+  ],
+  [
+   28.4,
+   "some of the specs of this. I think the"
+  ],
+  [
+   30.2,
+   "most impressive features is its speed."
+  ],
+  [
+   32.5,
+   "So this can generate a 4K resolution"
+  ],
+  [
+   34.7,
+   "image in under 10 seconds. Even for me"
+  ],
+  [
+   37.4,
+   "with just 16 GB of VRAM, this is"
+  ],
+  [
+   39.7,
+   "incredibly fast. This also supports"
+  ],
+  [
+   42.3,
+   "image editing and reference images, so"
+  ],
+  [
+   44.4,
+   "in fact it can work with up to 16"
+  ],
+  [
+   46.8,
+   "reference images. So here's the speed"
+  ],
+  [
+   48.8,
+   "for your reference. You can see that"
+  ],
+  [
+   50.2,
+   "this new H3 image is way faster than"
+  ],
+  [
+   52.8,
+   "other mainstream competitors like GPT"
+  ],
+  [
+   55.1,
+   "Image and Nano Banana. Same with the"
+  ],
+  [
+   57.3,
+   "speed for image editing. And the nice"
+  ],
+  [
+   59.2,
+   "thing is you can run this with just 6 GB"
+  ],
+  [
+   61.8,
+   "of VRAM. So this could fit comfortably"
+  ],
+  [
+   63.8,
+   "on most consumer GPUs. Now this is a"
+  ],
+  [
+   66.0,
+   "super flexible model as you can see from"
+  ],
+  [
+   68.0,
+   "these examples. It can generate some"
+  ],
+  [
+   69.6,
+   "really realistic images involving people"
+  ],
+  [
+   72.3,
+   "and different backgrounds. It can also"
+  ],
+  [
+   74.2,
+   "handle a ton of different art styles"
+  ],
+  [
+   76.5,
+   "including comics and manga or anime"
+  ],
+  [
+   79.1,
+   "paintings, flat vector graphics, or"
+  ],
+  [
+   81.5,
+   "other art styles. It's also great at"
+  ],
+  [
+   83.9,
+   "text and designs. Here are some examples"
+  ],
+  [
+   86.0,
+   "of different posters or other designs"
+  ],
+  [
+   88.3,
+   "with a ton of text and elements. Now I'm"
+  ],
+  [
+   90.5,
+   "sure most of you are curious about how"
+  ],
+  [
+   92.5,
+   "this compares with the other leading"
+  ],
+  [
+   94.9,
+   "open image models. So let's go over some"
+  ],
+  [
+   97.1,
+   "comparisons. First I'm going to compare"
+  ],
+  [
+   99.0,
+   "this with the best open image editor out"
+  ],
+  [
+   101.1,
+   "there, Qwen Image 2.1. So here I'm"
+  ],
+  [
+   103.8,
+   "inputting four different reference"
+  ],
+  [
+   105.6,
+   "images and merging them into the same"
+  ],
+  [
+   107.4,
+   "photo. I would say both are not perfect."
+  ],
+  [
+   109.6,
+   "Both were not able to really transfer"
+  ],
+  [
+   111.8,
+   "the face over from the woman in the"
+  ],
+  [
+   113.7,
+   "first image, but the rest of the details"
+  ],
+  [
+   115.8,
+   "are pretty good. And then next I"
+  ],
+  [
+   117.6,
+   "inputted this really blurry image and I"
+  ],
+  [
+   119.8,
+   "it to upscale this image. And both"
+  ],
+  [
+   122.1,
+   "MiniMax and Quin Image were able to"
+  ],
+  [
+   124.4,
+   "upscale this pretty well. Here's an even"
+  ],
+  [
+   126.2,
+   "trickier example where I inputted this"
+  ],
+  [
+   128.5,
+   "super blurry and low resolution image of"
+  ],
+  [
+   131.2,
+   "Obama and told it to upscale the image."
+  ],
+  [
+   133.8,
+   "And here's what I got. Both of them"
+  ],
+  [
+   135.9,
+   "don't look exactly like Obama. There's"
+  ],
+  [
+   138.2,
+   "still something off, but let me know in"
+  ],
+  [
+   140.0,
+   "the comments which one you prefer. And"
+  ],
+  [
+   141.8,
+   "then next I uploaded this image of a"
+  ],
+  [
+   144.5,
+   "really complex character and I got it to"
+  ],
+  [
+   147.3,
+   "generate a character sheet of this"
+  ],
+  [
+   148.9,
+   "person including a front, side, and back"
+  ],
+  [
+   151.5,
+   "view. And honestly, both of them handled"
+  ],
+  [
+   153.7,
+   "this very well. Both were able to get"
+  ],
+  [
+   156.1,
+   "all of the details of this really"
+  ],
+  [
+   157.7,
+   "complicated design including the sphere."
+  ],
+  [
+   160.5,
+   "And they were also able to extrapolate"
+  ],
+  [
+   162.6,
+   "what the bottom of this woman looked"
+  ],
+  [
+   164.5,
+   "like even though this information is not"
+  ],
+  [
+   166.2,
+   "available in the original photo. And"
+  ],
+  [
+   168.1,
+   "then next here's an example of restoring"
+  ],
+  [
+   170.4,
+   "and colorizing old and damaged photos."
+  ],
+  [
+   172.7,
+   "So I uploaded this image and here's the"
+  ],
+  [
+   174.8,
+   "result that I got from both generators."
+  ],
+  [
+   177.2,
+   "It seems that Quin Image is more"
+  ],
+  [
+   179.2,
+   "faithful whereas MiniMax tends to"
+  ],
+  [
+   181.5,
+   "upscale this and automatically add some"
+  ],
+  [
+   183.7,
+   "more details which you may or may not"
+  ],
+  [
+   185.9,
+   "want. Next I uploaded this photo which I"
+  ],
+  [
+   188.3,
+   "intentionally messed up in terms of the"
+  ],
+  [
+   190.0,
+   "contrast, white balance, saturation,"
+  ],
+  [
+   192.7,
+   "etc. So this looks absolutely horrible"
+  ],
+  [
+   195.1,
+   "and I asked it to basically correct"
+  ],
+  [
+   196.9,
+   "lighting of this photo, give it the"
+  ],
+  [
+   198.4,
+   "ideal brightness, contrast, saturation,"
+  ],
+  [
+   200.3,
+   "white balance, exposure, etc. And here's"
+  ],
+  [
+   202.9,
+   "what I got from both images. And for"
+  ],
+  [
+   204.9,
+   "your reference, here's the ground truth."
+  ],
+  [
+   206.8,
+   "So in this instance, MiniMax got the"
+  ],
+  [
+   209.0,
+   "colors of everything a bit more correct."
+  ],
+  [
+   211.5,
+   "Now in terms of text to image, here I'm"
+  ],
+  [
+   213.6,
+   "comparing it with the leading open model"
+  ],
+  [
+   215.7,
+   "for that which is Craiyon 2. Here's a"
+  ],
+  [
+   217.8,
+   "pretty complex prompt with a ton of"
+  ],
+  [
+   219.5,
+   "different elements and text. And as you"
+  ],
+  [
+   221.2,
+   "can see, Craiyon 2 looks a bit more"
+  ],
+  [
+   223.0,
+   "realistic plus the text doesn't look as"
+  ],
+  [
+   225.4,
+   "fake. Whereas for MiniMax, everything"
+  ],
+  [
+   227.6,
+   "looks a bit too perfect and polished."
+  ],
+  [
+   229.8,
+   "Next here's another example of a pretty"
+  ],
+  [
+   232.0,
+   "complex pose of a woman sticking her"
+  ],
+  [
+   234.1,
+   "head out the window of a car with motion"
+  ],
+  [
+   236.5,
+   "blur. And in this instance, I would have"
+  ],
+  [
+   238.6,
+   "to give the point to MiniMax. Now here's"
+  ],
+  [
+   241.3,
+   "an anatomy test. The prompt is, a woman"
+  ],
+  [
+   243.8,
+   "doing a king pigeon yoga pose, which"
+  ],
+  [
+   246.0,
+   "looks like this for your reference. You"
+  ],
+  [
+   247.5,
+   "can see that Krea 2 was able to"
+  ],
+  [
+   249.2,
+   "understand this pose very well, whereas"
+  ],
+  [
+   251.6,
+   "MiniMAX could not understand this pose."
+  ],
+  [
+   253.9,
+   "Here's a test of its text generation."
+  ],
+  [
+   256.2,
+   "There are slight errors for both of"
+  ],
+  [
+   258.1,
+   "this. So, for example, for MiniMAX, it's"
+  ],
+  [
+   260.6,
+   "spelled image wrong, but then for Krea"
+  ],
+  [
+   262.9,
+   "2, it got even more errors. So, for"
+  ],
+  [
+   265.4,
+   "example, typical and then accurately."
+  ],
+  [
+   268.0,
+   "So, neither are perfect. Here's another"
+  ],
+  [
+   270.1,
+   "anatomy test. A woman showing her palms"
+  ],
+  [
+   272.5,
+   "and soles of feet. MiniMAX does seem to"
+  ],
+  [
+   274.7,
+   "follow the prompt a bit better. So,"
+  ],
+  [
+   276.5,
+   "she's showing both soles of feet,"
+  ],
+  [
+   278.5,
+   "whereas for Krea 2, she's only showing"
+  ],
+  [
+   280.7,
+   "one. However, I do like the more"
+  ],
+  [
+   282.7,
+   "unpolished and photorealistic look of"
+  ],
+  [
+   284.9,
+   "Krea 2. Next, here are some different"
+  ],
+  [
+   286.8,
+   "art style tests. So, here's a minimalist"
+  ],
+  [
+   288.9,
+   "Chinese watercolor painting of a tiger"
+  ],
+  [
+   291.1,
+   "in a forest. And then here's a test on"
+  ],
+  [
+   293.0,
+   "its UI design. Here's the prompt at the"
+  ],
+  [
+   294.8,
+   "bottom. Both look pretty good, but in"
+  ],
+  [
+   297.3,
+   "this case, I would have to give the"
+  ],
+  [
+   298.6,
+   "point to MiniMAX. Here's another tricky"
+  ],
+  [
+   300.9,
+   "test of flat illustration of a deer in a"
+  ],
+  [
+   303.1,
+   "forest, but everything is composed of"
+  ],
+  [
+   304.6,
+   "dots. I do like the generation from Krea"
+  ],
+  [
+   306.8,
+   "2 a bit better. And then here is a Monet"
+  ],
+  [
+   309.4,
+   "style impressionist painting of a busy"
+  ],
+  [
+   311.5,
+   "train station. Again, I do like the"
+  ],
+  [
+   313.5,
+   "generation from Krea 2 a bit more. And"
+  ],
+  [
+   315.9,
+   "then here's a prompt for a magazine"
+  ],
+  [
+   317.7,
+   "cover. In this instance, I would have to"
+  ],
+  [
+   319.6,
+   "give the point to MiniMAX H3. All right,"
+  ],
+  [
+   322.1,
+   "so those are some quick comparisons, but"
+  ],
+  [
+   324.6,
+   "overall, this new MiniMAX H3 image is a"
+  ],
+  [
+   327.6,
+   "very powerful and flexible model,"
+  ],
+  [
+   329.7,
+   "especially if you want to generate or"
+  ],
+  [
+   331.6,
+   "edit some high resolution images"
+  ],
+  [
+   333.6,
+   "quickly. This is the perfect open source"
+  ],
+  [
+   335.9,
+   "option for that. So, if you're"
+  ],
+  [
+   337.4,
+   "interested, next let's go over how to"
+  ],
+  [
+   339.7,
+   "install and run this locally on your"
+  ],
+  [
+   341.9,
+   "computer. Now, there are various ways to"
+  ],
+  [
+   343.9,
+   "run MiniMAX H3, but one of the most"
+  ],
+  [
+   345.9,
+   "popular and customizable platforms to"
+  ],
+  [
+   348.2,
+   "run this is ComfyUI. So, that's what I'm"
+  ],
+  [
+   350.6,
+   "going to show you in this video. If"
+  ],
+  [
+   352.0,
+   "you're not familiar with ComfyUI,"
+  ],
+  [
+   353.5,
+   "definitely see this video first where I"
+  ],
+  [
+   355.6,
+   "go over how to install and use it. Now,"
+  ],
+  [
+   358.1,
+   "assuming you do have ComfyUI installed,"
+  ],
+  [
+   360.3,
+   "the first step is to first update it to"
+  ],
+  [
+   362.1,
+   "the latest version. So, at least for me,"
+  ],
+  [
+   363.6,
+   "I'm using the Windows portable version."
+  ],
+  [
+   365.4,
+   "So in this folder, simply double click"
+  ],
+  [
+   367.4,
+   "into this update folder and then double"
+  ],
+  [
+   369.1,
+   "click on updateconfui.bat"
+  ],
+  [
+   371.4,
+   "and it should pull up this terminal and"
+  ],
+  [
+   373.0,
+   "proceed to update it to the latest"
+  ],
+  [
+   375.0,
+   "version. So let's give it a few minutes."
+  ],
+  [
+   377.0,
+   "All right, afterwards you should see"
+  ],
+  [
+   378.2,
+   "press any key to continue. So let's do"
+  ],
+  [
+   380.5,
+   "that to exit out of the terminal and"
+  ],
+  [
+   382.2,
+   "then next we can start up confui. All"
+  ],
+  [
+   384.5,
+   "right, afterwards simply click on"
+  ],
+  [
+   386.2,
+   "templates on the left sidebar and then"
+  ],
+  [
+   388.2,
+   "over here let's search for minimax image"
+  ],
+  [
+   391.6,
+   "and you should see these two workflows."
+  ],
+  [
+   393.8,
+   "There's one for text to image and one"
+  ],
+  [
+   396.0,
+   "for image editing. So let's go over each"
+  ],
+  [
+   398.6,
+   "one. First I'm going to show you this"
+  ],
+  [
+   400.3,
+   "text to image workflow. So let me click"
+  ],
+  [
+   402.0,
+   "into this and here's what it looks like."
+  ],
+  [
+   404.0,
+   "And by the way, if you don't see these"
+  ],
+  [
+   405.8,
+   "workflows for whatever reason, I'll also"
+  ],
+  [
+   407.8,
+   "link to this page in the description"
+  ],
+  [
+   409.5,
+   "below where if you scroll down to the"
+  ],
+  [
+   411.4,
+   "bottom, here is where you can download"
+  ],
+  [
+   413.2,
+   "both the text to image and the image"
+  ],
+  [
+   415.1,
+   "edit workflow. So you just need to drag"
+  ],
+  [
+   416.9,
+   "and drop that onto your confui"
+  ],
+  [
+   418.4,
+   "interface. Now when you load this up for"
+  ],
+  [
+   420.1,
+   "the first time, you might see some"
+  ],
+  [
+   421.9,
+   "missing model errors. So let's proceed"
+  ],
+  [
+   423.9,
+   "to download the models. So I will link"
+  ],
+  [
+   426.2,
+   "to this page in the description below"
+  ],
+  [
+   428.3,
+   "which contains all the models that you"
+  ],
+  [
+   430.0,
+   "need to download for this to work. Let's"
+  ],
+  [
+   432.0,
+   "start with diffusion models. So this is"
+  ],
+  [
+   434.5,
+   "basically the model in charge of"
+  ],
+  [
+   436.2,
+   "generating your image. They've released"
+  ],
+  [
+   438.0,
+   "three different versions of this. The"
+  ],
+  [
+   439.6,
+   "largest BF16 version is around 40 GB in"
+  ],
+  [
+   442.8,
+   "size, which I'm sure most of you would"
+  ],
+  [
+   445.0,
+   "not be able to fit in your hardware. And"
+  ],
+  [
+   447.1,
+   "then we have a much smaller W4A8 version"
+  ],
+  [
+   450.4,
+   "which is only 12.5 GB in size. So this"
+  ],
+  [
+   453.8,
+   "is the one I'm going to download. Simply"
+  ],
+  [
+   455.5,
+   "click on download over here and this"
+  ],
+  [
+   457.4,
+   "goes in confui in models and then"
+  ],
+  [
+   459.9,
+   "diffusion models. Let's click save. Now"
+  ],
+  [
+   462.3,
+   "if you have less than 12 GB, don't"
+  ],
+  [
+   464.5,
+   "worry. In the latter half of the video,"
+  ],
+  [
+   466.3,
+   "I'm also going to show you how to use"
+  ],
+  [
+   467.9,
+   "this with even lower VRAM. All right,"
+  ],
+  [
+   470.2,
+   "afterwards we also need to download a"
+  ],
+  [
+   472.0,
+   "text encoder. So let's click into this"
+  ],
+  [
+   474.2,
+   "folder. Now for the text encoder, you"
+  ],
+  [
+   476.2,
+   "actually need to choose one of these two"
+  ],
+  [
+   478.3,
+   "at the bottom. The larger one is 27 GB"
+  ],
+  [
+   481.6,
+   "and there's a smaller FP4 one which is"
+  ],
+  [
+   483.8,
+   "15.7 GB. Note that for this NVFP4"
+  ],
+  [
+   487.8,
+   "version, only recent Blackwell Nvidia"
+  ],
+  [
+   490.2,
+   "GPUs support this, like the 50 or 60"
+  ],
+  [
+   492.9,
+   "series. If you don' have that"
+  ],
+  [
+   494.9,
+   "generation, then you'll need to download"
+  ],
+  [
+   496.5,
+   "this int 8 con rot version, which"
+  ],
+  [
+   498.6,
+   "unfortunately is quite bulky. Anyway,"
+  ],
+  [
+   500.7,
+   "let me press download and this goes in"
+  ],
+  [
+   502.8,
+   "Comfy UI in models and then in text"
+  ],
+  [
+   505.6,
+   "encoders. Let's click save. Now, there's"
+  ],
+  [
+   508.2,
+   "an optional model which you can"
+  ],
+  [
+   510.2,
+   "download, which is this Quinn 3.59B and"
+  ],
+  [
+   513.4,
+   "this is used to enhance your prompt."
+  ],
+  [
+   515.7,
+   "Now, because this takes up an additional"
+  ],
+  [
+   517.3,
+   "7.3 GB, I'm just going to omit this"
+  ],
+  [
+   519.9,
+   "because I don't think it's necessary. As"
+  ],
+  [
+   521.7,
+   "long as you give it a good enough"
+  ],
+  [
+   522.8,
+   "prompt, then you don't really need this"
+  ],
+  [
+   524.4,
+   "prompt enhancer. And then finally, we"
+  ],
+  [
+   526.1,
+   "also need to download a VAE. So let's"
+  ],
+  [
+   528.6,
+   "click into this VAE folder and here"
+  ],
+  [
+   530.5,
+   "there's only one FP16 option, which is"
+  ],
+  [
+   532.8,
+   "around 1.2 GB. Let's press download and"
+  ],
+  [
+   535.9,
+   "this goes in Comfy UI in models and then"
+  ],
+  [
+   538.6,
+   "VAE. Let's click save. If you want to"
+  ],
+  [
+   541.0,
+   "create stunning videos at scale,"
+  ],
+  [
+   543.0,
+   "definitely check out Higgsfield, the"
+  ],
+  [
+   544.8,
+   "sponsor of this video. They've just"
+  ],
+  [
+   546.8,
+   "added the ability to generate 4K"
+  ],
+  [
+   548.8,
+   "resolution videos using the best video"
+  ],
+  [
+   551.1,
+   "generator out there, Seed Dance 2.5. I'm"
+  ],
+  [
+   553.8,
+   "especially impressed by how much control"
+  ],
+  [
+   556.2,
+   "you have over the final video. As you"
+  ],
+  [
+   558.2,
+   "can see, the model can generate"
+  ],
+  [
+   559.5,
+   "realistic movements, dynamic camera"
+  ],
+  [
+   561.5,
+   "angles, and sound effects that match the"
+  ],
+  [
+   563.6,
+   "action. You can generate videos up to 30"
+  ],
+  [
+   565.9,
+   "seconds long and even provide up to 50"
+  ],
+  [
+   568.6,
+   "reference images, videos, and audio"
+  ],
+  [
+   570.7,
+   "clips to maintain consistency across"
+  ],
+  [
+   573.1,
+   "different shots. Another impressive"
+  ],
+  [
+   575.2,
+   "feature is the ability to edit specific"
+  ],
+  [
+   577.9,
+   "parts of a video without regenerating"
+  ],
+  [
+   580.2,
+   "the whole thing. For example, you can"
+  ],
+  [
+   581.9,
+   "change an object or replace the"
+  ],
+  [
+   583.6,
+   "background while keeping everything else"
+  ],
+  [
+   585.7,
+   "intact. You can also connect Higgsfield"
+  ],
+  [
+   588.1,
+   "to an AI agent like Claude or GPT for it"
+  ],
+  [
+   591.6,
+   "to autonomously create content at scale"
+  ],
+  [
+   594.4,
+   "for you. Think of the agent as the"
+  ],
+  [
+   596.3,
+   "director while Higgsfield is in charge"
+  ],
+  [
+   598.6,
+   "of generating the creatives. Whether you"
+  ],
+  [
+   600.9,
+   "want to create cinematic short films,"
+  ],
+  [
+   602.9,
+   "product commercials, social media"
+  ],
+  [
+   604.7,
+   "content, or anything else, Higgsfield"
+  ],
+  [
+   606.7,
+   "makes video generation easier than ever."
+  ],
+  [
+   608.9,
+   "Try it today using the link in the"
+  ],
+  [
+   610.3,
+   "description below. All right, afterwards"
+  ],
+  [
+   612.3,
+   "back in our ComfyUI workflow, simply"
+  ],
+  [
+   614.1,
+   "press R to refresh your model list and"
+  ],
+  [
+   617.1,
+   "then over here in these dropdowns we can"
+  ],
+  [
+   619.3,
+   "select the model that we just"
+  ],
+  [
+   620.7,
+   "downloaded. So for example for UNET I'm"
+  ],
+  [
+   623.0,
+   "going to select this MiniMax H3 image"
+  ],
+  [
+   625.7,
+   "and then for the clip name this is"
+  ],
+  [
+   627.0,
+   "basically the text encoder that you just"
+  ],
+  [
+   628.9,
+   "downloaded. So let me select this one"
+  ],
+  [
+   631.3,
+   "and then for VAE let's select this one"
+  ],
+  [
+   633.7,
+   "and then for this PE model we can"
+  ],
+  [
+   635.8,
+   "actually omit this by setting this"
+  ],
+  [
+   637.9,
+   "toggle to off over here and that's"
+  ],
+  [
+   640.0,
+   "pretty much it. So let's go over all the"
+  ],
+  [
+   642.2,
+   "settings. Over here is of course where"
+  ],
+  [
+   644.2,
+   "you would enter your prompt describing"
+  ],
+  [
+   646.4,
+   "the image that you want to generate."
+  ],
+  [
+   647.9,
+   "Again this toggle is basically the"
+  ],
+  [
+   649.3,
+   "prompt enhancer so if you do turn this"
+  ],
+  [
+   652.2,
+   "on then you'll need to download this"
+  ],
+  [
+   653.9,
+   "additional Qwen 3.5 model and this is"
+  ],
+  [
+   656.6,
+   "going to enhance your prompt further"
+  ],
+  [
+   658.9,
+   "before plugging it into the image"
+  ],
+  [
+   660.7,
+   "generator, but it takes more time and"
+  ],
+  [
+   662.6,
+   "compute so I tend to just turn this off."
+  ],
+  [
+   665.1,
+   "And then the seed is basically the"
+  ],
+  [
+   666.3,
+   "unique ID of your image. So if you set"
+  ],
+  [
+   668.8,
+   "all the settings the same and you set"
+  ],
+  [
+   670.4,
+   "the same seed you're going to get the"
+  ],
+  [
+   672.0,
+   "exact same image. If you click on this"
+  ],
+  [
+   674.6,
+   "button which basically randomizes the"
+  ],
+  [
+   676.6,
+   "seed every time then even if you leave"
+  ],
+  [
+   678.7,
+   "the rest of the settings the same it"
+  ],
+  [
+   680.4,
+   "will give you a slightly different"
+  ],
+  [
+   682.0,
+   "image. And then over here is where we"
+  ],
+  [
+   684.0,
+   "can select the aspect ratio as well as"
+  ],
+  [
+   686.2,
+   "the resolution. A really key thing to"
+  ],
+  [
+   688.1,
+   "note is that MiniMax image does not do"
+  ],
+  [
+   690.7,
+   "well with 1 megapixel images. So try to"
+  ],
+  [
+   693.6,
+   "set the megapixels at least two, but"
+  ],
+  [
+   695.8,
+   "ideally four or above. And then over"
+  ],
+  [
+   698.4,
+   "here the sampler and scheduler are"
+  ],
+  [
+   700.3,
+   "basically the algorithms that are used"
+  ],
+  [
+   702.3,
+   "to generate the image. There are a ton"
+  ],
+  [
+   704.1,
+   "of different options you can play around"
+  ],
+  [
+   705.6,
+   "with, but I'm just going to leave it at"
+  ],
+  [
+   706.8,
+   "the default. And that's pretty much it."
+  ],
+  [
+   708.7,
+   "So if you click run let's see how long"
+  ],
+  [
+   711.5,
+   "this takes on my RTX 5000 which has 16"
+  ],
+  [
+   715.0,
+   "GB of VRAM. Now as you can see that was"
+  ],
+  [
+   717.3,
+   "incredibly quick. That only took like 11"
+  ],
+  [
+   720.6,
+   "seconds for like a 2K image. And keep in"
+  ],
+  [
+   723.5,
+   "mind it doesn't matter if this text"
+  ],
+  [
+   725.4,
+   "encoder is like 27 GB and I only have 16"
+  ],
+  [
+   729.0,
+   "GB of VRAM. It's actually able to fit"
+  ],
+  [
+   731.5,
+   "everything and run this super quickly,"
+  ],
+  [
+   733.5,
+   "partly due to the automatic optimization"
+  ],
+  [
+   736.0,
+   "from ComfyUI. So, anyway, that is"
+  ],
+  [
+   738.3,
+   "text-to-image. Next, let me click on"
+  ],
+  [
+   740.8,
+   "templates again and search for MiniMax"
+  ],
+  [
+   743.5,
+   "image. And next, let me show you this"
+  ],
+  [
+   745.5,
+   "edit workflow. So, let me click into"
+  ],
+  [
+   747.5,
+   "this. Now, this looks a bit more"
+  ],
+  [
+   749.3,
+   "complicated. So, let's go over all the"
+  ],
+  [
+   751.4,
+   "settings. First of all, at the top left"
+  ],
+  [
+   753.4,
+   "corner here is where we need to load all"
+  ],
+  [
+   755.5,
+   "the models that we just downloaded. So,"
+  ],
+  [
+   757.6,
+   "let me select this one. And here, let me"
+  ],
+  [
+   760.1,
+   "select this Qwen 3 VL for the text"
+  ],
+  [
+   762.6,
+   "encoder. And then for VAE, let's select"
+  ],
+  [
+   765.1,
+   "this. And then over here is where you"
+  ],
+  [
+   767.6,
+   "would enter your text prompt describing"
+  ],
+  [
+   769.7,
+   "how you want to edit a certain image."
+  ],
+  [
+   772.0,
+   "And then here is where we upload an"
+  ],
+  [
+   773.8,
+   "image. So, let's just go with this"
+  ],
+  [
+   775.7,
+   "default taxi image. And let's say we"
+  ],
+  [
+   778.4,
+   "want to replace this taxi with a pastel"
+  ],
+  [
+   781.3,
+   "pink ice cream truck. Now, over here we"
+  ],
+  [
+   783.5,
+   "have these resize nodes. And here's the"
+  ],
+  [
+   786.4,
+   "point of these nodes. This card down"
+  ],
+  [
+   788.4,
+   "here explains it pretty well. Basically,"
+  ],
+  [
+   790.4,
+   "MiniMax image doesn't really work well"
+  ],
+  [
+   792.7,
+   "in low resolution. So, here these resize"
+  ],
+  [
+   795.8,
+   "nodes basically resizes your input image"
+  ],
+  [
+   798.6,
+   "to 4 megapixels first before plugging it"
+  ],
+  [
+   801.8,
+   "into this image conditioning node. Now,"
+  ],
+  [
+   804.0,
+   "we also have this get image size node,"
+  ],
+  [
+   806.4,
+   "which basically gets the width and"
+  ],
+  [
+   808.5,
+   "height of this image after it has been"
+  ],
+  [
+   811.1,
+   "resized. And then it sets this as the"
+  ],
+  [
+   813.5,
+   "width and height of your final image."
+  ],
+  [
+   815.7,
+   "So, that's basically what's going on"
+  ],
+  [
+   817.1,
+   "here. And then down here, we also have"
+  ],
+  [
+   819.5,
+   "this prompt enhancer section. So, if you"
+  ],
+  [
+   822.0,
+   "want to get an AI model to enhance your"
+  ],
+  [
+   823.9,
+   "prompt, then again, you'll need to"
+  ],
+  [
+   825.2,
+   "download this model first, which is 7"
+  ],
+  [
+   827.1,
+   "GB. But I just tend to ignore this"
+  ],
+  [
+   829.7,
+   "section. And to do that, basically I can"
+  ],
+  [
+   831.9,
+   "just toggle this off, which will disable"
+  ],
+  [
+   834.3,
+   "the prompt enhancer. So, we don't really"
+  ],
+  [
+   836.3,
+   "need to worry about this entire section"
+  ],
+  [
+   838.3,
+   "down here. Now, currently what I'm"
+  ],
+  [
+   840.0,
+   "showing you is just for editing a single"
+  ],
+  [
+   842.2,
+   "image. So, we want to keep the same"
+  ],
+  [
+   844.1,
+   "aspect ratio as this image. And that 's"
+  ],
+  [
+   846.2,
+   "why we're using this get image size node"
+  ],
+  [
+   848.6,
+   "over here. But later, I'm also going to"
+  ],
+  [
+   850.3,
+   "show you how to input multiple reference"
+  ],
+  [
+   852.9,
+   "images into this. Anyway, let's click"
+  ],
+  [
+   855.3,
+   "run and let me show you how fast this"
+  ],
+  [
+   857.3,
+   "is. All right, and here's our result."
+  ],
+  [
+   859.7,
+   "And note that for the default workflow,"
+  ],
+  [
+   861.2,
+   "it also gives us a before and after"
+  ],
+  [
+   862.9,
+   "slider like this. Very nice. And if I"
+  ],
+  [
+   865.7,
+   "open my terminal, note that even for 16"
+  ],
+  [
+   868.3,
+   "GB of VRAM, this is incredibly fast."
+  ],
+  [
+   871.1,
+   "This only took like 26 seconds for a 4"
+  ],
+  [
+   873.7,
+   "megapixel image. Very impressive. All"
+  ],
+  [
+   876.1,
+   "right, next let me show you how to input"
+  ],
+  [
+   878.5,
+   "reference images for you to edit"
+  ],
+  [
+   880.5,
+   "instead. So let's first start uploading"
+  ],
+  [
+   882.8,
+   "our reference images. I'm going to"
+  ],
+  [
+   884.4,
+   "double click anywhere on the canvas and"
+  ],
+  [
+   886.1,
+   "then search for load image and I'm going"
+  ],
+  [
+   888.8,
+   "to select this first one, load image."
+  ],
+  [
+   891.1,
+   "And let me upload this image of a"
+  ],
+  [
+   893.1,
+   "character and then for this first image,"
+  ],
+  [
+   895.3,
+   "let's connect it to let's say image"
+  ],
+  [
+   898.0,
+   "zero. And then again for my second"
+  ],
+  [
+   899.7,
+   "reference image, I'm going to double"
+  ],
+  [
+   901.0,
+   "click anywhere and again select load"
+  ],
+  [
+   903.1,
+   "image and let me upload this image of a"
+  ],
+  [
+   905.7,
+   "car. And then for the output, let me"
+  ],
+  [
+   907.4,
+   "drag the image to let say image one,"
+  ],
+  [
+   910.4,
+   "which is basically going to disconnect"
+  ],
+  [
+   912.7,
+   "everything we have over here. In fact, I"
+  ],
+  [
+   915.1,
+   "can hold down control and then drag over"
+  ],
+  [
+   917.5,
+   "these nodes and then press control B to"
+  ],
+  [
+   919.8,
+   "disable or bypass these nodes. And then"
+  ],
+  [
+   922.3,
+   "finally for the get image size, because"
+  ],
+  [
+   925.1,
+   "the previous nodes have been bypassed,"
+  ],
+  [
+   926.9,
+   "we can also just delete this and we just"
+  ],
+  [
+   929.0,
+   "need to enter the width and height"
+  ],
+  [
+   930.3,
+   "ourselves over here. So let me set this"
+  ],
+  [
+   932.6,
+   "to something like 2048 by 2048 and"
+  ],
+  [
+   935.8,
+   "that's pretty much it. Now one more"
+  ],
+  [
+   937.4,
+   "thing is if you do decide to use this"
+  ],
+  [
+   940.5,
+   "prompt enhancer, and just a reminder to"
+  ],
+  [
+   942.8,
+   "use it, you need to toggle this on, then"
+  ],
+  [
+   945.0,
+   "you'll also need to connect the output"
+  ],
+  [
+   947.1,
+   "of each image to this generate text"
+  ],
+  [
+   949.2,
+   "node. So for example, I need to connect"
+  ],
+  [
+   951.2,
+   "this one over here and then this one"
+  ],
+  [
+   953.4,
+   "over here. But again, just to save you"
+  ],
+  [
+   955.3,
+   "time and compute, I recommend you just"
+  ],
+  [
+   957.4,
+   "disable the prompt enhancer."
+  ],
+  [
+   959.3,
+   "Now finally, let's enter in the prompt."
+  ],
+  [
+   961.4,
+   "So for example, let's write something"
+  ],
+  [
+   963.2,
+   "like this, a mid shot of the woman in"
+  ],
+  [
+   965.5,
+   "picture one standing beside the car in"
+  ],
+  [
+   967.7,
+   "picture two. Her hand is touching the"
+  ],
+  [
+   969.7,
+   "car. It's evening with the Milky Way in"
+  ],
+  [
+   971.9,
+   "the sky. Let's press run. All right, and"
+  ],
+  [
+   974.7,
+   "here's our result. Let me just drag the"
+  ],
+  [
+   976.7,
+   "images side by side so you can see how"
+  ],
+  [
+   979.0,
+   "consistent this is. And for your"
+  ],
+  [
+   980.8,
+   "reference, this one took a bit longer,"
+  ],
+  [
+   982.9,
+   "so it took 40 seconds to generate an"
+  ],
+  [
+   985.1,
+   "image. So in a nutshell, that's how you"
+  ],
+  [
+   987.0,
+   "can use image references with Mini Max"
+  ],
+  [
+   989.5,
+   "image. All right, so those were the"
+  ],
+  [
+   991.3,
+   "basic text-to-image and image editing"
+  ],
+  [
+   994.0,
+   "workflows, but still even the W 488"
+  ],
+  [
+   996.4,
+   "model is quite bulky at 12.5 GB. So what"
+  ],
+  [
+   999.9,
+   "if you have even lower VRAM? That's what"
+  ],
+  [
+   1002.2,
+   "I'm going to show you right now. So"
+  ],
+  [
+   1003.7,
+   "fortunately, we already have some GGUFs"
+  ],
+  [
+   1006.7,
+   "of Mini Max H3 image. These are more"
+  ],
+  [
+   1009.0,
+   "quantized or compressed versions, so"
+  ],
+  [
+   1011.5,
+   "expect some slight sacrifice in quality."
+  ],
+  [
+   1014.1,
+   "So here they offer various compressed"
+  ],
+  [
+   1016.1,
+   "versions. You can see the most"
+  ],
+  [
+   1017.5,
+   "compressed Q 2 one is only 6.88 GB. So"
+  ],
+  [
+   1021.3,
+   "download the one that fits within your"
+  ],
+  [
+   1023.3,
+   "VRAM. For this video, I'm just going to"
+  ],
+  [
+   1025.3,
+   "show you an example with this smallest"
+  ],
+  [
+   1027.4,
+   "one. So let me click on download and"
+  ],
+  [
+   1029.5,
+   "this goes in ComfyUI in models and then"
+  ],
+  [
+   1032.4,
+   "in unit. And also, if you scroll down"
+  ],
+  [
+   1034.9,
+   "this page, they also offer some more"
+  ],
+  [
+   1037.4,
+   "compressed versions of the text encoder."
+  ],
+  [
+   1039.5,
+   "So there's a Q 4 one which is only 14.6"
+  ],
+  [
+   1042.6,
+   "GB and a Q 3 one which is only 12 GB. So"
+  ],
+  [
+   1046.1,
+   "if you're running low on VRAM, you can"
+  ],
+  [
+   1048.0,
+   "replace this Q 3 VL model in your text"
+  ],
+  [
+   1050.7,
+   "encoders, which is like 26 GB with one"
+  ],
+  [
+   1053.4,
+   "of these. Afterwards, let me show you"
+  ],
+  [
+   1055.0,
+   "how to load this in the text-to-image"
+  ],
+  [
+   1057.5,
+   "workflow first. So down here, simply"
+  ],
+  [
+   1059.8,
+   "click on enter subgraph and then over"
+  ],
+  [
+   1061.8,
+   "here, we just need to replace this load"
+  ],
+  [
+   1063.8,
+   "diffusion model with a load GGUF node."
+  ],
+  [
+   1067.0,
+   "So let me double-click anywhere on the"
+  ],
+  [
+   1068.4,
+   "interface and then type in unit and you"
+  ],
+  [
+   1070.9,
+   "should see this one unit loader. So I'm"
+  ],
+  [
+   1074.4,
+   "going to put this somewhere over here"
+  ],
+  [
+   1076.9,
+   "and then connect the input of the"
+  ],
+  [
+   1078.7,
+   "diffusion node to over here. And then"
+  ],
+  [
+   1080.9,
+   "let me hold down shift and drag the"
+  ],
+  [
+   1082.7,
+   "output and place it over here. So this"
+  ],
+  [
+   1085.0,
+   "would completely disconnect this node."
+  ],
+  [
+   1087.0,
+   "In fact, because it's disconnected, I"
+  ],
+  [
+   1088.6,
+   "can just press control B to bypass this"
+  ],
+  [
+   1090.9,
+   "node. And by the way, if you don't see"
+  ],
+  [
+   1092.7,
+   "this unit loader node, what you need to"
+  ],
+  [
+   1094.8,
+   "do is click on extensions at the top"
+  ],
+  [
+   1097.1,
+   "right corner and then search for GGUF"
+  ],
+  [
+   1099.8,
+   "and you'll need to download this comfyui"
+  ],
+  [
+   1102.1,
+   "GGUF by city96. In fact, it wouldn't"
+  ],
+  [
+   1104.9,
+   "hurt to update this to the latest"
+  ],
+  [
+   1106.4,
+   "version. So, let me first click on"
+  ],
+  [
+   1108.3,
+   "update. All right, so afterwards, after"
+  ],
+  [
+   1110.7,
+   "you've replaced this load diffusion"
+  ],
+  [
+   1112.4,
+   "model with this unit loader, let's press"
+  ],
+  [
+   1115.0,
+   "escape to go back to this workflow and"
+  ],
+  [
+   1117.7,
+   "then for the unit name, simply click on"
+  ],
+  [
+   1120.1,
+   "this dropdown and select the GGUF that"
+  ],
+  [
+   1122.7,
+   "you just downloaded. And that's pretty"
+  ],
+  [
+   1124.3,
+   "much it. Next, let me also show you how"
+  ],
+  [
+   1126.5,
+   "to load the GGUF in the image edit"
+  ],
+  [
+   1129.0,
+   "workflow. So, it's basically the same"
+  ],
+  [
+   1130.7,
+   "thing. We just need to replace this load"
+  ],
+  [
+   1133.3,
+   "diffusion model with a unit GGUF loader."
+  ],
+  [
+   1136.4,
+   "So, I'm going to double click anywhere"
+  ],
+  [
+   1137.9,
+   "on the interface and then search for"
+  ],
+  [
+   1139.8,
+   "unit and then select this one and then"
+  ],
+  [
+   1142.1,
+   "place it over here. For the dropdown,"
+  ],
+  [
+   1144.3,
+   "I'm going to select the Q2 one that I"
+  ],
+  [
+   1145.8,
+   "just downloaded and then I just need to"
+  ],
+  [
+   1147.6,
+   "hold down shift and then drag this"
+  ],
+  [
+   1150.0,
+   "output noodle to over here. This is"
+  ],
+  [
+   1152.5,
+   "fully disconnected and I can press"
+  ],
+  [
+   1154.3,
+   "control B to bypass this node. So,"
+  ],
+  [
+   1157.2,
+   "that's how you can load these more"
+  ],
+  [
+   1158.9,
+   "compressed GGUFs to fit on even lower"
+  ],
+  [
+   1161.7,
+   "VRAM. All right, so that sums up my"
+  ],
+  [
+   1163.6,
+   "review and tutorial of MiniMax H3. In"
+  ],
+  [
+   1166.6,
+   "terms of text to image, I still think"
+  ],
+  [
+   1168.9,
+   "Crea 2 or Moss Image are better in some"
+  ],
+  [
+   1171.7,
+   "regards, but the thing I love about"
+  ],
+  [
+   1173.4,
+   "MiniMax is it's super quick even for"
+  ],
+  [
+   1175.8,
+   "generating 2K or 4K images. In terms of"
+  ],
+  [
+   1178.8,
+   "edit abilities, it's very close to Qun"
+  ],
+  [
+   1180.8,
+   "Image 2.1. I would say it's definitely"
+  ],
+  [
+   1183.2,
+   "among the best open image editors out"
+  ],
+  [
+   1186.0,
+   "there. Anyway, let me know what you"
+  ],
+  [
+   1187.2,
+   "think of this and if you run into any"
+  ],
+  [
+   1188.7,
+   "errors during the installation, welcome"
+  ],
+  [
+   1190.6,
+   "to paste the exact error message in the"
+  ],
+  [
+   1192.8,
+   "comments below and I'll try to help you"
+  ],
+  [
+   1194.3,
+   "troubleshoot as much as possible. As"
+  ],
+  [
+   1196.9,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1199.1,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1202.0,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1204.0,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1206.0,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1208.4,
+   "just so much happening in the world of"
+  ],
+  [
+   1210.1,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1212.5,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1215.1,
+   "really stay up to date with all that's"
+  ],
+  [
+   1217.4,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1220.0,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1222.3,
+   "that will be in the description below."
+  ],
+  [
+   1224.3,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   1226.4,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
+ "mentions": [
+  {
+   "name": "Try Minimax online",
+   "links": [
+    "https://hailuoai.video/"
+   ],
+   "start": 0,
+   "end": 75,
+   "chapter_matched": false,
+   "excerpt": "The Goat MiniMax is back again. Now previously they released by far the best open video model out there, and now they just dropped one of the most powerful open image models out there, MiniMax H3 image. So in this video I'm going to go over all the impressive things it can do. I'm going to compare it with the other leading image generators and editors, and of course I'm going to show you how to install and run this for free offline on your computer. Let's jump right in. First of all, let's go over some of the specs of this. I think the most impressive features is its speed. So this can generate a 4K resolution image in under 10 seconds. Even for me with just 16 GB of VRAM, this is incredibly fast. This also supports image editing and reference images, so in fact it can work with up to 16 reference images. So here's the speed for your reference. You can see that this new H3 image is way faster than other mainstream competitors like GPT Image and Nano Banana. Same with the speed for image editing. And the nice thing is you can run this with just 6 GB of VRAM. So this could fit comfortably on most consumer GPUs. Now this is a super flexible model as you can see from these examples. It can generate some really realistic images involving people and different backgrounds. It can also handle a ton of different art styles"
+  },
+  {
+   "name": "Models to download",
+   "links": [
+    "https://huggingface.co/Comfy-Org/MiniMax-H3-Image/tree/main"
+   ],
+   "start": 408,
+   "end": 483,
+   "chapter_matched": false,
+   "excerpt": "Below where if you scroll down to the bottom, here is where you can download both the text to image and the image edit workflow. So you just need to drag and drop that onto your confui interface. Now when you load this up for the first time, you might see some missing model errors. So let's proceed to download the models. So I will link to this page in the description below which contains all the models that you need to download for this to work. Let's start with diffusion models. So this is basically the model in charge of generating your image. They've released three different versions of this. The largest BF16 version is around 40 GB in size, which I'm sure most of you would not be able to fit in your hardware. And then we have a much smaller W4A8 version which is only 12.5 GB in size. So this is the one I'm going to download. Simply click on download over here and this goes in confui in models and then diffusion models. Let's click save. Now if you have less than 12 GB, don't worry. In the latter half of the video, I'm also going to show you how to use this with even lower VRAM. All right, afterwards we also need to download a text encoder. So let's click into this folder. Now for the text encoder, you actually need to choose one of these two at the bottom. The larger one is 27 GB and there's a smaller FP4 one which is"
+  },
+  {
+   "name": "T2i workflow",
+   "links": [
+    "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_minimax_h3_image_t2i.json"
+   ],
+   "start": 388,
+   "end": 463,
+   "chapter_matched": false,
+   "excerpt": "And you should see these two workflows. There's one for text to image and one for image editing. So let's go over each one. First I'm going to show you this text to image workflow. So let me click into this and here's what it looks like. And by the way, if you don't see these workflows for whatever reason, I'll also link to this page in the description below where if you scroll down to the bottom, here is where you can download both the text to image and the image edit workflow. So you just need to drag and drop that onto your confui interface. Now when you load this up for the first time, you might see some missing model errors. So let's proceed to download the models. So I will link to this page in the description below which contains all the models that you need to download for this to work. Let's start with diffusion models. So this is basically the model in charge of generating your image. They've released three different versions of this. The largest BF16 version is around 40 GB in size, which I'm sure most of you would not be able to fit in your hardware. And then we have a much smaller W4A8 version which is only 12.5 GB in size. So this is the one I'm going to download. Simply click on download over here and this goes in confui in models and then diffusion models. Let's click save. Now if you have less than 12 GB, don't"
+  },
+  {
+   "name": "Edit workflow",
+   "links": [
+    "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_minimax_h3_image_edit.json"
+   ],
+   "start": 740,
+   "end": 878,
+   "chapter_matched": true,
+   "excerpt": "Templates again and search for MiniMax image. And next, let me show you this edit workflow. So, let me click into this. Now, this looks a bit more complicated. So, let's go over all the settings. First of all, at the top left corner here is where we need to load all the models that we just downloaded. So, let me select this one. And here, let me select this Qwen 3 VL for the text encoder. And then for VAE, let's select this. And then over here is where you would enter your text prompt describing how you want to edit a certain image. And then here is where we upload an image. So, let's just go with this default taxi image. And let's say we want to replace this taxi with a pastel pink ice cream truck. Now, over here we have these resize nodes. And here's the point of these nodes. This card down here explains it pretty well. Basically, MiniMax image doesn't really work well in low resolution. So, here these resize nodes basically resizes your input image to 4 megapixels first before plugging it into this image conditioning node. Now, we also have this get image size node, which basically gets the width and height of this image after it has been resized. And then it sets this as the width and height of your final image. So, that's basically what's going on here. And then down here, we also have this prompt enhancer section. So, if you want to get an AI model to enhance your prompt, then again, you'll need to download this model first, which is 7 GB. But I just tend to ignore this section. And to do that, basically I can just toggle this off, which will disable the prompt enhancer. So, we don't really need to worry about this entire section down here. Now, currently what I'm showing you is just for editing a single image. So, we want to keep the same aspect ratio as this image. And that 's why we're using this get image size node over here. But later, I'm also going to show you how to input multiple reference images into this. Anyway, let's click run and let me show you how fast this is. All right, and here's our result. And note that for the default workflow, it also gives us a before and after slider like this. Very nice. And if I open my terminal, note that even for 16 GB of VRAM, this is incredibly fast. This only took like 26 seconds for a 4 megapixel image. Very impressive. All right, next let me show you how to input"
+  },
+  {
+   "name": "GGUFs",
+   "links": [
+    "https://huggingface.co/Abiray/MiniMax-H3-Image-GGUF/tree/main"
+   ],
+   "start": 1000,
+   "end": 1075,
+   "chapter_matched": false,
+   "excerpt": "I'm going to show you right now. So fortunately, we already have some GGUFs of Mini Max H3 image. These are more quantized or compressed versions, so expect some slight sacrifice in quality. So here they offer various compressed versions. You can see the most compressed Q 2 one is only 6.88 GB. So download the one that fits within your VRAM. For this video, I'm just going to show you an example with this smallest one. So let me click on download and this goes in ComfyUI in models and then in unit. And also, if you scroll down this page, they also offer some more compressed versions of the text encoder. So there's a Q 4 one which is only 14.6 GB and a Q 3 one which is only 12 GB. So if you're running low on VRAM, you can replace this Q 3 VL model in your text encoders, which is like 26 GB with one of these. Afterwards, let me show you how to load this in the text-to-image workflow first. So down here, simply click on enter subgraph and then over here, we just need to replace this load diffusion model with a load GGUF node. So let me double-click anywhere on the interface and then type in unit and you should see this one unit loader. So I'm going to put this somewhere over here"
+  },
+  {
+   "name": "ComfyUI tutorial",
+   "links": [
+    "https://youtu.be/g74Cq9Ip2ik"
+   ],
+   "start": 1160,
+   "end": 1228,
+   "chapter_matched": false,
+   "excerpt": "All right, so that sums up my review and tutorial of MiniMax H3. In terms of text to image, I still think Crea 2 or Moss Image are better in some regards, but the thing I love about MiniMax is it's super quick even for generating 2K or 4K images. In terms of edit abilities, it's very close to Qun Image 2.1. I would say it's definitely among the best open image editors out there. Anyway, let me know what you think of this and if you run into any errors during the installation, welcome to paste the exact error message in the comments below and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
+  },
+  {
+   "name": "MOSS image tutorial",
+   "links": [
+    "https://youtu.be/cUeZMUGCxrw"
+   ],
+   "start": 1160,
+   "end": 1228,
+   "chapter_matched": false,
+   "excerpt": "All right, so that sums up my review and tutorial of MiniMax H3. In terms of text to image, I still think Crea 2 or Moss Image are better in some regards, but the thing I love about MiniMax is it's super quick even for generating 2K or 4K images. In terms of edit abilities, it's very close to Qun Image 2.1. I would say it's definitely among the best open image editors out there. Anyway, let me know what you think of this and if you run into any errors during the installation, welcome to paste the exact error message in the comments below and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
+  },
+  {
+   "name": "Ideogram4 tutorial",
+   "links": [
+    "https://youtu.be/OA4gchz1Zcs"
+   ],
+   "start": 1160,
+   "end": 1228,
+   "chapter_matched": false,
+   "excerpt": "All right, so that sums up my review and tutorial of MiniMax H3. In terms of text to image, I still think Crea 2 or Moss Image are better in some regards, but the thing I love about MiniMax is it's super quick even for generating 2K or 4K images. In terms of edit abilities, it's very close to Qun Image 2.1. I would say it's definitely among the best open image editors out there. Anyway, let me know what you think of this and if you run into any errors during the installation, welcome to paste the exact error message in the comments below and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
+  },
+  {
+   "name": "Flux Klein tutorial",
+   "links": [
+    "https://youtu.be/2OrOufa3eoc"
+   ],
+   "start": 1160,
+   "end": 1228,
+   "chapter_matched": false,
+   "excerpt": "All right, so that sums up my review and tutorial of MiniMax H3. In terms of text to image, I still think Crea 2 or Moss Image are better in some regards, but the thing I love about MiniMax is it's super quick even for generating 2K or 4K images. In terms of edit abilities, it's very close to Qun Image 2.1. I would say it's definitely among the best open image editors out there. Anyway, let me know what you think of this and if you run into any errors during the installation, welcome to paste the exact error message in the comments below and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
+  }
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797237482,
+  "results": [
+   {
+    "does": "MiniMax H3 online platform generates and edits 4K images and videos from text or photos, supporting up to 16 reference images.",
+    "said": "Says it generates 4K images in under 10 seconds, much faster than GPT Image and Nano Banana, and runs locally with just 6GB VRAM.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "image editing",
+     "4k generation",
+     "minimax h3",
+     "reference images"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Hugging Face repository hosting MiniMax H3 Image diffusion model, Qwen text encoder, and VAE weights for local ComfyUI use.",
+    "said": "Says download the 12.5GB W4A8 diffusion model instead of the 40GB BF16 version, placing files in ComfyUI models folders to fix missing-model errors.",
+    "category": "Image",
+    "tags": [
+     "minimax h3",
+     "text-to-image",
+     "image editing",
+     "comfyui",
+     "model weights",
+     "hugging face"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "ComfyUI workflow template that runs MiniMax H3 Image for text-to-image generation locally.",
+    "said": "Shows dragging the workflow JSON into ComfyUI, then downloading required models to resolve missing-model errors before generating.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "comfyui workflow",
+     "minimax h3",
+     "local generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "ComfyUI workflow template that runs MiniMax H3 Image for prompt-based editing of uploaded images.",
+    "said": "Shows loading diffusion model, Qwen3 VL text encoder and VAE, uploading an image, and resizing inputs to 4 megapixels because low resolutions work poorly.",
+    "category": "Image",
+    "tags": [
+     "image editing",
+     "comfyui workflow",
+     "minimax h3",
+     "image-to-image"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Quantized GGUF versions of MiniMax H3 Image and its text encoder for running the model with lower VRAM in ComfyUI.",
+    "said": "Says the smallest Q2_K GGUF is 6.88GB with slight quality loss, and shows replacing the diffusion loader with a GGUF node and smaller text encoders.",
+    "category": "Image",
+    "tags": [
+     "gguf",
+     "quantized model",
+     "minimax h3",
+     "low vram",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "YouTube tutorial teaching how to install and use ComfyUI for local image generation and editing workflows.",
+    "said": "Says MiniMax H3 is super quick for 2K/4K generation and among the best open image editors, close to Qwen Image 2.1 for editing.",
+    "category": "Image",
+    "tags": [
+     "comfyui tutorial",
+     "text-to-image",
+     "image editing",
+     "local ai"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "YouTube tutorial about MOSS Image, an open image generation model compared with MiniMax H3 for text-to-image quality.",
+    "said": "Says MOSS Image is still better than MiniMax H3 in some text-to-image regards, though MiniMax is much quicker for 2K and 4K images.",
+    "category": "Image",
+    "tags": [
+     "moss image",
+     "text-to-image",
+     "image generation",
+     "tutorial"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "YouTube tutorial about Ideogram 4, an image generation model for creating images from text prompts.",
+    "said": "Says MiniMax H3 is super quick for 2K/4K generation and among the best open image editors, close to Qwen Image 2.1 for editing.",
+    "category": "Image",
+    "tags": [
+     "ideogram 4",
+     "text-to-image",
+     "image generation",
+     "tutorial"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "YouTube tutorial about Flux Klein, a fast image generation model for text-to-image creation.",
+    "said": "Says MiniMax H3 is super quick for 2K/4K generation and among the best open image editors, close to Qwen Image 2.1 for editing.",
+    "category": "Image",
+    "tags": [
+     "flux klein",
+     "text-to-image",
+     "image generation",
+     "tutorial",
+     "fast generation"
+    ],
+    "access": "free"
+   }
+  ]
+ }
+}

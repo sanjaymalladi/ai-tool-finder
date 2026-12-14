@@ -1,0 +1,1692 @@
+{
+ "id": "YOsQULgqgNA",
+ "title": "Google cracks recursive self improvement",
+ "upload_date": "20261127",
+ "timestamp": 1795749668,
+ "duration": 859,
+ "description": "Google’s new breakthrough on continual recursive self improvement. Thanks to our sponsor Higgsfield. Try it today https://higgsfield.ai/s/EFXMKG \n\n#ai #aitools #agi #singularity #llm\n\nhttps://arxiv.org/html/2611.18856v1\n\n00:00 Continual RSI\n00:51 What’s a harness\n02:08 RSI of the harness\n03:48 Self improvement memory\n04:50 Ablation experiment\n06:09 Higgsfield GPU harness\n07:29 SIM vs no SIM\n10:30 Why this matters\n11:42 Unified harness\n13:03 Harness vs AI model\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 51,
+   "title": "Continual RSI"
+  },
+  {
+   "start_time": 51,
+   "end_time": 128,
+   "title": "What’s a harness"
+  },
+  {
+   "start_time": 128,
+   "end_time": 228,
+   "title": "RSI of the harness"
+  },
+  {
+   "start_time": 228,
+   "end_time": 290,
+   "title": "Self improvement memory"
+  },
+  {
+   "start_time": 290,
+   "end_time": 369,
+   "title": "Ablation experiment"
+  },
+  {
+   "start_time": 369,
+   "end_time": 449,
+   "title": "Higgsfield GPU harness"
+  },
+  {
+   "start_time": 449,
+   "end_time": 630,
+   "title": "SIM vs no SIM"
+  },
+  {
+   "start_time": 630,
+   "end_time": 702,
+   "title": "Why this matters"
+  },
+  {
+   "start_time": 702,
+   "end_time": 783,
+   "title": "Unified harness"
+  },
+  {
+   "start_time": 783,
+   "end_time": 859,
+   "title": "Harness vs AI model"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/YOsQULgqgNA/hqdefault.jpg",
+ "view_count": 302026,
+ "transcript": [
+  [
+   0.2,
+   "No waifus in this video, but Google"
+  ],
+  [
+   2.5,
+   "DeepMind dropped a very interesting"
+  ],
+  [
+   4.2,
+   "paper recently involving what they call"
+  ],
+  [
+   6.5,
+   "continual recursive self-improvement."
+  ],
+  [
+   9.1,
+   "The core idea here is how we can give AI"
+  ],
+  [
+   12.2,
+   "a persistent memory of its own past"
+  ],
+  [
+   14.4,
+   "mistakes, allowing it to continuously"
+  ],
+  [
+   16.8,
+   "improve itself rather than starting from"
+  ],
+  [
+   18.9,
+   "scratch every single time it starts a"
+  ],
+  [
+   20.9,
+   "new task. So that's what we're going to"
+  ],
+  [
+   22.5,
+   "go over in this video. This is quite"
+  ],
+  [
+   24.6,
+   "technical, but as always, I'm going to"
+  ],
+  [
+   26.2,
+   "break this down into simple terms so"
+  ],
+  [
+   28.3,
+   "it's easy to understand for everyone."
+  ],
+  [
+   30.4,
+   "Let's jump right in. First of all, the"
+  ],
+  [
+   32.3,
+   "title here is a bit misleading as this"
+  ],
+  [
+   34.8,
+   "isn't about getting an AI model to"
+  ],
+  [
+   36.8,
+   "improve itself recursively in the"
+  ],
+  [
+   38.7,
+   "strictest sense, but it's about"
+  ],
+  [
+   40.5,
+   "recursively improving the harness around"
+  ],
+  [
+   43.3,
+   "the model, which in turn still lets the"
+  ],
+  [
+   45.7,
+   "AI kind of learn or get better over"
+  ],
+  [
+   48.0,
+   "time. Now, to understand what this paper"
+  ],
+  [
+   50.3,
+   "is about, we first need to understand"
+  ],
+  [
+   51.8,
+   "what exactly a harness is. You see, when"
+  ],
+  [
+   54.2,
+   "you interact with a large language"
+  ],
+  [
+   55.9,
+   "model, especially one of the frontier"
+  ],
+  [
+   57.8,
+   "ones, it usually doesn't do all the work"
+  ],
+  [
+   60.1,
+   "by itself. Instead, there's also a"
+  ],
+  [
+   62.0,
+   "harness that kind of controls or guides"
+  ],
+  [
+   64.5,
+   "what it does. Now, there are some"
+  ],
+  [
+   66.2,
+   "well-known harnesses designed for the"
+  ],
+  [
+   68.4,
+   "frontier models. For example, Claude"
+  ],
+  [
+   70.2,
+   "Code is the harness for Claude, Codex is"
+  ],
+  [
+   72.7,
+   "the harness for GPT, Anthropic Gravity"
+  ],
+  [
+   74.8,
+   "is the harness for Gemini, and we also"
+  ],
+  [
+   76.7,
+   "have DeepSeek harness for DeepSeek, just"
+  ],
+  [
+   78.9,
+   "to name a few examples. You can think of"
+  ],
+  [
+   80.7,
+   "the harness as like the software wrapper"
+  ],
+  [
+   83.3,
+   "around the model. It supplies the"
+  ],
+  [
+   85.0,
+   "workspace, tools, memory, and rules for"
+  ],
+  [
+   87.8,
+   "the AI. It allows the AI to search the"
+  ],
+  [
+   90.1,
+   "web, read or write files, or call other"
+  ],
+  [
+   92.6,
+   "tools. The harness also manages memory"
+  ],
+  [
+   95.3,
+   "and context so that the model doesn't"
+  ],
+  [
+   97.2,
+   "lose track of the session, especially if"
+  ],
+  [
+   99.3,
+   "it's really long or involves multiple"
+  ],
+  [
+   101.4,
+   "steps. It also sets permissions and asks"
+  ],
+  [
+   104.4,
+   "for human approval before letting the AI"
+  ],
+  [
+   107.3,
+   "do risky stuff. So you can kind of think"
+  ],
+  [
+   109.6,
+   "of the AI model as the engine. It's able"
+  ],
+  [
+   111.9,
+   "to generate raw power and speed, but it"
+  ],
+  [
+   114.2,
+   "can't really steer or break or go"
+  ],
+  [
+   116.4,
+   "anywhere on its own. And the harness is"
+  ],
+  [
+   118.2,
+   "basically the chassis, the steering and"
+  ],
+  [
+   120.6,
+   "the brakes. So, the harness is"
+  ],
+  [
+   122.3,
+   "incredibly important, and some would"
+  ],
+  [
+   124.4,
+   "argue it's as important as the AI model"
+  ],
+  [
+   126.9,
+   "itself. And recently there's been a lot"
+  ],
+  [
+   129.1,
+   "of research about optimizing the"
+  ],
+  [
+   130.9,
+   "harness, as you can see from all these"
+  ],
+  [
+   132.5,
+   "citations. In fact, that's what the"
+  ],
+  [
+   134.8,
+   "recursive self-improvement in this paper"
+  ],
+  [
+   137.2,
+   "is referring to. They basically figured"
+  ],
+  [
+   139.1,
+   "out how to get the AI model to use"
+  ],
+  [
+   141.2,
+   "feedback from its own sessions to"
+  ],
+  [
+   143.3,
+   "rewrite and optimize its own harness."
+  ],
+  [
+   145.7,
+   "And this in turn allows the AI to"
+  ],
+  [
+   147.5,
+   "perform better within the harness. So,"
+  ],
+  [
+   149.4,
+   "it's like a positive feedback loop. Now,"
+  ],
+  [
+   151.3,
+   "this sounds great in theory. The AI's"
+  ],
+  [
+   153.4,
+   "performance would get better and better"
+  ],
+  [
+   155.2,
+   "as the harness becomes more optimized."
+  ],
+  [
+   157.4,
+   "But what happens if we want to switch"
+  ],
+  [
+   159.3,
+   "the underlying model? Let's say we spent"
+  ],
+  [
+   161.6,
+   "a few weeks using Claude Opus 5.5 to"
+  ],
+  [
+   164.2,
+   "optimize and evolve a harness around it."
+  ],
+  [
+   166.5,
+   "But now we want to move that harness"
+  ],
+  [
+   168.4,
+   "over to a Gemini model. Ideally, we'd"
+  ],
+  [
+   170.8,
+   "want all this optimization to transfer"
+  ],
+  [
+   173.2,
+   "over to the new model because that would"
+  ],
+  [
+   175.0,
+   "save us time from starting a new harness"
+  ],
+  [
+   177.0,
+   "from scratch. And surely the new AI"
+  ],
+  [
+   179.0,
+   "model should be smart enough to adapt to"
+  ],
+  [
+   181.0,
+   "the harness, right? Well, unfortunately,"
+  ],
+  [
+   183.4,
+   "here the researchers actually showed the"
+  ],
+  [
+   185.5,
+   "opposite. So, they took a harness that"
+  ],
+  [
+   187.9,
+   "had been recursively evolved and"
+  ],
+  [
+   189.9,
+   "optimized by a Claude Opus model, and"
+  ],
+  [
+   192.5,
+   "they tested it on some tasks involving a"
+  ],
+  [
+   194.7,
+   "simulated desktop environment. So,"
+  ],
+  [
+   196.6,
+   "things like using an operating system,"
+  ],
+  [
+   198.4,
+   "opening browsers, and working with"
+  ],
+  [
+   200.1,
+   "different files. But then they used that"
+  ],
+  [
+   202.1,
+   "harness with a Gemini model, and it"
+  ],
+  [
+   204.1,
+   "actually performed worse on these tasks."
+  ],
+  [
+   206.6,
+   "Sometimes even worse than if they just"
+  ],
+  [
+   208.5,
+   "used a completely blank harness from"
+  ],
+  [
+   210.6,
+   "scratch. So, here they showed that a"
+  ],
+  [
+   212.6,
+   "highly optimized harness actually hurts"
+  ],
+  [
+   214.8,
+   "the performance if you switch the model."
+  ],
+  [
+   217.1,
+   "So, it seems like everything learned"
+  ],
+  [
+   218.9,
+   "from the self-evolution from the Opus"
+  ],
+  [
+   221.2,
+   "model wasn't actually passed on to the"
+  ],
+  [
+   223.6,
+   "new Gemini model using the same harness,"
+  ],
+  [
+   225.9,
+   "which is not ideal. So, instead, here's"
+  ],
+  [
+   228.1,
+   "the core innovation of this paper. They"
+  ],
+  [
+   230.4,
+   "call this SIM, which stands for"
+  ],
+  [
+   232.5,
+   "self-improvement memory. Rather than"
+  ],
+  [
+   234.4,
+   "just passing down the final code of the"
+  ],
+  [
+   236.9,
+   "evolved harness, SIM passes down a"
+  ],
+  [
+   239.0,
+   "structured persistent record of the"
+  ],
+  [
+   241.2,
+   "entire improvement process. So, it's"
+  ],
+  [
+   243.6,
+   "basically giving the AI a notebook of"
+  ],
+  [
+   245.8,
+   "its own evolutionary history. And here's"
+  ],
+  [
+   247.8,
+   "how it works. Each SIM record basically"
+  ],
+  [
+   250.1,
+   "contains several structured fields."
+  ],
+  [
+   252.5,
+   "First, it logs the root cause of the"
+  ],
+  [
+   254.3,
+   "problem that it encountered, like the"
+  ],
+  [
+   256.2,
+   "actual bug. Then it logs the rationale"
+  ],
+  [
+   258.4,
+   "and also the predicted outcome of that"
+  ],
+  [
+   260.2,
+   "fix and finally the observed outcome."
+  ],
+  [
+   262.6,
+   "Plus, it also logs the specific model"
+  ],
+  [
+   264.8,
+   "and domain where the errors occurred."
+  ],
+  [
+   267.2,
+   "Basically, it records what it tried and"
+  ],
+  [
+   269.2,
+   "what actually worked or failed. Now, you"
+  ],
+  [
+   271.5,
+   "might be thinking that seems like way"
+  ],
+  [
+   273.0,
+   "too much information. Wouldn't it be"
+  ],
+  [
+   274.6,
+   "enough if we just told the AI what the"
+  ],
+  [
+   276.6,
+   "bug was? Why does it need this whole"
+  ],
+  [
+   278.5,
+   "history plus predicted versus observed"
+  ],
+  [
+   281.1,
+   "outcomes or which specific model it was"
+  ],
+  [
+   283.4,
+   "using? It seems like overkill. Well, the"
+  ],
+  [
+   285.3,
+   "researchers thought the same thing. So,"
+  ],
+  [
+   287.4,
+   "to test if all this data was actually"
+  ],
+  [
+   289.5,
+   "necessary, they ran an ablation"
+  ],
+  [
+   291.9,
+   "experiment. An ablation is where you"
+  ],
+  [
+   294.2,
+   "basically remove a factor to see if that"
+  ],
+  [
+   296.5,
+   "affects the results in any way. So, they"
+  ],
+  [
+   298.5,
+   "tested a condition called problem only"
+  ],
+  [
+   300.9,
+   "memory, meaning they stripped out the"
+  ],
+  [
+   302.7,
+   "history, the outcomes, and just gave the"
+  ],
+  [
+   304.9,
+   "AI the list of bugs. And the results"
+  ],
+  [
+   307.1,
+   "were pretty clear. The full SIM record"
+  ],
+  [
+   309.4,
+   "consistently beat just the problem only"
+  ],
+  [
+   312.0,
+   "memory across the board. In fact, in"
+  ],
+  [
+   314.0,
+   "some cases, having problem only memory"
+  ],
+  [
+   316.6,
+   "actually performed worse than having no"
+  ],
+  [
+   318.3,
+   "memory at all, which is kind of strange."
+  ],
+  [
+   320.6,
+   "But you can kind of think of it like"
+  ],
+  [
+   321.9,
+   "this. Knowing what the problem is"
+  ],
+  [
+   323.8,
+   "doesn't give the AI the historical"
+  ],
+  [
+   326.2,
+   "evidence of what was actually tried and"
+  ],
+  [
+   328.6,
+   "how it failed. So, here's a theoretical"
+  ],
+  [
+   330.6,
+   "example where the AI has to learn how to"
+  ],
+  [
+   332.9,
+   "fix a pipe leakage. If you just tell the"
+  ],
+  [
+   335.0,
+   "AI the pipe leaks, it might try the"
+  ],
+  [
+   337.3,
+   "exact same brand of sealant that failed"
+  ],
+  [
+   339.8,
+   "before. It just gets stuck in a loop of"
+  ],
+  [
+   341.9,
+   "repeating past mistakes. But if the SIM"
+  ],
+  [
+   344.3,
+   "record records everything, like we"
+  ],
+  [
+   346.2,
+   "predicted this sealant would work, but"
+  ],
+  [
+   348.3,
+   "the outcome was that it didn't work,"
+  ],
+  [
+   350.0,
+   "well, now the AI has actionable"
+  ],
+  [
+   351.9,
+   "intelligence. It has the whole picture"
+  ],
+  [
+   353.9,
+   "to decide what to do next. In fact, the"
+  ],
+  [
+   356.2,
+   "paper highlights a nice example"
+  ],
+  [
+   357.9,
+   "involving a series of tests called"
+  ],
+  [
+   359.9,
+   "Terminal Bench. Here, the AI is"
+  ],
+  [
+   361.8,
+   "basically put in a simulated environment"
+  ],
+  [
+   364.1,
+   "where it needs to execute code in a"
+  ],
+  [
+   366.1,
+   "command line terminal. If you want to"
+  ],
+  [
+   367.7,
+   "run the latest AI models or make 3D"
+  ],
+  [
+   370.1,
+   "animations without spending thousands of"
+  ],
+  [
+   372.2,
+   "dollars on a GPU, definitely check out"
+  ],
+  [
+   374.7,
+   "Higgsfield, the sponsor of this video."
+  ],
+  [
+   377.0,
+   "They just launched Higgsfield GPU"
+  ],
+  [
+   378.9,
+   "harness, which is like a cloud computer"
+  ],
+  [
+   381.1,
+   "that you can access directly from your"
+  ],
+  [
+   382.9,
+   "browser. You can rent some of the most"
+  ],
+  [
+   384.8,
+   "powerful NVIDIA GPUs, including the H200"
+  ],
+  [
+   388.4,
+   "and even the B300 with a whopping 288 GB"
+  ],
+  [
+   392.9,
+   "of VRAM. But what's especially"
+  ],
+  [
+   394.8,
+   "impressive is that you can connect this"
+  ],
+  [
+   397.2,
+   "directly to Claude or ChatGPT and get AI"
+  ],
+  [
+   400.5,
+   "agents to operate the software for you."
+  ],
+  [
+   402.7,
+   "For example, you can get Claude to"
+  ],
+  [
+   404.6,
+   "create some complex 3D animations in"
+  ],
+  [
+   406.9,
+   "Blender. The AI agent can autonomously"
+  ],
+  [
+   409.4,
+   "build the 3D scene, set up the lighting,"
+  ],
+  [
+   411.9,
+   "animate the objects, and render the"
+  ],
+  [
+   413.8,
+   "final video using the cloud GPU. Plus,"
+  ],
+  [
+   416.6,
+   "you can open up the actual Blender"
+  ],
+  [
+   418.3,
+   "interface and manually edit everything"
+  ],
+  [
+   420.4,
+   "yourself. It also supports other popular"
+  ],
+  [
+   422.9,
+   "software like Unreal Engine, Houdini,"
+  ],
+  [
+   425.1,
+   "and DaVinci Resolve. Or you can run open"
+  ],
+  [
+   427.7,
+   "source AI models and even import your"
+  ],
+  [
+   430.1,
+   "own custom LoRAs from Hugging Face. And"
+  ],
+  [
+   432.7,
+   "the best part is that you're billed by"
+  ],
+  [
+   434.2,
+   "the second, so you only pay for the time"
+  ],
+  [
+   436.7,
+   "your cloud computer is running."
+  ],
+  [
+   438.5,
+   "Higgsfield GPU gives you access to"
+  ],
+  [
+   440.5,
+   "incredibly powerful hardware without"
+  ],
+  [
+   442.7,
+   "having to invest in an expensive"
+  ],
+  [
+   444.7,
+   "workstation yourself. Try it today using"
+  ],
+  [
+   447.1,
+   "the link in the description below. Now,"
+  ],
+  [
+   449.1,
+   "first they gave it an older series"
+  ],
+  [
+   450.9,
+   "called Terminal Bench 2.1, and initially"
+  ],
+  [
+   453.5,
+   "the AI model kept running into a"
+  ],
+  [
+   455.2,
+   "recurring bug. It would claim the task"
+  ],
+  [
+   457.3,
+   "was complete without verifying if the"
+  ],
+  [
+   459.6,
+   "code actually ran. In other words, it"
+  ],
+  [
+   461.3,
+   "was hallucinating success. But after"
+  ],
+  [
+   463.5,
+   "they applied this new recursive"
+  ],
+  [
+   465.1,
+   "self-improvement technique, it actually"
+  ],
+  [
+   467.1,
+   "learned to build something called an"
+  ],
+  [
+   468.9,
+   "interlock gate into its harness. This is"
+  ],
+  [
+   471.4,
+   "a strict piece of middleware that"
+  ],
+  [
+   473.2,
+   "basically blocked the AI from triggering"
+  ],
+  [
+   475.5,
+   "the task complete function unless there"
+  ],
+  [
+   477.8,
+   "was proof of execution without any"
+  ],
+  [
+   480.0,
+   "errors or crashes. So it kind of built a"
+  ],
+  [
+   482.3,
+   "safety switch in the harness. Now, this"
+  ],
+  [
+   484.3,
+   "whole process, the bug, the rationale,"
+  ],
+  [
+   486.8,
+   "and this new middleware was recorded in"
+  ],
+  [
+   488.9,
+   "a SIM record. And here's where it gets"
+  ],
+  [
+   491.1,
+   "fascinating. They then tested the AI in"
+  ],
+  [
+   493.2,
+   "an even harder data set called Terminal"
+  ],
+  [
+   495.3,
+   "Bench 4. Here the tasks are way more"
+  ],
+  [
+   497.6,
+   "complex. For example, the AI has to"
+  ],
+  [
+   499.8,
+   "write code to route photonic wave guides"
+  ],
+  [
+   502.7,
+   "on a circuit board, and this requires"
+  ],
+  [
+   504.5,
+   "the AI to find an optimal solution. So"
+  ],
+  [
+   506.9,
+   "it's not just about making sure the code"
+  ],
+  [
+   508.7,
+   "runs without crashing, but it also needs"
+  ],
+  [
+   510.6,
+   "to find the absolute shortest and most"
+  ],
+  [
+   512.8,
+   "efficient path. Now, for this test, the"
+  ],
+  [
+   515.0,
+   "researchers looked at what happens with"
+  ],
+  [
+   517.3,
+   "and without SIM. If they run it without"
+  ],
+  [
+   519.6,
+   "SIM, the AI kind of panics. It doesn't"
+  ],
+  [
+   522.1,
+   "understand why it's failing because the"
+  ],
+  [
+   524.3,
+   "middleware is telling it the code is"
+  ],
+  [
+   526.1,
+   "fine. It looks at this interlock gate"
+  ],
+  [
+   528.4,
+   "that was created in the previous step,"
+  ],
+  [
+   530.4,
+   "but it doesn't know why this was built,"
+  ],
+  [
+   532.5,
+   "and it assumes the gate itself is"
+  ],
+  [
+   534.2,
+   "broken. It then starts like editing and"
+  ],
+  [
+   536.2,
+   "tightening the gate, causing a ton of"
+  ],
+  [
+   538.1,
+   "deadlocks and errors, and then it"
+  ],
+  [
+   539.7,
+   "mistakenly blames its own edits. It"
+  ],
+  [
+   542.0,
+   "messes up this old safety protocol and"
+  ],
+  [
+   544.4,
+   "gets completely stuck in a loop of"
+  ],
+  [
+   546.3,
+   "failing the benchmark. Now, let's see"
+  ],
+  [
+   548.2,
+   "what happens if they run it with SIM."
+  ],
+  [
+   550.4,
+   "The AI encounters the exact same failure"
+  ],
+  [
+   552.9,
+   "at first, but this time, before it"
+  ],
+  [
+   555.1,
+   "touches the harness code, it queries its"
+  ],
+  [
+   557.5,
+   "SIM memory. In other words, it reads its"
+  ],
+  [
+   559.5,
+   "notebook and parses the rationale of the"
+  ],
+  [
+   561.9,
+   "previous stuff. It understood that this"
+  ],
+  [
+   564.1,
+   "interlock gate was put here in a"
+  ],
+  [
+   566.1,
+   "previous step strictly to ensure"
+  ],
+  [
+   568.5,
+   "verification. It understands not to"
+  ],
+  [
+   570.5,
+   "break this, so it keeps this gate"
+  ],
+  [
+   572.7,
+   "intact. Instead of panicking and"
+  ],
+  [
+   574.5,
+   "deleting code, it calmly opens a new SIM"
+  ],
+  [
+   577.1,
+   "entry. It diagnoses the problem, and it"
+  ],
+  [
+   579.4,
+   "writes a brand new piece of middleware"
+  ],
+  [
+   581.6,
+   "that basically audits for solution"
+  ],
+  [
+   584.0,
+   "quality, and it adds this to the harness"
+  ],
+  [
+   586.5,
+   "alongside the gate from the previous"
+  ],
+  [
+   588.3,
+   "step. So it could kind of scale in"
+  ],
+  [
+   590.3,
+   "complexity without collapsing under its"
+  ],
+  [
+   592.8,
+   "own weight. And as you can see from"
+  ],
+  [
+   594.7,
+   "these performance scores, the instance"
+  ],
+  [
+   596.5,
+   "with SIM performed much better on"
+  ],
+  [
+   598.8,
+   "Terminal Bench 4 compared to without the"
+  ],
+  [
+   601.1,
+   "SIM. Now, this is just one example."
+  ],
+  [
+   603.4,
+   "Instead of terminal coding, they also"
+  ],
+  [
+   605.5,
+   "tested it on a ton of different domains"
+  ],
+  [
+   607.6,
+   "like text classification, agentic work,"
+  ],
+  [
+   610.1,
+   "and engineering design, which required"
+  ],
+  [
+   612.2,
+   "completely different types of reasoning."
+  ],
+  [
+   614.2,
+   "And the results were remarkably"
+  ],
+  [
+   615.9,
+   "consistent. Having full SIM records"
+  ],
+  [
+   618.6,
+   "scored much better than just passing on"
+  ],
+  [
+   620.7,
+   "the edited harness without any records."
+  ],
+  [
+   623.0,
+   "Even if they used different data sets or"
+  ],
+  [
+   624.9,
+   "different models, the instance with SIM"
+  ],
+  [
+   626.9,
+   "performed much better. Now, if you're"
+  ],
+  [
+   628.9,
+   "watching this and wondering why does"
+  ],
+  [
+   630.6,
+   "this matter? It comes down to the sheer"
+  ],
+  [
+   632.6,
+   "speed of model iteration. We're getting"
+  ],
+  [
+   634.6,
+   "new models faster and faster. For"
+  ],
+  [
+   636.6,
+   "example, it took 29 months to get from"
+  ],
+  [
+   639.2,
+   "GPT-4 to GPT-5, but it took less than"
+  ],
+  [
+   642.4,
+   "half the time to get to GPT-6. Heck,"
+  ],
+  [
+   645.3,
+   "Google just dropped like four new models"
+  ],
+  [
+   647.4,
+   "in the span of a month. It's"
+  ],
+  [
+   648.9,
+   "accelerating like crazy. But here's the"
+  ],
+  [
+   651.2,
+   "problem. If the AI companies have to"
+  ],
+  [
+   653.1,
+   "re-optimize their harness, including"
+  ],
+  [
+   655.3,
+   "like the logic for error handling and"
+  ],
+  [
+   657.4,
+   "execution loops from scratch every time"
+  ],
+  [
+   659.6,
+   "a new model is released, then progress"
+  ],
+  [
+   661.9,
+   "becomes severely bottlenecked. This"
+  ],
+  [
+   664.2,
+   "would take way too much time and effort."
+  ],
+  [
+   666.4,
+   "But with this new SIM method, it allows"
+  ],
+  [
+   668.8,
+   "for what the researchers call continual"
+  ],
+  [
+   671.1,
+   "recursive self-improvement. It means the"
+  ],
+  [
+   673.5,
+   "infrastructure surrounding the AI can"
+  ],
+  [
+   675.7,
+   "continually evolve, accumulate wisdom,"
+  ],
+  [
+   678.4,
+   "and adapt to new models without"
+  ],
+  [
+   679.9,
+   "forgetting the hard-learned lessons from"
+  ],
+  [
+   682.1,
+   "the past. It effectively decouples the"
+  ],
+  [
+   684.5,
+   "intelligence of the harness from the"
+  ],
+  [
+   686.3,
+   "specific version of the model. And this"
+  ],
+  [
+   688.5,
+   "leads to a very fascinating implication."
+  ],
+  [
+   691.1,
+   "You see, up to now, we've been talking"
+  ],
+  [
+   692.5,
+   "about using SIM to upgrade the harness"
+  ],
+  [
+   695.1,
+   "sequentially. We talked about how we"
+  ],
+  [
+   696.7,
+   "could switch the underlying model"
+  ],
+  [
+   698.5,
+   "without affecting performance. But"
+  ],
+  [
+   700.6,
+   "here's the wild part. The researchers"
+  ],
+  [
+   702.5,
+   "also showed that you can use SIM to"
+  ],
+  [
+   704.4,
+   "design a single shared harness that"
+  ],
+  [
+   706.6,
+   "works across different models"
+  ],
+  [
+   708.5,
+   "simultaneously. They took Grok-4.2,"
+  ],
+  [
+   711.6,
+   "Claude Opus 5.5, and Gemini 3.8 Flash."
+  ],
+  [
+   714.8,
+   "These are like models with completely"
+  ],
+  [
+   716.6,
+   "different architectures trained on"
+  ],
+  [
+   718.3,
+   "different data from three different"
+  ],
+  [
+   720.1,
+   "companies. It's really hard to make a"
+  ],
+  [
+   721.9,
+   "single unified harness that works for"
+  ],
+  [
+   724.7,
+   "all three of these models without things"
+  ],
+  [
+   726.5,
+   "breaking down. But because this new SIM"
+  ],
+  [
+   728.5,
+   "design isn't specialized for any"
+  ],
+  [
+   730.3,
+   "specific model, instead, it's just"
+  ],
+  [
+   732.1,
+   "logging the logic of its learnings and"
+  ],
+  [
+   734.6,
+   "failures by pooling the feedback from"
+  ],
+  [
+   736.9,
+   "all three models into one SIM memory"
+  ],
+  [
+   739.9,
+   "bank, they basically allowed the models"
+  ],
+  [
+   741.8,
+   "to collaboratively write the harness"
+  ],
+  [
+   743.8,
+   "together. So Grok might encounter an"
+  ],
+  [
+   745.9,
+   "error and then it logs the root cause"
+  ],
+  [
+   747.6,
+   "and the fix, and then later Gemini runs"
+  ],
+  [
+   749.8,
+   "into a similar task, queries the SIM"
+  ],
+  [
+   752.1,
+   "memory and reads Grok's record and"
+  ],
+  [
+   754.1,
+   "applies this logic to its own execution."
+  ],
+  [
+   756.7,
+   "It's basically one unified middleware"
+  ],
+  [
+   759.3,
+   "which all three models can work together"
+  ],
+  [
+   761.6,
+   "to improve simultaneously. And the crazy"
+  ],
+  [
+   764.1,
+   "part is that this harness performs on"
+  ],
+  [
+   766.3,
+   "par or even better than harnesses that"
+  ],
+  [
+   768.7,
+   "were specialized for each model"
+  ],
+  [
+   770.5,
+   "separately. This proves that the data"
+  ],
+  [
+   772.6,
+   "stored in SIM can actually be"
+  ],
+  [
+   774.5,
+   "generalized. It's essentially like"
+  ],
+  [
+   776.5,
+   "shared cognitive infrastructure. Now,"
+  ],
+  [
+   778.5,
+   "this raises a pretty interesting"
+  ],
+  [
+   780.1,
+   "question. If an AI's harness can"
+  ],
+  [
+   782.1,
+   "persistently self-evolve, if it can"
+  ],
+  [
+   784.3,
+   "remember its past and seamlessly adapt"
+  ],
+  [
+   786.6,
+   "across totally different models, is"
+  ],
+  [
+   788.7,
+   "there a potential future where the"
+  ],
+  [
+   790.8,
+   "harness actually becomes more valuable"
+  ],
+  [
+   793.0,
+   "than the AI model itself? Like maybe the"
+  ],
+  [
+   795.1,
+   "LLMs become interchangeable commodities"
+  ],
+  [
+   797.8,
+   "while the evolving harness with its deep"
+  ],
+  [
+   800.1,
+   "historical memory actually becomes the"
+  ],
+  [
+   802.4,
+   "key to an AI's performance. Anyway, that"
+  ],
+  [
+   804.7,
+   "sums up my explainer on this new Google"
+  ],
+  [
+   807.4,
+   "paper about continual recursive"
+  ],
+  [
+   809.4,
+   "self-improvement. Again, the title is"
+  ],
+  [
+   811.3,
+   "kind of misleading because it's not like"
+  ],
+  [
+   813.1,
+   "the AI models themselves being able to"
+  ],
+  [
+   815.4,
+   "recursively self-improve, but they do"
+  ],
+  [
+   817.5,
+   "show how you can get one or multiple AI"
+  ],
+  [
+   820.0,
+   "models to continuously improve the"
+  ],
+  [
+   822.1,
+   "harness around it through its learned"
+  ],
+  [
+   824.1,
+   "experience, which in turn allows the"
+  ],
+  [
+   826.2,
+   "underlying AI model to also improve its"
+  ],
+  [
+   828.9,
+   "performance over time. So a pretty"
+  ],
+  [
+   830.8,
+   "interesting paper. Let me know in the"
+  ],
+  [
+   832.3,
+   "comments what you think of this. As"
+  ],
+  [
+   834.0,
+   "always, I'll be on the lookout for the"
+  ],
+  [
+   835.7,
+   "best and latest AI tools to share with"
+  ],
+  [
+   838.1,
+   "you. So if you enjoyed this video, make"
+  ],
+  [
+   840.0,
+   "sure to like, comment, subscribe, and"
+  ],
+  [
+   841.8,
+   "stay tuned for more content. There's so"
+  ],
+  [
+   844.3,
+   "much going on, I might not be able to"
+  ],
+  [
+   845.9,
+   "cover everything on my YouTube channel,"
+  ],
+  [
+   847.9,
+   "so also be sure to follow me on X and"
+  ],
+  [
+   850.5,
+   "subscribe to my free weekly newsletter"
+  ],
+  [
+   853.0,
+   "for even more updates. I'll link to"
+  ],
+  [
+   855.1,
+   "these in the description below. Thanks"
+  ],
+  [
+   856.9,
+   "for watching and I'll see you in the"
+  ],
+  [
+   858.6,
+   "next one."
+  ]
+ ],
+ "transcript_tries": 1,
+ "mentions": [
+  {
+   "name": "Google cracks recursive self improvement",
+   "links": [
+    "https://arxiv.org/html/2611.18856v1"
+   ],
+   "start": 0,
+   "end": 859,
+   "chapter_matched": false,
+   "excerpt": "No waifus in this video, but Google DeepMind dropped a very interesting paper recently involving what they call continual recursive self-improvement. The core idea here is how we can give AI a persistent memory of its own past mistakes, allowing it to continuously improve itself rather than starting from scratch every single time it starts a new task. So that's what we're going to go over in this video. This is quite technical, but as always, I'm going to break this down into simple terms so it's easy to understand for everyone. Let's jump right in. First of all, the title here is a bit misleading as this isn't about getting an AI model to improve itself recursively in the strictest sense, but it's about recursively improving the harness around the model, which in turn still lets the AI kind of learn or get better over time. Now, to understand what this paper is about, we first need to understand what exactly a harness is. You see, when you interact with a large language model, especially one of the frontier ones, it usually doesn't do all the work by itself. Instead, there's also a harness that kind of controls or guides what it does. Now, there are some well-known harnesses designed for the frontier models. For example, Claude Code is the harness for Claude, Codex is the harness for GPT, Anthropic Gravity is the harness for Gemini, and we also have DeepSeek harness for DeepSeek, just to name a few examples. You can think of the harness as like the software wrapper around the model. It supplies the workspace, tools, memory, and rules for the AI. It allows the AI to search the web, read or write files, or call other tools. The harness also manages memory and context so that the model doesn't lose track of the session, especially if it's really long or involves multiple steps. It also sets permissions and asks for human approval before letting the AI do risky stuff. So you can kind of think of the AI model as the engine. It's able to generate raw power and speed, but it can't really steer or break or go anywhere on its own. And the harness is basically the chassis, the steering and the brakes. So, the harness is incredibly important, and some would argue it's as important as the AI model itself. And recently there's been a lot of research about optimizing the harness, as you can see from all these citations. In fact, that's what the recursive self-improvement in this paper"
+  }
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797241342,
+  "results": [
+   {
+    "does": "Paper studies continual recursive self-improvement where an optimizer reuses a memory of past harness edits and results to improve a model across changing benchmarks.",
+    "said": "Says the title is misleading: it recursively improves the harness around the model, not the model itself, using persistent memory of past mistakes so it keeps improving across tasks.",
+    "category": "Research & Science",
+    "tags": [
+     "recursive self-improvement",
+     "harness optimization",
+     "persistent memory",
+     "continual learning",
+     "llm agents"
+    ],
+    "access": "research-only"
+   }
+  ]
+ }
+}

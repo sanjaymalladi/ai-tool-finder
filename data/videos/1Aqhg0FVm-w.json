@@ -1,0 +1,2856 @@
+{
+ "id": "1Aqhg0FVm-w",
+ "title": "Deepseek strikes again",
+ "upload_date": "20261023",
+ "timestamp": 1792726167,
+ "duration": 1641,
+ "description": "New Deepseek model. Deepseek V4.1 Flash 1017 and DeepInfer review. Thanks to our sponsor Higgsfield. Try it today https://higgsfield.ai/s/theaisearch-ZsWXGm\n\n#ainews #ai #agi #singularity #llm #aitools\n\nDeepseek V4.1 1017 https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017\nDeepInfer https://github.com/deepseek-ai/DeepInfer\nAlso see Deepseek 4.1 explainer video: https://youtu.be/MImgH4KMtj8\n\n0:00 Intro\n0:51 Deepseek V4.1 1017\n1:53 Math explainer video\n4:17 Unreal game\n7:24 Music composition\n11:23 Higgsfield\n12:41 Blender VR\n14:26 THE MOST IMPORTANT TEST\n15:49 Identifying cancer\n16:33 Deep research\n18:28 Ideation\n20:20 Specs and benchmarks\n23:19 DeepInfer\n\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 51,
+   "title": "Intro"
+  },
+  {
+   "start_time": 51,
+   "end_time": 113,
+   "title": "Deepseek V4.1 1017"
+  },
+  {
+   "start_time": 113,
+   "end_time": 257,
+   "title": "Math explainer video"
+  },
+  {
+   "start_time": 257,
+   "end_time": 444,
+   "title": "Unreal game"
+  },
+  {
+   "start_time": 444,
+   "end_time": 683,
+   "title": "Music composition"
+  },
+  {
+   "start_time": 683,
+   "end_time": 761,
+   "title": "Higgsfield"
+  },
+  {
+   "start_time": 761,
+   "end_time": 866,
+   "title": "Blender VR"
+  },
+  {
+   "start_time": 866,
+   "end_time": 949,
+   "title": "THE MOST IMPORTANT TEST"
+  },
+  {
+   "start_time": 949,
+   "end_time": 993,
+   "title": "Identifying cancer"
+  },
+  {
+   "start_time": 993,
+   "end_time": 1108,
+   "title": "Deep research"
+  },
+  {
+   "start_time": 1108,
+   "end_time": 1220,
+   "title": "Ideation"
+  },
+  {
+   "start_time": 1220,
+   "end_time": 1399,
+   "title": "Specs and benchmarks"
+  },
+  {
+   "start_time": 1399,
+   "end_time": 1641,
+   "title": "DeepInfer"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/1Aqhg0FVm-w/hqdefault.jpg",
+ "view_count": 1017539,
+ "transcript": [
+  [
+   0.0,
+   "Deep Seek is at it again. Now, the"
+  ],
+  [
+   2.5,
+   "Chinese labs have been quite quiet"
+  ],
+  [
+   4.4,
+   "recently, and that's because they had"
+  ],
+  [
+   6.4,
+   "their national week earlier this month."
+  ],
+  [
+   8.8,
+   "So, they were kind of on holiday for a"
+  ],
+  [
+   10.5,
+   "week. But shortly afterwards, Deep Seek"
+  ],
+  [
+   12.7,
+   "drops the best open model you can use"
+  ],
+  [
+   15.2,
+   "right now, Deep Seek 4.1 Flash 1017."
+  ],
+  [
+   18.8,
+   "Plus, they just open-sourced their"
+  ],
+  [
+   20.7,
+   "inference engine called Deep Infer,"
+  ],
+  [
+   23.0,
+   "which reveals some crazy secrets behind"
+  ],
+  [
+   25.5,
+   "how they run such massive AI models at"
+  ],
+  [
+   27.9,
+   "scale. This has pretty big implications,"
+  ],
+  [
+   30.4,
+   "and it's basically like an FU to the"
+  ],
+  [
+   32.5,
+   "closed frontier labs out there, which is"
+  ],
+  [
+   34.8,
+   "great. In this video, I'm going to put"
+  ],
+  [
+   36.6,
+   "it through some really challenging"
+  ],
+  [
+   38.2,
+   "tests. We're going to go over its"
+  ],
+  [
+   39.6,
+   "benchmarks and performance, and then we"
+  ],
+  [
+   41.5,
+   "are also going to go over this Deep"
+  ],
+  [
+   43.5,
+   "Infer release and why it's such a big"
+  ],
+  [
+   45.6,
+   "deal. Let's jump right in. So, a few"
+  ],
+  [
+   48.4,
+   "days ago, Deep Seek drops their latest"
+  ],
+  [
+   51.3,
+   "model, 4.1 Flash 1017, which stands for"
+  ],
+  [
+   54.8,
+   "October 17th, when they released this."
+  ],
+  [
+   57.0,
+   "And this thing is a beast, arguably the"
+  ],
+  [
+   59.4,
+   "best open model you can use right now."
+  ],
+  [
+   61.6,
+   "But instead of going over these boring"
+  ],
+  [
+   63.6,
+   "benchmarks, let's go over some actual"
+  ],
+  [
+   65.7,
+   "tests first so you can see how capable"
+  ],
+  [
+   68.0,
+   "this is. Now, you could use this new"
+  ],
+  [
+   69.9,
+   "Deep Seek on their online chat"
+  ],
+  [
+   71.5,
+   "interface, but this model is designed"
+  ],
+  [
+   73.6,
+   "for agentic coding and long-horizon"
+  ],
+  [
+   75.6,
+   "tasks. It can work with multiple files"
+  ],
+  [
+   77.9,
+   "and keep going on for hours to achieve"
+  ],
+  [
+   80.1,
+   "your goal. So, actually a better way to"
+  ],
+  [
+   82.2,
+   "use this is with an agentic harness, and"
+  ],
+  [
+   84.6,
+   "the best one to use for Deep Seek is"
+  ],
+  [
+   86.4,
+   "their very own Deep Seek harness. You"
+  ],
+  [
+   88.8,
+   "can download it for free for whatever"
+  ],
+  [
+   90.6,
+   "operating system you're using, and once"
+  ],
+  [
+   92.6,
+   "you've installed it, it should look like"
+  ],
+  [
+   94.2,
+   "this. It's very similar to the other"
+  ],
+  [
+   96.2,
+   "harnesses like Codex or Claude Code. You"
+  ],
+  [
+   99.0,
+   "can get agents to work on multiple"
+  ],
+  [
+   100.8,
+   "projects at once, as you can see here."
+  ],
+  [
+   103.1,
+   "Now, the frontier models can already do"
+  ],
+  [
+   104.8,
+   "some really sophisticated stuff like"
+  ],
+  [
+   106.7,
+   "working with different tools, different"
+  ],
+  [
+   108.6,
+   "apps, even making videos and animations."
+  ],
+  [
+   110.8,
+   "So, let's test this out with Deep Seek."
+  ],
+  [
+   113.0,
+   "Here's my prompt: Create a motion"
+  ],
+  [
+   114.6,
+   "graphics explainer video. It should be"
+  ],
+  [
+   116.2,
+   "minimalist, white on black. The topic is"
+  ],
+  [
+   118.6,
+   "how we first figured out the Earth's"
+  ],
+  [
+   120.3,
+   "circumference. It should be easy to"
+  ],
+  [
+   121.9,
+   "understand, but also go in-depth on the"
+  ],
+  [
+   123.9,
+   "mathematical concepts behind it. Make"
+  ],
+  [
+   126.0,
+   "sure you explain with diagrams or other"
+  ],
+  [
+   128.0,
+   "visuals. You can use any tool you prefer"
+  ],
+  [
+   130.7,
+   "to create the explainer video. Now,"
+  ],
+  [
+   132.8,
+   "DeepSeek by itself cannot generate"
+  ],
+  [
+   134.8,
+   "voice-overs, so here I told it to"
+  ],
+  [
+   137.3,
+   "generate the voice-over using Gemini"
+  ],
+  [
+   138.9,
+   "TTS. And then I just pasted in the"
+  ],
+  [
+   140.6,
+   "documentation on how to use Gemini TTS."
+  ],
+  [
+   143.7,
+   "And I'm going to set this to the latest"
+  ],
+  [
+   146.2,
+   "4.1 flash, and for the effort, I'm going"
+  ],
+  [
+   148.8,
+   "to set this to max. I'm also going to"
+  ],
+  [
+   150.7,
+   "set it to full access, and then press"
+  ],
+  [
+   153.0,
+   "run. All right, so it worked for 36"
+  ],
+  [
+   155.2,
+   "minutes. Here it planned out the"
+  ],
+  [
+   156.7,
+   "different scenes, and then it's"
+  ],
+  [
+   158.0,
+   "generating the voice-over with Gemini"
+  ],
+  [
+   159.8,
+   "TTS. And it decided to use an"
+  ],
+  [
+   161.9,
+   "open-source motion graphics tool called"
+  ],
+  [
+   164.0,
+   "HyperFrames to make the animation. So,"
+  ],
+  [
+   166.1,
+   "here's the final result."
+  ],
+  [
+   167.9,
+   ">> 22 centuries ago, a librarian in Egypt"
+  ],
+  [
+   171.3,
+   "measured the whole Earth. All he needed"
+  ],
+  [
+   174.0,
+   "was a stick, a shadow, and one angle."
+  ],
+  [
+   177.5,
+   "Eratosthenes knew two cities on the same"
+  ],
+  [
+   179.9,
+   "meridian, Syene and Alexandria, 5,000"
+  ],
+  [
+   183.4,
+   "stadia north."
+  ],
+  [
+   184.9,
+   "At noon on the solstice, the sun stood"
+  ],
+  [
+   187.1,
+   "straight over Syene. But in Alexandria,"
+  ],
+  [
+   190.3,
+   "a pole cast a shadow 7.2° from vertical,"
+  ],
+  [
+   194.6,
+   "1/50 of a circle."
+  ],
+  [
+   196.9,
+   "Sunlight arrives in parallel rays. A"
+  ],
+  [
+   199.5,
+   "line crossing two parallels makes"
+  ],
+  [
+   201.7,
+   "alternate interior angles equal. So, the"
+  ],
+  [
+   204.6,
+   "shadow's angle equals the angle at"
+  ],
+  [
+   206.7,
+   "Earth's center."
+  ],
+  [
+   208.1,
+   "7.2° of 360° is 1/50. So, the arc"
+  ],
+  [
+   212.6,
+   "between the cities is 1/50 of the"
+  ],
+  [
+   215.0,
+   "circumference."
+  ],
+  [
+   216.6,
+   "50*5,000 stadia, a quarter million,"
+  ],
+  [
+   220.5,
+   "about 39,000 km, within 2%of the true"
+  ],
+  [
+   225.0,
+   "40,008."
+  ],
+  [
+   227.0,
+   "Two cities, one shadow, one ratio."
+  ],
+  [
+   230.9,
+   "That's how you measure a planet."
+  ],
+  [
+   233.2,
+   ">> As you can see, this is very impressive"
+  ],
+  [
+   235.0,
+   "for an open-source model. The quality of"
+  ],
+  [
+   237.0,
+   "this even matches what I got from the"
+  ],
+  [
+   239.0,
+   "frontier models like Claude and GPT. Let"
+  ],
+  [
+   241.6,
+   "me pull up the usage stats for your"
+  ],
+  [
+   243.0,
+   "reference. So, this used around 22"
+  ],
+  [
+   245.5,
+   "million tokens. The cache hit rate is"
+  ],
+  [
+   247.7,
+   "99%so it's reusing a lot of this. And"
+  ],
+  [
+   250.6,
+   "then here are some other stats for your"
+  ],
+  [
+   252.2,
+   "reference. I'm running multiple projects"
+  ],
+  [
+   254.3,
+   "at once right now so I'll show you the"
+  ],
+  [
+   256.0,
+   "total cost of all my generations"
+  ],
+  [
+   257.7,
+   "afterwards. Next, let's see how good it"
+  ],
+  [
+   259.6,
+   "is at creating a pretty complex 3D video"
+  ],
+  [
+   262.1,
+   "game. So, here's my prompt. You are a"
+  ],
+  [
+   264.0,
+   "world-class game developer. Make a"
+  ],
+  [
+   265.7,
+   "procedural 3D game in Unreal Engine. The"
+  ],
+  [
+   268.0,
+   "user controls this character in third"
+  ],
+  [
+   269.9,
+   "person. So, I'm just going to link to"
+  ],
+  [
+   272.1,
+   "this 3D model from Sketchfab. It needs"
+  ],
+  [
+   274.6,
+   "to figure out how to download this model"
+  ],
+  [
+   276.5,
+   "itself. She's able to sprint really"
+  ],
+  [
+   278.9,
+   "quickly and jump very high leaping"
+  ],
+  [
+   280.5,
+   "across rooftops like a ninja. You need"
+  ],
+  [
+   282.7,
+   "to add appropriate animations for the"
+  ],
+  [
+   284.5,
+   "character. You can look for relevant"
+  ],
+  [
+   286.4,
+   "animations in Mixamo which is a free"
+  ],
+  [
+   288.6,
+   "platform that contains a ton of"
+  ],
+  [
+   290.4,
+   "animations you can use to animate your"
+  ],
+  [
+   292.5,
+   "3D characters. Again, I'm not even going"
+  ],
+  [
+   294.6,
+   "to specify which animations it should"
+  ],
+  [
+   296.7,
+   "download. It needs to browse this page"
+  ],
+  [
+   298.7,
+   "and pick the right animations itself."
+  ],
+  [
+   300.6,
+   "And then afterwards, the environment"
+  ],
+  [
+   302.2,
+   "should be a procedural ancient Chinese"
+  ],
+  [
+   304.2,
+   "Imperial setting. Generate all the"
+  ],
+  [
+   306.2,
+   "assets in Blender. So, in Blender I'm"
+  ],
+  [
+   308.4,
+   "going to connect to this MCP server"
+  ],
+  [
+   310.5,
+   "which would allow any AI agents to"
+  ],
+  [
+   312.7,
+   "control this using this address. So, I'm"
+  ],
+  [
+   315.2,
+   "going to point DeepSeek to this address"
+  ],
+  [
+   317.7,
+   "where it can generate assets and then it"
+  ],
+  [
+   319.3,
+   "needs to render them procedurally in"
+  ],
+  [
+   321.4,
+   "Unreal Engine. And then I attached some"
+  ],
+  [
+   323.5,
+   "photos for it to refer to. Make it look"
+  ],
+  [
+   326.1,
+   "as detailed, realistic, and grandiose as"
+  ],
+  [
+   328.8,
+   "possible. The game should be playable"
+  ],
+  [
+   330.8,
+   "within Unreal Engine. It should be"
+  ],
+  [
+   332.6,
+   "optimized to run efficiently on a"
+  ],
+  [
+   334.3,
+   "regular laptop. Now, here's the most"
+  ],
+  [
+   336.2,
+   "important part of this prompt. In order"
+  ],
+  [
+   338.4,
+   "to get it to create a decent-looking"
+  ],
+  [
+   340.4,
+   "game, what I need to do is ask it to"
+  ],
+  [
+   342.5,
+   "spin up a separate critic agent who's"
+  ],
+  [
+   344.8,
+   "going to to a brutal AAA art director."
+  ],
+  [
+   347.6,
+   "It needs to take its own screenshots"
+  ],
+  [
+   349.3,
+   "from several viewpoints and zoom levels"
+  ],
+  [
+   351.5,
+   "and score the game design and aesthetics"
+  ],
+  [
+   353.9,
+   "from zero to 10. Over 8.5 is triple-A"
+  ],
+  [
+   356.8,
+   "quality, seven is a good indie game,"
+  ],
+  [
+   358.7,
+   "etc. And it needs to get over 8.5 with"
+  ],
+  [
+   362.4,
+   "zero errors. Below that, the builder"
+  ],
+  [
+   364.7,
+   "gets the ranked issue list and tries"
+  ],
+  [
+   366.5,
+   "again up to four rounds. Let's press run"
+  ],
+  [
+   369.7,
+   "and see how this does. All right, so"
+  ],
+  [
+   371.5,
+   "this actually worked for way more rounds"
+  ],
+  [
+   373.8,
+   "than I specified. It worked for 16"
+  ],
+  [
+   376.4,
+   "rounds and the highest score from the"
+  ],
+  [
+   377.9,
+   "critic agent was only 5.5. So, I just"
+  ],
+  [
+   380.8,
+   "wrote pause after this round and used"
+  ],
+  [
+   382.7,
+   "the best scoring round. And here's our"
+  ],
+  [
+   384.7,
+   "result. Indeed, it was able to"
+  ],
+  [
+   386.6,
+   "successfully render this character plus"
+  ],
+  [
+   388.6,
+   "some variations of Imperial Chinese"
+  ],
+  [
+   390.4,
+   "buildings. And yes, I can move the"
+  ],
+  [
+   393.0,
+   "character, she can sprint and also jump"
+  ],
+  [
+   395.6,
+   "across different buildings. So, the"
+  ],
+  [
+   397.2,
+   "overall design is there, but even after"
+  ],
+  [
+   399.5,
+   "16 rounds, the quality is still not"
+  ],
+  [
+   402.2,
+   "close to a triple-A game. And it's still"
+  ],
+  [
+   404.4,
+   "noticeably worse than the frontier"
+  ],
+  [
+   406.2,
+   "models like Opus 5.5 and GPT-6 Astra,"
+  ],
+  [
+   409.9,
+   "which you can see for your reference"
+  ],
+  [
+   411.4,
+   "over here. So, I feel like in terms of"
+  ],
+  [
+   413.5,
+   "3D games, it's not fully at the"
+  ],
+  [
+   415.6,
+   "intelligence of the frontier models."
+  ],
+  [
+   417.8,
+   "It's like 80%there. And for your"
+  ],
+  [
+   419.7,
+   "reference, here are the usage stats. So,"
+  ],
+  [
+   421.9,
+   "this actually used like 375 million"
+  ],
+  [
+   425.2,
+   "tokens. The cache hit rate was 99.5%and"
+  ],
+  [
+   428.8,
+   "then here are some additional stats for"
+  ],
+  [
+   430.6,
+   "your reference. Now, as you can see, the"
+  ],
+  [
+   432.6,
+   "frontier models out there are really"
+  ],
+  [
+   434.2,
+   "good at using different apps and tools."
+  ],
+  [
+   436.4,
+   "So, for example, I just showed you an"
+  ],
+  [
+   437.8,
+   "example of how it can use Blender and"
+  ],
+  [
+   439.9,
+   "Unreal. Next [snorts], let's see if it"
+  ],
+  [
+   441.5,
+   "can compose music in my DAW. So, here's"
+  ],
+  [
+   444.3,
+   "my prompt. Your job is to compose an"
+  ],
+  [
+   446.4,
+   "amazing Euro pop EDM song. You can use"
+  ],
+  [
+   449.1,
+   "any VST plugins or samples for my"
+  ],
+  [
+   451.6,
+   "Waveform DAW. I'm not even going to tell"
+  ],
+  [
+   454.0,
+   "it where my DAW is or how to use it. It"
+  ],
+  [
+   457.0,
+   "needs to figure this out by itself. You"
+  ],
+  [
+   459.0,
+   "can decide which instruments to use. If"
+  ],
+  [
+   460.9,
+   "necessary, you can also download samples"
+  ],
+  [
+   463.2,
+   "from this site. Be sure to add"
+  ],
+  [
+   465.1,
+   "variations and effects like risers, epic"
+  ],
+  [
+   467.5,
+   "drops, and other elements that make"
+  ],
+  [
+   469.0,
+   "audio files weak to their knees, etc.,"
+  ],
+  [
+   471.4,
+   "etc. Make sure everything is mixed and"
+  ],
+  [
+   473.4,
+   "mastered properly. Let's press run. Now,"
+  ],
+  [
+   475.6,
+   "after the first round, I auditioned it"
+  ],
+  [
+   477.7,
+   "and it sounded pretty bad, so I wrote"
+  ],
+  [
+   479.6,
+   "the music sounds muddy and not balanced"
+  ],
+  [
+   481.7,
+   "properly. Add more ear candy, effects,"
+  ],
+  [
+   483.8,
+   "automation, ducking, and mix and master"
+  ],
+  [
+   485.8,
+   "the track so that it's well balanced."
+  ],
+  [
+   487.8,
+   "So, afterwards, here is the second round"
+  ],
+  [
+   490.3,
+   "and here's the result."
+  ],
+  [
+   556.8,
+   "[music]"
+  ],
+  [
+   579.8,
+   ">> Hey."
+  ],
+  [
+   583.0,
+   "[music]"
+  ],
+  [
+   590.2,
+   "[music]"
+  ],
+  [
+   609.8,
+   "[music]"
+  ],
+  [
+   651.7,
+   "[music]"
+  ],
+  [
+   657.4,
+   ">> You know, the interesting thing is I've"
+  ],
+  [
+   659.0,
+   "tested this prompt on all the other"
+  ],
+  [
+   660.9,
+   "Frontier closed and open models out"
+  ],
+  [
+   663.3,
+   "there and the melody of this one from"
+  ],
+  [
+   665.7,
+   "DeepSeek sounds really similar to the"
+  ],
+  [
+   667.7,
+   "rest of them. I would say this doesn't"
+  ],
+  [
+   669.7,
+   "sound as good as what I got from GPT-6"
+  ],
+  [
+   672.2,
+   "Astra or Opus. I would say it's like 80"
+  ],
+  [
+   674.8,
+   "to 90%there, but this is still really"
+  ],
+  [
+   677.0,
+   "good for an open model. So, here are my"
+  ],
+  [
+   679.2,
+   "usage stats for this session and then"
+  ],
+  [
+   681.3,
+   "here are some additional stats for your"
+  ],
+  [
+   683.1,
+   "reference. If you're doing any type of"
+  ],
+  [
+   685.2,
+   "content creation, definitely check out"
+  ],
+  [
+   687.5,
+   "Higgsfield, the sponsor of this video."
+  ],
+  [
+   689.8,
+   "It brings together some of the most"
+  ],
+  [
+   691.3,
+   "powerful AI image and video models in"
+  ],
+  [
+   694.0,
+   "one place. You can use the best video"
+  ],
+  [
+   696.2,
+   "models like Seed Dance 2.5, plus they've"
+  ],
+  [
+   698.8,
+   "just added the latest Kling 4. This"
+  ],
+  [
+   701.2,
+   "takes AI video generation to a whole new"
+  ],
+  [
+   703.6,
+   "level with more realistic motion, better"
+  ],
+  [
+   705.9,
+   "consistency, and way more control over"
+  ],
+  [
+   708.7,
+   "your videos. Kling 4 can take in a ton"
+  ],
+  [
+   711.6,
+   "of reference images, so you can combine"
+  ],
+  [
+   713.9,
+   "different elements into one scene while"
+  ],
+  [
+   715.8,
+   "keeping everything consistent. What's"
+  ],
+  [
+   717.9,
+   "really impressive is its new key frame"
+  ],
+  [
+   720.2,
+   "feature. Instead of just providing a"
+  ],
+  [
+   721.9,
+   "starting and ending image, you can"
+  ],
+  [
+   723.6,
+   "specify up to 10 key frames to control"
+  ],
+  [
+   726.0,
+   "exactly how your video progresses. So,"
+  ],
+  [
+   728.4,
+   "you can decide what happens at different"
+  ],
+  [
+   730.5,
+   "moments, and Kling automatically"
+  ],
+  [
+   732.3,
+   "generates the motion and transitions"
+  ],
+  [
+   734.3,
+   "between them. You can also use reference"
+  ],
+  [
+   736.5,
+   "videos to guide the camera movements and"
+  ],
+  [
+   738.5,
+   "actions. Plus, Kling 4 can generate"
+  ],
+  [
+   740.8,
+   "videos up to 30 seconds long with native"
+  ],
+  [
+   743.0,
+   "audio with support for up to 4K"
+  ],
+  [
+   745.3,
+   "resolution. Whether you want to create"
+  ],
+  [
+   747.0,
+   "cinematic videos, product commercials,"
+  ],
+  [
+   749.1,
+   "social media content, or anything else,"
+  ],
+  [
+   751.3,
+   "Higgs Field gives you a powerful"
+  ],
+  [
+   753.0,
+   "collection of AI tools to bring your"
+  ],
+  [
+   755.2,
+   "ideas to life. Check it out using the"
+  ],
+  [
+   757.1,
+   "link in the description below."
+  ],
+  [
+   759.3,
+   "Next, here's another really hard test"
+  ],
+  [
+   760.9,
+   "where I just give it a page to an Airbnb"
+  ],
+  [
+   763.2,
+   "property. It needs to refer to all the"
+  ],
+  [
+   765.4,
+   "photos from the page and reconstruct the"
+  ],
+  [
+   767.1,
+   "entire building and interior using"
+  ],
+  [
+   769.3,
+   "Blender, and then make sure everything"
+  ],
+  [
+   771.4,
+   "is detailed and faithful. Program the"
+  ],
+  [
+   773.5,
+   "camera path to fly through the property"
+  ],
+  [
+   775.9,
+   "like a virtual tour, and then render the"
+  ],
+  [
+   777.9,
+   "scene. So, first of all, let me click"
+  ],
+  [
+   779.6,
+   "into the Airbnb page and show you some"
+  ],
+  [
+   782.0,
+   "photos. First, we have a living room,"
+  ],
+  [
+   783.7,
+   "which looks like this. It's facing the"
+  ],
+  [
+   785.4,
+   "pool, and the pool kind of has a weird"
+  ],
+  [
+   787.4,
+   "slanted wall like this. The living room"
+  ],
+  [
+   789.8,
+   "has some sofas. It also has a dinner"
+  ],
+  [
+   792.0,
+   "table on this side, plus this strange"
+  ],
+  [
+   794.2,
+   "wooden object over here. So, here's"
+  ],
+  [
+   796.0,
+   "another view. And then, here are some"
+  ],
+  [
+   797.9,
+   "exterior photos. So, here's the pool."
+  ],
+  [
+   800.2,
+   "Again, there's a slanted wall. There are"
+  ],
+  [
+   802.0,
+   "some sofas on one side, and then there's"
+  ],
+  [
+   804.3,
+   "also another circular pool on the other"
+  ],
+  [
+   806.4,
+   "side. So, let's press run. Now, this was"
+  ],
+  [
+   808.7,
+   "pretty quick. It only worked for an hour"
+  ],
+  [
+   810.5,
+   "and 37 minutes, and here's the resulting"
+  ],
+  [
+   812.8,
+   "video. You can see it's not really"
+  ],
+  [
+   814.8,
+   "faithful. It's missing a ton of errors."
+  ],
+  [
+   817.0,
+   "So, in the bed just does not look"
+  ],
+  [
+   818.9,
+   "correct. Plus, the ceiling lights are"
+  ],
+  [
+   821.0,
+   "also not correct. And then moving on to"
+  ],
+  [
+   823.4,
+   "the living room, you can see the pillows"
+  ],
+  [
+   825.2,
+   "are kind of going through the sofa."
+  ],
+  [
+   827.0,
+   "Everything looks messed up there. The"
+  ],
+  [
+   828.7,
+   "kitchen table looks okay, but again, the"
+  ],
+  [
+   831.0,
+   "chairs are going through the table. So,"
+  ],
+  [
+   833.2,
+   "everything is just not aligned properly."
+  ],
+  [
+   835.2,
+   "And then here is the outside with the"
+  ],
+  [
+   837.2,
+   "pool. It failed to render the slanted"
+  ],
+  [
+   840.4,
+   "wall to the side of the pool. So,"
+  ],
+  [
+   842.4,
+   "everything is not like entirely"
+  ],
+  [
+   844.3,
+   "faithful. It was able to understand the"
+  ],
+  [
+   846.7,
+   "spatial arrangement of things to some"
+  ],
+  [
+   848.7,
+   "extent, but overall not great. Again,"
+  ],
+  [
+   851.4,
+   "this is really hard for other open"
+  ],
+  [
+   853.2,
+   "models. They can't even do this. So,"
+  ],
+  [
+   854.8,
+   "it's already really impressive, but"
+  ],
+  [
+   856.8,
+   "definitely not as good as the frontier"
+  ],
+  [
+   859.0,
+   "closed models like GPT and Opus. And"
+  ],
+  [
+   861.6,
+   "then for your reference, here is the"
+  ],
+  [
+   863.2,
+   "token usage. Plus, here are some other"
+  ],
+  [
+   865.5,
+   "stats. All right. Next, it's time for"
+  ],
+  [
+   867.8,
+   "your favorite test, finding the frog."
+  ],
+  [
+   870.4,
+   "So, I'm going to upload this image, and"
+  ],
+  [
+   872.6,
+   "there's a frog somewhere in this image."
+  ],
+  [
+   874.8,
+   "Now, I'm not even going to tell it that"
+  ],
+  [
+   876.3,
+   "there's a frog in this image. I'm just"
+  ],
+  [
+   877.9,
+   "going to ask it, is there any animal in"
+  ],
+  [
+   879.8,
+   "this image? If so, identify and circle"
+  ],
+  [
+   882.0,
+   "it. Let's press run. Let me actually"
+  ],
+  [
+   883.9,
+   "expand its thinking. It thought for a"
+  ],
+  [
+   886.2,
+   "really long time. It's actually breaking"
+  ],
+  [
+   888.6,
+   "the image down into separate sections."
+  ],
+  [
+   890.8,
+   "So, let me show you a few examples. It's"
+  ],
+  [
+   892.6,
+   "basically zooming into the image and"
+  ],
+  [
+   894.4,
+   "viewing different It's proceeding to"
+  ],
+  [
+   896.8,
+   "crop and enlarge specific sections. It's"
+  ],
+  [
+   899.3,
+   "trying to play around with the contrast"
+  ],
+  [
+   901.2,
+   "and saturation. It's doing some really"
+  ],
+  [
+   903.4,
+   "sophisticated image detection stuff like"
+  ],
+  [
+   906.0,
+   "detecting the smoothness of an image."
+  ],
+  [
+   908.2,
+   "It's trying to identify blue channels"
+  ],
+  [
+   910.3,
+   "and then blue minus red channels. It"
+  ],
+  [
+   912.9,
+   "even tried to cheat and tried to extract"
+  ],
+  [
+   914.9,
+   "some EXIF metadata, but I stripped all"
+  ],
+  [
+   916.9,
+   "of that away. And still it couldn't find"
+  ],
+  [
+   919.0,
+   "anything, but after a while, after"
+  ],
+  [
+   921.4,
+   "zooming in to this part, it says, \"Wow,"
+  ],
+  [
+   924.7,
+   "yes, there's clearly a small frog in"
+  ],
+  [
+   927.0,
+   "this image.\" And then afterwards, here"
+  ],
+  [
+   929.0,
+   "is its answer. Yes, I've circled it in"
+  ],
+  [
+   931.8,
+   "red. Indeed, here is the frog. And here"
+  ],
+  [
+   934.7,
+   "is its final answer. So, super"
+  ],
+  [
+   936.8,
+   "impressive. This is like the only model"
+  ],
+  [
+   939.4,
+   "I've encountered so far that can"
+  ],
+  [
+   941.1,
+   "actually successfully find the frog."
+  ],
+  [
+   944.0,
+   "That's crazy. I mean, even Opus or GPT-6"
+  ],
+  [
+   946.8,
+   "cannot find the frog. Really impressive."
+  ],
+  [
+   949.2,
+   "All right, next let's see how good it is"
+  ],
+  [
+   951.0,
+   "at identifying cancer. So, I'm going to"
+  ],
+  [
+   953.1,
+   "upload this image of six different brain"
+  ],
+  [
+   955.4,
+   "scans. Each of them contains a type of"
+  ],
+  [
+   957.4,
+   "brain tumor. I'm going to ask, \"Identify"
+  ],
+  [
+   959.3,
+   "the types of tumors in each of the six"
+  ],
+  [
+   961.2,
+   "images, if any.\" Let's press run. So,"
+  ],
+  [
+   963.6,
+   "this was pretty quick. It only took less"
+  ],
+  [
+   965.6,
+   "than 2 minutes, and here is its answer."
+  ],
+  [
+   968.0,
+   "So, for the top left, it identified"
+  ],
+  [
+   970.1,
+   "colloid cysts, which is not correct. For"
+  ],
+  [
+   972.5,
+   "the second one, no tumor identified,"
+  ],
+  [
+   974.4,
+   "which is not correct. For number three,"
+  ],
+  [
+   976.3,
+   "it said meningioma, which is also not"
+  ],
+  [
+   978.3,
+   "correct. For number four, no tumor"
+  ],
+  [
+   980.2,
+   "identified, which is wrong. Number five"
+  ],
+  [
+   982.4,
+   "is also wrong, and number six is wrong."
+  ],
+  [
+   984.9,
+   "So, it got six out of six wrong, which"
+  ],
+  [
+   987.2,
+   "is actually not surprising. So, even the"
+  ],
+  [
+   989.4,
+   "best models out there could only get"
+  ],
+  [
+   990.9,
+   "like one out of six correct. All right,"
+  ],
+  [
+   993.1,
+   "next let's see how good it is at doing"
+  ],
+  [
+   995.0,
+   "deep research. So, here's my prompt."
+  ],
+  [
+   997.1,
+   "\"Analyze the mechanisms of amyloid beta"
+  ],
+  [
+   999.3,
+   "and tau propagation in Alzheimer's"
+  ],
+  [
+   1001.2,
+   "disease. Contrast these antibody"
+  ],
+  [
+   1003.5,
+   "therapies and critically appraise"
+  ],
+  [
+   1005.3,
+   "cognitive and imaging outcomes from"
+  ],
+  [
+   1007.2,
+   "recent phase three trials. Include"
+  ],
+  [
+   1009.6,
+   "relevant tables and visualizations.\" So,"
+  ],
+  [
+   1011.9,
+   "it completed this in 20 minutes. There's"
+  ],
+  [
+   1014.0,
+   "no right answer to this. It really"
+  ],
+  [
+   1015.6,
+   "depends on like what writing style or"
+  ],
+  [
+   1017.7,
+   "tone you prefer. Anyway, let me open up"
+  ],
+  [
+   1020.1,
+   "the self-contained HTML report, which"
+  ],
+  [
+   1022.9,
+   "looks like this. Here's the table of"
+  ],
+  [
+   1024.4,
+   "contents. Here's like an introduction"
+  ],
+  [
+   1026.3,
+   "paragraph. And then we go into the first"
+  ],
+  [
+   1028.7,
+   "protein, amyloid beta. It goes into a"
+  ],
+  [
+   1031.3,
+   "ton of details with the correct"
+  ],
+  [
+   1032.8,
+   "citations, such as production, seeding"
+  ],
+  [
+   1035.0,
+   "and spread, clearance failure, toxicity,"
+  ],
+  [
+   1037.6,
+   "therapeutic implications. And then next"
+  ],
+  [
+   1039.7,
+   "it goes over the tau protein, again"
+  ],
+  [
+   1042.0,
+   "going over a ton of stuff like the"
+  ],
+  [
+   1043.6,
+   "physiology and pathway, seeding and"
+  ],
+  [
+   1045.6,
+   "spread, etc. And then here are some"
+  ],
+  [
+   1047.8,
+   "therapeutic implications. And then here"
+  ],
+  [
+   1049.9,
+   "it shows a nice table comparing the"
+  ],
+  [
+   1052.1,
+   "properties of these two different"
+  ],
+  [
+   1053.7,
+   "proteins. And then the next section,"
+  ],
+  [
+   1055.4,
+   "what the antibodies actually do. Here"
+  ],
+  [
+   1057.3,
+   "are some nice figures and a really"
+  ],
+  [
+   1059.3,
+   "detailed table showing the effects of"
+  ],
+  [
+   1061.8,
+   "different antibodies in various trials."
+  ],
+  [
+   1064.2,
+   "And then here is phase three evidence."
+  ],
+  [
+   1066.1,
+   "Again, everything is super detailed and"
+  ],
+  [
+   1068.2,
+   "thorough. In fact, I really like how"
+  ],
+  [
+   1070.3,
+   "thorough yet concise it is. In terms of"
+  ],
+  [
+   1073.2,
+   "doing like deep research, synthesizing"
+  ],
+  [
+   1075.6,
+   "data and information, I would say this"
+  ],
+  [
+   1077.6,
+   "is actually tied with GPT-6 Astra and"
+  ],
+  [
+   1080.5,
+   "much better than Opus 5.5, which is kind"
+  ],
+  [
+   1082.9,
+   "of lazy and like low effort in terms of"
+  ],
+  [
+   1085.2,
+   "medical research. Let me keep scrolling"
+  ],
+  [
+   1087.0,
+   "down so you can see the full report."
+  ],
+  [
+   1088.8,
+   "Feel free to pause this or play it in"
+  ],
+  [
+   1091.0,
+   "slow mode if you actually want to read"
+  ],
+  [
+   1092.8,
+   "through the whole thing. But as you can"
+  ],
+  [
+   1094.6,
+   "see, this is a really long and detailed"
+  ],
+  [
+   1097.0,
+   "and thorough research report with all"
+  ],
+  [
+   1099.4,
+   "the correct references cited down here."
+  ],
+  [
+   1101.6,
+   "Now, here's the token usage for your"
+  ],
+  [
+   1103.2,
+   "reference and then here are some other"
+  ],
+  [
+   1104.9,
+   "stats for your reference. Finally, let's"
+  ],
+  [
+   1107.1,
+   "test its creativity and ability to think"
+  ],
+  [
+   1109.7,
+   "of new ideas. So, here's my prompt."
+  ],
+  [
+   1112.0,
+   "\"Propose the three highest impact ideas"
+  ],
+  [
+   1114.5,
+   "that don't exist yet that use current"
+  ],
+  [
+   1116.5,
+   "tech and AI to meaningfully improve the"
+  ],
+  [
+   1118.6,
+   "lives of animals in factory farms. Hard"
+  ],
+  [
+   1120.9,
+   "constraints, it has to be a meaningful"
+  ],
+  [
+   1123.0,
+   "improvement in quality of life, can"
+  ],
+  [
+   1125.3,
+   "scale across a huge number of animals,"
+  ],
+  [
+   1127.6,
+   "low effort and operational cost. Adding"
+  ],
+  [
+   1130.0,
+   "this should be a no-brainer for"
+  ],
+  [
+   1131.7,
+   "operators.\" Let's press run. So, this"
+  ],
+  [
+   1134.0,
+   "thought for 10 minutes and here are its"
+  ],
+  [
+   1136.6,
+   "ideas. The highest impact isn't a"
+  ],
+  [
+   1138.8,
+   "dashboard, it's a control loop. So, one"
+  ],
+  [
+   1141.3,
+   "would be a climate autopilot. So, this"
+  ],
+  [
+   1143.9,
+   "would lead to less heat stress, better"
+  ],
+  [
+   1146.2,
+   "air, drier litter. This can be applied"
+  ],
+  [
+   1148.6,
+   "to all animals and it would lead to"
+  ],
+  [
+   1150.9,
+   "lower mortality and also energy savings."
+  ],
+  [
+   1153.8,
+   "And then the next idea is forage"
+  ],
+  [
+   1155.6,
+   "autopilot. This would lead to less"
+  ],
+  [
+   1157.6,
+   "boredom and inactivity, better legs and"
+  ],
+  [
+   1160.1,
+   "litter, and this would be applied to"
+  ],
+  [
+   1161.8,
+   "broiler chickens. Again, this would lead"
+  ],
+  [
+   1163.8,
+   "to labor savings, fewer foot pad issues,"
+  ],
+  [
+   1166.8,
+   "lower mortality. And then finally, here"
+  ],
+  [
+   1168.9,
+   "is number three. And then it goes over"
+  ],
+  [
+   1170.8,
+   "each one in more detail. So, I'm just"
+  ],
+  [
+   1172.6,
+   "going to scroll down this report. Feel"
+  ],
+  [
+   1174.9,
+   "free to pause this or play it in slow"
+  ],
+  [
+   1177.7,
+   "mode if you want to read the whole"
+  ],
+  [
+   1179.0,
+   "thing. Again, very thorough. It first"
+  ],
+  [
+   1181.2,
+   "goes over the problem and why this is"
+  ],
+  [
+   1184.0,
+   "important and how the product can"
+  ],
+  [
+   1185.9,
+   "actually solve this. So, that is the"
+  ],
+  [
+   1188.4,
+   "report and here are the usage stats for"
+  ],
+  [
+   1190.9,
+   "this session. Now, after running all my"
+  ],
+  [
+   1193.0,
+   "tests, note that the total cost of"
+  ],
+  [
+   1195.1,
+   "everything is only $6. So, I topped up"
+  ],
+  [
+   1198.0,
+   "$50 at the start and currently my"
+  ],
+  [
+   1200.4,
+   "balance is $44. So, this is insanely"
+  ],
+  [
+   1203.4,
+   "cheap. Like, keep in mind for some of"
+  ],
+  [
+   1205.2,
+   "these tasks like the blender ones, the"
+  ],
+  [
+   1207.2,
+   "video game ones, it took hours and"
+  ],
+  [
+   1209.5,
+   "hours. But, at the end everything just"
+  ],
+  [
+   1211.4,
+   "cost me a few dollars. Incredibly cheap"
+  ],
+  [
+   1214.0,
+   "and efficient. All right, those are some"
+  ],
+  [
+   1215.4,
+   "of my quick tests on this latest"
+  ],
+  [
+   1217.5,
+   "DeepSeek 4.1 flash 1017. Next, let's go"
+  ],
+  [
+   1221.1,
+   "over its specs and benchmarks compared"
+  ],
+  [
+   1223.2,
+   "to the other models. So, first of all,"
+  ],
+  [
+   1224.8,
+   "this is just an update from the previous"
+  ],
+  [
+   1227.0,
+   "4.1 flash. It uses the same"
+  ],
+  [
+   1229.0,
+   "architecture, so this is a mixture of"
+  ],
+  [
+   1230.6,
+   "experts model. This contains 552 billion"
+  ],
+  [
+   1233.7,
+   "backbone parameters, but when you use"
+  ],
+  [
+   1235.6,
+   "it, actually only 16 billion parameters"
+  ],
+  [
+   1237.9,
+   "are active, making it super efficient."
+  ],
+  [
+   1240.4,
+   "In fact, it contains a ton of hacks in"
+  ],
+  [
+   1242.2,
+   "its architecture to make this incredibly"
+  ],
+  [
+   1244.6,
+   "efficient. I already did a full"
+  ],
+  [
+   1246.6,
+   "explainer video on this, so see this"
+  ],
+  [
+   1249.0,
+   "video if you're interested in learning"
+  ],
+  [
+   1250.6,
+   "more. But, here you can see that for"
+  ],
+  [
+   1252.4,
+   "this new version, it performs"
+  ],
+  [
+   1254.3,
+   "significantly better across all these"
+  ],
+  [
+   1256.1,
+   "different benchmarks in agentic coding,"
+  ],
+  [
+   1257.9,
+   "general knowledge, automation, etc. Most"
+  ],
+  [
+   1260.6,
+   "of the time beating the previous model"
+  ],
+  [
+   1262.2,
+   "by a few percentage points. It also"
+  ],
+  [
+   1264.6,
+   "beats the other leading open models out"
+  ],
+  [
+   1266.9,
+   "there, GLM 5.3 and Kimiko 3, across all"
+  ],
+  [
+   1269.9,
+   "these benchmarks. And its performance is"
+  ],
+  [
+   1272.1,
+   "pretty much on par with GPT 5.6 Soul,"
+  ],
+  [
+   1275.2,
+   "which is kind of my experience as well."
+  ],
+  [
+   1277.2,
+   "So, it's not as good as like GPT 6"
+  ],
+  [
+   1279.7,
+   "Astra, but it's still really incredible"
+  ],
+  [
+   1281.8,
+   "that right now we have an open model"
+  ],
+  [
+   1283.9,
+   "which you can download and run locally"
+  ],
+  [
+   1285.9,
+   "with the intelligence of GPT 5.6 Soul or"
+  ],
+  [
+   1289.0,
+   "Claude Opus 5. The crazy thing is this"
+  ],
+  [
+   1291.7,
+   "even achieves a score of 77 on DeepSeek"
+  ],
+  [
+   1294.5,
+   "1.1. Here's the official leaderboard. It"
+  ],
+  [
+   1297.1,
+   "seems dead. They haven't really updated"
+  ],
+  [
+   1299.1,
+   "it since GPT 6.1 or Opus 5.5, but here's"
+  ],
+  [
+   1303.0,
+   "what it looks like if we plot the latest"
+  ],
+  [
+   1305.0,
+   "DeepSeek on here. Pretty impressive."
+  ],
+  [
+   1307.4,
+   "Here's another benchmark called Kernel"
+  ],
+  [
+   1309.0,
+   "Bench, which looks at how good a model"
+  ],
+  [
+   1311.0,
+   "is at writing some really complicated"
+  ],
+  [
+   1313.0,
+   "low-level code for GPUs. And in terms of"
+  ],
+  [
+   1316.1,
+   "writing CUDA code, you can see that this"
+  ],
+  [
+   1318.2,
+   "latest DeepSeek 4.1 Flash is ranked"
+  ],
+  [
+   1321.0,
+   "number three, just below the latest"
+  ],
+  [
+   1322.8,
+   "Claude models. But it even beats Gemini"
+  ],
+  [
+   1325.3,
+   "4 Argon, as well as Claude Fable and GPT"
+  ],
+  [
+   1327.8,
+   "6 Astra. And then here is a chart"
+  ],
+  [
+   1330.1,
+   "showing how insanely efficient this is."
+  ],
+  [
+   1332.8,
+   "So, this is the intelligence versus cost"
+  ],
+  [
+   1335.2,
+   "per task. So, ideally you'd want to be"
+  ],
+  [
+   1337.4,
+   "in the upper left corner, and as you can"
+  ],
+  [
+   1339.9,
+   "see, the latest DeepSeek is all the way"
+  ],
+  [
+   1342.0,
+   "over here, even more efficient than the"
+  ],
+  [
+   1344.2,
+   "top GPT and Claude models. Now, as with"
+  ],
+  [
+   1346.8,
+   "their previous models, DeepSeek has"
+  ],
+  [
+   1348.7,
+   "decided to release the model so you can"
+  ],
+  [
+   1351.0,
+   "potentially download this level of"
+  ],
+  [
+   1353.1,
+   "intelligence and run it locally offline."
+  ],
+  [
+   1355.6,
+   "So, at the bottom you can click on this"
+  ],
+  [
+   1357.0,
+   "Hugging Face or ModelScope link to"
+  ],
+  [
+   1359.0,
+   "access and download the model. Now, at"
+  ],
+  [
+   1361.2,
+   "over 500 billion parameters, this is"
+  ],
+  [
+   1364.0,
+   "still quite huge, so the total size of"
+  ],
+  [
+   1366.0,
+   "everything is like 510 GB in size. But"
+  ],
+  [
+   1369.3,
+   "because this is open-source, the"
+  ],
+  [
+   1370.6,
+   "community is quick to offer some"
+  ],
+  [
+   1372.9,
+   "compressed and quantized versions of"
+  ],
+  [
+   1374.8,
+   "this. So, for example, Unsloth has"
+  ],
+  [
+   1376.6,
+   "released several GGQFs, and the most"
+  ],
+  [
+   1378.7,
+   "compressed 1-bit version is only 233 GB"
+  ],
+  [
+   1382.6,
+   "in size. You'll still need some high-end"
+  ],
+  [
+   1384.5,
+   "GPU to run this, but I mean to get this"
+  ],
+  [
+   1386.8,
+   "level of intelligence, it is going to"
+  ],
+  [
+   1388.9,
+   "take like hundreds of billions of"
+  ],
+  [
+   1390.4,
+   "parameters. Now, that was their latest"
+  ],
+  [
+   1392.8,
+   "large language model, but we ain't done"
+  ],
+  [
+   1394.7,
+   "yet. So, a few days ago, Deep Seek also"
+  ],
+  [
+   1397.1,
+   "releases their inference engine called"
+  ],
+  [
+   1399.6,
+   "Deep Infer. This ain't a new AI model,"
+  ],
+  [
+   1401.9,
+   "but it's the software that runs Deep"
+  ],
+  [
+   1404.5,
+   "Seek models at scale in their data"
+  ],
+  [
+   1406.6,
+   "centers. So, this contains code on like"
+  ],
+  [
+   1409.0,
+   "how they were able to optimize"
+  ],
+  [
+   1410.7,
+   "everything across thousands of GPUs, how"
+  ],
+  [
+   1413.0,
+   "it can handle millions of user requests,"
+  ],
+  [
+   1416.0,
+   "and how to run everything as efficiently"
+  ],
+  [
+   1417.8,
+   "as possible. And you know, the"
+  ],
+  [
+   1419.4,
+   "ridiculous thing is they've released"
+  ],
+  [
+   1421.5,
+   "much of the software behind this for you"
+  ],
+  [
+   1423.5,
+   "to use for free, which is a huge deal."
+  ],
+  [
+   1425.9,
+   "And Deep Seek revealed some crazy"
+  ],
+  [
+   1427.6,
+   "numbers. So, here it says that a single"
+  ],
+  [
+   1429.6,
+   "cluster can process a whopping 155"
+  ],
+  [
+   1432.8,
+   "trillion tokens per day. They reported"
+  ],
+  [
+   1435.5,
+   "$38 of revenue per GPU hour. So, if you"
+  ],
+  [
+   1439.2,
+   "do some quick math, the estimated margin"
+  ],
+  [
+   1441.4,
+   "is around 80%. In other words, their GPU"
+  ],
+  [
+   1444.2,
+   "compute costs are estimated to be only"
+  ],
+  [
+   1446.7,
+   "around 20%. So, the rest is profit. Keep"
+  ],
+  [
+   1449.8,
+   "in mind that this excludes other"
+  ],
+  [
+   1451.7,
+   "expenses, and it also depends on"
+  ],
+  [
+   1453.6,
+   "assumptions about hardware costs and"
+  ],
+  [
+   1455.5,
+   "demand. But still, an 80%gross profit"
+  ],
+  [
+   1458.4,
+   "margin is pretty insane. Here's another"
+  ],
+  [
+   1460.5,
+   "important detail. Deep Seek reports a"
+  ],
+  [
+   1462.6,
+   "96%input cash hit rate. That means most"
+  ],
+  [
+   1466.5,
+   "of the compute it serves has already"
+  ],
+  [
+   1468.3,
+   "been processed. So, it can use earlier"
+  ],
+  [
+   1471.0,
+   "calculations instead of doing them"
+  ],
+  [
+   1472.7,
+   "again. This makes the entire system"
+  ],
+  [
+   1474.9,
+   "super efficient, which also helps"
+  ],
+  [
+   1476.8,
+   "explain their crazy high throughput and"
+  ],
+  [
+   1479.3,
+   "margins. And here's why it's such a big"
+  ],
+  [
+   1481.3,
+   "deal. Pretty much all the frontier labs"
+  ],
+  [
+   1483.1,
+   "out there keep these inference"
+  ],
+  [
+   1484.8,
+   "optimizations top secret. This is a core"
+  ],
+  [
+   1487.4,
+   "part of their moat, being able to serve"
+  ],
+  [
+   1490.0,
+   "their AI models at scale, and then"
+  ],
+  [
+   1491.7,
+   "charging customers via subscriptions."
+  ],
+  [
+   1494.2,
+   "But here, Deep Seek is basically"
+  ],
+  [
+   1496.1,
+   "revealing these secrets for free, so"
+  ],
+  [
+   1498.6,
+   "anyone can study it or even use it"
+  ],
+  [
+   1500.2,
+   "commercially. Now, it's important to"
+  ],
+  [
+   1501.7,
+   "note that DeepInfra isn't the complete"
+  ],
+  [
+   1504.0,
+   "production system. They haven't released"
+  ],
+  [
+   1506.0,
+   "the full caching or load balancing"
+  ],
+  [
+   1508.0,
+   "infrastructure, so you can't necessarily"
+  ],
+  [
+   1510.4,
+   "replicate its economics just by"
+  ],
+  [
+   1512.8,
+   "installing DeepInfra. But still, even"
+  ],
+  [
+   1514.8,
+   "what they published so far is already"
+  ],
+  [
+   1517.0,
+   "incredibly valuable information. Again,"
+  ],
+  [
+   1519.3,
+   "this is top secret for the closed"
+  ],
+  [
+   1521.7,
+   "frontier labs out there, and I'm sure"
+  ],
+  [
+   1523.7,
+   "this release will make certain people"
+  ],
+  [
+   1526.0,
+   "absolutely furious about this. Here's"
+  ],
+  [
+   1528.7,
+   "another important detail about the"
+  ],
+  [
+   1530.6,
+   "release. So, here it says that not only"
+  ],
+  [
+   1533.1,
+   "can this run with Nvidia chips, but also"
+  ],
+  [
+   1535.9,
+   "with Huawei Ascend chips. Now, Nvidia"
+  ],
+  [
+   1538.6,
+   "has always been the king of AI hardware."
+  ],
+  [
+   1540.8,
+   "Most systems are built around Nvidia"
+  ],
+  [
+   1542.8,
+   "GPUs, so everything is deeply tied to"
+  ],
+  [
+   1545.8,
+   "Nvidia's stack. But here they show that"
+  ],
+  [
+   1548.2,
+   "we can actually run AI models at scale"
+  ],
+  [
+   1550.5,
+   "now using Huawei chips as well, which"
+  ],
+  [
+   1552.9,
+   "means there's actually a real"
+  ],
+  [
+   1554.3,
+   "alternative to Nvidia. This is"
+  ],
+  [
+   1556.3,
+   "especially important for China because"
+  ],
+  [
+   1558.6,
+   "of export restrictions. Chinese"
+  ],
+  [
+   1560.4,
+   "companies can't always get the latest"
+  ],
+  [
+   1562.2,
+   "Nvidia chips easily. But now, if they"
+  ],
+  [
+   1564.3,
+   "can run models on Huawei chips instead,"
+  ],
+  [
+   1566.8,
+   "that means less reliance on Nvidia,"
+  ],
+  [
+   1568.8,
+   "which also means they will be less"
+  ],
+  [
+   1570.2,
+   "impacted by export restrictions. And it"
+  ],
+  [
+   1572.6,
+   "doesn't just benefit China, but other AI"
+  ],
+  [
+   1574.8,
+   "companies as well. If you can run your"
+  ],
+  [
+   1576.4,
+   "system on both Nvidia and Huawei chips,"
+  ],
+  [
+   1579.1,
+   "you're less stuck with one supplier, and"
+  ],
+  [
+   1581.3,
+   "this can help with shortages and pricing"
+  ],
+  [
+   1583.4,
+   "pressure. Anyway, that sums up my review"
+  ],
+  [
+   1586.0,
+   "on the latest DeepSeek model as well as"
+  ],
+  [
+   1589.0,
+   "DeepInfra. You know, the estimated value"
+  ],
+  [
+   1591.6,
+   "of this amount of intelligence plus this"
+  ],
+  [
+   1594.5,
+   "optimization software is probably worth"
+  ],
+  [
+   1597.1,
+   "billions of dollars. But the fact that"
+  ],
+  [
+   1599.3,
+   "DeepSeek just decided to release"
+  ],
+  [
+   1601.2,
+   "everything for free for anyone to use is"
+  ],
+  [
+   1604.1,
+   "just insane. My hat off again to the"
+  ],
+  [
+   1606.9,
+   "DeepSeek team. Let me know in the"
+  ],
+  [
+   1608.4,
+   "comments what you think of this. As"
+  ],
+  [
+   1610.4,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1612.7,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1615.5,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1617.6,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1619.6,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1621.9,
+   "just so much happening in the world of"
+  ],
+  [
+   1623.7,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1626.1,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1628.6,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1630.9,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1633.6,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1635.8,
+   "that will be in the description below."
+  ],
+  [
+   1637.8,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1639.9,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
+ "mentions": [
+  {
+   "name": "Deepseek V4.1 1017",
+   "links": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017"
+   ],
+   "start": 51,
+   "end": 113,
+   "chapter_matched": true,
+   "excerpt": "Model, 4.1 Flash 1017, which stands for October 17th, when they released this. And this thing is a beast, arguably the best open model you can use right now. But instead of going over these boring benchmarks, let's go over some actual tests first so you can see how capable this is. Now, you could use this new Deep Seek on their online chat interface, but this model is designed for agentic coding and long-horizon tasks. It can work with multiple files and keep going on for hours to achieve your goal. So, actually a better way to use this is with an agentic harness, and the best one to use for Deep Seek is their very own Deep Seek harness. You can download it for free for whatever operating system you're using, and once you've installed it, it should look like this. It's very similar to the other harnesses like Codex or Claude Code. You can get agents to work on multiple projects at once, as you can see here. Now, the frontier models can already do some really sophisticated stuff like working with different tools, different apps, even making videos and animations. So, let's test this out with Deep Seek."
+  },
+  {
+   "name": "DeepInfer",
+   "links": [
+    "https://github.com/deepseek-ai/DeepInfer"
+   ],
+   "start": 1399,
+   "end": 1641,
+   "chapter_matched": true,
+   "excerpt": "This ain't a new AI model, but it's the software that runs Deep Seek models at scale in their data centers. So, this contains code on like how they were able to optimize everything across thousands of GPUs, how it can handle millions of user requests, and how to run everything as efficiently as possible. And you know, the ridiculous thing is they've released much of the software behind this for you to use for free, which is a huge deal. And Deep Seek revealed some crazy numbers. So, here it says that a single cluster can process a whopping 155 trillion tokens per day. They reported $38 of revenue per GPU hour. So, if you do some quick math, the estimated margin is around 80%. In other words, their GPU compute costs are estimated to be only around 20%. So, the rest is profit. Keep in mind that this excludes other expenses, and it also depends on assumptions about hardware costs and demand. But still, an 80%gross profit margin is pretty insane. Here's another important detail. Deep Seek reports a 96%input cash hit rate. That means most of the compute it serves has already been processed. So, it can use earlier calculations instead of doing them again. This makes the entire system super efficient, which also helps explain their crazy high throughput and margins. And here's why it's such a big deal. Pretty much all the frontier labs out there keep these inference optimizations top secret. This is a core part of their moat, being able to serve their AI models at scale, and then charging customers via subscriptions. But here, Deep Seek is basically revealing these secrets for free, so anyone can study it or even use it commercially. Now, it's important to note that DeepInfra isn't the complete production system. They haven't released the full caching or load balancing infrastructure, so you can't necessarily replicate its economics just by installing DeepInfra. But still, even what they published so far is already incredibly valuable information. Again, this is top secret for the closed frontier labs out there, and I'm sure this release will make certain people absolutely furious about this. Here's another important detail about the release. So, here it says that not only can this run with Nvidia chips, but also with Huawei Ascend chips. Now, Nvidia has always been the king of AI hardware. Most systems are built around Nvidia GPUs, so everything is deeply tied to"
+  },
+  {
+   "name": "Also see Deepseek 4.1 explainer video",
+   "links": [
+    "https://youtu.be/MImgH4KMtj8"
+   ],
+   "start": 111,
+   "end": 186,
+   "chapter_matched": false,
+   "excerpt": "Here's my prompt: Create a motion graphics explainer video. It should be minimalist, white on black. The topic is how we first figured out the Earth's circumference. It should be easy to understand, but also go in-depth on the mathematical concepts behind it. Make sure you explain with diagrams or other visuals. You can use any tool you prefer to create the explainer video. Now, DeepSeek by itself cannot generate voice-overs, so here I told it to generate the voice-over using Gemini TTS. And then I just pasted in the documentation on how to use Gemini TTS. And I'm going to set this to the latest 4.1 flash, and for the effort, I'm going to set this to max. I'm also going to set it to full access, and then press run. All right, so it worked for 36 minutes. Here it planned out the different scenes, and then it's generating the voice-over with Gemini TTS. And it decided to use an open-source motion graphics tool called HyperFrames to make the animation. So, here's the final result. >> 22 centuries ago, a librarian in Egypt measured the whole Earth. All he needed was a stick, a shadow, and one angle. Eratosthenes knew two cities on the same meridian, Syene and Alexandria, 5,000 stadia north. At noon on the solstice, the sun stood"
+  }
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797237692,
+  "results": [
+   {
+    "does": "Open-weight image-text LLM designed for agentic coding and long-horizon multi-file tasks.",
+    "said": "Says it is arguably the best open model now, built for agentic coding over hours across multiple files. Recommends using DeepSeek's free harness, similar to Codex or Claude Code, to run agents on multiple projects.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "open weights",
+     "long-horizon tasks",
+     "image-text",
+     "deepseek"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "High-performance open-source inference framework powering DeepSeek's large-scale production serving across thousands of GPUs.",
+    "said": "Says DeepSeek released much of this production software for free, revealing 155 trillion tokens per day per cluster and an estimated ~80% gross margin. Notes 96% input cache hit rate, with caveats on costs and demand assumptions.",
+    "category": "Other",
+    "tags": [
+     "inference framework",
+     "llm serving",
+     "gpu optimization",
+     "moe",
+     "deepseek",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Minimalist white-on-black motion graphics explainer video about how Earth's circumference was first measured, with diagrams and math.",
+    "said": "Shows DeepSeek agent working 36 minutes at max effort with full access, planning scenes, generating voiceover via Gemini TTS since DeepSeek cannot do voice, and using HyperFrames for animation.",
+    "category": "Video",
+    "tags": [
+     "explainer video",
+     "motion graphics",
+     "text-to-video",
+     "voiceover",
+     "hyperframes",
+     "deepseek agent"
+    ],
+    "access": "free"
+   }
+  ]
+ }
+}

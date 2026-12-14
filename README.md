@@ -39,21 +39,23 @@ A video without a transcript still appears, with its links, website info and a d
 ## Getting transcripts
 
 YouTube rate-limits transcript requests and blocks datacenter IPs (GitHub Actions, Vercel, AWS…) almost entirely.
-These are the methods we use and tested, in the order the pipeline should try them:
+These are the methods we use and tested. On GitHub Actions the pipeline uses Invidious only; on a home machine it
+tries direct, then Invidious, then yt-dlp.
 
 | Method | Free | Works from | Status | Notes |
 |---|---|---|---|---|
-| `youtube-transcript-api`, direct | Yes | Home IP | **In use** | First try. A home IP gets blocked (429 / `IpBlocked`) after roughly 20 videos in a row, for hours. |
-| `yt-dlp` subtitles (`--sub-langs en-orig,en`, json3) | Yes | Home IP | **In use** (fallback) | Blocked by the same rate limit as above. |
-| Public **Invidious** server, `/api/v1/captions/` + video id | Yes | Anywhere | Tested, planned for GitHub Actions | The Invidious server fetches from YouTube, so our IP does not matter. Matched our stored transcripts 100% (2 videos, 1,350 lines). Pick live servers from `api.invidious.io` (only one had captions working when tested). Keep volume low: these are volunteer servers. |
+| `youtube-transcript-api`, direct | Yes | Home IP | **In use** (home runs) | First try. A home IP gets blocked (429 / `IpBlocked`) after roughly 20 videos in a row, for hours. |
+| `yt-dlp` subtitles (`--sub-langs en-orig,en`, json3) | Yes | Home IP | **In use** (home runs, last resort) | Blocked by the same rate limit as above. |
+| Public **Invidious** server, `/api/v1/captions/` + video id | Yes | Anywhere | **In use** (GitHub Actions) | The Invidious server fetches from YouTube, so our IP does not matter. Matched our stored transcripts 100% (2 videos, 1,350 lines). Servers come from `api.invidious.io` plus one known-good server (`pipeline/invidious.py`). Kept to 10 transcripts a run: these are volunteer servers. |
 | Free public proxies, rotated | Yes | Anywhere | Tested, optional | About 1 in 100 proxies works (2 of 3 test videos fetched from 300 proxies in 2.5 min). Lists go stale quickly. TLS is still verified. |
 | `yt-dlp` + PO token (`bgutil-ytdlp-pot-provider`, `player_client=web`) | Yes | Home IP | Tested, **not used** | The token is generated, but subtitles still return 429: the block is on the IP, not the token. |
 | Piped servers | Yes | — | Tested, **not used** | All 15 public servers were dead or blocked by YouTube's bot check. |
 | Rotating residential proxies | No (paid) | Anywhere | Not used | The only reliable fix at volume. |
 | Cookies / signed-in session | Yes | — | **Avoid** | Can get the Google account banned. |
 
-The pipeline throttles itself: a gap between requests (`--transcript-gap`, default 25 s), and it stops at the first
-block and leaves the rest for the next run. It gives up on a video after 6 failed tries.
+The pipeline throttles itself: a gap between requests (`--transcript-gap`, default 25 s), and after 3 blocked
+videos in a row it leaves the rest for the next run. It gives up on a video after 6 "no transcript" answers or
+30 runs where no source could answer (about 10 days).
 
 All of these use YouTube's unofficial endpoints, which YouTube's terms do not allow; no account is involved.
 
@@ -131,18 +133,28 @@ To preview the site: `cd site && python3 -m http.server`, then open http://local
 - **Vercel** ([ai-tool-finder-site.vercel.app](https://ai-tool-finder-site.vercel.app)): project imported from this repo with root directory `site`, framework
   "Other", no build command and no environment variables. Every push to `main` redeploys. `site/api/` becomes
   the agent functions; everything else is served as static files.
-- **Updates**: on the Windows laptop, `run.bat` runs the pipeline and logs to `data/run.log`, and a scheduled task
-  ("AI Tool Finder update") runs it hourly. It rebuilds `site/data` locally; the live site changes when that is
-  pushed to `main`. Next step: a GitHub Actions job that does the whole update and push without the laptop,
-  using Invidious for transcripts.
+- **Updates**: the GitHub Actions workflow [`update.yml`](.github/workflows/update.yml) runs the pipeline and
+  pushes any changes to `main`, which redeploys the site. No laptop needed.
+  - **Schedule** (UTC): 04:25, 09:25 and 17:25 daily. The channel uploads between 02:00 and 04:00 UTC (108 of 111
+    videos in 2026 at 03:xx), every 1 to 7 days, most often on Sundays. The first run picks up the new video; the
+    later ones catch auto-captions that appear late and work through the transcript and summary backlog.
+  - **New videos** come from the RSS feed, which has the title, upload time and full description. Chapters are
+    read from the description's timestamps, the way YouTube makes them, and the video length comes from Invidious.
+    yt-dlp is not used on GitHub (YouTube blocks it there).
+  - **Run it by hand**: Actions tab → "Update tools" → Run workflow, or `gh workflow run update.yml`.
+  - **Secret**: `OPENROUTER_API_KEY` (see above).
+- **Laptop (optional)**: `run.bat` runs the same pipeline on Windows and logs to `data/run.log`. Its scheduled task
+  ("AI Tool Finder update") is disabled; pull first if you run it by hand, so it does not clash with GitHub.
 
 ## Files
 
 ```
-pipeline/          update.py (stages + CLI), parse.py, sites.py, llm.py, build.py, embed.mjs
+pipeline/          update.py (stages + CLI), parse.py, sites.py, invidious.py, llm.py, build.py, embed.mjs
 site/              index.html, app.js, styles.css, vendor/minisearch.js, llms.txt
 site/api/          mcp.js, search.js, _search.js (shared search)
 site/data/         tools.json, vectors.bin (built, committed so the site can deploy)
-data/              videos/ (one JSON per video, with the full transcript), cache/, run.log (local only, not committed)
-run.bat            Windows runner for the scheduled task
+data/videos/       one JSON per video: description, chapters, full transcript, tool mentions, summaries
+data/cache/        website info and embeddings (committed); the model download and run.log stay local
+.github/workflows/ update.yml, the scheduled update
+run.bat            Windows runner for a manual update on the laptop
 ```

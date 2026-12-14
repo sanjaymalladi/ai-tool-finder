@@ -1,7 +1,9 @@
 # secrets
 .env
-# local working data: full transcripts, caches, logs (kept on the laptop only)
-/data/
+# pipeline state (data/videos, data/cache/*.json) is committed so GitHub Actions can continue from it;
+# only the downloaded model and the local log stay out
+/data/cache/models/
+/data/run.log
 # build/dev leftovers
 pipeline/node_modules/
 __pycache__/

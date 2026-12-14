@@ -1,0 +1,151 @@
+{
+ "id": "MImgH4KMtj8",
+ "title": "Deepseek just did the impossible",
+ "upload_date": "20260918",
+ "timestamp": 1789701845,
+ "duration": 1860,
+ "description": "Deepseek V4.1 Flash explained #ai #llm #ainews #agi #singularity Thanks to our sponsor Luma. Try it today https://lumalabs.ai/aisearch-sep3\n\nDeepseek V4.1 Flash tech report https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf\n\nAlso see:\nHow AI models work: https://youtu.be/U2hZFMVNSE0\nDSpark https://youtu.be/J0D7qV3nl7w \nDeepseek V4 explained https://youtu.be/XJUpuOBpT-4 \n\n00:00 Deepseek V4.1 intro\n00:44 The situation\n01:28 Prefill vs decode\n03:20 The problem\n06:28 Causal encoder decoder\n08:58 Global vs local cache\n09:33 Sliding window attention\n11:33 Luma\n13:00 Insane cache compression\n14:28 CSA2\n16:50 Hierarchical sparse indexer\n18:20 Local memory problem\n19:46 SWA bounded replay\n22:30 Single pass mHC\n23:48 Engram\n25:16 DSpark\n26:56 They flattened the curve\n28:15 Frontier performance\n29:33 Summary \n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 44,
+   "title": "Deepseek V4.1 intro"
+  },
+  {
+   "start_time": 44,
+   "end_time": 88,
+   "title": "The situation"
+  },
+  {
+   "start_time": 88,
+   "end_time": 200,
+   "title": "Prefill vs decode"
+  },
+  {
+   "start_time": 200,
+   "end_time": 388,
+   "title": "The problem"
+  },
+  {
+   "start_time": 388,
+   "end_time": 538,
+   "title": "Causal encoder decoder"
+  },
+  {
+   "start_time": 538,
+   "end_time": 573,
+   "title": "Global vs local cache"
+  },
+  {
+   "start_time": 573,
+   "end_time": 693,
+   "title": "Sliding window attention"
+  },
+  {
+   "start_time": 693,
+   "end_time": 780,
+   "title": "Luma"
+  },
+  {
+   "start_time": 780,
+   "end_time": 868,
+   "title": "Insane cache compression"
+  },
+  {
+   "start_time": 868,
+   "end_time": 1010,
+   "title": "CSA2"
+  },
+  {
+   "start_time": 1010,
+   "end_time": 1100,
+   "title": "Hierarchical sparse indexer"
+  },
+  {
+   "start_time": 1100,
+   "end_time": 1186,
+   "title": "Local memory problem"
+  },
+  {
+   "start_time": 1186,
+   "end_time": 1350,
+   "title": "SWA bounded replay"
+  },
+  {
+   "start_time": 1350,
+   "end_time": 1428,
+   "title": "Single pass mHC"
+  },
+  {
+   "start_time": 1428,
+   "end_time": 1516,
+   "title": "Engram"
+  },
+  {
+   "start_time": 1516,
+   "end_time": 1616,
+   "title": "DSpark"
+  },
+  {
+   "start_time": 1616,
+   "end_time": 1695,
+   "title": "They flattened the curve"
+  },
+  {
+   "start_time": 1695,
+   "end_time": 1773,
+   "title": "Frontier performance"
+  },
+  {
+   "start_time": 1773,
+   "end_time": 1860,
+   "title": "Summary"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/MImgH4KMtj8/hqdefault.jpg",
+ "view_count": 817602,
+ "transcript": null,
+ "transcript_tries": 0,
+ "mentions": [
+  {
+   "name": "Deepseek V4.1 Flash tech report",
+   "links": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf"
+   ],
+   "start": null,
+   "end": null,
+   "chapter_matched": false,
+   "excerpt": ""
+  },
+  {
+   "name": "How AI models work",
+   "links": [
+    "https://youtu.be/U2hZFMVNSE0"
+   ],
+   "start": null,
+   "end": null,
+   "chapter_matched": false,
+   "excerpt": ""
+  },
+  {
+   "name": "DSpark",
+   "links": [
+    "https://youtu.be/J0D7qV3nl7w"
+   ],
+   "start": 1516,
+   "end": 1616,
+   "chapter_matched": true,
+   "excerpt": ""
+  },
+  {
+   "name": "Deepseek V4 explained",
+   "links": [
+    "https://youtu.be/XJUpuOBpT-4"
+   ],
+   "start": null,
+   "end": null,
+   "chapter_matched": false,
+   "excerpt": ""
+  }
+ ]
+}

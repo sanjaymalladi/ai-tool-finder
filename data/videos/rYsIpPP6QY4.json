@@ -1,0 +1,2891 @@
+{
+ "id": "rYsIpPP6QY4",
+ "title": "GPT 6.2 Astra is pretty derpy",
+ "upload_date": "20261119",
+ "timestamp": 1795058809,
+ "duration": 1538,
+ "description": "GPT 6.2 Astra review. #ai #ainews #aitools #llm #agi #singularity Thanks to our sponsor Higgsfield. Try it today: https://higgsfield.ai/s/theaisearch-xLXjAo\n\nAlso see:\nGemini Carbon review https://youtu.be/woWo80dPkVk\nFable 5.2 review https://youtu.be/S7lpCyZSdJQ\nOpus 5.5 review https://youtu.be/gX0L0aFA2xg\n\n0:00 GPT 6.2 Astra intro\n0:50 Educational animation\n3:44 Piano duel\n6:01 3D characters and game\n9:08 Music composition\n12:28 Higgsfield x GPT 6.2 Astra\n13:28 Blender VR \n15:40 Physics understanding\n16:35 FINDING THE FROG\n17:12 Identifying cancer\n17:55 Deep research\n18:56 New ideas\n20:05 Specs cost benchmarks\n\n\nSee my X for more AI updates: https://x.com/aisearchio\n\nNewsletter: https://aisearch.substack.com/\nFind AI tools & jobs: https://ai-search.io/\nSupport: https://ko-fi.com/aisearch\n\nHere's my equipment, in case you're wondering:\nLenovo Thinkbook: https://amzn.to/4jWeKwH\nDell Precision 5690: https://www.dell.com/en-us/dt/ai-technologies/index.htm?utm_source=AISearchTools&utm_medium=youtube&utm_campaign=precisionai#tab0=0 \nGPU: Nvidia RTX 5000 Ada https://nvda.ws/3zfqGqS\nMic: Shure SM7B https://amzn.to/3DErjt1\nAudio interface: Scarlett Solo https://amzn.to/3qELMeu",
+ "chapters": [
+  {
+   "start_time": 0,
+   "end_time": 50,
+   "title": "GPT 6.2 Astra intro"
+  },
+  {
+   "start_time": 50,
+   "end_time": 224,
+   "title": "Educational animation"
+  },
+  {
+   "start_time": 224,
+   "end_time": 361,
+   "title": "Piano duel"
+  },
+  {
+   "start_time": 361,
+   "end_time": 548,
+   "title": "3D characters and game"
+  },
+  {
+   "start_time": 548,
+   "end_time": 748,
+   "title": "Music composition"
+  },
+  {
+   "start_time": 748,
+   "end_time": 808,
+   "title": "Higgsfield x GPT 6.2 Astra"
+  },
+  {
+   "start_time": 808,
+   "end_time": 940,
+   "title": "Blender VR"
+  },
+  {
+   "start_time": 940,
+   "end_time": 995,
+   "title": "Physics understanding"
+  },
+  {
+   "start_time": 995,
+   "end_time": 1032,
+   "title": "FINDING THE FROG"
+  },
+  {
+   "start_time": 1032,
+   "end_time": 1075,
+   "title": "Identifying cancer"
+  },
+  {
+   "start_time": 1075,
+   "end_time": 1136,
+   "title": "Deep research"
+  },
+  {
+   "start_time": 1136,
+   "end_time": 1205,
+   "title": "New ideas"
+  },
+  {
+   "start_time": 1205,
+   "end_time": 1538,
+   "title": "Specs cost benchmarks"
+  }
+ ],
+ "thumbnail": "https://i.ytimg.com/vi/rYsIpPP6QY4/hqdefault.jpg",
+ "view_count": 178597,
+ "transcript": [
+  [
+   0.2,
+   "OpenAI just dropped their latest model,"
+  ],
+  [
+   3.0,
+   "GPT 6.2 Astra and Soul. So in this"
+  ],
+  [
+   6.8,
+   "video, I'm going to test the hell out of"
+  ],
+  [
+   8.5,
+   "it with a series of really tricky"
+  ],
+  [
+   9.9,
+   "prompts so you can see what it can and"
+  ],
+  [
+   12.0,
+   "cannot do. Plus, we're going to go over"
+  ],
+  [
+   14.1,
+   "its specs, benchmarks, cost, and a lot"
+  ],
+  [
+   16.8,
+   "more. But those are boring, so let's"
+  ],
+  [
+   18.6,
+   "jump right in with some demos. Now,"
+  ],
+  [
+   20.8,
+   "there are various places for you to use"
+  ],
+  [
+   22.6,
+   "GPT 6.2. You can use it online in"
+  ],
+  [
+   25.0,
+   "ChatGPT on this work tab. So over here,"
+  ],
+  [
+   27.8,
+   "you can select GPT 6.2. But for these"
+  ],
+  [
+   30.2,
+   "frontier models, they are designed to do"
+  ],
+  [
+   32.1,
+   "really well at agentic tasks, so it's"
+  ],
+  [
+   34.4,
+   "actually better to use it through an"
+  ],
+  [
+   36.0,
+   "agentic harness. And the best harness to"
+  ],
+  [
+   37.6,
+   "use for GPT is the ChatGPT desktop app,"
+  ],
+  [
+   40.7,
+   "which is previously known as Codex. This"
+  ],
+  [
+   42.9,
+   "allows you to use multiple agents to"
+  ],
+  [
+   44.5,
+   "work on multiple projects at once, plus"
+  ],
+  [
+   46.4,
+   "this allows you to work with local files"
+  ],
+  [
+   48.6,
+   "and folders. First, let's test how good"
+  ],
+  [
+   50.8,
+   "it is at making explainer videos"
+  ],
+  [
+   53.0,
+   "completely from scratch. So I'm going to"
+  ],
+  [
+   55.0,
+   "write, create an educational explainer"
+  ],
+  [
+   56.8,
+   "video. It must be visually stunning,"
+  ],
+  [
+   59.0,
+   "accurate, coherent, and very detailed"
+  ],
+  [
+   60.8,
+   "like a professional animation. Do not"
+  ],
+  [
+   62.7,
+   "use any external animation tools or"
+  ],
+  [
+   64.8,
+   "video generators, so it needs to code up"
+  ],
+  [
+   66.8,
+   "this video completely from scratch. It"
+  ],
+  [
+   69.1,
+   "should be an immersive animation that"
+  ],
+  [
+   70.5,
+   "flies through an animal cell,"
+  ],
+  [
+   72.0,
+   "introducing and explaining each"
+  ],
+  [
+   73.5,
+   "organelle. Now, GPT 6.2 cannot generate"
+  ],
+  [
+   76.1,
+   "voices by itself, so I just told it to"
+  ],
+  [
+   78.1,
+   "use Gemini TTS to generate the"
+  ],
+  [
+   79.8,
+   "voiceover. So I pasted some"
+  ],
+  [
+   81.2,
+   "documentation on how to use Gemini TTS."
+  ],
+  [
+   84.1,
+   "Anyway, let's press run. All right, so"
+  ],
+  [
+   85.7,
+   "that was pretty quick. It only took like"
+  ],
+  [
+   87.4,
+   "16 minutes, and here's the final result."
+  ],
+  [
+   90.3,
+   ">> Imagine shrinking until a single animal"
+  ],
+  [
+   92.7,
+   "cell fills your view. Slip through its"
+  ],
+  [
+   95.0,
+   "outer boundary and watch how its parts"
+  ],
+  [
+   96.9,
+   "work together. Two layers of"
+  ],
+  [
+   98.7,
+   "phospholipids form the plasma membrane."
+  ],
+  [
+   100.9,
+   "Channel proteins let specific ions cross"
+  ],
+  [
+   103.1,
+   "into the watery cytosol."
+  ],
+  [
+   105.0,
+   "In the nucleus, [music] DNA wraps around"
+  ],
+  [
+   107.0,
+   "proteins to form chromatin. Genes are"
+  ],
+  [
+   109.4,
+   "copied into messenger RNA, which leaves"
+  ],
+  [
+   111.6,
+   "through nuclear pores. The nucleolus"
+  ],
+  [
+   113.7,
+   "assembles ribosomal subunits. Two"
+  ],
+  [
+   115.9,
+   "ribosomal subunits join around a"
+  ],
+  [
+   117.8,
+   "messenger RNA. Reading its code, the"
+  ],
+  [
+   120.3,
+   "ribosome links amino acids into a"
+  ],
+  [
+   122.3,
+   "protein. For a protein destined for"
+  ],
+  [
+   124.3,
+   "secretion, the ribosome docks on the"
+  ],
+  [
+   126.2,
+   "rough endoplasmic reticulum. The growing"
+  ],
+  [
+   128.3,
+   "chain enters the ER and folds. Nearby,"
+  ],
+  [
+   131.1,
+   "the same membrane branches into smooth"
+  ],
+  [
+   133.1,
+   "tubules. These make lipids and store"
+  ],
+  [
+   135.3,
+   "calcium ions. A vesicle delivers our"
+  ],
+  [
+   137.5,
+   "protein to the Golgi. Across its"
+  ],
+  [
+   139.6,
+   "flattened sacs, enzymes modify the cargo"
+  ],
+  [
+   141.9,
+   "before it is sorted for delivery. A"
+  ],
+  [
+   143.6,
+   "motor protein hauls a vesicle along a"
+  ],
+  [
+   146.0,
+   "microtubule. Many microtubules grow from"
+  ],
+  [
+   148.7,
+   "the centrosome, which contains a pair of"
+  ],
+  [
+   150.7,
+   "centrioles. This transport uses ATP."
+  ],
+  [
+   154.2,
+   "Inside mitochondria, a proton gradient"
+  ],
+  [
+   156.3,
+   "across the folded inner membrane powers"
+  ],
+  [
+   158.3,
+   "ATP synthase, which makes ATP. Traffic"
+  ],
+  [
+   161.4,
+   "also flows inward. Endosomes sort"
+  ],
+  [
+   163.8,
+   "incoming material for recycling or send"
+  ],
+  [
+   165.9,
+   "it on to lysosomes."
+  ],
+  [
+   167.1,
+   ">> Inside a lysosome, enzymes break down"
+  ],
+  [
+   169.0,
+   "cargo in an acidic chamber, releasing"
+  ],
+  [
+   170.7,
+   "building blocks the cell can reuse."
+  ],
+  [
+   172.4,
+   "Peroxisomes break down certain fatty"
+  ],
+  [
+   174.2,
+   "acids. That generates hydrogen peroxide,"
+  ],
+  [
+   176.4,
+   "which the enzyme catalase helps remove."
+  ],
+  [
+   178.5,
+   ">> Pull back and the separate structures"
+  ],
+  [
+   180.4,
+   "become one living cell."
+  ],
+  [
+   183.1,
+   ">> So overall, it's not bad, but there are"
+  ],
+  [
+   185.4,
+   "some parts where the shapes are kind of"
+  ],
+  [
+   187.1,
+   "overlapping or incoherent. Also, the"
+  ],
+  [
+   189.3,
+   "animations weren't too impressive. For"
+  ],
+  [
+   191.3,
+   "example, the ribosome isn't really like"
+  ],
+  [
+   193.8,
+   "moving through the mRNA to generate a"
+  ],
+  [
+   196.6,
+   "protein at the top. It's just kind of"
+  ],
+  [
+   198.5,
+   "static. Same with this cargo vesicle"
+  ],
+  [
+   200.7,
+   "thing. It's just kind of sliding, which"
+  ],
+  [
+   202.7,
+   "is not correct. And again, the shapes"
+  ],
+  [
+   204.6,
+   "are just not coherent. There's a lot of"
+  ],
+  [
+   206.1,
+   "overlaps. So overall, not too impressive"
+  ],
+  [
+   208.9,
+   "for a frontier model. Now, the only way"
+  ],
+  [
+   210.8,
+   "to see the usage per chat is if I type"
+  ],
+  [
+   213.4,
+   "in /status and here is what I got. Or I"
+  ],
+  [
+   216.8,
+   "can also type in /usage, but that'll"
+  ],
+  [
+   219.9,
+   "just bring me to this page, which shows"
+  ],
+  [
+   222.5,
+   "the total weekly limit for my account."
+  ],
+  [
+   225.0,
+   "Now, they claim that GPT-6.2 is really"
+  ],
+  [
+   227.3,
+   "good at computer use. In other words,"
+  ],
+  [
+   229.0,
+   "using different interfaces. So let's"
+  ],
+  [
+   230.7,
+   "test the hell out of this. In my"
+  ],
+  [
+   232.2,
+   "previous reviews, I've gotten the model"
+  ],
+  [
+   234.8,
+   "to compose a piano solo and perform it"
+  ],
+  [
+   237.2,
+   "live on an online keyboard. Now, the"
+  ],
+  [
+   239.1,
+   "best models like the previous Astra and"
+  ],
+  [
+   241.1,
+   "Claude can already do this. So let's"
+  ],
+  [
+   242.7,
+   "step up the difficulty. Here, I'm going"
+  ],
+  [
+   244.8,
+   "to get it to open two separate browsers."
+  ],
+  [
+   247.5,
+   "For one, go to this online piano. For"
+  ],
+  [
+   249.8,
+   "the other, go to another online piano"
+  ],
+  [
+   252.3,
+   "and then compose a fast-paced piano duel"
+  ],
+  [
+   254.9,
+   "in the style of Chopin around a minute"
+  ],
+  [
+   257.2,
+   "long with two players. Perform the piece"
+  ],
+  [
+   259.5,
+   "live on the two pianos, one player for"
+  ],
+  [
+   261.9,
+   "each piano. Ensure everything is played"
+  ],
+  [
+   263.9,
+   "simultaneously and the performance is in"
+  ],
+  [
+   265.9,
+   "sync. And let's set this to max and then"
+  ],
+  [
+   269.0,
+   "press run. All right, after thinking for"
+  ],
+  [
+   271.1,
+   "like 20 minutes, here's what we got."
+  ],
+  [
+   276.4,
+   "[music]"
+  ],
+  [
+   328.2,
+   "[music]"
+  ],
+  [
+   335.4,
+   "As you can hear, this is very basic, but"
+  ],
+  [
+   337.2,
+   "keep in mind this is a lot harder than"
+  ],
+  [
+   339.3,
+   "my previous test where I just got it to"
+  ],
+  [
+   341.5,
+   "play a solo. Here, it needs to"
+  ],
+  [
+   343.2,
+   "coordinate between two different pianos,"
+  ],
+  [
+   345.5,
+   "so it's a lot more complicated. So it's"
+  ],
+  [
+   347.5,
+   "already impressive that it can play this"
+  ],
+  [
+   349.2,
+   "out in sync. However, as you can hear,"
+  ],
+  [
+   351.0,
+   "the song is way too basic. It definitely"
+  ],
+  [
+   353.1,
+   "does not sound professional or"
+  ],
+  [
+   354.9,
+   "impressive. All right, next, let's see"
+  ],
+  [
+   356.5,
+   "how good it is at creating 3D games and"
+  ],
+  [
+   358.8,
+   "animations. Now for the other Frontier"
+  ],
+  [
+   360.5,
+   "models, they can already create some"
+  ],
+  [
+   362.2,
+   "pretty decent-looking video games with"
+  ],
+  [
+   364.5,
+   "nice animations and graphics. So let's"
+  ],
+  [
+   366.7,
+   "step up the difficulty for this. In the"
+  ],
+  [
+   368.8,
+   "past, I gave the agent an already made"
+  ],
+  [
+   371.2,
+   "character, but this time I'm just going"
+  ],
+  [
+   372.9,
+   "to upload two photos, one of this"
+  ],
+  [
+   375.1,
+   "character, and it needs to create the 3D"
+  ],
+  [
+   377.6,
+   "character by itself. So I wrote, you can"
+  ],
+  [
+   379.6,
+   "use any platform to create the 3D"
+  ],
+  [
+   381.3,
+   "character, but make sure she looks as"
+  ],
+  [
+   383.0,
+   "faithful and realistic as possible,"
+  ],
+  [
+   384.9,
+   "including her hair movements and the"
+  ],
+  [
+   386.5,
+   "movements of her clothes. And then she's"
+  ],
+  [
+   388.5,
+   "fighting a ninja, which looks like this."
+  ],
+  [
+   390.5,
+   "And you'll also need to create the 3D"
+  ],
+  [
+   392.0,
+   "character based on this reference image."
+  ],
+  [
+   394.0,
+   "Both characters are able to run, dodge,"
+  ],
+  [
+   395.9,
+   "jump, and slash their swords. You need"
+  ],
+  [
+   397.8,
+   "to add appropriate rigging and"
+  ],
+  [
+   399.6,
+   "animations for the character. You can"
+  ],
+  [
+   401.1,
+   "look for relevant animations in Mixamo,"
+  ],
+  [
+   403.3,
+   "which is a free site with a ton of"
+  ],
+  [
+   404.8,
+   "pre-built animations for 3D characters."
+  ],
+  [
+   407.5,
+   "Now this step is way trickier than what"
+  ],
+  [
+   409.5,
+   "I tried before because not only does it"
+  ],
+  [
+   411.0,
+   "need to create the character in 3D, but"
+  ],
+  [
+   412.8,
+   "it also needs to add rigging, in other"
+  ],
+  [
+   414.5,
+   "words, add like bones and joints plus"
+  ],
+  [
+   417.1,
+   "the relevant animations for like"
+  ],
+  [
+   418.8,
+   "running, jumping, and slashing their"
+  ],
+  [
+   420.5,
+   "swords. And then the environment should"
+  ],
+  [
+   422.3,
+   "be the interior of a Chinese palace."
+  ],
+  [
+   424.9,
+   "Generate all assets in Blender and then"
+  ],
+  [
+   427.1,
+   "render them in Unreal Engine. Make the"
+  ],
+  [
+   429.1,
+   "look as detailed, realistic, and"
+  ],
+  [
+   430.7,
+   "grandiose as possible. And then finally,"
+  ],
+  [
+   432.8,
+   "I used my usual loop down here where it"
+  ],
+  [
+   435.7,
+   "uses a separate critic agent to assess"
+  ],
+  [
+   438.1,
+   "the game and gives it a score out of 10."
+  ],
+  [
+   440.4,
+   "If it scores below 8.5, then it needs to"
+  ],
+  [
+   443.0,
+   "revise everything and then basically"
+  ],
+  [
+   444.7,
+   "loop again until it scores above 8.5 in"
+  ],
+  [
+   447.5,
+   "terms of visual quality. So afterwards,"
+  ],
+  [
+   449.9,
+   "it worked for an hour and two minutes."
+  ],
+  [
+   452.2,
+   "It went through four rounds and after"
+  ],
+  [
+   454.1,
+   "the fourth round, it only scored 7.6,"
+  ],
+  [
+   457.2,
+   "which is below my requested score of"
+  ],
+  [
+   459.6,
+   "8.5, but I've only set it to a maximum"
+  ],
+  [
+   461.9,
+   "of four rounds. So it took some"
+  ],
+  [
+   463.6,
+   "screenshots to verify the gameplay,"
+  ],
+  [
+   465.3,
+   "which looks like this. It's not bad, but"
+  ],
+  [
+   467.5,
+   "it still looks kind of basic and the"
+  ],
+  [
+   469.1,
+   "animations were kind of rigid. So I"
+  ],
+  [
+   471.0,
+   "wrote, make the animations and moves"
+  ],
+  [
+   472.5,
+   "look more impressive and epic like a AAA"
+  ],
+  [
+   475.0,
+   "game. They should move faster, there"
+  ],
+  [
+   476.5,
+   "should be VFX and motion blur. Make it"
+  ],
+  [
+   478.7,
+   "look much better. So after one more"
+  ],
+  [
+   480.7,
+   "prompt, it worked for another hour and"
+  ],
+  [
+   482.7,
+   "then here is our final result. All"
+  ],
+  [
+   485.0,
+   "right, so here is the Unreal project."
+  ],
+  [
+   487.6,
+   "Let's start playing this. First of all,"
+  ],
+  [
+   489.3,
+   "if I pan around the character and the"
+  ],
+  [
+   490.6,
+   "setting, it does look like a imperial"
+  ],
+  [
+   492.8,
+   "Chinese palace. The design of everything"
+  ],
+  [
+   494.9,
+   "does look quite basic. It can definitely"
+  ],
+  [
+   497.0,
+   "be a lot more detailed with better"
+  ],
+  [
+   499.1,
+   "lighting. And then for the character, I"
+  ],
+  [
+   501.4,
+   "mean it's okay. At least the anatomy is"
+  ],
+  [
+   503.8,
+   "mostly correct, although her wrist seems"
+  ],
+  [
+   506.6,
+   "to be like dislocated, but at least she"
+  ],
+  [
+   508.7,
+   "is holding a sword and it kind of does"
+  ],
+  [
+   511.0,
+   "look like my reference photo. Again, I"
+  ],
+  [
+   513.7,
+   "needed to code this up from scratch, so"
+  ],
+  [
+   515.9,
+   "it's a lot harder than what I tested"
+  ],
+  [
+   517.6,
+   "before. And then the ninja also looks"
+  ],
+  [
+   519.7,
+   "pretty good. Next, let me start playing"
+  ],
+  [
+   521.8,
+   "this. All right, so the animations are"
+  ],
+  [
+   523.8,
+   "pretty decent. She can run, jump, and"
+  ],
+  [
+   526.3,
+   "slash her sword, plus if I keep"
+  ],
+  [
+   527.9,
+   "slashing, it kind of does a combo. So"
+  ],
+  [
+   529.8,
+   "it's not bad, but definitely the visuals"
+  ],
+  [
+   532.1,
+   "and the mechanics of everything do not"
+  ],
+  [
+   534.0,
+   "look like a AAA game. So overall, I'm"
+  ],
+  [
+   536.3,
+   "not too impressed by this. I was"
+  ],
+  [
+   538.2,
+   "definitely expecting more since I really"
+  ],
+  [
+   540.1,
+   "liked the previous version of Astra. It"
+  ],
+  [
+   542.3,
+   "doesn't seem like this version offers"
+  ],
+  [
+   544.0,
+   "any significant or noticeable"
+  ],
+  [
+   545.9,
+   "improvement. Next, let's test how good"
+  ],
+  [
+   548.0,
+   "it is at creating music. So your job is"
+  ],
+  [
+   550.5,
+   "to compose an amazing upbeat future bass"
+  ],
+  [
+   552.7,
+   "song. The lyrics should be in English,"
+  ],
+  [
+   554.9,
+   "female vocals about accelerating into"
+  ],
+  [
+   556.9,
+   "the singularity. For the vocals, create"
+  ],
+  [
+   558.8,
+   "them in Ace Studio, which I'll show you"
+  ],
+  [
+   560.9,
+   "in a second. This is basically an AI"
+  ],
+  [
+   562.9,
+   "platform for creating vocals. And then"
+  ],
+  [
+   565.4,
+   "in my waveform DAW, create the"
+  ],
+  [
+   568.4,
+   "accompanying instrumental. You can use"
+  ],
+  [
+   570.4,
+   "any of my VST plugins or you can also"
+  ],
+  [
+   572.9,
+   "look for more samples over here. Be sure"
+  ],
+  [
+   575.2,
+   "to add variations and effects and other"
+  ],
+  [
+   577.6,
+   "ear candy to make audio files weak to"
+  ],
+  [
+   579.9,
+   "their knees. Make sure everything is"
+  ],
+  [
+   581.6,
+   "mixed and mastered professionally. All"
+  ],
+  [
+   583.6,
+   "right, it worked for 52 minutes and it"
+  ],
+  [
+   586.0,
+   "gave me the first iteration which sounds"
+  ],
+  [
+   588.2,
+   "absolutely awful. Trust me, you do not"
+  ],
+  [
+   590.7,
+   "want to hear this. It's going to give"
+  ],
+  [
+   592.0,
+   "you nightmares. So afterwards, I"
+  ],
+  [
+   593.9,
+   "prompted it to make it better, use"
+  ],
+  [
+   595.9,
+   "better samples or VSTs for other tracks"
+  ],
+  [
+   597.9,
+   "as well, mix and master it better. The"
+  ],
+  [
+   599.7,
+   "vocals should be a bit louder. Right"
+  ],
+  [
+   601.4,
+   "now, they're being drowned out by the"
+  ],
+  [
+   602.6,
+   "instrumental. Also revise the vocals to"
+  ],
+  [
+   604.8,
+   "be more aligned with the instrumental."
+  ],
+  [
+   607.1,
+   "So after working for like 15 more"
+  ],
+  [
+   609.0,
+   "minutes, here is the revised version."
+  ],
+  [
+   611.2,
+   "Before I play you this, let me show you"
+  ],
+  [
+   612.5,
+   "what it did in a studio. So it basically"
+  ],
+  [
+   614.9,
+   "looks like this where you can like"
+  ],
+  [
+   616.8,
+   "create an AI vocal including the melody"
+  ],
+  [
+   619.4,
+   "and the lyrics. So let me play you a few"
+  ],
+  [
+   621.2,
+   "lines."
+  ],
+  [
+   622.0,
+   ">> The clap links red of the sea."
+  ],
+  [
+   625.2,
+   "I watch you skip babbling."
+  ],
+  [
+   628.3,
+   "My screen lights up and draws my face."
+  ],
+  [
+   631.6,
+   ">> And then it also added some harmony"
+  ],
+  [
+   633.5,
+   "vocals over here. So let me play you"
+  ],
+  [
+   635.2,
+   "this section."
+  ],
+  [
+   636.1,
+   ">> At the"
+  ],
+  [
+   637.4,
+   "times where's the"
+  ],
+  [
+   639.1,
+   "light? Pull me through the"
+  ],
+  [
+   640.9,
+   "eye of the night. If the"
+  ],
+  [
+   644.0,
+   "scallops have to sing,"
+  ],
+  [
+   645.7,
+   "let it sing with my voice in it."
+  ],
+  [
+   649.6,
+   ">> So it sounds pretty good actually. And"
+  ],
+  [
+   651.6,
+   "then here's my DAW where you can see it"
+  ],
+  [
+   654.2,
+   "exported the vocals over here in red. It"
+  ],
+  [
+   657.2,
+   "also added percussion and then some"
+  ],
+  [
+   659.7,
+   "synths over here and then some other"
+  ],
+  [
+   661.4,
+   "random effects. It does look simpler"
+  ],
+  [
+   663.5,
+   "than what I got from Gemini Carbon or"
+  ],
+  [
+   666.6,
+   "Claude Fable. Anyway, here is the final"
+  ],
+  [
+   669.2,
+   "song. But just a warning, it's probably"
+  ],
+  [
+   670.9,
+   "going to be the worst song you've ever"
+  ],
+  [
+   672.5,
+   "heard in your life."
+  ],
+  [
+   674.5,
+   ">> The clap [music] links red of the"
+  ],
+  [
+   676.0,
+   "[singing] sea."
+  ],
+  [
+   677.6,
+   "I watch you skip babbling."
+  ],
+  [
+   680.7,
+   "My screen [music] lights up"
+  ],
+  [
+   682.3,
+   "and draws my face."
+  ],
+  [
+   684.3,
+   "A breath in my [singing] eyes can wake."
+  ],
+  [
+   687.7,
+   "The year slips through a crack of light."
+  ],
+  [
+   689.7,
+   "[music]"
+  ],
+  [
+   691.0,
+   "And land here [singing] on this Tuesday"
+  ],
+  [
+   693.0,
+   "night."
+  ],
+  [
+   694.2,
+   "When your fault in one [singing] day,"
+  ],
+  [
+   697.3,
+   "one day falls through one beat. Each"
+  ],
+  [
+   701.1,
+   "beat takes half the time."
+  ],
+  [
+   704.1,
+   "Hold the"
+  ],
+  [
+   705.5,
+   "fault up to me."
+  ],
+  [
+   707.6,
+   "At the"
+  ],
+  [
+   709.1,
+   "times where's the light? [singing]"
+  ],
+  [
+   710.8,
+   "Pull me through the eye of the night. If"
+  ],
+  [
+   714.4,
+   "the scallops"
+  ],
+  [
+   715.8,
+   "have to sing,"
+  ],
+  [
+   717.4,
+   "let it [music] sing with my voice in it."
+  ],
+  [
+   723.1,
+   "[music]"
+  ],
+  [
+   727.5,
+   "Half the time."
+  ],
+  [
+   729.7,
+   "[music]"
+  ],
+  [
+   730.6,
+   "Where's the light?"
+  ],
+  [
+   736.8,
+   ">> All right. So, instead of harassing your"
+  ],
+  [
+   738.6,
+   "ears further, I'm just going to pause it"
+  ],
+  [
+   740.3,
+   "there. But if you really want to make"
+  ],
+  [
+   742.0,
+   "your ears bleed, I've uploaded the full"
+  ],
+  [
+   744.3,
+   "song on X for you to hear. If you want"
+  ],
+  [
+   746.7,
+   "to take your AI content creation to the"
+  ],
+  [
+   748.6,
+   "next level, definitely check out"
+  ],
+  [
+   750.4,
+   "Higgsfield, the sponsor of this video."
+  ],
+  [
+   752.7,
+   "GPT-6.2 Astro just came out, and this is"
+  ],
+  [
+   755.7,
+   "OpenAI's most advanced model. It can't"
+  ],
+  [
+   758.1,
+   "actually generate creative content like"
+  ],
+  [
+   760.1,
+   "images or videos by itself, but what you"
+  ],
+  [
+   762.5,
+   "can do is connect Higgsfield directly to"
+  ],
+  [
+   765.1,
+   "GPT to create all these assets for you."
+  ],
+  [
+   767.7,
+   "Think of GPT as the director and"
+  ],
+  [
+   769.8,
+   "Higgsfield as like the creative"
+  ],
+  [
+   771.5,
+   "production team. Instead of manually"
+  ],
+  [
+   773.3,
+   "switching between different tools, GPT"
+  ],
+  [
+   775.5,
+   "Astro can help plan the creative"
+  ],
+  [
+   777.3,
+   "direction, generate prompts, and use"
+  ],
+  [
+   779.4,
+   "Higgsfield's AI models to create the"
+  ],
+  [
+   781.6,
+   "visuals. You can also ask it to edit"
+  ],
+  [
+   784.0,
+   "existing images, generate videos from"
+  ],
+  [
+   786.4,
+   "reference images, remove backgrounds,"
+  ],
+  [
+   788.4,
+   "upscale your content, or create multiple"
+  ],
+  [
+   790.7,
+   "variations of an add. And getting"
+  ],
+  [
+   792.5,
+   "started is super easy. Just install the"
+  ],
+  [
+   794.7,
+   "Higgsfield plugin in ChatGPT, connect"
+  ],
+  [
+   797.2,
+   "your account, and you're ready to go. No"
+  ],
+  [
+   799.1,
+   "coding or API keys required. Try"
+  ],
+  [
+   801.5,
+   "Higgsfield with GPT-6.2 Astro today"
+  ],
+  [
+   804.5,
+   "using the link in the description below."
+  ],
+  [
+   806.6,
+   "All right, next let's test its spatial"
+  ],
+  [
+   808.5,
+   "understanding and 3D abilities in"
+  ],
+  [
+   811.0,
+   "Blender. So, I'm going to give it this"
+  ],
+  [
+   813.2,
+   "random property on Airbnb, and it"
+  ],
+  [
+   815.7,
+   "basically needs to reconstruct the"
+  ],
+  [
+   817.4,
+   "entire building and interior in Blender"
+  ],
+  [
+   819.9,
+   "and then fly through everything like a"
+  ],
+  [
+   822.0,
+   "virtual tour and then render the scene."
+  ],
+  [
+   824.1,
+   "Now, let me just show you the property."
+  ],
+  [
+   825.6,
+   "So, the living room looks like this,"
+  ],
+  [
+   827.6,
+   "where there's a sofa here. It's facing"
+  ],
+  [
+   829.5,
+   "the pool. There's also a kitchen table"
+  ],
+  [
+   831.9,
+   "on the side, which looks like this."
+  ],
+  [
+   834.0,
+   "There's also a painting on the wall,"
+  ],
+  [
+   835.5,
+   "which looks like this. And then the"
+  ],
+  [
+   836.9,
+   "bedroom looks like this. That's the only"
+  ],
+  [
+   839.1,
+   "view we have. The bathroom looks like"
+  ],
+  [
+   841.3,
+   "this. Again, just one view. And then"
+  ],
+  [
+   843.4,
+   "here's the exterior, and then here's the"
+  ],
+  [
+   845.2,
+   "pool outside. So, there's a circular"
+  ],
+  [
+   847.3,
+   "pool here plus a rectangular pool plus a"
+  ],
+  [
+   849.7,
+   "sofa and table over here. Also note that"
+  ],
+  [
+   852.0,
+   "the pool wall is actually slanted like"
+  ],
+  [
+   854.7,
+   "this. So, it worked for 43 minutes, but"
+  ],
+  [
+   857.7,
+   "the details weren't great, so I wrote"
+  ],
+  [
+   860.2,
+   "everything looks too basic, add more"
+  ],
+  [
+   862.4,
+   "details and make it look as faithful and"
+  ],
+  [
+   864.1,
+   "realistic as possible. And then here it"
+  ],
+  [
+   865.9,
+   "worked for much longer, like over 2"
+  ],
+  [
+   868.2,
+   "hours, and here's the final result. So"
+  ],
+  [
+   870.2,
+   "let me show you the Blender project"
+  ],
+  [
+   871.8,
+   "first. Everything actually looks really"
+  ],
+  [
+   873.7,
+   "detailed. What I like about it is that"
+  ],
+  [
+   875.6,
+   "it even made the pillows look a lot more"
+  ],
+  [
+   877.6,
+   "realistic than what I got from other"
+  ],
+  [
+   879.7,
+   "Frontier models, including Gemini Carbon"
+  ],
+  [
+   882.2,
+   "and Claude Fable. These pillows actually"
+  ],
+  [
+   884.6,
+   "look realistic. The objects on the"
+  ],
+  [
+   886.4,
+   "dining table also look great. Anyway,"
+  ],
+  [
+   888.5,
+   "here's the final render. Now, the very"
+  ],
+  [
+   890.2,
+   "first error I can spot is that the"
+  ],
+  [
+   891.8,
+   "exterior does not look correct at all,"
+  ],
+  [
+   894.2,
+   "but then all these other views look"
+  ],
+  [
+   895.9,
+   "pretty good. It was even able to get the"
+  ],
+  [
+   898.1,
+   "painting on the wall correct."
+  ],
+  [
+   900.3,
+   "The details of the dining table are also"
+  ],
+  [
+   902.5,
+   "really good. It also was able to render"
+  ],
+  [
+   904.9,
+   "the bedroom super accurately, like the"
+  ],
+  [
+   907.3,
+   "lights, the pillows, the blanket. The"
+  ],
+  [
+   909.6,
+   "bathroom also looks great, including the"
+  ],
+  [
+   912.3,
+   "robes on the wall. These are details"
+  ],
+  [
+   914.5,
+   "that even Claude Fable or Gemini Carbon"
+  ],
+  [
+   916.9,
+   "were not able to get correct. And then"
+  ],
+  [
+   918.7,
+   "here's the view from the outside."
+  ],
+  [
+   920.2,
+   "Everything looks pretty good. I guess"
+  ],
+  [
+   922.1,
+   "one pet peeve is that the VR fly through"
+  ],
+  [
+   924.8,
+   "animation doesn't look too professional."
+  ],
+  [
+   927.1,
+   "It's kind of just slowly panning and"
+  ],
+  [
+   929.2,
+   "orbiting, whereas I would prefer it to"
+  ],
+  [
+   931.4,
+   "create like a drone fly through video."
+  ],
+  [
+   933.9,
+   "But overall, the 3D render of the scene"
+  ],
+  [
+   936.7,
+   "is pretty faithful and detailed. All"
+  ],
+  [
+   938.5,
+   "right, next, let's test it on its ray"
+  ],
+  [
+   940.4,
+   "tracing and physics understanding. So"
+  ],
+  [
+   942.7,
+   "I'm going to get it to create a 3D"
+  ],
+  [
+   944.6,
+   "simulation of a bullet piercing through"
+  ],
+  [
+   946.5,
+   "a water balloon, making the balloon pop"
+  ],
+  [
+   948.5,
+   "and the water bursting, deforming from"
+  ],
+  [
+   950.3,
+   "the original shape and then falling to"
+  ],
+  [
+   952.0,
+   "the ground. The key part here is that it"
+  ],
+  [
+   954.6,
+   "cannot use Three.js or any external web"
+  ],
+  [
+   957.3,
+   "libraries. It needs to code this up"
+  ],
+  [
+   959.0,
+   "completely from scratch. And then over"
+  ],
+  [
+   961.1,
+   "here, I got it to spin up a separate"
+  ],
+  [
+   962.8,
+   "critic agent which would assess the"
+  ],
+  [
+   964.8,
+   "scene and give it a score. And if it"
+  ],
+  [
+   966.6,
+   "scores under eight, then it needs to"
+  ],
+  [
+   968.5,
+   "repeat up to three rounds. All right, so"
+  ],
+  [
+   970.5,
+   "this worked for 41 minutes. Here's the"
+  ],
+  [
+   973.5,
+   "result. All right, so we have a balloon"
+  ],
+  [
+   975.6,
+   "here and the bullet is now piercing"
+  ],
+  [
+   977.9,
+   "through the balloon. So it's not bad."
+  ],
+  [
+   980.5,
+   "Let me show you this at a different"
+  ],
+  [
+   981.8,
+   "angle. I mean, the physics and mechanics"
+  ],
+  [
+   983.9,
+   "do look fairly realistic. Overall, it's"
+  ],
+  [
+   986.4,
+   "not bad, but I do prefer the generation"
+  ],
+  [
+   989.3,
+   "from Claude Fable 5.2 a bit more. It"
+  ],
+  [
+   991.8,
+   "just looks a bit more realistic. All"
+  ],
+  [
+   993.6,
+   "right, it's time for your favorite test,"
+  ],
+  [
+   995.7,
+   "finding the frog. So I gave it this"
+  ],
+  [
+   998.1,
+   "image. There's a frog hidden somewhere"
+  ],
+  [
+   1000.1,
+   "in this image. And then I asked it, is"
+  ],
+  [
+   1001.9,
+   "there any animal in this image? If so,"
+  ],
+  [
+   1003.8,
+   "identify and circle it. So it worked for"
+  ],
+  [
+   1006.3,
+   "3 minutes. I suspect it's like dividing"
+  ],
+  [
+   1008.9,
+   "this into grids and then looking at each"
+  ],
+  [
+   1011.3,
+   "grid. And then afterwards, it says there"
+  ],
+  [
+   1013.6,
+   "may be a small frog or toad tucked"
+  ],
+  [
+   1016.1,
+   "beneath a curled leaf. It has circled"
+  ],
+  [
+   1018.8,
+   "here. Let me expand the photo. There is"
+  ],
+  [
+   1021.3,
+   "definitely no frog over here. So"
+  ],
+  [
+   1023.9,
+   "unfortunately, it was not able to pass"
+  ],
+  [
+   1026.2,
+   "the frog test. So far, only Gemini"
+  ],
+  [
+   1028.5,
+   "Carbon and DeepSeek were able to find"
+  ],
+  [
+   1030.8,
+   "the frog. Next, let's see how good it is"
+  ],
+  [
+   1033.0,
+   "at identifying cancer. So I'm going to"
+  ],
+  [
+   1035.0,
+   "upload this photo of six different brain"
+  ],
+  [
+   1037.2,
+   "scans. Each scan contains a type of"
+  ],
+  [
+   1039.8,
+   "brain tumor. I'm going to ask it,"
+  ],
+  [
+   1041.4,
+   "identify the types of tumors in each of"
+  ],
+  [
+   1043.2,
+   "the six images, if any. All right, so it"
+  ],
+  [
+   1045.7,
+   "thought for just over a minute. For the"
+  ],
+  [
+   1047.6,
+   "top left, it wrote a pituitary"
+  ],
+  [
+   1049.7,
+   "macroadenoma or suprasellar meningioma"
+  ],
+  [
+   1053.0,
+   "is possible. I'm not sure which one it"
+  ],
+  [
+   1054.9,
+   "prioritized, so let's just assume"
+  ],
+  [
+   1056.9,
+   "macroadenoma, which is not correct. For"
+  ],
+  [
+   1059.5,
+   "top middle, it said no tumor, which is"
+  ],
+  [
+   1061.8,
+   "wrong. For the top right, it said"
+  ],
+  [
+   1063.4,
+   "meningioma, which is wrong. Bottom left,"
+  ],
+  [
+   1065.6,
+   "it couldn't identify any, so that's"
+  ],
+  [
+   1067.3,
+   "wrong. Bottom middle, it said"
+  ],
+  [
+   1068.9,
+   "craniopharyngioma as the first choice,"
+  ],
+  [
+   1071.2,
+   "which is wrong. Bottom right is also"
+  ],
+  [
+   1073.5,
+   "wrong. So it got all of them incorrect."
+  ],
+  [
+   1075.7,
+   "Next, here is a test on its deep"
+  ],
+  [
+   1077.6,
+   "research capabilities. So I got it to"
+  ],
+  [
+   1079.5,
+   "analyze these mechanisms in Alzheimer's"
+  ],
+  [
+   1081.6,
+   "disease, contrast monoclonal antibody"
+  ],
+  [
+   1084.0,
+   "therapies targeting each protein, and"
+  ],
+  [
+   1086.0,
+   "critically appraise cognitive and"
+  ],
+  [
+   1087.7,
+   "imaging outcomes from recent phase three"
+  ],
+  [
+   1089.8,
+   "trials. So I'm just going to slowly"
+  ],
+  [
+   1091.9,
+   "scroll down this response. Feel free to"
+  ],
+  [
+   1094.4,
+   "pause this if you want to read the whole"
+  ],
+  [
+   1096.0,
+   "thing. Now all the frontier models can"
+  ],
+  [
+   1097.8,
+   "already do deep research quite well. It"
+  ],
+  [
+   1100.1,
+   "can autonomously search through the"
+  ],
+  [
+   1101.7,
+   "scientific literature to find and"
+  ],
+  [
+   1103.9,
+   "synthesize relevant information. So"
+  ],
+  [
+   1106.1,
+   "there's no correct answer to this. It's"
+  ],
+  [
+   1107.7,
+   "really subjective. Here you can see it"
+  ],
+  [
+   1109.7,
+   "outputting this nice flowchart for me."
+  ],
+  [
+   1111.6,
+   "And then here's a really detailed but"
+  ],
+  [
+   1113.2,
+   "concise table on various trials and"
+  ],
+  [
+   1115.4,
+   "outcomes. I do find that this is a lot"
+  ],
+  [
+   1117.6,
+   "more detailed and thorough compared to"
+  ],
+  [
+   1120.4,
+   "the Claude models, which tend to"
+  ],
+  [
+   1122.2,
+   "gatekeep stuff, especially if you're"
+  ],
+  [
+   1123.7,
+   "asking it to do medical deep research."
+  ],
+  [
+   1125.9,
+   "So anyways, that is the end of its"
+  ],
+  [
+   1127.5,
+   "response. There's no right answer. It"
+  ],
+  [
+   1129.5,
+   "really depends the vibe that you prefer."
+  ],
+  [
+   1131.4,
+   "At least for me, I do like how to the"
+  ],
+  [
+   1133.0,
+   "point but detailed this is. Finally,"
+  ],
+  [
+   1135.7,
+   "let's test how good it is at creativity"
+  ],
+  [
+   1137.9,
+   "and ideation. So here's my prompt."
+  ],
+  [
+   1140.0,
+   "Plastic waste is a massive problem. Most"
+  ],
+  [
+   1142.4,
+   "plastic is not effectively recycled or"
+  ],
+  [
+   1145.0,
+   "broken down. Propose three of your best"
+  ],
+  [
+   1147.4,
+   "novel solutions for addressing plastic"
+  ],
+  [
+   1149.7,
+   "waste at scale. Each solution must"
+  ],
+  [
+   1151.6,
+   "satisfy all of the following criteria."
+  ],
+  [
+   1153.9,
+   "Highly scalable, cost competitive with"
+  ],
+  [
+   1156.1,
+   "current methods or virgin plastic"
+  ],
+  [
+   1158.0,
+   "production, works effectively with"
+  ],
+  [
+   1160.0,
+   "mixed, contaminated, or hard to recycle"
+  ],
+  [
+   1162.3,
+   "plastic streams. For each solution,"
+  ],
+  [
+   1164.2,
+   "include all of the following. So here is"
+  ],
+  [
+   1166.9,
+   "its response. Note that there's no"
+  ],
+  [
+   1168.7,
+   "correct answer to this. It's kind of"
+  ],
+  [
+   1170.4,
+   "subjective, so let me scroll down slowly"
+  ],
+  [
+   1172.8,
+   "so you can read the whole thing. So the"
+  ],
+  [
+   1174.7,
+   "first one is mold mixed plastics into"
+  ],
+  [
+   1176.9,
+   "replaceable cores for reusable freight"
+  ],
+  [
+   1179.4,
+   "pallets. The next one is recover clear"
+  ],
+  [
+   1182.2,
+   "polyethylene from printed and adhesive"
+  ],
+  [
+   1184.5,
+   "covered film. The third one is feed worn"
+  ],
+  [
+   1186.9,
+   "polyester textiles and opaque packaging"
+  ],
+  [
+   1189.0,
+   "into a shared monomer plant. By the way,"
+  ],
+  [
+   1191.5,
+   "there's no like right solution to this."
+  ],
+  [
+   1193.5,
+   "I'm just testing it on its creativity,"
+  ],
+  [
+   1195.4,
+   "so it's quite subjective. But let me"
+  ],
+  [
+   1197.4,
+   "know in the comments what you think of"
+  ],
+  [
+   1198.5,
+   "this. So that sums up my tests on"
+  ],
+  [
+   1200.5,
+   "GPT-6.2 Soul. Next, let's go over its"
+  ],
+  [
+   1203.7,
+   "specs, cost, performance, and"
+  ],
+  [
+   1205.3,
+   "benchmarks. So OpenAI released two"
+  ],
+  [
+   1207.4,
+   "different models. There's GPT-6.2 Astra,"
+  ],
+  [
+   1210.7,
+   "which is the more intelligent version,"
+  ],
+  [
+   1212.5,
+   "and then there's also Soul, which is"
+  ],
+  [
+   1214.5,
+   "less intelligent but a bit more"
+  ],
+  [
+   1215.8,
+   "efficient. Now this is designed to do"
+  ],
+  [
+   1217.9,
+   "really well at agentic tasks. So for"
+  ],
+  [
+   1220.1,
+   "example, for this agent's last exam"
+  ],
+  [
+   1222.3,
+   "benchmark, which tests how good a model"
+  ],
+  [
+   1224.1,
+   "is at long horizon professional"
+  ],
+  [
+   1225.8,
+   "workflows, you can see that not only did"
+  ],
+  [
+   1228.0,
+   "GPT 6.2 Astro perform better than Claude"
+  ],
+  [
+   1231.1,
+   "Fable 5.2, which is over here, but it"
+  ],
+  [
+   1233.5,
+   "costs like way less. It also performs"
+  ],
+  [
+   1235.7,
+   "very well in scientific research"
+  ],
+  [
+   1237.4,
+   "workflows. So here's a benchmark called"
+  ],
+  [
+   1239.2,
+   "Terminal Bench Science. And again, not"
+  ],
+  [
+   1241.2,
+   "only does Astro perform better than"
+  ],
+  [
+   1243.4,
+   "Fable 5.2 or Claude Opus, but at a much"
+  ],
+  [
+   1246.5,
+   "cheaper cost. In terms of coding then"
+  ],
+  [
+   1248.8,
+   "Astro doesn't actually perform as well"
+  ],
+  [
+   1250.8,
+   "as Claude Fable or Opus 5.5, but it is"
+  ],
+  [
+   1253.6,
+   "much cheaper. Now, in terms of legal"
+  ],
+  [
+   1255.8,
+   "work, here is where GPT 6.2 Astro does"
+  ],
+  [
+   1259.2,
+   "significantly better than the Claude"
+  ],
+  [
+   1261.2,
+   "models while costing way less. Same with"
+  ],
+  [
+   1263.9,
+   "GDP Val, which tests an AI on knowledge"
+  ],
+  [
+   1266.6,
+   "work tasks from sectors like finance,"
+  ],
+  [
+   1268.9,
+   "data science, biotech, and marketing."
+  ],
+  [
+   1270.9,
+   "Again, you can see that the GPT models"
+  ],
+  [
+   1272.9,
+   "perform better than Claude while using"
+  ],
+  [
+   1275.2,
+   "only a fraction of the cost. Here's the"
+  ],
+  [
+   1277.3,
+   "intelligence index by artificial"
+  ],
+  [
+   1279.0,
+   "analysis. You can see that GPT 6.2 is"
+  ],
+  [
+   1281.8,
+   "ranked number two below Fable 5.2 but"
+  ],
+  [
+   1284.6,
+   "above Gemini Carbon and Opus 5.5. But"
+  ],
+  [
+   1288.0,
+   "honestly, from my tests, I would place"
+  ],
+  [
+   1290.4,
+   "GPT 6.2 below Gemini 4 Carbon and Opus"
+  ],
+  [
+   1293.8,
+   "5.5. I would say it's only slightly"
+  ],
+  [
+   1296.5,
+   "higher than the previous GPT 6 Astro. In"
+  ],
+  [
+   1299.4,
+   "fact, I'm starting to trust this"
+  ],
+  [
+   1301.0,
+   "artificial analysis index less and less."
+  ],
+  [
+   1303.4,
+   "They keep like changing the definition."
+  ],
+  [
+   1305.6,
+   "And just from my experience, I don't"
+  ],
+  [
+   1307.5,
+   "think GPT 6.2 Astro should be ranked as"
+  ],
+  [
+   1310.1,
+   "high as second place. Now, this is much"
+  ],
+  [
+   1312.5,
+   "faster, so if you look at the time per"
+  ],
+  [
+   1314.7,
+   "task, you can see that GPT 6.2 Astro,"
+  ],
+  [
+   1317.7,
+   "even the max version, is still way"
+  ],
+  [
+   1319.7,
+   "faster than the Claude models or Gemini"
+  ],
+  [
+   1322.3,
+   "Carbon. And if you look at the cost per"
+  ],
+  [
+   1324.1,
+   "task, here is where GPT 6.2 looks very"
+  ],
+  [
+   1327.5,
+   "attractive. It's like less than half the"
+  ],
+  [
+   1329.8,
+   "cost of Opus 5.5 and like almost seven"
+  ],
+  [
+   1333.0,
+   "times cheaper than Fable 5.2. So"
+  ],
+  [
+   1335.7,
+   "definitely the most cost efficient"
+  ],
+  [
+   1337.7,
+   "frontier model out there. If you look at"
+  ],
+  [
+   1339.5,
+   "this omniscience accuracy score, it"
+  ],
+  [
+   1341.5,
+   "measures how often it gives you a"
+  ],
+  [
+   1343.4,
+   "factually correct answer, then it's"
+  ],
+  [
+   1345.7,
+   "pretty good. So, apparently it's ranked"
+  ],
+  [
+   1347.6,
+   "number two, even better than Opus 5.5"
+  ],
+  [
+   1350.3,
+   "and Gemini Carbon. However, if you look"
+  ],
+  [
+   1352.1,
+   "at this hallucination rate, here is"
+  ],
+  [
+   1353.9,
+   "where things start to fall apart. So,"
+  ],
+  [
+   1355.8,
+   "this basically measures if the AI"
+  ],
+  [
+   1357.6,
+   "doesn't know an answer, how often will"
+  ],
+  [
+   1359.4,
+   "it just make stuff up instead of just"
+  ],
+  [
+   1361.4,
+   "admitting that it doesn't know the"
+  ],
+  [
+   1362.9,
+   "answer. And as you can see, GPT-6.2"
+  ],
+  [
+   1365.7,
+   "Astra is all the way over here with a"
+  ],
+  [
+   1368.2,
+   "hallucination rate of 60%. So, it's way"
+  ],
+  [
+   1370.8,
+   "less honest at admitting that it doesn't"
+  ],
+  [
+   1372.8,
+   "know the answer. Here's another"
+  ],
+  [
+   1374.1,
+   "leaderboard called Val's Index, which"
+  ],
+  [
+   1375.9,
+   "measures how good an AI is across"
+  ],
+  [
+   1378.0,
+   "various tasks in finance, coding, legal,"
+  ],
+  [
+   1380.6,
+   "and other sectors. You can see that"
+  ],
+  [
+   1382.4,
+   "unfortunately GPT-6.2 Astra is all the"
+  ],
+  [
+   1385.4,
+   "way in seventh place, even below the"
+  ],
+  [
+   1388.1,
+   "smaller Claude Sonnet and Gemini"
+  ],
+  [
+   1390.4,
+   "Hydrogen models. If you look at Kernel"
+  ],
+  [
+   1392.4,
+   "Bench, which measures how good an AI is"
+  ],
+  [
+   1394.7,
+   "at writing some really complicated"
+  ],
+  [
+   1396.3,
+   "low-level code for GPUs, then GPT-6.2"
+  ],
+  [
+   1400.3,
+   "Astra is in fifth place, scoring way"
+  ],
+  [
+   1403.1,
+   "lower than Opus 5.5. If you look at this"
+  ],
+  [
+   1405.8,
+   "ARC-AGI-3 leaderboard, which kind of has"
+  ],
+  [
+   1408.0,
+   "a misleading name, this basically just"
+  ],
+  [
+   1410.1,
+   "drops an AI into this virtual game"
+  ],
+  [
+   1412.4,
+   "environment without telling it the rules"
+  ],
+  [
+   1414.5,
+   "of the game. So, the AI has to figure"
+  ],
+  [
+   1416.2,
+   "out how to not lose and how to get to"
+  ],
+  [
+   1418.0,
+   "the next level. It's basically like"
+  ],
+  [
+   1419.6,
+   "solving visual puzzles that it has never"
+  ],
+  [
+   1421.9,
+   "seen before. Now, this benchmark has"
+  ],
+  [
+   1423.7,
+   "already been pretty saturated from the"
+  ],
+  [
+   1425.7,
+   "other models. For example, Gemini 4"
+  ],
+  [
+   1428.1,
+   "Carbon has already scored like almost"
+  ],
+  [
+   1430.3,
+   "98%. Same with the previous GPT-6 Astra,"
+  ],
+  [
+   1434.1,
+   "it scored almost 100%. And then Claude"
+  ],
+  [
+   1436.8,
+   "Fable 5.2 is also pretty high. But as"
+  ],
+  [
+   1439.3,
+   "you can see over here, GPT-6.2 Soul can"
+  ],
+  [
+   1442.6,
+   "get a comparable score, but at a much"
+  ],
+  [
+   1444.8,
+   "lower cost. And keep in mind, the cost"
+  ],
+  [
+   1447.0,
+   "access is in log scale. So, every tick"
+  ],
+  [
+   1449.2,
+   "is like 10 times the previous tick. If"
+  ],
+  [
+   1451.6,
+   "you look at this Epoch Capabilities"
+  ],
+  [
+   1453.5,
+   "Index, which bundles different"
+  ],
+  [
+   1455.3,
+   "benchmarks into a single score, you can"
+  ],
+  [
+   1457.3,
+   "see that GPT-6.2 Astra is tied with"
+  ],
+  [
+   1460.2,
+   "Claude Fable in first place while being"
+  ],
+  [
+   1462.8,
+   "much cheaper. Here's another leaderboard"
+  ],
+  [
+   1464.6,
+   "called Live Bench by Abacus AI, and this"
+  ],
+  [
+   1467.0,
+   "is also tied for first place with Claude"
+  ],
+  [
+   1469.6,
+   "Fable. The discrepancy is pretty"
+  ],
+  [
+   1471.6,
+   "interesting. So, apparently Astra is"
+  ],
+  [
+   1473.6,
+   "much better for coding, browser use, and"
+  ],
+  [
+   1475.8,
+   "data analysis, whereas Fable is better"
+  ],
+  [
+   1478.3,
+   "for agentic use and design and research."
+  ],
+  [
+   1481.2,
+   "Also, keep in mind that Fable is way"
+  ],
+  [
+   1483.0,
+   "more expensive than Astra. I think with"
+  ],
+  [
+   1485.3,
+   "this GPT 6.2 release, OpenAI isn't"
+  ],
+  [
+   1488.3,
+   "necessarily going for the most"
+  ],
+  [
+   1489.9,
+   "intelligent model, but instead the most"
+  ],
+  [
+   1492.2,
+   "cost-efficient option. Here they've"
+  ],
+  [
+   1494.2,
+   "created a model that's near frontier"
+  ],
+  [
+   1496.2,
+   "intelligence, but at a fraction of the"
+  ],
+  [
+   1498.1,
+   "cost. Now, starting today, both Astra"
+  ],
+  [
+   1500.9,
+   "and Soul models are available to all"
+  ],
+  [
+   1503.0,
+   "paid plans. If you're on the free plan,"
+  ],
+  [
+   1505.0,
+   "you won't have access to this yet. So"
+  ],
+  [
+   1506.7,
+   "that sums up my review of GPT 6.2 Astra"
+  ],
+  [
+   1510.3,
+   "and Soul. Let me know in the comments"
+  ],
+  [
+   1511.9,
+   "what you think of this. As always, I'll"
+  ],
+  [
+   1513.6,
+   "be on the lookout for the best and"
+  ],
+  [
+   1515.4,
+   "latest AI tools to share with you. So if"
+  ],
+  [
+   1517.9,
+   "you enjoyed this video, make sure to"
+  ],
+  [
+   1519.4,
+   "like, comment, subscribe, and stay tuned"
+  ],
+  [
+   1521.5,
+   "for more content. There's so much going"
+  ],
+  [
+   1523.8,
+   "on, I might not be able to cover"
+  ],
+  [
+   1525.3,
+   "everything on my YouTube channel. So"
+  ],
+  [
+   1527.3,
+   "also be sure to follow me on X and"
+  ],
+  [
+   1529.5,
+   "subscribe to my free weekly newsletter"
+  ],
+  [
+   1532.1,
+   "for even more updates. I'll link to"
+  ],
+  [
+   1534.2,
+   "these in the description below. Thanks"
+  ],
+  [
+   1536.0,
+   "for watching and I'll see you in the"
+  ],
+  [
+   1537.7,
+   "next one."
+  ]
+ ],
+ "transcript_tries": 1,
+ "mentions": [
+  {
+   "name": "Gemini Carbon review",
+   "links": [
+    "https://youtu.be/woWo80dPkVk"
+   ],
+   "start": 75,
+   "end": 150,
+   "chapter_matched": false,
+   "excerpt": "Voices by itself, so I just told it to use Gemini TTS to generate the voiceover. So I pasted some documentation on how to use Gemini TTS. Anyway, let's press run. All right, so that was pretty quick. It only took like 16 minutes, and here's the final result. >> Imagine shrinking until a single animal cell fills your view. Slip through its outer boundary and watch how its parts work together. Two layers of phospholipids form the plasma membrane. Channel proteins let specific ions cross into the watery cytosol. In the nucleus, DNA wraps around proteins to form chromatin. Genes are copied into messenger RNA, which leaves through nuclear pores. The nucleolus assembles ribosomal subunits. Two ribosomal subunits join around a messenger RNA. Reading its code, the ribosome links amino acids into a protein. For a protein destined for secretion, the ribosome docks on the rough endoplasmic reticulum. The growing chain enters the ER and folds. Nearby, the same membrane branches into smooth tubules. These make lipids and store calcium ions. A vesicle delivers our protein to the Golgi. Across its flattened sacs, enzymes modify the cargo before it is sorted for delivery. A motor protein hauls a vesicle along a microtubule. Many microtubules grow from the centrosome, which contains a pair of"
+  },
+  {
+   "name": "Fable 5.2 review",
+   "links": [
+    "https://youtu.be/S7lpCyZSdJQ"
+   ],
+   "start": 229,
+   "end": 304,
+   "chapter_matched": false,
+   "excerpt": "In my previous reviews, I've gotten the model to compose a piano solo and perform it live on an online keyboard. Now, the best models like the previous Astra and Claude can already do this. So let's step up the difficulty. Here, I'm going to get it to open two separate browsers. For one, go to this online piano. For the other, go to another online piano and then compose a fast-paced piano duel in the style of Chopin around a minute long with two players. Perform the piece live on the two pianos, one player for each piano. Ensure everything is played simultaneously and the performance is in sync. And let's set this to max and then press run. All right, after thinking for like 20 minutes, here's what we got."
+  },
+  {
+   "name": "Opus 5.5 review",
+   "links": [
+    "https://youtu.be/gX0L0aFA2xg"
+   ],
+   "start": 229,
+   "end": 304,
+   "chapter_matched": false,
+   "excerpt": "In my previous reviews, I've gotten the model to compose a piano solo and perform it live on an online keyboard. Now, the best models like the previous Astra and Claude can already do this. So let's step up the difficulty. Here, I'm going to get it to open two separate browsers. For one, go to this online piano. For the other, go to another online piano and then compose a fast-paced piano duel in the style of Chopin around a minute long with two players. Perform the piece live on the two pianos, one player for each piano. Ensure everything is played simultaneously and the performance is in sync. And let's set this to max and then press run. All right, after thinking for like 20 minutes, here's what we got."
+  }
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797237402,
+  "results": [
+   {
+    "does": "Gemini Carbon is a Gemini-based AI agent model that autonomously creates narrated educational videos, including visuals and voiceover generated with Gemini TTS.",
+    "said": "Shows it finished in about 16 minutes after being given Gemini TTS documentation, producing a self-voiced narrated tour inside an animal cell covering membrane, nucleus, ribosomes, ER and Golgi.",
+    "category": "Agents & Automation",
+    "tags": [
+     "llm",
+     "agent",
+     "text-to-video",
+     "text-to-speech",
+     "gemini",
+     "voiceover"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Fable 5.2 is a large language model agent that browses the web, composes music, and performs it live on online instruments.",
+    "said": "Shows a harder test than prior piano solos: open two browsers to online pianos and perform a synchronized, fast-paced, one-minute Chopin-style duel live after about 20 minutes thinking.",
+    "category": "Agents & Automation",
+    "tags": [
+     "llm",
+     "agent",
+     "browser automation",
+     "music composition",
+     "piano performance"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Opus 5.5 is a large language model agent that browses the web, composes music, and performs it live on online instruments.",
+    "said": "Shows a harder test than prior piano solos: open two browsers to online pianos and perform a synchronized, fast-paced, one-minute Chopin-style duel live after about 20 minutes thinking.",
+    "category": "Agents & Automation",
+    "tags": [
+     "llm",
+     "agent",
+     "browser automation",
+     "music composition",
+     "piano performance",
+     "claude"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
+}
