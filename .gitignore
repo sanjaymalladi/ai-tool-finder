@@ -1,0 +1,10 @@
+# secrets
+.env
+# local working data: full transcripts, caches, logs (kept on the laptop only)
+/data/
+# build/dev leftovers
+pipeline/node_modules/
+__pycache__/
+*.tmp
+.taste-skill/
+.vercel
