@@ -159,8 +159,3693 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/q9tpIc8PVKM/hqdefault.jpg",
  "view_count": 210917,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "This is currently the best image model"
+  ],
+  [
+   2.3,
+   "in the world. OpenAI just released GPT"
+  ],
+  [
+   5.3,
+   "Image 2.5 and in this video I'm going to"
+  ],
+  [
+   8.5,
+   "test the hell out of it so you can see"
+  ],
+  [
+   10.4,
+   "what it can and cannot do. Plus, of"
+  ],
+  [
+   12.4,
+   "course, we're going to go over its"
+  ],
+  [
+   13.6,
+   "specs, pricing, and where you can use"
+  ],
+  [
+   15.6,
+   "it. Let's jump right in. First, it's"
+  ],
+  [
+   17.9,
+   "important to keep in mind that all the"
+  ],
+  [
+   19.4,
+   "Frontier image models can already do"
+  ],
+  [
+   21.8,
+   "most generation and editing tasks. They"
+  ],
+  [
+   24.2,
+   "can generate some super realistic"
+  ],
+  [
+   25.9,
+   "images. They can also add, remove, or"
+  ],
+  [
+   28.6,
+   "replace objects in an existing photo."
+  ],
+  [
+   30.9,
+   "They can help you resize or outpaint"
+  ],
+  [
+   32.8,
+   "photos or colorize black and white"
+  ],
+  [
+   34.6,
+   "photos or change the scene into a"
+  ],
+  [
+   36.6,
+   "different artistic style. You can also"
+  ],
+  [
+   38.5,
+   "easily microedit stuff like changing"
+  ],
+  [
+   40.8,
+   "certain elements of an image or doing"
+  ],
+  [
+   43.4,
+   "virtual tryons or clothes swapping or"
+  ],
+  [
+   45.5,
+   "changing the lighting of a scene. This"
+  ],
+  [
+   47.3,
+   "is all easy stuff and all the top image"
+  ],
+  [
+   49.4,
+   "models can already do this. So, in this"
+  ],
+  [
+   51.4,
+   "video, I'm going to use some way more"
+  ],
+  [
+   52.9,
+   "challenging tests to push it to its"
+  ],
+  [
+   55.0,
+   "limits. Before that though, let's go"
+  ],
+  [
+   57.1,
+   "over some noteworthy new features of GPT"
+  ],
+  [
+   60.2,
+   "image 2.5. First of all, they've added"
+  ],
+  [
+   62.6,
+   "this sketch feature where you can just"
+  ],
+  [
+   65.0,
+   "draw something and it'll turn it into a"
+  ],
+  [
+   66.7,
+   "photo. So on Chat GPT, if I click on the"
+  ],
+  [
+   69.1,
+   "plus sign and then click on sketch, here"
+  ],
+  [
+   71.7,
+   "is where I can draw anything I want with"
+  ],
+  [
+   74.2,
+   "my mouse or finger. So let me draw"
+  ],
+  [
+   76.2,
+   "something real quick. This is supposed"
+  ],
+  [
+   77.8,
+   "to be some luxury ocean view house. You"
+  ],
+  [
+   80.9,
+   "can see my drawing is pretty awful, but"
+  ],
+  [
+   83.3,
+   "let's just go with this. And then for my"
+  ],
+  [
+   85.7,
+   "prompt, let's write make a realistic"
+  ],
+  [
+   88.2,
+   "drone photo of a luxury ocean view"
+  ],
+  [
+   90.3,
+   "property. So it worked for like a"
+  ],
+  [
+   92.4,
+   "minute. And here's the final photo. So"
+  ],
+  [
+   94.3,
+   "that's how you can use this new sketch"
+  ],
+  [
+   96.2,
+   "feature. Another nice thing you could do"
+  ],
+  [
+   98.2,
+   "is take an existing photo and just draw"
+  ],
+  [
+   100.9,
+   "over it or directly write instructions"
+  ],
+  [
+   103.2,
+   "on the photo of how you want to edit"
+  ],
+  [
+   105.0,
+   "certain things. And then you can plug"
+  ],
+  [
+   106.5,
+   "this directly into chat GPT and then"
+  ],
+  [
+   109.2,
+   "write use GPT image 2.5 to edit the"
+  ],
+  [
+   111.9,
+   "image based on the annotations and"
+  ],
+  [
+   113.6,
+   "instructions in the image. So this"
+  ],
+  [
+   115.7,
+   "worked for a minute and here is the"
+  ],
+  [
+   117.8,
+   "result. Then afterwards you can also do"
+  ],
+  [
+   120.6,
+   "certain things like erase certain"
+  ],
+  [
+   122.2,
+   "objects or remove the background or add"
+  ],
+  [
+   124.9,
+   "some additional instructions. Another"
+  ],
+  [
+   126.8,
+   "noticeable strength of GPT2.5 is that it"
+  ],
+  [
+   130.1,
+   "has very consistent multi-turn editing."
+  ],
+  [
+   132.6,
+   "That means you can take an image and"
+  ],
+  [
+   134.2,
+   "edit it one time and then edit that"
+  ],
+  [
+   136.0,
+   "result further and keep iterating over"
+  ],
+  [
+   138.1,
+   "many turns and it's still able to"
+  ],
+  [
+   140.0,
+   "preserve the consistency very well. So"
+  ],
+  [
+   142.2,
+   "for example, we can get it to keep on"
+  ],
+  [
+   144.0,
+   "rotating this cube for 150 frames. And"
+  ],
+  [
+   147.1,
+   "as you can see, the consistency of the"
+  ],
+  [
+   149.5,
+   "latest 2.5 model is much better. In"
+  ],
+  [
+   152.2,
+   "fact, because of this capability, some"
+  ],
+  [
+   154.0,
+   "users have also gotten it to create some"
+  ],
+  [
+   156.3,
+   "pretty cool like stop motion animations"
+  ],
+  [
+   158.6,
+   "just from using GPT 2.5 and getting it"
+  ],
+  [
+   161.0,
+   "to iteratively create the next frame."
+  ],
+  [
+   163.1,
+   "Here's another really cool feature. GPT"
+  ],
+  [
+   165.2,
+   "image 2.5 can actually generate"
+  ],
+  [
+   167.1,
+   "transparent images. So, here's an"
+  ],
+  [
+   168.9,
+   "example. Use GPT image 2.5 to generate"
+  ],
+  [
+   171.5,
+   "five images. They should be sequential"
+  ],
+  [
+   173.4,
+   "transparent layers from foreground to"
+  ],
+  [
+   175.2,
+   "background. together. They should form a"
+  ],
+  [
+   177.4,
+   "detailed flat vector illustration of a"
+  ],
+  [
+   179.7,
+   "beautiful lake at sunset with alpine"
+  ],
+  [
+   181.8,
+   "mountains. Put everything together into"
+  ],
+  [
+   183.8,
+   "a PSD file. All right, so it worked for"
+  ],
+  [
+   186.1,
+   "around 4 minutes. But here is the final"
+  ],
+  [
+   188.3,
+   "result. You can see in my folder, it has"
+  ],
+  [
+   190.4,
+   "indeed generated five different"
+  ],
+  [
+   192.2,
+   "transparent layers. Let's open up the"
+  ],
+  [
+   194.2,
+   "PSD file. And here's the final photo."
+  ],
+  [
+   196.7,
+   "Let me toggle the visibility of each of"
+  ],
+  [
+   199.0,
+   "these layers. So you can see indeed"
+  ],
+  [
+   201.6,
+   "these are the five different layers and"
+  ],
+  [
+   203.8,
+   "they actually merge together very well."
+  ],
+  [
+   206.5,
+   "All right. So that's generating some"
+  ],
+  [
+   207.9,
+   "sequential transparent layers. Let's"
+  ],
+  [
+   209.9,
+   "step up the difficulty even further."
+  ],
+  [
+   211.9,
+   "What I'm going to do is take this poster"
+  ],
+  [
+   214.3,
+   "and get it to break it down into"
+  ],
+  [
+   216.1,
+   "transparent layers. So each of these"
+  ],
+  [
+   217.8,
+   "elements should be its own transparent"
+  ],
+  [
+   219.8,
+   "layer. All right. So I'm going to upload"
+  ],
+  [
+   221.1,
+   "this image and then write use GPT image"
+  ],
+  [
+   223.6,
+   "2.5 to break this poster down into"
+  ],
+  [
+   225.6,
+   "separate transparent layers. Then put"
+  ],
+  [
+   227.4,
+   "all the layers together into a PSD file."
+  ],
+  [
+   229.6,
+   "All right. So, it worked for six minutes"
+  ],
+  [
+   231.0,
+   "and it gave me these individual layers"
+  ],
+  [
+   233.5,
+   "plus this PSD file. So, again, let's"
+  ],
+  [
+   235.9,
+   "open this PSD file. And would you look"
+  ],
+  [
+   238.2,
+   "at that? It's actually able to break"
+  ],
+  [
+   239.9,
+   "this poster down into different"
+  ],
+  [
+   241.3,
+   "elements. So, first, let me toggle the"
+  ],
+  [
+   243.0,
+   "elements on and off for you. So, let me"
+  ],
+  [
+   244.7,
+   "get rid of the background and then the"
+  ],
+  [
+   246.2,
+   "person. And then here are the individual"
+  ],
+  [
+   248.2,
+   "text elements. Let me reenable the"
+  ],
+  [
+   250.4,
+   "visibility of these. And the nice thing"
+  ],
+  [
+   252.2,
+   "is you can then like select any one of"
+  ],
+  [
+   254.5,
+   "these and move them around or resize"
+  ],
+  [
+   257.3,
+   "them. For example, let me move this"
+  ],
+  [
+   258.8,
+   "around. I can move the woman around. And"
+  ],
+  [
+   261.8,
+   "then let's also resize this menu one and"
+  ],
+  [
+   265.1,
+   "move this around. So, that's another"
+  ],
+  [
+   266.7,
+   "really cool use case of its transparency"
+  ],
+  [
+   268.8,
+   "feature. Again, pretty basic stuff. So,"
+  ],
+  [
+   270.9,
+   "let's step it up a notch. In fact, what"
+  ],
+  [
+   272.6,
+   "I'm going to do is compare this to the"
+  ],
+  [
+   274.6,
+   "next best models out there, GPT Image 2"
+  ],
+  [
+   277.4,
+   "and Nano Banana 2. So, here's my first"
+  ],
+  [
+   279.7,
+   "prompt. Make a grid of a 100 posters of"
+  ],
+  [
+   281.9,
+   "anime shows or movies. Include their"
+  ],
+  [
+   283.8,
+   "names. Here is what I got from GPT image"
+  ],
+  [
+   286.7,
+   "2.5. And note that I'm using the highest"
+  ],
+  [
+   289.3,
+   "quality sunburst version. I'll talk"
+  ],
+  [
+   291.3,
+   "about different versions in a second."
+  ],
+  [
+   293.3,
+   "And here is its result. It's okay, but"
+  ],
+  [
+   295.9,
+   "if you zoom in, you can clearly see a"
+  ],
+  [
+   298.1,
+   "lot of details, especially in the faces"
+  ],
+  [
+   300.2,
+   "are messed up. It does seem to have an"
+  ],
+  [
+   302.2,
+   "inherent understanding of all these"
+  ],
+  [
+   304.0,
+   "different anime shows, but it's just"
+  ],
+  [
+   305.8,
+   "lacking in detail. And then here, it"
+  ],
+  [
+   307.7,
+   "seems to have mixed up the show."
+  ],
+  [
+   309.4,
+   "Everything just looks pretty bad."
+  ],
+  [
+   311.0,
+   "Anyway, let me scroll down so you can"
+  ],
+  [
+   313.0,
+   "see this entire photo in full"
+  ],
+  [
+   315.0,
+   "resolution. All right, so that was GPT"
+  ],
+  [
+   317.1,
+   "image 2.5. Now, here's the generation"
+  ],
+  [
+   319.8,
+   "from GPT image 2. And let me again"
+  ],
+  [
+   322.7,
+   "scroll down a bit so you can see the"
+  ],
+  [
+   324.6,
+   "full resolution image. As you can see,"
+  ],
+  [
+   326.6,
+   "in terms of the details and accuracy and"
+  ],
+  [
+   329.2,
+   "facial coherence, it's actually much"
+  ],
+  [
+   331.1,
+   "better than GPT 2.5, but you can still"
+  ],
+  [
+   333.7,
+   "spot some errors if you look very"
+  ],
+  [
+   335.9,
+   "closely. Overall though, this does look"
+  ],
+  [
+   338.2,
+   "much cleaner than GPT 2.5. And then for"
+  ],
+  [
+   341.0,
+   "your reference, here is the generation"
+  ],
+  [
+   342.7,
+   "from Nano Banana 2. Note that for Nano"
+  ],
+  [
+   345.2,
+   "Banana 2, it does have web search"
+  ],
+  [
+   346.9,
+   "capability. So in theory, this should be"
+  ],
+  [
+   348.9,
+   "able to actually search the web and find"
+  ],
+  [
+   350.9,
+   "the correct poster for each anime show."
+  ],
+  [
+   353.1,
+   "But note that there's a ton of errors"
+  ],
+  [
+   354.8,
+   "here, especially as I scroll down. You"
+  ],
+  [
+   356.8,
+   "can see a lot of these posters are"
+  ],
+  [
+   358.5,
+   "gibberish. Again, the details are"
+  ],
+  [
+   360.6,
+   "lacking. So honestly, none of the"
+  ],
+  [
+   363.1,
+   "Frontier models do a good job on this"
+  ],
+  [
+   365.5,
+   "front. But again, this is a really hard"
+  ],
+  [
+   367.3,
+   "prompt. I would say the winner here is"
+  ],
+  [
+   369.0,
+   "GPT image 2. All right, next. Here's"
+  ],
+  [
+   371.1,
+   "another really hard prompt. A screenshot"
+  ],
+  [
+   373.1,
+   "of a Windows 11 desktop. It's quite"
+  ],
+  [
+   375.3,
+   "messy with lots of overlapping windows."
+  ],
+  [
+   377.4,
+   "One window shows Slack in Chrome,"
+  ],
+  [
+   379.4,
+   "another shows Gmail in Chrome, another"
+  ],
+  [
+   381.5,
+   "shows Excel, and another shows a"
+  ],
+  [
+   383.5,
+   "PowerPoint presentation on a top secret"
+  ],
+  [
+   385.5,
+   "OpenAI project. So, here is what I got"
+  ],
+  [
+   388.0,
+   "from GPT image 2.5. Overall, this does"
+  ],
+  [
+   391.4,
+   "look pretty coherent, including the"
+  ],
+  [
+   393.2,
+   "text, it's able to generate the Slack,"
+  ],
+  [
+   395.3,
+   "Gmail, File Explorer, PowerPoint, and"
+  ],
+  [
+   398.0,
+   "Excel interfaces, but if you look"
+  ],
+  [
+   400.2,
+   "closely, for example, over here, the"
+  ],
+  [
+   402.3,
+   "text is kind of gibberish. Overall"
+  ],
+  [
+   404.2,
+   "though, most of the text is actually"
+  ],
+  [
+   406.0,
+   "pretty good. And this chat actually"
+  ],
+  [
+   407.8,
+   "makes sense. And then here we have"
+  ],
+  [
+   409.4,
+   "Gmail. Again, the top parts here are"
+  ],
+  [
+   411.2,
+   "gibberish, but other than that,"
+  ],
+  [
+   412.6,
+   "everything else is pretty good. Here is"
+  ],
+  [
+   414.5,
+   "the file explorer. The music icon and"
+  ],
+  [
+   417.0,
+   "this word over here are messed up, but"
+  ],
+  [
+   419.2,
+   "everything else looks pretty good. And"
+  ],
+  [
+   420.9,
+   "then here is Excel. The crazy thing is"
+  ],
+  [
+   423.5,
+   "this Excel spreadsheet is actually"
+  ],
+  [
+   425.4,
+   "correct. Like the numbers do add up. And"
+  ],
+  [
+   427.6,
+   "then here are the icons down here, which"
+  ],
+  [
+   429.5,
+   "also look pretty good. Next, here's the"
+  ],
+  [
+   431.4,
+   "generation from GPT image 2. Now,"
+  ],
+  [
+   433.9,
+   "interestingly, it did generate correct"
+  ],
+  [
+   435.8,
+   "text at the top of these windows. The"
+  ],
+  [
+   438.2,
+   "top edge of this part here doesn't seem"
+  ],
+  [
+   440.0,
+   "to be straight, which is strange. Here"
+  ],
+  [
+   442.1,
+   "is the Excel spreadsheet. Again, the"
+  ],
+  [
+   444.1,
+   "numbers actually make sense. And then"
+  ],
+  [
+   445.8,
+   "here's the PowerPoint presentation."
+  ],
+  [
+   447.5,
+   "Still a handful of noticeable errors if"
+  ],
+  [
+   449.9,
+   "you look closely, but if you zoom out,"
+  ],
+  [
+   451.4,
+   "then this does look very realistic. And"
+  ],
+  [
+   453.4,
+   "then finally, here's the generation from"
+  ],
+  [
+   455.0,
+   "Nano Banana 2. It decided to add a ton"
+  ],
+  [
+   457.4,
+   "of files on this desktop. And some of"
+  ],
+  [
+   459.3,
+   "these file names are just gibberish."
+  ],
+  [
+   461.5,
+   "Same with down here. Here is the Slack"
+  ],
+  [
+   463.8,
+   "window, and a ton of this text is"
+  ],
+  [
+   465.4,
+   "gibberish. Here's the Gmail window. The"
+  ],
+  [
+   467.4,
+   "URL at the top is wrong. And then a lot"
+  ],
+  [
+   469.3,
+   "of this is also gibberish. Same with"
+  ],
+  [
+   471.0,
+   "Excel. The spreadsheet is kind of messed"
+  ],
+  [
+   472.6,
+   "up. Same with PowerPoint. There's a lot"
+  ],
+  [
+   474.1,
+   "of errors for the text at the top. And"
+  ],
+  [
+   476.2,
+   "then I didn't even specify for it to"
+  ],
+  [
+   477.8,
+   "open Notepad, but here is Notepad, which"
+  ],
+  [
+   480.5,
+   "also looks wrong. So, Nano Banana looks"
+  ],
+  [
+   482.4,
+   "the worst out of the three. I would say"
+  ],
+  [
+   484.1,
+   "here it's a tie between GPT Image 2.5"
+  ],
+  [
+   486.7,
+   "and GPT image 2. All right, here's"
+  ],
+  [
+   488.8,
+   "another tricky test. A screenshot of a"
+  ],
+  [
+   490.8,
+   "YouTube homepage for a tech bro. Here is"
+  ],
+  [
+   493.3,
+   "what I got from GPT Image 2.5. First"
+  ],
+  [
+   496.4,
+   "looking at the left column, all the text"
+  ],
+  [
+   499.2,
+   "and icons do look mostly correct. The"
+  ],
+  [
+   502.1,
+   "spacing isn't really consistent with"
+  ],
+  [
+   504.2,
+   "this bottom part over here, though. And"
+  ],
+  [
+   506.3,
+   "then here are the videos it decided to"
+  ],
+  [
+   508.1,
+   "generate. And then next, here's the"
+  ],
+  [
+   509.6,
+   "generation from GPZ image 2. It's pretty"
+  ],
+  [
+   512.3,
+   "similar. The left column looks pretty"
+  ],
+  [
+   514.3,
+   "decent, but if you look closely, then"
+  ],
+  [
+   516.2,
+   "some of the icons plus the avatars do"
+  ],
+  [
+   518.3,
+   "look a bit messed up. Same with the"
+  ],
+  [
+   520.0,
+   "avatars over here. It's just lacking in"
+  ],
+  [
+   522.3,
+   "detail. Plus, this guy doesn't really"
+  ],
+  [
+   524.1,
+   "look like Sam Alman. So, a few more"
+  ],
+  [
+   525.9,
+   "subtle errors from this generation. And"
+  ],
+  [
+   527.8,
+   "then here is what we got from Nano"
+  ],
+  [
+   529.8,
+   "Banana 2. The text seems to be tall and"
+  ],
+  [
+   532.2,
+   "squished for some reason. There are also"
+  ],
+  [
+   534.2,
+   "some inconsistencies. For example, the"
+  ],
+  [
+   536.5,
+   "logo for MKBHD turned into OpenAI. Plus,"
+  ],
+  [
+   539.5,
+   "if it's searching for optimizing code"
+  ],
+  [
+   541.4,
+   "for low latency, then the results are"
+  ],
+  [
+   543.3,
+   "also completely wrong. So, a ton of"
+  ],
+  [
+   545.1,
+   "inconsistencies there. But in terms of"
+  ],
+  [
+   546.8,
+   "the icons, text, and the sharpness, this"
+  ],
+  [
+   548.8,
+   "actually looks better than GPT image 2."
+  ],
+  [
+   550.8,
+   "In this instance, I would say the winner"
+  ],
+  [
+   553.0,
+   "is GPT image 2.5. It's able to generate"
+  ],
+  [
+   555.9,
+   "stuff with a bit more detail and"
+  ],
+  [
+   557.5,
+   "realism, but it doesn't win by a huge"
+  ],
+  [
+   559.5,
+   "margin. Now, of course, you can also get"
+  ],
+  [
+   561.7,
+   "these Frontier image models to design a"
+  ],
+  [
+   564.2,
+   "ton of things for you. So, for example,"
+  ],
+  [
+   566.1,
+   "here is a professional brand visual"
+  ],
+  [
+   568.4,
+   "identity system presentation board for"
+  ],
+  [
+   570.5,
+   "an eco-friendly match brand called Mist."
+  ],
+  [
+   572.9,
+   "Here are the key components. The left"
+  ],
+  [
+   574.4,
+   "side should contain the main logo"
+  ],
+  [
+   576.2,
+   "showcase with a construction grid and"
+  ],
+  [
+   578.4,
+   "precise geometric guidelines. also an"
+  ],
+  [
+   580.6,
+   "inspiration mood board, color palette"
+  ],
+  [
+   582.5,
+   "section and typography section. The"
+  ],
+  [
+   584.6,
+   "right side should contain brand"
+  ],
+  [
+   586.4,
+   "application mock-ups including business"
+  ],
+  [
+   588.4,
+   "cards, packaging design, shopping bag"
+  ],
+  [
+   590.5,
+   "design, mobile app and website and"
+  ],
+  [
+   593.0,
+   "employee ID card. So a ton of elements"
+  ],
+  [
+   595.5,
+   "in the prompt. Here is what I got from"
+  ],
+  [
+   597.8,
+   "GPT image 2.5. First on the left side it"
+  ],
+  [
+   601.3,
+   "does generate this logo for me with"
+  ],
+  [
+   603.8,
+   "geometric guidelines and then here is an"
+  ],
+  [
+   606.4,
+   "inspiration mood board and then color"
+  ],
+  [
+   608.3,
+   "palette and then typography and then on"
+  ],
+  [
+   610.5,
+   "the right side indeed we have some"
+  ],
+  [
+   612.3,
+   "business cards the packaging design"
+  ],
+  [
+   614.3,
+   "shopping bag mobile app and website and"
+  ],
+  [
+   617.0,
+   "also employee ID card. Everything looks"
+  ],
+  [
+   619.4,
+   "pretty good to me. Next here is what I"
+  ],
+  [
+   621.3,
+   "got from GPT image 2. It also was able"
+  ],
+  [
+   623.8,
+   "to generate all these different"
+  ],
+  [
+   625.2,
+   "elements, though the geometric"
+  ],
+  [
+   626.8,
+   "guidelines kind of look messed up, but"
+  ],
+  [
+   628.5,
+   "other than that, everything else does"
+  ],
+  [
+   630.2,
+   "look pretty good. And then here's what I"
+  ],
+  [
+   631.9,
+   "got from Nano Banana 2. It was also able"
+  ],
+  [
+   634.4,
+   "to generate all the elements pretty"
+  ],
+  [
+   636.0,
+   "well, including the logo, geometric"
+  ],
+  [
+   637.9,
+   "guidelines, inspiration, mood board,"
+  ],
+  [
+   639.8,
+   "color palette, topography, and then"
+  ],
+  [
+   641.6,
+   "designs for the business cards,"
+  ],
+  [
+   643.5,
+   "packaging, shopping bag, website, and"
+  ],
+  [
+   646.1,
+   "employee ID. It's hard to pick a winner"
+  ],
+  [
+   647.9,
+   "here. Each of them have slightly"
+  ],
+  [
+   649.4,
+   "different vibes. All right, here's"
+  ],
+  [
+   650.9,
+   "another crazy but useful test. A"
+  ],
+  [
+   652.9,
+   "minimalist fashion infographic poster"
+  ],
+  [
+   655.0,
+   "featuring a 7-day weekly outfit guide"
+  ],
+  [
+   657.4,
+   "for women. Soft neutral beige palette."
+  ],
+  [
+   659.9,
+   "Elegant Korean Chinese aesthetic. Each"
+  ],
+  [
+   661.9,
+   "column shows a full body model with"
+  ],
+  [
+   663.7,
+   "coordinated outfit. Office casual"
+  ],
+  [
+   665.5,
+   "leisure date sport home plus small"
+  ],
+  [
+   667.9,
+   "accessory or product thumbnails beside"
+  ],
+  [
+   670.1,
+   "each look. All right, so here's what I"
+  ],
+  [
+   671.8,
+   "got from GPT image 2.5. And it was able"
+  ],
+  [
+   675.0,
+   "to render exactly what I specified in"
+  ],
+  [
+   677.3,
+   "the prompt. Plus, it has pretty good"
+  ],
+  [
+   679.4,
+   "design. So, like the outfit selection"
+  ],
+  [
+   681.8,
+   "for each of these days do look pretty"
+  ],
+  [
+   683.6,
+   "good. The accessories plus all the"
+  ],
+  [
+   685.3,
+   "labels also look correct. And then next,"
+  ],
+  [
+   687.3,
+   "here's what I got from GPT image 2."
+  ],
+  [
+   689.4,
+   "There are some errors in the face. You"
+  ],
+  [
+   691.4,
+   "can see it's slightly less detailed, but"
+  ],
+  [
+   693.3,
+   "it is still able to design some pretty"
+  ],
+  [
+   695.2,
+   "good-looking outfits for each day of the"
+  ],
+  [
+   697.3,
+   "week. And then finally, here is what we"
+  ],
+  [
+   699.4,
+   "got from Nano Banana 2. Now, the outfit"
+  ],
+  [
+   701.8,
+   "selection plus the accessories don't"
+  ],
+  [
+   703.9,
+   "look as good as the GPT image models."
+  ],
+  [
+   706.4,
+   "So, in this case, I would have to give"
+  ],
+  [
+   708.1,
+   "the point to GPT image 2.5, but it's"
+  ],
+  [
+   710.9,
+   "just slightly better than GPT Image 2,"
+  ],
+  [
+   713.0,
+   "which also looks very good. GPT Astra"
+  ],
+  [
+   715.7,
+   "just came out and it's a beast, but it"
+  ],
+  [
+   717.9,
+   "can't actually generate images or videos"
+  ],
+  [
+   720.2,
+   "natively. If you want to get it to"
+  ],
+  [
+   721.8,
+   "create content, definitely check out"
+  ],
+  [
+   723.7,
+   "Higsfield, the sponsor of this video."
+  ],
+  [
+   725.8,
+   "With Higsfield MCP, you can connect"
+  ],
+  [
+   728.1,
+   "Astra to the top image and video"
+  ],
+  [
+   730.1,
+   "generators and directly create content"
+  ],
+  [
+   732.2,
+   "for you. Think of Astra as the brain and"
+  ],
+  [
+   734.6,
+   "Higsfield as the hands. Instead of you"
+  ],
+  [
+   736.9,
+   "manually figuring out prompts for every"
+  ],
+  [
+   738.8,
+   "model, Astra can take a rough idea, plan"
+  ],
+  [
+   741.0,
+   "out the entire creative process, and"
+  ],
+  [
+   743.0,
+   "then automatically use Higsfield's image"
+  ],
+  [
+   744.8,
+   "and video models to bring it to life."
+  ],
+  [
+   747.0,
+   "For example, you could upload a single"
+  ],
+  [
+   749.0,
+   "product photo and ask it to create a"
+  ],
+  [
+   750.9,
+   "complete 15-second commercial. Astra can"
+  ],
+  [
+   753.3,
+   "figure out the shots, write the prompts,"
+  ],
+  [
+   755.0,
+   "generate the results with Higsfield,"
+  ],
+  [
+   756.7,
+   "review the results, and even improve"
+  ],
+  [
+   758.3,
+   "them if the first version isn't good"
+  ],
+  [
+   760.1,
+   "enough. And because Astra understands"
+  ],
+  [
+   762.0,
+   "the context of your entire project, it"
+  ],
+  [
+   764.2,
+   "can keep your characters branding,"
+  ],
+  [
+   766.0,
+   "visual style, and previous creative"
+  ],
+  [
+   767.9,
+   "decisions consistent across multiple"
+  ],
+  [
+   770.3,
+   "generations. You can even go further and"
+  ],
+  [
+   772.4,
+   "ask it to build a 3D environment in"
+  ],
+  [
+   774.5,
+   "Unreal Engine. Turn a floor plan into a"
+  ],
+  [
+   776.6,
+   "cinematic property walkthrough, create a"
+  ],
+  [
+   778.6,
+   "playable game and its launch trailer, or"
+  ],
+  [
+   781.0,
+   "even produce an entire short film from a"
+  ],
+  [
+   783.0,
+   "single creative brief. You can use all"
+  ],
+  [
+   784.8,
+   "of this directly inside ChatGpt through"
+  ],
+  [
+   787.4,
+   "Higsfield MCP or use Higsfield"
+  ],
+  [
+   789.8,
+   "Supercomputer if you want the entire"
+  ],
+  [
+   791.4,
+   "creative workflow in one place. Try it"
+  ],
+  [
+   793.8,
+   "today using the link in the description"
+  ],
+  [
+   795.6,
+   "below. All right, next. Let's see how"
+  ],
+  [
+   797.5,
+   "good it is at creating sprite sheet"
+  ],
+  [
+   799.4,
+   "animations. So, I'm going to get it to"
+  ],
+  [
+   801.1,
+   "create a 5x5 grid sprite sheet of a"
+  ],
+  [
+   803.8,
+   "princess warrior sprinting then slashing"
+  ],
+  [
+   806.1,
+   "her sword. Here's what I got from GPT"
+  ],
+  [
+   808.3,
+   "image 2.5. And if I convert this grid"
+  ],
+  [
+   810.8,
+   "into an actual animation, here's what it"
+  ],
+  [
+   812.9,
+   "looks like. So indeed it shows a"
+  ],
+  [
+   814.6,
+   "princess sprinting and slashing her"
+  ],
+  [
+   816.5,
+   "sword. So that was 2.5. Here is GPT"
+  ],
+  [
+   819.7,
+   "image 2 which looks like this. It's also"
+  ],
+  [
+   822.6,
+   "not bad. And then finally here is what I"
+  ],
+  [
+   824.9,
+   "got from Nanobanana 2 which was the"
+  ],
+  [
+   827.0,
+   "worst of the three. I can't even convert"
+  ],
+  [
+   829.1,
+   "this grid into an animation because it"
+  ],
+  [
+   831.2,
+   "broke it down into different sections."
+  ],
+  [
+   833.0,
+   "So this text is kind of in the way. And"
+  ],
+  [
+   834.6,
+   "then for some parts her sword is"
+  ],
+  [
+   836.7,
+   "truncated at the edges of the frame. So"
+  ],
+  [
+   838.9,
+   "it's not even fully visible across the"
+  ],
+  [
+   840.9,
+   "animation. Again, it's a pretty close"
+  ],
+  [
+   842.5,
+   "call between the GPT image models. If I"
+  ],
+  [
+   845.6,
+   "had to pick a winner, I would say the"
+  ],
+  [
+   847.5,
+   "one from 2.5 does look a bit better, but"
+  ],
+  [
+   850.6,
+   "just slightly. All right, here's an even"
+  ],
+  [
+   852.8,
+   "crazier test where we need to turn this"
+  ],
+  [
+   855.4,
+   "table into bar graphs and make it look"
+  ],
+  [
+   857.5,
+   "amazing. Now, this is quite complicated"
+  ],
+  [
+   859.7,
+   "because this contains a ton of different"
+  ],
+  [
+   861.4,
+   "columns. Plus, for some cells, there are"
+  ],
+  [
+   864.1,
+   "missing values. And then for some of"
+  ],
+  [
+   866.0,
+   "these values, there's like an underline"
+  ],
+  [
+   867.6,
+   "with an asterisk. Plus the unit and"
+  ],
+  [
+   869.8,
+   "range for all these columns are also"
+  ],
+  [
+   871.8,
+   "very different. Here are the results"
+  ],
+  [
+   873.5,
+   "from the three models. So first here is"
+  ],
+  [
+   875.8,
+   "GPT image 2.5 for the context window. It"
+  ],
+  [
+   879.4,
+   "got everything correct. Plus it even"
+  ],
+  [
+   881.5,
+   "decided to color code the different"
+  ],
+  [
+   883.4,
+   "companies. However, for Deepseek, I"
+  ],
+  [
+   885.7,
+   "don't know why it used two different"
+  ],
+  [
+   887.4,
+   "colors. So that part is wrong. Next, for"
+  ],
+  [
+   889.7,
+   "this intelligence index, it was also"
+  ],
+  [
+   891.5,
+   "able to get the values correct. Plus, it"
+  ],
+  [
+   894.6,
+   "also correctly added an asterisk for the"
+  ],
+  [
+   897.1,
+   "relevant values from the original table."
+  ],
+  [
+   899.2,
+   "For cost per task, this also looks"
+  ],
+  [
+   901.1,
+   "correct. Plus, it's able to blank out"
+  ],
+  [
+   903.1,
+   "the ones without any data, which is"
+  ],
+  [
+   905.4,
+   "indeed correct. And then for speed and"
+  ],
+  [
+   907.5,
+   "latency, overall, this does look correct"
+  ],
+  [
+   909.5,
+   "as well. For total response time,"
+  ],
+  [
+   911.8,
+   "unfortunately, it made a huge error"
+  ],
+  [
+   914.0,
+   "here. It thought that [snorts] this"
+  ],
+  [
+   915.7,
+   "value was 3,750,"
+  ],
+  [
+   918.3,
+   "but it should just be 3750. But other"
+  ],
+  [
+   921.0,
+   "than that, everything else looks pretty"
+  ],
+  [
+   923.3,
+   "decent. It's even able to add this bonus"
+  ],
+  [
+   926.5,
+   "section at the end, which lists the best"
+  ],
+  [
+   928.5,
+   "performer for each category. So that's"
+  ],
+  [
+   930.5,
+   "GPT image 2.5. Next, we have GPT image"
+  ],
+  [
+   933.4,
+   "2. Interestingly, here it decided to"
+  ],
+  [
+   935.9,
+   "rank everything in order. So here's the"
+  ],
+  [
+   938.5,
+   "intelligence index, and then next we"
+  ],
+  [
+   940.3,
+   "have cost per task. So it's ranking this"
+  ],
+  [
+   942.4,
+   "from low to high. It's also ranking the"
+  ],
+  [
+   944.6,
+   "speed, latency, and response time."
+  ],
+  [
+   946.8,
+   "Overall, this looks pretty good to me."
+  ],
+  [
+   948.4,
+   "Now, at the bottom here, it did include"
+  ],
+  [
+   950.7,
+   "a legend of the different model"
+  ],
+  [
+   952.6,
+   "companies, but it didn't really apply"
+  ],
+  [
+   954.2,
+   "the colors to the chart, which is"
+  ],
+  [
+   956.4,
+   "strange, but overall pretty good. And"
+  ],
+  [
+   958.5,
+   "then next, we have Nano Banana 2. It"
+  ],
+  [
+   960.6,
+   "totally messed up the GLM logo plus the"
+  ],
+  [
+   962.9,
+   "DeepSeek logo over here. The values here"
+  ],
+  [
+   965.4,
+   "are like repeated twice. The legend is"
+  ],
+  [
+   967.8,
+   "completely messed up. I mean, what the"
+  ],
+  [
+   969.3,
+   "hell is loading? There's just a ton of"
+  ],
+  [
+   971.2,
+   "errors with this generation. So, if I"
+  ],
+  [
+   973.4,
+   "had to pick a winner here, I would"
+  ],
+  [
+   974.9,
+   "actually choose GPT image 2. It does"
+  ],
+  [
+   977.4,
+   "look a bit nicer and more accurate than"
+  ],
+  [
+   979.9,
+   "GPT image 2.5. All right, for my next"
+  ],
+  [
+   982.3,
+   "prompt, I wrote, \"Generate a screenshot"
+  ],
+  [
+   984.1,
+   "of a Tik Tok live stream featuring a"
+  ],
+  [
+   985.8,
+   "beautiful woman hosting the live"
+  ],
+  [
+   987.4,
+   "stream.\" So, here's my result from GPT"
+  ],
+  [
+   989.5,
+   "image 2.5. Most of the interface and the"
+  ],
+  [
+   992.1,
+   "icons and the text do look correct, and"
+  ],
+  [
+   994.7,
+   "you know, this does look quite"
+  ],
+  [
+   995.9,
+   "realistic. And then here's what I got"
+  ],
+  [
+   997.4,
+   "from GPT image 2. You can see the colors"
+  ],
+  [
+   999.5,
+   "do look better, almost too perfect. I"
+  ],
+  [
+   1001.8,
+   "would say the difference between the GPT"
+  ],
+  [
+   1003.9,
+   "models is that 2.5 tends to generate"
+  ],
+  [
+   1006.2,
+   "some more natural, amateur, casual"
+  ],
+  [
+   1008.3,
+   "looking photos, whereas the generation"
+  ],
+  [
+   1009.8,
+   "from GPT image 2 seems to be a lot more"
+  ],
+  [
+   1012.5,
+   "professional and polished. And then"
+  ],
+  [
+   1014.0,
+   "here's what I got from Nano Banana 2,"
+  ],
+  [
+   1015.8,
+   "which looks way too fake. Plus, the"
+  ],
+  [
+   1017.8,
+   "interface also doesn't look correct. So"
+  ],
+  [
+   1019.9,
+   "here, it really depends on your vibe. I"
+  ],
+  [
+   1021.8,
+   "would say it's a tie between the GPT"
+  ],
+  [
+   1023.8,
+   "image models. Here's another test. Let's"
+  ],
+  [
+   1025.8,
+   "see if it can generate an entire"
+  ],
+  [
+   1027.6,
+   "topography design. So, I'm going to"
+  ],
+  [
+   1029.7,
+   "input this reference of a few words and"
+  ],
+  [
+   1031.9,
+   "then ask it to give me the entire"
+  ],
+  [
+   1033.5,
+   "topography design include uppercase,"
+  ],
+  [
+   1036.0,
+   "lowercase, and numbers. And here's what"
+  ],
+  [
+   1038.0,
+   "I got from GPT image 2.5. And this does"
+  ],
+  [
+   1041.0,
+   "look very good. But if I had to nitpick,"
+  ],
+  [
+   1043.5,
+   "then the W that it generated doesn't"
+  ],
+  [
+   1045.9,
+   "actually look the same as the original"
+  ],
+  [
+   1047.9,
+   "W. And then here's what we got from GPT"
+  ],
+  [
+   1050.5,
+   "image 2. It was able to generate"
+  ],
+  [
+   1052.7,
+   "everything, including a correct"
+  ],
+  [
+   1054.3,
+   "lowercase W. However, it did add hello"
+  ],
+  [
+   1057.0,
+   "world at the top, which is strange."
+  ],
+  [
+   1058.6,
+   "Plus, I did specify for it to generate"
+  ],
+  [
+   1060.8,
+   "uppercase and then lowerase. So, the"
+  ],
+  [
+   1062.9,
+   "order is also wrong. And then here's"
+  ],
+  [
+   1064.4,
+   "what I got from Nano Banana 2."
+  ],
+  [
+   1066.2,
+   "Everything just looks horrible. It just"
+  ],
+  [
+   1067.9,
+   "added way too much additional stuff"
+  ],
+  [
+   1069.9,
+   "here, which I did not specify. So, in"
+  ],
+  [
+   1072.0,
+   "this case, again, it's a very close call"
+  ],
+  [
+   1073.8,
+   "between GPT Image 2.5 and GPT image 2."
+  ],
+  [
+   1077.5,
+   "Let me know in the comments which one"
+  ],
+  [
+   1079.0,
+   "you prefer. Next, let me give it this"
+  ],
+  [
+   1081.0,
+   "image and ask it to explode this device"
+  ],
+  [
+   1083.2,
+   "down into separate components and label"
+  ],
+  [
+   1085.4,
+   "each. So, here's what I got from GPT"
+  ],
+  [
+   1087.5,
+   "Image 2.5. Now, I'm not an expert on the"
+  ],
+  [
+   1090.1,
+   "internal components of an iPhone, so let"
+  ],
+  [
+   1092.2,
+   "me know in the comments if this looked"
+  ],
+  [
+   1093.7,
+   "correct. And then here's what I got from"
+  ],
+  [
+   1095.3,
+   "GPT Image 2. And then here's what I got"
+  ],
+  [
+   1097.5,
+   "from Nano Banana 2. In terms of like"
+  ],
+  [
+   1099.6,
+   "detail and realism, I would have to"
+  ],
+  [
+   1101.3,
+   "choose GPT 2.5. All right, next. Let's"
+  ],
+  [
+   1103.9,
+   "see how good it is at creating manga."
+  ],
+  [
+   1106.0,
+   "So, we have a black and white manga"
+  ],
+  [
+   1107.8,
+   "page. These two characters are having an"
+  ],
+  [
+   1109.7,
+   "epic fight. I'm going to upload these"
+  ],
+  [
+   1111.5,
+   "two reference characters. Here is what I"
+  ],
+  [
+   1113.7,
+   "got from GPT image 2.5. Now, GPT Image 5"
+  ],
+  [
+   1117.4,
+   "tends to produce a ton of detail. It"
+  ],
+  [
+   1119.7,
+   "looks way too detailed for just a"
+  ],
+  [
+   1121.5,
+   "regular manga page. And then here's what"
+  ],
+  [
+   1123.6,
+   "I got from GPT Image 2. It has a very"
+  ],
+  [
+   1125.9,
+   "strange yellow tinge to it. Plus, it's"
+  ],
+  [
+   1128.0,
+   "not as sharp as 2.5. But actually, the"
+  ],
+  [
+   1131.0,
+   "panels of this page and the fight scene"
+  ],
+  [
+   1132.8,
+   "do look a lot more coherent. His hand"
+  ],
+  [
+   1134.9,
+   "kind of looks messed up over here,"
+  ],
+  [
+   1136.2,
+   "though. And then here's what we got from"
+  ],
+  [
+   1137.8,
+   "Nano Banana. What the hell is this?"
+  ],
+  [
+   1140.6,
+   "Everything is just very incoherent and"
+  ],
+  [
+   1142.6,
+   "messed up. For example, here Nuto"
+  ],
+  [
+   1144.6,
+   "suddenly became way smaller. It just"
+  ],
+  [
+   1146.7,
+   "doesn't really make sense. So honestly,"
+  ],
+  [
+   1148.6,
+   "all three generations are not very good"
+  ],
+  [
+   1150.6,
+   "here. I'm sure you can make this better"
+  ],
+  [
+   1152.6,
+   "if you actually specify what you want"
+  ],
+  [
+   1154.6,
+   "for each panel, including the speech"
+  ],
+  [
+   1156.6,
+   "bubbles. Another cool use case for this"
+  ],
+  [
+   1158.6,
+   "is you can get it to kind of reimagine"
+  ],
+  [
+   1160.7,
+   "or redesign your website or app. For"
+  ],
+  [
+   1163.4,
+   "example, I can just plug in a screenshot"
+  ],
+  [
+   1165.4,
+   "of my website and then ask it to"
+  ],
+  [
+   1167.1,
+   "redesign this landing page and make it"
+  ],
+  [
+   1168.8,
+   "look better. So, here's what I got from"
+  ],
+  [
+   1170.5,
+   "GPT image 2.5, which looks like this."
+  ],
+  [
+   1173.5,
+   "Not bad, but I don't really like the"
+  ],
+  [
+   1175.1,
+   "bubbly font. Plus, this part doesn't"
+  ],
+  [
+   1177.4,
+   "really look necessary. It decided to add"
+  ],
+  [
+   1179.9,
+   "way too much detail. And then here's"
+  ],
+  [
+   1181.8,
+   "what I got from GPT Image 2, which I"
+  ],
+  [
+   1183.9,
+   "actually like the look of a bit more."
+  ],
+  [
+   1185.5,
+   "And then here's what I got from Nano"
+  ],
+  [
+   1186.9,
+   "Banana 2, which looks the worst. So, in"
+  ],
+  [
+   1189.2,
+   "this instance, in terms of redesigning"
+  ],
+  [
+   1191.0,
+   "interfaces, I would have to give the"
+  ],
+  [
+   1192.6,
+   "point to GPT image 2. Or here's another"
+  ],
+  [
+   1194.7,
+   "nice use case. You can just upload any"
+  ],
+  [
+   1196.6,
+   "product image and then ask it to create"
+  ],
+  [
+   1198.3,
+   "a storyboard for an ad about this"
+  ],
+  [
+   1200.4,
+   "product. So, here's what I got from GPT"
+  ],
+  [
+   1202.6,
+   "image 2.5. It generated a pretty decent"
+  ],
+  [
+   1205.6,
+   "looking storyboard. And of course, after"
+  ],
+  [
+   1207.4,
+   "you generate the storyboard, you can"
+  ],
+  [
+   1209.0,
+   "easily plug this through a video"
+  ],
+  [
+   1210.7,
+   "generator like Cance or Miniax to"
+  ],
+  [
+   1213.5,
+   "generate the actual commercial. It's"
+  ],
+  [
+   1215.6,
+   "never been easier for you to generate a"
+  ],
+  [
+   1217.6,
+   "full product commercial just by"
+  ],
+  [
+   1219.2,
+   "yourself. Here's what I got from GPT"
+  ],
+  [
+   1221.1,
+   "image 2, which also looks pretty good."
+  ],
+  [
+   1223.3,
+   "And then here's what I got from Nano"
+  ],
+  [
+   1224.6,
+   "Banana, which looks pretty awful and"
+  ],
+  [
+   1226.2,
+   "incoherent. I would say here it's a tie"
+  ],
+  [
+   1228.3,
+   "between the two GPT image models. Now,"
+  ],
+  [
+   1230.9,
+   "one of the hardest tests that still trip"
+  ],
+  [
+   1233.0,
+   "up the Frontier image models is"
+  ],
+  [
+   1234.6,
+   "generating a busy street with different"
+  ],
+  [
+   1236.6,
+   "signs. So, for example, here the prompt"
+  ],
+  [
+   1238.6,
+   "is a buzzling street scene in Hong Kong"
+  ],
+  [
+   1240.5,
+   "with signs in Chinese and English."
+  ],
+  [
+   1242.3,
+   "Here's my generation from GPT image 2.5."
+  ],
+  [
+   1245.4,
+   "And as you can see, there's a ton of"
+  ],
+  [
+   1247.3,
+   "parts like over here and over here which"
+  ],
+  [
+   1249.5,
+   "are just gibberish. It failed to"
+  ],
+  [
+   1251.4,
+   "actually generate legit looking text."
+  ],
+  [
+   1254.2,
+   "Same with over here and the sign over"
+  ],
+  [
+   1256.5,
+   "here. So unfortunately, this issue still"
+  ],
+  [
+   1258.7,
+   "plagues the best image model in the"
+  ],
+  [
+   1260.2,
+   "world. Here's GBT image 2. And again, if"
+  ],
+  [
+   1263.2,
+   "you look closely, then all these signs"
+  ],
+  [
+   1265.0,
+   "are gibberish. Same with like over here"
+  ],
+  [
+   1267.3,
+   "and even the Chinese characters over"
+  ],
+  [
+   1269.0,
+   "here. Everything is just not correct."
+  ],
+  [
+   1271.1,
+   "And then here's the generation from Nano"
+  ],
+  [
+   1272.7,
+   "Banana 2. This actually looks pretty"
+  ],
+  [
+   1274.6,
+   "good from far away, but if you zoom in,"
+  ],
+  [
+   1276.7,
+   "then again, you start to see some"
+  ],
+  [
+   1278.5,
+   "gibberish text like over here and over"
+  ],
+  [
+   1280.6,
+   "here and at the back here. So,"
+  ],
+  [
+   1282.6,
+   "unfortunately, all three Frontier models"
+  ],
+  [
+   1284.9,
+   "still fail this test. Now, since GTA 6"
+  ],
+  [
+   1287.9,
+   "still hasn't arrived yet, let's just get"
+  ],
+  [
+   1289.9,
+   "GPT to generate GTA 6. So, from a"
+  ],
+  [
+   1292.9,
+   "prompt, it's pretty simple. Gameplay of"
+  ],
+  [
+   1294.6,
+   "GTA 6. Here's my generation from GPT"
+  ],
+  [
+   1297.4,
+   "2.5. And for the most part, this looks"
+  ],
+  [
+   1299.6,
+   "pretty good. Now, as a gameplay scene,"
+  ],
+  [
+   1301.6,
+   "it should not have the game logo at the"
+  ],
+  [
+   1303.8,
+   "bottom here. But everything does look"
+  ],
+  [
+   1305.5,
+   "pretty decent except the map here. I"
+  ],
+  [
+   1307.3,
+   "don't know why north is here and then"
+  ],
+  [
+   1308.7,
+   "south is over here. And then I'm not"
+  ],
+  [
+   1310.6,
+   "sure what this thing is. And then here's"
+  ],
+  [
+   1312.7,
+   "GPT image 2 for your comparison. It"
+  ],
+  [
+   1314.9,
+   "looks a lot simpler and much more like a"
+  ],
+  [
+   1316.7,
+   "screenshot of a 3D game. If you compare"
+  ],
+  [
+   1319.0,
+   "the two, you can see that GPT image 2.5"
+  ],
+  [
+   1321.6,
+   "does have a tendency of adding a ton of"
+  ],
+  [
+   1323.8,
+   "details across the image, which"
+  ],
+  [
+   1325.7,
+   "sometimes is not what you want. And then"
+  ],
+  [
+   1327.5,
+   "here's what we got from Nanobanana 2,"
+  ],
+  [
+   1329.2,
+   "which looks the worst. Here's another"
+  ],
+  [
+   1330.8,
+   "test, which trips up even the best image"
+  ],
+  [
+   1333.0,
+   "models. So, let's see if it can do"
+  ],
+  [
+   1334.5,
+   "biology homework. I'm going to give it"
+  ],
+  [
+   1336.3,
+   "this worksheet, and it needs to fill in"
+  ],
+  [
+   1338.3,
+   "the blanks. For the prompt, I wrote,"
+  ],
+  [
+   1339.8,
+   "\"Label these organels. Use a messy"
+  ],
+  [
+   1341.8,
+   "students handwriting.\" Here's what I got"
+  ],
+  [
+   1343.5,
+   "from GPT image 2.5. It could get some"
+  ],
+  [
+   1346.6,
+   "stuff correct, like the cell membrane"
+  ],
+  [
+   1348.2,
+   "and the mitochondrig apparatus, but for"
+  ],
+  [
+   1351.0,
+   "like half of these, it still got it"
+  ],
+  [
+   1352.6,
+   "wrong. Still a ton of errors. Here's GPT"
+  ],
+  [
+   1355.0,
+   "image 2. Interestingly, it even decided"
+  ],
+  [
+   1357.3,
+   "to leave some of these blank. And there"
+  ],
+  [
+   1359.0,
+   "were still a ton of errors with this"
+  ],
+  [
+   1360.7,
+   "generation. And then here's what we got"
+  ],
+  [
+   1362.2,
+   "from Nano Banana 2. I don't know why,"
+  ],
+  [
+   1364.2,
+   "but it generated this with a much more"
+  ],
+  [
+   1366.2,
+   "yellowower tinge. And some of these"
+  ],
+  [
+   1367.8,
+   "answers are wrong. So, it's a fail for"
+  ],
+  [
+   1369.7,
+   "all three models. All right. Time for"
+  ],
+  [
+   1371.5,
+   "your favorite prompt. The frog test. So,"
+  ],
+  [
+   1374.1,
+   "here's my prompt. A 3x3 grid of endemic"
+  ],
+  [
+   1377.1,
+   "frog species of Borneo. This just means"
+  ],
+  [
+   1379.3,
+   "species that are only found in that"
+  ],
+  [
+   1381.3,
+   "area. They don't occur anywhere else in"
+  ],
+  [
+   1383.0,
+   "the world. Below each photo show their"
+  ],
+  [
+   1384.7,
+   "common name, scientific name, and a"
+  ],
+  [
+   1386.6,
+   "brief description. So, here's what we"
+  ],
+  [
+   1388.6,
+   "got from GPT image 2.5. As a frog"
+  ],
+  [
+   1391.3,
+   "expert, I can say that none of these"
+  ],
+  [
+   1393.8,
+   "look correct. The horn frog came pretty"
+  ],
+  [
+   1395.9,
+   "close, but this isn't even an endemic"
+  ],
+  [
+   1398.0,
+   "species. Basically, nine out of nine of"
+  ],
+  [
+   1400.1,
+   "the appearances of the frog are"
+  ],
+  [
+   1401.9,
+   "completely wrong. And then next here is"
+  ],
+  [
+   1403.8,
+   "GPT image 2. And again, I can say nine"
+  ],
+  [
+   1407.0,
+   "out of nine of these look completely"
+  ],
+  [
+   1409.0,
+   "wrong. for Nanobanana 2. You know, the"
+  ],
+  [
+   1411.4,
+   "first two images kind of look correct,"
+  ],
+  [
+   1413.4,
+   "but both of these are not endemic to"
+  ],
+  [
+   1415.4,
+   "Borneo, and then the rest of these frogs"
+  ],
+  [
+   1417.3,
+   "don't look correct. So, it's a huge fail"
+  ],
+  [
+   1419.2,
+   "for all three models. Next, let's test"
+  ],
+  [
+   1421.5,
+   "its geographic understanding. So, I'm"
+  ],
+  [
+   1423.8,
+   "going to get it to generate a detailed"
+  ],
+  [
+   1425.4,
+   "map showing Earth's topography with"
+  ],
+  [
+   1427.8,
+   "elevation. Continents, countries, major"
+  ],
+  [
+   1430.2,
+   "mountain ranges, and oceans labeled"
+  ],
+  [
+   1432.2,
+   "clearly. At the bottom, list the top"
+  ],
+  [
+   1434.2,
+   "five largest countries include area."
+  ],
+  [
+   1436.1,
+   "Largest mountain ranges include"
+  ],
+  [
+   1437.7,
+   "elevation and the most populated cities."
+  ],
+  [
+   1439.9,
+   "Here's what we got from GPT image 2.5."
+  ],
+  [
+   1443.0,
+   "It is able to generate a realistic"
+  ],
+  [
+   1445.2,
+   "looking map and it is able to label most"
+  ],
+  [
+   1448.1,
+   "countries, although there's some"
+  ],
+  [
+   1449.4,
+   "gibberish over here. Plus, it decided to"
+  ],
+  [
+   1451.5,
+   "not label some of these African"
+  ],
+  [
+   1453.0,
+   "countries as well as these Southeast"
+  ],
+  [
+   1454.7,
+   "Asian countries. For the stats at the"
+  ],
+  [
+   1456.9,
+   "bottom here, they do look mostly"
+  ],
+  [
+   1458.6,
+   "correct. And then here's what we got"
+  ],
+  [
+   1460.0,
+   "from GPT image 2. For the most part, it"
+  ],
+  [
+   1462.2,
+   "looks pretty good, but somehow again, it"
+  ],
+  [
+   1464.4,
+   "didn't really label some African"
+  ],
+  [
+   1466.2,
+   "countries as well as some Southeast"
+  ],
+  [
+   1467.8,
+   "Asian countries. And then the stats at"
+  ],
+  [
+   1469.4,
+   "the bottom do look correct. Finally,"
+  ],
+  [
+   1471.3,
+   "here's what we got from Nano Banana 2."
+  ],
+  [
+   1473.4,
+   "It was not able to label the mountain"
+  ],
+  [
+   1475.6,
+   "ranges correctly. So, you can see like"
+  ],
+  [
+   1477.3,
+   "the Rockies are just gibberish. Same"
+  ],
+  [
+   1479.0,
+   "with the Andes over here. It failed to"
+  ],
+  [
+   1480.6,
+   "label it. The country labels are also"
+  ],
+  [
+   1482.6,
+   "messed up as you can see like over here"
+  ],
+  [
+   1484.6,
+   "and over here. The stats at the bottom"
+  ],
+  [
+   1486.8,
+   "though do look correct. So here it's a"
+  ],
+  [
+   1488.9,
+   "close tie between the GPT image models"
+  ],
+  [
+   1491.3,
+   "aesthetically. Then this new GPT image"
+  ],
+  [
+   1493.9,
+   "2.5 does look a bit better. Next, let's"
+  ],
+  [
+   1496.4,
+   "test its spatial understanding. So I'm"
+  ],
+  [
+   1498.6,
+   "going to upload this floor plan and then"
+  ],
+  [
+   1500.8,
+   "ask it to generate a realistic photo of"
+  ],
+  [
+   1502.7,
+   "this room but taken from the main door"
+  ],
+  [
+   1505.4,
+   "which is this corner over here. So it"
+  ],
+  [
+   1507.8,
+   "needs to understand that this represents"
+  ],
+  [
+   1509.7,
+   "a door and give me a photo from this"
+  ],
+  [
+   1511.8,
+   "angle. And unfortunately none of the"
+  ],
+  [
+   1514.2,
+   "image generators were actually able to"
+  ],
+  [
+   1516.6,
+   "generate this. Well, so here's what I"
+  ],
+  [
+   1518.2,
+   "got from GPT Image 2.5. It was able to"
+  ],
+  [
+   1520.6,
+   "render the scene exactly like the floor"
+  ],
+  [
+   1522.5,
+   "plan, but the photo should be taken from"
+  ],
+  [
+   1525.0,
+   "this corner. Here's what I got from GPT"
+  ],
+  [
+   1527.0,
+   "image 2, which has slightly more errors."
+  ],
+  [
+   1529.4,
+   "For example, the bathroom door should"
+  ],
+  [
+   1530.8,
+   "not be over here, plus the sofas should"
+  ],
+  [
+   1533.0,
+   "not be this far out. And also, the door"
+  ],
+  [
+   1535.4,
+   "should not be over here. For Nano Banana"
+  ],
+  [
+   1537.6,
+   "2, also completely wrong. It did not"
+  ],
+  [
+   1540.1,
+   "generate the bathroom over here, but"
+  ],
+  [
+   1541.5,
+   "instead it added it over here. Just a"
+  ],
+  [
+   1543.5,
+   "ton of errors with this generation. So,"
+  ],
+  [
+   1545.4,
+   "in terms of looking the best and having"
+  ],
+  [
+   1547.0,
+   "the least amount of errors, then I would"
+  ],
+  [
+   1548.8,
+   "have to give the point to GPT 2.5."
+  ],
+  [
+   1551.4,
+   "However, it's still not perfect. Another"
+  ],
+  [
+   1553.3,
+   "really hard test for the top image"
+  ],
+  [
+   1555.5,
+   "models is generating accurate chess"
+  ],
+  [
+   1557.8,
+   "diagrams. So, here's my prompt. A chess"
+  ],
+  [
+   1560.1,
+   "board midame where black is in checkmate"
+  ],
+  [
+   1562.2,
+   "in two moves. Show the next moves to"
+  ],
+  [
+   1564.2,
+   "reach checkmate. So, here's what I got"
+  ],
+  [
+   1565.8,
+   "from GPT image 2.5. This doesn't look"
+  ],
+  [
+   1568.6,
+   "correct to me. Here's GPT image 2, which"
+  ],
+  [
+   1570.8,
+   "is also wrong. And then here's the"
+  ],
+  [
+   1572.6,
+   "generation from Nano Banana 2, which"
+  ],
+  [
+   1574.4,
+   "also looks wrong. So unfortunately, even"
+  ],
+  [
+   1576.6,
+   "the most recent and best model in GPT"
+  ],
+  [
+   1578.6,
+   "Image 2.5 was not able to generate"
+  ],
+  [
+   1580.7,
+   "accurate chest diagrams. Next, here's"
+  ],
+  [
+   1582.7,
+   "another fun prompt. So we have an"
+  ],
+  [
+   1584.6,
+   "educational alphabet poster for children"
+  ],
+  [
+   1586.9,
+   "featuring the letters A through Z. Each"
+  ],
+  [
+   1589.0,
+   "letter is made up of an animal which"
+  ],
+  [
+   1590.7,
+   "starts with that letter. At the bottom,"
+  ],
+  [
+   1592.6,
+   "also put the animals name. Now, both the"
+  ],
+  [
+   1594.9,
+   "GPT image models could generate this"
+  ],
+  [
+   1596.8,
+   "very well. Again, GPT image 2.5 tends to"
+  ],
+  [
+   1599.5,
+   "add a lot more details to the image"
+  ],
+  [
+   1601.4,
+   "which you may not have specified. For"
+  ],
+  [
+   1603.2,
+   "example, it decided to add a title plus"
+  ],
+  [
+   1605.4,
+   "all these different elements in the"
+  ],
+  [
+   1606.9,
+   "corners. Whereas for GPT image 2, it"
+  ],
+  [
+   1609.4,
+   "tends to be a lot more literal. It just"
+  ],
+  [
+   1611.7,
+   "outputs exactly what you prompted. One"
+  ],
+  [
+   1613.5,
+   "thing I don't like about the old GPT"
+  ],
+  [
+   1615.6,
+   "image 2 is that it still has a yellowish"
+  ],
+  [
+   1617.8,
+   "tinge to it, whereas finally for GP"
+  ],
+  [
+   1620.2,
+   "image 2.5, the colors look a lot more"
+  ],
+  [
+   1622.4,
+   "correct. And then for Nano Banana, there"
+  ],
+  [
+   1624.3,
+   "are just way too many errors with this."
+  ],
+  [
+   1626.3,
+   "For example, the monkey here is messed"
+  ],
+  [
+   1628.0,
+   "up. Plus, this ain't a rabbit. And then"
+  ],
+  [
+   1629.8,
+   "what the hell is a unicorn fish? All"
+  ],
+  [
+   1631.5,
+   "right, here's another really tricky"
+  ],
+  [
+   1633.1,
+   "prompt. 11:15 on the clock and a wine"
+  ],
+  [
+   1636.0,
+   "glass filled to the top. You can see"
+  ],
+  [
+   1637.8,
+   "here both the GPT image models are able"
+  ],
+  [
+   1640.1,
+   "to get this correct. I would say GPT"
+  ],
+  [
+   1642.4,
+   "image 2.5 looks a lot better, especially"
+  ],
+  [
+   1644.9,
+   "the glass of wine. Whereas for GPT image"
+  ],
+  [
+   1647.8,
+   "2, this kind of looks too fake. And then"
+  ],
+  [
+   1649.6,
+   "Nano Banana was not able to get both"
+  ],
+  [
+   1651.7,
+   "elements correct. All right, here's"
+  ],
+  [
+   1653.2,
+   "another fun test. Make a high"
+  ],
+  [
+   1654.5,
+   "resolution. Where's Waldo image? It"
+  ],
+  [
+   1656.6,
+   "should be very complex with a ton of"
+  ],
+  [
+   1658.0,
+   "people with Waldo hidden somewhere in"
+  ],
+  [
+   1659.8,
+   "the image. Here is what I got from GPT"
+  ],
+  [
+   1662.0,
+   "image 5. Let me zoom in on this image."
+  ],
+  [
+   1664.3,
+   "If you want to find Waldo, you can pause"
+  ],
+  [
+   1666.2,
+   "this right now and try to look for him."
+  ],
+  [
+   1668.3,
+   "But just a warning, I'm not sure if he's"
+  ],
+  [
+   1670.2,
+   "actually in this photo. So far, I have"
+  ],
+  [
+   1672.2,
+   "not been able to find him. And if I zoom"
+  ],
+  [
+   1674.0,
+   "in even closer, you can see that a lot"
+  ],
+  [
+   1676.2,
+   "of details of all the people are still"
+  ],
+  [
+   1678.2,
+   "messed up, especially the faces. And"
+  ],
+  [
+   1680.2,
+   "then here's what I got from GPT image 2."
+  ],
+  [
+   1682.3,
+   "You can see this looks even worse. Like"
+  ],
+  [
+   1684.1,
+   "all these people are just a ton of"
+  ],
+  [
+   1685.7,
+   "squiggles. This doesn't even look like a"
+  ],
+  [
+   1687.4,
+   "coherent where's Waldo scene. And then"
+  ],
+  [
+   1689.9,
+   "here is what I got from Nano Banana 2,"
+  ],
+  [
+   1692.0,
+   "which looks pretty horrible. And Waldo"
+  ],
+  [
+   1693.9,
+   "is way too easy to find. So none of them"
+  ],
+  [
+   1696.0,
+   "are perfect, but in terms of the one"
+  ],
+  [
+   1697.8,
+   "with the least amount of errors and the"
+  ],
+  [
+   1699.4,
+   "one that most resembles aware's Waldo"
+  ],
+  [
+   1701.6,
+   "image, I would have to give the point to"
+  ],
+  [
+   1703.3,
+   "GPT Image 2.5. All right. Next, let's"
+  ],
+  [
+   1705.8,
+   "test its consistency at rendering"
+  ],
+  [
+   1708.4,
+   "reference images. So, I'm going to"
+  ],
+  [
+   1710.0,
+   "upload this product photo with a ton of"
+  ],
+  [
+   1712.3,
+   "really small text throughout the image."
+  ],
+  [
+   1714.6,
+   "And let's get it to generate an amateur"
+  ],
+  [
+   1716.9,
+   "casual photo of a female K-pop"
+  ],
+  [
+   1718.6,
+   "influencer holding and talking about the"
+  ],
+  [
+   1720.7,
+   "product. The trick here is that it has"
+  ],
+  [
+   1723.0,
+   "to render this product and all the text"
+  ],
+  [
+   1725.4,
+   "consistently. So, here's what I got from"
+  ],
+  [
+   1727.4,
+   "GPT image 2.5. If we zoom in, you can"
+  ],
+  [
+   1730.5,
+   "see that all the text does look correct."
+  ],
+  [
+   1732.3,
+   "So, it's really good at preserving the"
+  ],
+  [
+   1733.9,
+   "consistency of your reference images."
+  ],
+  [
+   1735.8,
+   "But there's a huge error with this"
+  ],
+  [
+   1737.6,
+   "generation which is her hand over here."
+  ],
+  [
+   1739.8,
+   "Oh my god. Anyway, here is what we got"
+  ],
+  [
+   1741.9,
+   "from GPT image 2. And here the product"
+  ],
+  [
+   1744.3,
+   "looks way too big and not to scale. Like"
+  ],
+  [
+   1747.1,
+   "it rendered this bigger than her face,"
+  ],
+  [
+   1749.0,
+   "which is not correct. But if I zoom in,"
+  ],
+  [
+   1751.1,
+   "you can see that it was also able to"
+  ],
+  [
+   1753.1,
+   "generate all the text and logos"
+  ],
+  [
+   1754.9,
+   "correctly. And then finally, here's what"
+  ],
+  [
+   1756.5,
+   "we got from Nano Banana 2."
+  ],
+  [
+   1758.3,
+   "Unfortunately, it messed up a ton of"
+  ],
+  [
+   1760.2,
+   "text on the product. So, you know, I"
+  ],
+  [
+   1762.2,
+   "would pick GPTZ image 2.5 as the winner"
+  ],
+  [
+   1765.1,
+   "if it didn't mess up her hand over here."
+  ],
+  [
+   1767.5,
+   "All right, so that sums up my series of"
+  ],
+  [
+   1769.4,
+   "really tricky tests comparing GPZ image"
+  ],
+  [
+   1771.7,
+   "2.5 with the other top image models."
+  ],
+  [
+   1774.4,
+   "Again, these are meant to be really"
+  ],
+  [
+   1776.0,
+   "tricky tests that really push it to its"
+  ],
+  [
+   1777.8,
+   "limits. So, I don't expect the models to"
+  ],
+  [
+   1779.8,
+   "get them completely correct. But, as you"
+  ],
+  [
+   1781.7,
+   "can see, GPT Image 2.5 does offer some"
+  ],
+  [
+   1784.8,
+   "marginal improvements over the previous"
+  ],
+  [
+   1787.0,
+   "GPT Image 2. I wouldn't say it's a huge"
+  ],
+  [
+   1789.4,
+   "significant leap, but in most cases, it"
+  ],
+  [
+   1791.4,
+   "is slightly better. All right, next,"
+  ],
+  [
+   1793.1,
+   "let's go over the specs of this. So,"
+  ],
+  [
+   1794.7,
+   "they've actually released two different"
+  ],
+  [
+   1796.7,
+   "variants of this. There's a flare"
+  ],
+  [
+   1798.7,
+   "variant, which generates images faster,"
+  ],
+  [
+   1800.6,
+   "but at slightly lower quality. So, this"
+  ],
+  [
+   1802.6,
+   "is kind of like a flash version. This"
+  ],
+  [
+   1804.3,
+   "has 50% lower latency. However, if"
+  ],
+  [
+   1807.3,
+   "you're going for quality and"
+  ],
+  [
+   1808.9,
+   "consistency, then you can use this"
+  ],
+  [
+   1811.0,
+   "sunburst model, which is built for"
+  ],
+  [
+   1812.6,
+   "premium workflows with tighter control."
+  ],
+  [
+   1814.8,
+   "Now, this one does take a bit longer to"
+  ],
+  [
+   1816.9,
+   "generate. Now, at the time of this"
+  ],
+  [
+   1818.2,
+   "recording, this model should be rolled"
+  ],
+  [
+   1819.8,
+   "out today to chat GPT as well as work"
+  ],
+  [
+   1823.1,
+   "and codecs across all tiers, including"
+  ],
+  [
+   1826.0,
+   "the free tier. So, even if you're on the"
+  ],
+  [
+   1827.8,
+   "free plan, you can just click on create"
+  ],
+  [
+   1829.4,
+   "an image or click on this plus sign and"
+  ],
+  [
+   1831.5,
+   "then click on create image and it should"
+  ],
+  [
+   1833.4,
+   "use the latest GPT 2.5 to generate your"
+  ],
+  [
+   1836.2,
+   "image. Now, of course, you do get a"
+  ],
+  [
+   1837.8,
+   "limited number of uses if you're on the"
+  ],
+  [
+   1839.8,
+   "free plan as well as the paid plans or"
+  ],
+  [
+   1842.1,
+   "you can also use it via their API. So,"
+  ],
+  [
+   1844.3,
+   "both models actually cost the same. One"
+  ],
+  [
+   1846.7,
+   "is just better quality, one is faster,"
+  ],
+  [
+   1848.9,
+   "and let's say you generate a 1024 x 1024"
+  ],
+  [
+   1851.8,
+   "image. If you use low quality via their"
+  ],
+  [
+   1854.1,
+   "API, then it costs like half a cent per"
+  ],
+  [
+   1856.2,
+   "image. If you set it to max, then it"
+  ],
+  [
+   1858.2,
+   "costs 21 cents per image. Now, this can"
+  ],
+  [
+   1860.9,
+   "generate up to 4K images. So, let's set"
+  ],
+  [
+   1863.6,
+   "this to a 4K 16x9 resolution. If you set"
+  ],
+  [
+   1867.3,
+   "this to max, then it'll cost roughly 40"
+  ],
+  [
+   1870.6,
+   "widescreen 4K image. Finally, let's also"
+  ],
+  [
+   1873.1,
+   "look at some leaderboards. So if you"
+  ],
+  [
+   1874.8,
+   "look at this text to image arena, you"
+  ],
+  [
+   1876.9,
+   "can see that the latest GPT image 2.5 is"
+  ],
+  [
+   1879.5,
+   "ranked number one, just slightly above"
+  ],
+  [
+   1881.8,
+   "the previous GPT image 2. Same with"
+  ],
+  [
+   1884.0,
+   "image editing. So you can see that"
+  ],
+  [
+   1885.7,
+   "indeed 2.5 sunburst is ranked number"
+  ],
+  [
+   1888.0,
+   "one, much higher than the previous GPT"
+  ],
+  [
+   1890.1,
+   "image 2. All right, so that sums up my"
+  ],
+  [
+   1892.2,
+   "review of GPT image 2.5. This is"
+  ],
+  [
+   1895.3,
+   "definitely one of the best image models"
+  ],
+  [
+   1897.0,
+   "you can use right now, and you should be"
+  ],
+  [
+   1898.7,
+   "able to access this directly in chat"
+  ],
+  [
+   1900.6,
+   "GPT, even if you're on the free plan."
+  ],
+  [
+   1902.7,
+   "Let me know in the comments what you"
+  ],
+  [
+   1904.0,
+   "think of this. As always, I will be on"
+  ],
+  [
+   1906.2,
+   "the lookout for the top AI news and"
+  ],
+  [
+   1908.8,
+   "tools to share with you. So, if you"
+  ],
+  [
+   1910.7,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1912.7,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1914.8,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1917.4,
+   "happening in the world of AI every week."
+  ],
+  [
+   1919.3,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1921.8,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1923.8,
+   "uptodate with all that's going on in AI,"
+  ],
+  [
+   1926.8,
+   "be sure to subscribe to my free weekly"
+  ],
+  [
+   1929.4,
+   "newsletter. The link to that will be in"
+  ],
+  [
+   1931.2,
+   "the description below. Thanks for"
+  ],
+  [
+   1932.9,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1934.8,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GPT Image 2.5 release page",
@@ -170,7 +3855,26 @@
    "start": 0,
    "end": 60,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is currently the best image model in the world. OpenAI just released GPT Image 2.5 and in this video I'm going to test the hell out of it so you can see what it can and cannot do. Plus, of course, we're going to go over its specs, pricing, and where you can use it. Let's jump right in. First, it's important to keep in mind that all the Frontier image models can already do most generation and editing tasks. They can generate some super realistic images. They can also add, remove, or replace objects in an existing photo. They can help you resize or outpaint photos or colorize black and white photos or change the scene into a different artistic style. You can also easily microedit stuff like changing certain elements of an image or doing virtual tryons or clothes swapping or changing the lighting of a scene. This is all easy stuff and all the top image models can already do this. So, in this video, I'm going to use some way more challenging tests to push it to its limits. Before that though, let's go over some noteworthy new features of GPT"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341471,
+  "results": [
+   {
+    "does": "GPT Image 2.5 is OpenAI's state-of-the-art image model that generates and precisely edits images from text, sketches, and reference photos with sharper details and faster generation.",
+    "said": "Says it is currently the best image model in the world and will test it with challenging prompts beyond standard generation and editing. Notes frontier models already handle realistic images, object edits, outpainting, colorization, style changes, and virtual try-ons easily.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "image editing",
+     "image generation",
+     "gpt image 2.5",
+     "chatgpt images"
+    ],
+    "access": "freemium"
+   }
+  ]
+ }
 }

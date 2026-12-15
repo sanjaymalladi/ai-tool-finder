@@ -104,28 +104,3465 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/MImgH4KMtj8/hqdefault.jpg",
  "view_count": 817602,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "Deepseek did it again. They've released"
+  ],
+  [
+   2.8,
+   "a new model and not only is this among"
+  ],
+  [
+   5.4,
+   "the frontier models out there, but it's"
+  ],
+  [
+   7.6,
+   "also the most optimized, efficient, and"
+  ],
+  [
+   10.4,
+   "frictionless AI model we've seen so far."
+  ],
+  [
+   13.2,
+   "As always, not only have they open-"
+  ],
+  [
+   15.0,
+   "sourced the model, but they've also"
+  ],
+  [
+   16.8,
+   "released a technical paper on this. And"
+  ],
+  [
+   18.9,
+   "how they designed this is just really"
+  ],
+  [
+   20.9,
+   "unexpected and sometimes even seems"
+  ],
+  [
+   23.2,
+   "wrong. But once you understand the logic"
+  ],
+  [
+   25.2,
+   "behind everything, then it suddenly"
+  ],
+  [
+   27.2,
+   "becomes absolutely brilliant. In this"
+  ],
+  [
+   29.8,
+   "video, we're going to do a deep dive"
+  ],
+  [
+   31.4,
+   "into its design so that you can see how"
+  ],
+  [
+   33.8,
+   "genius and cracked this is. Now, this is"
+  ],
+  [
+   36.4,
+   "a super technical paper, but as always,"
+  ],
+  [
+   38.7,
+   "I'm going to break it down into simple"
+  ],
+  [
+   40.4,
+   "terms so that anyone can understand."
+  ],
+  [
+   42.6,
+   "Let's jump right in. Let's first set the"
+  ],
+  [
+   45.0,
+   "stage by reviewing the situation that"
+  ],
+  [
+   46.8,
+   "Deep Seek is in. Keep in mind that this"
+  ],
+  [
+   48.9,
+   "is just a small Chinese lab that does"
+  ],
+  [
+   51.2,
+   "not have nearly as much funding as"
+  ],
+  [
+   53.0,
+   "OpenAI. Their team is like dozens of"
+  ],
+  [
+   55.1,
+   "times smaller. Plus, they don't even"
+  ],
+  [
+   57.2,
+   "have access to the best Nvidia GPUs out"
+  ],
+  [
+   59.7,
+   "there, nor do they have a massive data"
+  ],
+  [
+   61.8,
+   "center. In fact, they are severely"
+  ],
+  [
+   64.2,
+   "constrained in terms of compute and"
+  ],
+  [
+   66.2,
+   "resources. Yet, they just released their"
+  ],
+  [
+   68.6,
+   "latest model, Deepseek V4.1 Flash, which"
+  ],
+  [
+   72.0,
+   "even matches the performance of Frontier"
+  ],
+  [
+   74.2,
+   "models, even though this is just a Flash"
+  ],
+  [
+   76.3,
+   "model. Plus, it's way faster and more"
+  ],
+  [
+   78.6,
+   "efficient. And get this, its memory"
+  ],
+  [
+   81.0,
+   "footprint is like over 400 times smaller"
+  ],
+  [
+   84.5,
+   "compared to the first generation. How on"
+  ],
+  [
+   86.8,
+   "earth did they pull this off? Well, to"
+  ],
+  [
+   89.0,
+   "understand the brilliance of their"
+  ],
+  [
+   90.4,
+   "solution, we first need to go over the"
+  ],
+  [
+   92.2,
+   "basics of what actually happens when you"
+  ],
+  [
+   94.6,
+   "use an AI model. It's actually broken"
+  ],
+  [
+   96.7,
+   "down into two different phases. The"
+  ],
+  [
+   98.9,
+   "first phase is called prefill. This is"
+  ],
+  [
+   101.2,
+   "basically when the AI reads your prompt"
+  ],
+  [
+   103.5,
+   "along with any other information or"
+  ],
+  [
+   105.4,
+   "documents you give it so it can"
+  ],
+  [
+   107.2,
+   "understand the context of everything"
+  ],
+  [
+   109.0,
+   "before it starts generating an answer."
+  ],
+  [
+   111.2,
+   "Specifically, your text is broken down"
+  ],
+  [
+   113.2,
+   "into smaller pieces called tokens which"
+  ],
+  [
+   115.5,
+   "are then passed through the AI model's"
+  ],
+  [
+   117.5,
+   "layers. In fact, each layer in the model"
+  ],
+  [
+   120.2,
+   "calculates two important sets of numbers"
+  ],
+  [
+   122.6,
+   "called keys and values for each token."
+  ],
+  [
+   125.3,
+   "These are stored in something called the"
+  ],
+  [
+   127.4,
+   "KV cache. You can think of this KV cache"
+  ],
+  [
+   130.1,
+   "as like the notes the model takes as it"
+  ],
+  [
+   132.2,
+   "reads through your information. Now the"
+  ],
+  [
+   134.3,
+   "second phase is the decode phase or the"
+  ],
+  [
+   137.1,
+   "writing phase. This is where the AI"
+  ],
+  [
+   139.1,
+   "starts generating your answer. Now"
+  ],
+  [
+   141.0,
+   "interestingly large language models"
+  ],
+  [
+   142.6,
+   "generate its answer one word or token at"
+  ],
+  [
+   145.1,
+   "a time. In order to do so, the model"
+  ],
+  [
+   147.3,
+   "needs to look at everything that came"
+  ],
+  [
+   149.0,
+   "before it to figure out the next most"
+  ],
+  [
+   150.9,
+   "probable word that should come next. And"
+  ],
+  [
+   153.0,
+   "to do that efficiently, it needs to"
+  ],
+  [
+   154.9,
+   "refer back to its notes that it took"
+  ],
+  [
+   157.2,
+   "during the reading phase. In other"
+  ],
+  [
+   158.8,
+   "words, it needs to look at all the KV"
+  ],
+  [
+   160.5,
+   "cache that it has created. This KV cache"
+  ],
+  [
+   163.0,
+   "lets the model quickly access the"
+  ],
+  [
+   164.8,
+   "relevant information without having to"
+  ],
+  [
+   166.7,
+   "recalculate the entire conversation from"
+  ],
+  [
+   169.0,
+   "scratch. To understand this a bit"
+  ],
+  [
+   170.7,
+   "better, here's a nice analogy. Think of"
+  ],
+  [
+   172.4,
+   "an AI model like a student watching a"
+  ],
+  [
+   174.6,
+   "really long lecture and then taking"
+  ],
+  [
+   176.4,
+   "notes along the way. Later, when the"
+  ],
+  [
+   178.5,
+   "student needs to answer a question about"
+  ],
+  [
+   180.1,
+   "the lecture, he doesn't need to replay"
+  ],
+  [
+   181.9,
+   "the entire lecture from the beginning."
+  ],
+  [
+   184.2,
+   "Instead, he can just refer back to his"
+  ],
+  [
+   185.8,
+   "notes. Well, you can think of the KV"
+  ],
+  [
+   187.8,
+   "cache like these notes. It gives the AI"
+  ],
+  [
+   190.3,
+   "a quick way to refer back to information"
+  ],
+  [
+   192.7,
+   "it has already processed without having"
+  ],
+  [
+   194.8,
+   "to recalculate everything from scratch."
+  ],
+  [
+   197.0,
+   "Now, here's the problem the industry is"
+  ],
+  [
+   199.2,
+   "facing right now. You see, for a short"
+  ],
+  [
+   201.3,
+   "prompt like this, everything works fine."
+  ],
+  [
+   203.6,
+   "The AI model can easily convert this"
+  ],
+  [
+   205.7,
+   "into a fairly small KV cache that fits"
+  ],
+  [
+   208.6,
+   "well within its active memory. But"
+  ],
+  [
+   210.8,
+   "here's the thing, the industry is now"
+  ],
+  [
+   212.6,
+   "focused on making AI handle really long"
+  ],
+  [
+   214.9,
+   "and complex tasks. We want to get AI"
+  ],
+  [
+   217.2,
+   "agents to work autonomously for hours or"
+  ],
+  [
+   220.2,
+   "even days. We want to give them a ton of"
+  ],
+  [
+   223.2,
+   "different documents or a huge codebase"
+  ],
+  [
+   225.2,
+   "to keep track of and keep working on for"
+  ],
+  [
+   227.4,
+   "a really long time. And in these"
+  ],
+  [
+   229.4,
+   "scenarios, the KV cache or the notes"
+  ],
+  [
+   231.8,
+   "that the AI has to take is going to be"
+  ],
+  [
+   233.8,
+   "massive. So going back to our analogy"
+  ],
+  [
+   236.2,
+   "now, instead of just watching one"
+  ],
+  [
+   238.2,
+   "lecture, the student has to watch weeks"
+  ],
+  [
+   240.2,
+   "and weeks of online lectures and take"
+  ],
+  [
+   242.5,
+   "notes on all of them. His notes will"
+  ],
+  [
+   244.6,
+   "start to pile up fast to the point where"
+  ],
+  [
+   246.5,
+   "they can't even fit on his desk anymore."
+  ],
+  [
+   248.7,
+   "They're going to fill up his entire room"
+  ],
+  [
+   250.4,
+   "and eventually he needs to like shove"
+  ],
+  [
+   252.2,
+   "his notes into filing cabinets in"
+  ],
+  [
+   254.8,
+   "another room down the hallway. And then"
+  ],
+  [
+   256.7,
+   "every time the student needs to answer a"
+  ],
+  [
+   258.7,
+   "question, he needs to dig through all"
+  ],
+  [
+   260.6,
+   "these huge piles of notes. Well, this"
+  ],
+  [
+   262.9,
+   "analogy is exactly what happens to an AI"
+  ],
+  [
+   265.3,
+   "when it needs to work with a ton of"
+  ],
+  [
+   267.0,
+   "information. You see, inside a GPU, you"
+  ],
+  [
+   269.7,
+   "have this high bandwidth memory or HBM."
+  ],
+  [
+   272.6,
+   "This is the incredibly fast memory"
+  ],
+  [
+   274.5,
+   "that's right next to the processor chip."
+  ],
+  [
+   276.7,
+   "It's really fast and easy to access. So,"
+  ],
+  [
+   278.8,
+   "it's kind of like the surface of a"
+  ],
+  [
+   280.3,
+   "student's desk in our analogy. any notes"
+  ],
+  [
+   282.8,
+   "that are sitting on this desk are"
+  ],
+  [
+   284.8,
+   "incredibly quick and easy to access. But"
+  ],
+  [
+   286.9,
+   "the desk space is limited. Well, high"
+  ],
+  [
+   289.0,
+   "bandwidth memory is exactly the same."
+  ],
+  [
+   291.3,
+   "There's limited space and it's also"
+  ],
+  [
+   292.9,
+   "extremely expensive. So when the KV"
+  ],
+  [
+   295.0,
+   "cache gets too big, this high bandwidth"
+  ],
+  [
+   297.4,
+   "memory gets full. So the computer has to"
+  ],
+  [
+   299.6,
+   "start storing this data somewhere else."
+  ],
+  [
+   301.5,
+   "For example, on solidstate drives or"
+  ],
+  [
+   303.8,
+   "SSDs which are outside the GPU. So, in"
+  ],
+  [
+   307.2,
+   "our analogy, it's like putting some of"
+  ],
+  [
+   309.1,
+   "the students notes into filing cabinets"
+  ],
+  [
+   311.4,
+   "in another room down the hallway. You"
+  ],
+  [
+   313.4,
+   "have much more storage space there, but"
+  ],
+  [
+   315.8,
+   "there's a trade-off. He needs to go to"
+  ],
+  [
+   317.6,
+   "the other room to grab the notes from a"
+  ],
+  [
+   319.5,
+   "cabinet, which takes much longer than if"
+  ],
+  [
+   321.6,
+   "it was just sitting in front of him on"
+  ],
+  [
+   323.3,
+   "his desk. So, similarly, SSDs, or these"
+  ],
+  [
+   325.8,
+   "solidstate drives outside the GPU, have"
+  ],
+  [
+   328.4,
+   "way more storage capacity, but they're"
+  ],
+  [
+   331.1,
+   "located further away from the GPU, and"
+  ],
+  [
+   333.2,
+   "the latency there is devastating. If the"
+  ],
+  [
+   335.8,
+   "KV cache needs to be stored there, well,"
+  ],
+  [
+   337.9,
+   "every time the AI needs to predict the"
+  ],
+  [
+   339.7,
+   "next word, it has to fetch data from the"
+  ],
+  [
+   342.3,
+   "SSD, pull it through the motherboard up"
+  ],
+  [
+   344.6,
+   "into its high bandwidth memory, and then"
+  ],
+  [
+   346.8,
+   "into the GPU processor. This data"
+  ],
+  [
+   349.2,
+   "transfer speed becomes the absolute"
+  ],
+  [
+   351.4,
+   "bottleneck. The processor is just"
+  ],
+  [
+   353.1,
+   "essentially sitting idle waiting for the"
+  ],
+  [
+   355.0,
+   "massive KV cache notes to travel through"
+  ],
+  [
+   357.7,
+   "the wires. So, to sum things up, there"
+  ],
+  [
+   359.8,
+   "are two major problems that current AI"
+  ],
+  [
+   362.2,
+   "systems are facing. One problem is"
+  ],
+  [
+   364.0,
+   "compute. The student is basically just"
+  ],
+  [
+   366.3,
+   "drowning in his own notes and it's"
+  ],
+  [
+   368.4,
+   "really hard for him to find things. The"
+  ],
+  [
+   370.3,
+   "second problem is speed. Because there"
+  ],
+  [
+   372.5,
+   "are so many notes, some of these notes"
+  ],
+  [
+   374.5,
+   "are stored in filing cabinets in another"
+  ],
+  [
+   376.6,
+   "room and the student needs to run back"
+  ],
+  [
+   378.3,
+   "and forth to fetch these notes and put"
+  ],
+  [
+   380.6,
+   "them on his desk which takes a ton of"
+  ],
+  [
+   382.4,
+   "time. So these are the limitations that"
+  ],
+  [
+   384.6,
+   "DeepS is facing. How on earth did they"
+  ],
+  [
+   387.2,
+   "tackle this? First of all, let's go over"
+  ],
+  [
+   389.1,
+   "the architecture of a normal large"
+  ],
+  [
+   391.2,
+   "language model. They use the transformer"
+  ],
+  [
+   393.5,
+   "architecture which is basically made up"
+  ],
+  [
+   395.4,
+   "of many layers. In fact, if you're"
+  ],
+  [
+   398.1,
+   "curious about how transformers actually"
+  ],
+  [
+   400.4,
+   "work under the hood, definitely see this"
+  ],
+  [
+   402.6,
+   "video where I do a full explainer. But"
+  ],
+  [
+   405.0,
+   "anyway, what happens is your prompt is"
+  ],
+  [
+   407.2,
+   "broken down into data that flows through"
+  ],
+  [
+   410.1,
+   "these layers of the transformer which"
+  ],
+  [
+   412.2,
+   "ultimately outputs the next most"
+  ],
+  [
+   413.9,
+   "probable word for its answer. And then"
+  ],
+  [
+   415.8,
+   "that word is appended back and then it's"
+  ],
+  [
+   418.0,
+   "run through the model again to predict"
+  ],
+  [
+   420.0,
+   "the next most probable word. and then"
+  ],
+  [
+   421.6,
+   "this loops again until it generates your"
+  ],
+  [
+   423.7,
+   "final answer. Now, each layer that it"
+  ],
+  [
+   425.7,
+   "goes through generates its own notes or"
+  ],
+  [
+   428.2,
+   "KV cache. And all of this must be stored"
+  ],
+  [
+   430.5,
+   "somewhere. This often takes up a lot of"
+  ],
+  [
+   432.5,
+   "space. So, not only does it fill up the"
+  ],
+  [
+   434.2,
+   "high bandwidth memory, but it also"
+  ],
+  [
+   435.7,
+   "spills over to SSDs that are outside the"
+  ],
+  [
+   438.6,
+   "GPU. Well, the architecture from this"
+  ],
+  [
+   441.0,
+   "new deepse has many layers. But here's"
+  ],
+  [
+   443.2,
+   "the really unusual part. They split this"
+  ],
+  [
+   445.4,
+   "into two halves. There's a causal"
+  ],
+  [
+   447.6,
+   "encoder component and then there's a"
+  ],
+  [
+   449.6,
+   "decoder component. This already looks"
+  ],
+  [
+   451.8,
+   "completely different from a standard"
+  ],
+  [
+   453.4,
+   "transformer model. And here's how it"
+  ],
+  [
+   455.4,
+   "works. During the prefill phase, again,"
+  ],
+  [
+   457.7,
+   "this is where the AI is reading your"
+  ],
+  [
+   459.5,
+   "prompt and all the information you give"
+  ],
+  [
+   461.2,
+   "it. The last half is essentially turned"
+  ],
+  [
+   463.4,
+   "off. They just do nothing. And then the"
+  ],
+  [
+   465.4,
+   "first half of the layers do all the"
+  ],
+  [
+   467.3,
+   "heavy lifting. They read everything."
+  ],
+  [
+   469.5,
+   "They build the contextual understanding"
+  ],
+  [
+   471.3,
+   "and they generate what's called the"
+  ],
+  [
+   473.0,
+   "global KV cache. After reading"
+  ],
+  [
+   475.2,
+   "everything, then the last half basically"
+  ],
+  [
+   477.6,
+   "generates the answer. it does the"
+  ],
+  [
+   479.5,
+   "writing or the decoding phase. The thing"
+  ],
+  [
+   482.0,
+   "is it still needs to know the context in"
+  ],
+  [
+   484.5,
+   "order to do the writing right to predict"
+  ],
+  [
+   486.1,
+   "the next word. So you might be wondering"
+  ],
+  [
+   487.9,
+   "if it doesn't generate the KV cache"
+  ],
+  [
+   489.9,
+   "itself, how does it understand the"
+  ],
+  [
+   491.6,
+   "context? Here's why this design is so"
+  ],
+  [
+   493.8,
+   "genius. Instead of having to read"
+  ],
+  [
+   495.6,
+   "everything itself, it just looks at the"
+  ],
+  [
+   497.5,
+   "output from the last layer of this"
+  ],
+  [
+   499.9,
+   "encoder component. In other words, it"
+  ],
+  [
+   502.1,
+   "borrows the completed global KV cache"
+  ],
+  [
+   504.8,
+   "directly from the end of this encoder"
+  ],
+  [
+   507.1,
+   "block. Now, this is quite a shocking and"
+  ],
+  [
+   509.3,
+   "unexpected design because if they did"
+  ],
+  [
+   511.4,
+   "this, if half its brain basically"
+  ],
+  [
+   513.5,
+   "skipped the reading part, doesn't it"
+  ],
+  [
+   515.2,
+   "lose some understanding of the context,"
+  ],
+  [
+   517.4,
+   "which would make its answer worse? Well,"
+  ],
+  [
+   519.5,
+   "that's the exact risk of this"
+  ],
+  [
+   521.4,
+   "architecture. And that's why it took"
+  ],
+  [
+   523.4,
+   "incredible engineering to balance."
+  ],
+  [
+   525.5,
+   "What's fascinating here is that this"
+  ],
+  [
+   527.2,
+   "last half, this decoder component,"
+  ],
+  [
+   529.2,
+   "doesn't really entirely skip reading. It"
+  ],
+  [
+   531.4,
+   "just skips calculating the global"
+  ],
+  [
+   533.4,
+   "context. In other words, the global KV"
+  ],
+  [
+   535.8,
+   "cache, but it still computes the local"
+  ],
+  [
+   537.8,
+   "context for itself. Now, you might be"
+  ],
+  [
+   539.9,
+   "wondering, what's the difference between"
+  ],
+  [
+   541.7,
+   "global and local context here? Well,"
+  ],
+  [
+   544.0,
+   "global context is basically all the"
+  ],
+  [
+   546.2,
+   "information that was given to it plus"
+  ],
+  [
+   548.1,
+   "your prompt and everything else"
+  ],
+  [
+   549.5,
+   "attached. It's basically all the notes"
+  ],
+  [
+   551.4,
+   "that the student took after watching"
+  ],
+  [
+   553.0,
+   "weeks and weeks of lectures. In"
+  ],
+  [
+   554.9,
+   "contrast, the local context is just the"
+  ],
+  [
+   557.2,
+   "immediate context of the sentence the AI"
+  ],
+  [
+   559.8,
+   "is currently writing. In other words,"
+  ],
+  [
+   561.4,
+   "what's directly relevant to the next"
+  ],
+  [
+   563.5,
+   "word that it needs to output. You'll see"
+  ],
+  [
+   566.0,
+   "this decoder component doesn't calculate"
+  ],
+  [
+   568.6,
+   "any global KV cache, but instead it uses"
+  ],
+  [
+   571.4,
+   "something called a sliding window"
+  ],
+  [
+   573.5,
+   "attention to pay extremely close"
+  ],
+  [
+   575.7,
+   "attention to the most recent tokens"
+  ],
+  [
+   577.8,
+   "only, but not everything before it. And"
+  ],
+  [
+   579.8,
+   "it turns out that this design works"
+  ],
+  [
+   581.5,
+   "pretty well. Here's a nice analogy to"
+  ],
+  [
+   583.7,
+   "wrap your head around this. Imagine a"
+  ],
+  [
+   585.8,
+   "company where they need to analyze"
+  ],
+  [
+   587.6,
+   "thousands of pages of financial reports."
+  ],
+  [
+   590.3,
+   "Well, they would first get junior"
+  ],
+  [
+   592.0,
+   "analysts to read every single page and"
+  ],
+  [
+   594.2,
+   "crunch out the numbers, do the data"
+  ],
+  [
+   595.8,
+   "analysis, and then write a very dense"
+  ],
+  [
+   597.9,
+   "and accurate executive summary. Well,"
+  ],
+  [
+   599.9,
+   "these junior analysts are basically like"
+  ],
+  [
+   602.1,
+   "the first half of the model. And then"
+  ],
+  [
+   604.2,
+   "this executive summary is like the"
+  ],
+  [
+   606.0,
+   "output at the end. They then hand the"
+  ],
+  [
+   607.9,
+   "summary to the senior executives, which"
+  ],
+  [
+   610.2,
+   "are like the decoder layers. These"
+  ],
+  [
+   612.7,
+   "senior executives absolutely do not read"
+  ],
+  [
+   615.6,
+   "the original thousands of pages."
+  ],
+  [
+   617.8,
+   "Instead, they just rely on the executive"
+  ],
+  [
+   620.0,
+   "summary provided by the juniors. But"
+  ],
+  [
+   621.9,
+   "when it comes time to sign off on"
+  ],
+  [
+   623.5,
+   "something, then these senior executives"
+  ],
+  [
+   625.6,
+   "put on their reading glasses and"
+  ],
+  [
+   627.2,
+   "scrutinize the exact wording of the page"
+  ],
+  [
+   629.9,
+   "sitting right in front of them. That's"
+  ],
+  [
+   631.8,
+   "basically the local context. The senior"
+  ],
+  [
+   634.2,
+   "executives rely on this global summary"
+  ],
+  [
+   637.0,
+   "for direction, but they mostly focus"
+  ],
+  [
+   639.6,
+   "locally on the page in front of them for"
+  ],
+  [
+   642.0,
+   "execution. And by structuring the model"
+  ],
+  [
+   643.8,
+   "this way, DeepC completely bypasses the"
+  ],
+  [
+   646.3,
+   "need for basically half of the model to"
+  ],
+  [
+   648.9,
+   "generate its own massive KV cache notes."
+  ],
+  [
+   651.7,
+   "And this is a huge deal. It essentially"
+  ],
+  [
+   653.8,
+   "slashes the compute required to read"
+  ],
+  [
+   656.1,
+   "things by half. Now, reducing the"
+  ],
+  [
+   658.2,
+   "compute is great, but we still have the"
+  ],
+  [
+   660.6,
+   "problem of memory, right? It's still"
+  ],
+  [
+   662.3,
+   "generating these massive KV cache notes"
+  ],
+  [
+   664.5,
+   "whether it's global or local and these"
+  ],
+  [
+   666.9,
+   "are like overflowing on the student's"
+  ],
+  [
+   669.2,
+   "desk and he's forced to like store these"
+  ],
+  [
+   671.5,
+   "excess notes in filing cabinets in"
+  ],
+  [
+   673.4,
+   "another room. How on earth can we reduce"
+  ],
+  [
+   675.5,
+   "these massive piles of notes? And this"
+  ],
+  [
+   677.9,
+   "brings us to one of the most fascinating"
+  ],
+  [
+   679.9,
+   "parts of DeepS's new design. And this"
+  ],
+  [
+   682.3,
+   "part is just brilliant. In fact, let me"
+  ],
+  [
+   684.6,
+   "show you the results first so you can"
+  ],
+  [
+   686.3,
+   "see how insane this is. If you do any"
+  ],
+  [
+   689.0,
+   "kind of content creation, definitely"
+  ],
+  [
+   690.8,
+   "check out Luma, the sponsor of this"
+  ],
+  [
+   692.9,
+   "video. Think of it as a creative AI"
+  ],
+  [
+   695.3,
+   "agent that works alongside you through"
+  ],
+  [
+   697.5,
+   "your entire creative process. Instead of"
+  ],
+  [
+   699.8,
+   "just giving you the results of a single"
+  ],
+  [
+   701.6,
+   "prompt, I can access the best image and"
+  ],
+  [
+   704.5,
+   "video models out there. And the nice"
+  ],
+  [
+   706.4,
+   "thing is instead of manually jumping"
+  ],
+  [
+   708.3,
+   "between these tools, I can just get Luma"
+  ],
+  [
+   710.6,
+   "agents to autonomously do entire"
+  ],
+  [
+   712.6,
+   "workflows for me. It can develop the"
+  ],
+  [
+   714.5,
+   "concept, generate the visuals and shape"
+  ],
+  [
+   716.3,
+   "the project all within the same"
+  ],
+  [
+   718.0,
+   "workspace. For example, I can get it to"
+  ],
+  [
+   720.6,
+   "generate a brand kit for me, design"
+  ],
+  [
+   722.5,
+   "different products, and generate other"
+  ],
+  [
+   724.2,
+   "marketing assets all inside the same"
+  ],
+  [
+   726.6,
+   "project. And if I need to edit"
+  ],
+  [
+   728.1,
+   "something, I can just prompt the agent"
+  ],
+  [
+   729.8,
+   "to refine the results iteratively. One"
+  ],
+  [
+   731.8,
+   "of the most powerful features is Luma"
+  ],
+  [
+   733.8,
+   "skills. You can basically create"
+  ],
+  [
+   735.8,
+   "reusable skills for workflows you use"
+  ],
+  [
+   738.2,
+   "all the time. Basically, you give Luma a"
+  ],
+  [
+   740.7,
+   "set of instructions once and then you"
+  ],
+  [
+   742.8,
+   "can run that same workflow on different"
+  ],
+  [
+   744.6,
+   "assets whenever you want. For example, I"
+  ],
+  [
+   747.0,
+   "can create a skill where I can input any"
+  ],
+  [
+   749.0,
+   "product photo and it'll output some UGC"
+  ],
+  [
+   751.4,
+   "videos of an influencer talking about"
+  ],
+  [
+   753.3,
+   "the product. Or here's another example"
+  ],
+  [
+   755.4,
+   "of a skill where I can upload a product"
+  ],
+  [
+   757.4,
+   "photo and it'll generate a 360° orbit"
+  ],
+  [
+   760.3,
+   "view like this. Luma basically gives you"
+  ],
+  [
+   763.0,
+   "an intelligent creative co-pilot that"
+  ],
+  [
+   765.2,
+   "can autonomously carry out your"
+  ],
+  [
+   766.9,
+   "workflows. Whether you're creating"
+  ],
+  [
+   768.5,
+   "marketing campaigns, branded content,"
+  ],
+  [
+   770.6,
+   "product visuals, or social media"
+  ],
+  [
+   772.3,
+   "content, Luma is one of the best"
+  ],
+  [
+   774.1,
+   "platforms you can use. Try Luma today"
+  ],
+  [
+   776.6,
+   "using the link in the description below"
+  ],
+  [
+   778.3,
+   "or by scanning the QR code here. If you"
+  ],
+  [
+   780.9,
+   "compare the global KV cache size per"
+  ],
+  [
+   783.6,
+   "token, which is basically the size of"
+  ],
+  [
+   785.4,
+   "the notes the student has to take,"
+  ],
+  [
+   787.3,
+   "DeepSeek V1 is almost 390,000"
+  ],
+  [
+   790.9,
+   "bytes. Now, if you fast forward just a"
+  ],
+  [
+   792.9,
+   "few generations to this latest V4.1"
+  ],
+  [
+   795.6,
+   "Flash, it's only 890 bytes per token."
+  ],
+  [
+   798.6,
+   "They basically shrunk the size of the"
+  ],
+  [
+   800.4,
+   "notes down by like 437 times, which is"
+  ],
+  [
+   804.4,
+   "crazy. Even if you compare this to the"
+  ],
+  [
+   806.4,
+   "previous DeepSseek V4 Flash, this one"
+  ],
+  [
+   809.0,
+   "still required like 3,500 bytes per"
+  ],
+  [
+   811.7,
+   "token. So, this new update is like"
+  ],
+  [
+   813.5,
+   "almost four times smaller than the"
+  ],
+  [
+   815.5,
+   "previous generation. But here's the"
+  ],
+  [
+   817.4,
+   "challenge to all of this. How can you"
+  ],
+  [
+   819.2,
+   "compress these notes so much without"
+  ],
+  [
+   821.3,
+   "losing the meaning? How can you still"
+  ],
+  [
+   823.0,
+   "maintain the AI model's understanding of"
+  ],
+  [
+   825.0,
+   "everything? Well, Deepseek used a"
+  ],
+  [
+   827.0,
+   "mechanism called compressed sparse"
+  ],
+  [
+   829.0,
+   "attention 2 or CSA2. To understand this,"
+  ],
+  [
+   832.1,
+   "let's first review how a normal"
+  ],
+  [
+   833.8,
+   "transformer model works. Each layer in"
+  ],
+  [
+   836.0,
+   "the model has to calculate its own KV"
+  ],
+  [
+   838.2,
+   "cache. In other words, it has to make"
+  ],
+  [
+   839.8,
+   "its own nodes. Conceptually, you can"
+  ],
+  [
+   841.8,
+   "think of each layer as focusing on"
+  ],
+  [
+   843.8,
+   "different things. For example, some"
+  ],
+  [
+   845.7,
+   "layers might focus on certain patterns,"
+  ],
+  [
+   847.5,
+   "while others focus on things like"
+  ],
+  [
+   849.2,
+   "grammar or relationships between ideas"
+  ],
+  [
+   851.7,
+   "or the broader meaning of the text. Now,"
+  ],
+  [
+   854.0,
+   "with all these layers each making their"
+  ],
+  [
+   856.2,
+   "own notes, you can see how the total"
+  ],
+  [
+   858.0,
+   "size of the KV cache could become really"
+  ],
+  [
+   860.5,
+   "hard to manage. And if each layer has to"
+  ],
+  [
+   863.0,
+   "calculate its own notes, you can see how"
+  ],
+  [
+   864.9,
+   "things could become redundant. Well,"
+  ],
+  [
+   866.9,
+   "this new CSA2 mechanism by DeepSeek"
+  ],
+  [
+   870.1,
+   "completely shatters this redundancy. It"
+  ],
+  [
+   872.6,
+   "introduces the concept of extreme"
+  ],
+  [
+   874.5,
+   "sharing. So instead of creating new"
+  ],
+  [
+   876.5,
+   "notes from scratch every time, each"
+  ],
+  [
+   878.6,
+   "layer could use three different"
+  ],
+  [
+   880.3,
+   "operating modes. Full mode, reindex"
+  ],
+  [
+   882.7,
+   "mode, and reuse. Let's go over each one."
+  ],
+  [
+   885.5,
+   "So if the layer is in full mode, it has"
+  ],
+  [
+   887.7,
+   "to do all the hard work. It has to"
+  ],
+  [
+   889.3,
+   "create brand new notes from scratch. In"
+  ],
+  [
+   891.6,
+   "other words, it needs to make the full"
+  ],
+  [
+   893.1,
+   "KV cache. But here's the important part."
+  ],
+  [
+   895.8,
+   "It also creates an index for future"
+  ],
+  [
+   898.6,
+   "layers to search these notes. Think of"
+  ],
+  [
+   900.6,
+   "the index like a guide or map or like a"
+  ],
+  [
+   903.4,
+   "table of contents. Other layers can just"
+  ],
+  [
+   905.5,
+   "look at this table of contents to figure"
+  ],
+  [
+   907.2,
+   "out where exactly to search in the notes"
+  ],
+  [
+   909.7,
+   "instead of trying to read the whole"
+  ],
+  [
+   911.0,
+   "thing from start to finish. So this"
+  ],
+  [
+   912.9,
+   "makes it way faster to search for"
+  ],
+  [
+   914.8,
+   "information. Another mode is called"
+  ],
+  [
+   916.7,
+   "reindex. And here's where the efficiency"
+  ],
+  [
+   919.0,
+   "kicks in. If the layer is in reindex"
+  ],
+  [
+   921.4,
+   "mode, it just reuses the notes or in"
+  ],
+  [
+   923.7,
+   "other words the KV cache from a layer in"
+  ],
+  [
+   925.7,
+   "full mode. It doesn't create its own"
+  ],
+  [
+   927.4,
+   "notes from scratch. But what it does do"
+  ],
+  [
+   929.6,
+   "is create a new index from scratch."
+  ],
+  [
+   931.9,
+   "Again, think of this as like creating a"
+  ],
+  [
+   933.8,
+   "guide or a new table of contents that"
+  ],
+  [
+   936.0,
+   "searches the same notes as before, but"
+  ],
+  [
+   938.1,
+   "highlights completely different parts."
+  ],
+  [
+   940.0,
+   "For example, let's say you're giving the"
+  ],
+  [
+   941.5,
+   "AI a ton of information about the"
+  ],
+  [
+   943.5,
+   "history of the world. The full layer"
+  ],
+  [
+   945.4,
+   "could make an index about things in"
+  ],
+  [
+   947.2,
+   "chronological order, which might look"
+  ],
+  [
+   949.0,
+   "like this. A reindexed layer would take"
+  ],
+  [
+   951.4,
+   "the exact same notes, but give it a"
+  ],
+  [
+   953.9,
+   "completely different table of contents."
+  ],
+  [
+   955.7,
+   "For example, instead of chronological"
+  ],
+  [
+   957.5,
+   "events, it could be themes across time"
+  ],
+  [
+   959.9,
+   "or it could be different technological"
+  ],
+  [
+   961.8,
+   "breakthroughs. It's basically like"
+  ],
+  [
+   963.4,
+   "mapping different paths through the same"
+  ],
+  [
+   965.4,
+   "notes. So that's the reindex mode. And"
+  ],
+  [
+   967.8,
+   "then finally, we have the third mode,"
+  ],
+  [
+   969.8,
+   "which is maximum efficiency. And this is"
+  ],
+  [
+   972.2,
+   "the reuse mode. If the layer has this"
+  ],
+  [
+   975.0,
+   "mode, it exerts almost zero memory"
+  ],
+  [
+   977.8,
+   "effort. It just reuses the notes from"
+  ],
+  [
+   979.7,
+   "the full layer as well as the indices"
+  ],
+  [
+   981.8,
+   "from either the full layer or the"
+  ],
+  [
+   983.5,
+   "reindexed layers. It doesn't write any"
+  ],
+  [
+   985.7,
+   "new notes, nor does it create any new"
+  ],
+  [
+   987.9,
+   "table of contents. It just takes"
+  ],
+  [
+   989.8,
+   "information that's already available to"
+  ],
+  [
+   991.8,
+   "it. And with this design, with these"
+  ],
+  [
+   994.4,
+   "different modes, each layer doesn't have"
+  ],
+  [
+   996.5,
+   "to store as much notes. The total size"
+  ],
+  [
+   998.6,
+   "of these notes is reduced significantly"
+  ],
+  [
+   1001.0,
+   "because some of these layers don't even"
+  ],
+  [
+   1002.5,
+   "need to create new notes at all. They're"
+  ],
+  [
+   1004.6,
+   "just reusing notes and indices from"
+  ],
+  [
+   1006.8,
+   "previous layers. But wait, this ain't"
+  ],
+  [
+   1009.3,
+   "all. Deepseek takes this one step"
+  ],
+  [
+   1011.6,
+   "further. They've added something called"
+  ],
+  [
+   1013.5,
+   "a hierarchical sparse indexer. And"
+  ],
+  [
+   1015.9,
+   "here's how it works. You see, in the"
+  ],
+  [
+   1017.8,
+   "last half of the model, this is the"
+  ],
+  [
+   1019.7,
+   "decoder part. The very first layer acts"
+  ],
+  [
+   1022.2,
+   "kind of like a gatekeeper. It scans all"
+  ],
+  [
+   1024.4,
+   "the global notes from the previous"
+  ],
+  [
+   1027.0,
+   "layer. Remember, this is also called the"
+  ],
+  [
+   1028.7,
+   "global KV cache and it generates a"
+  ],
+  [
+   1030.9,
+   "candidate pool. Think of this like a"
+  ],
+  [
+   1032.8,
+   "short list. Basically, from those piles"
+  ],
+  [
+   1035.0,
+   "and piles of notes, it figures out just"
+  ],
+  [
+   1037.1,
+   "the most relevant concepts."
+  ],
+  [
+   1039.1,
+   "Specifically, out of a million tokens,"
+  ],
+  [
+   1041.2,
+   "it only selects around 16,000 that are"
+  ],
+  [
+   1044.1,
+   "the most relevant. Everything beyond it"
+  ],
+  [
+   1046.2,
+   "is basically ignored and then all the"
+  ],
+  [
+   1048.2,
+   "subsequent layers are forbidden to"
+  ],
+  [
+   1050.3,
+   "search for anything else in the notes."
+  ],
+  [
+   1052.5,
+   "So, this drastically narrows the"
+  ],
+  [
+   1054.4,
+   "universe of possible answers right at"
+  ],
+  [
+   1056.3,
+   "the start of the writing phase. Now,"
+  ],
+  [
+   1058.3,
+   "obviously, as you may expect, if we"
+  ],
+  [
+   1060.6,
+   "restrict the AI's search space like"
+  ],
+  [
+   1062.4,
+   "this, it might hallucinate or miss"
+  ],
+  [
+   1064.5,
+   "important details, right? its response"
+  ],
+  [
+   1066.3,
+   "will become dumber if it doesn't look at"
+  ],
+  [
+   1068.2,
+   "everything. But here's the genius behind"
+  ],
+  [
+   1070.2,
+   "this. Deepseek was able to make it work"
+  ],
+  [
+   1072.5,
+   "by training the model to build these"
+  ],
+  [
+   1074.4,
+   "candidates with such high accuracy that"
+  ],
+  [
+   1076.5,
+   "the later layers don't even notice the"
+  ],
+  [
+   1078.7,
+   "rest of the info is missing. The"
+  ],
+  [
+   1080.3,
+   "elegance of their engineering is just"
+  ],
+  [
+   1082.5,
+   "profound. Let's take a moment to"
+  ],
+  [
+   1084.4,
+   "appreciate what they did here. They"
+  ],
+  [
+   1086.2,
+   "don't have the best Nvidia GPUs. They"
+  ],
+  [
+   1088.2,
+   "don't have the biggest data center in"
+  ],
+  [
+   1089.6,
+   "the world. Heck, they're pretty starved"
+  ],
+  [
+   1091.3,
+   "for compute. So instead of focusing on"
+  ],
+  [
+   1093.4,
+   "the hardware side, they completely"
+  ],
+  [
+   1095.0,
+   "optimized the software part so the"
+  ],
+  [
+   1097.1,
+   "hardware doesn't have to work so hard."
+  ],
+  [
+   1099.3,
+   "And we ain't done yet. You see, all this"
+  ],
+  [
+   1102.0,
+   "intense optimization also led to some"
+  ],
+  [
+   1104.5,
+   "additional issues they had to fix."
+  ],
+  [
+   1106.3,
+   "Remember this sliding window attention"
+  ],
+  [
+   1108.4,
+   "mechanism we talked about earlier. This"
+  ],
+  [
+   1110.3,
+   "is where the senior executive doesn't"
+  ],
+  [
+   1112.3,
+   "read everything, but when he signs off"
+  ],
+  [
+   1114.2,
+   "on something, he has to look really"
+  ],
+  [
+   1115.7,
+   "closely at all the information on the"
+  ],
+  [
+   1117.6,
+   "page in front of him. Well, this sliding"
+  ],
+  [
+   1119.8,
+   "window attention is the AI's hyper local"
+  ],
+  [
+   1122.7,
+   "short-term memory. And according to the"
+  ],
+  [
+   1124.5,
+   "paper, this hyper local memory was"
+  ],
+  [
+   1126.9,
+   "actually causing a huge storage problem."
+  ],
+  [
+   1129.5,
+   "You see, when a user has a conversation"
+  ],
+  [
+   1131.5,
+   "with the AI over multiple turns. In"
+  ],
+  [
+   1134.2,
+   "other words, when you say something, the"
+  ],
+  [
+   1135.6,
+   "AI replies and then you reply back and"
+  ],
+  [
+   1137.8,
+   "so on. The AI has to save this local"
+  ],
+  [
+   1140.4,
+   "context of every single turn into its"
+  ],
+  [
+   1143.1,
+   "SSD so it won't forget the flow of the"
+  ],
+  [
+   1145.8,
+   "conversation. And this constant saving"
+  ],
+  [
+   1147.9,
+   "of short-term local memory was"
+  ],
+  [
+   1149.9,
+   "completely clogging the hard drives."
+  ],
+  [
+   1152.0,
+   "Going back to our analogy, this is like"
+  ],
+  [
+   1154.0,
+   "filling up all the cabinets in the other"
+  ],
+  [
+   1155.9,
+   "room down the hall. Now, when you cache"
+  ],
+  [
+   1158.0,
+   "data, it means you save it in a"
+  ],
+  [
+   1160.2,
+   "temporary location so you can retrieve"
+  ],
+  [
+   1162.3,
+   "it quickly later, right? But if it gets"
+  ],
+  [
+   1164.3,
+   "too big and these notes are located in"
+  ],
+  [
+   1166.6,
+   "cabinets in another room, well, fetching"
+  ],
+  [
+   1169.0,
+   "this information gets super slow. the"
+  ],
+  [
+   1171.1,
+   "student needs to run down the hallway to"
+  ],
+  [
+   1173.4,
+   "the other room to grab the notes and"
+  ],
+  [
+   1175.2,
+   "then place them back on his desk. So,"
+  ],
+  [
+   1177.3,
+   "DeepSeek recognized this issue and their"
+  ],
+  [
+   1180.4,
+   "solution was something called SWA"
+  ],
+  [
+   1182.6,
+   "bounded replay. And this is probably the"
+  ],
+  [
+   1184.6,
+   "most unexpected and shocking part of"
+  ],
+  [
+   1187.0,
+   "their new design. Their solution to this"
+  ],
+  [
+   1189.1,
+   "local memory clogging up the hard drives"
+  ],
+  [
+   1191.1,
+   "is to simply delete it. They literally"
+  ],
+  [
+   1193.4,
+   "deleted the AI's short-term memory"
+  ],
+  [
+   1195.4,
+   "completely. So, when the AI finishes"
+  ],
+  [
+   1197.5,
+   "generating its reply to you, its local"
+  ],
+  [
+   1199.8,
+   "memory just evaporates into thin air. As"
+  ],
+  [
+   1202.3,
+   "you can imagine, if we delete its"
+  ],
+  [
+   1204.2,
+   "short-term memory, shouldn't it become"
+  ],
+  [
+   1206.2,
+   "like completely disoriented? Wouldn't it"
+  ],
+  [
+   1208.4,
+   "lose track of what's going on? Well,"
+  ],
+  [
+   1210.5,
+   "that's what we would expect. So, what"
+  ],
+  [
+   1212.4,
+   "Deep Seek did was they basically got the"
+  ],
+  [
+   1214.6,
+   "AI to recalculate the last parts of the"
+  ],
+  [
+   1217.2,
+   "conversation instantly, specifically the"
+  ],
+  [
+   1219.4,
+   "last 128 tokens of the conversation. In"
+  ],
+  [
+   1221.9,
+   "other words, they forced it to generate"
+  ],
+  [
+   1223.5,
+   "the most immediate new notes from"
+  ],
+  [
+   1225.6,
+   "scratch right on the spot every single"
+  ],
+  [
+   1227.4,
+   "time. This sounds so counterintuitive,"
+  ],
+  [
+   1229.8,
+   "right? I just spent the past few minutes"
+  ],
+  [
+   1231.4,
+   "in this video explaining how they tried"
+  ],
+  [
+   1233.2,
+   "to reduce the compute and split the"
+  ],
+  [
+   1235.3,
+   "brain into halves to avoid generating"
+  ],
+  [
+   1237.6,
+   "and reading so many notes. But now, if"
+  ],
+  [
+   1239.8,
+   "we get this AI to recalculate this last"
+  ],
+  [
+   1242.6,
+   "part of the conversation every time,"
+  ],
+  [
+   1244.6,
+   "wouldn't this be incredibly inefficient?"
+  ],
+  [
+   1246.9,
+   "Doesn't this slow everything down? Well,"
+  ],
+  [
+   1249.0,
+   "here's where DeepSseek gives us a"
+  ],
+  [
+   1251.1,
+   "masterclass in efficiency. Let's walk"
+  ],
+  [
+   1253.5,
+   "through the trade-off here. You kind of"
+  ],
+  [
+   1255.2,
+   "have two possible ways to handle this"
+  ],
+  [
+   1257.2,
+   "short-term memory. The first way is the"
+  ],
+  [
+   1259.4,
+   "normal way where we take data from the"
+  ],
+  [
+   1261.5,
+   "GPU, we push it through the motherboard"
+  ],
+  [
+   1263.8,
+   "and write it into a hard drive. And"
+  ],
+  [
+   1266.1,
+   "later, when it needs to use this shorter"
+  ],
+  [
+   1268.4,
+   "memory, it needs to search for it, pull"
+  ],
+  [
+   1270.2,
+   "it back up through the motherboard and"
+  ],
+  [
+   1271.9,
+   "into the GPU processor. This is super"
+  ],
+  [
+   1274.2,
+   "slow because you're physically moving"
+  ],
+  [
+   1275.9,
+   "data across this distance. Now, the"
+  ],
+  [
+   1278.4,
+   "second way is to just use the raw power"
+  ],
+  [
+   1280.6,
+   "of a modern GPU to simply recalculate"
+  ],
+  [
+   1283.0,
+   "its short-term memory. In other words,"
+  ],
+  [
+   1284.9,
+   "just rewrite the most recent and"
+  ],
+  [
+   1286.6,
+   "relevant notes from scratch. And for a"
+  ],
+  [
+   1288.7,
+   "modern GPU, just crunching like 128"
+  ],
+  [
+   1291.5,
+   "tokens is just a microscond operation"
+  ],
+  [
+   1293.8,
+   "that barely takes up any time or power."
+  ],
+  [
+   1296.4,
+   "So, doing the math is actually much"
+  ],
+  [
+   1298.5,
+   "faster than trying to transfer this data"
+  ],
+  [
+   1301.0,
+   "back and forth from the SSD. The Deep"
+  ],
+  [
+   1303.5,
+   "Seek team realized that saving this"
+  ],
+  [
+   1305.7,
+   "short-term memory to the hard drive was"
+  ],
+  [
+   1307.4,
+   "just a massive waste of a really slow"
+  ],
+  [
+   1309.6,
+   "resource. By completely removing the"
+  ],
+  [
+   1311.6,
+   "step and just getting the GPU to quickly"
+  ],
+  [
+   1313.9,
+   "recalculate everything on the fly, not"
+  ],
+  [
+   1315.8,
+   "only does it make things faster, but it"
+  ],
+  [
+   1317.4,
+   "also freed up a ton of storage space."
+  ],
+  [
+   1320.1,
+   "Let's review what we've gone over so"
+  ],
+  [
+   1321.8,
+   "far. Deepseek used this sliding window"
+  ],
+  [
+   1324.2,
+   "attention to focus on the most immediate"
+  ],
+  [
+   1326.6,
+   "bits of information. They also split the"
+  ],
+  [
+   1329.1,
+   "model in half and then used hierarchical"
+  ],
+  [
+   1331.4,
+   "sparse indexing to significantly reduce"
+  ],
+  [
+   1334.2,
+   "the number of notes that the final"
+  ],
+  [
+   1336.0,
+   "layers need to process. They also forced"
+  ],
+  [
+   1338.2,
+   "some of the layers to just reuse"
+  ],
+  [
+   1340.2,
+   "existing notes, which helps lower"
+  ],
+  [
+   1342.2,
+   "compute. And then finally, they also"
+  ],
+  [
+   1344.1,
+   "completely removed its short-term memory"
+  ],
+  [
+   1346.2,
+   "to save hard drive space. But guess"
+  ],
+  [
+   1348.2,
+   "what? We're not done yet. So DeepS also"
+  ],
+  [
+   1351.1,
+   "added some additional components that"
+  ],
+  [
+   1353.3,
+   "support the main architecture. One of"
+  ],
+  [
+   1355.1,
+   "them is called the single pass MHC. Now,"
+  ],
+  [
+   1357.9,
+   "to understand why this matters or what"
+  ],
+  [
+   1360.0,
+   "this is, you first need to know that"
+  ],
+  [
+   1361.8,
+   "running an AI model isn't just about"
+  ],
+  [
+   1363.8,
+   "doing a huge amount of math. It's also"
+  ],
+  [
+   1366.4,
+   "about constantly moving data around."
+  ],
+  [
+   1368.5,
+   "When one part of the model performs"
+  ],
+  [
+   1370.2,
+   "calculations, it often produces"
+  ],
+  [
+   1372.0,
+   "intermediate values that the next part"
+  ],
+  [
+   1374.0,
+   "of the model needs to use. Normally, you"
+  ],
+  [
+   1376.2,
+   "might need to store these intermediate"
+  ],
+  [
+   1378.4,
+   "results into the GPU's memory and then"
+  ],
+  [
+   1380.6,
+   "load it again when the next operation"
+  ],
+  [
+   1382.7,
+   "needs these values. And when the AI is"
+  ],
+  [
+   1385.2,
+   "processing a really long task, it's"
+  ],
+  [
+   1387.3,
+   "basically doing this step but billions"
+  ],
+  [
+   1389.5,
+   "of times. Even though one single"
+  ],
+  [
+   1391.4,
+   "movement is just a split second, if you"
+  ],
+  [
+   1393.5,
+   "multiply this by billions, then this"
+  ],
+  [
+   1395.8,
+   "latency can add up. And this step of"
+  ],
+  [
+   1398.1,
+   "transferring data can actually be the"
+  ],
+  [
+   1400.4,
+   "bottleneck. Well, single path MHC is"
+  ],
+  [
+   1403.1,
+   "designed to eliminate some of these"
+  ],
+  [
+   1405.0,
+   "unnecessary trips. It's quite technical,"
+  ],
+  [
+   1407.1,
+   "but basically it mathematically aligns"
+  ],
+  [
+   1409.8,
+   "multiple operations together so that"
+  ],
+  [
+   1412.2,
+   "they can occur simultaneously. It's"
+  ],
+  [
+   1414.3,
+   "basically combining steps instead of"
+  ],
+  [
+   1416.5,
+   "running them one by one. And it turns"
+  ],
+  [
+   1418.3,
+   "out that this significantly reduces the"
+  ],
+  [
+   1421.2,
+   "memory traffic inside the GPU, making it"
+  ],
+  [
+   1424.2,
+   "way faster. And that's not all. They"
+  ],
+  [
+   1426.4,
+   "also introduced another supplementary"
+  ],
+  [
+   1428.6,
+   "component called the engram. This is"
+  ],
+  [
+   1431.0,
+   "kind of like a separate memory module."
+  ],
+  [
+   1433.0,
+   "Now this contains 168 billion parameters"
+  ],
+  [
+   1436.0,
+   "and instead of living in the expensive"
+  ],
+  [
+   1438.1,
+   "memory of the GPU, this is designed to"
+  ],
+  [
+   1440.6,
+   "live in the standard RAM of the server"
+  ],
+  [
+   1442.8,
+   "or the computer. So it's physically"
+  ],
+  [
+   1445.0,
+   "separated from the GPU. And this part is"
+  ],
+  [
+   1447.4,
+   "in charge of storing static facts. So"
+  ],
+  [
+   1449.8,
+   "it's memorizing things like historical"
+  ],
+  [
+   1451.9,
+   "dates, capitals, or other fixed facts."
+  ],
+  [
+   1454.7,
+   "You see, this is actually really"
+  ],
+  [
+   1456.8,
+   "important because we want the GPU to"
+  ],
+  [
+   1459.0,
+   "focus entirely on active reasoning and"
+  ],
+  [
+   1461.6,
+   "thinking. We want to free up as much of"
+  ],
+  [
+   1463.7,
+   "the GPU's expensive memory as possible"
+  ],
+  [
+   1466.3,
+   "to maximize its thinking capabilities."
+  ],
+  [
+   1468.9,
+   "For these fixed static facts, which the"
+  ],
+  [
+   1471.0,
+   "AI doesn't really need to think about,"
+  ],
+  [
+   1472.6,
+   "we can put this in cheaper memory that"
+  ],
+  [
+   1474.5,
+   "lives outside the GPU. So, this prevents"
+  ],
+  [
+   1476.9,
+   "the GPU's memory from being clogged with"
+  ],
+  [
+   1479.4,
+   "static data. Only when the model needs"
+  ],
+  [
+   1481.4,
+   "to access these facts would it pull from"
+  ],
+  [
+   1483.6,
+   "this engram module. It's kind of like a"
+  ],
+  [
+   1486.2,
+   "really brilliant senior lawyer working"
+  ],
+  [
+   1488.5,
+   "on a case and synthesizing information."
+  ],
+  [
+   1490.6,
+   "He doesn't need to memorize every single"
+  ],
+  [
+   1492.6,
+   "clause out there. He's in charge of the"
+  ],
+  [
+   1494.6,
+   "strategic reasoning. Instead, he has an"
+  ],
+  [
+   1496.9,
+   "assistant sitting next to him so that"
+  ],
+  [
+   1498.4,
+   "when the lawyer needs a specific date or"
+  ],
+  [
+   1500.7,
+   "a precise quote, he can just get the"
+  ],
+  [
+   1502.6,
+   "assistant to instantly fetch it for him."
+  ],
+  [
+   1505.0,
+   "Well, this assistant is kind of like the"
+  ],
+  [
+   1507.1,
+   "engram. It frees up the thinking"
+  ],
+  [
+   1508.9,
+   "capacity for the senior lawyer so he can"
+  ],
+  [
+   1511.6,
+   "focus on the real strategic reasoning"
+  ],
+  [
+   1514.2,
+   "work. And we're not done yet. Deepseek"
+  ],
+  [
+   1516.8,
+   "also introduces a third supplementary"
+  ],
+  [
+   1519.4,
+   "component called DS-spark. In fact, I"
+  ],
+  [
+   1521.8,
+   "already did a full explainer video on"
+  ],
+  [
+   1524.1,
+   "D-Spark right when it came out. And this"
+  ],
+  [
+   1526.1,
+   "is quite a revolutionary breakthrough."
+  ],
+  [
+   1528.2,
+   "You see, normal AI models need to output"
+  ],
+  [
+   1530.2,
+   "their answer one word at a time, which"
+  ],
+  [
+   1532.5,
+   "can be very slow. What DSpark does is it"
+  ],
+  [
+   1535.7,
+   "essentially allows the model to output"
+  ],
+  [
+   1537.6,
+   "multiple words at a time, making it way"
+  ],
+  [
+   1540.1,
+   "faster. Now, this is quite technical, so"
+  ],
+  [
+   1542.5,
+   "if you're interested, see this video for"
+  ],
+  [
+   1544.8,
+   "a full deep dive on DSpark. All right,"
+  ],
+  [
+   1547.7,
+   "so we've covered a ton of stuff. Let's"
+  ],
+  [
+   1550.2,
+   "take a step back and summarize"
+  ],
+  [
+   1551.6,
+   "everything so far. You see, this freak"
+  ],
+  [
+   1553.7,
+   "of a model isn't just from one single"
+  ],
+  [
+   1556.2,
+   "breakthrough, but a ton of different"
+  ],
+  [
+   1558.0,
+   "components added together. They've added"
+  ],
+  [
+   1560.2,
+   "this sliding window attention to only"
+  ],
+  [
+   1562.6,
+   "focus on the most immediate bits of"
+  ],
+  [
+   1564.8,
+   "information. They split the brain into"
+  ],
+  [
+   1567.1,
+   "two halves to drastically reduce the"
+  ],
+  [
+   1569.4,
+   "compute. We also have extreme"
+  ],
+  [
+   1571.6,
+   "compression using CSA 2 and with the"
+  ],
+  [
+   1574.7,
+   "reindex and reuse layers. This"
+  ],
+  [
+   1576.9,
+   "drastically reduces the amount of nodes"
+  ],
+  [
+   1579.0,
+   "or KV cache that it needs to generate."
+  ],
+  [
+   1581.7,
+   "We also completely deleted its"
+  ],
+  [
+   1583.7,
+   "short-term memory with this bounded"
+  ],
+  [
+   1585.7,
+   "replay mechanism. And we also added a"
+  ],
+  [
+   1587.8,
+   "ton of supplemental mechanisms such as"
+  ],
+  [
+   1589.7,
+   "this MHC pathway to make its"
+  ],
+  [
+   1591.8,
+   "calculations more efficient and this"
+  ],
+  [
+   1593.7,
+   "engram component so it doesn't waste any"
+  ],
+  [
+   1595.9,
+   "compute on hardfax. And finally, we also"
+  ],
+  [
+   1598.2,
+   "added this D-spark mechanism which helps"
+  ],
+  [
+   1600.1,
+   "it generate more than one word at a"
+  ],
+  [
+   1602.0,
+   "time. And when you combine all these"
+  ],
+  [
+   1604.0,
+   "parts together, it becomes an absolute"
+  ],
+  [
+   1606.6,
+   "Frankenstein of efficiency. They've"
+  ],
+  [
+   1609.0,
+   "built the most optimized, turbocharged,"
+  ],
+  [
+   1611.4,
+   "frictionless Frontier model we've seen"
+  ],
+  [
+   1613.6,
+   "so far. But don't take my word for it."
+  ],
+  [
+   1616.0,
+   "Here's a chart showing how ridiculous"
+  ],
+  [
+   1618.2,
+   "this is. If you look at figure two, this"
+  ],
+  [
+   1620.6,
+   "is one of the most incredible"
+  ],
+  [
+   1621.9,
+   "demonstrations of the efficiency of this"
+  ],
+  [
+   1624.6,
+   "new model. Here it's showing the flops"
+  ],
+  [
+   1626.8,
+   "on the y-axis which is like the raw"
+  ],
+  [
+   1628.8,
+   "computational power required to generate"
+  ],
+  [
+   1631.4,
+   "a response and the x-axis is the context"
+  ],
+  [
+   1634.1,
+   "window size or basically how much"
+  ],
+  [
+   1636.2,
+   "information it can store in its memory"
+  ],
+  [
+   1638.0,
+   "at once. When DeepSeek increases this"
+  ],
+  [
+   1640.8,
+   "window from a standard 4,000 tokens all"
+  ],
+  [
+   1643.1,
+   "the way to a massive 1 million tokens"
+  ],
+  [
+   1645.3,
+   "which is roughly 700,000 words or like a"
+  ],
+  [
+   1648.2,
+   "medium-sized code base. You can see that"
+  ],
+  [
+   1650.1,
+   "for this new 4.1 flash model, the decode"
+  ],
+  [
+   1653.0,
+   "curve remains almost completely flat. In"
+  ],
+  [
+   1655.8,
+   "other words, if you feed the AI a tiny"
+  ],
+  [
+   1657.8,
+   "one-page document versus thousands of"
+  ],
+  [
+   1660.1,
+   "pages and ask it a question, this chart"
+  ],
+  [
+   1662.3,
+   "shows that the AI spends roughly the"
+  ],
+  [
+   1664.2,
+   "same amount of energy per word. This is"
+  ],
+  [
+   1666.8,
+   "a massive deal. It completely defies the"
+  ],
+  [
+   1669.6,
+   "laws of AI because normally what we"
+  ],
+  [
+   1671.7,
+   "would expect is if you scale the"
+  ],
+  [
+   1673.3,
+   "context, the compute also increases as"
+  ],
+  [
+   1675.5,
+   "you could see with the previous"
+  ],
+  [
+   1676.7,
+   "generations of deepseek models. But here"
+  ],
+  [
+   1679.1,
+   "they've basically flattened the curve."
+  ],
+  [
+   1681.2,
+   "And you know the ridiculous thing is not"
+  ],
+  [
+   1683.4,
+   "only is this super efficient and"
+  ],
+  [
+   1685.6,
+   "frictionless, but its performance is"
+  ],
+  [
+   1687.8,
+   "also state-of-the-art, pretty much on"
+  ],
+  [
+   1689.8,
+   "par with the Frontier models. For"
+  ],
+  [
+   1691.8,
+   "example, if you look at Deep Su 1.1,"
+  ],
+  [
+   1694.3,
+   "this scores 74.2,"
+  ],
+  [
+   1696.8,
+   "which not only beats the other open"
+  ],
+  [
+   1698.4,
+   "models out there, but if you look at the"
+  ],
+  [
+   1700.3,
+   "official leaderboard, then it's"
+  ],
+  [
+   1701.9,
+   "basically on par with GPT6 Astra, which"
+  ],
+  [
+   1704.8,
+   "also scores 74. Or if you look at"
+  ],
+  [
+   1707.2,
+   "Cyberjim, this is pretty much"
+  ],
+  [
+   1708.7,
+   "state-of-the-art. Same with Automation"
+  ],
+  [
+   1710.6,
+   "Bench. You can see that this freak of a"
+  ],
+  [
+   1712.8,
+   "model even beats GPT6 Astro Max. If you"
+  ],
+  [
+   1716.2,
+   "look at this leaderboard by LiveBench,"
+  ],
+  [
+   1718.2,
+   "then you can see that this new Deepseek"
+  ],
+  [
+   1720.2,
+   "is the number one ranked open model."
+  ],
+  [
+   1722.1,
+   "Same with Val's index, which measures an"
+  ],
+  [
+   1724.5,
+   "AI's performance across knowledge work"
+  ],
+  [
+   1726.7,
+   "tasks. You can see that Deepseek 4.1"
+  ],
+  [
+   1729.3,
+   "Flash is currently ranked number one."
+  ],
+  [
+   1731.5,
+   "And look at the insane cost of this. Not"
+  ],
+  [
+   1733.9,
+   "only is this the most performant model,"
+  ],
+  [
+   1736.2,
+   "but it's also the cheapest. You can see"
+  ],
+  [
+   1738.2,
+   "that second and third place are over 20"
+  ],
+  [
+   1740.8,
+   "times more expensive. Here's another"
+  ],
+  [
+   1742.6,
+   "chart showing the cost per task. You can"
+  ],
+  [
+   1744.8,
+   "see that this new DeepSeek model is all"
+  ],
+  [
+   1746.9,
+   "the way over here, which is like way"
+  ],
+  [
+   1748.7,
+   "cheaper than the Frontier GPT6 Astra as"
+  ],
+  [
+   1752.0,
+   "well as the extremely overpriced clawed"
+  ],
+  [
+   1754.2,
+   "models. If you look at the output speed"
+  ],
+  [
+   1756.1,
+   "if you use it through their API, again,"
+  ],
+  [
+   1758.4,
+   "this is insane. This achieves over 200"
+  ],
+  [
+   1761.2,
+   "tokens per second, which is like four"
+  ],
+  [
+   1763.2,
+   "times faster than GPT6. The latency, in"
+  ],
+  [
+   1766.6,
+   "other words, the time to its first"
+  ],
+  [
+   1768.2,
+   "answer is also the lowest in the"
+  ],
+  [
+   1770.6,
+   "industry. All right, so we've gone over"
+  ],
+  [
+   1772.3,
+   "a ton of stuff. The way they designed it"
+  ],
+  [
+   1774.4,
+   "is just so unexpected and at many times"
+  ],
+  [
+   1777.0,
+   "counterintuitive, but once you"
+  ],
+  [
+   1778.6,
+   "understand why they did it, then you'll"
+  ],
+  [
+   1780.6,
+   "see how brilliant and genius this is."
+  ],
+  [
+   1783.4,
+   "And as always, they've open sourced the"
+  ],
+  [
+   1785.7,
+   "model for you to download locally, so"
+  ],
+  [
+   1787.8,
+   "you can do whatever you want with it. My"
+  ],
+  [
+   1789.5,
+   "hat off to the Deep Seek team for"
+  ],
+  [
+   1791.4,
+   "pulling off the impossible. Once again,"
+  ],
+  [
+   1794.0,
+   "I mean, the previous DeepSseek V4 was"
+  ],
+  [
+   1796.3,
+   "already super efficient, but with this"
+  ],
+  [
+   1798.3,
+   "latest model, they've managed to"
+  ],
+  [
+   1799.9,
+   "completely redesign the architecture and"
+  ],
+  [
+   1802.2,
+   "squeeze even more juice out of it. That"
+  ],
+  [
+   1804.3,
+   "sums up my deep dive on this new Deep"
+  ],
+  [
+   1807.0,
+   "Seek 4.1 Flash. This is one of the more"
+  ],
+  [
+   1809.5,
+   "technical papers I reviewed so far on my"
+  ],
+  [
+   1811.8,
+   "channel. So hopefully I made it easy for"
+  ],
+  [
+   1814.2,
+   "you to digest. In fact, the paper is"
+  ],
+  [
+   1816.4,
+   "jam-packed with a ton of additional"
+  ],
+  [
+   1818.2,
+   "technical details which I didn't have"
+  ],
+  [
+   1820.2,
+   "time to cover. So if you're interested"
+  ],
+  [
+   1821.9,
+   "in digging deeper, I'll link to this"
+  ],
+  [
+   1824.0,
+   "original paper in the description below"
+  ],
+  [
+   1826.1,
+   "as well. Let me know in the comments"
+  ],
+  [
+   1827.7,
+   "what you think of this. As always, I"
+  ],
+  [
+   1829.9,
+   "will be on the lookout for the top AI"
+  ],
+  [
+   1832.2,
+   "news and tools to share with you. So, if"
+  ],
+  [
+   1834.8,
+   "you enjoyed this video, remember to"
+  ],
+  [
+   1836.5,
+   "like, share, subscribe, and stay tuned"
+  ],
+  [
+   1838.6,
+   "for more content. Also, there's just so"
+  ],
+  [
+   1841.3,
+   "much happening in the world of AI every"
+  ],
+  [
+   1843.0,
+   "week, I can't possibly cover everything"
+  ],
+  [
+   1845.4,
+   "on my YouTube channel. So, to really"
+  ],
+  [
+   1847.8,
+   "stay up to date with all that's going on"
+  ],
+  [
+   1850.1,
+   "in AI, be sure to subscribe to my free"
+  ],
+  [
+   1853.0,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1855.0,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1857.0,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1859.0,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Deepseek V4.1 Flash tech report",
    "links": [
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf"
    ],
-   "start": null,
-   "end": null,
+   "start": 0,
+   "end": 75,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Deepseek did it again. They've released a new model and not only is this among the frontier models out there, but it's also the most optimized, efficient, and frictionless AI model we've seen so far. As always, not only have they open- sourced the model, but they've also released a technical paper on this. And how they designed this is just really unexpected and sometimes even seems wrong. But once you understand the logic behind everything, then it suddenly becomes absolutely brilliant. In this video, we're going to do a deep dive into its design so that you can see how genius and cracked this is. Now, this is a super technical paper, but as always, I'm going to break it down into simple terms so that anyone can understand. Let's jump right in. Let's first set the stage by reviewing the situation that Deep Seek is in. Keep in mind that this is just a small Chinese lab that does not have nearly as much funding as OpenAI. Their team is like dozens of times smaller. Plus, they don't even have access to the best Nvidia GPUs out there, nor do they have a massive data center. In fact, they are severely constrained in terms of compute and resources. Yet, they just released their latest model, Deepseek V4.1 Flash, which even matches the performance of Frontier models, even though this is just a Flash"
   },
   {
    "name": "How AI models work",
    "links": [
     "https://youtu.be/U2hZFMVNSE0"
    ],
-   "start": null,
-   "end": null,
+   "start": 2,
+   "end": 77,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "A new model and not only is this among the frontier models out there, but it's also the most optimized, efficient, and frictionless AI model we've seen so far. As always, not only have they open- sourced the model, but they've also released a technical paper on this. And how they designed this is just really unexpected and sometimes even seems wrong. But once you understand the logic behind everything, then it suddenly becomes absolutely brilliant. In this video, we're going to do a deep dive into its design so that you can see how genius and cracked this is. Now, this is a super technical paper, but as always, I'm going to break it down into simple terms so that anyone can understand. Let's jump right in. Let's first set the stage by reviewing the situation that Deep Seek is in. Keep in mind that this is just a small Chinese lab that does not have nearly as much funding as OpenAI. Their team is like dozens of times smaller. Plus, they don't even have access to the best Nvidia GPUs out there, nor do they have a massive data center. In fact, they are severely constrained in terms of compute and resources. Yet, they just released their latest model, Deepseek V4.1 Flash, which even matches the performance of Frontier models, even though this is just a Flash model. Plus, it's way faster and more"
   },
   {
    "name": "DSpark",
@@ -135,17 +3572,73 @@
    "start": 1516,
    "end": 1616,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also introduces a third supplementary component called DS-spark. In fact, I already did a full explainer video on D-Spark right when it came out. And this is quite a revolutionary breakthrough. You see, normal AI models need to output their answer one word at a time, which can be very slow. What DSpark does is it essentially allows the model to output multiple words at a time, making it way faster. Now, this is quite technical, so if you're interested, see this video for a full deep dive on DSpark. All right, so we've covered a ton of stuff. Let's take a step back and summarize everything so far. You see, this freak of a model isn't just from one single breakthrough, but a ton of different components added together. They've added this sliding window attention to only focus on the most immediate bits of information. They split the brain into two halves to drastically reduce the compute. We also have extreme compression using CSA 2 and with the reindex and reuse layers. This drastically reduces the amount of nodes or KV cache that it needs to generate. We also completely deleted its short-term memory with this bounded replay mechanism. And we also added a ton of supplemental mechanisms such as this MHC pathway to make its calculations more efficient and this engram component so it doesn't waste any compute on hardfax. And finally, we also added this D-spark mechanism which helps it generate more than one word at a time. And when you combine all these parts together, it becomes an absolute Frankenstein of efficiency. They've built the most optimized, turbocharged, frictionless Frontier model we've seen so far. But don't take my word for it."
   },
   {
    "name": "Deepseek V4 explained",
    "links": [
     "https://youtu.be/XJUpuOBpT-4"
    ],
-   "start": null,
-   "end": null,
+   "start": 0,
+   "end": 75,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Deepseek did it again. They've released a new model and not only is this among the frontier models out there, but it's also the most optimized, efficient, and frictionless AI model we've seen so far. As always, not only have they open- sourced the model, but they've also released a technical paper on this. And how they designed this is just really unexpected and sometimes even seems wrong. But once you understand the logic behind everything, then it suddenly becomes absolutely brilliant. In this video, we're going to do a deep dive into its design so that you can see how genius and cracked this is. Now, this is a super technical paper, but as always, I'm going to break it down into simple terms so that anyone can understand. Let's jump right in. Let's first set the stage by reviewing the situation that Deep Seek is in. Keep in mind that this is just a small Chinese lab that does not have nearly as much funding as OpenAI. Their team is like dozens of times smaller. Plus, they don't even have access to the best Nvidia GPUs out there, nor do they have a massive data center. In fact, they are severely constrained in terms of compute and resources. Yet, they just released their latest model, Deepseek V4.1 Flash, which even matches the performance of Frontier models, even though this is just a Flash"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341408,
+  "results": [
+   {
+    "does": "Technical report detailing DeepSeek V4.1 Flash, a frontier LLM designed for extreme efficiency under severe compute and hardware constraints.",
+    "said": "Says DeepSeek open-sourced the model and paper, calling it among frontier models yet the most optimized, efficient, and frictionless seen so far. Shows a deep dive into its unexpected but brilliant design.",
+    "category": "LLM & Chat",
+    "tags": [
+     "deepseek v4.1 flash",
+     "llm",
+     "tech report",
+     "efficient inference",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Educational video explaining how AI models work in simple, accessible terms for general audiences.",
+    "said": "Says he breaks super technical papers into simple terms anyone can understand, starting by setting the stage on DeepSeek's severe funding, team, and GPU constraints.",
+    "category": "Research & Science",
+    "tags": [
+     "ai explainer",
+     "how ai works",
+     "llm basics",
+     "education"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "DSpark is an inference component that lets an LLM output multiple words at once instead of one token at a time.",
+    "said": "Says DSpark is a revolutionary breakthrough making generation way faster, and points viewers to his full explainer video for the technical deep dive.",
+    "category": "LLM & Chat",
+    "tags": [
+     "dspark",
+     "speculative decoding",
+     "fast inference",
+     "multi-token output",
+     "deepseek"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Explainer video breaking down DeepSeek V4's architecture and efficiency innovations in simple terms.",
+    "said": "Says DeepSeek again released a frontier, open-sourced model that is highly optimized despite a small team, limited funding, and no access to best Nvidia GPUs or massive data centers.",
+    "category": "LLM & Chat",
+    "tags": [
+     "deepseek v4",
+     "llm explainer",
+     "efficient architecture",
+     "deepseek"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

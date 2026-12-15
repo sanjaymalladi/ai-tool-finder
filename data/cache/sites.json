@@ -10657,5 +10657,17 @@
   "description": "ShotVerse: Advancing Cinematic Camera Control for Text-Driven Multi-Shot Video Creation.",
   "image": "",
   "text": "ShotVerse : Advancing Cinematic Camera Control for Text-Driven Multi-Shot Video Creation Text-driven video generation has democratized film creation, but camera control in cinematic multi-shot scenarios remains a significant block. Implicit textual prompts lack precision, while explicit trajectory conditioning imposes prohibitive manual overhead and often triggers execution failures in current models. To overcome this bottleneck, we propose a data-centric paradigm shift, positing that aligned (Caption, Trajectory, Video) triplets form an inherent joint distribution that can connect automated plotting and precise execution. Guided by this insight, we present ShotVerse , a \"Plan-then-Control\" framework that decouples generation into two collaborative agents: a VLM (Vision-Language Model)-based Planner that leverages spatial priors to obtain cinematic, globally aligned trajectories from text, and a Controller that renders these trajectories into multi-shot video content via a camera adapter. Central to our approach is the construction of a data foundation: we design an automated multi-shot camera calibration pipeline that aligns disjoint single-shot trajectories into a unified global "
+ },
+ "https://youtu.be/3FE-hBh1rsY": {
+  "url": "https://youtu.be/3FE-hBh1rsY",
+  "fetched": 1797341277,
+  "ok": false,
+  "skipped": "social"
+ },
+ "https://youtu.be/1Aqhg0FVm-w": {
+  "url": "https://youtu.be/1Aqhg0FVm-w",
+  "fetched": 1797341277,
+  "ok": false,
+  "skipped": "social"
  }
 }

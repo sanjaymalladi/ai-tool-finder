@@ -109,8 +109,3877 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/ngyFRCNq0Yc/hqdefault.jpg",
  "view_count": 354050,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.5,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.9,
+   "absolutely insane. First, Deepseek"
+  ],
+  [
+   7.8,
+   "releases their latest model with vision"
+  ],
+  [
+   10.0,
+   "and then Alibaba also releases their"
+  ],
+  [
+   12.2,
+   "latest and best Quen model. Shortly"
+  ],
+  [
+   14.3,
+   "after that, Anthropic releases Claude"
+  ],
+  [
+   16.6,
+   "Fable 5.1, which is at the time the best"
+  ],
+  [
+   19.5,
+   "model in the world. And then shortly"
+  ],
+  [
+   21.3,
+   "afterwards, Google drops their best and"
+  ],
+  [
+   23.5,
+   "latest model, Gemini 3.8 Flash, which is"
+  ],
+  [
+   26.1,
+   "also incredibly good. And then literally"
+  ],
+  [
+   28.3,
+   "a few hours after that, Meta drops their"
+  ],
+  [
+   30.8,
+   "latest and best model, Muse Spark 1.3."
+  ],
+  [
+   33.9,
+   "But all of this is dwarfed by OpenAI"
+  ],
+  [
+   36.2,
+   "releasing their long-awaited GPT6 Astra,"
+  ],
+  [
+   39.4,
+   "which just destroys all the other"
+  ],
+  [
+   41.2,
+   "models. We also have several new"
+  ],
+  [
+   43.0,
+   "open-source image generators and editors"
+  ],
+  [
+   45.2,
+   "and some new ways to make the best open"
+  ],
+  [
+   47.4,
+   "video model miniacs run in real time."
+  ],
+  [
+   50.1,
+   "Google DeepMind releases some really"
+  ],
+  [
+   52.1,
+   "useful and practical AI models. We also"
+  ],
+  [
+   54.8,
+   "have a really impressive pixel perfect"
+  ],
+  [
+   57.0,
+   "world model and a lot more. So, let's"
+  ],
+  [
+   59.6,
+   "jump right in. First up, we have a"
+  ],
+  [
+   61.6,
+   "really interesting project called H3"
+  ],
+  [
+   63.5,
+   "World. This basically takes the best"
+  ],
+  [
+   65.8,
+   "open-source video generator, Miniax H3,"
+  ],
+  [
+   68.5,
+   "and turns it into an interactive video"
+  ],
+  [
+   70.8,
+   "game engine. So, here are some examples"
+  ],
+  [
+   72.8,
+   "of this in action where you can"
+  ],
+  [
+   74.5,
+   "basically give it a prompt plus some key"
+  ],
+  [
+   77.2,
+   "presses, and it can generate a video"
+  ],
+  [
+   79.2,
+   "that follows those key presses. It's as"
+  ],
+  [
+   81.6,
+   "if you're interacting or moving around"
+  ],
+  [
+   83.5,
+   "this world. And the clever part is that"
+  ],
+  [
+   85.6,
+   "it doesn't actually build an entirely"
+  ],
+  [
+   87.3,
+   "new control system. It just translates"
+  ],
+  [
+   89.4,
+   "the key presses into short English"
+  ],
+  [
+   91.7,
+   "descriptions and feeds those through"
+  ],
+  [
+   93.9,
+   "Miniaax's existing language"
+  ],
+  [
+   95.9,
+   "understanding layer. It then connects"
+  ],
+  [
+   97.9,
+   "each command to the exact part of the"
+  ],
+  [
+   99.8,
+   "video where the action should happen."
+  ],
+  [
+   101.7,
+   "The awesome thing is they've released"
+  ],
+  [
+   103.1,
+   "this already. So, if you click on this"
+  ],
+  [
+   105.0,
+   "GitHub link at the top and you scroll"
+  ],
+  [
+   106.9,
+   "down a bit here, it contains all the"
+  ],
+  [
+   108.4,
+   "instructions on how to download and run"
+  ],
+  [
+   110.5,
+   "this locally on your computer. They also"
+  ],
+  [
+   113.0,
+   "released the training script to this as"
+  ],
+  [
+   114.8,
+   "well, which is fantastic. If you're"
+  ],
+  [
+   116.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   118.5,
+   "to this main page in the description"
+  ],
+  [
+   120.3,
+   "below. And you know, the crazy thing is"
+  ],
+  [
+   122.2,
+   "progress is moving so fast. We have yet"
+  ],
+  [
+   124.8,
+   "another very similar tool which also"
+  ],
+  [
+   127.4,
+   "does the same thing. So, this is called"
+  ],
+  [
+   129.0,
+   "Solar WM. And this also converts video"
+  ],
+  [
+   132.1,
+   "models into real-time interactive"
+  ],
+  [
+   134.2,
+   "worlds. And the nice thing about this"
+  ],
+  [
+   135.8,
+   "one is it can keep generating worlds"
+  ],
+  [
+   138.1,
+   "consistently for over an hour long,"
+  ],
+  [
+   140.3,
+   "whereas some other world models start to"
+  ],
+  [
+   142.2,
+   "fall apart after a few minutes. And the"
+  ],
+  [
+   144.4,
+   "really awesome thing about this is that"
+  ],
+  [
+   146.2,
+   "this solar WM framework works with"
+  ],
+  [
+   148.5,
+   "different video models, including 5B,"
+  ],
+  [
+   151.1,
+   "114B, LTX 2.5, and of course, the"
+  ],
+  [
+   154.0,
+   "current best video model, Miniax H3. So"
+  ],
+  [
+   156.7,
+   "this approach can be potentially applied"
+  ],
+  [
+   159.2,
+   "across very different video generation"
+  ],
+  [
+   161.2,
+   "systems. It's also worth mentioning the"
+  ],
+  [
+   163.5,
+   "data set they used to train this. So the"
+  ],
+  [
+   165.8,
+   "team assembled 1.3 million video clips"
+  ],
+  [
+   169.1,
+   "totaling 25 terb of data which is huge"
+  ],
+  [
+   172.3,
+   "and they're releasing everything for"
+  ],
+  [
+   174.0,
+   "free which is fantastic. You can click"
+  ],
+  [
+   175.9,
+   "on these buttons to actually explore and"
+  ],
+  [
+   178.2,
+   "download the entire data set to train"
+  ],
+  [
+   180.5,
+   "world models yourself. Plus, they've"
+  ],
+  [
+   182.5,
+   "also released the solar WM models for"
+  ],
+  [
+   185.2,
+   "all of these video generators. So, at"
+  ],
+  [
+   187.3,
+   "the top here, you can click on this"
+  ],
+  [
+   188.6,
+   "checkpoint, which takes you to this"
+  ],
+  [
+   190.5,
+   "page, and here it contains all the"
+  ],
+  [
+   192.1,
+   "models. The awesome thing is they've"
+  ],
+  [
+   193.8,
+   "completely opensourced this project."
+  ],
+  [
+   196.2,
+   "This includes everything from the"
+  ],
+  [
+   198.1,
+   "training data set, the data processing"
+  ],
+  [
+   200.1,
+   "pipeline, the training recipes, the"
+  ],
+  [
+   202.1,
+   "models, etc. So, if you're looking to"
+  ],
+  [
+   204.6,
+   "train a world model yourself, this"
+  ],
+  [
+   206.6,
+   "project can give you a ton of insights."
+  ],
+  [
+   208.8,
+   "If you're interested in reading further,"
+  ],
+  [
+   210.5,
+   "I'll link to this main page in the"
+  ],
+  [
+   212.4,
+   "description below. Also, this week,"
+  ],
+  [
+   214.4,
+   "Google research releases an open-source"
+  ],
+  [
+   217.1,
+   "time series foundation model. It's"
+  ],
+  [
+   219.3,
+   "called Times FM3, and this is a zeros"
+  ],
+  [
+   222.9,
+   "foundation model for predicting what"
+  ],
+  [
+   225.0,
+   "happens next in numerical time series"
+  ],
+  [
+   227.3,
+   "data. So, things like retail,"
+  ],
+  [
+   229.0,
+   "healthcare, weather, and of course,"
+  ],
+  [
+   231.4,
+   "stock charts. The big upgrade here is"
+  ],
+  [
+   233.8,
+   "that this is multivariate which means it"
+  ],
+  [
+   236.1,
+   "can look at many related signals"
+  ],
+  [
+   238.1,
+   "together to make its prediction. This is"
+  ],
+  [
+   240.2,
+   "also super tiny at only 330 million"
+  ],
+  [
+   243.5,
+   "parameters. But this is pre-trained on a"
+  ],
+  [
+   245.7,
+   "massive data set of more than a trillion"
+  ],
+  [
+   248.1,
+   "time points. So there's a ton of"
+  ],
+  [
+   249.7,
+   "knowledge packed in. But what I think is"
+  ],
+  [
+   251.8,
+   "the most powerful feature of this is"
+  ],
+  [
+   253.9,
+   "this is zero shot which means you can"
+  ],
+  [
+   256.1,
+   "give it a new forecasting problem it has"
+  ],
+  [
+   258.3,
+   "never seen before and you don't need to"
+  ],
+  [
+   260.2,
+   "like retrain the model and it's still"
+  ],
+  [
+   262.0,
+   "able to help you predict future data. So"
+  ],
+  [
+   265.0,
+   "Google evaluated this new times FM3"
+  ],
+  [
+   267.4,
+   "model on various benchmarks like gifty"
+  ],
+  [
+   269.7,
+   "valvbench and time and across the board"
+  ],
+  [
+   273.1,
+   "it ranked first among other time series"
+  ],
+  [
+   275.6,
+   "foundation models. The awesome thing is"
+  ],
+  [
+   277.6,
+   "this is open source. So, if you click on"
+  ],
+  [
+   279.4,
+   "this GitHub link and you scroll down a"
+  ],
+  [
+   281.3,
+   "bit, here it contains all the"
+  ],
+  [
+   282.6,
+   "instructions on how to download and run"
+  ],
+  [
+   284.8,
+   "this locally on your computer. You can"
+  ],
+  [
+   286.9,
+   "access the model on hugging face. And at"
+  ],
+  [
+   289.0,
+   "330 million parameters, this is fairly"
+  ],
+  [
+   291.4,
+   "tiny at only 1.32 GB in size. So, this"
+  ],
+  [
+   295.0,
+   "should be able to fit on most consumer"
+  ],
+  [
+   296.8,
+   "devices. If you're interested in reading"
+  ],
+  [
+   298.9,
+   "further, I'll link to this main page in"
+  ],
+  [
+   301.0,
+   "the description below. Also, this week,"
+  ],
+  [
+   303.0,
+   "Bite Dance releases a pretty interesting"
+  ],
+  [
+   305.0,
+   "AI called Lucida. And this basically"
+  ],
+  [
+   307.5,
+   "takes a messy real room and turns it"
+  ],
+  [
+   309.8,
+   "into a 3D simulation which you can edit"
+  ],
+  [
+   312.1,
+   "further. And here's how it works."
+  ],
+  [
+   313.6,
+   "Instead of creating one giant fused 3D"
+  ],
+  [
+   316.2,
+   "scan, Lucida just looks at images of the"
+  ],
+  [
+   318.6,
+   "room, identifies the individual objects"
+  ],
+  [
+   320.8,
+   "and then builds complete 3D assets for"
+  ],
+  [
+   323.4,
+   "each one and then puts those objects"
+  ],
+  [
+   325.6,
+   "back into the correct positions. So this"
+  ],
+  [
+   327.9,
+   "is a complete 3D model of the scene. And"
+  ],
+  [
+   330.9,
+   "the advantage of this is that each"
+  ],
+  [
+   332.8,
+   "object is its own separate mesh. You can"
+  ],
+  [
+   335.4,
+   "move or resize or edit each object"
+  ],
+  [
+   337.3,
+   "further. Now, this system works in three"
+  ],
+  [
+   339.6,
+   "steps. It first takes in these images of"
+  ],
+  [
+   342.2,
+   "the room and then it parses the scene"
+  ],
+  [
+   344.1,
+   "for different objects and then it"
+  ],
+  [
+   345.7,
+   "proceeds to generate complete versions"
+  ],
+  [
+   347.5,
+   "of these objects even if they were"
+  ],
+  [
+   349.2,
+   "partially hidden in the original images."
+  ],
+  [
+   351.5,
+   "It then uses this gizmo act placement to"
+  ],
+  [
+   354.2,
+   "basically predict their original"
+  ],
+  [
+   356.2,
+   "locations and place them accurately back"
+  ],
+  [
+   358.4,
+   "into the scene. Now, currently they've"
+  ],
+  [
+   360.6,
+   "only released a technical paper on this,"
+  ],
+  [
+   362.7,
+   "but if you're interested in reading"
+  ],
+  [
+   364.2,
+   "further, I'll link to this main page in"
+  ],
+  [
+   366.4,
+   "the description below. Also, this week"
+  ],
+  [
+   368.2,
+   "we have yet another open- source way to"
+  ],
+  [
+   370.7,
+   "speed up Miniax H3 the best open video"
+  ],
+  [
+   373.4,
+   "model in the world and potentially make"
+  ],
+  [
+   375.1,
+   "it run faster than real time. So, this"
+  ],
+  [
+   377.7,
+   "is called video deltaet and this is"
+  ],
+  [
+   379.8,
+   "attempt to make minax way faster without"
+  ],
+  [
+   382.8,
+   "destroying its video quality. You see,"
+  ],
+  [
+   385.0,
+   "the problem here is attention. In the"
+  ],
+  [
+   387.1,
+   "full Miniax H3, attention accounts for"
+  ],
+  [
+   390.0,
+   "like 85% of the model's runtime. But"
+  ],
+  [
+   392.5,
+   "what Video Deltaet does is it replaces"
+  ],
+  [
+   395.0,
+   "this with a hybrid system. In simple"
+  ],
+  [
+   397.2,
+   "terms, nearby video frames still use the"
+  ],
+  [
+   399.4,
+   "expensive but accurate attention data"
+  ],
+  [
+   401.9,
+   "because that's where the fine details"
+  ],
+  [
+   403.8,
+   "and motion matter. But information from"
+  ],
+  [
+   406.2,
+   "far away frames is handled using much"
+  ],
+  [
+   408.4,
+   "cheaper linear attention. Think of it as"
+  ],
+  [
+   410.6,
+   "like spending expensive compute on"
+  ],
+  [
+   412.6,
+   "what's close and using compressed memory"
+  ],
+  [
+   415.0,
+   "for everything that's far away. And then"
+  ],
+  [
+   417.3,
+   "combined with other optimization methods"
+  ],
+  [
+   419.4,
+   "like optimized kernels, parallelism, and"
+  ],
+  [
+   421.5,
+   "eight-step distillation, you actually"
+  ],
+  [
+   423.4,
+   "get a super fast model with very minimal"
+  ],
+  [
+   426.6,
+   "quality loss. As you can see from these"
+  ],
+  [
+   429.0,
+   "comparisons over here, so on the left is"
+  ],
+  [
+   431.4,
+   "the full miniax H3 model. In the center"
+  ],
+  [
+   434.1,
+   "is another open real-time method called"
+  ],
+  [
+   436.4,
+   "fast H3. But as you can see here, it"
+  ],
+  [
+   438.5,
+   "changes the quality quite a bit. But if"
+  ],
+  [
+   440.4,
+   "you note this new VDNH3 on the right,"
+  ],
+  [
+   443.4,
+   "it's incredibly similar to the full"
+  ],
+  [
+   445.8,
+   "Miniax model. In fact, here it says if"
+  ],
+  [
+   448.1,
+   "you happen to have eight Nvidia B200's,"
+  ],
+  [
+   450.9,
+   "then this can produce a 14-second clip"
+  ],
+  [
+   453.5,
+   "in only 11 seconds, making it faster"
+  ],
+  [
+   456.4,
+   "than real time. Now, I'm sure most of"
+  ],
+  [
+   458.2,
+   "you don't have eight B200's lying in"
+  ],
+  [
+   460.9,
+   "your basement, but even for consumer"
+  ],
+  [
+   462.9,
+   "GPUs, this still offers a decent speed"
+  ],
+  [
+   465.4,
+   "up with minimal quality loss. Now, at"
+  ],
+  [
+   467.7,
+   "the top of the page, they've already"
+  ],
+  [
+   469.0,
+   "released the model and the code to this."
+  ],
+  [
+   470.7,
+   "So, if you click on this link and you"
+  ],
+  [
+   472.6,
+   "scroll down a bit here, it contains all"
+  ],
+  [
+   474.2,
+   "the instructions on how to run this"
+  ],
+  [
+   475.9,
+   "locally yourself. And the nice thing is"
+  ],
+  [
+   478.1,
+   "there's Comfy UI support for this"
+  ],
+  [
+   479.8,
+   "already. So this user Saga Naki22 has"
+  ],
+  [
+   483.4,
+   "built some custom nodes which allow you"
+  ],
+  [
+   485.4,
+   "to run VDN H3 directly in your"
+  ],
+  [
+   488.1,
+   "Miniaxcomy workflow. Now on a consumer"
+  ],
+  [
+   490.6,
+   "GPU, this ain't going to run in real"
+  ],
+  [
+   492.6,
+   "time, but it's around the same speed up"
+  ],
+  [
+   494.7,
+   "as like a Turbo Laura, but the quality"
+  ],
+  [
+   496.8,
+   "is a lot better. Anyway, if you're"
+  ],
+  [
+   498.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   500.5,
+   "to this main page as well as this Comfy"
+  ],
+  [
+   503.0,
+   "UI custom node in the description below."
+  ],
+  [
+   505.4,
+   "Also, this week we have a new"
+  ],
+  [
+   506.8,
+   "open-source image generator and editor."
+  ],
+  [
+   509.4,
+   "It's called Lada image and here are some"
+  ],
+  [
+   511.8,
+   "examples of its textto image generation."
+  ],
+  [
+   514.6,
+   "As you can see, this can produce some"
+  ],
+  [
+   516.1,
+   "incredibly realistic photos. In addition"
+  ],
+  [
+   518.5,
+   "to just generating realistic photos,"
+  ],
+  [
+   520.5,
+   "this can also do posters and"
+  ],
+  [
+   522.1,
+   "infographics with a ton of text and"
+  ],
+  [
+   523.9,
+   "different elements. So, here are some"
+  ],
+  [
+   525.6,
+   "examples for your reference. Now, we"
+  ],
+  [
+   527.5,
+   "already have some really capable open"
+  ],
+  [
+   529.4,
+   "textto image models like creatu and"
+  ],
+  [
+   531.1,
+   "audiogram. But the nice thing about this"
+  ],
+  [
+   533.0,
+   "one is that it can also edit images. So"
+  ],
+  [
+   535.6,
+   "here are some examples where we can take"
+  ],
+  [
+   537.3,
+   "an input image and for example change"
+  ],
+  [
+   539.3,
+   "the expression or pose of the character"
+  ],
+  [
+   541.4,
+   "or change or replace certain elements in"
+  ],
+  [
+   543.5,
+   "the image. Here's an example where we"
+  ],
+  [
+   545.5,
+   "change the text or we can also colorize"
+  ],
+  [
+   547.7,
+   "photos like this. So a super flexible"
+  ],
+  [
+   550.0,
+   "tool. Now this is a fairly tiny 6"
+  ],
+  [
+   552.2,
+   "billion parameter model which is similar"
+  ],
+  [
+   554.0,
+   "to Z image. Now they've released two"
+  ],
+  [
+   556.5,
+   "different versions of this. There's the"
+  ],
+  [
+   558.6,
+   "base model which is mostly meant for"
+  ],
+  [
+   560.7,
+   "training or generating higher quality"
+  ],
+  [
+   562.6,
+   "images. This requires 50 sampling steps,"
+  ],
+  [
+   565.0,
+   "but there's also a turbo model which"
+  ],
+  [
+   566.7,
+   "generates images way faster. It only"
+  ],
+  [
+   568.8,
+   "requires four steps. And then for each"
+  ],
+  [
+   570.9,
+   "one, they've also released a BF-16"
+  ],
+  [
+   573.0,
+   "variant and an FP8 variant. For example,"
+  ],
+  [
+   575.3,
+   "for the Turbo FP8 variant, you can see"
+  ],
+  [
+   577.4,
+   "that the Transformer model is only like"
+  ],
+  [
+   579.9,
+   "6.7 GB in size. So, this should be able"
+  ],
+  [
+   582.7,
+   "to fit on most consumer GPUs. And then"
+  ],
+  [
+   585.0,
+   "on this page, it contains all the"
+  ],
+  [
+   586.5,
+   "instructions on how to download and run"
+  ],
+  [
+   588.6,
+   "this locally on your computer. If you're"
+  ],
+  [
+   591.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   592.7,
+   "to this main page in the description"
+  ],
+  [
+   594.6,
+   "below. Now, earlier this week, Deepseek"
+  ],
+  [
+   597.1,
+   "releases their latest model with Vision,"
+  ],
+  [
+   600.2,
+   "which is called Deepseek V4 Flash Vision"
+  ],
+  [
+   602.5,
+   "Experimental. In most cases, it even"
+  ],
+  [
+   604.4,
+   "beats the previous nonvision V4 Flash,"
+  ],
+  [
+   607.3,
+   "and it's kind of on par with Cloud Opus"
+  ],
+  [
+   609.4,
+   "4.8, even though this is just a Flash"
+  ],
+  [
+   611.8,
+   "model. Now, they released this via the"
+  ],
+  [
+   613.8,
+   "API a week ago, but this week, as with"
+  ],
+  [
+   616.2,
+   "the previous DeepSeek models, they have"
+  ],
+  [
+   618.2,
+   "open sourced this. So you can now"
+  ],
+  [
+   619.8,
+   "download this and run it locally for"
+  ],
+  [
+   621.4,
+   "free on HuggingFace. Note that this is"
+  ],
+  [
+   623.7,
+   "305 billion parameters and the total"
+  ],
+  [
+   626.3,
+   "size is roughly 168 GB. And then on this"
+  ],
+  [
+   630.0,
+   "page, if you scroll down a bit here, it"
+  ],
+  [
+   631.7,
+   "contains all the instructions on how to"
+  ],
+  [
+   633.4,
+   "download and run this. If you're"
+  ],
+  [
+   635.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   636.9,
+   "to this main page in the description"
+  ],
+  [
+   638.7,
+   "below. Then also this week, Alibaba"
+  ],
+  [
+   641.4,
+   "upgraded their latest and best model"
+  ],
+  [
+   643.6,
+   "when 3.8 Max. This latest version is"
+  ],
+  [
+   646.6,
+   "called max0902 which stands for"
+  ],
+  [
+   649.0,
+   "September 2nd. It's the same"
+  ],
+  [
+   650.8,
+   "architecture as before. So with 2.4"
+  ],
+  [
+   653.1,
+   "trillion parameters and a million token"
+  ],
+  [
+   655.2,
+   "context window, but here they basically"
+  ],
+  [
+   657.4,
+   "post-trained it further on coding and"
+  ],
+  [
+   659.4,
+   "co-work. Keep in mind they released Quen"
+  ],
+  [
+   661.3,
+   "3.8 Max just a few weeks ago, but this"
+  ],
+  [
+   663.7,
+   "latest version significantly beats the"
+  ],
+  [
+   665.8,
+   "old version across all these benchmarks."
+  ],
+  [
+   667.8,
+   "So here are some agentic coding"
+  ],
+  [
+   669.4,
+   "benchmarks for your comparison. This"
+  ],
+  [
+   671.0,
+   "isn't just a marginal improvement, but"
+  ],
+  [
+   672.8,
+   "for some of these it's like over 10"
+  ],
+  [
+   674.7,
+   "percentage points. Here are some other"
+  ],
+  [
+   676.6,
+   "agentic and knowledge work benchmarks."
+  ],
+  [
+   678.6,
+   "Across the board, this is incredibly"
+  ],
+  [
+   680.3,
+   "performant. For some of these"
+  ],
+  [
+   681.5,
+   "benchmarks, it even beats Opus 5 as well"
+  ],
+  [
+   684.0,
+   "as GPT 5.6 Soul, which is really"
+  ],
+  [
+   686.5,
+   "impressive. Now, this latest version is"
+  ],
+  [
+   688.6,
+   "not open sourced yet. Currently, you can"
+  ],
+  [
+   690.7,
+   "try it via their API in Quinn Cloud. If"
+  ],
+  [
+   694.0,
+   "you're interested in reading further,"
+  ],
+  [
+   695.4,
+   "I'll link to this main page in the"
+  ],
+  [
+   697.4,
+   "description below. Now earlier this"
+  ],
+  [
+   699.5,
+   "week, Anthropic releases their best and"
+  ],
+  [
+   701.9,
+   "latest model Fable 5.1 and they claim"
+  ],
+  [
+   704.8,
+   "that this model is especially good in"
+  ],
+  [
+   707.2,
+   "terms of agentic scientific research as"
+  ],
+  [
+   709.4,
+   "well as agentic coding, knowledge work,"
+  ],
+  [
+   711.6,
+   "etc. In fact, according to this table,"
+  ],
+  [
+   713.6,
+   "it not only significantly beats the"
+  ],
+  [
+   715.6,
+   "previous Fable 5, but also OpenAI's best"
+  ],
+  [
+   718.5,
+   "model at that time, GPT 5.6 sold. And if"
+  ],
+  [
+   721.5,
+   "you look at this independent"
+  ],
+  [
+   722.7,
+   "leaderboard, then you can see that"
+  ],
+  [
+   724.1,
+   "Claude Fable 5.1 Max does score the"
+  ],
+  [
+   726.8,
+   "highest even above Opus 5 and GPT 5.6."
+  ],
+  [
+   730.6,
+   "However, it is by far the most"
+  ],
+  [
+   733.0,
+   "expensive. So, here is the cost per"
+  ],
+  [
+   735.0,
+   "task. You can see it's like more than"
+  ],
+  [
+   736.9,
+   "3.7 times more expensive than GPT 5.6"
+  ],
+  [
+   740.6,
+   "Max. There's also a ton of red flags"
+  ],
+  [
+   742.5,
+   "with this. For example, even on the Max"
+  ],
+  [
+   744.7,
+   "plan, after just one or two simple"
+  ],
+  [
+   746.6,
+   "prompts, it already used up my 5h hour"
+  ],
+  [
+   749.0,
+   "limit. So, this is pretty much unusable."
+  ],
+  [
+   751.0,
+   "Also, even though they claim that it's"
+  ],
+  [
+   753.0,
+   "really good for scientific research, I"
+  ],
+  [
+   754.9,
+   "tried giving it a ton of different deep"
+  ],
+  [
+   756.9,
+   "research and medical prompts, but it"
+  ],
+  [
+   758.9,
+   "refused to use Fable 5.1. It just"
+  ],
+  [
+   761.4,
+   "reverted to a dumber Opus 5, so it's"
+  ],
+  [
+   763.7,
+   "pretty much unusable for scientific"
+  ],
+  [
+   765.5,
+   "research. Anyway, I already posted a"
+  ],
+  [
+   767.5,
+   "full review video on Claude Fable 5.1,"
+  ],
+  [
+   770.6,
+   "including a ton of diverse tests, so I'm"
+  ],
+  [
+   772.6,
+   "not going to repeat too much here. I'll"
+  ],
+  [
+   774.3,
+   "link to this video in the description"
+  ],
+  [
+   775.8,
+   "below if you're interested in learning"
+  ],
+  [
+   777.4,
+   "more. If you're doing any type of"
+  ],
+  [
+   779.3,
+   "content creation, definitely check out"
+  ],
+  [
+   781.2,
+   "Higsfield, the sponsor of this video."
+  ],
+  [
+   783.4,
+   "Higfield is an all-in-one AI creation"
+  ],
+  [
+   785.7,
+   "platform built specifically for"
+  ],
+  [
+   787.4,
+   "creators. Instead of jumping between a"
+  ],
+  [
+   789.4,
+   "bunch of different tools, Higsfield"
+  ],
+  [
+   790.9,
+   "gives you access to some of the world's"
+  ],
+  [
+   792.3,
+   "leading models in one place, including"
+  ],
+  [
+   794.9,
+   "the best video model, Cedance 2.5, in"
+  ],
+  [
+   797.4,
+   "1080p, as well as the best image model,"
+  ],
+  [
+   799.9,
+   "GBT image 2. The nice thing is Higsfield"
+  ],
+  [
+   802.7,
+   "also has its own tools built for"
+  ],
+  [
+   804.7,
+   "creative workflows. For example, there's"
+  ],
+  [
+   807.0,
+   "Higsfield Supercomputer, which is"
+  ],
+  [
+   808.9,
+   "basically a general purpose AI agent for"
+  ],
+  [
+   811.2,
+   "content creation. You give it a prompt"
+  ],
+  [
+   813.1,
+   "and it can help with the entire process."
+  ],
+  [
+   815.8,
+   "Finding an idea, creating the product"
+  ],
+  [
+   817.6,
+   "concept, writing the brand direction,"
+  ],
+  [
+   819.2,
+   "generating the visuals, and making the"
+  ],
+  [
+   820.7,
+   "launch video. There's also Higsfield"
+  ],
+  [
+   822.8,
+   "MCP, so you can connect the content"
+  ],
+  [
+   824.9,
+   "generation abilities of Higsfield with"
+  ],
+  [
+   826.7,
+   "an AI agent like GBT or Claude. They do"
+  ],
+  [
+   829.8,
+   "the thinking and planning while"
+  ],
+  [
+   831.0,
+   "Higsfield executes the actual"
+  ],
+  [
+   832.8,
+   "generation. They also have marketing"
+  ],
+  [
+   834.6,
+   "studio which is really helpful if you're"
+  ],
+  [
+   836.6,
+   "making marketing content. You can paste"
+  ],
+  [
+   838.4,
+   "a product link or upload a product image"
+  ],
+  [
+   840.4,
+   "and it can generate multiple ad formats"
+  ],
+  [
+   842.4,
+   "in one workflow like UGC videos,"
+  ],
+  [
+   844.8,
+   "tutorials, unboxings, product reviews,"
+  ],
+  [
+   847.2,
+   "and more. So, one product can instantly"
+  ],
+  [
+   849.2,
+   "turn into a whole campaign. They also"
+  ],
+  [
+   851.1,
+   "have Cinema Studio which is built as a"
+  ],
+  [
+   853.1,
+   "full end toend AI filmmaking pipeline."
+  ],
+  [
+   855.7,
+   "This is especially useful if you want"
+  ],
+  [
+   857.4,
+   "more cinematic control. Instead of"
+  ],
+  [
+   859.0,
+   "typing a prompt and hoping the video"
+  ],
+  [
+   860.6,
+   "looks good, Cinematic Studio lets you"
+  ],
+  [
+   862.5,
+   "plan the scenes, control the camera, add"
+  ],
+  [
+   864.7,
+   "specific characters, reuse locations,"
+  ],
+  [
+   866.9,
+   "and keep everything consistent across"
+  ],
+  [
+   868.8,
+   "the entire project. From idea to final"
+  ],
+  [
+   871.0,
+   "output, Higsfield gives you way more"
+  ],
+  [
+   872.7,
+   "control over the creative process,"
+  ],
+  [
+   874.7,
+   "making it one of the easiest platforms"
+  ],
+  [
+   876.4,
+   "to start creating with AI. Try Higsfield"
+  ],
+  [
+   878.9,
+   "today using the link in the description"
+  ],
+  [
+   880.6,
+   "below. Also, this week, Google releases"
+  ],
+  [
+   883.4,
+   "their latest and best model, Gemini 3.8"
+  ],
+  [
+   886.3,
+   "Flash and 3.8 on a flash cyber. Now,"
+  ],
+  [
+   888.8,
+   "this ain't a pro model, but it actually"
+  ],
+  [
+   891.0,
+   "punches well above its weight. So, you"
+  ],
+  [
+   893.1,
+   "can see especially for finance and legal"
+  ],
+  [
+   895.4,
+   "and agentic terminal coding, it even"
+  ],
+  [
+   897.8,
+   "beats claude opus 5 as well as GPT 5.6"
+  ],
+  [
+   900.8,
+   "Soul, which is pretty impressive for a"
+  ],
+  [
+   902.6,
+   "flash model. Now, the Gemini models are"
+  ],
+  [
+   904.5,
+   "known to be the best in terms of"
+  ],
+  [
+   906.0,
+   "multimodal capabilities. So, they're"
+  ],
+  [
+   907.8,
+   "really good at understanding images,"
+  ],
+  [
+   909.4,
+   "video, and audio. And that's why you can"
+  ],
+  [
+   911.0,
+   "see here this new 3.8 8 flash is also"
+  ],
+  [
+   914.0,
+   "state-of-the-art in terms of"
+  ],
+  [
+   915.4,
+   "understanding scientific figures and"
+  ],
+  [
+   917.0,
+   "charts and also long video understanding"
+  ],
+  [
+   919.0,
+   "for this humanity's last exam. This test"
+  ],
+  [
+   920.8,
+   "and AI models knowledge on some really"
+  ],
+  [
+   922.5,
+   "obscure domains and it seems like this"
+  ],
+  [
+   924.6,
+   "new 3.8 flash also has a ton of"
+  ],
+  [
+   927.0,
+   "knowledge packed in. It's also great at"
+  ],
+  [
+   929.0,
+   "bioinformatics and biology research"
+  ],
+  [
+   931.3,
+   "tasks. What's really impressive is that"
+  ],
+  [
+   933.9,
+   "if you look at this Deep Suite"
+  ],
+  [
+   935.8,
+   "benchmark, which looks at how good a"
+  ],
+  [
+   937.5,
+   "model is at Long Horizon Agentic"
+  ],
+  [
+   939.7,
+   "Software Engineering, surprisingly,"
+  ],
+  [
+   941.6,
+   "Gemini 3.8 Flash is now ranked number"
+  ],
+  [
+   943.9,
+   "one. Isn't that crazy? A flash model"
+  ],
+  [
+   946.6,
+   "actually is now ranked number one. And"
+  ],
+  [
+   948.6,
+   "look at the average cost of 3.8. It's"
+  ],
+  [
+   951.4,
+   "way lower than the other Frontier"
+  ],
+  [
+   953.0,
+   "models. So, if you look at the Deep SW"
+  ],
+  [
+   955.3,
+   "score versus the average cost, then it"
+  ],
+  [
+   957.6,
+   "does look like Gemini 3.8 is the most"
+  ],
+  [
+   960.2,
+   "efficient. However, there's one caveat"
+  ],
+  [
+   962.1,
+   "to this, which is if you look at the"
+  ],
+  [
+   963.6,
+   "output tokens, then Gemini 3.8 Flash"
+  ],
+  [
+   966.6,
+   "does use by far the most tokens compared"
+  ],
+  [
+   968.8,
+   "to the other models. If you look at this"
+  ],
+  [
+   971.0,
+   "leaderboard by artificial analysis, then"
+  ],
+  [
+   973.0,
+   "you can see Gemini 3.8 Flash is ranked"
+  ],
+  [
+   975.7,
+   "all the way here. So, one point below"
+  ],
+  [
+   977.7,
+   "the open- source GLM 5.3 and Kim 3 and a"
+  ],
+  [
+   981.1,
+   "few points below the Frontier Claw and"
+  ],
+  [
+   983.4,
+   "GPT models. However, its speed is"
+  ],
+  [
+   985.7,
+   "insane. So, these Gemini Flash models"
+  ],
+  [
+   988.0,
+   "are known to be the fastest models out"
+  ],
+  [
+   990.1,
+   "there. This can reach like 348 tokens"
+  ],
+  [
+   992.7,
+   "per second, which is far higher than the"
+  ],
+  [
+   994.8,
+   "other competitors. In terms of cost per"
+  ],
+  [
+   996.7,
+   "task, this is quite reasonably priced."
+  ],
+  [
+   998.9,
+   "If you look at this leaderboard by"
+  ],
+  [
+   1001.0,
+   "arena, you can see that Gemini 3.8 Flash"
+  ],
+  [
+   1003.4,
+   "is currently ranked number eight. Now,"
+  ],
+  [
+   1005.8,
+   "interestingly, if you look at this"
+  ],
+  [
+   1007.2,
+   "leaderboard called LiveBench, then"
+  ],
+  [
+   1009.0,
+   "Gemini 3.8 Flash is not even in like the"
+  ],
+  [
+   1012.4,
+   "top 10. It's not even above Gemini 3.7"
+  ],
+  [
+   1015.5,
+   "Flash. So they ranked it all the way"
+  ],
+  [
+   1018.2,
+   "down here, which is pretty crazy. So at"
+  ],
+  [
+   1020.7,
+   "least from this leaderboard, it seems"
+  ],
+  [
+   1022.6,
+   "that 3.8 flash might be a bit"
+  ],
+  [
+   1024.5,
+   "benchmaxed. That being said, if you are"
+  ],
+  [
+   1026.8,
+   "looking for a super fast model to use,"
+  ],
+  [
+   1029.4,
+   "especially for agentic coding,"
+  ],
+  [
+   1031.3,
+   "multimodal stuff, or finance, legal, or"
+  ],
+  [
+   1034.0,
+   "biology stuff, then Gemini 3.8 is a"
+  ],
+  [
+   1036.8,
+   "great option to use. So here you can see"
+  ],
+  [
+   1039.1,
+   "it being able to vibe code this 3D"
+  ],
+  [
+   1042.0,
+   "wizard game. Or here you can see it"
+  ],
+  [
+   1044.3,
+   "being able to vibe code this very"
+  ],
+  [
+   1046.8,
+   "accurate cross-section and topographic"
+  ],
+  [
+   1049.0,
+   "map based on real data sets. Or here we"
+  ],
+  [
+   1051.8,
+   "can get it to vibe code this 3D"
+  ],
+  [
+   1054.6,
+   "mechanical keyboard key which can"
+  ],
+  [
+   1056.6,
+   "explode into separate pieces. Now they"
+  ],
+  [
+   1058.6,
+   "also released a cyber variant of this"
+  ],
+  [
+   1060.6,
+   "which is specialized for defensive"
+  ],
+  [
+   1062.6,
+   "security. So you can see here in terms"
+  ],
+  [
+   1064.6,
+   "of vulnerability discovery this even"
+  ],
+  [
+   1067.2,
+   "surpasses GPT 5.6 soul as well as cloud"
+  ],
+  [
+   1070.3,
+   "mythos. Here's another benchmark showing"
+  ],
+  [
+   1072.3,
+   "how good it is at discovering"
+  ],
+  [
+   1074.0,
+   "vulnerabilities. Here they say that this"
+  ],
+  [
+   1076.6,
+   "cyber model produced 2.6 times more"
+  ],
+  [
+   1078.9,
+   "correct patches to vulnerabilities in"
+  ],
+  [
+   1081.0,
+   "Chrome compared to the best commercial"
+  ],
+  [
+   1082.8,
+   "models that are much larger. Now,"
+  ],
+  [
+   1084.4,
+   "currently both models are already out"
+  ],
+  [
+   1086.5,
+   "via the API as well as their coding"
+  ],
+  [
+   1088.9,
+   "harness called anti-gravity as well as"
+  ],
+  [
+   1090.7,
+   "AI Studio and Android Studio. For"
+  ],
+  [
+   1093.4,
+   "consumers, 3.8 8 Flash is available to"
+  ],
+  [
+   1096.2,
+   "paid subscribers through the Gemini app"
+  ],
+  [
+   1098.6,
+   "as well as AI mode in Google search and"
+  ],
+  [
+   1100.8,
+   "Gemini in Google Sheets. If you're"
+  ],
+  [
+   1102.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1104.6,
+   "to this main page in the description"
+  ],
+  [
+   1106.4,
+   "below. Now, literally a few hours after"
+  ],
+  [
+   1109.7,
+   "Google releases Gemini 3.8 Flash, Meta"
+  ],
+  [
+   1112.6,
+   "also drops their latest and best model,"
+  ],
+  [
+   1115.0,
+   "Muspark 1.3. I hope you can feel the"
+  ],
+  [
+   1117.6,
+   "acceleration here across various"
+  ],
+  [
+   1119.8,
+   "knowledge work and agent coding"
+  ],
+  [
+   1121.4,
+   "benchmarks. You can see that Muspark 1.3"
+  ],
+  [
+   1123.7,
+   "is also near Frontier. And in some cases"
+  ],
+  [
+   1126.4,
+   "like Deep Suite and SUI Atlas, it even"
+  ],
+  [
+   1129.0,
+   "beats GPT 5.6 Soul. The big focus here"
+  ],
+  [
+   1132.0,
+   "is making agents better at doing long"
+  ],
+  [
+   1134.4,
+   "messy jobs rather than just answering"
+  ],
+  [
+   1136.5,
+   "one question. So you can give it an"
+  ],
+  [
+   1138.2,
+   "open-ended goal with multiple files,"
+  ],
+  [
+   1140.2,
+   "tools, and steps. And it can work"
+  ],
+  [
+   1141.8,
+   "autonomously and gather information,"
+  ],
+  [
+   1143.8,
+   "plan out everything, correct itself, and"
+  ],
+  [
+   1145.8,
+   "eventually produce a final finished"
+  ],
+  [
+   1147.7,
+   "deliverable. As you can see, it's"
+  ],
+  [
+   1149.4,
+   "designed to handle workflows across a"
+  ],
+  [
+   1151.7,
+   "variety of different platforms. It's"
+  ],
+  [
+   1153.7,
+   "also designed to do much better at"
+  ],
+  [
+   1155.8,
+   "multitasking. In other words, it can"
+  ],
+  [
+   1157.5,
+   "handle several tasks inside the same"
+  ],
+  [
+   1159.7,
+   "conversation without getting confused"
+  ],
+  [
+   1161.4,
+   "about which instruction belongs to which"
+  ],
+  [
+   1163.6,
+   "job. As you can see from this example"
+  ],
+  [
+   1165.8,
+   "here, it says Musepark 1.3 is available"
+  ],
+  [
+   1168.2,
+   "today in Muse Code, which is their"
+  ],
+  [
+   1170.4,
+   "agentic coding platform, as well as the"
+  ],
+  [
+   1172.2,
+   "meta model API. If you're interested in"
+  ],
+  [
+   1174.6,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1176.5,
+   "page in the description below. But"
+  ],
+  [
+   1178.6,
+   "here's the thing, you can just forget"
+  ],
+  [
+   1180.2,
+   "about all the models I mentioned so far"
+  ],
+  [
+   1182.1,
+   "because shortly after OpenAI releases"
+  ],
+  [
+   1184.7,
+   "their best and latest model, GPT6 Astra,"
+  ],
+  [
+   1188.1,
+   "and this is an absolute beast. This"
+  ],
+  [
+   1190.6,
+   "model is designed to not only answer"
+  ],
+  [
+   1192.5,
+   "questions, but to handle much longer and"
+  ],
+  [
+   1194.8,
+   "more complicated real world tasks. In"
+  ],
+  [
+   1197.2,
+   "fact, it can use your computer and"
+  ],
+  [
+   1198.8,
+   "cursor directly. Here are some examples"
+  ],
+  [
+   1200.9,
+   "of some ridiculous things it can do."
+  ],
+  [
+   1203.1,
+   "Here, it's able to turn a circuit"
+  ],
+  [
+   1205.4,
+   "schematic into a manufacturable"
+  ],
+  [
+   1207.4,
+   "printable circuit board. Or here's an"
+  ],
+  [
+   1209.5,
+   "even crazier example where it can"
+  ],
+  [
+   1211.7,
+   "automatically use Excel to do a ton of"
+  ],
+  [
+   1214.5,
+   "stuff. For example, it made all of this"
+  ],
+  [
+   1216.7,
+   "in Excel. And of course, it's really"
+  ],
+  [
+   1218.6,
+   "good at vibe coding games and other 3D"
+  ],
+  [
+   1221.1,
+   "environments. So, for example, here it's"
+  ],
+  [
+   1223.2,
+   "using Unity to build a city scene"
+  ],
+  [
+   1225.9,
+   "completely from scratch. Here's another"
+  ],
+  [
+   1227.9,
+   "example where we can get it to create a"
+  ],
+  [
+   1230.6,
+   "3D model of a five-speed car"
+  ],
+  [
+   1232.7,
+   "transmission in Frecad and then use"
+  ],
+  [
+   1235.0,
+   "Blender to animate the gears in motion."
+  ],
+  [
+   1237.2,
+   "And here's an example where you can"
+  ],
+  [
+   1238.9,
+   "easily get it to fill out tax forms or"
+  ],
+  [
+   1241.4,
+   "any other forms directly on your"
+  ],
+  [
+   1243.4,
+   "browser. Here are some ridiculous"
+  ],
+  [
+   1245.0,
+   "benchmarks for your reference. So for"
+  ],
+  [
+   1246.6,
+   "agents last exam, you can see this is"
+  ],
+  [
+   1248.6,
+   "the best model in the world. And the"
+  ],
+  [
+   1250.2,
+   "largest improvement is computer use. So,"
+  ],
+  [
+   1252.4,
+   "you can see this benchmark OS World,"
+  ],
+  [
+   1254.4,
+   "which measures an AI's ability to"
+  ],
+  [
+   1256.1,
+   "operate real computer interfaces. This"
+  ],
+  [
+   1258.5,
+   "scores much higher compared to the other"
+  ],
+  [
+   1260.6,
+   "Frontier models. Here's another"
+  ],
+  [
+   1262.2,
+   "benchmark called Benchcad, which tests"
+  ],
+  [
+   1264.2,
+   "how good an AI model is at"
+  ],
+  [
+   1265.5,
+   "reconstructing 3D objects from different"
+  ],
+  [
+   1267.8,
+   "views. And as you can see, again, GPT6"
+  ],
+  [
+   1270.0,
+   "Astra is state-of-the-art. Another cool"
+  ],
+  [
+   1272.4,
+   "strength of GPT6 is it's able to"
+  ],
+  [
+   1274.6,
+   "transcribe music very well. So, here's a"
+  ],
+  [
+   1276.7,
+   "benchmark on how good it is at turning"
+  ],
+  [
+   1278.3,
+   "an audio clip into sheet music. And as"
+  ],
+  [
+   1280.4,
+   "you can see, GPT6 Astra performs"
+  ],
+  [
+   1282.9,
+   "incredibly well. It's also incredible at"
+  ],
+  [
+   1285.4,
+   "design, even out competing the latest"
+  ],
+  [
+   1287.7,
+   "Fable 5.1 as well as Opus 5. Here's"
+  ],
+  [
+   1290.3,
+   "another example where GPT6 can model"
+  ],
+  [
+   1293.4,
+   "this entire house in Blender and turn it"
+  ],
+  [
+   1296.0,
+   "into a walkable scene in Unreal Engine."
+  ],
+  [
+   1298.9,
+   "And of course, this is also incredibly"
+  ],
+  [
+   1301.0,
+   "good at agentic coding. As you can see"
+  ],
+  [
+   1303.0,
+   "from this new terminal bench 4, which"
+  ],
+  [
+   1304.9,
+   "tests an agent on complex terminal-based"
+  ],
+  [
+   1307.2,
+   "software engineering tasks, you can see"
+  ],
+  [
+   1308.9,
+   "that GPT6 Astra is again"
+  ],
+  [
+   1311.3,
+   "state-of-the-art. Here are some science"
+  ],
+  [
+   1313.0,
+   "benchmarks. So, GPQA Diamond is like its"
+  ],
+  [
+   1315.5,
+   "knowledge on graduate level science"
+  ],
+  [
+   1317.4,
+   "questions. Again, this is Frontier. Same"
+  ],
+  [
+   1319.6,
+   "with Healthbench, Lifai Bench, you get"
+  ],
+  [
+   1322.2,
+   "the point. GPT6 Astra is just really"
+  ],
+  [
+   1324.4,
+   "freaking good. And in terms of cyber"
+  ],
+  [
+   1326.2,
+   "security, this is also incredibly good."
+  ],
+  [
+   1328.6,
+   "So, for exploit bench, get this. it"
+  ],
+  [
+   1331.4,
+   "actually got 100% completely destroying"
+  ],
+  [
+   1334.3,
+   "this benchmark for exploit gym. It's"
+  ],
+  [
+   1336.2,
+   "also much more performant and way more"
+  ],
+  [
+   1338.3,
+   "efficient than the previous GPT. Now,"
+  ],
+  [
+   1340.6,
+   "interestingly, if you look at this"
+  ],
+  [
+   1342.1,
+   "artificial analysis intelligence index,"
+  ],
+  [
+   1344.4,
+   "then GPT6 Astra is actually second"
+  ],
+  [
+   1347.4,
+   "place, still behind Claude Fable 5,"
+  ],
+  [
+   1349.8,
+   "which is kind of interesting. Something"
+  ],
+  [
+   1351.6,
+   "doesn't quite add up here because at"
+  ],
+  [
+   1353.3,
+   "least in my experience, GPD6 does"
+  ],
+  [
+   1355.4,
+   "perform a bit better than Fable 5.1 and"
+  ],
+  [
+   1357.6,
+   "Muse Spark should not be ranked number"
+  ],
+  [
+   1359.6,
+   "four. I mean it feels very benchmaxed."
+  ],
+  [
+   1362.0,
+   "So maybe they need to recalibrate this"
+  ],
+  [
+   1364.1,
+   "intelligence index. And then for cost"
+  ],
+  [
+   1365.8,
+   "per task, you can see that GPT6 is quite"
+  ],
+  [
+   1368.2,
+   "reasonably priced much cheaper than the"
+  ],
+  [
+   1370.7,
+   "clawed models even though it's like"
+  ],
+  [
+   1372.4,
+   "similar intelligence. If you look at"
+  ],
+  [
+   1374.0,
+   "live bench, which is another independent"
+  ],
+  [
+   1375.9,
+   "leaderboard, you can see that"
+  ],
+  [
+   1377.2,
+   "interestingly GPT6 Astra is ranked"
+  ],
+  [
+   1380.0,
+   "number three even behind Fable 5. One of"
+  ],
+  [
+   1382.5,
+   "the craziest achievements of Astra is"
+  ],
+  [
+   1384.4,
+   "its score on this Arc AGI 3 benchmark."
+  ],
+  [
+   1387.4,
+   "This basically drops an AI agent in a"
+  ],
+  [
+   1389.7,
+   "new game environment it has never seen"
+  ],
+  [
+   1391.5,
+   "before. It has to figure out the rules"
+  ],
+  [
+   1393.4,
+   "and basically beat the game or proceed"
+  ],
+  [
+   1395.7,
+   "to the next level. For humans, this is"
+  ],
+  [
+   1397.5,
+   "quite easy, but for an AI, this is"
+  ],
+  [
+   1399.3,
+   "actually extremely hard because"
+  ],
+  [
+   1400.9,
+   "technically they can't learn after"
+  ],
+  [
+   1402.9,
+   "training. Their model weights are fixed."
+  ],
+  [
+   1404.7,
+   "So, it's really hard for an AI to"
+  ],
+  [
+   1406.5,
+   "actually take in new patterns or"
+  ],
+  [
+   1408.2,
+   "information and apply them. That's why"
+  ],
+  [
+   1410.3,
+   "you can see like for most of the"
+  ],
+  [
+   1411.7,
+   "Frontier models, they score under 10%."
+  ],
+  [
+   1414.0,
+   "But for GPT6 Astra, if you crank it up"
+  ],
+  [
+   1416.8,
+   "to like the maximum thinking effort, it"
+  ],
+  [
+   1419.0,
+   "scores above 60%. Which is a crazy lead."
+  ],
+  [
+   1422.0,
+   "And if you add an adapter or harness to"
+  ],
+  [
+   1424.1,
+   "this, then it can even achieve close to"
+  ],
+  [
+   1426.2,
+   "100%. If you look at this Frontier Math"
+  ],
+  [
+   1428.6,
+   "airish benchmark, it's basically seeing"
+  ],
+  [
+   1430.5,
+   "if AI can solve some extremely hard and"
+  ],
+  [
+   1433.1,
+   "unsolved math problems, then you can see"
+  ],
+  [
+   1435.4,
+   "that GPT6 Astra is the only model that"
+  ],
+  [
+   1438.2,
+   "actually scores above 0%. All the other"
+  ],
+  [
+   1441.0,
+   "Frontier models get zero. In fact, they"
+  ],
+  [
+   1443.4,
+   "also got GPT6 to play Pokémon Fire Red"
+  ],
+  [
+   1447.1,
+   "all autonomously. And at that time, you"
+  ],
+  [
+   1449.2,
+   "can actually watch it via a Twitch live"
+  ],
+  [
+   1451.0,
+   "stream. And as expected, Astra took the"
+  ],
+  [
+   1453.2,
+   "least amount of time to complete the"
+  ],
+  [
+   1455.0,
+   "game, much shorter than the previous"
+  ],
+  [
+   1456.6,
+   "models. Now, interestingly, Astra High"
+  ],
+  [
+   1459.0,
+   "actually was the fastest, even faster"
+  ],
+  [
+   1461.1,
+   "than Astra Max. And at least at the time"
+  ],
+  [
+   1463.3,
+   "of this recording, which is Saturday,"
+  ],
+  [
+   1465.1,
+   "GT6 Astra should be rolled out to all"
+  ],
+  [
+   1467.7,
+   "paid plans, including Plus and Pro"
+  ],
+  [
+   1469.8,
+   "plans. If you're on the free plan, you"
+  ],
+  [
+   1471.7,
+   "will not have access to this yet. Now,"
+  ],
+  [
+   1473.6,
+   "today is reserved for my weekly news"
+  ],
+  [
+   1475.6,
+   "video, so I got to publish that first,"
+  ],
+  [
+   1477.4,
+   "but I am working on a full review of"
+  ],
+  [
+   1479.6,
+   "GPT6 Astra with some insane demos. So,"
+  ],
+  [
+   1483.0,
+   "I'll probably release it tomorrow or the"
+  ],
+  [
+   1484.8,
+   "day after that. For now, if you're"
+  ],
+  [
+   1486.3,
+   "interested in learning more, I'll link"
+  ],
+  [
+   1487.8,
+   "to this main release page in the"
+  ],
+  [
+   1489.7,
+   "description below. Also, this week,"
+  ],
+  [
+   1491.4,
+   "Google DeepMind continues to release"
+  ],
+  [
+   1493.4,
+   "some really useful stuff. So, they just"
+  ],
+  [
+   1495.5,
+   "released weather next 3 and this is"
+  ],
+  [
+   1497.8,
+   "their newest AI system for predicting"
+  ],
+  [
+   1499.9,
+   "the weather. The big update here is that"
+  ],
+  [
+   1502.2,
+   "it can make much more detailed forecasts"
+  ],
+  [
+   1504.7,
+   "using live satellite data. Basically,"
+  ],
+  [
+   1507.0,
+   "instead of relying mainly on weather"
+  ],
+  [
+   1509.1,
+   "simulations that can already be several"
+  ],
+  [
+   1511.4,
+   "hours old, weather can look directly at"
+  ],
+  [
+   1514.1,
+   "recent observations of the atmosphere"
+  ],
+  [
+   1516.0,
+   "and produce a fresh global forecast"
+  ],
+  [
+   1518.5,
+   "every hour. And the detail is much"
+  ],
+  [
+   1520.7,
+   "higher. You can see the previous"
+  ],
+  [
+   1522.3,
+   "version, weather next 2 predicts weather"
+  ],
+  [
+   1524.4,
+   "on a 25 km grid every 6 hours, whereas"
+  ],
+  [
+   1528.0,
+   "weather next 3 can predict things like"
+  ],
+  [
+   1530.3,
+   "surface temperature and moisture at"
+  ],
+  [
+   1531.9,
+   "resolutions as fine as only 5 km. So"
+  ],
+  [
+   1535.2,
+   "it's roughly five times sharper in"
+  ],
+  [
+   1537.5,
+   "resolution. This makes a big different"
+  ],
+  [
+   1539.3,
+   "for things like mountains, coastlines,"
+  ],
+  [
+   1541.4,
+   "storms, and local rain where conditions"
+  ],
+  [
+   1543.4,
+   "can change dramatically over a short"
+  ],
+  [
+   1545.1,
+   "distance. You can see for this satellite"
+  ],
+  [
+   1547.4,
+   "precipitation benchmark, this new"
+  ],
+  [
+   1549.4,
+   "weather next 3 has improvements of up to"
+  ],
+  [
+   1551.8,
+   "60% compared to the previous version."
+  ],
+  [
+   1554.2,
+   "Now, this new model can also predict"
+  ],
+  [
+   1556.4,
+   "things specifically useful for renewable"
+  ],
+  [
+   1559.1,
+   "energy. Things like wind speeds at"
+  ],
+  [
+   1561.0,
+   "roughly the height of wind turbines or"
+  ],
+  [
+   1563.0,
+   "the amount of sunlight reaching solar"
+  ],
+  [
+   1565.0,
+   "farms. And this isn't just a research"
+  ],
+  [
+   1567.0,
+   "demo. Weather Next 3 is already being"
+  ],
+  [
+   1569.6,
+   "integrated into Google Search, the"
+  ],
+  [
+   1571.8,
+   "Gemini app, Google Maps, as well as"
+  ],
+  [
+   1573.8,
+   "their API and Google Earth Engine"
+  ],
+  [
+   1575.9,
+   "starting this week. So, you're going to"
+  ],
+  [
+   1577.5,
+   "start to see like up to 50% more"
+  ],
+  [
+   1579.9,
+   "accurate precipitation forecasts as well"
+  ],
+  [
+   1581.9,
+   "as other improvements. If you're"
+  ],
+  [
+   1583.7,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1585.4,
+   "to this main page in the description"
+  ],
+  [
+   1587.3,
+   "below. Now, in addition to Weather Next"
+  ],
+  [
+   1590.0,
+   "3, here's another really cool project by"
+  ],
+  [
+   1592.4,
+   "Google Research. So apparently they now"
+  ],
+  [
+   1595.1,
+   "mapped out the complete brain and"
+  ],
+  [
+   1597.7,
+   "central nervous system of a male"
+  ],
+  [
+   1599.9,
+   "fruitfly which looks like this. This is"
+  ],
+  [
+   1602.2,
+   "what they say is the largest brain"
+  ],
+  [
+   1604.1,
+   "wiring map ever made. You can think of"
+  ],
+  [
+   1606.3,
+   "this almost like creating a circuit"
+  ],
+  [
+   1608.2,
+   "diagram for the entire nervous system of"
+  ],
+  [
+   1610.7,
+   "the fruitfly. So this map contains more"
+  ],
+  [
+   1613.1,
+   "than 166,000 neurons connected through"
+  ],
+  [
+   1616.3,
+   "roughly 125 million synapses. And it"
+  ],
+  [
+   1620.1,
+   "doesn't stop at the brain. So, it also"
+  ],
+  [
+   1622.0,
+   "includes the vententral nerve cord,"
+  ],
+  [
+   1624.2,
+   "which is kind of similar to our spinal"
+  ],
+  [
+   1626.2,
+   "cord, meaning the scientists can begin"
+  ],
+  [
+   1628.0,
+   "tracing how signals come through things"
+  ],
+  [
+   1630.2,
+   "like vision, smell, and hearing from"
+  ],
+  [
+   1632.3,
+   "different parts of the fly's body, and"
+  ],
+  [
+   1634.2,
+   "then travel through the brain, which"
+  ],
+  [
+   1636.0,
+   "would then control various movements in"
+  ],
+  [
+   1638.3,
+   "the fly's body. So, here you can see"
+  ],
+  [
+   1640.6,
+   "where this brain and central nervous"
+  ],
+  [
+   1642.6,
+   "system are located in the male fruitly."
+  ],
+  [
+   1645.2,
+   "So, it's only like this red part over"
+  ],
+  [
+   1647.0,
+   "here. Here's an example of just one"
+  ],
+  [
+   1648.9,
+   "neuron. Now, creating this map required"
+  ],
+  [
+   1650.9,
+   "cutting the nervous system into enormous"
+  ],
+  [
+   1653.0,
+   "numbers of incredibly thin slices and"
+  ],
+  [
+   1655.6,
+   "then photographing those slices with"
+  ],
+  [
+   1657.8,
+   "electron microscopes and then using"
+  ],
+  [
+   1659.5,
+   "computing and AI to reconstruct those"
+  ],
+  [
+   1661.7,
+   "flat images into three-dimensional"
+  ],
+  [
+   1663.7,
+   "neurons and connections. So, this takes"
+  ],
+  [
+   1665.8,
+   "a ton of time and compute and effort."
+  ],
+  [
+   1668.1,
+   "Now, this fruitfly has 166,000 neurons,"
+  ],
+  [
+   1671.5,
+   "and this is the largest reconstruction"
+  ],
+  [
+   1673.8,
+   "of this nervous system we have so far."
+  ],
+  [
+   1676.2,
+   "For your comparison, a human has 86"
+  ],
+  [
+   1678.4,
+   "billion neurons. So, at least with our"
+  ],
+  [
+   1680.6,
+   "current technology, we can't really map"
+  ],
+  [
+   1682.9,
+   "all 86 billion neurons from a human"
+  ],
+  [
+   1685.0,
+   "brain at this level yet. But this is"
+  ],
+  [
+   1687.3,
+   "just the start. This is just the male"
+  ],
+  [
+   1689.0,
+   "fruitfly. The researchers have also"
+  ],
+  [
+   1690.9,
+   "mapped the female fruitfly. And next,"
+  ],
+  [
+   1692.7,
+   "they're also looking at mapping the"
+  ],
+  [
+   1694.3,
+   "brains of this laral zebra fish. This is"
+  ],
+  [
+   1697.0,
+   "essentially one of the most complete"
+  ],
+  [
+   1698.5,
+   "biological wiring diagrams ever created."
+  ],
+  [
+   1701.4,
+   "So, it gives neuroscientists a much more"
+  ],
+  [
+   1703.3,
+   "complete understanding for, you know,"
+  ],
+  [
+   1705.4,
+   "how brain circuits work and how they"
+  ],
+  [
+   1707.2,
+   "influence behavior. This might also give"
+  ],
+  [
+   1709.3,
+   "us insights on how to actually design AI"
+  ],
+  [
+   1711.9,
+   "systems and robots. If you're interested"
+  ],
+  [
+   1714.0,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1715.9,
+   "main page in the description below."
+  ],
+  [
+   1718.0,
+   "Also, this week, World Labs, which is"
+  ],
+  [
+   1720.1,
+   "the company started by Fei Lee, who's"
+  ],
+  [
+   1722.5,
+   "often considered the godmother of AI,"
+  ],
+  [
+   1724.7,
+   "they've just released a really cool"
+  ],
+  [
+   1726.8,
+   "world model called Atlas. And here's how"
+  ],
+  [
+   1729.3,
+   "it works. You can give Atlas a ton of"
+  ],
+  [
+   1731.9,
+   "different inputs, including a text"
+  ],
+  [
+   1733.6,
+   "prompt, images, video, or 3D"
+  ],
+  [
+   1735.7,
+   "information, and it can use all of that"
+  ],
+  [
+   1737.7,
+   "together to create or reconstruct a 3D"
+  ],
+  [
+   1741.0,
+   "world. So, here are a few impressive"
+  ],
+  [
+   1743.1,
+   "examples of Atlas in action. Here, you"
+  ],
+  [
+   1745.5,
+   "can input a video and then manually draw"
+  ],
+  [
+   1747.9,
+   "a camera path, and Atlas can generate up"
+  ],
+  [
+   1750.4,
+   "to a full minute of coherent 1440p video"
+  ],
+  [
+   1754.1,
+   "moving through the scene following that"
+  ],
+  [
+   1756.2,
+   "camera path with pixel perfect control."
+  ],
+  [
+   1758.7,
+   "As you can see, you can like freeze the"
+  ],
+  [
+   1760.4,
+   "frame at any point and everything looks"
+  ],
+  [
+   1762.5,
+   "very coherent. This is different from"
+  ],
+  [
+   1764.4,
+   "other world models or 3D reconstruction"
+  ],
+  [
+   1767.0,
+   "models which tend to have a lot of"
+  ],
+  [
+   1769.0,
+   "errors, especially if you try to view"
+  ],
+  [
+   1770.9,
+   "the scene at different angles or"
+  ],
+  [
+   1772.4,
+   "especially in high action scenes like"
+  ],
+  [
+   1774.3,
+   "this. But here, everything looks very"
+  ],
+  [
+   1776.6,
+   "coherent and faithful. Or here's another"
+  ],
+  [
+   1778.8,
+   "example where it can reconstruct a real"
+  ],
+  [
+   1781.4,
+   "place from only a handful of photos. So,"
+  ],
+  [
+   1784.1,
+   "this can be very useful for like real"
+  ],
+  [
+   1786.4,
+   "estate VR. And it doesn't have to just"
+  ],
+  [
+   1788.5,
+   "output a flat video. Atlas can also"
+  ],
+  [
+   1790.9,
+   "generate explicit 3D geometry like point"
+  ],
+  [
+   1793.6,
+   "clouds or gausian splats. And of course"
+  ],
+  [
+   1795.8,
+   "with such accurate and faithful renders"
+  ],
+  [
+   1798.4,
+   "then you can also use it to generate"
+  ],
+  [
+   1800.6,
+   "simulations or synthetic training data"
+  ],
+  [
+   1802.9,
+   "for robots. Now currently this is just a"
+  ],
+  [
+   1805.4,
+   "preview but on this page you could"
+  ],
+  [
+   1807.2,
+   "request early access to Atlas by filling"
+  ],
+  [
+   1809.4,
+   "out a form. If you're interested in"
+  ],
+  [
+   1811.2,
+   "reading further I'll link to this main"
+  ],
+  [
+   1813.1,
+   "page in the description below. Also this"
+  ],
+  [
+   1815.4,
+   "week we have yet another open-source"
+  ],
+  [
+   1817.8,
+   "image generator and editor. In fact,"
+  ],
+  [
+   1820.3,
+   "this has incredibly good multimodal"
+  ],
+  [
+   1822.7,
+   "understanding. So this is called Intern"
+  ],
+  [
+   1824.6,
+   "Luminina U2. And first of all, here are"
+  ],
+  [
+   1827.0,
+   "some text to image generations. You can"
+  ],
+  [
+   1829.1,
+   "see it can generate images in a variety"
+  ],
+  [
+   1831.3,
+   "of different art styles, including"
+  ],
+  [
+   1833.0,
+   "realistic photos and oil paintings. But"
+  ],
+  [
+   1835.3,
+   "it can also edit images, and this has"
+  ],
+  [
+   1837.5,
+   "really good prompt understanding. For"
+  ],
+  [
+   1839.4,
+   "example, we can get it to rotate only"
+  ],
+  [
+   1841.4,
+   "the orange squares, and it's able to"
+  ],
+  [
+   1843.0,
+   "follow this very well. or here's another"
+  ],
+  [
+   1845.0,
+   "example for your reference. Similar to"
+  ],
+  [
+   1847.0,
+   "the other image editors, this can"
+  ],
+  [
+   1848.9,
+   "basically edit or remove certain parts"
+  ],
+  [
+   1850.9,
+   "of the image. But the really cool part"
+  ],
+  [
+   1852.8,
+   "is this is a diffusion large language"
+  ],
+  [
+   1855.2,
+   "model. So not only does it just generate"
+  ],
+  [
+   1857.2,
+   "images, but it also has incredible world"
+  ],
+  [
+   1859.5,
+   "understanding. You can plug in an image"
+  ],
+  [
+   1861.4,
+   "for it to analyze. For example, if you"
+  ],
+  [
+   1863.9,
+   "give it this medical scan, it's able to"
+  ],
+  [
+   1866.2,
+   "detect that it's a neuronal migration"
+  ],
+  [
+   1868.3,
+   "defect. Or if you give it this painting,"
+  ],
+  [
+   1870.5,
+   "it's able to identify the artist. Or you"
+  ],
+  [
+   1873.4,
+   "can even give it this incredibly"
+  ],
+  [
+   1875.4,
+   "complicated ER diagram and it's able to"
+  ],
+  [
+   1877.8,
+   "understand everything and answer your"
+  ],
+  [
+   1879.5,
+   "questions. So think of this not only"
+  ],
+  [
+   1881.4,
+   "just as an image generator but as a"
+  ],
+  [
+   1883.3,
+   "pretty capable language model with"
+  ],
+  [
+   1885.0,
+   "vision. Now at the top if you click on"
+  ],
+  [
+   1887.0,
+   "this code button and you scroll down a"
+  ],
+  [
+   1888.9,
+   "bit, they have released the instructions"
+  ],
+  [
+   1890.6,
+   "on how to run this locally on your"
+  ],
+  [
+   1892.6,
+   "computer, but we're currently waiting"
+  ],
+  [
+   1894.2,
+   "for the model to be uploaded on"
+  ],
+  [
+   1896.0,
+   "HuggingFace. For now, if you're"
+  ],
+  [
+   1897.7,
+   "interested in learning more, I'll link"
+  ],
+  [
+   1899.2,
+   "to this main release page in the"
+  ],
+  [
+   1901.0,
+   "description below. Also this week we"
+  ],
+  [
+   1902.9,
+   "have a new AI called Vigle Animate. This"
+  ],
+  [
+   1905.7,
+   "basically swaps the character in a clip"
+  ],
+  [
+   1907.8,
+   "using one edited frame. So you can just"
+  ],
+  [
+   1910.0,
+   "take a video and then for example for"
+  ],
+  [
+   1911.8,
+   "the first frame use an image editor to"
+  ],
+  [
+   1913.9,
+   "swap the character into something else"
+  ],
+  [
+   1915.6,
+   "and then plug it through this model and"
+  ],
+  [
+   1917.2,
+   "it can animate the entire video with"
+  ],
+  [
+   1919.3,
+   "this new character. The nice thing about"
+  ],
+  [
+   1920.9,
+   "this is unlike other animation transfer"
+  ],
+  [
+   1923.2,
+   "tools, this one does not have to do any"
+  ],
+  [
+   1925.8,
+   "like pose estimation or segmentation,"
+  ],
+  [
+   1928.2,
+   "face tracking, any of that complicated"
+  ],
+  [
+   1930.2,
+   "stuff. All it needs is a frame of this"
+  ],
+  [
+   1932.2,
+   "new character and it'll automatically"
+  ],
+  [
+   1934.1,
+   "apply the original character's motion"
+  ],
+  [
+   1936.0,
+   "onto the new character. And this can"
+  ],
+  [
+   1937.8,
+   "generalize across a ton of different"
+  ],
+  [
+   1939.7,
+   "characters with different proportions or"
+  ],
+  [
+   1941.7,
+   "art styles. It doesn't have to be just a"
+  ],
+  [
+   1943.8,
+   "realistic human. Now, technically, this"
+  ],
+  [
+   1945.8,
+   "is actually a fine-tune of the best open"
+  ],
+  [
+   1948.6,
+   "video model out there, Miniax H3. They"
+  ],
+  [
+   1951.0,
+   "basically took their reference to video"
+  ],
+  [
+   1953.4,
+   "transformer model and trained it and"
+  ],
+  [
+   1955.2,
+   "distilled it further so that it can be"
+  ],
+  [
+   1957.3,
+   "specialized in this character"
+  ],
+  [
+   1958.8,
+   "replacement capability. And on this"
+  ],
+  [
+   1960.5,
+   "page, they've released the models to"
+  ],
+  [
+   1962.1,
+   "this already. This consists of the full"
+  ],
+  [
+   1964.1,
+   "fine tune of the Miniax model, which is"
+  ],
+  [
+   1965.8,
+   "like 66 GB in size, plus they've"
+  ],
+  [
+   1968.2,
+   "released Allora, which is only 2.5 GB in"
+  ],
+  [
+   1971.0,
+   "size. And then at the bottom here, it"
+  ],
+  [
+   1973.0,
+   "contains all the instructions on how to"
+  ],
+  [
+   1974.7,
+   "download and run this. If you're"
+  ],
+  [
+   1976.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1978.2,
+   "to this main page in the description"
+  ],
+  [
+   1980.1,
+   "below. Also, this week, Runway"
+  ],
+  [
+   1982.3,
+   "introduces GLM Worlds 2. This can"
+  ],
+  [
+   1985.0,
+   "basically generate an interactive"
+  ],
+  [
+   1986.6,
+   "virtual world in real time where you can"
+  ],
+  [
+   1989.2,
+   "walk around and also do certain actions."
+  ],
+  [
+   1991.7,
+   "So here are some examples of it in"
+  ],
+  [
+   1993.4,
+   "action. All you need to do is give it an"
+  ],
+  [
+   1995.4,
+   "initial image or a description of the"
+  ],
+  [
+   1997.8,
+   "world and it basically places you in"
+  ],
+  [
+   1999.5,
+   "that world. So this can be like first"
+  ],
+  [
+   2001.2,
+   "person or third person. It can be like"
+  ],
+  [
+   2003.0,
+   "any character or any environment. And"
+  ],
+  [
+   2005.2,
+   "then you can input commands like walk"
+  ],
+  [
+   2007.0,
+   "forward or like change the weather or"
+  ],
+  [
+   2009.1,
+   "even control certain actions of other"
+  ],
+  [
+   2011.6,
+   "characters or objects in the scene. And"
+  ],
+  [
+   2013.5,
+   "this outputs continuously generated"
+  ],
+  [
+   2015.8,
+   "video at 720p resolution and 24 frames"
+  ],
+  [
+   2019.3,
+   "per second. Now, we already have a ton"
+  ],
+  [
+   2021.0,
+   "of world models out there that can do"
+  ],
+  [
+   2022.9,
+   "similar things, but the cool thing about"
+  ],
+  [
+   2024.3,
+   "this one is there's no fixed maximum"
+  ],
+  [
+   2026.7,
+   "duration. This can keep going on and on."
+  ],
+  [
+   2029.3,
+   "Now, in technical terms, this is an auto"
+  ],
+  [
+   2031.5,
+   "reggressive diffusion model for both"
+  ],
+  [
+   2033.4,
+   "video and audio. So, in simple terms, it"
+  ],
+  [
+   2035.4,
+   "basically keeps looking at the world it"
+  ],
+  [
+   2037.4,
+   "has already generated to predict the"
+  ],
+  [
+   2039.5,
+   "next part continuously. And that's why"
+  ],
+  [
+   2041.4,
+   "this can keep going on and on"
+  ],
+  [
+   2042.9,
+   "seamlessly. Now, unfortunately, this is"
+  ],
+  [
+   2045.0,
+   "just a research preview, and you'll need"
+  ],
+  [
+   2047.4,
+   "to fill out this form to get in touch"
+  ],
+  [
+   2049.7,
+   "about GLM Worlds 2. It's not available"
+  ],
+  [
+   2052.3,
+   "for use to the general public right now,"
+  ],
+  [
+   2054.8,
+   "but if you are interested in reading"
+  ],
+  [
+   2056.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2058.6,
+   "the description below. And that sums up"
+  ],
+  [
+   2060.6,
+   "all the highlights in AI this week. Let"
+  ],
+  [
+   2063.7,
+   "me know in the comments what you think"
+  ],
+  [
+   2065.0,
+   "of all of this. Which piece of news was"
+  ],
+  [
+   2067.2,
+   "your favorite? and which tool are you"
+  ],
+  [
+   2069.3,
+   "most looking forward to trying out? As"
+  ],
+  [
+   2072.1,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2074.4,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2077.3,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2079.2,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2081.3,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2083.6,
+   "just so much happening in the world of"
+  ],
+  [
+   2085.4,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   2087.8,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2090.2,
+   "really stay uptodate with all that's"
+  ],
+  [
+   2092.6,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2095.3,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2097.5,
+   "that will be in the description below."
+  ],
+  [
+   2099.4,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   2101.5,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "H3 World",
@@ -120,7 +3989,7 @@
    "start": 60,
    "end": 122,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This basically takes the best open-source video generator, Miniax H3, and turns it into an interactive video game engine. So, here are some examples of this in action where you can basically give it a prompt plus some key presses, and it can generate a video that follows those key presses. It's as if you're interacting or moving around this world. And the clever part is that it doesn't actually build an entirely new control system. It just translates the key presses into short English descriptions and feeds those through Miniaax's existing language understanding layer. It then connects each command to the exact part of the video where the action should happen. The awesome thing is they've released this already. So, if you click on this GitHub link at the top and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. They also released the training script to this as well, which is fantastic. If you're interested in reading further, I'll link to this main page in the description below. And you know, the crazy thing is"
   },
   {
    "name": "SolarWM",
@@ -130,7 +3999,7 @@
    "start": 122,
    "end": 213,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have yet another very similar tool which also does the same thing. So, this is called Solar WM. And this also converts video models into real-time interactive worlds. And the nice thing about this one is it can keep generating worlds consistently for over an hour long, whereas some other world models start to fall apart after a few minutes. And the really awesome thing about this is that this solar WM framework works with different video models, including 5B, 114B, LTX 2.5, and of course, the current best video model, Miniax H3. So this approach can be potentially applied across very different video generation systems. It's also worth mentioning the data set they used to train this. So the team assembled 1.3 million video clips totaling 25 terb of data which is huge and they're releasing everything for free which is fantastic. You can click on these buttons to actually explore and download the entire data set to train world models yourself. Plus, they've also released the solar WM models for all of these video generators. So, at the top here, you can click on this checkpoint, which takes you to this page, and here it contains all the models. The awesome thing is they've completely opensourced this project. This includes everything from the training data set, the data processing pipeline, the training recipes, the models, etc. So, if you're looking to train a world model yourself, this project can give you a ton of insights. If you're interested in reading further, I'll link to this main page in the description below. Also, this week,"
   },
   {
    "name": "TimesFM",
@@ -140,7 +4009,7 @@
    "start": 213,
    "end": 303,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google research releases an open-source time series foundation model. It's called Times FM3, and this is a zeros foundation model for predicting what happens next in numerical time series data. So, things like retail, healthcare, weather, and of course, stock charts. The big upgrade here is that this is multivariate which means it can look at many related signals together to make its prediction. This is also super tiny at only 330 million parameters. But this is pre-trained on a massive data set of more than a trillion time points. So there's a ton of knowledge packed in. But what I think is the most powerful feature of this is this is zero shot which means you can give it a new forecasting problem it has never seen before and you don't need to like retrain the model and it's still able to help you predict future data. So Google evaluated this new times FM3 model on various benchmarks like gifty valvbench and time and across the board it ranked first among other time series foundation models. The awesome thing is this is open source. So, if you click on this GitHub link and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. You can access the model on hugging face. And at 330 million parameters, this is fairly tiny at only 1.32 GB in size. So, this should be able to fit on most consumer devices. If you're interested in reading further, I'll link to this main page in the description below. Also, this week,"
   },
   {
    "name": "Lucida",
@@ -150,7 +4019,7 @@
    "start": 303,
    "end": 367,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Bite Dance releases a pretty interesting AI called Lucida. And this basically takes a messy real room and turns it into a 3D simulation which you can edit further. And here's how it works. Instead of creating one giant fused 3D scan, Lucida just looks at images of the room, identifies the individual objects and then builds complete 3D assets for each one and then puts those objects back into the correct positions. So this is a complete 3D model of the scene. And the advantage of this is that each object is its own separate mesh. You can move or resize or edit each object further. Now, this system works in three steps. It first takes in these images of the room and then it parses the scene for different objects and then it proceeds to generate complete versions of these objects even if they were partially hidden in the original images. It then uses this gizmo act placement to basically predict their original locations and place them accurately back into the scene. Now, currently they've only released a technical paper on this, but if you're interested in reading further, I'll link to this main page in the description below. Also, this week"
   },
   {
    "name": "VideoDeltaNet",
@@ -161,7 +4030,7 @@
    "start": 367,
    "end": 505,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have yet another open- source way to speed up Miniax H3 the best open video model in the world and potentially make it run faster than real time. So, this is called video deltaet and this is attempt to make minax way faster without destroying its video quality. You see, the problem here is attention. In the full Miniax H3, attention accounts for like 85% of the model's runtime. But what Video Deltaet does is it replaces this with a hybrid system. In simple terms, nearby video frames still use the expensive but accurate attention data because that's where the fine details and motion matter. But information from far away frames is handled using much cheaper linear attention. Think of it as like spending expensive compute on what's close and using compressed memory for everything that's far away. And then combined with other optimization methods like optimized kernels, parallelism, and eight-step distillation, you actually get a super fast model with very minimal quality loss. As you can see from these comparisons over here, so on the left is the full miniax H3 model. In the center is another open real-time method called fast H3. But as you can see here, it changes the quality quite a bit. But if you note this new VDNH3 on the right, it's incredibly similar to the full Miniax model. In fact, here it says if you happen to have eight Nvidia B200's, then this can produce a 14-second clip in only 11 seconds, making it faster than real time. Now, I'm sure most of you don't have eight B200's lying in your basement, but even for consumer GPUs, this still offers a decent speed up with minimal quality loss. Now, at the top of the page, they've already released the model and the code to this. So, if you click on this link and you scroll down a bit here, it contains all the instructions on how to run this locally yourself. And the nice thing is there's Comfy UI support for this already. So this user Saga Naki22 has built some custom nodes which allow you to run VDN H3 directly in your Miniaxcomy workflow. Now on a consumer GPU, this ain't going to run in real time, but it's around the same speed up as like a Turbo Laura, but the quality is a lot better. Anyway, if you're interested in reading further, I'll link to this main page as well as this Comfy UI custom node in the description below."
   },
   {
    "name": "LLaDA image",
@@ -171,7 +4040,7 @@
    "start": 505,
    "end": 596,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week we have a new open-source image generator and editor. It's called Lada image and here are some examples of its textto image generation. As you can see, this can produce some incredibly realistic photos. In addition to just generating realistic photos, this can also do posters and infographics with a ton of text and different elements. So, here are some examples for your reference. Now, we already have some really capable open textto image models like creatu and audiogram. But the nice thing about this one is that it can also edit images. So here are some examples where we can take an input image and for example change the expression or pose of the character or change or replace certain elements in the image. Here's an example where we change the text or we can also colorize photos like this. So a super flexible tool. Now this is a fairly tiny 6 billion parameter model which is similar to Z image. Now they've released two different versions of this. There's the base model which is mostly meant for training or generating higher quality images. This requires 50 sampling steps, but there's also a turbo model which generates images way faster. It only requires four steps. And then for each one, they've also released a BF-16 variant and an FP8 variant. For example, for the Turbo FP8 variant, you can see that the Transformer model is only like 6.7 GB in size. So, this should be able to fit on most consumer GPUs. And then on this page, it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Now, earlier this week, Deepseek"
   },
   {
    "name": "Deepseek v4 flash vision",
@@ -181,7 +4050,7 @@
    "start": 596,
    "end": 638,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases their latest model with Vision, which is called Deepseek V4 Flash Vision Experimental. In most cases, it even beats the previous nonvision V4 Flash, and it's kind of on par with Cloud Opus 4.8, even though this is just a Flash model. Now, they released this via the API a week ago, but this week, as with the previous DeepSeek models, they have open sourced this. So you can now download this and run it locally for free on HuggingFace. Note that this is 305 billion parameters and the total size is roughly 168 GB. And then on this page, if you scroll down a bit here, it contains all the instructions on how to download and run this. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Qwen 3.8 0902",
@@ -191,7 +4060,7 @@
    "start": 638,
    "end": 697,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Then also this week, Alibaba upgraded their latest and best model when 3.8 Max. This latest version is called max0902 which stands for September 2nd. It's the same architecture as before. So with 2.4 trillion parameters and a million token context window, but here they basically post-trained it further on coding and co-work. Keep in mind they released Quen 3.8 Max just a few weeks ago, but this latest version significantly beats the old version across all these benchmarks. So here are some agentic coding benchmarks for your comparison. This isn't just a marginal improvement, but for some of these it's like over 10 percentage points. Here are some other agentic and knowledge work benchmarks. Across the board, this is incredibly performant. For some of these benchmarks, it even beats Opus 5 as well as GPT 5.6 Soul, which is really impressive. Now, this latest version is not open sourced yet. Currently, you can try it via their API in Quinn Cloud. If you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "Claude Fable 5.1 review",
@@ -201,7 +4070,7 @@
    "start": 697,
    "end": 778,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now earlier this week, Anthropic releases their best and latest model Fable 5.1 and they claim that this model is especially good in terms of agentic scientific research as well as agentic coding, knowledge work, etc. In fact, according to this table, it not only significantly beats the previous Fable 5, but also OpenAI's best model at that time, GPT 5.6 sold. And if you look at this independent leaderboard, then you can see that Claude Fable 5.1 Max does score the highest even above Opus 5 and GPT 5.6. However, it is by far the most expensive. So, here is the cost per task. You can see it's like more than 3.7 times more expensive than GPT 5.6 Max. There's also a ton of red flags with this. For example, even on the Max plan, after just one or two simple prompts, it already used up my 5h hour limit. So, this is pretty much unusable. Also, even though they claim that it's really good for scientific research, I tried giving it a ton of different deep research and medical prompts, but it refused to use Fable 5.1. It just reverted to a dumber Opus 5, so it's pretty much unusable for scientific research. Anyway, I already posted a full review video on Claude Fable 5.1, including a ton of diverse tests, so I'm not going to repeat too much here. I'll link to this video in the description below if you're interested in learning more. If you're doing any type of"
   },
   {
    "name": "Gemini 3.8 Flash",
@@ -211,7 +4080,7 @@
    "start": 881,
    "end": 1108,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Their latest and best model, Gemini 3.8 Flash and 3.8 on a flash cyber. Now, this ain't a pro model, but it actually punches well above its weight. So, you can see especially for finance and legal and agentic terminal coding, it even beats claude opus 5 as well as GPT 5.6 Soul, which is pretty impressive for a flash model. Now, the Gemini models are known to be the best in terms of multimodal capabilities. So, they're really good at understanding images, video, and audio. And that's why you can see here this new 3.8 8 flash is also state-of-the-art in terms of understanding scientific figures and charts and also long video understanding for this humanity's last exam. This test and AI models knowledge on some really obscure domains and it seems like this new 3.8 flash also has a ton of knowledge packed in. It's also great at bioinformatics and biology research tasks. What's really impressive is that if you look at this Deep Suite benchmark, which looks at how good a model is at Long Horizon Agentic Software Engineering, surprisingly, Gemini 3.8 Flash is now ranked number one. Isn't that crazy? A flash model actually is now ranked number one. And look at the average cost of 3.8. It's way lower than the other Frontier models. So, if you look at the Deep SW score versus the average cost, then it does look like Gemini 3.8 is the most efficient. However, there's one caveat to this, which is if you look at the output tokens, then Gemini 3.8 Flash does use by far the most tokens compared to the other models. If you look at this leaderboard by artificial analysis, then you can see Gemini 3.8 Flash is ranked all the way here. So, one point below the open- source GLM 5.3 and Kim 3 and a few points below the Frontier Claw and GPT models. However, its speed is insane. So, these Gemini Flash models are known to be the fastest models out there. This can reach like 348 tokens per second, which is far higher than the other competitors. In terms of cost per task, this is quite reasonably priced. If you look at this leaderboard by arena, you can see that Gemini 3.8 Flash is currently ranked number eight. Now, interestingly, if you look at this leaderboard called LiveBench, then Gemini 3.8 Flash is not even in like the top 10. It's not even above Gemini 3.7 Flash. So they ranked it all the way down here, which is pretty crazy. So at least from this leaderboard, it seems that 3.8 flash might be a bit"
   },
   {
    "name": "GPT 6 Astra",
@@ -221,7 +4090,7 @@
    "start": 1178,
    "end": 1490,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Here's the thing, you can just forget about all the models I mentioned so far because shortly after OpenAI releases their best and latest model, GPT6 Astra, and this is an absolute beast. This model is designed to not only answer questions, but to handle much longer and more complicated real world tasks. In fact, it can use your computer and cursor directly. Here are some examples of some ridiculous things it can do. Here, it's able to turn a circuit schematic into a manufacturable printable circuit board. Or here's an even crazier example where it can automatically use Excel to do a ton of stuff. For example, it made all of this in Excel. And of course, it's really good at vibe coding games and other 3D environments. So, for example, here it's using Unity to build a city scene completely from scratch. Here's another example where we can get it to create a 3D model of a five-speed car transmission in Frecad and then use Blender to animate the gears in motion. And here's an example where you can easily get it to fill out tax forms or any other forms directly on your browser. Here are some ridiculous benchmarks for your reference. So for agents last exam, you can see this is the best model in the world. And the largest improvement is computer use. So, you can see this benchmark OS World, which measures an AI's ability to operate real computer interfaces. This scores much higher compared to the other Frontier models. Here's another benchmark called Benchcad, which tests how good an AI model is at reconstructing 3D objects from different views. And as you can see, again, GPT6 Astra is state-of-the-art. Another cool strength of GPT6 is it's able to transcribe music very well. So, here's a benchmark on how good it is at turning an audio clip into sheet music. And as you can see, GPT6 Astra performs incredibly well. It's also incredible at design, even out competing the latest Fable 5.1 as well as Opus 5. Here's another example where GPT6 can model this entire house in Blender and turn it into a walkable scene in Unreal Engine. And of course, this is also incredibly good at agentic coding. As you can see from this new terminal bench 4, which tests an agent on complex terminal-based software engineering tasks, you can see that GPT6 Astra is again state-of-the-art. Here are some science benchmarks. So, GPQA Diamond is like its knowledge on graduate level science questions. Again, this is Frontier. Same"
   },
   {
    "name": "WeatherNext 3",
@@ -231,7 +4100,7 @@
    "start": 1490,
    "end": 1588,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google DeepMind continues to release some really useful stuff. So, they just released weather next 3 and this is their newest AI system for predicting the weather. The big update here is that it can make much more detailed forecasts using live satellite data. Basically, instead of relying mainly on weather simulations that can already be several hours old, weather can look directly at recent observations of the atmosphere and produce a fresh global forecast every hour. And the detail is much higher. You can see the previous version, weather next 2 predicts weather on a 25 km grid every 6 hours, whereas weather next 3 can predict things like surface temperature and moisture at resolutions as fine as only 5 km. So it's roughly five times sharper in resolution. This makes a big different for things like mountains, coastlines, storms, and local rain where conditions can change dramatically over a short distance. You can see for this satellite precipitation benchmark, this new weather next 3 has improvements of up to 60% compared to the previous version. Now, this new model can also predict things specifically useful for renewable energy. Things like wind speeds at roughly the height of wind turbines or the amount of sunlight reaching solar farms. And this isn't just a research demo. Weather Next 3 is already being integrated into Google Search, the Gemini app, Google Maps, as well as their API and Google Earth Engine starting this week. So, you're going to start to see like up to 50% more accurate precipitation forecasts as well as other improvements. If you're interested in reading further, I'll link to this main page in the description below. Now, in addition to Weather Next"
   },
   {
    "name": "Fly brain",
@@ -241,7 +4110,7 @@
    "start": 1588,
    "end": 1720,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "3, here's another really cool project by Google Research. So apparently they now mapped out the complete brain and central nervous system of a male fruitfly which looks like this. This is what they say is the largest brain wiring map ever made. You can think of this almost like creating a circuit diagram for the entire nervous system of the fruitfly. So this map contains more than 166,000 neurons connected through roughly 125 million synapses. And it doesn't stop at the brain. So, it also includes the vententral nerve cord, which is kind of similar to our spinal cord, meaning the scientists can begin tracing how signals come through things like vision, smell, and hearing from different parts of the fly's body, and then travel through the brain, which would then control various movements in the fly's body. So, here you can see where this brain and central nervous system are located in the male fruitly. So, it's only like this red part over here. Here's an example of just one neuron. Now, creating this map required cutting the nervous system into enormous numbers of incredibly thin slices and then photographing those slices with electron microscopes and then using computing and AI to reconstruct those flat images into three-dimensional neurons and connections. So, this takes a ton of time and compute and effort. Now, this fruitfly has 166,000 neurons, and this is the largest reconstruction of this nervous system we have so far. For your comparison, a human has 86 billion neurons. So, at least with our current technology, we can't really map all 86 billion neurons from a human brain at this level yet. But this is just the start. This is just the male fruitfly. The researchers have also mapped the female fruitfly. And next, they're also looking at mapping the brains of this laral zebra fish. This is essentially one of the most complete biological wiring diagrams ever created. So, it gives neuroscientists a much more complete understanding for, you know, how brain circuits work and how they influence behavior. This might also give us insights on how to actually design AI systems and robots. If you're interested in reading further, I'll link to this main page in the description below. Also, this week, World Labs, which is"
   },
   {
    "name": "Atlas",
@@ -251,7 +4120,7 @@
    "start": 1720,
    "end": 1815,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "The company started by Fei Lee, who's often considered the godmother of AI, they've just released a really cool world model called Atlas. And here's how it works. You can give Atlas a ton of different inputs, including a text prompt, images, video, or 3D information, and it can use all of that together to create or reconstruct a 3D world. So, here are a few impressive examples of Atlas in action. Here, you can input a video and then manually draw a camera path, and Atlas can generate up to a full minute of coherent 1440p video moving through the scene following that camera path with pixel perfect control. As you can see, you can like freeze the frame at any point and everything looks very coherent. This is different from other world models or 3D reconstruction models which tend to have a lot of errors, especially if you try to view the scene at different angles or especially in high action scenes like this. But here, everything looks very coherent and faithful. Or here's another example where it can reconstruct a real place from only a handful of photos. So, this can be very useful for like real estate VR. And it doesn't have to just output a flat video. Atlas can also generate explicit 3D geometry like point clouds or gausian splats. And of course with such accurate and faithful renders then you can also use it to generate simulations or synthetic training data for robots. Now currently this is just a preview but on this page you could request early access to Atlas by filling out a form. If you're interested in reading further I'll link to this main page in the description below. Also this"
   },
   {
    "name": "Intern Lumina U2",
@@ -261,7 +4130,7 @@
    "start": 1815,
    "end": 1904,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week we have yet another open-source image generator and editor. In fact, this has incredibly good multimodal understanding. So this is called Intern Luminina U2. And first of all, here are some text to image generations. You can see it can generate images in a variety of different art styles, including realistic photos and oil paintings. But it can also edit images, and this has really good prompt understanding. For example, we can get it to rotate only the orange squares, and it's able to follow this very well. or here's another example for your reference. Similar to the other image editors, this can basically edit or remove certain parts of the image. But the really cool part is this is a diffusion large language model. So not only does it just generate images, but it also has incredible world understanding. You can plug in an image for it to analyze. For example, if you give it this medical scan, it's able to detect that it's a neuronal migration defect. Or if you give it this painting, it's able to identify the artist. Or you can even give it this incredibly complicated ER diagram and it's able to understand everything and answer your questions. So think of this not only just as an image generator but as a pretty capable language model with vision. Now at the top if you click on this code button and you scroll down a bit, they have released the instructions on how to run this locally on your computer, but we're currently waiting for the model to be uploaded on HuggingFace. For now, if you're interested in learning more, I'll link to this main release page in the description below. Also this week we have a new AI called Vigle Animate. This"
   },
   {
    "name": "Viggle Animate",
@@ -271,7 +4140,7 @@
    "start": 1904,
    "end": 1980,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Basically swaps the character in a clip using one edited frame. So you can just take a video and then for example for the first frame use an image editor to swap the character into something else and then plug it through this model and it can animate the entire video with this new character. The nice thing about this is unlike other animation transfer tools, this one does not have to do any like pose estimation or segmentation, face tracking, any of that complicated stuff. All it needs is a frame of this new character and it'll automatically apply the original character's motion onto the new character. And this can generalize across a ton of different characters with different proportions or art styles. It doesn't have to be just a realistic human. Now, technically, this is actually a fine-tune of the best open video model out there, Miniax H3. They basically took their reference to video transformer model and trained it and distilled it further so that it can be specialized in this character replacement capability. And on this page, they've released the models to this already. This consists of the full fine tune of the Miniax model, which is like 66 GB in size, plus they've released Allora, which is only 2.5 GB in size. And then at the bottom here, it contains all the instructions on how to download and run this. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "GWM 2",
@@ -281,7 +4150,234 @@
    "start": 1980,
    "end": 2103,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Runway introduces GLM Worlds 2. This can basically generate an interactive virtual world in real time where you can walk around and also do certain actions. So here are some examples of it in action. All you need to do is give it an initial image or a description of the world and it basically places you in that world. So this can be like first person or third person. It can be like any character or any environment. And then you can input commands like walk forward or like change the weather or even control certain actions of other characters or objects in the scene. And this outputs continuously generated video at 720p resolution and 24 frames per second. Now, we already have a ton of world models out there that can do similar things, but the cool thing about this one is there's no fixed maximum duration. This can keep going on and on. Now, in technical terms, this is an auto reggressive diffusion model for both video and audio. So, in simple terms, it basically keeps looking at the world it has already generated to predict the next part continuously. And that's why this can keep going on and on seamlessly. Now, unfortunately, this is just a research preview, and you'll need to fill out this form to get in touch about GLM Worlds 2. It's not available for use to the general public right now, but if you are interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite? and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay uptodate with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341515,
+  "results": [
+   {
+    "does": "Turns Minimax H3 video generator into interactive world controlled by prompts and key presses for character and camera movement.",
+    "said": "Shows examples following key presses as movement through world, and says code and training script are released on GitHub to run locally.",
+    "category": "World Models & Games",
+    "tags": [
+     "interactive video",
+     "world model",
+     "text-to-video",
+     "camera control",
+     "minimax h3"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Framework converts video models into real-time interactive worlds that remain consistent over long horizons, trained on large open dataset.",
+    "said": "Says it generates consistently for over an hour unlike models that break after minutes, works across multiple video models, and releases 1.3M-clip dataset and checkpoints free.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "long-horizon video",
+     "interactive worlds",
+     "open dataset",
+     "video generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Zero-shot foundation model forecasts multivariate numerical time series across domains like retail, healthcare, weather, and stocks.",
+    "said": "Says 330M model pretrained on over a trillion points ranks first on benchmarks and works zero-shot on unseen problems without retraining, open-source on GitHub.",
+    "category": "Research & Science",
+    "tags": [
+     "time series forecasting",
+     "multivariate",
+     "zero-shot",
+     "foundation model",
+     "prediction"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Converts photos of a real room into editable 3D scene with separate complete object meshes placed in original positions.",
+    "said": "Shows parsing objects, completing occluded assets, and placing them accurately, says each mesh can be moved or edited, but only a paper is released so far.",
+    "category": "3D",
+    "tags": [
+     "real-to-sim",
+     "3d reconstruction",
+     "scene modeling",
+     "object placement",
+     "3d assets"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Hybrid attention architecture speeds long video generation in MiniMax H3 by using softmax attention nearby and linear attention for distant frames.",
+    "said": "Says attention is 85% of H3 runtime, hybrid plus kernels, parallelism and eight-step distillation makes it potentially faster than real-time with minimal quality loss.",
+    "category": "Video",
+    "tags": [
+     "video generation",
+     "hybrid attention",
+     "linear attention",
+     "minimax h3",
+     "fast inference"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Open unified 6B model generates photorealistic images, posters with text, and performs instruction-guided image editing.",
+    "said": "Shows realistic photos, text-heavy posters, and edits like pose, expression, element replacement and colorization, says base version needs 50 sampling steps.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "image editing",
+     "photorealistic",
+     "text rendering",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Multimodal vision version of DeepSeek V4 Flash for reasoning, coding and general tasks.",
+    "said": "Says it beats non-vision V4 Flash and rivals Claude Opus 4.8, now open-sourced on HuggingFace but huge at 305B parameters and roughly 168GB.",
+    "category": "LLM & Chat",
+    "tags": [
+     "vision llm",
+     "multimodal",
+     "deepseek",
+     "open-source",
+     "reasoning"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Upgraded 2.4T-parameter, million-context flagship LLM post-trained for coding, collaborative agents, and native vision understanding.",
+    "said": "Says it beats previous version by over 10 points on some agentic coding benchmarks and sometimes beats Opus 5 and GPT 5.6 Sol, available via Qwen Cloud API not open-source.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "coding",
+     "agents",
+     "multimodal",
+     "vision"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Anthropic flagship LLM for agentic coding, scientific research, and knowledge work tasks.",
+    "said": "Says it tops leaderboards above Opus 5 and GPT 5.6 Sol but costs over 3.7x more per task, burns Max limits in 1-2 prompts, and refuses some research prompts.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "research",
+     "knowledge work",
+     "anthropic"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Fast multimodal Flash LLM for agentic workflows, coding, cybersecurity, and scientific and long-video understanding.",
+    "said": "Says Flash beats Opus 5 and GPT 5.6 Sol on finance, legal and terminal coding, leads DeepSuite agentic engineering, and excels at charts, video and biology.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "multimodal",
+     "agentic coding",
+     "cybersecurity",
+     "reasoning"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Flagship LLM agent that uses computer, coding, cybersecurity and science to complete long real-world tasks autonomously.",
+    "said": "Shows it turning schematics into PCBs, building Excel sheets, Unity city scenes, FreeCAD transmission animated in Blender, and filling browser tax forms.",
+    "category": "Agents & Automation",
+    "tags": [
+     "computer use",
+     "agent",
+     "coding",
+     "3d modeling",
+     "automation"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Global weather forecasting model using live satellite observations for hourly, high-resolution forecasts including precipitation and clean-energy variables.",
+    "said": "Says it forecasts every hour at 5km versus 25km every six hours before, improving precipitation benchmarks up to 60% for mountains, coasts and storms.",
+    "category": "Research & Science",
+    "tags": [
+     "weather forecasting",
+     "satellite data",
+     "high resolution",
+     "precipitation",
+     "climate"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Complete connectome map of male fruit fly brain and central nervous system with neurons and synapses traced.",
+    "said": "Shows largest brain wiring map with over 166,000 neurons and 125 million synapses, tracing sensory signals through brain and ventral nerve cord to movement.",
+    "category": "Research & Science",
+    "tags": [
+     "connectomics",
+     "brain mapping",
+     "neuroscience",
+     "fruit fly",
+     "neurons"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Omni world model generating and reconstructing explorable 3D worlds from text, images, video, and 3D inputs.",
+    "said": "Shows drawing camera path over video to generate a minute of coherent 1440p footage, and reconstructing real places from handful of photos with fewer angle errors.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "3d reconstruction",
+     "video generation",
+     "camera control",
+     "spatial intelligence"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Unified diffusion LLM for visual understanding, image generation and editing, plus video and 3D understanding.",
+    "said": "Shows varied text-to-image styles and precise edits like rotating only orange squares, plus medical scan diagnosis, painting artist ID, and complex diagram analysis.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "image editing",
+     "multimodal",
+     "visual understanding",
+     "diffusion llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Character-swap video model that transfers original motion onto new character from single edited first frame.",
+    "said": "Shows editing first frame then animating whole clip without pose estimation, segmentation or face tracking, generalizing across proportions and art styles, models released.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "character swap",
+     "video animation",
+     "motion transfer",
+     "reference-to-video",
+     "minimax h3"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Real-time interactive world model generating continuous 720p video and audio responding to exploration and scene commands.",
+    "said": "Shows entering from image or description in first or third person, walking and changing weather or actions, with no fixed duration limit at 720p 24fps.",
+    "category": "World Models & Games",
+    "tags": [
+     "interactive worlds",
+     "real-time video",
+     "world model",
+     "text-to-video",
+     "generated audio"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

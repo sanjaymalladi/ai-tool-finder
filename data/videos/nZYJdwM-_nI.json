@@ -114,8 +114,4213 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/nZYJdwM-_nI/hqdefault.jpg",
  "view_count": 428575,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.5,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.9,
+   "absolutely insane. Deepseek releases"
+  ],
+  [
+   7.7,
+   "their latest model and it's an absolute"
+  ],
+  [
+   10.3,
+   "beast. We also have a super powerful"
+  ],
+  [
+   12.6,
+   "speech generator and editor. It's kind"
+  ],
+  [
+   14.7,
+   "of like Nano Banana but for speech. Open"
+  ],
+  [
+   17.1,
+   "AAI used a swarm of 10,000 agents to"
+  ],
+  [
+   20.4,
+   "solve one of the hardest and unsolved"
+  ],
+  [
+   22.3,
+   "math problems in the world. Google"
+  ],
+  [
+   24.4,
+   "DeepMind also used AI to essentially map"
+  ],
+  [
+   27.2,
+   "out every possible mutation in the human"
+  ],
+  [
+   29.7,
+   "genome. We have a new state-of-the-art"
+  ],
+  [
+   31.8,
+   "open-source model for predicting the"
+  ],
+  [
+   33.9,
+   "depth and surface normals of an image."
+  ],
+  [
+   36.6,
+   "So releases their latest model, but we"
+  ],
+  [
+   39.0,
+   "also have a new top open-source music"
+  ],
+  [
+   41.0,
+   "generator which is just as good. This AI"
+  ],
+  [
+   43.9,
+   "can animate any character, including"
+  ],
+  [
+   45.9,
+   "ones with unusual skeletons. We have a"
+  ],
+  [
+   48.2,
+   "ton of open source AIs for"
+  ],
+  [
+   49.8,
+   "reconstructing a scene in 3D. We also"
+  ],
+  [
+   52.5,
+   "have a new real-time interactive world"
+  ],
+  [
+   54.7,
+   "generator which is really good quality."
+  ],
+  [
+   56.7,
+   "We have a ton of new open- source robot"
+  ],
+  [
+   58.7,
+   "models and a lot more. So, let's jump"
+  ],
+  [
+   61.4,
+   "right in. First up, we have this AI"
+  ],
+  [
+   63.8,
+   "called Merryold V2. This basically"
+  ],
+  [
+   66.2,
+   "understands 3D depth and structure"
+  ],
+  [
+   68.6,
+   "inside a regular image. So what you"
+  ],
+  [
+   70.6,
+   "would do is give it a regular image and"
+  ],
+  [
+   72.6,
+   "it can convert that into a ton of things"
+  ],
+  [
+   74.6,
+   "like a depth map, surface normals which"
+  ],
+  [
+   77.0,
+   "is like the orientation of a surface in"
+  ],
+  [
+   79.0,
+   "the image and then also albido which is"
+  ],
+  [
+   81.2,
+   "like the raw color and other different"
+  ],
+  [
+   82.9,
+   "maps. And the awesome thing is this new"
+  ],
+  [
+   85.4,
+   "method is pixel level. So this is super"
+  ],
+  [
+   87.8,
+   "high resolution and much better compared"
+  ],
+  [
+   90.2,
+   "to the other methods. For example, if"
+  ],
+  [
+   92.5,
+   "you compare this to a previous model"
+  ],
+  [
+   94.5,
+   "called Moji 3, you can see that Marold"
+  ],
+  [
+   97.1,
+   "is a lot more detailed and accurate."
+  ],
+  [
+   98.7,
+   "Here's another comparison between"
+  ],
+  [
+   100.5,
+   "another model, Infinidepth, and as you"
+  ],
+  [
+   102.5,
+   "can see, Marold is just a lot more"
+  ],
+  [
+   104.6,
+   "detailed and higher resolution. And then"
+  ],
+  [
+   106.6,
+   "here's a comparison of its normal"
+  ],
+  [
+   108.4,
+   "estimation capabilities. You can see"
+  ],
+  [
+   110.4,
+   "that this new Marold method is just a"
+  ],
+  [
+   113.2,
+   "lot sharper and faithful. Here's another"
+  ],
+  [
+   115.5,
+   "crazy comparison. And if you look at"
+  ],
+  [
+   117.4,
+   "these benchmarks comparing other similar"
+  ],
+  [
+   119.5,
+   "models, you can see that on average,"
+  ],
+  [
+   121.2,
+   "Merryold V2 scores the best. The awesome"
+  ],
+  [
+   124.2,
+   "thing is they've released this already."
+  ],
+  [
+   126.3,
+   "So at the top of the page, if you click"
+  ],
+  [
+   127.9,
+   "on this code button and you scroll down"
+  ],
+  [
+   129.9,
+   "a bit, here it contains all the"
+  ],
+  [
+   131.3,
+   "instructions on how to download and run"
+  ],
+  [
+   133.2,
+   "this locally on your computer. Note that"
+  ],
+  [
+   135.5,
+   "inference at this resolution requires"
+  ],
+  [
+   138.2,
+   "around 17 GB of VRAM, whereas this"
+  ],
+  [
+   141.0,
+   "resolution requires around 29 GB. If"
+  ],
+  [
+   143.7,
+   "you're interested in reading further,"
+  ],
+  [
+   145.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   147.0,
+   "description below. Also, this week, we"
+  ],
+  [
+   149.0,
+   "have a cute little AI called Unimate."
+  ],
+  [
+   150.9,
+   "This can basically animate completely"
+  ],
+  [
+   152.9,
+   "different 3D skeleton types using just"
+  ],
+  [
+   155.3,
+   "one AI model. So, here's an example"
+  ],
+  [
+   157.4,
+   "where you can get it to animate a ton of"
+  ],
+  [
+   159.2,
+   "different nonhuman characters like"
+  ],
+  [
+   161.4,
+   "flowers or Garfield or a satellite or"
+  ],
+  [
+   164.4,
+   "this dragon-like creature, and it's able"
+  ],
+  [
+   166.5,
+   "to handle all these animations very"
+  ],
+  [
+   168.6,
+   "well. You see, a lot of these skeleton"
+  ],
+  [
+   171.1,
+   "animation models are only specialized"
+  ],
+  [
+   173.2,
+   "for like human characters, but they"
+  ],
+  [
+   174.9,
+   "often struggle when you give them"
+  ],
+  [
+   176.4,
+   "something unusual like a bird or snake"
+  ],
+  [
+   178.7,
+   "or some other completely different"
+  ],
+  [
+   180.3,
+   "objects. But here, Unimate is able to"
+  ],
+  [
+   182.9,
+   "animate pretty much anything. You just"
+  ],
+  [
+   184.9,
+   "need to give it a rigged 3D model plus a"
+  ],
+  [
+   187.4,
+   "text instruction like a dog walks"
+  ],
+  [
+   189.1,
+   "forward or the snake slithers forward"
+  ],
+  [
+   191.7,
+   "and it can generate the motion"
+  ],
+  [
+   193.0,
+   "automatically without any further"
+  ],
+  [
+   194.7,
+   "retraining. So, this is one of the best"
+  ],
+  [
+   196.6,
+   "AI models to use to animate unusual"
+  ],
+  [
+   199.0,
+   "characters or objects. Now, at the top"
+  ],
+  [
+   200.7,
+   "of the page, they've released the code"
+  ],
+  [
+   202.2,
+   "already. So, if you click on this link"
+  ],
+  [
+   204.2,
+   "and you scroll down a bit here, it"
+  ],
+  [
+   205.6,
+   "contains all the instructions on how to"
+  ],
+  [
+   207.5,
+   "set this up locally. They also released"
+  ],
+  [
+   209.3,
+   "the training code to this, so it's fully"
+  ],
+  [
+   211.1,
+   "open source, which is fantastic. If"
+  ],
+  [
+   213.4,
+   "you're interested in reading further,"
+  ],
+  [
+   214.9,
+   "I'll link to this main page in the"
+  ],
+  [
+   216.8,
+   "description below. Also this week,"
+  ],
+  [
+   218.8,
+   "Google DeepMind just released Alpha"
+  ],
+  [
+   220.9,
+   "Genome Atlas and this is basically a"
+  ],
+  [
+   223.3,
+   "giant AI generated map of human DNA. Now"
+  ],
+  [
+   226.4,
+   "currently we only understand 2% of this"
+  ],
+  [
+   228.8,
+   "which mostly codes for proteins but the"
+  ],
+  [
+   231.3,
+   "other 98% is a lot more mysterious. So"
+  ],
+  [
+   234.4,
+   "Google used Alpha Genome to basically"
+  ],
+  [
+   236.6,
+   "predict the effects of every possible"
+  ],
+  [
+   238.9,
+   "single letter mutation in the human"
+  ],
+  [
+   241.0,
+   "genome. Now there are roughly 9 billion"
+  ],
+  [
+   243.6,
+   "possible singlelet mutations and testing"
+  ],
+  [
+   246.3,
+   "all of them experimentally would be"
+  ],
+  [
+   248.2,
+   "pretty much impossible. So instead of"
+  ],
+  [
+   249.8,
+   "trying this out in a real lab, DeepMind"
+  ],
+  [
+   251.9,
+   "just used Alpha Genome, which is an AI"
+  ],
+  [
+   254.0,
+   "to predict the effect of every single"
+  ],
+  [
+   256.1,
+   "one of these mutations. And the result"
+  ],
+  [
+   258.0,
+   "is a one pabyte data set containing"
+  ],
+  [
+   260.6,
+   "predictions for more than 9 billion"
+  ],
+  [
+   263.1,
+   "genetic variants, making it over 30"
+  ],
+  [
+   265.3,
+   "times larger than the Alphafold"
+  ],
+  [
+   267.0,
+   "database. So if you need to look up the"
+  ],
+  [
+   269.4,
+   "effect of a mutation, instead of running"
+  ],
+  [
+   271.2,
+   "the AI from scratch every time,"
+  ],
+  [
+   272.6,
+   "scientists can now just look up this"
+  ],
+  [
+   274.3,
+   "mutation in Alpha Genome Atlas and get"
+  ],
+  [
+   276.7,
+   "predictions on how it could affect"
+  ],
+  [
+   278.6,
+   "things like gene regulation or protein"
+  ],
+  [
+   280.6,
+   "production. They've also created"
+  ],
+  [
+   282.1,
+   "something called the AVI score, which is"
+  ],
+  [
+   283.8,
+   "basically an impact score to help"
+  ],
+  [
+   285.7,
+   "researchers quickly identify which"
+  ],
+  [
+   287.5,
+   "mutations are worth investigating"
+  ],
+  [
+   289.4,
+   "further. And it's already showing some"
+  ],
+  [
+   291.2,
+   "real results. So researchers used it to"
+  ],
+  [
+   293.6,
+   "find 22% more genetic associations in"
+  ],
+  [
+   297.0,
+   "the UK bioank data and it also helped"
+  ],
+  [
+   299.5,
+   "support the solution of a previously"
+  ],
+  [
+   301.8,
+   "unsolved rare disease. So basically this"
+  ],
+  [
+   304.6,
+   "takes a huge amount of genetic"
+  ],
+  [
+   306.1,
+   "information that was previously very"
+  ],
+  [
+   307.9,
+   "difficult to interpret or predict and"
+  ],
+  [
+   309.9,
+   "now they've just turned it into a huge"
+  ],
+  [
+   311.6,
+   "database which researchers can actually"
+  ],
+  [
+   313.9,
+   "search. And the awesome thing is they've"
+  ],
+  [
+   315.6,
+   "released this atlas for everyone to"
+  ],
+  [
+   317.8,
+   "access. So simply click on explore alpha"
+  ],
+  [
+   320.0,
+   "genome atlas at the bottom here and then"
+  ],
+  [
+   321.9,
+   "afterwards you can search this database"
+  ],
+  [
+   324.1,
+   "for like over 9 billion mutations. If"
+  ],
+  [
+   326.4,
+   "you're interested in reading further,"
+  ],
+  [
+   327.8,
+   "I'll link to this main page in the"
+  ],
+  [
+   329.8,
+   "description below. Also this week we"
+  ],
+  [
+   331.9,
+   "have a new realtime interactive world"
+  ],
+  [
+   334.5,
+   "model called Lingbot World 2. This"
+  ],
+  [
+   337.0,
+   "basically generates an interactive"
+  ],
+  [
+   338.9,
+   "virtual world continuously and you can"
+  ],
+  [
+   341.0,
+   "use key presses to control it and walk"
+  ],
+  [
+   343.1,
+   "around. So here are some examples of"
+  ],
+  [
+   345.0,
+   "this in action. You can see that it's"
+  ],
+  [
+   346.6,
+   "much better quality than the previous"
+  ],
+  [
+   348.8,
+   "open- source world models. Here,"
+  ],
+  [
+   350.6,
+   "everything looks a lot more detailed and"
+  ],
+  [
+   352.4,
+   "coherent and higher resolution. Now, in"
+  ],
+  [
+   354.5,
+   "addition to just controlling the"
+  ],
+  [
+   356.2,
+   "movements via key presses, you can also"
+  ],
+  [
+   358.2,
+   "enter prompts to add any event or effect"
+  ],
+  [
+   361.0,
+   "you imagine. And the team says this can"
+  ],
+  [
+   363.5,
+   "generate interactive worlds continuously"
+  ],
+  [
+   365.8,
+   "for over an hour. And the real-time"
+  ],
+  [
+   368.1,
+   "system can reach 720p resolution at 60"
+  ],
+  [
+   371.4,
+   "frames per second, which is really"
+  ],
+  [
+   373.0,
+   "impressive. They've also added an agent"
+  ],
+  [
+   375.4,
+   "mechanism which means that you can now"
+  ],
+  [
+   377.3,
+   "have NPCs inside the environment. In"
+  ],
+  [
+   379.6,
+   "other words, you can add different"
+  ],
+  [
+   381.2,
+   "characters which also move around and"
+  ],
+  [
+   383.0,
+   "they can behave and respond in different"
+  ],
+  [
+   385.0,
+   "ways. Now, under the hood, they've"
+  ],
+  [
+   386.8,
+   "actually just used the pretty old"
+  ],
+  [
+   388.4,
+   "Alibaba 1 2.2 as the video generator,"
+  ],
+  [
+   391.1,
+   "but here they're generating the world"
+  ],
+  [
+   392.7,
+   "chunk by chunk, so it can actually"
+  ],
+  [
+   394.6,
+   "stream real time. It also caches"
+  ],
+  [
+   396.6,
+   "previous information, so it kind of"
+  ],
+  [
+   398.6,
+   "retains a memory of the scene. Now, at"
+  ],
+  [
+   400.6,
+   "the top here, if you click on this code"
+  ],
+  [
+   402.2,
+   "button, and you scroll down a bit here,"
+  ],
+  [
+   403.8,
+   "it contains all the instructions on how"
+  ],
+  [
+   405.5,
+   "to download and run this locally on your"
+  ],
+  [
+   407.8,
+   "computer. Note that there are two"
+  ],
+  [
+   409.3,
+   "different variants of this. There's a"
+  ],
+  [
+   410.6,
+   "larger 14b variant, which is higher"
+  ],
+  [
+   412.6,
+   "quality, and a smaller 1.3 billion"
+  ],
+  [
+   415.4,
+   "parameter variant, which is a lot"
+  ],
+  [
+   416.8,
+   "faster. If you're interested in trying"
+  ],
+  [
+   418.5,
+   "this out, I will link to this main page"
+  ],
+  [
+   420.6,
+   "in the description below. Also, this"
+  ],
+  [
+   422.6,
+   "week, we have a new open-source robotics"
+  ],
+  [
+   424.7,
+   "model called Isaac 0.5. This is a robot"
+  ],
+  [
+   428.2,
+   "foundation model designed specifically"
+  ],
+  [
+   430.2,
+   "to give robots a much more general"
+  ],
+  [
+   432.2,
+   "understanding of what they're seeing and"
+  ],
+  [
+   434.2,
+   "what they should do next. So you can"
+  ],
+  [
+   435.8,
+   "feed it images, video, language"
+  ],
+  [
+   437.8,
+   "instructions, and the robot's current"
+  ],
+  [
+   440.0,
+   "state or even its previous actions. And"
+  ],
+  [
+   442.6,
+   "this model can basically take all of"
+  ],
+  [
+   444.5,
+   "this input and predict the next action"
+  ],
+  [
+   446.5,
+   "or how to answer questions. So it can do"
+  ],
+  [
+   448.8,
+   "things like locate objects, predict what"
+  ],
+  [
+   451.0,
+   "the world might look like next, or"
+  ],
+  [
+   452.9,
+   "directly generate robot movements. Now"
+  ],
+  [
+   455.0,
+   "this is a 36 billion parameter sparse"
+  ],
+  [
+   457.8,
+   "model. So it's fairly tiny. And they"
+  ],
+  [
+   460.1,
+   "trained this model on data from more"
+  ],
+  [
+   461.9,
+   "than 35 robot systems. So this model can"
+  ],
+  [
+   465.4,
+   "be applied or transferred to different"
+  ],
+  [
+   467.8,
+   "robot types. They also trained it on a"
+  ],
+  [
+   470.2,
+   "100,000 hours of robot experience and"
+  ],
+  [
+   472.7,
+   "around a million hours of general video."
+  ],
+  [
+   475.2,
+   "One interesting feature is that Isaac"
+  ],
+  [
+   477.4,
+   "doesn't just learn robot control"
+  ],
+  [
+   479.1,
+   "separately. Instead, video"
+  ],
+  [
+   480.7,
+   "understanding, spatial reasoning,"
+  ],
+  [
+   482.2,
+   "predicting future states, and physical"
+  ],
+  [
+   484.1,
+   "actions are all trained together in just"
+  ],
+  [
+   486.5,
+   "one backbone. So, knowledge from all"
+  ],
+  [
+   488.5,
+   "these inputs can potentially help the"
+  ],
+  [
+   490.4,
+   "robot make better decisions and"
+  ],
+  [
+   492.1,
+   "understand the physical world. The"
+  ],
+  [
+   493.6,
+   "awesome thing is they've actually open"
+  ],
+  [
+   495.6,
+   "sourced the model. So, if you click on"
+  ],
+  [
+   497.3,
+   "this button at the top and you scroll"
+  ],
+  [
+   499.0,
+   "down a bit here, it contains all the"
+  ],
+  [
+   500.6,
+   "instructions on how to download and run"
+  ],
+  [
+   502.6,
+   "this. If you're interested in reading"
+  ],
+  [
+   504.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   506.6,
+   "the description below. Also this week we"
+  ],
+  [
+   508.7,
+   "have a new AI called world sculpt and"
+  ],
+  [
+   511.0,
+   "this turns a scene into individual 3D"
+  ],
+  [
+   513.8,
+   "objects which you can edit further. So"
+  ],
+  [
+   515.8,
+   "how this works is you can input multiple"
+  ],
+  [
+   518.1,
+   "images of a scene or even a video and"
+  ],
+  [
+   520.6,
+   "it'll turn that into a complete 3D scene"
+  ],
+  [
+   523.7,
+   "with separate individual objects. You"
+  ],
+  [
+   526.2,
+   "can then edit each of these objects"
+  ],
+  [
+   527.7,
+   "further like resizing them or moving"
+  ],
+  [
+   529.4,
+   "them around. And this is an important"
+  ],
+  [
+   531.2,
+   "distinction because you know most 3D"
+  ],
+  [
+   533.0,
+   "reconstruction systems can create"
+  ],
+  [
+   534.9,
+   "something that looks like the original"
+  ],
+  [
+   536.3,
+   "scene but everything is just fused"
+  ],
+  [
+   537.9,
+   "together. But here world sculpt is able"
+  ],
+  [
+   540.5,
+   "to reconstruct each object separately"
+  ],
+  [
+   542.9,
+   "and also position them correctly inside"
+  ],
+  [
+   545.7,
+   "one shared 3D world. That means you can"
+  ],
+  [
+   548.0,
+   "like move each object around and resize"
+  ],
+  [
+   550.0,
+   "them or edit them further. The cool"
+  ],
+  [
+   551.7,
+   "thing is this can even convert gausian"
+  ],
+  [
+   553.8,
+   "splat worlds into actual 3D mesh scenes."
+  ],
+  [
+   557.5,
+   "So here's an example of that. The nice"
+  ],
+  [
+   559.2,
+   "thing is they've released this already."
+  ],
+  [
+   560.9,
+   "So at the top of the page, if you click"
+  ],
+  [
+   562.4,
+   "on this code button and you scroll down"
+  ],
+  [
+   564.5,
+   "a bit here, it contains all the"
+  ],
+  [
+   566.0,
+   "instructions on how to download and run"
+  ],
+  [
+   568.1,
+   "this. If you're interested in reading"
+  ],
+  [
+   570.0,
+   "further, I'll link to this main page in"
+  ],
+  [
+   572.2,
+   "the description below. Also, this week"
+  ],
+  [
+   574.2,
+   "we have a new AI called Fire 3D. And"
+  ],
+  [
+   576.9,
+   "this can take a series of normal photos"
+  ],
+  [
+   578.7,
+   "or videos and turn it into a complete 3D"
+  ],
+  [
+   581.8,
+   "scene which you can edit further. So you"
+  ],
+  [
+   584.1,
+   "just input one or several images or a"
+  ],
+  [
+   586.3,
+   "video and it can basically reconstruct"
+  ],
+  [
+   588.6,
+   "the 3D scene with separate objects. The"
+  ],
+  [
+   591.2,
+   "entire scene is simulation ready and you"
+  ],
+  [
+   593.3,
+   "can edit each object further. Every"
+  ],
+  [
+   595.1,
+   "object basically becomes its own"
+  ],
+  [
+   597.2,
+   "complete mesh with material information."
+  ],
+  [
+   599.2,
+   "So you can move them around or add each"
+  ],
+  [
+   601.2,
+   "one to a robotic simulation. And this"
+  ],
+  [
+   603.4,
+   "thing is super fast. It can recreate a"
+  ],
+  [
+   605.4,
+   "simulation ready scene in under a minute"
+  ],
+  [
+   607.8,
+   "and processes up to 16 objects in"
+  ],
+  [
+   610.2,
+   "parallel on just one GPU. Now, at the"
+  ],
+  [
+   612.5,
+   "top, they released the code to this"
+  ],
+  [
+   613.9,
+   "already. So, if you click on this link"
+  ],
+  [
+   615.8,
+   "and you scroll down a bit here, it"
+  ],
+  [
+   617.4,
+   "contains all the instructions on how to"
+  ],
+  [
+   619.3,
+   "download and run this locally on your"
+  ],
+  [
+   621.4,
+   "computer. Plus, they've also released"
+  ],
+  [
+   623.0,
+   "the training code to this as well, which"
+  ],
+  [
+   625.0,
+   "is fantastic. If you're interested in"
+  ],
+  [
+   627.0,
+   "reading further, I'll link to this main"
+  ],
+  [
+   628.9,
+   "page in the description below. Also,"
+  ],
+  [
+   631.0,
+   "this week, Tencent releases a really"
+  ],
+  [
+   633.0,
+   "powerful audio model called out. And you"
+  ],
+  [
+   635.4,
+   "can think of this as like Nano Banana,"
+  ],
+  [
+   637.2,
+   "but for speech. First of all, this can"
+  ],
+  [
+   639.1,
+   "do regular text to speech. And you can"
+  ],
+  [
+   641.2,
+   "describe exactly the voice you want and"
+  ],
+  [
+   643.6,
+   "the dialogue. For example, here's the"
+  ],
+  [
+   645.3,
+   "prompt and here's the result."
+  ],
+  [
+   647.0,
+   ">> He always said he'd come back. He always"
+  ],
+  [
+   651.0,
+   "kept his word until now."
+  ],
+  [
+   654.0,
+   ">> As you can hear, this voice does sound"
+  ],
+  [
+   656.0,
+   "pretty sad and full of grief. And this"
+  ],
+  [
+   658.2,
+   "can also do zeroot voice cloning. So,"
+  ],
+  [
+   660.7,
+   "you just need to upload a few seconds of"
+  ],
+  [
+   662.5,
+   "someone's voice and then plug it through"
+  ],
+  [
+   664.0,
+   "this AI to get that voice to speak out"
+  ],
+  [
+   666.2,
+   "something completely different. So,"
+  ],
+  [
+   668.1,
+   "here's an example. First, I'll play you"
+  ],
+  [
+   669.7,
+   "the input reference voice and then the"
+  ],
+  [
+   671.4,
+   "output generation."
+  ],
+  [
+   672.5,
+   ">> I survived being swallowed by the dark"
+  ],
+  [
+   674.6,
+   "heart of the universe. So, you lost seem"
+  ],
+  [
+   677.0,
+   "a wee bit quaint to me. If not, even"
+  ],
+  [
+   680.1,
+   "light can escape the event horizon. How"
+  ],
+  [
+   683.6,
+   "do you think you'll escape me?"
+  ],
+  [
+   686.2,
+   ">> But this can do much more than that. You"
+  ],
+  [
+   688.3,
+   "can microedit existing speech by like"
+  ],
+  [
+   691.0,
+   "adding or deleting words. For example,"
+  ],
+  [
+   693.4,
+   "let me play you the original clip first."
+  ],
+  [
+   698.6,
+   "What can I say? Mamba out."
+  ],
+  [
+   701.5,
+   ">> All right, so that was the original clip"
+  ],
+  [
+   703.4,
+   "where he just says mamba out. Well, we"
+  ],
+  [
+   705.8,
+   "can add the word never here. And here's"
+  ],
+  [
+   707.8,
+   "what it sounds like."
+  ],
+  [
+   708.6,
+   ">> What can I say? Mamba never out."
+  ],
+  [
+   712.2,
+   ">> As you can hear, it can seamlessly add a"
+  ],
+  [
+   714.5,
+   "word into the audio. Or here's another"
+  ],
+  [
+   716.4,
+   "example where we can just completely"
+  ],
+  [
+   718.3,
+   "delete this sentence. And here's the"
+  ],
+  [
+   720.5,
+   "result."
+  ],
+  [
+   720.9,
+   ">> Yo, thank you guys for all your"
+  ],
+  [
+   722.2,
+   "sacrifice. And Vanessa, you holding down"
+  ],
+  [
+   724.1,
+   "the family the way that you have. As you"
+  ],
+  [
+   726.3,
+   "can hear, it can seamlessly get rid of"
+  ],
+  [
+   728.6,
+   "this sentence. Or here's another"
+  ],
+  [
+   730.2,
+   "example. Let's say we want to add this"
+  ],
+  [
+   732.4,
+   "phrase. Let me play you the original"
+  ],
+  [
+   734.4,
+   "first without this addition."
+  ],
+  [
+   736.2,
+   ">> Equipped to answer that question."
+  ],
+  [
+   737.5,
+   "[music] When I was in my 20, change is"
+  ],
+  [
+   739.1,
+   "going to be a constant. That's such a"
+  ],
+  [
+   740.6,
+   "great qu."
+  ],
+  [
+   741.1,
+   ">> And then here's the edited version where"
+  ],
+  [
+   742.7,
+   "we add this phrase"
+  ],
+  [
+   744.2,
+   ">> question. [music] When I was in my 20,"
+  ],
+  [
+   745.8,
+   "change is going to be a constant. And"
+  ],
+  [
+   747.4,
+   "the most important lesson is to accept"
+  ],
+  [
+   749.4,
+   "changes. That's such a great"
+  ],
+  [
+   751.2,
+   ">> As you can hear, this is very seamless."
+  ],
+  [
+   753.3,
+   "And this can do even more. So you can"
+  ],
+  [
+   755.6,
+   "even plug in a really noisy and messy"
+  ],
+  [
+   757.8,
+   "clip and get it to remove the noise or"
+  ],
+  [
+   760.2,
+   "enhance the voice. So here's the input"
+  ],
+  [
+   762.3,
+   "and the output."
+  ],
+  [
+   763.4,
+   ">> She had your duck suit and greasy wash"
+  ],
+  [
+   765.6,
+   "all year. She had your duck suit and"
+  ],
+  [
+   767.5,
+   "greasy wash water all year."
+  ],
+  [
+   769.1,
+   ">> This can also increase the resolution"
+  ],
+  [
+   771.0,
+   "and quality of an audio clip. So again,"
+  ],
+  [
+   773.6,
+   "I'm going to play you the input and then"
+  ],
+  [
+   775.1,
+   "the output."
+  ],
+  [
+   783.0,
+   "Another crazy thing you can do is change"
+  ],
+  [
+   785.1,
+   "the emotion of an existing clip. So, for"
+  ],
+  [
+   787.8,
+   "example, let's turn this clip into a sad"
+  ],
+  [
+   790.1,
+   "tone. I'm going to play you the original"
+  ],
+  [
+   791.8,
+   "first and then the output."
+  ],
+  [
+   793.0,
+   ">> Every day we were asked to a social"
+  ],
+  [
+   795.4,
+   "occasion and this was very very pleasant"
+  ],
+  [
+   798.5,
+   "for us."
+  ],
+  [
+   799.3,
+   ">> Every day we were asked to the social"
+  ],
+  [
+   802.5,
+   "occasion and this was very very pleasant"
+  ],
+  [
+   805.9,
+   "for us. Or instead of sad, let's change"
+  ],
+  [
+   808.3,
+   "this to angry and hear what it sounds"
+  ],
+  [
+   810.3,
+   "like."
+  ],
+  [
+   810.7,
+   ">> Every day we were asked to the social"
+  ],
+  [
+   813.3,
+   "occasion. And this was a very very"
+  ],
+  [
+   816.0,
+   "pleasant for us."
+  ],
+  [
+   817.3,
+   ">> The crazy thing is you can even change"
+  ],
+  [
+   818.9,
+   "the tamber to something else. So for"
+  ],
+  [
+   820.8,
+   "example, the original audio is a male"
+  ],
+  [
+   822.9,
+   "voice. We can change this into a woman"
+  ],
+  [
+   825.2,
+   "with a clear and bright voice. Let me"
+  ],
+  [
+   827.3,
+   "play you the original and then the"
+  ],
+  [
+   828.6,
+   "output. Lo was convicted of harassing"
+  ],
+  [
+   831.3,
+   "their children at Flender Street Station"
+  ],
+  [
+   833.8,
+   "and fined $700."
+  ],
+  [
+   836.2,
+   ">> Lo was convicted of harassing their"
+  ],
+  [
+   838.2,
+   "children at Flender Street Station and"
+  ],
+  [
+   840.9,
+   "fined $700."
+  ],
+  [
+   843.0,
+   ">> Or you can also take an existing audio"
+  ],
+  [
+   845.0,
+   "clip and turn it into a whisper."
+  ],
+  [
+   847.7,
+   ">> The Eastern Coast is a place for pure"
+  ],
+  [
+   849.9,
+   "pleasure and excitement. The Eastern"
+  ],
+  [
+   852.3,
+   "Coast is a place for pure pleasure and"
+  ],
+  [
+   854.3,
+   "excitement. There's also a ton of other"
+  ],
+  [
+   856.3,
+   "stuff you can do like removing size or"
+  ],
+  [
+   858.3,
+   "adding or removing laughter, adding or"
+  ],
+  [
+   860.2,
+   "removing breaths, etc. So, this is an"
+  ],
+  [
+   862.5,
+   "incredibly flexible speech editing tool."
+  ],
+  [
+   865.1,
+   "The awesome thing is they released this"
+  ],
+  [
+   866.9,
+   "already. So, if you click on this GitHub"
+  ],
+  [
+   869.0,
+   "repo and you scroll down a bit here, it"
+  ],
+  [
+   871.0,
+   "contains all the instructions on how to"
+  ],
+  [
+   873.0,
+   "run this locally on your computer. And"
+  ],
+  [
+   875.3,
+   "the model is actually surprisingly tiny"
+  ],
+  [
+   877.3,
+   "at only like 6.12 GB in size. So, this"
+  ],
+  [
+   880.5,
+   "should be able to fit on most consumer"
+  ],
+  [
+   882.5,
+   "GPUs. Definitely one of the most"
+  ],
+  [
+   884.3,
+   "flexible and powerful speech editing"
+  ],
+  [
+   886.5,
+   "tools I've seen so far. If you're"
+  ],
+  [
+   888.3,
+   "interested in reading further, I'll link"
+  ],
+  [
+   890.0,
+   "to this main page in the description"
+  ],
+  [
+   891.9,
+   "below. If you're doing any type of"
+  ],
+  [
+   893.9,
+   "content creation, definitely check out"
+  ],
+  [
+   895.8,
+   "Higsfield, the sponsor of this video."
+  ],
+  [
+   898.3,
+   "Think of this as an entire AI creative"
+  ],
+  [
+   900.5,
+   "team right at your fingertips. In fact,"
+  ],
+  [
+   902.4,
+   "you can connect the best AI model, GPT6"
+  ],
+  [
+   905.2,
+   "Astra, to Higsfield, right inside"
+  ],
+  [
+   907.2,
+   "ChatGpt to give it the ability to create"
+  ],
+  [
+   910.0,
+   "images, videos, and other content. Astra"
+  ],
+  [
+   912.5,
+   "handles the planning and writes the"
+  ],
+  [
+   914.1,
+   "prompts while Higsfield generates the"
+  ],
+  [
+   916.1,
+   "visuals. You can run the whole workflow"
+  ],
+  [
+   918.3,
+   "right inside your conversation."
+  ],
+  [
+   919.9,
+   "Higsfield also has a new AI motion"
+  ],
+  [
+   922.2,
+   "designer that connects Astra directly to"
+  ],
+  [
+   924.9,
+   "After Effects. So you can describe an"
+  ],
+  [
+   926.9,
+   "animation and have it build an actual"
+  ],
+  [
+   928.7,
+   "editable project complete with layers,"
+  ],
+  [
+   931.3,
+   "shapes, and expressions that control the"
+  ],
+  [
+   933.3,
+   "movement. And afterwards, you can then"
+  ],
+  [
+   934.8,
+   "open the project in After Effects and"
+  ],
+  [
+   936.6,
+   "edit the timing, colors, and individual"
+  ],
+  [
+   938.6,
+   "elements yourself, or just prompt the"
+  ],
+  [
+   940.3,
+   "agent to edit it for you. You can also"
+  ],
+  [
+   942.4,
+   "give it an animation reference to"
+  ],
+  [
+   944.2,
+   "recreate. Automate repetitive work"
+  ],
+  [
+   946.3,
+   "across hundreds of shapes, or apply your"
+  ],
+  [
+   948.8,
+   "brand's fonts and colors through a"
+  ],
+  [
+   950.7,
+   "composition. And if there's an effect"
+  ],
+  [
+   952.2,
+   "you use regularly, you can ask Astra to"
+  ],
+  [
+   954.9,
+   "turn that workflow into a reusable"
+  ],
+  [
+   956.6,
+   "plug-in. Whether you want to create"
+  ],
+  [
+   958.5,
+   "product ads or cinematic videos or"
+  ],
+  [
+   960.6,
+   "custom motion graphics, Higsfield gives"
+  ],
+  [
+   962.7,
+   "GPT6 Astra the creative tools to turn"
+  ],
+  [
+   965.4,
+   "your ideas into actual finished content."
+  ],
+  [
+   968.2,
+   "Try it today using the link in the"
+  ],
+  [
+   969.8,
+   "description below. Also this week,"
+  ],
+  [
+   971.9,
+   "DeepSeek releases their latest model,"
+  ],
+  [
+   974.4,
+   "Deepseek 4.1 Flash. Even though this is"
+  ],
+  [
+   977.2,
+   "just a.1 upgrade, it's actually"
+  ],
+  [
+   979.6,
+   "completely different from the previous"
+  ],
+  [
+   981.8,
+   "V4. First of all, here are some"
+  ],
+  [
+   983.5,
+   "benchmarks for your reference. Even"
+  ],
+  [
+   985.1,
+   "though this is a flash model, get this,"
+  ],
+  [
+   987.4,
+   "it even scores 74.2 on Deep Suite 1.1,"
+  ],
+  [
+   991.2,
+   "which actually puts it as the number one"
+  ],
+  [
+   993.5,
+   "model on this leaderboard, even beating"
+  ],
+  [
+   995.5,
+   "GPT6 Astra, which is pretty crazy. Now,"
+  ],
+  [
+   998.5,
+   "the Deep Suite team hasn't added this"
+  ],
+  [
+   1000.4,
+   "officially to the leaderboard yet. So,"
+  ],
+  [
+   1002.2,
+   "let's wait and see where they place"
+  ],
+  [
+   1003.7,
+   "this. Anyway, in terms of CyberJ and"
+  ],
+  [
+   1006.0,
+   "Automation Bench, this is also"
+  ],
+  [
+   1007.7,
+   "state-of-the-art. In fact, if you look"
+  ],
+  [
+   1009.3,
+   "at Automation Bench, this flash model"
+  ],
+  [
+   1011.6,
+   "even beats GPT6 Astra Max. Now, here are"
+  ],
+  [
+   1014.7,
+   "some specs for your reference. So, this"
+  ],
+  [
+   1016.2,
+   "is a 552 billion parameter mixture of"
+  ],
+  [
+   1019.2,
+   "experts model. Think of this as a team"
+  ],
+  [
+   1021.2,
+   "of experts working together to help you"
+  ],
+  [
+   1023.1,
+   "solve a problem. So, when you use it,"
+  ],
+  [
+   1024.6,
+   "only around 8 to 16 billion parameters"
+  ],
+  [
+   1027.0,
+   "are active, making this super efficient."
+  ],
+  [
+   1029.3,
+   "And you know, the strangest thing about"
+  ],
+  [
+   1031.0,
+   "this is that they used a completely new"
+  ],
+  [
+   1033.8,
+   "architecture for this new version 4.1."
+  ],
+  [
+   1036.6,
+   "There's so many new things that we've"
+  ],
+  [
+   1038.3,
+   "never seen before, such as a separate"
+  ],
+  [
+   1040.0,
+   "encoder and decoder component. For your"
+  ],
+  [
+   1042.2,
+   "reference, most modern language models"
+  ],
+  [
+   1044.2,
+   "only have a decoder component. They also"
+  ],
+  [
+   1046.4,
+   "added this new engram feature, plus a"
+  ],
+  [
+   1048.4,
+   "sliding window attention, plus this new"
+  ],
+  [
+   1050.3,
+   "CSA 2 attention. Anyways, it's quite"
+  ],
+  [
+   1052.7,
+   "complicated and technical, but I'll try"
+  ],
+  [
+   1054.5,
+   "to make a full explainer video on this"
+  ],
+  [
+   1056.4,
+   "next week. Basically, this is a"
+  ],
+  [
+   1058.3,
+   "significantly different design from the"
+  ],
+  [
+   1060.6,
+   "other mainstream Frontier models. If you"
+  ],
+  [
+   1062.7,
+   "look at LiveBench by Abacus AI, then you"
+  ],
+  [
+   1065.1,
+   "can see that this new Deepseek is indeed"
+  ],
+  [
+   1067.8,
+   "the number one open-source model just a"
+  ],
+  [
+   1070.4,
+   "few points below GPT6 Astra and Claude"
+  ],
+  [
+   1073.4,
+   "Fable. If you look at this Val's index,"
+  ],
+  [
+   1075.7,
+   "which measures an AI model's performance"
+  ],
+  [
+   1077.6,
+   "across various knowledge work tasks,"
+  ],
+  [
+   1079.9,
+   "then as you can see, this new DeepS is"
+  ],
+  [
+   1082.1,
+   "indeed the number one open model, just"
+  ],
+  [
+   1084.6,
+   "slightly above Kimik 3 and GLM 5.3. But"
+  ],
+  [
+   1087.8,
+   "notice that this isn't really a"
+  ],
+  [
+   1089.4,
+   "significant difference. So they're kind"
+  ],
+  [
+   1091.0,
+   "of all tied for first place. If you look"
+  ],
+  [
+   1093.3,
+   "at artificial analysis, then according"
+  ],
+  [
+   1095.4,
+   "to their latest intelligence index, this"
+  ],
+  [
+   1098.1,
+   "new Deepseek is still behind Kimik 3 and"
+  ],
+  [
+   1101.0,
+   "GLM 5.3. However, at least if you use it"
+  ],
+  [
+   1103.7,
+   "through their API, then this thing is"
+  ],
+  [
+   1105.8,
+   "blazing fast at 217 output tokens per"
+  ],
+  [
+   1109.2,
+   "second, which is like over three times"
+  ],
+  [
+   1111.1,
+   "faster than GLM and like seven times"
+  ],
+  [
+   1113.8,
+   "faster than Kim K3. The cost of this is"
+  ],
+  [
+   1116.5,
+   "also absurd. So way cheaper than the"
+  ],
+  [
+   1118.8,
+   "other leading open models and of course"
+  ],
+  [
+   1120.9,
+   "even cheaper than the closed models like"
+  ],
+  [
+   1123.4,
+   "GPT6 and Fable. Now as with the previous"
+  ],
+  [
+   1126.5,
+   "DeepSeek models, they've already open"
+  ],
+  [
+   1128.6,
+   "source this. So if you click into this"
+  ],
+  [
+   1130.6,
+   "folder, note that it's around 510 GB in"
+  ],
+  [
+   1133.9,
+   "size. So this is still a massive model."
+  ],
+  [
+   1136.0,
+   "However, because this is open source,"
+  ],
+  [
+   1137.6,
+   "the community has already released some"
+  ],
+  [
+   1139.6,
+   "customized or quantized versions of"
+  ],
+  [
+   1141.3,
+   "this. For example, this user has"
+  ],
+  [
+   1143.0,
+   "released GGUFS. And the smallest Q1 is"
+  ],
+  [
+   1146.0,
+   "only 106 GB in size. Now, if you don't"
+  ],
+  [
+   1149.0,
+   "have the hardware to run this locally,"
+  ],
+  [
+   1150.7,
+   "of course, you can also use it via their"
+  ],
+  [
+   1152.5,
+   "API, which is insanely cheap. Definitely"
+  ],
+  [
+   1154.9,
+   "the most costefficient Frontier model"
+  ],
+  [
+   1157.0,
+   "out there. If you're interested in"
+  ],
+  [
+   1158.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1160.4,
+   "page in the description below. Also,"
+  ],
+  [
+   1162.6,
+   "this week, OpenAI just solved one of the"
+  ],
+  [
+   1164.6,
+   "hardest math problems in the world"
+  ],
+  [
+   1166.5,
+   "called Navier Stokes. And this is"
+  ],
+  [
+   1168.7,
+   "actually a huge deal. Let's go over this"
+  ],
+  [
+   1171.1,
+   "in simple terms. First of all, the"
+  ],
+  [
+   1172.9,
+   "Navier Stokes equations basically"
+  ],
+  [
+   1175.0,
+   "describe how water and liquids and gases"
+  ],
+  [
+   1177.9,
+   "move. So things from water swirling in a"
+  ],
+  [
+   1180.2,
+   "cup or how air moves through a room. And"
+  ],
+  [
+   1182.6,
+   "you know, this equation is pretty good."
+  ],
+  [
+   1184.6,
+   "It's able to describe how liquids and"
+  ],
+  [
+   1186.6,
+   "gases move in everyday life. But here is"
+  ],
+  [
+   1189.0,
+   "a famous unanswered question about this."
+  ],
+  [
+   1191.7,
+   "Is there any instance where given the"
+  ],
+  [
+   1194.2,
+   "right conditions, this equation would"
+  ],
+  [
+   1196.5,
+   "break down? And this is one of the"
+  ],
+  [
+   1198.0,
+   "Millennium Prize problems which are like"
+  ],
+  [
+   1200.3,
+   "the deepest hardest unsolved problems in"
+  ],
+  [
+   1203.0,
+   "mathematics. In fact, this problem has"
+  ],
+  [
+   1205.2,
+   "remained unsolved for roughly 90 years."
+  ],
+  [
+   1208.2,
+   "But this week, OpenAI used its internal"
+  ],
+  [
+   1211.0,
+   "model which they claim is significantly"
+  ],
+  [
+   1213.1,
+   "more capable than GPT6 Astra to solve"
+  ],
+  [
+   1216.0,
+   "this problem. Here's the solution. So it"
+  ],
+  [
+   1218.1,
+   "turns out that in a whirlpool with some"
+  ],
+  [
+   1220.2,
+   "very specific conditions, it would"
+  ],
+  [
+   1222.4,
+   "generate this vortex which continues"
+  ],
+  [
+   1224.5,
+   "stretching and stretching into infinity."
+  ],
+  [
+   1226.8,
+   "In other words, the speed of this would"
+  ],
+  [
+   1228.7,
+   "keep growing without limit in a finite"
+  ],
+  [
+   1231.0,
+   "time. This is what mathematicians would"
+  ],
+  [
+   1233.1,
+   "call a singularity or blowup where it"
+  ],
+  [
+   1235.4,
+   "just keeps accelerating. And this is"
+  ],
+  [
+   1237.3,
+   "proof that indeed under certain"
+  ],
+  [
+   1239.4,
+   "conditions this Navier Stokes equation"
+  ],
+  [
+   1241.5,
+   "could be false. And the crazy thing is,"
+  ],
+  [
+   1243.8,
+   "OpenAI actually used an army of 10,000"
+  ],
+  [
+   1247.1,
+   "concurrent agents that worked for 88"
+  ],
+  [
+   1249.6,
+   "hours. Again, this is an internal model"
+  ],
+  [
+   1251.8,
+   "that's supposed to be way better than"
+  ],
+  [
+   1253.6,
+   "GPT6 Astra. So, you can see that the"
+  ],
+  [
+   1256.2,
+   "performance of this new internal model"
+  ],
+  [
+   1258.1,
+   "in white is significantly better at"
+  ],
+  [
+   1260.6,
+   "solving open math problems. This is a"
+  ],
+  [
+   1262.6,
+   "huge deal because this problem has never"
+  ],
+  [
+   1265.3,
+   "been solved before by any human for"
+  ],
+  [
+   1267.4,
+   "around 90 years. But with just 88 hours,"
+  ],
+  [
+   1270.4,
+   "these AI agents were able to solve it. I"
+  ],
+  [
+   1272.6,
+   "mean, we are going to get some"
+  ],
+  [
+   1274.1,
+   "significant technological acceleration"
+  ],
+  [
+   1276.2,
+   "in our lifetime. This is a genuine"
+  ],
+  [
+   1277.9,
+   "breakthrough and you can expect even"
+  ],
+  [
+   1279.5,
+   "more of these in the near future. Now,"
+  ],
+  [
+   1281.4,
+   "there are a few caveats to this"
+  ],
+  [
+   1283.2,
+   "discovery. First of all, there's"
+  ],
+  [
+   1284.7,
+   "actually different like levels of"
+  ],
+  [
+   1286.6,
+   "solving this problem. So, first of all,"
+  ],
+  [
+   1288.4,
+   "oiler is like the easiest level to"
+  ],
+  [
+   1290.6,
+   "solve. This basically removes viscosity"
+  ],
+  [
+   1293.6,
+   "from the equation. Now, viscosity is"
+  ],
+  [
+   1295.8,
+   "like the thickness of a liquid, right?"
+  ],
+  [
+   1297.8,
+   "So honey is more viscous than water. Now"
+  ],
+  [
+   1300.4,
+   "if you remove viscosity from the"
+  ],
+  [
+   1302.2,
+   "equation then it becomes much easier to"
+  ],
+  [
+   1304.4,
+   "solve. Another term you need to"
+  ],
+  [
+   1305.9,
+   "understand here is force. So force just"
+  ],
+  [
+   1307.8,
+   "means you are applying an external force"
+  ],
+  [
+   1310.1,
+   "to the situation to guide everything."
+  ],
+  [
+   1312.1,
+   "For example, stirring the water. And of"
+  ],
+  [
+   1314.0,
+   "course this also makes it easier to"
+  ],
+  [
+   1315.8,
+   "achieve the ideal conditions to break"
+  ],
+  [
+   1318.1,
+   "the Navier Stokes equation. So it turns"
+  ],
+  [
+   1320.1,
+   "out that these mathematicians, one from"
+  ],
+  [
+   1322.2,
+   "Anthropic, also coincidentally solved at"
+  ],
+  [
+   1324.6,
+   "least the easiest forced oiler problem"
+  ],
+  [
+   1327.0,
+   "around the same time. However, the"
+  ],
+  [
+   1328.7,
+   "solution from OpenAI was quite"
+  ],
+  [
+   1330.3,
+   "different. So they solved a forced non-"
+  ],
+  [
+   1332.5,
+   "oiler problem. In other words, their"
+  ],
+  [
+   1334.6,
+   "proposed solution includes viscosity in"
+  ],
+  [
+   1337.3,
+   "the equation, which makes it even"
+  ],
+  [
+   1338.8,
+   "harder. However, it's important to note"
+  ],
+  [
+   1340.9,
+   "that we still haven't found a solution"
+  ],
+  [
+   1342.9,
+   "to the unforced Navier Stokes problem."
+  ],
+  [
+   1345.4,
+   "In other words, can there be any"
+  ],
+  [
+   1346.9,
+   "condition where there's no external"
+  ],
+  [
+   1349.0,
+   "force? Like there's no spoon stirring"
+  ],
+  [
+   1350.7,
+   "the water. No one is guiding the liquid"
+  ],
+  [
+   1353.0,
+   "into this vortex. Can water or gas still"
+  ],
+  [
+   1356.2,
+   "naturally achieve singularity under any"
+  ],
+  [
+   1358.6,
+   "condition? Nobody has solved that yet."
+  ],
+  [
+   1361.0,
+   "So those are some noteworthy caveats to"
+  ],
+  [
+   1363.1,
+   "this announcement, but still this is a"
+  ],
+  [
+   1365.0,
+   "pretty big deal. I mean AI has solved"
+  ],
+  [
+   1367.0,
+   "something that no human was able to"
+  ],
+  [
+   1368.8,
+   "solve in over 90 years. This is one of"
+  ],
+  [
+   1371.0,
+   "the hardest math problems ever. So, this"
+  ],
+  [
+   1373.3,
+   "is a genuine breakthrough in"
+  ],
+  [
+   1374.6,
+   "mathematics. Anyway, if you're"
+  ],
+  [
+   1376.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1377.8,
+   "to this main page in the description"
+  ],
+  [
+   1379.6,
+   "below. Also, this week we have a very"
+  ],
+  [
+   1381.8,
+   "interesting project called Show Harness."
+  ],
+  [
+   1384.4,
+   "And this asks a really simple question."
+  ],
+  [
+   1386.3,
+   "Can we just use vision models to control"
+  ],
+  [
+   1388.6,
+   "robots? In other words, AI models that"
+  ],
+  [
+   1390.8,
+   "can understand and analyze images. What"
+  ],
+  [
+   1393.0,
+   "if we apply them to robots? So what they"
+  ],
+  [
+   1395.8,
+   "did here is they took an existing vision"
+  ],
+  [
+   1398.6,
+   "language model and they gave it a list"
+  ],
+  [
+   1400.6,
+   "of movements like move left, rotate,"
+  ],
+  [
+   1403.4,
+   "move forward or manipulate something."
+  ],
+  [
+   1405.5,
+   "And the vision language model basically"
+  ],
+  [
+   1407.6,
+   "has to look at the scene, reason about"
+  ],
+  [
+   1409.7,
+   "what it should do and choose one of"
+  ],
+  [
+   1411.6,
+   "these actions. Now again this is just a"
+  ],
+  [
+   1413.6,
+   "vision model. This is not a language"
+  ],
+  [
+   1415.4,
+   "action model which is what controls"
+  ],
+  [
+   1417.1,
+   "robots. So they also need to plug it"
+  ],
+  [
+   1418.9,
+   "through this robot specific action"
+  ],
+  [
+   1421.0,
+   "interpreter to convert these"
+  ],
+  [
+   1422.8,
+   "instructions into actual movements that"
+  ],
+  [
+   1425.0,
+   "control the robot. But it turns out that"
+  ],
+  [
+   1427.0,
+   "this actually works. Like if you give"
+  ],
+  [
+   1429.4,
+   "the vision model a list of meaningful"
+  ],
+  [
+   1431.6,
+   "action names, then it's actually able to"
+  ],
+  [
+   1434.2,
+   "output a list of actions to control the"
+  ],
+  [
+   1436.6,
+   "robot and success could reach up to"
+  ],
+  [
+   1438.6,
+   "100%. So this actually works. And so"
+  ],
+  [
+   1441.6,
+   "what they did next is they actually"
+  ],
+  [
+   1443.2,
+   "created a harness where you can plug in"
+  ],
+  [
+   1445.3,
+   "any vision language model including like"
+  ],
+  [
+   1447.4,
+   "Gemini, GPT, and of course open- source"
+  ],
+  [
+   1450.2,
+   "options like Quinn or GLM and then just"
+  ],
+  [
+   1452.6,
+   "use that to control a robot. So at the"
+  ],
+  [
+   1455.0,
+   "top here, they've released a GitHub repo"
+  ],
+  [
+   1456.9,
+   "to this. And if you scroll down a bit"
+  ],
+  [
+   1458.7,
+   "here, it contains all the instructions"
+  ],
+  [
+   1460.4,
+   "on how to set this up. Now, of course,"
+  ],
+  [
+   1462.1,
+   "you do need to have a real robot to make"
+  ],
+  [
+   1464.2,
+   "this work. If you're interested in"
+  ],
+  [
+   1466.0,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1467.9,
+   "page in the description below. Also this"
+  ],
+  [
+   1470.2,
+   "week we have a very clever framework"
+  ],
+  [
+   1472.2,
+   "called Edge Zero. This is a pretty neat"
+  ],
+  [
+   1474.6,
+   "way to run large language models on"
+  ],
+  [
+   1477.1,
+   "machines that don't have enough RAM or"
+  ],
+  [
+   1479.2,
+   "memory. Now this is designed for mixture"
+  ],
+  [
+   1481.2,
+   "of experts models. And this is based on"
+  ],
+  [
+   1483.4,
+   "one of the best medium-sized models out"
+  ],
+  [
+   1485.5,
+   "there, Quen 3.535B."
+  ],
+  [
+   1488.0,
+   "Now this is a mixture of experts models."
+  ],
+  [
+   1489.9,
+   "So think of this as like a team of AI"
+  ],
+  [
+   1491.7,
+   "experts helping you solve a problem."
+  ],
+  [
+   1493.6,
+   "When you use it, it only routes to the"
+  ],
+  [
+   1495.6,
+   "relevant expert. For example, if you're"
+  ],
+  [
+   1497.4,
+   "asking it a math problem, only the math"
+  ],
+  [
+   1499.4,
+   "expert would be active. In fact, when"
+  ],
+  [
+   1501.4,
+   "you use it, only 3 billion parameters"
+  ],
+  [
+   1503.5,
+   "out of the total 35 billion parameters"
+  ],
+  [
+   1505.7,
+   "are active, making this very efficient."
+  ],
+  [
+   1507.6,
+   "Now, usually you still need to have"
+  ],
+  [
+   1509.5,
+   "enough memory to fit the whole 35"
+  ],
+  [
+   1511.8,
+   "billion parameter model. But what edge"
+  ],
+  [
+   1513.9,
+   "zero does is instead of loading the"
+  ],
+  [
+   1516.2,
+   "whole model into memory, it only streams"
+  ],
+  [
+   1518.3,
+   "in the experts the model actually needs"
+  ],
+  [
+   1520.4,
+   "for your current question. That means"
+  ],
+  [
+   1522.2,
+   "with this edge zero framework, the"
+  ],
+  [
+   1524.1,
+   "memory usage actually depends much more"
+  ],
+  [
+   1526.2,
+   "on this active portion of the model"
+  ],
+  [
+   1527.9,
+   "rather than the full parameter count."
+  ],
+  [
+   1529.9,
+   "They also compressed the Quen model down"
+  ],
+  [
+   1532.0,
+   "to int 4. So this is a lot more"
+  ],
+  [
+   1534.1,
+   "compressed and smaller, but there could"
+  ],
+  [
+   1535.7,
+   "be some quality loss. But what they've"
+  ],
+  [
+   1537.4,
+   "done is they've introduced this recover"
+  ],
+  [
+   1539.3,
+   "Laura which actually helps regain much"
+  ],
+  [
+   1541.4,
+   "of this quality loss. So from this"
+  ],
+  [
+   1543.8,
+   "framework, here's the crazy thing. You"
+  ],
+  [
+   1545.8,
+   "can now actually take Gwen 35B and run"
+  ],
+  [
+   1548.5,
+   "it with as low as just 2.9 GB of memory."
+  ],
+  [
+   1551.8,
+   "Or you can also take a smaller 8B"
+  ],
+  [
+   1553.9,
+   "variant and it can run on just 1 GB of"
+  ],
+  [
+   1556.5,
+   "memory. And this is based off of"
+  ],
+  [
+   1558.0,
+   "inclusion AI's ling 3.0 tiny. So a very"
+  ],
+  [
+   1561.5,
+   "clever way to run these mixture of"
+  ],
+  [
+   1563.5,
+   "experts model without loading everything"
+  ],
+  [
+   1565.4,
+   "at once into memory. And then at the"
+  ],
+  [
+   1567.4,
+   "bottom here, it contains all the"
+  ],
+  [
+   1568.7,
+   "instructions on how to download and run"
+  ],
+  [
+   1570.8,
+   "this on your Mac device. If you're"
+  ],
+  [
+   1573.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1575.1,
+   "to this main page in the description"
+  ],
+  [
+   1577.0,
+   "below. Also, this week we have a new and"
+  ],
+  [
+   1579.6,
+   "pretty interesting benchmark called Real"
+  ],
+  [
+   1581.8,
+   "Sweet. You see, most of the other main"
+  ],
+  [
+   1584.1,
+   "software engineering benchmarks like"
+  ],
+  [
+   1586.0,
+   "Swebench or Deep Suite are already"
+  ],
+  [
+   1588.3,
+   "getting saturated very quickly. Well,"
+  ],
+  [
+   1590.4,
+   "this new one called Real Suite has a"
+  ],
+  [
+   1592.7,
+   "quite different design. So, this tests"
+  ],
+  [
+   1594.5,
+   "whether an AI can handle actual software"
+  ],
+  [
+   1597.2,
+   "engineering work and even Fable and GPT6"
+  ],
+  [
+   1600.0,
+   "scored less than 40%. So, how this works"
+  ],
+  [
+   1602.7,
+   "is it gives agents access to private"
+  ],
+  [
+   1605.2,
+   "company code and asks them to make"
+  ],
+  [
+   1607.4,
+   "changes that matter to the business. So,"
+  ],
+  [
+   1609.6,
+   "things like fixing invoice taxes or"
+  ],
+  [
+   1611.8,
+   "migrating customer accounts. The tricky"
+  ],
+  [
+   1614.1,
+   "part is understanding how that"
+  ],
+  [
+   1615.9,
+   "particular company's software works,"
+  ],
+  [
+   1618.2,
+   "including rules scattered across"
+  ],
+  [
+   1620.2,
+   "different systems. A common failure is"
+  ],
+  [
+   1622.6,
+   "simply missing a requirement. In other"
+  ],
+  [
+   1624.7,
+   "words, writing code is only part of the"
+  ],
+  [
+   1626.7,
+   "job, but the agent also has to figure"
+  ],
+  [
+   1628.6,
+   "out everything the change needs to"
+  ],
+  [
+   1630.4,
+   "accomplish. then connect it correctly to"
+  ],
+  [
+   1632.7,
+   "the existing product. And here's the"
+  ],
+  [
+   1634.5,
+   "current leaderboard. Fable 5.1 is number"
+  ],
+  [
+   1637.0,
+   "one, scoring only 38.8%. GPT6 Astra is"
+  ],
+  [
+   1641.3,
+   "33.8% and then Gemini 3.8 Flash is"
+  ],
+  [
+   1644.7,
+   "number three. And then the best open"
+  ],
+  [
+   1646.2,
+   "model, GLM 5.3 is number four. Actually,"
+  ],
+  [
+   1649.4,
+   "note that there's not actually a"
+  ],
+  [
+   1651.3,
+   "significant difference. So, these four"
+  ],
+  [
+   1653.3,
+   "are kind of statistically tied for"
+  ],
+  [
+   1655.4,
+   "number one. Anyway, a pretty interesting"
+  ],
+  [
+   1657.5,
+   "new benchmark. If you're interested in"
+  ],
+  [
+   1659.3,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1661.2,
+   "page in the description below. Also,"
+  ],
+  [
+   1663.3,
+   "this week, Sunno introduces their best"
+  ],
+  [
+   1666.0,
+   "and latest music model, Sunno V6. This"
+  ],
+  [
+   1669.3,
+   "is designed to give you more control"
+  ],
+  [
+   1671.4,
+   "over both creating songs from scratch,"
+  ],
+  [
+   1673.7,
+   "but also microediting them afterwards."
+  ],
+  [
+   1676.3,
+   "Now, of course, you can just take a text"
+  ],
+  [
+   1678.1,
+   "prompt or an audio reference and turn"
+  ],
+  [
+   1680.0,
+   "that into new music, but the really"
+  ],
+  [
+   1682.0,
+   "useful part is making specific edits."
+  ],
+  [
+   1684.4,
+   "You can prompt exactly how you want to"
+  ],
+  [
+   1686.4,
+   "edit the song. For example, changing a"
+  ],
+  [
+   1688.6,
+   "single lyric without affecting the rest"
+  ],
+  [
+   1690.5,
+   "of the song, or combining vocals from"
+  ],
+  [
+   1692.5,
+   "one song with an instrument from another"
+  ],
+  [
+   1694.7,
+   "song, or isolating a guitar rift and"
+  ],
+  [
+   1697.0,
+   "building a beat from that. In fact,"
+  ],
+  [
+   1698.7,
+   "here's their demo. [music]"
+  ],
+  [
+   1709.6,
+   ">> [music]"
+  ],
+  [
+   1712.8,
+   ">> You'll"
+  ],
+  [
+   1716.8,
+   "[music] you"
+  ],
+  [
+   1721.4,
+   "get [music] you get"
+  ],
+  [
+   1725.8,
+   "down."
+  ],
+  [
+   1732.5,
+   "[music]"
+  ],
+  [
+   1741.0,
+   ">> [music]"
+  ],
+  [
+   1754.7,
+   ">> Now, they've actually released three"
+  ],
+  [
+   1756.5,
+   "different versions of this. There's a V6"
+  ],
+  [
+   1758.9,
+   "version, which is available for paid"
+  ],
+  [
+   1761.0,
+   "plans. This is designed for reliable,"
+  ],
+  [
+   1763.4,
+   "precise results. There's also a V6 Wild"
+  ],
+  [
+   1766.3,
+   "one which is also for paid plans. This"
+  ],
+  [
+   1768.6,
+   "is less predictable and more varied. And"
+  ],
+  [
+   1771.1,
+   "you would use this to make some more"
+  ],
+  [
+   1772.7,
+   "unexpected ideas. And then there's also"
+  ],
+  [
+   1774.7,
+   "a V6 mini which is available to everyone"
+  ],
+  [
+   1777.3,
+   "even on the free plan. This is a lot"
+  ],
+  [
+   1779.3,
+   "faster, but it's lower quality and less"
+  ],
+  [
+   1781.3,
+   "precise than V6. So that's V6. Now, of"
+  ],
+  [
+   1784.9,
+   "course, Sunno is closed and paid. Plus,"
+  ],
+  [
+   1787.0,
+   "they've recently added a ton of"
+  ],
+  [
+   1788.6,
+   "restrictions to users, such as limits on"
+  ],
+  [
+   1790.9,
+   "downloads. So, instead, here's another"
+  ],
+  [
+   1792.9,
+   "really awesome open-source music"
+  ],
+  [
+   1794.6,
+   "generator that was released this week."
+  ],
+  [
+   1796.5,
+   "It's called UA2. And here's the really"
+  ],
+  [
+   1798.9,
+   "interesting part. Before generating the"
+  ],
+  [
+   1801.0,
+   "final audio, it actually composes a"
+  ],
+  [
+   1803.4,
+   "musical plan first. So, instead of going"
+  ],
+  [
+   1805.5,
+   "directly from a text prompt to the final"
+  ],
+  [
+   1807.6,
+   "audio, it first creates something much"
+  ],
+  [
+   1809.5,
+   "closer to a real musical score"
+  ],
+  [
+   1811.8,
+   "containing the melody, rhythm, chords,"
+  ],
+  [
+   1813.8,
+   "and structure. And you can actually edit"
+  ],
+  [
+   1815.7,
+   "the score further if you want. And then"
+  ],
+  [
+   1817.7,
+   "the model will turn this into a full"
+  ],
+  [
+   1819.9,
+   "song with vocals and accompaniment. So"
+  ],
+  [
+   1822.3,
+   "this means you can potentially change"
+  ],
+  [
+   1823.8,
+   "the melody, the lyrics, tempo, or"
+  ],
+  [
+   1826.1,
+   "arrangement at a structured musical"
+  ],
+  [
+   1828.2,
+   "level instead of just trying to prompt"
+  ],
+  [
+   1830.1,
+   "it further and hoping it gets it right."
+  ],
+  [
+   1831.9,
+   "Here are some examples for your"
+  ],
+  [
+   1833.3,
+   "reference."
+  ],
+  [
+   1839.5,
+   "Hey John, can you hear it? that shuffle"
+  ],
+  [
+   1843.2,
+   "[music] through the door. Old shoes on a"
+  ],
+  [
+   1846.5,
+   "new floor. My feet itching for more. Hey"
+  ],
+  [
+   1850.8,
+   "John, can you hear it? Boogie woogie."
+  ],
+  [
+   1854.3,
+   "[music]"
+  ],
+  [
+   1856.0,
+   "This rhythm [singing] turns me on. Let's"
+  ],
+  [
+   1858.7,
+   "go dancing soon."
+  ],
+  [
+   1862.2,
+   "[music]"
+  ],
+  [
+   1868.7,
+   "[music]"
+  ],
+  [
+   1869.8,
+   "Oh yeah."
+  ],
+  [
+   1877.2,
+   "All Saints night. Two worlds"
+  ],
+  [
+   1879.9,
+   "[music and singing] blend. Beat the"
+  ],
+  [
+   1881.8,
+   "light. Trick or treat and candle [music]"
+  ],
+  [
+   1885.9,
+   "flame. Different paths yet both"
+  ],
+  [
+   1891.5,
+   "the same."
+  ],
+  [
+   1893.6,
+   "[music]"
+  ],
+  [
+   1893.9,
+   ">> We think of those who came before."
+  ],
+  [
+   1897.8,
+   "We knock [singing and music] on every"
+  ],
+  [
+   1899.4,
+   "neighbor's door."
+  ],
+  [
+   1901.8,
+   "Whispers of the past [music and singing]"
+  ],
+  [
+   1903.8,
+   "still call. Life and death can dance"
+  ],
+  [
+   1907.7,
+   "through all."
+  ],
+  [
+   1910.4,
+   "Cities and grace, laughter [music] and"
+  ],
+  [
+   1913.1,
+   "tears, holding the lost through all"
+  ],
+  [
+   1916.6,
+   "[singing] these years. Remember the"
+  ],
+  [
+   1919.0,
+   "death of living [music] well. Fill your"
+  ],
+  [
+   1923.0,
+   "days with tales [singing] to tell."
+  ],
+  [
+   1926.1,
+   "Candies [music] and grapes, sweet and"
+  ],
+  [
+   1928.8,
+   "true."
+  ],
+  [
+   1930.1,
+   ">> That's what the devil want us [music] to"
+  ],
+  [
+   1932.7,
+   "do."
+  ],
+  [
+   1936.2,
+   ">> Now, the awesome thing is this can also"
+  ],
+  [
+   1938.1,
+   "do covers. So, for example, we can plug"
+  ],
+  [
+   1940.4,
+   "in Jingle Bells and get it to rerender"
+  ],
+  [
+   1942.8,
+   "this in a minor key."
+  ],
+  [
+   1946.7,
+   "[music]"
+  ],
+  [
+   1947.1,
+   ">> Dashing through the snow in a one-horse"
+  ],
+  [
+   1950.1,
+   "open sleigh. Over the fields we go,"
+  ],
+  [
+   1954.1,
+   "laughing all the [singing] way. Bells on"
+  ],
+  [
+   1957.0,
+   "bobtails ring, making spirits [music]"
+  ],
+  [
+   1959.9,
+   "bright. What fun it is [singing] to ride"
+  ],
+  [
+   1962.5,
+   "and sing a slayighing song tonight."
+  ],
+  [
+   1964.4,
+   "[music]"
+  ],
+  [
+   1965.7,
+   "Jingle bells, jingle bells, jingle all"
+  ],
+  [
+   1969.0,
+   "the way. Here they say that UA2 is not"
+  ],
+  [
+   1972.2,
+   "only the best open model out there,"
+  ],
+  [
+   1974.0,
+   "beating Miniax Music 3 and AEP 1.5, but"
+  ],
+  [
+   1977.6,
+   "at least according to these benchmarks,"
+  ],
+  [
+   1979.7,
+   "they claim that the song quality is even"
+  ],
+  [
+   1982.2,
+   "better than Sunno V6, which is pretty"
+  ],
+  [
+   1984.8,
+   "crazy. Now, at the top of the page,"
+  ],
+  [
+   1986.4,
+   "they've released everything already. So,"
+  ],
+  [
+   1988.3,
+   "if you click on this GitHub link and you"
+  ],
+  [
+   1990.3,
+   "scroll down a bit here, it contains all"
+  ],
+  [
+   1992.1,
+   "the instructions on how to download and"
+  ],
+  [
+   1994.2,
+   "run this locally on your computer. Note"
+  ],
+  [
+   1996.4,
+   "that it's fairly tiny, so the model is"
+  ],
+  [
+   1998.5,
+   "only 7.3 GB in size, so you should be"
+  ],
+  [
+   2001.3,
+   "able to run this on most consumer GPUs."
+  ],
+  [
+   2003.9,
+   "I'm going to do a full installation"
+  ],
+  [
+   2005.5,
+   "tutorial and review on this, so stay"
+  ],
+  [
+   2007.6,
+   "tuned for that. For now, if you're"
+  ],
+  [
+   2009.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2010.9,
+   "to this main page in the description"
+  ],
+  [
+   2012.8,
+   "below. Also, this week, OpenAI"
+  ],
+  [
+   2015.1,
+   "introduces Chat GPT for financial"
+  ],
+  [
+   2017.8,
+   "services. This basically combines GPT6"
+  ],
+  [
+   2020.9,
+   "Astra with financial data sets and tools"
+  ],
+  [
+   2023.3,
+   "for producing actual banking research."
+  ],
+  [
+   2025.6,
+   "So you can use it to investigate"
+  ],
+  [
+   2027.2,
+   "companies, build financial models, and"
+  ],
+  [
+   2029.2,
+   "turn the results into spreadsheets,"
+  ],
+  [
+   2030.9,
+   "documents, or presentation. It uses data"
+  ],
+  [
+   2033.3,
+   "from real providers like Pitchbook,"
+  ],
+  [
+   2035.4,
+   "Crunchb, and others. And you can trace"
+  ],
+  [
+   2037.4,
+   "figures back to specific tables or"
+  ],
+  [
+   2039.6,
+   "passages so analysts can check where the"
+  ],
+  [
+   2041.8,
+   "numbers came from. Firms can also supply"
+  ],
+  [
+   2043.9,
+   "their own templates so the output"
+  ],
+  [
+   2045.5,
+   "follows their usual format. So if you're"
+  ],
+  [
+   2047.9,
+   "in finance, this new feature might help"
+  ],
+  [
+   2049.8,
+   "you automate a ton of work. Now, it's"
+  ],
+  [
+   2051.8,
+   "not available for everyone. You'll need"
+  ],
+  [
+   2053.5,
+   "to contact sales at the bottom of the"
+  ],
+  [
+   2055.2,
+   "page to request access. If you're"
+  ],
+  [
+   2057.5,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2059.2,
+   "to this main page in the description"
+  ],
+  [
+   2061.1,
+   "below. Also, this week, we have a new"
+  ],
+  [
+   2063.2,
+   "system called UMR, which stands for"
+  ],
+  [
+   2065.5,
+   "unified motion retargeting. This"
+  ],
+  [
+   2067.7,
+   "basically translates human movements"
+  ],
+  [
+   2069.7,
+   "into movements that a humanoid robot can"
+  ],
+  [
+   2072.2,
+   "learn from. That sounds pretty"
+  ],
+  [
+   2073.9,
+   "straightforward, right? But humans and"
+  ],
+  [
+   2075.8,
+   "robots actually have very different"
+  ],
+  [
+   2077.4,
+   "proportions and joints and movement"
+  ],
+  [
+   2079.3,
+   "limits. So copying a human's movements"
+  ],
+  [
+   2081.8,
+   "directly to a robot doesn't necessarily"
+  ],
+  [
+   2084.2,
+   "work well right out of the box. Well,"
+  ],
+  [
+   2086.1,
+   "what UMR does is it represents the"
+  ],
+  [
+   2088.3,
+   "surfaces of both bodies as collections"
+  ],
+  [
+   2090.6,
+   "of 3D points and then it learns which"
+  ],
+  [
+   2092.7,
+   "points correspond. So think of it as"
+  ],
+  [
+   2094.6,
+   "like matching the shape of a human pose"
+  ],
+  [
+   2096.6,
+   "to a robot's body while respecting the"
+  ],
+  [
+   2099.0,
+   "robot's constraints. This also helps"
+  ],
+  [
+   2101.3,
+   "preserve contact with objects and the"
+  ],
+  [
+   2103.4,
+   "environment. for example, when the robot"
+  ],
+  [
+   2105.0,
+   "is picking up a ball, or sitting on a"
+  ],
+  [
+   2106.9,
+   "chair. It can even do crazier stuff like"
+  ],
+  [
+   2109.1,
+   "spin kicks, climbing stairs, or even"
+  ],
+  [
+   2111.4,
+   "playing tennis. So, a pretty cool system"
+  ],
+  [
+   2113.8,
+   "that is able to take human motion data"
+  ],
+  [
+   2116.7,
+   "and reuse it across different robots"
+  ],
+  [
+   2118.8,
+   "without manually needing to redesign the"
+  ],
+  [
+   2121.1,
+   "motion yourself. At the top of the page,"
+  ],
+  [
+   2123.0,
+   "they've released the code to this. If"
+  ],
+  [
+   2124.7,
+   "you scroll down a bit, here it contains"
+  ],
+  [
+   2126.3,
+   "all the instructions on how to set this"
+  ],
+  [
+   2128.3,
+   "up locally on your computer. If you're"
+  ],
+  [
+   2130.7,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2132.3,
+   "to this main page in the description"
+  ],
+  [
+   2134.2,
+   "below. Also, this week, Unirit releases"
+  ],
+  [
+   2137.3,
+   "an open-source robot model, which is"
+  ],
+  [
+   2139.8,
+   "actually extremely powerful, but it's"
+  ],
+  [
+   2141.6,
+   "jam-packed into just 6 billion"
+  ],
+  [
+   2143.7,
+   "parameters. It's called Unio LMWLA."
+  ],
+  [
+   2147.0,
+   "And basically, this can take what the"
+  ],
+  [
+   2148.9,
+   "robot sees plus your instruction and"
+  ],
+  [
+   2151.4,
+   "information about its current state and"
+  ],
+  [
+   2153.4,
+   "then produce the correct actions. And"
+  ],
+  [
+   2155.5,
+   "this one model is able to cover 64"
+  ],
+  [
+   2158.3,
+   "tasks, including 54 tabletop tasks and"
+  ],
+  [
+   2161.5,
+   "10 involving whole body coordination. It"
+  ],
+  [
+   2164.1,
+   "also supports two finger grippers and"
+  ],
+  [
+   2166.6,
+   "different five-finger robot hands. So,"
+  ],
+  [
+   2168.7,
+   "it's not limited to just one type of"
+  ],
+  [
+   2170.5,
+   "robot. The key idea here is teaching the"
+  ],
+  [
+   2172.6,
+   "robot to predict which parts of a scene"
+  ],
+  [
+   2174.9,
+   "will change during the interaction. For"
+  ],
+  [
+   2177.1,
+   "example, when folding a towel, it learns"
+  ],
+  [
+   2179.3,
+   "to anticipate the relevant movement in"
+  ],
+  [
+   2181.3,
+   "the scene. And that prediction is"
+  ],
+  [
+   2182.8,
+   "connected to an action generating"
+  ],
+  [
+   2184.6,
+   "component that produces the robot's next"
+  ],
+  [
+   2186.9,
+   "movements. Here you can see it being"
+  ],
+  [
+   2188.7,
+   "able to easily load laundry into a"
+  ],
+  [
+   2191.0,
+   "washing machine. Or here you can see it"
+  ],
+  [
+   2193.0,
+   "picking up this bottle and placing it in"
+  ],
+  [
+   2195.1,
+   "the trash, but then also taking out the"
+  ],
+  [
+   2197.1,
+   "trash bag and then walking towards the"
+  ],
+  [
+   2198.9,
+   "garbage can to dump it. So this is whole"
+  ],
+  [
+   2200.9,
+   "body coordination. Or here's another"
+  ],
+  [
+   2202.6,
+   "example of manipulating objects and"
+  ],
+  [
+   2204.8,
+   "walking around the kitchen. So from just"
+  ],
+  [
+   2206.7,
+   "one tiny 6 billion parameter robot, this"
+  ],
+  [
+   2209.4,
+   "can do a ton of different actions. The"
+  ],
+  [
+   2211.8,
+   "awesome thing is they've actually"
+  ],
+  [
+   2213.5,
+   "released the training data set and the"
+  ],
+  [
+   2215.8,
+   "models to this. So at the top here, if"
+  ],
+  [
+   2217.9,
+   "you click on models, you can download"
+  ],
+  [
+   2219.5,
+   "this Uni full LM model which is less"
+  ],
+  [
+   2221.5,
+   "than 9 GB in size. So this can"
+  ],
+  [
+   2223.5,
+   "potentially fit locally and offline in a"
+  ],
+  [
+   2225.7,
+   "robot. If you're interested in reading"
+  ],
+  [
+   2227.3,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2229.4,
+   "the description below. Also this week,"
+  ],
+  [
+   2231.5,
+   "if you're looking for a tiny model"
+  ],
+  [
+   2233.3,
+   "that's only a handful of parameters, so"
+  ],
+  [
+   2235.5,
+   "you can run this offline on edge"
+  ],
+  [
+   2237.4,
+   "devices, this might be the best one to"
+  ],
+  [
+   2239.4,
+   "use. So, OpenBM just released their"
+  ],
+  [
+   2241.8,
+   "latest model, mini CPM 52B. So, this is"
+  ],
+  [
+   2245.3,
+   "a super tiny 2 billion parameter dense"
+  ],
+  [
+   2248.1,
+   "model. And compared to other models of"
+  ],
+  [
+   2250.2,
+   "similar sizes, this is state-of-the-art."
+  ],
+  [
+   2252.5,
+   "So, you can see across all these"
+  ],
+  [
+   2254.0,
+   "different benchmarks in like code"
+  ],
+  [
+   2255.4,
+   "reasoning, math reasoning, instruction"
+  ],
+  [
+   2257.3,
+   "following, general knowledge, etc., On"
+  ],
+  [
+   2259.7,
+   "average, it's better than even Quen"
+  ],
+  [
+   2261.6,
+   "3.54B as well as these other small"
+  ],
+  [
+   2264.4,
+   "models. The awesome thing is along with"
+  ],
+  [
+   2266.6,
+   "the model, they're also releasing the"
+  ],
+  [
+   2268.6,
+   "highquality training data set behind it."
+  ],
+  [
+   2271.1,
+   "So you can also access the data set here"
+  ],
+  [
+   2273.4,
+   "if you're interested in training your"
+  ],
+  [
+   2274.9,
+   "own small model. So on this hugging face"
+  ],
+  [
+   2277.1,
+   "page, note that at 2 billion parameters,"
+  ],
+  [
+   2279.5,
+   "this model is fairly tiny at only 5 GB"
+  ],
+  [
+   2282.3,
+   "in size. So this should be able to fit"
+  ],
+  [
+   2284.3,
+   "on most consumer devices. If you're"
+  ],
+  [
+   2286.5,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2288.1,
+   "to this main page in the description"
+  ],
+  [
+   2290.0,
+   "below. And that sums up all the"
+  ],
+  [
+   2292.0,
+   "highlights in AI this week. Let me know"
+  ],
+  [
+   2294.9,
+   "in the comments what you think of all of"
+  ],
+  [
+   2296.5,
+   "this. Which piece of news was your"
+  ],
+  [
+   2298.4,
+   "favorite? And which tool are you most"
+  ],
+  [
+   2300.6,
+   "looking forward to trying out? As"
+  ],
+  [
+   2303.0,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2305.3,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2308.2,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2310.1,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2312.2,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2314.6,
+   "just so much happening in the world of"
+  ],
+  [
+   2316.2,
+   "AI every week, I can't possibly cover"
+  ],
+  [
+   2318.7,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2321.1,
+   "really stay up to date with all that's"
+  ],
+  [
+   2323.5,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2326.2,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2328.5,
+   "that will be in the description below."
+  ],
+  [
+   2330.4,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   2332.5,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Marigold v2",
@@ -125,7 +4330,7 @@
    "start": 63,
    "end": 147,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This basically understands 3D depth and structure inside a regular image. So what you would do is give it a regular image and it can convert that into a ton of things like a depth map, surface normals which is like the orientation of a surface in the image and then also albido which is like the raw color and other different maps. And the awesome thing is this new method is pixel level. So this is super high resolution and much better compared to the other methods. For example, if you compare this to a previous model called Moji 3, you can see that Marold is a lot more detailed and accurate. Here's another comparison between another model, Infinidepth, and as you can see, Marold is just a lot more detailed and higher resolution. And then here's a comparison of its normal estimation capabilities. You can see that this new Marold method is just a lot sharper and faithful. Here's another crazy comparison. And if you look at these benchmarks comparing other similar models, you can see that on average, Merryold V2 scores the best. The awesome thing is they've released this already. So at the top of the page, if you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Note that inference at this resolution requires around 17 GB of VRAM, whereas this resolution requires around 29 GB. If you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "Unimate",
@@ -135,7 +4340,7 @@
    "start": 147,
    "end": 217,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, we have a cute little AI called Unimate. This can basically animate completely different 3D skeleton types using just one AI model. So, here's an example where you can get it to animate a ton of different nonhuman characters like flowers or Garfield or a satellite or this dragon-like creature, and it's able to handle all these animations very well. You see, a lot of these skeleton animation models are only specialized for like human characters, but they often struggle when you give them something unusual like a bird or snake or some other completely different objects. But here, Unimate is able to animate pretty much anything. You just need to give it a rigged 3D model plus a text instruction like a dog walks forward or the snake slithers forward and it can generate the motion automatically without any further retraining. So, this is one of the best AI models to use to animate unusual characters or objects. Now, at the top of the page, they've released the code already. So, if you click on this link and you scroll down a bit here, it contains all the instructions on how to set this up locally. They also released the training code to this, so it's fully open source, which is fantastic. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "AlphaGenome Atlas",
@@ -145,7 +4350,7 @@
    "start": 217,
    "end": 330,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google DeepMind just released Alpha Genome Atlas and this is basically a giant AI generated map of human DNA. Now currently we only understand 2% of this which mostly codes for proteins but the other 98% is a lot more mysterious. So Google used Alpha Genome to basically predict the effects of every possible single letter mutation in the human genome. Now there are roughly 9 billion possible singlelet mutations and testing all of them experimentally would be pretty much impossible. So instead of trying this out in a real lab, DeepMind just used Alpha Genome, which is an AI to predict the effect of every single one of these mutations. And the result is a one pabyte data set containing predictions for more than 9 billion genetic variants, making it over 30 times larger than the Alphafold database. So if you need to look up the effect of a mutation, instead of running the AI from scratch every time, scientists can now just look up this mutation in Alpha Genome Atlas and get predictions on how it could affect things like gene regulation or protein production. They've also created something called the AVI score, which is basically an impact score to help researchers quickly identify which mutations are worth investigating further. And it's already showing some real results. So researchers used it to find 22% more genetic associations in the UK bioank data and it also helped support the solution of a previously unsolved rare disease. So basically this takes a huge amount of genetic information that was previously very difficult to interpret or predict and now they've just turned it into a huge database which researchers can actually search. And the awesome thing is they've released this atlas for everyone to access. So simply click on explore alpha genome atlas at the bottom here and then afterwards you can search this database for like over 9 billion mutations. If you're interested in reading further, I'll link to this main page in the description below. Also this week we"
   },
   {
    "name": "Lingbot World 2",
@@ -155,7 +4360,7 @@
    "start": 330,
    "end": 421,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new realtime interactive world model called Lingbot World 2. This basically generates an interactive virtual world continuously and you can use key presses to control it and walk around. So here are some examples of this in action. You can see that it's much better quality than the previous open- source world models. Here, everything looks a lot more detailed and coherent and higher resolution. Now, in addition to just controlling the movements via key presses, you can also enter prompts to add any event or effect you imagine. And the team says this can generate interactive worlds continuously for over an hour. And the real-time system can reach 720p resolution at 60 frames per second, which is really impressive. They've also added an agent mechanism which means that you can now have NPCs inside the environment. In other words, you can add different characters which also move around and they can behave and respond in different ways. Now, under the hood, they've actually just used the pretty old Alibaba 1 2.2 as the video generator, but here they're generating the world chunk by chunk, so it can actually stream real time. It also caches previous information, so it kind of retains a memory of the scene. Now, at the top here, if you click on this code button, and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Note that there are two different variants of this. There's a larger 14b variant, which is higher quality, and a smaller 1.3 billion parameter variant, which is a lot faster. If you're interested in trying this out, I will link to this main page in the description below. Also, this"
   },
   {
    "name": "Isaac 0.5",
@@ -165,7 +4370,7 @@
    "start": 421,
    "end": 507,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new open-source robotics model called Isaac 0.5. This is a robot foundation model designed specifically to give robots a much more general understanding of what they're seeing and what they should do next. So you can feed it images, video, language instructions, and the robot's current state or even its previous actions. And this model can basically take all of this input and predict the next action or how to answer questions. So it can do things like locate objects, predict what the world might look like next, or directly generate robot movements. Now this is a 36 billion parameter sparse model. So it's fairly tiny. And they trained this model on data from more than 35 robot systems. So this model can be applied or transferred to different robot types. They also trained it on a 100,000 hours of robot experience and around a million hours of general video. One interesting feature is that Isaac doesn't just learn robot control separately. Instead, video understanding, spatial reasoning, predicting future states, and physical actions are all trained together in just one backbone. So, knowledge from all these inputs can potentially help the robot make better decisions and understand the physical world. The awesome thing is they've actually open sourced the model. So, if you click on this button at the top and you scroll down a bit here, it contains all the instructions on how to download and run this. If you're interested in reading further, I'll link to this main page in the description below. Also this week we"
   },
   {
    "name": "World Sculpt",
@@ -175,7 +4380,7 @@
    "start": 507,
    "end": 572,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new AI called world sculpt and this turns a scene into individual 3D objects which you can edit further. So how this works is you can input multiple images of a scene or even a video and it'll turn that into a complete 3D scene with separate individual objects. You can then edit each of these objects further like resizing them or moving them around. And this is an important distinction because you know most 3D reconstruction systems can create something that looks like the original scene but everything is just fused together. But here world sculpt is able to reconstruct each object separately and also position them correctly inside one shared 3D world. That means you can like move each object around and resize them or edit them further. The cool thing is this can even convert gausian splat worlds into actual 3D mesh scenes. So here's an example of that. The nice thing is they've released this already. So at the top of the page, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to download and run this. If you're interested in reading further, I'll link to this main page in"
   },
   {
    "name": "Fire3D",
@@ -185,7 +4390,7 @@
    "start": 572,
    "end": 630,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week we have a new AI called Fire 3D. And this can take a series of normal photos or videos and turn it into a complete 3D scene which you can edit further. So you just input one or several images or a video and it can basically reconstruct the 3D scene with separate objects. The entire scene is simulation ready and you can edit each object further. Every object basically becomes its own complete mesh with material information. So you can move them around or add each one to a robotic simulation. And this thing is super fast. It can recreate a simulation ready scene in under a minute and processes up to 16 objects in parallel on just one GPU. Now, at the top, they released the code to this already. So, if you click on this link and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Plus, they've also released the training code to this as well, which is fantastic. If you're interested in reading further, I'll link to this main page in the description below. Also,"
   },
   {
    "name": "AuK",
@@ -195,7 +4400,7 @@
    "start": 630,
    "end": 892,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Tencent releases a really powerful audio model called out. And you can think of this as like Nano Banana, but for speech. First of all, this can do regular text to speech. And you can describe exactly the voice you want and the dialogue. For example, here's the prompt and here's the result. >> He always said he'd come back. He always kept his word until now. >> As you can hear, this voice does sound pretty sad and full of grief. And this can also do zeroot voice cloning. So, you just need to upload a few seconds of someone's voice and then plug it through this AI to get that voice to speak out something completely different. So, here's an example. First, I'll play you the input reference voice and then the output generation. >> I survived being swallowed by the dark heart of the universe. So, you lost seem a wee bit quaint to me. If not, even light can escape the event horizon. How do you think you'll escape me? >> But this can do much more than that. You can microedit existing speech by like adding or deleting words. For example, let me play you the original clip first. What can I say? Mamba out. >> All right, so that was the original clip where he just says mamba out. Well, we can add the word never here. And here's what it sounds like. >> What can I say? Mamba never out. >> As you can hear, it can seamlessly add a word into the audio. Or here's another example where we can just completely delete this sentence. And here's the result. >> Yo, thank you guys for all your sacrifice. And Vanessa, you holding down the family the way that you have. As you can hear, it can seamlessly get rid of this sentence. Or here's another example. Let's say we want to add this phrase. Let me play you the original first without this addition. >> Equipped to answer that question. When I was in my 20, change is going to be a constant. That's such a great qu. >> And then here's the edited version where we add this phrase >> question. When I was in my 20, change is going to be a constant. And the most important lesson is to accept changes. That's such a great >> As you can hear, this is very seamless. And this can do even more. So you can even plug in a really noisy and messy clip and get it to remove the noise or enhance the voice. So here's the input and the output. >> She had your duck suit and greasy wash all year. She had your duck suit and greasy wash water all year."
   },
   {
    "name": "Deepseek v4.1 Flash",
@@ -205,7 +4410,7 @@
    "start": 971,
    "end": 1160,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "DeepSeek releases their latest model, Deepseek 4.1 Flash. Even though this is just a.1 upgrade, it's actually completely different from the previous V4. First of all, here are some benchmarks for your reference. Even though this is a flash model, get this, it even scores 74.2 on Deep Suite 1.1, which actually puts it as the number one model on this leaderboard, even beating GPT6 Astra, which is pretty crazy. Now, the Deep Suite team hasn't added this officially to the leaderboard yet. So, let's wait and see where they place this. Anyway, in terms of CyberJ and Automation Bench, this is also state-of-the-art. In fact, if you look at Automation Bench, this flash model even beats GPT6 Astra Max. Now, here are some specs for your reference. So, this is a 552 billion parameter mixture of experts model. Think of this as a team of experts working together to help you solve a problem. So, when you use it, only around 8 to 16 billion parameters are active, making this super efficient. And you know, the strangest thing about this is that they used a completely new architecture for this new version 4.1. There's so many new things that we've never seen before, such as a separate encoder and decoder component. For your reference, most modern language models only have a decoder component. They also added this new engram feature, plus a sliding window attention, plus this new CSA 2 attention. Anyways, it's quite complicated and technical, but I'll try to make a full explainer video on this next week. Basically, this is a significantly different design from the other mainstream Frontier models. If you look at LiveBench by Abacus AI, then you can see that this new Deepseek is indeed the number one open-source model just a few points below GPT6 Astra and Claude Fable. If you look at this Val's index, which measures an AI model's performance across various knowledge work tasks, then as you can see, this new DeepS is indeed the number one open model, just slightly above Kimik 3 and GLM 5.3. But notice that this isn't really a significant difference. So they're kind of all tied for first place. If you look at artificial analysis, then according to their latest intelligence index, this new Deepseek is still behind Kimik 3 and GLM 5.3. However, at least if you use it through their API, then this thing is blazing fast at 217 output tokens per second, which is like over three times faster than GLM and like seven times"
   },
   {
    "name": "Navier Stokes",
@@ -215,7 +4420,7 @@
    "start": 1160,
    "end": 1380,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, OpenAI just solved one of the hardest math problems in the world called Navier Stokes. And this is actually a huge deal. Let's go over this in simple terms. First of all, the Navier Stokes equations basically describe how water and liquids and gases move. So things from water swirling in a cup or how air moves through a room. And you know, this equation is pretty good. It's able to describe how liquids and gases move in everyday life. But here is a famous unanswered question about this. Is there any instance where given the right conditions, this equation would break down? And this is one of the Millennium Prize problems which are like the deepest hardest unsolved problems in mathematics. In fact, this problem has remained unsolved for roughly 90 years. But this week, OpenAI used its internal model which they claim is significantly more capable than GPT6 Astra to solve this problem. Here's the solution. So it turns out that in a whirlpool with some very specific conditions, it would generate this vortex which continues stretching and stretching into infinity. In other words, the speed of this would keep growing without limit in a finite time. This is what mathematicians would call a singularity or blowup where it just keeps accelerating. And this is proof that indeed under certain conditions this Navier Stokes equation could be false. And the crazy thing is, OpenAI actually used an army of 10,000 concurrent agents that worked for 88 hours. Again, this is an internal model that's supposed to be way better than GPT6 Astra. So, you can see that the performance of this new internal model in white is significantly better at solving open math problems. This is a huge deal because this problem has never been solved before by any human for around 90 years. But with just 88 hours, these AI agents were able to solve it. I mean, we are going to get some significant technological acceleration in our lifetime. This is a genuine breakthrough and you can expect even more of these in the near future. Now, there are a few caveats to this discovery. First of all, there's actually different like levels of solving this problem. So, first of all, oiler is like the easiest level to solve. This basically removes viscosity from the equation. Now, viscosity is like the thickness of a liquid, right? So honey is more viscous than water. Now"
   },
   {
    "name": "Show Harness",
@@ -225,7 +4430,7 @@
    "start": 1380,
    "end": 1468,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And this asks a really simple question. Can we just use vision models to control robots? In other words, AI models that can understand and analyze images. What if we apply them to robots? So what they did here is they took an existing vision language model and they gave it a list of movements like move left, rotate, move forward or manipulate something. And the vision language model basically has to look at the scene, reason about what it should do and choose one of these actions. Now again this is just a vision model. This is not a language action model which is what controls robots. So they also need to plug it through this robot specific action interpreter to convert these instructions into actual movements that control the robot. But it turns out that this actually works. Like if you give the vision model a list of meaningful action names, then it's actually able to output a list of actions to control the robot and success could reach up to 100%. So this actually works. And so what they did next is they actually created a harness where you can plug in any vision language model including like Gemini, GPT, and of course open- source options like Quinn or GLM and then just use that to control a robot. So at the top here, they've released a GitHub repo to this. And if you scroll down a bit here, it contains all the instructions on how to set this up. Now, of course, you do need to have a real robot to make this work. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "Edge0",
@@ -235,7 +4440,7 @@
    "start": 1468,
    "end": 1577,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week we have a very clever framework called Edge Zero. This is a pretty neat way to run large language models on machines that don't have enough RAM or memory. Now this is designed for mixture of experts models. And this is based on one of the best medium-sized models out there, Quen 3.535B. Now this is a mixture of experts models. So think of this as like a team of AI experts helping you solve a problem. When you use it, it only routes to the relevant expert. For example, if you're asking it a math problem, only the math expert would be active. In fact, when you use it, only 3 billion parameters out of the total 35 billion parameters are active, making this very efficient. Now, usually you still need to have enough memory to fit the whole 35 billion parameter model. But what edge zero does is instead of loading the whole model into memory, it only streams in the experts the model actually needs for your current question. That means with this edge zero framework, the memory usage actually depends much more on this active portion of the model rather than the full parameter count. They also compressed the Quen model down to int 4. So this is a lot more compressed and smaller, but there could be some quality loss. But what they've done is they've introduced this recover Laura which actually helps regain much of this quality loss. So from this framework, here's the crazy thing. You can now actually take Gwen 35B and run it with as low as just 2.9 GB of memory. Or you can also take a smaller 8B variant and it can run on just 1 GB of memory. And this is based off of inclusion AI's ling 3.0 tiny. So a very clever way to run these mixture of experts model without loading everything at once into memory. And then at the bottom here, it contains all the instructions on how to download and run this on your Mac device. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "RealSWE",
@@ -245,7 +4450,7 @@
    "start": 1577,
    "end": 1662,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week we have a new and pretty interesting benchmark called Real Sweet. You see, most of the other main software engineering benchmarks like Swebench or Deep Suite are already getting saturated very quickly. Well, this new one called Real Suite has a quite different design. So, this tests whether an AI can handle actual software engineering work and even Fable and GPT6 scored less than 40%. So, how this works is it gives agents access to private company code and asks them to make changes that matter to the business. So, things like fixing invoice taxes or migrating customer accounts. The tricky part is understanding how that particular company's software works, including rules scattered across different systems. A common failure is simply missing a requirement. In other words, writing code is only part of the job, but the agent also has to figure out everything the change needs to accomplish. then connect it correctly to the existing product. And here's the current leaderboard. Fable 5.1 is number one, scoring only 38.8%. GPT6 Astra is 33.8% and then Gemini 3.8 Flash is number three. And then the best open model, GLM 5.3 is number four. Actually, note that there's not actually a significant difference. So, these four are kind of statistically tied for number one. Anyway, a pretty interesting new benchmark. If you're interested in reading further, I'll link to this main page in the description below. Also,"
   },
   {
    "name": "Suno V6",
@@ -255,7 +4460,7 @@
    "start": 1662,
    "end": 1794,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Sunno introduces their best and latest music model, Sunno V6. This is designed to give you more control over both creating songs from scratch, but also microediting them afterwards. Now, of course, you can just take a text prompt or an audio reference and turn that into new music, but the really useful part is making specific edits. You can prompt exactly how you want to edit the song. For example, changing a single lyric without affecting the rest of the song, or combining vocals from one song with an instrument from another song, or isolating a guitar rift and building a beat from that. In fact, here's their demo. >> >> You'll you get you get down. >> >> Now, they've actually released three different versions of this. There's a V6 version, which is available for paid plans. This is designed for reliable, precise results. There's also a V6 Wild one which is also for paid plans. This is less predictable and more varied. And you would use this to make some more unexpected ideas. And then there's also a V6 mini which is available to everyone even on the free plan. This is a lot faster, but it's lower quality and less precise than V6. So that's V6. Now, of course, Sunno is closed and paid. Plus, they've recently added a ton of restrictions to users, such as limits on downloads. So, instead, here's another really awesome open-source music"
   },
   {
    "name": "YuE2",
@@ -265,7 +4470,7 @@
    "start": 1794,
    "end": 2012,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called UA2. And here's the really interesting part. Before generating the final audio, it actually composes a musical plan first. So, instead of going directly from a text prompt to the final audio, it first creates something much closer to a real musical score containing the melody, rhythm, chords, and structure. And you can actually edit the score further if you want. And then the model will turn this into a full song with vocals and accompaniment. So this means you can potentially change the melody, the lyrics, tempo, or arrangement at a structured musical level instead of just trying to prompt it further and hoping it gets it right. Here are some examples for your reference. Hey John, can you hear it? that shuffle through the door. Old shoes on a new floor. My feet itching for more. Hey John, can you hear it? Boogie woogie. This rhythm [singing] turns me on. Let's go dancing soon. Oh yeah. All Saints night. Two worlds [music and singing] blend. Beat the light. Trick or treat and candle flame. Different paths yet both the same. >> We think of those who came before. We knock [singing and music] on every neighbor's door. Whispers of the past [music and singing] still call. Life and death can dance through all. Cities and grace, laughter and tears, holding the lost through all [singing] these years. Remember the death of living well. Fill your days with tales [singing] to tell. Candies and grapes, sweet and true. >> That's what the devil want us to do. >> Now, the awesome thing is this can also do covers. So, for example, we can plug in Jingle Bells and get it to rerender this in a minor key. >> Dashing through the snow in a one-horse open sleigh. Over the fields we go, laughing all the [singing] way. Bells on bobtails ring, making spirits bright. What fun it is [singing] to ride and sing a slayighing song tonight. Jingle bells, jingle bells, jingle all the way. Here they say that UA2 is not only the best open model out there, beating Miniax Music 3 and AEP 1.5, but at least according to these benchmarks, they claim that the song quality is even better than Sunno V6, which is pretty crazy. Now, at the top of the page, they've released everything already. So, if you click on this GitHub link and you scroll down a bit here, it contains all"
   },
   {
    "name": "GPT for finance",
@@ -275,7 +4480,7 @@
    "start": 2012,
    "end": 2062,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, OpenAI introduces Chat GPT for financial services. This basically combines GPT6 Astra with financial data sets and tools for producing actual banking research. So you can use it to investigate companies, build financial models, and turn the results into spreadsheets, documents, or presentation. It uses data from real providers like Pitchbook, Crunchb, and others. And you can trace figures back to specific tables or passages so analysts can check where the numbers came from. Firms can also supply their own templates so the output follows their usual format. So if you're in finance, this new feature might help you automate a ton of work. Now, it's not available for everyone. You'll need to contact sales at the bottom of the page to request access. If you're interested in reading further, I'll link to this main page in the description below. Also, this week, we have a new"
   },
   {
    "name": "UMR",
@@ -285,7 +4490,7 @@
    "start": 2062,
    "end": 2135,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "System called UMR, which stands for unified motion retargeting. This basically translates human movements into movements that a humanoid robot can learn from. That sounds pretty straightforward, right? But humans and robots actually have very different proportions and joints and movement limits. So copying a human's movements directly to a robot doesn't necessarily work well right out of the box. Well, what UMR does is it represents the surfaces of both bodies as collections of 3D points and then it learns which points correspond. So think of it as like matching the shape of a human pose to a robot's body while respecting the robot's constraints. This also helps preserve contact with objects and the environment. for example, when the robot is picking up a ball, or sitting on a chair. It can even do crazier stuff like spin kicks, climbing stairs, or even playing tennis. So, a pretty cool system that is able to take human motion data and reuse it across different robots without manually needing to redesign the motion yourself. At the top of the page, they've released the code to this. If you scroll down a bit, here it contains all the instructions on how to set this up locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also, this week, Unirit releases"
   },
   {
    "name": "UnifoLM",
@@ -295,7 +4500,7 @@
    "start": 2135,
    "end": 2231,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "An open-source robot model, which is actually extremely powerful, but it's jam-packed into just 6 billion parameters. It's called Unio LMWLA. And basically, this can take what the robot sees plus your instruction and information about its current state and then produce the correct actions. And this one model is able to cover 64 tasks, including 54 tabletop tasks and 10 involving whole body coordination. It also supports two finger grippers and different five-finger robot hands. So, it's not limited to just one type of robot. The key idea here is teaching the robot to predict which parts of a scene will change during the interaction. For example, when folding a towel, it learns to anticipate the relevant movement in the scene. And that prediction is connected to an action generating component that produces the robot's next movements. Here you can see it being able to easily load laundry into a washing machine. Or here you can see it picking up this bottle and placing it in the trash, but then also taking out the trash bag and then walking towards the garbage can to dump it. So this is whole body coordination. Or here's another example of manipulating objects and walking around the kitchen. So from just one tiny 6 billion parameter robot, this can do a ton of different actions. The awesome thing is they've actually released the training data set and the models to this. So at the top here, if you click on models, you can download this Uni full LM model which is less than 9 GB in size. So this can potentially fit locally and offline in a robot. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "MiniCPM5 2B",
@@ -305,7 +4510,260 @@
    "start": 2231,
    "end": 2334,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "If you're looking for a tiny model that's only a handful of parameters, so you can run this offline on edge devices, this might be the best one to use. So, OpenBM just released their latest model, mini CPM 52B. So, this is a super tiny 2 billion parameter dense model. And compared to other models of similar sizes, this is state-of-the-art. So, you can see across all these different benchmarks in like code reasoning, math reasoning, instruction following, general knowledge, etc., On average, it's better than even Quen 3.54B as well as these other small models. The awesome thing is along with the model, they're also releasing the highquality training data set behind it. So you can also access the data set here if you're interested in training your own small model. So on this hugging face page, note that at 2 billion parameters, this model is fairly tiny at only 5 GB in size. So this should be able to fit on most consumer devices. If you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite? And which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341462,
+  "results": [
+   {
+    "does": "Estimates pixel-level depth maps, surface normals, and albedo from a single image using diffusion transformers.",
+    "said": "Shows comparisons beating MoGe 3 and InfiniteDepth in detail and sharpness, and says it scores best on average across benchmarks. Says it is already released.",
+    "category": "3D",
+    "tags": [
+     "depth estimation",
+     "monocular depth",
+     "surface normals",
+     "albedo",
+     "image-to-3d"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Animates arbitrary rigged 3D skeletons from a text prompt with one unified model and no per-skeleton retraining.",
+    "said": "Shows flowers, Garfield, satellite and dragon animated well, unlike human-only models struggling with birds or snakes. Says just supply rigged model plus prompt like dog walks forward.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "3d animation",
+     "skeleton animation",
+     "text-to-motion",
+     "rigged model",
+     "character animation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Provides predicted effects of every possible single-nucleotide variant across the human genome in a searchable atlas database.",
+    "said": "Says it covers over 9 billion variants, a 1 petabyte dataset 30 times larger than AlphaFold, letting scientists look up effects on gene regulation without rerunning experiments.",
+    "category": "Research & Science",
+    "tags": [
+     "genomics",
+     "dna variants",
+     "mutation prediction",
+     "human genome",
+     "alphagenome"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Generates continuous, playable interactive 3D worlds in real time that users navigate and modify with keys and prompts.",
+    "said": "Shows higher-resolution, more coherent worlds than previous open-source models, running 720p at 60fps for over an hour. Says prompts can add events and NPC agents can act inside.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "interactive world",
+     "text-to-video",
+     "real-time generation",
+     "playable environments"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Open embodied foundation model that takes images, video, language and robot state to predict actions and answer questions.",
+    "said": "Says the 36B sparse model trained on 35+ robot systems, 100k hours robot data and ~1M hours video transfers across robots. Says video understanding and control are trained jointly.",
+    "category": "Robotics",
+    "tags": [
+     "robot foundation model",
+     "embodied ai",
+     "vision-language-action",
+     "robot control",
+     "multimodal"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Reconstructs cluttered scenes from images or video into separate editable per-object 3D meshes positioned in a shared world.",
+    "said": "Shows scenes split into individual objects you can move, resize and edit, unlike fused reconstructions, and conversion of Gaussian splats to meshes. Says code is released.",
+    "category": "3D",
+    "tags": [
+     "3d reconstruction",
+     "scene reconstruction",
+     "per-object meshes",
+     "image-to-3d",
+     "gaussian splatting"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Reconstructs simulation-ready 3D scenes with separate textured object meshes from casual images or video without supplied poses or masks.",
+    "said": "Says it rebuilds a scene in under a minute, processing up to 16 objects in parallel on one GPU, with each object editable for robotic simulation. Says code and training code are released.",
+    "category": "3D",
+    "tags": [
+     "3d reconstruction",
+     "scene reconstruction",
+     "image-to-3d",
+     "simulation-ready",
+     "feed-forward"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Unified model for generating and editing speech, including text-to-speech, zero-shot voice cloning, and micro-edits to existing audio.",
+    "said": "Shows sad expressive TTS from a described voice, zero-shot cloning from seconds of reference audio, and micro-editing speech by adding or deleting words. Calls it Nano Banana for speech.",
+    "category": "Voice & Speech",
+    "tags": [
+     "text-to-speech",
+     "voice cloning",
+     "speech editing",
+     "audio generation",
+     "zero-shot tts"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Smallest DeepSeek V4 model with native visual understanding, asymmetric architecture, and only 8B to 16B active parameters for faster inference.",
+    "said": "Says it scores 74.2 on DeepSuite 1.1, topping the leaderboard ahead of GPT-6 Astra, and leads Automation Bench. Notes 552B total MoE parameters with sparse activation.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "mixture-of-experts",
+     "multimodal",
+     "reasoning",
+     "fast inference"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "AI-generated solution claiming Navier-Stokes fluid dynamics can develop a finite-time singularity, with writeup and formal Lean proof.",
+    "said": "Says OpenAI's internal model, claimed more capable than GPT-6 Astra, solved the ~90-year-old Millennium problem. Shows a whirlpool vortex stretching toward infinity under specific conditions.",
+    "category": "Research & Science",
+    "tags": [
+     "mathematics",
+     "navier-stokes",
+     "formal proof",
+     "lean",
+     "fluid dynamics"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Lets general vision-language models control robots through discrete semantic actions grounded by embodiment-specific interpreters.",
+    "said": "Shows a plain VLM choosing actions like move left or rotate from a list, reaching up to 100% success after interpreter grounding. Says any VLM can plug into the harness.",
+    "category": "Robotics",
+    "tags": [
+     "vlm agent",
+     "robot control",
+     "embodied ai",
+     "semantic actions",
+     "vision-language model"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Open streaming MoE inference framework that runs large models on low-memory devices by loading only needed experts from SSD.",
+    "said": "Says based on Qwen3.5-35B, only ~3B parameters activate per query, so memory depends on active experts not total size. Shows running 35B on phones and 145B on laptops.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm inference",
+     "mixture-of-experts",
+     "on-device",
+     "low memory",
+     "streaming weights"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Benchmarks frontier AI coding agents on private real-world enterprise codebases requiring business-relevant changes across scattered systems.",
+    "said": "Says top models score under 40%, with Fable 5.1 at 38.8% and GPT-6 Astra at 33.8%, often failing by missing requirements. Says tasks include fixing invoice taxes and migrating accounts.",
+    "category": "Coding",
+    "tags": [
+     "coding benchmark",
+     "software engineering",
+     "enterprise codebase",
+     "agent benchmark",
+     "swe-bench"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Generates songs from text or audio references and allows precise micro-edits to lyrics, vocals, and instrumental parts.",
+    "said": "Shows editing a single lyric, combining vocals from one song with instruments from another, and isolating a guitar riff. Says V6 and Wild are paid, while faster V6 Mini is free.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-music",
+     "music generation",
+     "song editing",
+     "music editing",
+     "ai music"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Plans an editable symbolic musical score with melody, rhythm and chords from lyrics and style, then renders a full song.",
+    "said": "Shows example songs generated via structured planning, saying users can edit melody, lyrics, tempo or arrangement at score level instead of reprompting blindly.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-music",
+     "symbolic planning",
+     "music score",
+     "song generation",
+     "editable music"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "ChatGPT for Financial Services combining GPT-6 Astra with built-in financial data to produce research, models, and client materials.",
+    "said": "Says it investigates companies and builds models into spreadsheets, documents or presentations using PitchBook and Crunchbase data with traceable sources. Says access requires contacting sales.",
+    "category": "Productivity",
+    "tags": [
+     "finance",
+     "financial modeling",
+     "banking research",
+     "chatgpt",
+     "spreadsheets"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Translates human motion to humanoid robots by learning point-cloud correspondences between human and robot body surfaces.",
+    "said": "Shows preserving contact while picking up a ball or sitting, plus spin kicks, stair climbing and tennis. Says it reuses human motion across robots without manual redesign, with code released.",
+    "category": "Robotics",
+    "tags": [
+     "motion retargeting",
+     "humanoid robot",
+     "point cloud",
+     "human motion",
+     "robot learning"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Six-billion-parameter humanoid foundation model taking vision, instructions and state to predict scene changes and generate robot actions.",
+    "said": "Shows loading laundry, picking up a bottle, taking out trash and dumping it, across 64 tasks and different grippers and hands. Says it leads open models on seven benchmarks.",
+    "category": "Robotics",
+    "tags": [
+     "humanoid robot",
+     "robot foundation model",
+     "vision-language-action",
+     "embodied ai",
+     "manipulation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Tiny 2-billion-parameter dense language model for offline text generation and reasoning on edge and consumer devices.",
+    "said": "Says it beats similar small models including Qwen3.5-4B on average across code, math, reasoning and knowledge benchmarks. Notes ~5GB size fits most consumer devices, with training data released.",
+    "category": "LLM & Chat",
+    "tags": [
+     "small language model",
+     "on-device llm",
+     "text generation",
+     "edge ai",
+     "offline"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

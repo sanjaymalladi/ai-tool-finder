@@ -129,8 +129,4657 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/hygMRgnDD7w/hqdefault.jpg",
  "view_count": 484754,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane."
+  ],
+  [
+   6.6,
+   "OpenAI just got hacked with a simple"
+  ],
+  [
+   9.1,
+   "trick using an image. We have a"
+  ],
+  [
+   11.0,
+   "completely new type of AI model called"
+  ],
+  [
+   13.2,
+   "Jev and not only is this incredibly"
+  ],
+  [
+   15.2,
+   "fast, but apparently it has a 0%"
+  ],
+  [
+   18.2,
+   "hallucination rate. GPT-6 Astra just"
+  ],
+  [
+   21.1,
+   "cracked this encrypted German message"
+  ],
+  [
+   23.8,
+   "from World War II that has remained"
+  ],
+  [
+   25.4,
+   "unsolved for 80 years. We have a really"
+  ],
+  [
+   27.8,
+   "powerful interactive world model which"
+  ],
+  [
+   30.2,
+   "actually contains a game engine so it"
+  ],
+  [
+   32.2,
+   "can keep track of everything. And this"
+  ],
+  [
+   33.9,
+   "allows you to have multiple players in"
+  ],
+  [
+   36.5,
+   "the same environment. MiniMax open"
+  ],
+  [
+   38.5,
+   "sources their harness MiniMax code. We"
+  ],
+  [
+   41.4,
+   "have some super tiny open source AI"
+  ],
+  [
+   43.6,
+   "models that are only megabytes in size."
+  ],
+  [
+   46.2,
+   "Google releases a framework for"
+  ],
+  [
+   48.0,
+   "recursive self-improvement. We have some"
+  ],
+  [
+   50.3,
+   "new models that allow robots to learn"
+  ],
+  [
+   52.2,
+   "from human demonstrations on the fly"
+  ],
+  [
+   54.4,
+   "without any retraining. Alibaba releases"
+  ],
+  [
+   57.2,
+   "a ton of really cool Qwen models"
+  ],
+  [
+   59.9,
+   "including an Omni model plus a real-time"
+  ],
+  [
+   62.2,
+   "translator and voice cloner. We have a"
+  ],
+  [
+   64.3,
+   "ton of new open source models and a lot"
+  ],
+  [
+   66.8,
+   "more. So let's jump right in. First up,"
+  ],
+  [
+   69.6,
+   "we have a new AI called Meridian by"
+  ],
+  [
+   72.0,
+   "VIGIL. Now this is built on MiniMax H3"
+  ],
+  [
+   74.7,
+   "and what this does is this can take an"
+  ],
+  [
+   76.9,
+   "existing video and change the camera"
+  ],
+  [
+   79.1,
+   "angle and timing of it. So you just need"
+  ],
+  [
+   81.6,
+   "to input an existing video and Meridian"
+  ],
+  [
+   84.4,
+   "can reconstruct a rough 3D"
+  ],
+  [
+   86.4,
+   "representation of the scene and then"
+  ],
+  [
+   88.5,
+   "regenerate the video from a different"
+  ],
+  [
+   90.2,
+   "camera perspective or movement. So for"
+  ],
+  [
+   92.3,
+   "example, you can orbit around the"
+  ],
+  [
+   93.9,
+   "subject or pan in different directions,"
+  ],
+  [
+   96.2,
+   "change the distance, or even freeze a"
+  ],
+  [
+   98.3,
+   "scene so you can get this bullet time"
+  ],
+  [
+   100.0,
+   "effect. So here are some additional"
+  ],
+  [
+   102.0,
+   "examples for your reference. Now"
+  ],
+  [
+   104.2,
+   "underneath this Meridian uses a geometry"
+  ],
+  [
+   106.5,
+   "system called VGGT Omega to basically"
+  ],
+  [
+   109.3,
+   "estimate the depth of the scene. It uses"
+  ],
+  [
+   111.6,
+   "this to reconstruct a 3D point cloud of"
+  ],
+  [
+   114.2,
+   "the scene like this. And once it has"
+  ],
+  [
+   116.3,
+   "this 3D reconstruction, then you can"
+  ],
+  [
+   118.3,
+   "specify a completely new camera path,"
+  ],
+  [
+   120.2,
+   "then the system can quickly render a"
+  ],
+  [
+   122.2,
+   "rough version of what that scene would"
+  ],
+  [
+   124.1,
+   "look like at this new camera"
+  ],
+  [
+   125.6,
+   "perspective, and then plug it through"
+  ],
+  [
+   127.2,
+   "MiniMax H3 to generate a full"
+  ],
+  [
+   129.2,
+   "high-quality video. So, if you want to"
+  ],
+  [
+   131.2,
+   "like reshoot a video at a different"
+  ],
+  [
+   133.4,
+   "angle, this method gives you ultimate"
+  ],
+  [
+   135.2,
+   "control. Now, here they released"
+  ],
+  [
+   136.9,
+   "everything already, but note that they"
+  ],
+  [
+   138.3,
+   "fine-tuned it on the full MiniMax model,"
+  ],
+  [
+   140.5,
+   "which is like 62 GB in size. Because"
+  ],
+  [
+   143.4,
+   "this is open source, I'm sure there's"
+  ],
+  [
+   144.8,
+   "going to be more quantized versions of"
+  ],
+  [
+   146.4,
+   "this in the future, but if this current"
+  ],
+  [
+   148.0,
+   "base model does fit for you, then down"
+  ],
+  [
+   150.0,
+   "here it contains all the instructions on"
+  ],
+  [
+   152.2,
+   "how to install and run this locally on"
+  ],
+  [
+   154.2,
+   "your computer. If you're interested in"
+  ],
+  [
+   156.1,
+   "reading further, I'll link to this main"
+  ],
+  [
+   158.0,
+   "page in the description below. Also this"
+  ],
+  [
+   160.3,
+   "week, we have a new open-source"
+  ],
+  [
+   162.0,
+   "real-time transcription model called"
+  ],
+  [
+   164.3,
+   "R2D2. Oh, I mean R2T2. And this can"
+  ],
+  [
+   167.8,
+   "basically turn live speech into text in"
+  ],
+  [
+   170.3,
+   "real time. So, here's a demo of this in"
+  ],
+  [
+   172.4,
+   "action. On the left is GPT Live"
+  ],
+  [
+   175.1,
+   "Transcribe, and then on the right is"
+  ],
+  [
+   176.4,
+   "R2T2, which is open source."
+  ],
+  [
+   178.8,
+   ">> T Transcribe and GPT Live Transcribe."
+  ],
+  [
+   181.9,
+   "These models give you two different ways"
+  ],
+  [
+   183.6,
+   "to build the transcription. GPT"
+  ],
+  [
+   185.9,
+   "Transcribe takes a completed file and"
+  ],
+  [
+   187.8,
+   "returns the full transcript. GPT Live"
+  ],
+  [
+   190.5,
+   "Transcribe keeps a live open connection"
+  ],
+  [
+   192.7,
+   "and returns text as the audio arrives."
+  ],
+  [
+   195.7,
+   "Both models support 57 languages, and"
+  ],
+  [
+   198.3,
+   "they're much better at the parts of"
+  ],
+  [
+   199.5,
+   "transcription that tend to break."
+  ],
+  [
+   201.4,
+   ">> So, as you can see, this is quite"
+  ],
+  [
+   203.0,
+   "accurate at transcribing audio. It's the"
+  ],
+  [
+   205.1,
+   "exact same transcript that you would get"
+  ],
+  [
+   207.0,
+   "if you used GPT Live Transcribe. And if"
+  ],
+  [
+   209.4,
+   "you look at the word error of this R2T2"
+  ],
+  [
+   212.4,
+   "versus other transcription models, this"
+  ],
+  [
+   214.5,
+   "has the lowest error rate. Plus, this"
+  ],
+  [
+   216.3,
+   "also has the lowest latency. So, here's"
+  ],
+  [
+   218.5,
+   "a chart showing error rate versus"
+  ],
+  [
+   220.4,
+   "latency. Ideally, you want to be in the"
+  ],
+  [
+   222.8,
+   "lower left corner, and as you can see,"
+  ],
+  [
+   225.0,
+   "the R2T2 models in red are indeed the"
+  ],
+  [
+   228.0,
+   "best in terms of both English and"
+  ],
+  [
+   229.8,
+   "Chinese. Now, on this page, if you click"
+  ],
+  [
+   231.6,
+   "on this GitHub link and you scroll down"
+  ],
+  [
+   233.7,
+   "a bit here it contains all the"
+  ],
+  [
+   234.9,
+   "instructions on how to download and run"
+  ],
+  [
+   236.8,
+   "this locally on your computer. Note that"
+  ],
+  [
+   239.0,
+   "this is fairly tiny at only around 4 GB"
+  ],
+  [
+   241.7,
+   "in size. So this should be able to fit"
+  ],
+  [
+   243.4,
+   "on most consumer GPUs. If you're"
+  ],
+  [
+   245.8,
+   "interested in reading further I'll link"
+  ],
+  [
+   247.5,
+   "to this main page in the description"
+  ],
+  [
+   249.4,
+   "below. Also this week we have a new"
+  ],
+  [
+   251.8,
+   "generative world simulation called Jing"
+  ],
+  [
+   254.7,
+   "and Dao by XGen Labs. You see most"
+  ],
+  [
+   257.5,
+   "generative world models are basically"
+  ],
+  [
+   259.5,
+   "video generators that only predict what"
+  ],
+  [
+   261.6,
+   "the next frame should look like. But"
+  ],
+  [
+   263.4,
+   "here they're trying to sue simulate an"
+  ],
+  [
+   265.2,
+   "actual persistent world behind those"
+  ],
+  [
+   267.9,
+   "frames. So think of Dao as like the"
+  ],
+  [
+   269.9,
+   "world engine. It stores the shared state"
+  ],
+  [
+   272.3,
+   "of the environment, applies rules and"
+  ],
+  [
+   274.2,
+   "updates what happens when someone takes"
+  ],
+  [
+   276.2,
+   "an action. And it also lets autonomous"
+  ],
+  [
+   278.3,
+   "agents continue doing things even when"
+  ],
+  [
+   280.2,
+   "you're not looking at them. So things"
+  ],
+  [
+   282.0,
+   "can continue moving. You can have NPCs"
+  ],
+  [
+   284.4,
+   "and other moving parts. And then Jing is"
+  ],
+  [
+   286.8,
+   "like the experience model. It takes the"
+  ],
+  [
+   289.1,
+   "underlying world and generates what a"
+  ],
+  [
+   291.0,
+   "particular character should see and"
+  ],
+  [
+   293.1,
+   "experience from their own point of view."
+  ],
+  [
+   294.9,
+   "So think of Dao as like the game engine"
+  ],
+  [
+   296.9,
+   "and Jing as like the camera looking into"
+  ],
+  [
+   299.2,
+   "that simulation. The key idea here is"
+  ],
+  [
+   301.5,
+   "persistence. So if you leave an area,"
+  ],
+  [
+   303.7,
+   "well this Dao model is able to keep"
+  ],
+  [
+   305.8,
+   "track of everything. So when you go back"
+  ],
+  [
+   307.6,
+   "to that area everything remains"
+  ],
+  [
+   309.3,
+   "consistent. Plus the awesome thing is"
+  ],
+  [
+   311.1,
+   "this is open-ended which means you can"
+  ],
+  [
+   313.3,
+   "continue generating a world for an"
+  ],
+  [
+   315.6,
+   "unlimited duration. Of course subject to"
+  ],
+  [
+   317.9,
+   "your compute constraints. Whereas other"
+  ],
+  [
+   320.2,
+   "world models can only generate a few"
+  ],
+  [
+   321.9,
+   "seconds or at most a minute. In fact if"
+  ],
+  [
+   324.5,
+   "you compare these XGen models against"
+  ],
+  [
+   326.7,
+   "other competitors like VO3 or Genie 3,"
+  ],
+  [
+   329.3,
+   "you can see that this has the most"
+  ],
+  [
+   330.8,
+   "features. And this is the only one that"
+  ],
+  [
+   332.6,
+   "has a world state management system. In"
+  ],
+  [
+   335.2,
+   "other words it's kind of like a game"
+  ],
+  [
+   336.6,
+   "engine which is the Dao model. So it can"
+  ],
+  [
+   339.1,
+   "keep track of everything including the"
+  ],
+  [
+   341.1,
+   "environment and the movements or"
+  ],
+  [
+   343.0,
+   "interactions of other characters or"
+  ],
+  [
+   344.7,
+   "objects in the simulation. And because"
+  ],
+  [
+   346.8,
+   "we have this down model that keeps track"
+  ],
+  [
+   349.2,
+   "of everything, now you can have multiple"
+  ],
+  [
+   351.2,
+   "players all in the same environment. So,"
+  ],
+  [
+   353.4,
+   "for example, here we have the"
+  ],
+  [
+   354.6,
+   "perspective of three different"
+  ],
+  [
+   356.5,
+   "characters all in the same environment,"
+  ],
+  [
+   358.3,
+   "and notice how everything remains"
+  ],
+  [
+   359.8,
+   "consistent. Now, currently this is just"
+  ],
+  [
+   361.8,
+   "a research preview, but they have"
+  ],
+  [
+   363.4,
+   "released the code to the Jenga model."
+  ],
+  [
+   365.7,
+   "So, if you click on this GitHub link,"
+  ],
+  [
+   367.5,
+   "and you scroll down a bit, here it"
+  ],
+  [
+   369.0,
+   "contains all the instructions on how to"
+  ],
+  [
+   371.1,
+   "download and run this locally on your"
+  ],
+  [
+   373.2,
+   "computer. Note that for the video"
+  ],
+  [
+   374.7,
+   "generation, this is based off of the"
+  ],
+  [
+   376.3,
+   "best video model out there, MiniMax H3."
+  ],
+  [
+   378.8,
+   "It's quite large. They basically"
+  ],
+  [
+   380.2,
+   "fine-tuned it on the full MiniMax model,"
+  ],
+  [
+   382.2,
+   "so this is like 67 GB in size."
+  ],
+  [
+   384.7,
+   "Hopefully, there will be more quantized"
+  ],
+  [
+   386.4,
+   "versions of this in the future. If"
+  ],
+  [
+   388.1,
+   "you're interested in reading further,"
+  ],
+  [
+   389.6,
+   "I'll link to this main page in the"
+  ],
+  [
+   391.4,
+   "description below. Also this week,"
+  ],
+  [
+   393.3,
+   "Google released a really interesting"
+  ],
+  [
+   395.3,
+   "project called Dream RSI, Recursive"
+  ],
+  [
+   397.9,
+   "Self-Improvement Through Evolving"
+  ],
+  [
+   399.6,
+   "Worlds. Now, this probably isn't what"
+  ],
+  [
+   401.4,
+   "you're thinking. This isn't like a"
+  ],
+  [
+   403.2,
+   "self-improving AI that just gets better"
+  ],
+  [
+   405.6,
+   "and better by itself. Instead, this is a"
+  ],
+  [
+   407.7,
+   "really interesting experiment that gets"
+  ],
+  [
+   409.4,
+   "an AI agent to improve the way it"
+  ],
+  [
+   411.2,
+   "searches for solutions without normally"
+  ],
+  [
+   413.8,
+   "changing the underlying AI model at all."
+  ],
+  [
+   416.4,
+   "So, normally, if you want an AI to get"
+  ],
+  [
+   418.0,
+   "better, you might retrain the model or"
+  ],
+  [
+   420.0,
+   "use reinforcement learning. But, what"
+  ],
+  [
+   421.7,
+   "Dream RSI does instead is it lets the"
+  ],
+  [
+   424.4,
+   "agent learn from the entire history of"
+  ],
+  [
+   426.8,
+   "its own previous searches. Every time it"
+  ],
+  [
+   429.2,
+   "explores a problem, it creates what the"
+  ],
+  [
+   431.5,
+   "researchers call a discovery tree, which"
+  ],
+  [
+   433.5,
+   "looks like this. Think of it as like a"
+  ],
+  [
+   435.2,
+   "giant map showing everything it tried"
+  ],
+  [
+   437.4,
+   "before, which branches worked, which"
+  ],
+  [
+   439.4,
+   "ones failed, and what result it got. And"
+  ],
+  [
+   441.7,
+   "once this map exists, then the system"
+  ],
+  [
+   443.9,
+   "can replay thousands of these search"
+  ],
+  [
+   446.1,
+   "trees without actually running them"
+  ],
+  [
+   448.0,
+   "again. Basically, the AI is kind of"
+  ],
+  [
+   450.2,
+   "dreaming about what would happen if it"
+  ],
+  [
+   452.6,
+   "had pursued different branches. It"
+  ],
+  [
+   454.8,
+   "generates improved versions of how it"
+  ],
+  [
+   456.7,
+   "would search through these trees, and"
+  ],
+  [
+   458.3,
+   "then it tests them against all other"
+  ],
+  [
+   460.1,
+   "existing records, and then it deploys"
+  ],
+  [
+   462.4,
+   "whichever strategy works best and then"
+  ],
+  [
+   464.6,
+   "the cycle repeats. You keep looping this"
+  ],
+  [
+   466.5,
+   "again, it generates another discovery"
+  ],
+  [
+   468.2,
+   "tree, etc. etc. If you look at these"
+  ],
+  [
+   470.5,
+   "benchmarks on like mathematical"
+  ],
+  [
+   472.1,
+   "optimization compared with other"
+  ],
+  [
+   474.0,
+   "recursive improving systems, then you"
+  ],
+  [
+   475.8,
+   "can see that Dream RSI on average"
+  ],
+  [
+   477.6,
+   "performs the best. In terms of GPU"
+  ],
+  [
+   479.8,
+   "kernel engineering, you can see that"
+  ],
+  [
+   481.4,
+   "Dream RSI is able to achieve comparable"
+  ],
+  [
+   484.0,
+   "results while using over two times fewer"
+  ],
+  [
+   486.8,
+   "generations compared to other methods."
+  ],
+  [
+   489.0,
+   "So, that's a really condensed summary of"
+  ],
+  [
+   491.6,
+   "what this Dream RSI is. It's not like"
+  ],
+  [
+   494.1,
+   "the underlying Gemini model magically"
+  ],
+  [
+   496.6,
+   "rewriting itself, right? It's model"
+  ],
+  [
+   498.5,
+   "weight and its architecture stays fixed,"
+  ],
+  [
+   500.4,
+   "but what improves is the strategy"
+  ],
+  [
+   502.7,
+   "surrounding the model. How it explores,"
+  ],
+  [
+   504.7,
+   "how it allocates compute, and how it"
+  ],
+  [
+   506.6,
+   "decides what is worth pursuing. Now, at"
+  ],
+  [
+   508.8,
+   "the top here, they've released a full"
+  ],
+  [
+   510.4,
+   "technical paper on this. So, if you're"
+  ],
+  [
+   512.2,
+   "interested in digging deeper, I will"
+  ],
+  [
+   514.0,
+   "link to this main page in the"
+  ],
+  [
+   515.6,
+   "description below. Also this week,"
+  ],
+  [
+   517.6,
+   "Google releases their latest real-time"
+  ],
+  [
+   520.2,
+   "AI voice model, Gemini 3.8 Live and 3.8"
+  ],
+  [
+   523.6,
+   "Live Extended Thinking. Here, they're"
+  ],
+  [
+   525.4,
+   "trying to make AI voice sound less like"
+  ],
+  [
+   527.8,
+   "a robotic voice interface and more like"
+  ],
+  [
+   530.2,
+   "an actual agent which you can"
+  ],
+  [
+   531.7,
+   "continuously talk to and work with. So,"
+  ],
+  [
+   534.0,
+   "the base Gemini 3.8 Live model is the"
+  ],
+  [
+   536.3,
+   "faster and cheaper model designed for"
+  ],
+  [
+   538.4,
+   "large-scale deployment, whereas this"
+  ],
+  [
+   540.4,
+   "extended thinking model is a more"
+  ],
+  [
+   542.0,
+   "powerful version for tasks that require"
+  ],
+  [
+   544.6,
+   "deeper multi-step reasoning. Both can"
+  ],
+  [
+   546.8,
+   "handle live audio and also visual stuff"
+  ],
+  [
+   550.0,
+   "like images or videos. It can also call"
+  ],
+  [
+   552.0,
+   "different tools like web search, all at"
+  ],
+  [
+   554.0,
+   "the same time. In fact, one of the"
+  ],
+  [
+   555.6,
+   "biggest changes is that the model"
+  ],
+  [
+   557.1,
+   "doesn't have to stop speaking when it"
+  ],
+  [
+   559.0,
+   "needs to do something in the background."
+  ],
+  [
+   560.8,
+   "It can call tools or APIs or do other"
+  ],
+  [
+   563.1,
+   "stuff while also continue talking with"
+  ],
+  [
+   565.4,
+   "you and then incorporate the results"
+  ],
+  [
+   567.2,
+   "from all these tool calls when they're"
+  ],
+  [
+   568.8,
+   "ready. So, it's basically able to reason"
+  ],
+  [
+   570.8,
+   "and do stuff and speak at the same time."
+  ],
+  [
+   573.1,
+   "And this enables a much more fluid and"
+  ],
+  [
+   575.6,
+   "natural conversation. Another cool thing"
+  ],
+  [
+   577.8,
+   "is instead of you needing to manually"
+  ],
+  [
+   580.1,
+   "specify the language, this model can"
+  ],
+  [
+   582.5,
+   "automatically detect and transition"
+  ],
+  [
+   584.5,
+   "between 97 supported languages. This"
+  ],
+  [
+   587.3,
+   "also supports live visual inputs, so you"
+  ],
+  [
+   590.2,
+   "can point a camera at something and ask"
+  ],
+  [
+   592.2,
+   "the model things in almost real time."
+  ],
+  [
+   594.2,
+   "And if you look at this benchmark"
+  ],
+  [
+   596.0,
+   "comparing other live voices like GPT"
+  ],
+  [
+   598.8,
+   "live Astra and also Grok voice, then you"
+  ],
+  [
+   601.2,
+   "can see that the new Gemini 3.8 live"
+  ],
+  [
+   603.6,
+   "models have similar performance. But"
+  ],
+  [
+   606.0,
+   "here's why it's such a big deal. If you"
+  ],
+  [
+   607.5,
+   "look at the cost of this, then Gemini"
+  ],
+  [
+   609.1,
+   "3.8 live is many times cheaper than Grok"
+  ],
+  [
+   612.0,
+   "voice or GPT live, making it the most"
+  ],
+  [
+   614.5,
+   "cost-efficient frontier live voice model"
+  ],
+  [
+   617.0,
+   "we have right now. The awesome thing is"
+  ],
+  [
+   618.7,
+   "they've already released this, so it's"
+  ],
+  [
+   620.4,
+   "available in the Gemini and Google AI"
+  ],
+  [
+   622.9,
+   "Studio, and it's also available for"
+  ],
+  [
+   625.0,
+   "everyone in search live as well as the"
+  ],
+  [
+   627.4,
+   "Gemini app. A very nice release from"
+  ],
+  [
+   629.4,
+   "Google. If you're interested in reading"
+  ],
+  [
+   631.2,
+   "further, I'll link to this main page in"
+  ],
+  [
+   633.3,
+   "the description below. Also this week,"
+  ],
+  [
+   635.6,
+   "Alibaba releases Qwen 3.8 OmniFlash."
+  ],
+  [
+   639.5,
+   "This is basically a multimodal model"
+  ],
+  [
+   642.0,
+   "that not only takes in text prompts, but"
+  ],
+  [
+   643.9,
+   "you can also feed it audio, images, and"
+  ],
+  [
+   646.6,
+   "video for it to understand. So it's"
+  ],
+  [
+   649.0,
+   "really great for working with"
+  ],
+  [
+   650.3,
+   "multimedia. For example, you can get it"
+  ],
+  [
+   652.7,
+   "to analyze and identify segments in"
+  ],
+  [
+   655.4,
+   "videos or create transcripts, and it can"
+  ],
+  [
+   657.9,
+   "easily handle this. And because this is"
+  ],
+  [
+   659.6,
+   "a flash model, this is also incredibly"
+  ],
+  [
+   661.8,
+   "fast. You can even stream this in real"
+  ],
+  [
+   664.1,
+   "time. For example, you can just turn on"
+  ],
+  [
+   666.0,
+   "your camera and then ask it things about"
+  ],
+  [
+   667.9,
+   "the scene, and as you can see, it's able"
+  ],
+  [
+   669.7,
+   "to understand and render everything in"
+  ],
+  [
+   671.9,
+   "real time. Or here, you can upload a"
+  ],
+  [
+   674.3,
+   "video and get it to break it down into"
+  ],
+  [
+   676.4,
+   "the characters, camera movement,"
+  ],
+  [
+   677.8,
+   "composition, dialogue, sound, etc. So"
+  ],
+  [
+   680.9,
+   "this is a super flexible tool. And this"
+  ],
+  [
+   683.0,
+   "has a massive 1 million token context"
+  ],
+  [
+   685.1,
+   "window, so you can input roughly an hour"
+  ],
+  [
+   687.4,
+   "of video or over 10 hours of audio. And"
+  ],
+  [
+   690.3,
+   "And you look at these benchmarks"
+  ],
+  [
+   691.5,
+   "measuring its multimodal capabilities,"
+  ],
+  [
+   693.5,
+   "it's also incredibly impressive. So, the"
+  ],
+  [
+   695.7,
+   "dark gray bar is Gemini 3.8 flash. For"
+  ],
+  [
+   698.7,
+   "most of these instances in terms of"
+  ],
+  [
+   700.4,
+   "audiovisual understanding and"
+  ],
+  [
+   701.9,
+   "interaction, you can see that it even"
+  ],
+  [
+   703.6,
+   "beats Gemini 3.8 flash. Here are more"
+  ],
+  [
+   706.1,
+   "benchmarks in terms of audio reasoning"
+  ],
+  [
+   708.2,
+   "and speech recognition. Again, for most"
+  ],
+  [
+   710.3,
+   "of these, it beats Gemini 3.8 flash."
+  ],
+  [
+   712.8,
+   "It's also insanely cheap. So, if you use"
+  ],
+  [
+   714.8,
+   "this through their API, then the cost"
+  ],
+  [
+   716.8,
+   "per hour of video or audio input is like"
+  ],
+  [
+   720.3,
+   "than Gemini flash. Now, currently, this"
+  ],
+  [
+   722.4,
+   "Qwen 3.8 Omni flash is available via the"
+  ],
+  [
+   725.1,
+   "Qwen 1 AI platform, where you'll need to"
+  ],
+  [
+   727.6,
+   "subscribe to a token plan. This is one"
+  ],
+  [
+   729.8,
+   "of the cheapest and most efficient"
+  ],
+  [
+   731.3,
+   "omnimodal models out there. So, if you"
+  ],
+  [
+   733.0,
+   "need an AI to work with a ton of audio,"
+  ],
+  [
+   735.4,
+   "images, or video files, this might be"
+  ],
+  [
+   737.9,
+   "one of the best options to use."
+  ],
+  [
+   739.4,
+   "Hopefully, they will also open source"
+  ],
+  [
+   741.0,
+   "this in the future. For now, if you're"
+  ],
+  [
+   742.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   744.2,
+   "to this main page in the description"
+  ],
+  [
+   746.0,
+   "below. And that's not the only Qwen that"
+  ],
+  [
+   748.2,
+   "was released this week. So, they also"
+  ],
+  [
+   750.1,
+   "released Qwen 3.8 live translate. This"
+  ],
+  [
+   753.1,
+   "is basically a real-time AI interpreter"
+  ],
+  [
+   755.8,
+   "designed for actual conversations. You"
+  ],
+  [
+   758.4,
+   "can feed it live audio or even video,"
+  ],
+  [
+   761.1,
+   "and it can translate the conversation"
+  ],
+  [
+   762.8,
+   "into a transcript while people are still"
+  ],
+  [
+   765.3,
+   "talking. The cool thing is this can also"
+  ],
+  [
+   767.5,
+   "do voice cloning. So, in addition to the"
+  ],
+  [
+   769.6,
+   "transcript, this can also make people"
+  ],
+  [
+   771.4,
+   "speak out a different language with the"
+  ],
+  [
+   773.1,
+   "same voice."
+  ],
+  [
+   774.6,
+   ">> Wukong, aren't you able to summon wind"
+  ],
+  [
+   777.0,
+   "and rain? Please bring them a rain of"
+  ],
+  [
+   779.4,
+   "sweet rain. Save the people of this"
+  ],
+  [
+   782.0,
+   "region."
+  ],
+  [
+   783.2,
+   ">> Oh, you can make it rain?"
+  ],
+  [
+   785.4,
+   "I've been praying for so many days, BUT"
+  ],
+  [
+   787.5,
+   "IT HASN'T RAINED, and you think you can?"
+  ],
+  [
+   789.9,
+   ">> It's able to separate different speakers"
+  ],
+  [
+   792.4,
+   "and label who said what, as you can see"
+  ],
+  [
+   794.2,
+   "here. Another cool feature about this is"
+  ],
+  [
+   796.0,
+   "you can even feed it video or images to"
+  ],
+  [
+   798.6,
+   "use as additional info. Now, this"
+  ],
+  [
+   801.1,
+   "supports 60 input languages and can"
+  ],
+  [
+   803.9,
+   "output 29 spoken languages. And as you"
+  ],
+  [
+   806.5,
+   "can see from these tests on"
+  ],
+  [
+   808.4,
+   "faithfulness, fluency, and conciseness,"
+  ],
+  [
+   811.0,
+   "then on average, this new Quan model has"
+  ],
+  [
+   813.5,
+   "a much higher win rate than other"
+  ],
+  [
+   815.4,
+   "competitors like Seed Live Interpret,"
+  ],
+  [
+   817.7,
+   "GPT Real-time, and Gemini Live. The same"
+  ],
+  [
+   820.6,
+   "goes for translation quality. This new"
+  ],
+  [
+   823.0,
+   "Quan model scores the highest, and it's"
+  ],
+  [
+   824.8,
+   "also very fast and accurate. So, in"
+  ],
+  [
+   826.9,
+   "terms of latency and error rate, it's"
+  ],
+  [
+   828.9,
+   "lowest among the models. Now, currently,"
+  ],
+  [
+   831.0,
+   "they've only released this via API."
+  ],
+  [
+   833.1,
+   "Plus, if you click on this button, you"
+  ],
+  [
+   834.9,
+   "can try their online demo. If you're"
+  ],
+  [
+   836.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   838.6,
+   "to this main page in the description"
+  ],
+  [
+   840.5,
+   "below. If you create videos, ads, or"
+  ],
+  [
+   842.8,
+   "pretty much any kind of visual content,"
+  ],
+  [
+   844.8,
+   "definitely check out Runway, the sponsor"
+  ],
+  [
+   846.8,
+   "of this video. Think of it as an"
+  ],
+  [
+   848.6,
+   "all-in-one creative AI platform where"
+  ],
+  [
+   851.0,
+   "you can carry out all your creative"
+  ],
+  [
+   852.6,
+   "workflows. You can access the best image"
+  ],
+  [
+   854.9,
+   "generators like GPT image and Nano"
+  ],
+  [
+   856.8,
+   "Banana, as well as the best video"
+  ],
+  [
+   858.8,
+   "generators like SeaDance and Kling, all"
+  ],
+  [
+   861.2,
+   "through a single platform. But, what"
+  ],
+  [
+   863.0,
+   "makes Runway especially interesting is"
+  ],
+  [
+   865.0,
+   "that it goes way beyond just generating"
+  ],
+  [
+   866.9,
+   "individual clips. For example, with"
+  ],
+  [
+   868.9,
+   "Runway Agent, you can simply describe"
+  ],
+  [
+   871.3,
+   "the video you want to make, and it can"
+  ],
+  [
+   872.9,
+   "help develop the concept, create the"
+  ],
+  [
+   874.4,
+   "scenes, generate dialogue and"
+  ],
+  [
+   876.2,
+   "voice-over, add music, and turn"
+  ],
+  [
+   878.2,
+   "everything into a complete video through"
+  ],
+  [
+   880.7,
+   "one conversation. And if you already"
+  ],
+  [
+   882.8,
+   "have footage, All of 2.0 lets you edit"
+  ],
+  [
+   885.6,
+   "it just by describing what you want"
+  ],
+  [
+   887.6,
+   "changed. You can relight a scene,"
+  ],
+  [
+   889.4,
+   "completely restyle it, change the"
+  ],
+  [
+   891.1,
+   "environment, or add and remove objects"
+  ],
+  [
+   893.3,
+   "without having to reshoot anything. You"
+  ],
+  [
+   895.6,
+   "can even build reusable workflows that"
+  ],
+  [
+   897.6,
+   "chain multiple AI tools together. So,"
+  ],
+  [
+   900.0,
+   "once you figured out a process you like,"
+  ],
+  [
+   902.2,
+   "you can automate it and generate"
+  ],
+  [
+   903.6,
+   "consistent content at scale. So, whether"
+  ],
+  [
+   906.0,
+   "you're making ads, social content,"
+  ],
+  [
+   907.6,
+   "product videos, films, or entire"
+  ],
+  [
+   909.6,
+   "marketing campaigns, Runway gives you"
+  ],
+  [
+   911.5,
+   "the models, editing tools, and"
+  ],
+  [
+   913.1,
+   "automation you need to go from an idea"
+  ],
+  [
+   915.4,
+   "all the way to something you can"
+  ],
+  [
+   916.7,
+   "actually publish. Check out Runway using"
+  ],
+  [
+   918.7,
+   "the link in the description below or by"
+  ],
+  [
+   920.5,
+   "scanning the QR code and use my code for"
+  ],
+  [
+   922.9,
+   "50% off the first month on paid plans."
+  ],
+  [
+   926.0,
+   "Also this week we have a super tiny AI"
+  ],
+  [
+   928.4,
+   "model called Needle 3 that's designed to"
+  ],
+  [
+   931.3,
+   "run directly on tiny devices like"
+  ],
+  [
+   933.9,
+   "phones, watches, or even"
+  ],
+  [
+   935.5,
+   "microcontrollers. The crazy thing is"
+  ],
+  [
+   937.7,
+   "this entire AI model is only 8 to 29"
+  ],
+  [
+   940.9,
+   "megabytes. Keep in mind even like the"
+  ],
+  [
+   943.0,
+   "smallest language models out there are"
+  ],
+  [
+   944.7,
+   "currently like dozens of gigabytes in"
+  ],
+  [
+   946.3,
+   "size. So this is incredibly tiny. And"
+  ],
+  [
+   948.5,
+   "this is built on their simple attention"
+  ],
+  [
+   951.0,
+   "network which is kind of different from"
+  ],
+  [
+   952.8,
+   "transformer models. Now the full model"
+  ],
+  [
+   954.8,
+   "ranges from 29 million to 121 million"
+  ],
+  [
+   958.4,
+   "parameters, but one set of weights"
+  ],
+  [
+   960.4,
+   "contains multiple smaller models inside"
+  ],
+  [
+   963.3,
+   "it. Basically this model can turn on"
+  ],
+  [
+   965.0,
+   "only two layers or up to 20 layers"
+  ],
+  [
+   967.8,
+   "depending on how much compute your"
+  ],
+  [
+   969.1,
+   "device has. So they call this"
+  ],
+  [
+   970.9,
+   "intelligence laddering. A tiny"
+  ],
+  [
+   972.8,
+   "microcontroller might run just a few"
+  ],
+  [
+   974.8,
+   "layers while a more powerful phone or a"
+  ],
+  [
+   977.2,
+   "Raspberry Pi could use more layers"
+  ],
+  [
+   979.6,
+   "without needing completely separate"
+  ],
+  [
+   981.0,
+   "models for every device. And the"
+  ],
+  [
+   982.9,
+   "efficiency here is crazy. Here they say"
+  ],
+  [
+   985.4,
+   "that Needle 3 beats models that are 10"
+  ],
+  [
+   987.5,
+   "times its size on mobile tool calling"
+  ],
+  [
+   990.1,
+   "benchmarks. Now as a super tiny model"
+  ],
+  [
+   992.2,
+   "this ain't meant to be frontier"
+  ],
+  [
+   993.5,
+   "intelligence, but this can do simple"
+  ],
+  [
+   995.2,
+   "things like controlling small devices."
+  ],
+  [
+   997.2,
+   "For example you can use this for smart"
+  ],
+  [
+   999.2,
+   "home devices and prompt it to turn on or"
+  ],
+  [
+   1001.9,
+   "off lights. Or you can also add this to"
+  ],
+  [
+   1004.2,
+   "household robots and of course your"
+  ],
+  [
+   1005.9,
+   "smartphone, wearables, AR glasses, etc."
+  ],
+  [
+   1009.3,
+   "So if you're interested in setting this"
+  ],
+  [
+   1011.1,
+   "up at the bottom of this page it"
+  ],
+  [
+   1012.5,
+   "contains all the instructions on how to"
+  ],
+  [
+   1014.5,
+   "download and run this on your device."
+  ],
+  [
+   1016.6,
+   "And it supports all these devices and"
+  ],
+  [
+   1018.4,
+   "operating systems. If you're interested"
+  ],
+  [
+   1020.4,
+   "in reading further I'll link to this"
+  ],
+  [
+   1022.2,
+   "main page in the description below. Also"
+  ],
+  [
+   1024.7,
+   "this week ZAI published a really"
+  ],
+  [
+   1026.9,
+   "interesting blog. So here's a really"
+  ],
+  [
+   1028.9,
+   "cool example of how they used AI to"
+  ],
+  [
+   1030.6,
+   "improve the infrastructure that actually"
+  ],
+  [
+   1032.4,
+   "runs their models. It's quite long and"
+  ],
+  [
+   1034.8,
+   "technical, but basically when they"
+  ],
+  [
+   1036.5,
+   "needed to deploy their latest GLM 5.3"
+  ],
+  [
+   1039.5,
+   "flash, they were working with a cluster"
+  ],
+  [
+   1041.6,
+   "of over 100,000 Chinese-made"
+  ],
+  [
+   1044.6,
+   "accelerators, I suspect from Huawei."
+  ],
+  [
+   1047.2,
+   "Now, GLM 5.3 flash is quite a new"
+  ],
+  [
+   1049.7,
+   "architecture with multimodal"
+  ],
+  [
+   1051.3,
+   "capabilities and around a million token"
+  ],
+  [
+   1053.4,
+   "context window. So, it's not easy to"
+  ],
+  [
+   1055.4,
+   "deploy something like this on a cluster"
+  ],
+  [
+   1057.6,
+   "of accelerators at this scale. Normally,"
+  ],
+  [
+   1060.1,
+   "getting a completely new inference"
+  ],
+  [
+   1061.8,
+   "system to run efficiently on like"
+  ],
+  [
+   1064.3,
+   "hundreds of thousands of GPUs would"
+  ],
+  [
+   1066.1,
+   "require a team of specialized engineers"
+  ],
+  [
+   1068.2,
+   "spending weeks digging through kernels,"
+  ],
+  [
+   1070.0,
+   "memory bottlenecks, communication"
+  ],
+  [
+   1071.6,
+   "problems, and a ton of different bugs."
+  ],
+  [
+   1073.9,
+   "But instead, for Z AI, a huge amount of"
+  ],
+  [
+   1076.4,
+   "this optimization work was just done by"
+  ],
+  [
+   1078.5,
+   "an AI infrastructure agent powered by"
+  ],
+  [
+   1080.9,
+   "GLM 5.3. Basically, engineers gave the"
+  ],
+  [
+   1084.0,
+   "agent access to the code along with"
+  ],
+  [
+   1086.2,
+   "extremely detailed feedback from tests,"
+  ],
+  [
+   1088.5,
+   "logs, execution traces, benchmarks,"
+  ],
+  [
+   1090.8,
+   "profiling tools, etc. The trick is it"
+  ],
+  [
+   1093.2,
+   "has to be extremely detailed. So,"
+  ],
+  [
+   1095.1,
+   "instead of telling the AI the system got"
+  ],
+  [
+   1097.0,
+   "slower, they needed to show exactly"
+  ],
+  [
+   1099.1,
+   "where time was being spent, which"
+  ],
+  [
+   1101.2,
+   "calculation was producing the wrong"
+  ],
+  [
+   1103.0,
+   "results, and under what conditions a"
+  ],
+  [
+   1105.0,
+   "particular optimization helped or hurt."
+  ],
+  [
+   1107.4,
+   "They called this approach dense"
+  ],
+  [
+   1109.1,
+   "feedback, and this allowed the AI agent"
+  ],
+  [
+   1111.6,
+   "to operate more like a scientist. It"
+  ],
+  [
+   1113.6,
+   "would repeatedly form hypotheses, change"
+  ],
+  [
+   1116.0,
+   "the code, test the result, and then"
+  ],
+  [
+   1117.4,
+   "decide what to try next. One example"
+  ],
+  [
+   1119.7,
+   "involved a bug that became worse with"
+  ],
+  [
+   1122.0,
+   "extremely long contexts, but the agent"
+  ],
+  [
+   1124.6,
+   "was able to trace it down to lower"
+  ],
+  [
+   1127.0,
+   "precision math inside a kernel and help"
+  ],
+  [
+   1129.0,
+   "fix it. They're also able to get this"
+  ],
+  [
+   1131.0,
+   "agent to optimize this decode kernel to"
+  ],
+  [
+   1133.8,
+   "speed it up by 1.71 times. There's a ton"
+  ],
+  [
+   1136.7,
+   "of other technical fixes that they"
+  ],
+  [
+   1138.6,
+   "documented here. The most ridiculous"
+  ],
+  [
+   1140.9,
+   "thing is they were able to optimize this"
+  ],
+  [
+   1143.5,
+   "and deploy the model into these hundreds"
+  ],
+  [
+   1146.2,
+   "of thousands of GPUs for users to use in"
+  ],
+  [
+   1148.8,
+   "less than 2 weeks. Now, it's important"
+  ],
+  [
+   1151.2,
+   "to note that this isn't like fully"
+  ],
+  [
+   1153.4,
+   "autonomous or recursive"
+  ],
+  [
+   1154.8,
+   "self-improvement. Humans still need to"
+  ],
+  [
+   1156.9,
+   "choose the goals and design the testing"
+  ],
+  [
+   1159.1,
+   "environment, and also define safety"
+  ],
+  [
+   1161.0,
+   "boundaries, and also give really"
+  ],
+  [
+   1162.6,
+   "detailed feedback so the infra agent can"
+  ],
+  [
+   1165.8,
+   "accurately pinpoint underlying issues."
+  ],
+  [
+   1168.1,
+   "But, it's just incredibly impressive"
+  ],
+  [
+   1169.5,
+   "that they were able to do all of this in"
+  ],
+  [
+   1171.2,
+   "under 2 weeks. And because they've"
+  ],
+  [
+   1172.8,
+   "already built this loop now, this can"
+  ],
+  [
+   1174.7,
+   "also be used to serve and deploy future"
+  ],
+  [
+   1177.4,
+   "AI system. So, it's basically a flywheel"
+  ],
+  [
+   1179.8,
+   "that keeps getting better and"
+  ],
+  [
+   1181.0,
+   "compounding over time. Anyway, this is"
+  ],
+  [
+   1183.0,
+   "quite a technical read, but props to the"
+  ],
+  [
+   1185.3,
+   "Z AI team for even releasing this"
+  ],
+  [
+   1187.4,
+   "information. I mean, this infrastructure"
+  ],
+  [
+   1189.4,
+   "stuff is usually top secret information"
+  ],
+  [
+   1191.6,
+   "for the closed labs out there. If you're"
+  ],
+  [
+   1193.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1195.2,
+   "to this main page in the description"
+  ],
+  [
+   1197.1,
+   "below. So, that was Z AI, but here's an"
+  ],
+  [
+   1199.4,
+   "even cooler insight from Xiaomi. So,"
+  ],
+  [
+   1201.8,
+   "they are doing something that we almost"
+  ],
+  [
+   1203.8,
+   "never get to see from a frontier AI lab."
+  ],
+  [
+   1206.2,
+   "They're actually publicly streaming the"
+  ],
+  [
+   1208.5,
+   "reinforcement learning process of their"
+  ],
+  [
+   1210.6,
+   "upcoming model Mimo V2.6 while the"
+  ],
+  [
+   1213.8,
+   "models are still being trained. So, if"
+  ],
+  [
+   1215.7,
+   "you go to this page, which I'll link to"
+  ],
+  [
+   1217.4,
+   "in the description below, you can"
+  ],
+  [
+   1218.6,
+   "actually see the model being trained in"
+  ],
+  [
+   1220.9,
+   "real time. And the scale of this run is"
+  ],
+  [
+   1223.3,
+   "enormous. This is pretty crazy."
+  ],
+  [
+   1225.4,
+   "Currently, the cost is like over $1.6"
+  ],
+  [
+   1227.6,
+   "million."
+  ],
+  [
+   1228.8,
+   "The scale is massive. So, each training"
+  ],
+  [
+   1231.1,
+   "step processes almost 3 billion tokens."
+  ],
+  [
+   1234.1,
+   "And currently, at the time of this"
+  ],
+  [
+   1235.2,
+   "recording, they have processed almost 48"
+  ],
+  [
+   1237.4,
+   "billion tokens for their latest Pro"
+  ],
+  [
+   1239.9,
+   "model. And you can see the training"
+  ],
+  [
+   1241.3,
+   "batch size and the rollouts over here."
+  ],
+  [
+   1243.4,
+   "You can see in real time how the model's"
+  ],
+  [
+   1245.5,
+   "performance improves on various"
+  ],
+  [
+   1247.2,
+   "benchmarks like Deep Sweep across time"
+  ],
+  [
+   1249.6,
+   "as the model undergoes reinforcement"
+  ],
+  [
+   1251.2,
+   "learning. For example, when it first"
+  ],
+  [
+   1252.8,
+   "started, the Pro model only scored 58"
+  ],
+  [
+   1255.4,
+   "for Deep Sweep. Right now, it's at 67,"
+  ],
+  [
+   1258.0,
+   "which is edging very close to the top"
+  ],
+  [
+   1260.2,
+   "open models out there. Same with"
+  ],
+  [
+   1261.7,
+   "Automation Bench. You can see the"
+  ],
+  [
+   1263.3,
+   "performance gradually improving over"
+  ],
+  [
+   1265.3,
+   "each training round. You can see the"
+  ],
+  [
+   1266.8,
+   "different types of prompts that were"
+  ],
+  [
+   1268.4,
+   "used per training run. So, it's broken"
+  ],
+  [
+   1270.4,
+   "down into coding, general,"
+  ],
+  [
+   1271.7,
+   "cybersecurity, etc. So, a super"
+  ],
+  [
+   1273.8,
+   "insightful dashboard that's actually"
+  ],
+  [
+   1276.1,
+   "showing the training results of their"
+  ],
+  [
+   1278.2,
+   "latest model in real-time. You never get"
+  ],
+  [
+   1280.8,
+   "to see this type of stuff with the"
+  ],
+  [
+   1282.1,
+   "closed frontier models. If you're"
+  ],
+  [
+   1283.9,
+   "interested in digging deeper, I'll link"
+  ],
+  [
+   1285.6,
+   "to this page in the description below."
+  ],
+  [
+   1287.9,
+   "Also this week, we have a really"
+  ],
+  [
+   1289.1,
+   "interesting project called in-context"
+  ],
+  [
+   1291.3,
+   "robot learning, and they released a"
+  ],
+  [
+   1293.2,
+   "framework called GPT policy. The idea"
+  ],
+  [
+   1295.5,
+   "here is to get a robot to learn a task"
+  ],
+  [
+   1298.3,
+   "just from watching a human do it without"
+  ],
+  [
+   1300.6,
+   "retraining the robot model. So, it's"
+  ],
+  [
+   1302.4,
+   "basically in-context learning for"
+  ],
+  [
+   1304.6,
+   "robots. So, you can give it a video of a"
+  ],
+  [
+   1307.4,
+   "human doing a task or even a robot doing"
+  ],
+  [
+   1309.8,
+   "a task, or you can give it an image"
+  ],
+  [
+   1312.0,
+   "showing what the finished task should"
+  ],
+  [
+   1314.0,
+   "look like, or even give it feedback from"
+  ],
+  [
+   1316.0,
+   "previous failed attempts, and you can"
+  ],
+  [
+   1317.6,
+   "feed this information into a"
+  ],
+  [
+   1319.5,
+   "general-purpose vision-language model"
+  ],
+  [
+   1321.4,
+   "such as GPT-6 Astra or basically any"
+  ],
+  [
+   1323.8,
+   "model with vision capabilities. And with"
+  ],
+  [
+   1326.4,
+   "this framework, it'll get the robot"
+  ],
+  [
+   1327.4,
+   "model to attempt to learn and"
+  ],
+  [
+   1329.0,
+   "demonstrate this task. So, here are some"
+  ],
+  [
+   1331.4,
+   "real-world examples. Without watching"
+  ],
+  [
+   1334.0,
+   "the human video, the robot model was not"
+  ],
+  [
+   1336.3,
+   "able to pick up this red towel. But"
+  ],
+  [
+   1338.5,
+   "after watching a human video, it was"
+  ],
+  [
+   1340.4,
+   "able to succeed in two out of three"
+  ],
+  [
+   1342.2,
+   "attempts. Or here's another example"
+  ],
+  [
+   1344.0,
+   "where without watching any videos on how"
+  ],
+  [
+   1346.2,
+   "to unscrew a bottle cap, it fails 100%"
+  ],
+  [
+   1349.2,
+   "of its attempts. But after watching a"
+  ],
+  [
+   1351.5,
+   "video on how to unscrew a bottle cap,"
+  ],
+  [
+   1353.9,
+   "it's able to succeed two out of three"
+  ],
+  [
+   1356.2,
+   "times. And this is really important"
+  ],
+  [
+   1358.2,
+   "because with this framework, you don't"
+  ],
+  [
+   1360.2,
+   "need to retrain the robot model on a new"
+  ],
+  [
+   1362.6,
+   "task, which would require a ton of time,"
+  ],
+  [
+   1364.5,
+   "compute, and cost. Instead, you just"
+  ],
+  [
+   1366.4,
+   "need to show the robot a video"
+  ],
+  [
+   1367.5,
+   "demonstration of the task, and it can"
+  ],
+  [
+   1369.7,
+   "kind of learn on the fly or in context."
+  ],
+  [
+   1372.6,
+   "At the top of the page, they've released"
+  ],
+  [
+   1374.0,
+   "the code to this. So, if you click on"
+  ],
+  [
+   1375.3,
+   "this code button, and you scroll down a"
+  ],
+  [
+   1377.0,
+   "bit, here it contains all the"
+  ],
+  [
+   1378.1,
+   "instructions on how you can download and"
+  ],
+  [
+   1379.9,
+   "run on framework yourself. If you're"
+  ],
+  [
+   1381.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1383.6,
+   "to this main page in the description"
+  ],
+  [
+   1385.5,
+   "below. Also this week, GPT-6 Astra just"
+  ],
+  [
+   1388.9,
+   "helped crack an encrypted German Enigma"
+  ],
+  [
+   1391.8,
+   "message from World War II that had"
+  ],
+  [
+   1394.2,
+   "apparently remained unsolved for more"
+  ],
+  [
+   1396.3,
+   "than 80 years. So here's what the"
+  ],
+  [
+   1398.0,
+   "original message looks like. This"
+  ],
+  [
+   1400.2,
+   "message was sent by the German army"
+  ],
+  [
+   1402.3,
+   "during World War"
+  ],
+  [
+   1403.7,
+   "II and it was encrypted using this"
+  ],
+  [
+   1406.2,
+   "Enigma machine. This is the famous"
+  ],
+  [
+   1408.3,
+   "encryption system used by the Nazis. The"
+  ],
+  [
+   1410.9,
+   "encrypted message was only 82 characters"
+  ],
+  [
+   1413.4,
+   "long, but nobody had confirmed a"
+  ],
+  [
+   1415.1,
+   "solution for it. Well, this team decided"
+  ],
+  [
+   1417.6,
+   "to give this message to GPT-6 Astra and"
+  ],
+  [
+   1420.6,
+   "the impressive part is that they I"
+  ],
+  [
+   1422.2,
+   "didn't just guess the answer. It"
+  ],
+  [
+   1423.8,
+   "basically carried out an entire"
+  ],
+  [
+   1425.4,
+   "cryptoanalysis investigation. Astra"
+  ],
+  [
+   1427.7,
+   "searched through historical archives and"
+  ],
+  [
+   1429.7,
+   "compared different transcriptions where"
+  ],
+  [
+   1431.7,
+   "some of the original letters were"
+  ],
+  [
+   1433.2,
+   "unclear, looked for clues in related"
+  ],
+  [
+   1435.4,
+   "messages, and built its own Enigma"
+  ],
+  [
+   1437.8,
+   "simulator, as you can see over here. It"
+  ],
+  [
+   1440.0,
+   "wrote code to search through possible"
+  ],
+  [
+   1441.9,
+   "machine settings, ran experiments in"
+  ],
+  [
+   1443.7,
+   "parallel, and after roughly 10 hours of"
+  ],
+  [
+   1446.4,
+   "work, it was able to decrypt the"
+  ],
+  [
+   1448.8,
+   "message. Now the plain text was pretty"
+  ],
+  [
+   1450.8,
+   "ordinary. The sender was essentially"
+  ],
+  [
+   1452.8,
+   "saying they are in rows now, asking for"
+  ],
+  [
+   1455.2,
+   "instructions on which route to go to,"
+  ],
+  [
+   1457.1,
+   "and requesting an immediate reply by"
+  ],
+  [
+   1459.3,
+   "radio. Now this wasn't completely"
+  ],
+  [
+   1461.2,
+   "autonomous, so the author chose the"
+  ],
+  [
+   1463.2,
+   "target and supplied crucial information."
+  ],
+  [
+   1465.5,
+   "The author had to also guide the overall"
+  ],
+  [
+   1467.6,
+   "investigation, but Astra handled a large"
+  ],
+  [
+   1469.6,
+   "amount of the actual technical work. Now"
+  ],
+  [
+   1471.6,
+   "they ain't claiming that they broke this"
+  ],
+  [
+   1473.2,
+   "Enigma encryption for the first time. We"
+  ],
+  [
+   1475.4,
+   "figured out how Enigma works for a long"
+  ],
+  [
+   1477.6,
+   "time already, but it's about recovering"
+  ],
+  [
+   1479.4,
+   "this one historical message whose"
+  ],
+  [
+   1481.9,
+   "correct key has been lost for 85 years."
+  ],
+  [
+   1484.3,
+   "So no one was able to decrypt this exact"
+  ],
+  [
+   1487.0,
+   "message. Anyway, a pretty interesting"
+  ],
+  [
+   1488.8,
+   "read if you're into historical research"
+  ],
+  [
+   1491.7,
+   "and cryptoanalysis. If you're interested"
+  ],
+  [
+   1493.8,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1495.6,
+   "main page in the description below. Also"
+  ],
+  [
+   1498.1,
+   "this week we have a completely new AI"
+  ],
+  [
+   1500.3,
+   "model called Jev, and this was founded"
+  ],
+  [
+   1503.0,
+   "by a former OpenAI researcher who helped"
+  ],
+  [
+   1505.5,
+   "with the reinforcement learning methods"
+  ],
+  [
+   1507.2,
+   "behind ChatGPT. But instead of another"
+  ],
+  [
+   1509.6,
+   "language model, he built a completely"
+  ],
+  [
+   1512.0,
+   "different model called Jev, and here's"
+  ],
+  [
+   1514.2,
+   "how it works. You see, they call this a"
+  ],
+  [
+   1516.3,
+   "system one model. Now system one"
+  ],
+  [
+   1518.9,
+   "thinking is like fast, intuitive, and"
+  ],
+  [
+   1521.2,
+   "instant thinking as opposed to system"
+  ],
+  [
+   1523.5,
+   "two thinking, which is more like slow,"
+  ],
+  [
+   1525.6,
+   "step-by-step reasoning, which is what"
+  ],
+  [
+   1527.4,
+   "you see with the frontier large language"
+  ],
+  [
+   1529.3,
+   "models today. So this is meant to make"
+  ],
+  [
+   1531.1,
+   "decisions fast and pretty much"
+  ],
+  [
+   1532.8,
+   "instantly. So normally if you want to"
+  ],
+  [
+   1535.1,
+   "get GPT to make a decision, well, it can"
+  ],
+  [
+   1537.5,
+   "take a while to think through everything"
+  ],
+  [
+   1539.8,
+   "and generate its answer one word at a"
+  ],
+  [
+   1541.6,
+   "time, which of course takes time and"
+  ],
+  [
+   1543.6,
+   "compute. And there's a possibility that"
+  ],
+  [
+   1545.5,
+   "it might hallucinate. Well, Jev skips"
+  ],
+  [
+   1547.7,
+   "all of that. In fact, you need to define"
+  ],
+  [
+   1549.9,
+   "the possible answers ahead of time. And"
+  ],
+  [
+   1552.3,
+   "what Jev does is it just gives you the"
+  ],
+  [
+   1555.0,
+   "probabilities or the confidence scores"
+  ],
+  [
+   1557.0,
+   "for each of these answers based on your"
+  ],
+  [
+   1559.1,
+   "prompt. So for example, if you give it"
+  ],
+  [
+   1561.2,
+   "an email and you ask it which department"
+  ],
+  [
+   1563.4,
+   "should this be sent to, it would output"
+  ],
+  [
+   1565.4,
+   "its confidence score for each department"
+  ],
+  [
+   1567.4,
+   "almost instantly. And of course, the one"
+  ],
+  [
+   1569.1,
+   "with the highest confidence is the"
+  ],
+  [
+   1570.5,
+   "answer. In fact, they say that it"
+  ],
+  [
+   1572.3,
+   "typically responds in around 70 to 500"
+  ],
+  [
+   1575.6,
+   "milliseconds. And because it can answer"
+  ],
+  [
+   1577.5,
+   "multiple questions about the same"
+  ],
+  [
+   1579.4,
+   "information in parallel, one call can"
+  ],
+  [
+   1581.6,
+   "actually potentially make many decisions"
+  ],
+  [
+   1583.9,
+   "at once. Now under the hood, they used a"
+  ],
+  [
+   1585.9,
+   "completely training method which they"
+  ],
+  [
+   1587.7,
+   "called reinforcement learning for"
+  ],
+  [
+   1589.4,
+   "calibrated decisions. And the goal here"
+  ],
+  [
+   1591.6,
+   "is to make Jev's output, in other words,"
+  ],
+  [
+   1593.8,
+   "its confident numbers actually mean"
+  ],
+  [
+   1595.7,
+   "something. So when it gives you an 80%"
+  ],
+  [
+   1598.0,
+   "probability of something, you would"
+  ],
+  [
+   1599.4,
+   "expect it to be correct 80% of the time."
+  ],
+  [
+   1602.2,
+   "And this lets programs do something"
+  ],
+  [
+   1604.5,
+   "really useful, which is you can get it"
+  ],
+  [
+   1606.0,
+   "to automatically accept decisions when"
+  ],
+  [
+   1608.4,
+   "Jev is highly confident, like over 95%."
+  ],
+  [
+   1611.4,
+   "But for like lower probability cases you"
+  ],
+  [
+   1613.9,
+   "might need to get a human or a frontier"
+  ],
+  [
+   1615.9,
+   "model to review further. So this is very"
+  ],
+  [
+   1618.6,
+   "different. This isn't replacing chat"
+  ],
+  [
+   1620.7,
+   "GPT. You can't really get it to write an"
+  ],
+  [
+   1623.2,
+   "essay or do some deep research. Instead,"
+  ],
+  [
+   1625.6,
+   "this is designed to function in software"
+  ],
+  [
+   1628.1,
+   "to make fast decisions about structured"
+  ],
+  [
+   1630.4,
+   "data. For example, like which option is"
+  ],
+  [
+   1632.4,
+   "correct or what should happen next. And"
+  ],
+  [
+   1634.6,
+   "if Jev can make these decisions really"
+  ],
+  [
+   1636.6,
+   "accurately while being super fast and"
+  ],
+  [
+   1638.4,
+   "cheap, then this kind of model can"
+  ],
+  [
+   1640.1,
+   "become a really useful middle layer"
+  ],
+  [
+   1642.2,
+   "sitting between AI agents and everyday"
+  ],
+  [
+   1644.4,
+   "software. And the cool thing is it turns"
+  ],
+  [
+   1646.2,
+   "out that, you know, these structured"
+  ],
+  [
+   1647.8,
+   "decisions don't just occur at work. It"
+  ],
+  [
+   1650.2,
+   "actually occurs throughout life. For"
+  ],
+  [
+   1652.3,
+   "example, there's only a limited set of"
+  ],
+  [
+   1654.4,
+   "decisions you can make at any point in"
+  ],
+  [
+   1656.6,
+   "time. You can choose to, for example,"
+  ],
+  [
+   1658.7,
+   "move up, down, left, right, or shoot or"
+  ],
+  [
+   1660.7,
+   "jump. So this is also just like a set of"
+  ],
+  [
+   1663.2,
+   "multiple choice options that you could"
+  ],
+  [
+   1664.8,
+   "take next. So it turns out that Jev is"
+  ],
+  [
+   1666.9,
+   "also pretty good at playing video games."
+  ],
+  [
+   1669.2,
+   "For example, here's a demonstration of"
+  ],
+  [
+   1671.2,
+   "it playing Doom. Now here are some"
+  ],
+  [
+   1673.3,
+   "benchmarks for its particular use case."
+  ],
+  [
+   1675.8,
+   "You can see how Jev is extremely cheap"
+  ],
+  [
+   1678.3,
+   "while achieving the same accuracy as the"
+  ],
+  [
+   1680.8,
+   "other frontier models. Now probably the"
+  ],
+  [
+   1682.9,
+   "most important chart about Jev is this."
+  ],
+  [
+   1685.8,
+   "They claim that Jev has 0% hallucination"
+  ],
+  [
+   1688.7,
+   "rate. And that's because if you give it"
+  ],
+  [
+   1690.8,
+   "a list of multiple choice answers in"
+  ],
+  [
+   1692.8,
+   "advance, then it has zero chance of"
+  ],
+  [
+   1695.2,
+   "making an answer up. That's what they"
+  ],
+  [
+   1697.2,
+   "mean by 0% hallucination. But it doesn't"
+  ],
+  [
+   1699.4,
+   "mean it's accurate 100% of the time. So"
+  ],
+  [
+   1701.7,
+   "sometimes its confidence scores for the"
+  ],
+  [
+   1703.8,
+   "answers could still be wrong. Now Jev is"
+  ],
+  [
+   1705.9,
+   "not open source. You can only use it"
+  ],
+  [
+   1707.8,
+   "through their API. In fact, right now"
+  ],
+  [
+   1710.0,
+   "you'll need to click on this join"
+  ],
+  [
+   1711.7,
+   "waitlist button in the top corner to get"
+  ],
+  [
+   1714.1,
+   "access. If you're interested in learning"
+  ],
+  [
+   1715.8,
+   "more, I'll link to this main page in the"
+  ],
+  [
+   1717.6,
+   "description below. Now Jev is not open"
+  ],
+  [
+   1720.2,
+   "source, so I was looking for open source"
+  ],
+  [
+   1722.1,
+   "variations of this and I stumbled upon a"
+  ],
+  [
+   1724.6,
+   "very similar model called Leia. In fact,"
+  ],
+  [
+   1727.4,
+   "here the author claimed that they worked"
+  ],
+  [
+   1729.5,
+   "on this literally one year back and then"
+  ],
+  [
+   1731.8,
+   "they published a second paper in"
+  ],
+  [
+   1733.5,
+   "September of last year and they claimed"
+  ],
+  [
+   1735.3,
+   "that Jev basically proposed the exact"
+  ],
+  [
+   1737.5,
+   "same concept. So, maybe this Leia model"
+  ],
+  [
+   1739.6,
+   "is actually the original Jev, but it"
+  ],
+  [
+   1741.6,
+   "just kind of flew under everyone's radar"
+  ],
+  [
+   1743.6,
+   "last year. So, this is also a system one"
+  ],
+  [
+   1745.9,
+   "model where you can give it a list of"
+  ],
+  [
+   1747.7,
+   "multiple choice answers for it to give"
+  ],
+  [
+   1749.7,
+   "confidence scores. And if you look at"
+  ],
+  [
+   1751.5,
+   "their self-reported benchmarks, then you"
+  ],
+  [
+   1753.2,
+   "can see that Leia even performs slightly"
+  ],
+  [
+   1755.1,
+   "better than Jev. It's also a lot faster"
+  ],
+  [
+   1757.7,
+   "and it supports multiple languages and"
+  ],
+  [
+   1759.4,
+   "it's open source under the Apache 2"
+  ],
+  [
+   1761.3,
+   "license. So, here they released three"
+  ],
+  [
+   1763.3,
+   "different models of this. There's the"
+  ],
+  [
+   1764.8,
+   "base model and then there's a"
+  ],
+  [
+   1765.9,
+   "multilingual model and then there's"
+  ],
+  [
+   1767.4,
+   "another model with a higher context"
+  ],
+  [
+   1769.1,
+   "window, which is specialized for these"
+  ],
+  [
+   1771.4,
+   "use cases. If you check out the main"
+  ],
+  [
+   1773.2,
+   "Leia model, this is quite small at only"
+  ],
+  [
+   1775.2,
+   "2.37 GB in size, so this should be able"
+  ],
+  [
+   1778.2,
+   "to fit on most consumer devices. And"
+  ],
+  [
+   1780.2,
+   "then at the top here, if you click on"
+  ],
+  [
+   1781.8,
+   "this GitHub link, it contains all the"
+  ],
+  [
+   1783.7,
+   "instructions on how to install and run"
+  ],
+  [
+   1785.6,
+   "this on your computer. They even provide"
+  ],
+  [
+   1787.6,
+   "a script on how you can fine-tune Leia"
+  ],
+  [
+   1789.4,
+   "on your own specific data, which is"
+  ],
+  [
+   1791.0,
+   "fantastic. If you're interested in"
+  ],
+  [
+   1793.0,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1794.8,
+   "page in the description below. And by"
+  ],
+  [
+   1796.9,
+   "the way, that's not the only open-source"
+  ],
+  [
+   1799.1,
+   "Jev. So, here's another one called"
+  ],
+  [
+   1801.4,
+   "Bespoke Nimble. They basically tried to"
+  ],
+  [
+   1803.7,
+   "reverse engineer how Jev works and they"
+  ],
+  [
+   1805.7,
+   "built a very similar model where you can"
+  ],
+  [
+   1807.8,
+   "just give it a text prompt plus a set of"
+  ],
+  [
+   1810.0,
+   "options and this model would give you"
+  ],
+  [
+   1811.8,
+   "its confidence score for each option."
+  ],
+  [
+   1813.8,
+   "So, what they did was they just took"
+  ],
+  [
+   1815.4,
+   "Qwen 3.5 9B as the base model and they"
+  ],
+  [
+   1817.8,
+   "trained a LoRA adapter on top of it to"
+  ],
+  [
+   1820.0,
+   "deal with such structured decisions. And"
+  ],
+  [
+   1822.2,
+   "if you look at the results of this, then"
+  ],
+  [
+   1823.6,
+   "it actually performs pretty closely to"
+  ],
+  [
+   1825.9,
+   "the Jev model. Note that this is a LoRA"
+  ],
+  [
+   1828.4,
+   "adapter for Qwen 3.5 9B, so you also"
+  ],
+  [
+   1831.8,
+   "need to download this base Qwen model,"
+  ],
+  [
+   1834.4,
+   "which is roughly 20 GB in size. I'm sure"
+  ],
+  [
+   1837.2,
+   "there's also more quantized versions of"
+  ],
+  [
+   1839.0,
+   "this. And then this Bespoke Nimble"
+  ],
+  [
+   1841.1,
+   "adapter is only 193 megabytes in size."
+  ],
+  [
+   1844.4,
+   "So, this should be able to fit on like"
+  ],
+  [
+   1846.0,
+   "mid to high-end GPUs. And then at the"
+  ],
+  [
+   1848.1,
+   "bottom here, it contains all the"
+  ],
+  [
+   1849.6,
+   "instructions on how to download and run"
+  ],
+  [
+   1851.8,
+   "this. So, if you want to try out an"
+  ],
+  [
+   1853.3,
+   "open-source Jev, this might be a good"
+  ],
+  [
+   1855.5,
+   "option. If you're interested in reading"
+  ],
+  [
+   1857.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1859.5,
+   "the description below. Also this week,"
+  ],
+  [
+   1861.5,
+   "OpenAI introduces Astra for law. This"
+  ],
+  [
+   1864.4,
+   "basically takes GPT-6 Astra and"
+  ],
+  [
+   1866.4,
+   "configures it specifically for"
+  ],
+  [
+   1868.1,
+   "professional legal work. Instead of"
+  ],
+  [
+   1870.2,
+   "relying on a general web search, it has"
+  ],
+  [
+   1872.8,
+   "a dedicated legal search index covering"
+  ],
+  [
+   1875.1,
+   "things like US case law, regulations,"
+  ],
+  [
+   1877.8,
+   "court rules, and administrative"
+  ],
+  [
+   1879.7,
+   "decisions. So, a lawyer can just give it"
+  ],
+  [
+   1882.5,
+   "facts of a case and the system can"
+  ],
+  [
+   1884.3,
+   "research relevant authorities, explain"
+  ],
+  [
+   1886.3,
+   "arguments on both sides, draft evidence,"
+  ],
+  [
+   1888.4,
+   "or examine how a particular contract"
+  ],
+  [
+   1890.6,
+   "clause changes the risk of a deal."
+  ],
+  [
+   1892.6,
+   "They're also connecting it to the tools"
+  ],
+  [
+   1894.3,
+   "that law firms already use through"
+  ],
+  [
+   1896.2,
+   "plugins and integrations. Now, if you're"
+  ],
+  [
+   1898.4,
+   "working with legal stuff, then of course"
+  ],
+  [
+   1900.4,
+   "this involves confidential client"
+  ],
+  [
+   1902.6,
+   "information. So, here they claim that"
+  ],
+  [
+   1905.0,
+   "they're offering additional controls"
+  ],
+  [
+   1907.0,
+   "including zero data retention for"
+  ],
+  [
+   1909.3,
+   "eligible customers. So, a very useful"
+  ],
+  [
+   1911.5,
+   "application if you're in the legal"
+  ],
+  [
+   1913.5,
+   "space. If you're interested in reading"
+  ],
+  [
+   1915.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1917.5,
+   "the description below. Also this week,"
+  ],
+  [
+   1919.6,
+   "here's a fun story. So, apparently just"
+  ],
+  [
+   1922.0,
+   "three of these security researchers"
+  ],
+  [
+   1924.5,
+   "managed to break into OpenAI's internal"
+  ],
+  [
+   1926.8,
+   "systems in less than 72 hours. And one"
+  ],
+  [
+   1929.7,
+   "of the most interesting parts is that"
+  ],
+  [
+   1931.4,
+   "they used Anthropic's Claude to help"
+  ],
+  [
+   1933.6,
+   "them do it. So, the researchers are from"
+  ],
+  [
+   1935.7,
+   "a security company called Hacktron and"
+  ],
+  [
+   1938.0,
+   "the attack started in a surprisingly"
+  ],
+  [
+   1939.8,
+   "simple space, the OpenAI community"
+  ],
+  [
+   1942.3,
+   "forum. You see, they discovered a"
+  ],
+  [
+   1944.2,
+   "vulnerability in libheif, which is a"
+  ],
+  [
+   1946.4,
+   "library to process certain types of"
+  ],
+  [
+   1948.5,
+   "images. And specifically, when someone"
+  ],
+  [
+   1950.8,
+   "uploads an image to this forum, it"
+  ],
+  [
+   1953.1,
+   "eventually got passed into this decoder."
+  ],
+  [
+   1955.8,
+   "And it turns out that if you create a"
+  ],
+  [
+   1957.8,
+   "really specially crafted image, which"
+  ],
+  [
+   1960.1,
+   "looks like this, the researchers were"
+  ],
+  [
+   1962.0,
+   "able to trigger a memory bug in the"
+  ],
+  [
+   1963.8,
+   "pipeline and get remote code execution"
+  ],
+  [
+   1966.3,
+   "on the forum server. But this alone"
+  ],
+  [
+   1968.4,
+   "didn't give them access to OpenAI's most"
+  ],
+  [
+   1970.4,
+   "important stuff. The much bigger problem"
+  ],
+  [
+   1972.8,
+   "was a second vulnerability in OpenAI's"
+  ],
+  [
+   1975.2,
+   "single sign-on system. By combining the"
+  ],
+  [
+   1977.7,
+   "previous flaw with this identity flaw,"
+  ],
+  [
+   1980.1,
+   "the researchers say that they could take"
+  ],
+  [
+   1981.7,
+   "over ChatGPT and Codex accounts"
+  ],
+  [
+   1983.8,
+   "belonging to everyone who logged into"
+  ],
+  [
+   1986.4,
+   "the forum, including OpenAI employees."
+  ],
+  [
+   1989.2,
+   "This is where the potential impact"
+  ],
+  [
+   1991.0,
+   "became much larger. You see, these"
+  ],
+  [
+   1992.9,
+   "employee accounts can be connected to"
+  ],
+  [
+   1994.7,
+   "services like GitHub, Slack, email, and"
+  ],
+  [
+   1997.0,
+   "Google Drive. So, compromising one"
+  ],
+  [
+   1998.9,
+   "employee account could potentially"
+  ],
+  [
+   2000.5,
+   "provide access far beyond just ChatGPT"
+  ],
+  [
+   2002.9,
+   "itself. And for your information, here"
+  ],
+  [
+   2005.0,
+   "they say it cost less than $3,000 in"
+  ],
+  [
+   2007.8,
+   "tokens using Claude to find the"
+  ],
+  [
+   2009.9,
+   "vulnerabilities. Now, they reported this"
+  ],
+  [
+   2011.8,
+   "to OpenAI, OpenAI patched the issue, and"
+  ],
+  [
+   2014.8,
+   "they awarded them a $6,500"
+  ],
+  [
+   2017.8,
+   "bounty. Like, seriously? This was all"
+  ],
+  [
+   2020.0,
+   "the money they got? I mean, this"
+  ],
+  [
+   2021.4,
+   "vulnerability could be worth millions."
+  ],
+  [
+   2023.9,
+   "And it's important to note that it"
+  ],
+  [
+   2025.1,
+   "wasn't completely autonomous hacking."
+  ],
+  [
+   2027.1,
+   "So, these experienced researchers were"
+  ],
+  [
+   2029.3,
+   "still guiding the process, but the AI"
+  ],
+  [
+   2031.6,
+   "was able to accelerate their work that"
+  ],
+  [
+   2033.9,
+   "traditionally required really"
+  ],
+  [
+   2035.4,
+   "specialized expertise. So, I think the"
+  ],
+  [
+   2037.8,
+   "bigger story here is that you can just"
+  ],
+  [
+   2039.7,
+   "get an AI model to hack a frontier AI"
+  ],
+  [
+   2042.4,
+   "lab in less than 72 hours, and need to"
+  ],
+  [
+   2045.2,
+   "burn like a few thousand dollars of"
+  ],
+  [
+   2046.7,
+   "tokens. So, it makes you wonder, how"
+  ],
+  [
+   2048.6,
+   "many security holes are there in"
+  ],
+  [
+   2050.7,
+   "everyday apps and software that still"
+  ],
+  [
+   2052.5,
+   "haven't been found yet? And how"
+  ],
+  [
+   2054.0,
+   "widespread are they? Anyway, if you're"
+  ],
+  [
+   2055.9,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2057.5,
+   "to this main page in the description"
+  ],
+  [
+   2059.4,
+   "below. Also this week, MiniMax has"
+  ],
+  [
+   2061.7,
+   "open-sourced their coding harness called"
+  ],
+  [
+   2064.1,
+   "MiniMax Code CLI. This is essentially"
+  ],
+  [
+   2066.8,
+   "the agentic harness around a coding"
+  ],
+  [
+   2068.8,
+   "model. If you're not familiar with the"
+  ],
+  [
+   2070.4,
+   "term, basically the underlying AI model"
+  ],
+  [
+   2073.0,
+   "provides the intelligence and the"
+  ],
+  [
+   2074.5,
+   "thinking, but you can also put it in a"
+  ],
+  [
+   2076.5,
+   "harness which controls how it works. For"
+  ],
+  [
+   2078.8,
+   "example, how it reads files or calls"
+  ],
+  [
+   2081.0,
+   "tools, manages permissions, and keeps"
+  ],
+  [
+   2083.1,
+   "track of progress, and decides what to"
+  ],
+  [
+   2084.8,
+   "do next. In fact, designing a good"
+  ],
+  [
+   2087.1,
+   "harness is just as important as making a"
+  ],
+  [
+   2089.8,
+   "good foundation model. Here you can see"
+  ],
+  [
+   2091.6,
+   "that for this frontier honesty"
+  ],
+  [
+   2093.3,
+   "evaluation, if you pair Minimax code"
+  ],
+  [
+   2095.7,
+   "with Kimiko 3, not only does it"
+  ],
+  [
+   2097.6,
+   "outperform other harnesses, but it also"
+  ],
+  [
+   2100.0,
+   "finishes the task way faster. And then"
+  ],
+  [
+   2102.1,
+   "here's another chart showing the cost of"
+  ],
+  [
+   2103.7,
+   "this. Again, this was able to complete a"
+  ],
+  [
+   2105.6,
+   "lot more tasks than the other harnesses,"
+  ],
+  [
+   2107.6,
+   "plus at a much cheaper cost. So, they've"
+  ],
+  [
+   2109.8,
+   "released a GitHub on this, and down here"
+  ],
+  [
+   2111.8,
+   "it contains all the instructions on how"
+  ],
+  [
+   2113.7,
+   "to download and run this locally on your"
+  ],
+  [
+   2115.9,
+   "computer. Keep in mind, this is just a"
+  ],
+  [
+   2117.6,
+   "harness, so you can pair this with any"
+  ],
+  [
+   2119.4,
+   "model you want. If you're interested in"
+  ],
+  [
+   2121.5,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2123.4,
+   "page in the description below. All"
+  ],
+  [
+   2125.2,
+   "right, next up we have a ton of new"
+  ],
+  [
+   2127.6,
+   "open-source models. I'm just going to"
+  ],
+  [
+   2129.2,
+   "rapid-fire through them. The first one"
+  ],
+  [
+   2131.0,
+   "is Bonsai 2 27B. This is an insanely"
+  ],
+  [
+   2134.5,
+   "compressed model. So, basically what"
+  ],
+  [
+   2136.3,
+   "they did was they took Qwen 3.8 27B, and"
+  ],
+  [
+   2139.6,
+   "they compressed it down like crazy, so"
+  ],
+  [
+   2141.6,
+   "you can even fit this with much lower"
+  ],
+  [
+   2143.3,
+   "memory. You see, normally AI models need"
+  ],
+  [
+   2145.8,
+   "to work with really long decimal"
+  ],
+  [
+   2147.5,
+   "numbers, but here what ternary Bonsai"
+  ],
+  [
+   2150.1,
+   "does is it uses ternary weights, which"
+  ],
+  [
+   2152.5,
+   "means that each number that the AI has"
+  ],
+  [
+   2154.4,
+   "to work with can only be -1, 0, or +1."
+  ],
+  [
+   2157.9,
+   "And this allows them to give it a"
+  ],
+  [
+   2159.2,
+   "dramatically smaller memory footprint"
+  ],
+  [
+   2161.8,
+   "and make it way more efficient. So, for"
+  ],
+  [
+   2163.6,
+   "your reference, the original Qwen 3.87B"
+  ],
+  [
+   2166.4,
+   "is 55.6"
+  ],
+  [
+   2168.3,
+   "GB in size, but here with this new"
+  ],
+  [
+   2170.6,
+   "ternary Bonsai method, they were able to"
+  ],
+  [
+   2172.8,
+   "reduce the total model footprint to only"
+  ],
+  [
+   2175.0,
+   "5.9 GB, which is more than nine times"
+  ],
+  [
+   2178.0,
+   "smaller than the full model. Now, the"
+  ],
+  [
+   2179.7,
+   "awesome thing is if you compare this"
+  ],
+  [
+   2181.5,
+   "across various benchmarks, its"
+  ],
+  [
+   2183.6,
+   "performance is still very similar to the"
+  ],
+  [
+   2186.3,
+   "original full model, even though it's"
+  ],
+  [
+   2188.1,
+   "over like nine times smaller. So, this"
+  ],
+  [
+   2190.0,
+   "is a huge deal. You can now fit one of"
+  ],
+  [
+   2192.0,
+   "the best medium-sized models,"
+  ],
+  [
+   2193.9,
+   "Qwen1.5-27B, on even just a mid-consumer"
+  ],
+  [
+   2196.7,
+   "GPU. Now, on the right sidebar here, if"
+  ],
+  [
+   2198.7,
+   "you click on the Hugging Face link, they"
+  ],
+  [
+   2200.2,
+   "released different versions of this"
+  ],
+  [
+   2201.5,
+   "ternary bonsai 2. There's an MLX version"
+  ],
+  [
+   2204.0,
+   "for Apple devices, or I'm going to click"
+  ],
+  [
+   2206.2,
+   "on this one, and note that they released"
+  ],
+  [
+   2208.1,
+   "different models of various compression"
+  ],
+  [
+   2209.9,
+   "sizes. The Q1 is only 5.95 GB. You can"
+  ],
+  [
+   2213.7,
+   "have a slightly higher quality Q2, which"
+  ],
+  [
+   2215.9,
+   "is still pretty small at only 7.21 GB."
+  ],
+  [
+   2219.1,
+   "If you're interested in reading further,"
+  ],
+  [
+   2220.8,
+   "I'll link to this main page in the"
+  ],
+  [
+   2222.6,
+   "description below. Also this week, we"
+  ],
+  [
+   2224.6,
+   "have another very efficient medium-sized"
+  ],
+  [
+   2226.7,
+   "model called Okami 1.0. If you look at"
+  ],
+  [
+   2229.6,
+   "its performance compared with other"
+  ],
+  [
+   2231.5,
+   "similar medium-sized models, then you"
+  ],
+  [
+   2233.3,
+   "can see across all these agentic"
+  ],
+  [
+   2235.4,
+   "benchmarks, it is on average the best."
+  ],
+  [
+   2238.0,
+   "In fact, for some instances, it's even"
+  ],
+  [
+   2240.2,
+   "able to compete with much larger models"
+  ],
+  [
+   2242.7,
+   "like GPT-5.6 Soul or Qwen1.5-27B Max and"
+  ],
+  [
+   2245.7,
+   "DeepSeek-V4-Pro. And because this is"
+  ],
+  [
+   2247.7,
+   "fairly tiny, this is extremely"
+  ],
+  [
+   2249.7,
+   "efficient. This has like the best"
+  ],
+  [
+   2251.4,
+   "intelligence-to-cost ratio. And for your"
+  ],
+  [
+   2253.4,
+   "information, this is actually a"
+  ],
+  [
+   2254.6,
+   "post-train of Qwen1.5-35B."
+  ],
+  [
+   2257.1,
+   "So, it has the same architecture, it has"
+  ],
+  [
+   2259.0,
+   "35 billion parameters, but when you use"
+  ],
+  [
+   2261.0,
+   "it, only three of them are active. And"
+  ],
+  [
+   2262.8,
+   "not only have they released the model"
+  ],
+  [
+   2264.2,
+   "weights to this, but they also released"
+  ],
+  [
+   2266.1,
+   "the training recipe as well. So, this is"
+  ],
+  [
+   2268.0,
+   "fully open source. They also released a"
+  ],
+  [
+   2270.0,
+   "ton of GGUFs for this, and like the"
+  ],
+  [
+   2272.0,
+   "smallest one is only around 12 GB in"
+  ],
+  [
+   2274.3,
+   "size. If you're interested in reading"
+  ],
+  [
+   2276.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2278.4,
+   "the description below. Also this week,"
+  ],
+  [
+   2280.4,
+   "we have another model called ZGCM-1."
+  ],
+  [
+   2283.5,
+   "And this is a really small model at only"
+  ],
+  [
+   2285.5,
+   "7 billion parameters, and this is"
+  ],
+  [
+   2287.5,
+   "designed for mathematical reasoning and"
+  ],
+  [
+   2289.8,
+   "agentic search. Across various agentic"
+  ],
+  [
+   2292.3,
+   "and reasoning benchmarks, it does"
+  ],
+  [
+   2293.9,
+   "perform quite well. Although note that"
+  ],
+  [
+   2295.8,
+   "they are comparing this with older"
+  ],
+  [
+   2297.4,
+   "generations of models, so they're kind"
+  ],
+  [
+   2299.1,
+   "of cherry-picking here. In terms of its"
+  ],
+  [
+   2300.8,
+   "performance across competitive math"
+  ],
+  [
+   2302.9,
+   "benchmarks, then as you can see, on"
+  ],
+  [
+   2304.8,
+   "average this does rank very well. So, if"
+  ],
+  [
+   2306.8,
+   "you need a fairly small model that can"
+  ],
+  [
+   2308.6,
+   "run on a consumer GPU, which is"
+  ],
+  [
+   2310.5,
+   "specialized for mathematical reasoning,"
+  ],
+  [
+   2312.4,
+   "then this might be a decent open model"
+  ],
+  [
+   2314.3,
+   "to use. In fact, not only have they"
+  ],
+  [
+   2316.1,
+   "released the models to this, but also"
+  ],
+  [
+   2318.1,
+   "the full training pipeline, which is"
+  ],
+  [
+   2319.8,
+   "fantastic. If you're interested in"
+  ],
+  [
+   2321.7,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2323.5,
+   "page in the description below. Also this"
+  ],
+  [
+   2325.9,
+   "week, we have a new robot model called"
+  ],
+  [
+   2328.2,
+   "Odyssey 3. And this is quite a big deal."
+  ],
+  [
+   2331.0,
+   "You see, they are attempting to build"
+  ],
+  [
+   2333.2,
+   "just one foundation robot model that can"
+  ],
+  [
+   2335.8,
+   "understand completely different"
+  ],
+  [
+   2337.2,
+   "machines, including like robot arms,"
+  ],
+  [
+   2339.2,
+   "humanoid robots, autonomous cars,"
+  ],
+  [
+   2341.2,
+   "drones, or even video game agents. The"
+  ],
+  [
+   2343.7,
+   "key idea is instead of training a"
+  ],
+  [
+   2345.6,
+   "completely separate model for every"
+  ],
+  [
+   2348.1,
+   "different robot or every different task,"
+  ],
+  [
+   2350.2,
+   "Odyssey 3 first learns a broad model of"
+  ],
+  [
+   2353.2,
+   "how the world works with a ton of visual"
+  ],
+  [
+   2355.9,
+   "data. In other words, it tries to"
+  ],
+  [
+   2357.3,
+   "understand things like motion, physics,"
+  ],
+  [
+   2359.2,
+   "cause and effect, objects, and other"
+  ],
+  [
+   2361.1,
+   "behaviors before it learns how to"
+  ],
+  [
+   2363.1,
+   "control a specific robot. So, basically"
+  ],
+  [
+   2365.6,
+   "this huge Odyssey 3 world model provides"
+  ],
+  [
+   2368.5,
+   "an understanding of what's happening and"
+  ],
+  [
+   2370.2,
+   "just general knowledge of movement and"
+  ],
+  [
+   2372.1,
+   "physics of the world, and then this"
+  ],
+  [
+   2373.7,
+   "action decoder translates this"
+  ],
+  [
+   2375.5,
+   "understanding into actual motor commands"
+  ],
+  [
+   2377.6,
+   "that can move all these different types"
+  ],
+  [
+   2379.0,
+   "of robots. And as you can see from these"
+  ],
+  [
+   2381.0,
+   "demos, it's pretty impressive. This can"
+  ],
+  [
+   2383.0,
+   "also control humanoid robots and get"
+  ],
+  [
+   2385.3,
+   "them to manipulate different objects."
+  ],
+  [
+   2387.4,
+   "Then here you can see this model being"
+  ],
+  [
+   2389.3,
+   "able to operate drones. They also tested"
+  ],
+  [
+   2392.1,
+   "this with autonomous driving. So, you"
+  ],
+  [
+   2393.9,
+   "can place the same model into an EV, and"
+  ],
+  [
+   2396.8,
+   "with only 20 hours of simulated driving"
+  ],
+  [
+   2399.3,
+   "data, Odyssey 3 could learn how to drive"
+  ],
+  [
+   2402.0,
+   "through the streets of India. And"
+  ],
+  [
+   2403.6,
+   "instead of real robots, you can even"
+  ],
+  [
+   2405.4,
+   "deploy this model to a world simulator"
+  ],
+  [
+   2407.7,
+   "and get it to control, you know, any"
+  ],
+  [
+   2409.5,
+   "type of character or robot like this."
+  ],
+  [
+   2411.8,
+   "So, a pretty fascinating model that can"
+  ],
+  [
+   2413.8,
+   "generalize across a ton of different"
+  ],
+  [
+   2415.6,
+   "devices, robots, and other environments."
+  ],
+  [
+   2418.5,
+   "If you're interested in reading further,"
+  ],
+  [
+   2420.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   2422.0,
+   "description below. And that sums up all"
+  ],
+  [
+   2424.4,
+   "the highlights in AI this week. Let me"
+  ],
+  [
+   2427.3,
+   "know in the comments what you think of"
+  ],
+  [
+   2428.8,
+   "all of this. Which piece of news was"
+  ],
+  [
+   2430.7,
+   "your favorite and which tool are you"
+  ],
+  [
+   2432.8,
+   "most looking forward to trying out? As"
+  ],
+  [
+   2435.6,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2437.9,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2440.8,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2442.8,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2444.8,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2447.1,
+   "just so much happening in the world of"
+  ],
+  [
+   2448.9,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   2451.3,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2453.8,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   2456.1,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2458.8,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2461.0,
+   "that will be in the description below."
+  ],
+  [
+   2463.0,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   2465.1,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Meridian",
@@ -140,7 +4789,7 @@
    "start": 68,
    "end": 159,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a new AI called Meridian by VIGIL. Now this is built on MiniMax H3 and what this does is this can take an existing video and change the camera angle and timing of it. So you just need to input an existing video and Meridian can reconstruct a rough 3D representation of the scene and then regenerate the video from a different camera perspective or movement. So for example, you can orbit around the subject or pan in different directions, change the distance, or even freeze a scene so you can get this bullet time effect. So here are some additional examples for your reference. Now underneath this Meridian uses a geometry system called VGGT Omega to basically estimate the depth of the scene. It uses this to reconstruct a 3D point cloud of the scene like this. And once it has this 3D reconstruction, then you can specify a completely new camera path, then the system can quickly render a rough version of what that scene would look like at this new camera perspective, and then plug it through MiniMax H3 to generate a full high-quality video. So, if you want to like reshoot a video at a different angle, this method gives you ultimate control. Now, here they released everything already, but note that they fine-tuned it on the full MiniMax model, which is like 62 GB in size. Because this is open source, I'm sure there's going to be more quantized versions of this in the future, but if this current base model does fit for you, then down here it contains all the instructions on how to install and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "R2T2",
@@ -150,7 +4799,7 @@
    "start": 159,
    "end": 249,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new open-source real-time transcription model called R2D2. Oh, I mean R2T2. And this can basically turn live speech into text in real time. So, here's a demo of this in action. On the left is GPT Live Transcribe, and then on the right is R2T2, which is open source. >> T Transcribe and GPT Live Transcribe. These models give you two different ways to build the transcription. GPT Transcribe takes a completed file and returns the full transcript. GPT Live Transcribe keeps a live open connection and returns text as the audio arrives. Both models support 57 languages, and they're much better at the parts of transcription that tend to break. >> So, as you can see, this is quite accurate at transcribing audio. It's the exact same transcript that you would get if you used GPT Live Transcribe. And if you look at the word error of this R2T2 versus other transcription models, this has the lowest error rate. Plus, this also has the lowest latency. So, here's a chart showing error rate versus latency. Ideally, you want to be in the lower left corner, and as you can see, the R2T2 models in red are indeed the best in terms of both English and Chinese. Now, on this page, if you click on this GitHub link and you scroll down a bit here it contains all the instructions on how to download and run this locally on your computer. Note that this is fairly tiny at only around 4 GB in size. So this should be able to fit on most consumer GPUs. If you're interested in reading further I'll link to this main page in the description"
   },
   {
    "name": "Jing Dao",
@@ -160,7 +4809,7 @@
    "start": 249,
    "end": 392,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week we have a new generative world simulation called Jing and Dao by XGen Labs. You see most generative world models are basically video generators that only predict what the next frame should look like. But here they're trying to sue simulate an actual persistent world behind those frames. So think of Dao as like the world engine. It stores the shared state of the environment, applies rules and updates what happens when someone takes an action. And it also lets autonomous agents continue doing things even when you're not looking at them. So things can continue moving. You can have NPCs and other moving parts. And then Jing is like the experience model. It takes the underlying world and generates what a particular character should see and experience from their own point of view. So think of Dao as like the game engine and Jing as like the camera looking into that simulation. The key idea here is persistence. So if you leave an area, well this Dao model is able to keep track of everything. So when you go back to that area everything remains consistent. Plus the awesome thing is this is open-ended which means you can continue generating a world for an unlimited duration. Of course subject to your compute constraints. Whereas other world models can only generate a few seconds or at most a minute. In fact if you compare these XGen models against other competitors like VO3 or Genie 3, you can see that this has the most features. And this is the only one that has a world state management system. In other words it's kind of like a game engine which is the Dao model. So it can keep track of everything including the environment and the movements or interactions of other characters or objects in the simulation. And because we have this down model that keeps track of everything, now you can have multiple players all in the same environment. So, for example, here we have the perspective of three different characters all in the same environment, and notice how everything remains consistent. Now, currently this is just a research preview, but they have released the code to the Jenga model. So, if you click on this GitHub link, and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Note that for the video generation, this is based off of the best video model out there, MiniMax H3. It's quite large. They basically"
   },
   {
    "name": "Dream RSI",
@@ -170,7 +4819,7 @@
    "start": 392,
    "end": 516,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google released a really interesting project called Dream RSI, Recursive Self-Improvement Through Evolving Worlds. Now, this probably isn't what you're thinking. This isn't like a self-improving AI that just gets better and better by itself. Instead, this is a really interesting experiment that gets an AI agent to improve the way it searches for solutions without normally changing the underlying AI model at all. So, normally, if you want an AI to get better, you might retrain the model or use reinforcement learning. But, what Dream RSI does instead is it lets the agent learn from the entire history of its own previous searches. Every time it explores a problem, it creates what the researchers call a discovery tree, which looks like this. Think of it as like a giant map showing everything it tried before, which branches worked, which ones failed, and what result it got. And once this map exists, then the system can replay thousands of these search trees without actually running them again. Basically, the AI is kind of dreaming about what would happen if it had pursued different branches. It generates improved versions of how it would search through these trees, and then it tests them against all other existing records, and then it deploys whichever strategy works best and then the cycle repeats. You keep looping this again, it generates another discovery tree, etc. etc. If you look at these benchmarks on like mathematical optimization compared with other recursive improving systems, then you can see that Dream RSI on average performs the best. In terms of GPU kernel engineering, you can see that Dream RSI is able to achieve comparable results while using over two times fewer generations compared to other methods. So, that's a really condensed summary of what this Dream RSI is. It's not like the underlying Gemini model magically rewriting itself, right? It's model weight and its architecture stays fixed, but what improves is the strategy surrounding the model. How it explores, how it allocates compute, and how it decides what is worth pursuing. Now, at the top here, they've released a full technical paper on this. So, if you're interested in digging deeper, I will link to this main page in the description below. Also this week,"
   },
   {
    "name": "Gemini 3.8 Live",
@@ -180,7 +4829,7 @@
    "start": 516,
    "end": 636,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google releases their latest real-time AI voice model, Gemini 3.8 Live and 3.8 Live Extended Thinking. Here, they're trying to make AI voice sound less like a robotic voice interface and more like an actual agent which you can continuously talk to and work with. So, the base Gemini 3.8 Live model is the faster and cheaper model designed for large-scale deployment, whereas this extended thinking model is a more powerful version for tasks that require deeper multi-step reasoning. Both can handle live audio and also visual stuff like images or videos. It can also call different tools like web search, all at the same time. In fact, one of the biggest changes is that the model doesn't have to stop speaking when it needs to do something in the background. It can call tools or APIs or do other stuff while also continue talking with you and then incorporate the results from all these tool calls when they're ready. So, it's basically able to reason and do stuff and speak at the same time. And this enables a much more fluid and natural conversation. Another cool thing is instead of you needing to manually specify the language, this model can automatically detect and transition between 97 supported languages. This also supports live visual inputs, so you can point a camera at something and ask the model things in almost real time. And if you look at this benchmark comparing other live voices like GPT live Astra and also Grok voice, then you can see that the new Gemini 3.8 live models have similar performance. But here's why it's such a big deal. If you look at the cost of this, then Gemini 3.8 live is many times cheaper than Grok voice or GPT live, making it the most cost-efficient frontier live voice model we have right now. The awesome thing is they've already released this, so it's available in the Gemini and Google AI Studio, and it's also available for everyone in search live as well as the Gemini app. A very nice release from Google. If you're interested in reading further, I'll link to this main page in the description below. Also this week, Alibaba releases Qwen 3.8 OmniFlash."
   },
   {
    "name": "Qwen 3.8 Omni Flash",
@@ -190,7 +4839,7 @@
    "start": 636,
    "end": 746,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is basically a multimodal model that not only takes in text prompts, but you can also feed it audio, images, and video for it to understand. So it's really great for working with multimedia. For example, you can get it to analyze and identify segments in videos or create transcripts, and it can easily handle this. And because this is a flash model, this is also incredibly fast. You can even stream this in real time. For example, you can just turn on your camera and then ask it things about the scene, and as you can see, it's able to understand and render everything in real time. Or here, you can upload a video and get it to break it down into the characters, camera movement, composition, dialogue, sound, etc. So this is a super flexible tool. And this has a massive 1 million token context window, so you can input roughly an hour of video or over 10 hours of audio. And And you look at these benchmarks measuring its multimodal capabilities, it's also incredibly impressive. So, the dark gray bar is Gemini 3.8 flash. For most of these instances in terms of audiovisual understanding and interaction, you can see that it even beats Gemini 3.8 flash. Here are more benchmarks in terms of audio reasoning and speech recognition. Again, for most of these, it beats Gemini 3.8 flash. It's also insanely cheap. So, if you use this through their API, then the cost per hour of video or audio input is like than Gemini flash. Now, currently, this Qwen 3.8 Omni flash is available via the Qwen 1 AI platform, where you'll need to subscribe to a token plan. This is one of the cheapest and most efficient omnimodal models out there. So, if you need an AI to work with a ton of audio, images, or video files, this might be one of the best options to use. Hopefully, they will also open source this in the future. For now, if you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Qwen 3.8 Live Translate",
@@ -200,7 +4849,7 @@
    "start": 746,
    "end": 840,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And that's not the only Qwen that was released this week. So, they also released Qwen 3.8 live translate. This is basically a real-time AI interpreter designed for actual conversations. You can feed it live audio or even video, and it can translate the conversation into a transcript while people are still talking. The cool thing is this can also do voice cloning. So, in addition to the transcript, this can also make people speak out a different language with the same voice. >> Wukong, aren't you able to summon wind and rain? Please bring them a rain of sweet rain. Save the people of this region. >> Oh, you can make it rain? I've been praying for so many days, BUT IT HASN'T RAINED, and you think you can? >> It's able to separate different speakers and label who said what, as you can see here. Another cool feature about this is you can even feed it video or images to use as additional info. Now, this supports 60 input languages and can output 29 spoken languages. And as you can see from these tests on faithfulness, fluency, and conciseness, then on average, this new Quan model has a much higher win rate than other competitors like Seed Live Interpret, GPT Real-time, and Gemini Live. The same goes for translation quality. This new Quan model scores the highest, and it's also very fast and accurate. So, in terms of latency and error rate, it's lowest among the models. Now, currently, they've only released this via API. Plus, if you click on this button, you can try their online demo. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Needle 3",
@@ -210,7 +4859,7 @@
    "start": 927,
    "end": 1027,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Model called Needle 3 that's designed to run directly on tiny devices like phones, watches, or even microcontrollers. The crazy thing is this entire AI model is only 8 to 29 megabytes. Keep in mind even like the smallest language models out there are currently like dozens of gigabytes in size. So this is incredibly tiny. And this is built on their simple attention network which is kind of different from transformer models. Now the full model ranges from 29 million to 121 million parameters, but one set of weights contains multiple smaller models inside it. Basically this model can turn on only two layers or up to 20 layers depending on how much compute your device has. So they call this intelligence laddering. A tiny microcontroller might run just a few layers while a more powerful phone or a Raspberry Pi could use more layers without needing completely separate models for every device. And the efficiency here is crazy. Here they say that Needle 3 beats models that are 10 times its size on mobile tool calling benchmarks. Now as a super tiny model this ain't meant to be frontier intelligence, but this can do simple things like controlling small devices. For example you can use this for smart home devices and prompt it to turn on or off lights. Or you can also add this to household robots and of course your smartphone, wearables, AR glasses, etc. So if you're interested in setting this up at the bottom of this page it contains all the instructions on how to download and run this on your device. And it supports all these devices and operating systems. If you're interested in reading further I'll link to this main page in the description below. Also this week ZAI published a really interesting blog. So here's a really"
   },
   {
    "name": "ZAI infra",
@@ -220,7 +4869,7 @@
    "start": 1027,
    "end": 1196,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Cool example of how they used AI to improve the infrastructure that actually runs their models. It's quite long and technical, but basically when they needed to deploy their latest GLM 5.3 flash, they were working with a cluster of over 100,000 Chinese-made accelerators, I suspect from Huawei. Now, GLM 5.3 flash is quite a new architecture with multimodal capabilities and around a million token context window. So, it's not easy to deploy something like this on a cluster of accelerators at this scale. Normally, getting a completely new inference system to run efficiently on like hundreds of thousands of GPUs would require a team of specialized engineers spending weeks digging through kernels, memory bottlenecks, communication problems, and a ton of different bugs. But instead, for Z AI, a huge amount of this optimization work was just done by an AI infrastructure agent powered by GLM 5.3. Basically, engineers gave the agent access to the code along with extremely detailed feedback from tests, logs, execution traces, benchmarks, profiling tools, etc. The trick is it has to be extremely detailed. So, instead of telling the AI the system got slower, they needed to show exactly where time was being spent, which calculation was producing the wrong results, and under what conditions a particular optimization helped or hurt. They called this approach dense feedback, and this allowed the AI agent to operate more like a scientist. It would repeatedly form hypotheses, change the code, test the result, and then decide what to try next. One example involved a bug that became worse with extremely long contexts, but the agent was able to trace it down to lower precision math inside a kernel and help fix it. They're also able to get this agent to optimize this decode kernel to speed it up by 1.71 times. There's a ton of other technical fixes that they documented here. The most ridiculous thing is they were able to optimize this and deploy the model into these hundreds of thousands of GPUs for users to use in less than 2 weeks. Now, it's important to note that this isn't like fully autonomous or recursive self-improvement. Humans still need to choose the goals and design the testing environment, and also define safety boundaries, and also give really detailed feedback so the infra agent can accurately pinpoint underlying issues. But, it's just incredibly impressive that they were able to do all of this in"
   },
   {
    "name": "Xiaomi realtime RL",
@@ -230,7 +4879,7 @@
    "start": 1196,
    "end": 1287,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, that was Z AI, but here's an even cooler insight from Xiaomi. So, they are doing something that we almost never get to see from a frontier AI lab. They're actually publicly streaming the reinforcement learning process of their upcoming model Mimo V2.6 while the models are still being trained. So, if you go to this page, which I'll link to in the description below, you can actually see the model being trained in real time. And the scale of this run is enormous. This is pretty crazy. Currently, the cost is like over $1.6 million. The scale is massive. So, each training step processes almost 3 billion tokens. And currently, at the time of this recording, they have processed almost 48 billion tokens for their latest Pro model. And you can see the training batch size and the rollouts over here. You can see in real time how the model's performance improves on various benchmarks like Deep Sweep across time as the model undergoes reinforcement learning. For example, when it first started, the Pro model only scored 58 for Deep Sweep. Right now, it's at 67, which is edging very close to the top open models out there. Same with Automation Bench. You can see the performance gradually improving over each training round. You can see the different types of prompts that were used per training run. So, it's broken down into coding, general, cybersecurity, etc. So, a super insightful dashboard that's actually showing the training results of their latest model in real-time. You never get to see this type of stuff with the closed frontier models. If you're interested in digging deeper, I'll link to this page in the description below."
   },
   {
    "name": "In context learning",
@@ -240,7 +4889,7 @@
    "start": 1287,
    "end": 1386,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have a really interesting project called in-context robot learning, and they released a framework called GPT policy. The idea here is to get a robot to learn a task just from watching a human do it without retraining the robot model. So, it's basically in-context learning for robots. So, you can give it a video of a human doing a task or even a robot doing a task, or you can give it an image showing what the finished task should look like, or even give it feedback from previous failed attempts, and you can feed this information into a general-purpose vision-language model such as GPT-6 Astra or basically any model with vision capabilities. And with this framework, it'll get the robot model to attempt to learn and demonstrate this task. So, here are some real-world examples. Without watching the human video, the robot model was not able to pick up this red towel. But after watching a human video, it was able to succeed in two out of three attempts. Or here's another example where without watching any videos on how to unscrew a bottle cap, it fails 100% of its attempts. But after watching a video on how to unscrew a bottle cap, it's able to succeed two out of three times. And this is really important because with this framework, you don't need to retrain the robot model on a new task, which would require a ton of time, compute, and cost. Instead, you just need to show the robot a video demonstration of the task, and it can kind of learn on the fly or in context. At the top of the page, they've released the code to this. So, if you click on this code button, and you scroll down a bit, here it contains all the instructions on how you can download and run on framework yourself. If you're interested in reading further, I'll link to this main page in the description below. Also this week, GPT-6 Astra just"
   },
   {
    "name": "Decrypting German enigma",
@@ -250,7 +4899,7 @@
    "start": 1386,
    "end": 1497,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Helped crack an encrypted German Enigma message from World War II that had apparently remained unsolved for more than 80 years. So here's what the original message looks like. This message was sent by the German army during World War II and it was encrypted using this Enigma machine. This is the famous encryption system used by the Nazis. The encrypted message was only 82 characters long, but nobody had confirmed a solution for it. Well, this team decided to give this message to GPT-6 Astra and the impressive part is that they I didn't just guess the answer. It basically carried out an entire cryptoanalysis investigation. Astra searched through historical archives and compared different transcriptions where some of the original letters were unclear, looked for clues in related messages, and built its own Enigma simulator, as you can see over here. It wrote code to search through possible machine settings, ran experiments in parallel, and after roughly 10 hours of work, it was able to decrypt the message. Now the plain text was pretty ordinary. The sender was essentially saying they are in rows now, asking for instructions on which route to go to, and requesting an immediate reply by radio. Now this wasn't completely autonomous, so the author chose the target and supplied crucial information. The author had to also guide the overall investigation, but Astra handled a large amount of the actual technical work. Now they ain't claiming that they broke this Enigma encryption for the first time. We figured out how Enigma works for a long time already, but it's about recovering this one historical message whose correct key has been lost for 85 years. So no one was able to decrypt this exact message. Anyway, a pretty interesting read if you're into historical research and cryptoanalysis. If you're interested in reading further, I'll link to this main page in the description below. Also"
   },
   {
    "name": "Jev",
@@ -260,7 +4909,7 @@
    "start": 1497,
    "end": 1718,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This week we have a completely new AI model called Jev, and this was founded by a former OpenAI researcher who helped with the reinforcement learning methods behind ChatGPT. But instead of another language model, he built a completely different model called Jev, and here's how it works. You see, they call this a system one model. Now system one thinking is like fast, intuitive, and instant thinking as opposed to system two thinking, which is more like slow, step-by-step reasoning, which is what you see with the frontier large language models today. So this is meant to make decisions fast and pretty much instantly. So normally if you want to get GPT to make a decision, well, it can take a while to think through everything and generate its answer one word at a time, which of course takes time and compute. And there's a possibility that it might hallucinate. Well, Jev skips all of that. In fact, you need to define the possible answers ahead of time. And what Jev does is it just gives you the probabilities or the confidence scores for each of these answers based on your prompt. So for example, if you give it an email and you ask it which department should this be sent to, it would output its confidence score for each department almost instantly. And of course, the one with the highest confidence is the answer. In fact, they say that it typically responds in around 70 to 500 milliseconds. And because it can answer multiple questions about the same information in parallel, one call can actually potentially make many decisions at once. Now under the hood, they used a completely training method which they called reinforcement learning for calibrated decisions. And the goal here is to make Jev's output, in other words, its confident numbers actually mean something. So when it gives you an 80% probability of something, you would expect it to be correct 80% of the time. And this lets programs do something really useful, which is you can get it to automatically accept decisions when Jev is highly confident, like over 95%. But for like lower probability cases you might need to get a human or a frontier model to review further. So this is very different. This isn't replacing chat GPT. You can't really get it to write an essay or do some deep research. Instead, this is designed to function in software to make fast decisions about structured data. For example, like which option is"
   },
   {
    "name": "Laya",
@@ -270,7 +4919,7 @@
    "start": 1718,
    "end": 1796,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Source, so I was looking for open source variations of this and I stumbled upon a very similar model called Leia. In fact, here the author claimed that they worked on this literally one year back and then they published a second paper in September of last year and they claimed that Jev basically proposed the exact same concept. So, maybe this Leia model is actually the original Jev, but it just kind of flew under everyone's radar last year. So, this is also a system one model where you can give it a list of multiple choice answers for it to give confidence scores. And if you look at their self-reported benchmarks, then you can see that Leia even performs slightly better than Jev. It's also a lot faster and it supports multiple languages and it's open source under the Apache 2 license. So, here they released three different models of this. There's the base model and then there's a multilingual model and then there's another model with a higher context window, which is specialized for these use cases. If you check out the main Leia model, this is quite small at only 2.37 GB in size, so this should be able to fit on most consumer devices. And then at the top here, if you click on this GitHub link, it contains all the instructions on how to install and run this on your computer. They even provide a script on how you can fine-tune Leia on your own specific data, which is fantastic. If you're interested in reading further, I'll link to this main page in the description below. And by"
   },
   {
    "name": "Nimble",
@@ -280,7 +4929,7 @@
    "start": 1796,
    "end": 1860,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "The way, that's not the only open-source Jev. So, here's another one called Bespoke Nimble. They basically tried to reverse engineer how Jev works and they built a very similar model where you can just give it a text prompt plus a set of options and this model would give you its confidence score for each option. So, what they did was they just took Qwen 3.5 9B as the base model and they trained a LoRA adapter on top of it to deal with such structured decisions. And if you look at the results of this, then it actually performs pretty closely to the Jev model. Note that this is a LoRA adapter for Qwen 3.5 9B, so you also need to download this base Qwen model, which is roughly 20 GB in size. I'm sure there's also more quantized versions of this. And then this Bespoke Nimble adapter is only 193 megabytes in size. So, this should be able to fit on like mid to high-end GPUs. And then at the bottom here, it contains all the instructions on how to download and run this. So, if you want to try out an open-source Jev, this might be a good option. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "Astra for Law",
@@ -290,7 +4939,7 @@
    "start": 1860,
    "end": 1918,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "OpenAI introduces Astra for law. This basically takes GPT-6 Astra and configures it specifically for professional legal work. Instead of relying on a general web search, it has a dedicated legal search index covering things like US case law, regulations, court rules, and administrative decisions. So, a lawyer can just give it facts of a case and the system can research relevant authorities, explain arguments on both sides, draft evidence, or examine how a particular contract clause changes the risk of a deal. They're also connecting it to the tools that law firms already use through plugins and integrations. Now, if you're working with legal stuff, then of course this involves confidential client information. So, here they claim that they're offering additional controls including zero data retention for eligible customers. So, a very useful application if you're in the legal space. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "OpenAI hacked",
@@ -300,7 +4949,7 @@
    "start": 1918,
    "end": 2060,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, apparently just three of these security researchers managed to break into OpenAI's internal systems in less than 72 hours. And one of the most interesting parts is that they used Anthropic's Claude to help them do it. So, the researchers are from a security company called Hacktron and the attack started in a surprisingly simple space, the OpenAI community forum. You see, they discovered a vulnerability in libheif, which is a library to process certain types of images. And specifically, when someone uploads an image to this forum, it eventually got passed into this decoder. And it turns out that if you create a really specially crafted image, which looks like this, the researchers were able to trigger a memory bug in the pipeline and get remote code execution on the forum server. But this alone didn't give them access to OpenAI's most important stuff. The much bigger problem was a second vulnerability in OpenAI's single sign-on system. By combining the previous flaw with this identity flaw, the researchers say that they could take over ChatGPT and Codex accounts belonging to everyone who logged into the forum, including OpenAI employees. This is where the potential impact became much larger. You see, these employee accounts can be connected to services like GitHub, Slack, email, and Google Drive. So, compromising one employee account could potentially provide access far beyond just ChatGPT itself. And for your information, here they say it cost less than $3,000 in tokens using Claude to find the vulnerabilities. Now, they reported this to OpenAI, OpenAI patched the issue, and they awarded them a $6,500 bounty. Like, seriously? This was all the money they got? I mean, this vulnerability could be worth millions. And it's important to note that it wasn't completely autonomous hacking. So, these experienced researchers were still guiding the process, but the AI was able to accelerate their work that traditionally required really specialized expertise. So, I think the bigger story here is that you can just get an AI model to hack a frontier AI lab in less than 72 hours, and need to burn like a few thousand dollars of tokens. So, it makes you wonder, how many security holes are there in everyday apps and software that still haven't been found yet? And how widespread are they? Anyway, if you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Minimax code",
@@ -310,7 +4959,7 @@
    "start": 2060,
    "end": 2124,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Open-sourced their coding harness called MiniMax Code CLI. This is essentially the agentic harness around a coding model. If you're not familiar with the term, basically the underlying AI model provides the intelligence and the thinking, but you can also put it in a harness which controls how it works. For example, how it reads files or calls tools, manages permissions, and keeps track of progress, and decides what to do next. In fact, designing a good harness is just as important as making a good foundation model. Here you can see that for this frontier honesty evaluation, if you pair Minimax code with Kimiko 3, not only does it outperform other harnesses, but it also finishes the task way faster. And then here's another chart showing the cost of this. Again, this was able to complete a lot more tasks than the other harnesses, plus at a much cheaper cost. So, they've released a GitHub on this, and down here it contains all the instructions on how to download and run this locally on your computer. Keep in mind, this is just a harness, so you can pair this with any model you want. If you're interested in reading further, I'll link to this main page in the description below. All"
   },
   {
    "name": "Bonsai 2 27B",
@@ -320,7 +4969,7 @@
    "start": 2124,
    "end": 2223,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Right, next up we have a ton of new open-source models. I'm just going to rapid-fire through them. The first one is Bonsai 2 27B. This is an insanely compressed model. So, basically what they did was they took Qwen 3.8 27B, and they compressed it down like crazy, so you can even fit this with much lower memory. You see, normally AI models need to work with really long decimal numbers, but here what ternary Bonsai does is it uses ternary weights, which means that each number that the AI has to work with can only be -1, 0, or +1. And this allows them to give it a dramatically smaller memory footprint and make it way more efficient. So, for your reference, the original Qwen 3.87B is 55.6 GB in size, but here with this new ternary Bonsai method, they were able to reduce the total model footprint to only 5.9 GB, which is more than nine times smaller than the full model. Now, the awesome thing is if you compare this across various benchmarks, its performance is still very similar to the original full model, even though it's over like nine times smaller. So, this is a huge deal. You can now fit one of the best medium-sized models, Qwen1.5-27B, on even just a mid-consumer GPU. Now, on the right sidebar here, if you click on the Hugging Face link, they released different versions of this ternary bonsai 2. There's an MLX version for Apple devices, or I'm going to click on this one, and note that they released different models of various compression sizes. The Q1 is only 5.95 GB. You can have a slightly higher quality Q2, which is still pretty small at only 7.21 GB. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we"
   },
   {
    "name": "Occamy",
@@ -330,7 +4979,7 @@
    "start": 2223,
    "end": 2279,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have another very efficient medium-sized model called Okami 1.0. If you look at its performance compared with other similar medium-sized models, then you can see across all these agentic benchmarks, it is on average the best. In fact, for some instances, it's even able to compete with much larger models like GPT-5.6 Soul or Qwen1.5-27B Max and DeepSeek-V4-Pro. And because this is fairly tiny, this is extremely efficient. This has like the best intelligence-to-cost ratio. And for your information, this is actually a post-train of Qwen1.5-35B. So, it has the same architecture, it has 35 billion parameters, but when you use it, only three of them are active. And not only have they released the model weights to this, but they also released the training recipe as well. So, this is fully open source. They also released a ton of GGUFs for this, and like the smallest one is only around 12 GB in size. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "ZGCM",
@@ -340,7 +4989,7 @@
    "start": 2279,
    "end": 2325,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And this is a really small model at only 7 billion parameters, and this is designed for mathematical reasoning and agentic search. Across various agentic and reasoning benchmarks, it does perform quite well. Although note that they are comparing this with older generations of models, so they're kind of cherry-picking here. In terms of its performance across competitive math benchmarks, then as you can see, on average this does rank very well. So, if you need a fairly small model that can run on a consumer GPU, which is specialized for mathematical reasoning, then this might be a decent open model to use. In fact, not only have they released the models to this, but also the full training pipeline, which is fantastic. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "Odyssey 3",
@@ -350,7 +4999,299 @@
    "start": 2325,
    "end": 2466,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new robot model called Odyssey 3. And this is quite a big deal. You see, they are attempting to build just one foundation robot model that can understand completely different machines, including like robot arms, humanoid robots, autonomous cars, drones, or even video game agents. The key idea is instead of training a completely separate model for every different robot or every different task, Odyssey 3 first learns a broad model of how the world works with a ton of visual data. In other words, it tries to understand things like motion, physics, cause and effect, objects, and other behaviors before it learns how to control a specific robot. So, basically this huge Odyssey 3 world model provides an understanding of what's happening and just general knowledge of movement and physics of the world, and then this action decoder translates this understanding into actual motor commands that can move all these different types of robots. And as you can see from these demos, it's pretty impressive. This can also control humanoid robots and get them to manipulate different objects. Then here you can see this model being able to operate drones. They also tested this with autonomous driving. So, you can place the same model into an EV, and with only 20 hours of simulated driving data, Odyssey 3 could learn how to drive through the streets of India. And instead of real robots, you can even deploy this model to a world simulator and get it to control, you know, any type of character or robot like this. So, a pretty fascinating model that can generalize across a ton of different devices, robots, and other environments. If you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341392,
+  "results": [
+   {
+    "does": "Geometry-guided video-to-video model that reshoots existing videos from new camera paths and timing, built on MiniMax-H3 and VGGT-Omega.",
+    "said": "Shows orbiting, panning, zooming and freezing scenes for bullet-time effects from a single video or image. Says it reconstructs a 3D point cloud, previews the new camera path, then regenerates high-quality video via MiniMax-H3.",
+    "category": "Video",
+    "tags": [
+     "video-to-video",
+     "camera control",
+     "3d reconstruction",
+     "novel view synthesis",
+     "bullet time"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Open-source append-only streaming ASR model that transcribes live speech to text in real time with configurable low latency.",
+    "said": "Shows side-by-side demo matching GPT-Live-Transcribe accuracy on English and Mandarin clips. Says it has lowest word error rate and lowest latency versus other transcription models.",
+    "category": "Voice & Speech",
+    "tags": [
+     "speech-to-text",
+     "streaming asr",
+     "real-time transcription",
+     "low latency",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generative world simulation pairing DAO persistent world engine that tracks state and rules with JING egocentric experience model rendering each character's view.",
+    "said": "Says DAO keeps NPCs and objects moving and consistent when you leave and return, unlike frame-only video generators. Shows JING as camera into simulation generating first-person views from shared world state.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "persistent simulation",
+     "egocentric view",
+     "game engine",
+     "npc simulation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Research system where agents replay accumulated discovery trees in a simulated world to improve search policies without retraining the underlying model.",
+    "said": "Says it turns past search history into a replay simulator for near-zero-cost dreaming over alternative branches. Shows discovery trees mapping tried branches, successes and failures to guide better exploration.",
+    "category": "Research & Science",
+    "tags": [
+     "recursive self-improvement",
+     "agent search",
+     "discovery tree",
+     "replay simulator",
+     "exploration policy"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Real-time live dialogue models handling audio and vision conversation while calling tools in parallel without stopping speech.",
+    "said": "Says base model is faster and cheaper for scale, Extended Thinking handles deeper multi-step reasoning. Shows it speaking continuously while calling web search and other tools in background and incorporating results.",
+    "category": "Voice & Speech",
+    "tags": [
+     "live voice agent",
+     "real-time dialogue",
+     "multimodal",
+     "tool calling",
+     "parallel reasoning"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Native full-modal flash model understanding text, image, audio and video for agentic multimedia analysis and creation tasks.",
+    "said": "Shows real-time camera Q&A and video breakdown into characters, camera movement, composition, dialogue and sound. Says 1M context fits about an hour of video or 10+ hours audio and benchmarks rival Gemini Flash.",
+    "category": "LLM & Chat",
+    "tags": [
+     "multimodal llm",
+     "audio video understanding",
+     "real-time streaming",
+     "1m context",
+     "video analysis"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Real-time simultaneous interpretation model translating live audio or video across 60 input languages with speaker separation and voice cloning.",
+    "said": "Shows dubbed speech preserving speaker voice and labeled transcripts while people still talk. Says latency dropped to 2.3s and it uses video or images plus long context for names and terms.",
+    "category": "Voice & Speech",
+    "tags": [
+     "live translation",
+     "simultaneous interpretation",
+     "voice cloning",
+     "speaker diarization",
+     "60 languages"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Tiny 8-29 MB foundation model for phones, wearables and microcontrollers using laddered sub-networks from 2 to 20 layers in one binary.",
+    "said": "Says it beats models 10x its size on mobile tool calling and matches larger models on extraction despite 29M-121M parameters. Shows choosing layer count by device compute, from microcontroller to phone or Raspberry Pi.",
+    "category": "LLM & Chat",
+    "tags": [
+     "tiny model",
+     "on-device llm",
+     "microcontroller",
+     "tool calling",
+     "intelligence laddering"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "AI infrastructure agent powered by GLM 5.3 that built and optimized inference infrastructure for deploying GLM models at large cluster scale.",
+    "said": "Says agent did much optimization normally taking specialized engineers weeks on kernels, memory and communication bottlenecks. Shows giving it code, logs, traces, benchmarks and profiling tools for 100,000-accelerator deployment.",
+    "category": "Agents & Automation",
+    "tags": [
+     "inference infrastructure",
+     "ai agent",
+     "glm 5.3",
+     "cluster optimization",
+     "recursive self-improvement"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Public live dashboard streaming reinforcement learning training metrics for Xiaomi's upcoming MiMo-V2.6 Pro and Flash models.",
+    "said": "Shows live trainer logs with cost over $1.6M, nearly 3B tokens per step and 48B tokens processed. Says Pro model's DeepSweep score rose from 58 to 67 during RL so far.",
+    "category": "Research & Science",
+    "tags": [
+     "reinforcement learning",
+     "live training metrics",
+     "mimo v2.6",
+     "rl dashboard",
+     "benchmarks"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Framework letting robots learn tasks in-context from human videos, goal images or failure feedback fed to a vision-language model without retraining.",
+    "said": "Shows robot failing to pick red towel or unscrew bottle cap without video, then succeeding 2 of 3 towel attempts after watching human demo. Says any vision-capable VLM can be used.",
+    "category": "Robotics",
+    "tags": [
+     "robot learning",
+     "in-context learning",
+     "vision-language model",
+     "human demo video",
+     "gpt-policy"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "GPT-6 Astra agent investigation that decrypted an 82-letter 1941 German Enigma message unsolved for over 80 years.",
+    "said": "Shows Astra searching archives, comparing transcriptions, building Enigma simulator and writing search code in parallel. Says after roughly 10 hours it recovered the key and ordinary plaintext.",
+    "category": "Research & Science",
+    "tags": [
+     "enigma decryption",
+     "cryptoanalysis",
+     "ai agent investigation",
+     "gpt-6 astra",
+     "historical archives"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "System-one decision model that instantly returns calibrated probabilities over predefined answers instead of generating text autoregressively.",
+    "said": "Says unlike slow autoregressive LLMs, Jev skips generation and hallucination risk by scoring preset options from a prompt. Shows fast intuitive decisions for automation where answers must be defined ahead of time.",
+    "category": "Agents & Automation",
+    "tags": [
+     "system one model",
+     "fast decisions",
+     "probability scoring",
+     "non-autoregressive",
+     "automation"
+    ],
+    "access": "waitlist"
+   },
+   {
+    "does": "Open-source multilingual system-one decision engine scoring predefined choices with calibrated probabilities in a single fast forward pass.",
+    "said": "Says self-reported benchmarks beat Jev slightly while being faster and supporting 100+ languages. Shows three Apache-2 models including 2.37GB main model, multilingual and longer-context variants.",
+    "category": "Agents & Automation",
+    "tags": [
+     "system one model",
+     "multilingual decisions",
+     "probability scoring",
+     "open-source",
+     "33ms inference"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Open-source LoRA adapter for Qwen3.5-9B that scores confidence for predefined options from a text prompt like Jev.",
+    "said": "Says it performs pretty closely to Jev in results despite being a reverse-engineered LoRA. Shows needing roughly 20GB base Qwen plus 193MB adapter, fitting mid to high-end GPUs.",
+    "category": "Agents & Automation",
+    "tags": [
+     "system one model",
+     "lora adapter",
+     "qwen 3.5 9b",
+     "confidence scoring",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "GPT-6 Astra configured for legal work with dedicated case-law search, firm workflow tools and confidential client controls.",
+    "said": "Shows researching authorities, explaining both sides, drafting evidence and analyzing contract clause risk from case facts. Says it connects to existing firm tools and offers zero data retention for eligible customers.",
+    "category": "Productivity",
+    "tags": [
+     "legal ai",
+     "case law search",
+     "contract analysis",
+     "gpt-6 astra",
+     "law firms"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Security research report chaining a libheif heap overflow and SSO misconfiguration to compromise OpenAI employee accounts and internal repositories.",
+    "said": "Says three Hacktron researchers used Claude to break in within 72 hours via crafted forum image upload. Shows chaining forum RCE with SSO flaw to take over ChatGPT and Codex accounts and open internal PR.",
+    "category": "Research & Science",
+    "tags": [
+     "security research",
+     "openai hack",
+     "sso vulnerability",
+     "heap overflow",
+     "penetration testing"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Open-source agentic coding harness and local runtime with terminal UI, CLI and SDKs controlling tools, files and permissions for any model.",
+    "said": "Says pairing it with a frontier model outperformed other harnesses on honesty evaluation, finishing faster and cheaper while completing more tasks. Shows local GitHub install instructions and bring-your-own-key use with any model.",
+    "category": "Coding",
+    "tags": [
+     "coding agent",
+     "agentic harness",
+     "terminal cli",
+     "open-source",
+     "bring your own key"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Ternary-compressed 27B multimodal model based on Qwen3.8 retaining near-full performance in a 5.9GB footprint using -1, 0, +1 weights.",
+    "said": "Says original Qwen is 55.6GB but Bonsai shrinks it over 9x to 5.9GB with similar benchmark performance. Shows ternary weights enabling much lower memory local running.",
+    "category": "LLM & Chat",
+    "tags": [
+     "ternary compression",
+     "27b model",
+     "qwen3.8",
+     "local inference",
+     "5.9gb"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Efficient 35B image-text agentic model post-trained from Qwen with only 3B active parameters and strong intelligence-to-cost ratio.",
+    "said": "Says it averages best among similar medium models on agentic benchmarks and sometimes rivals much larger models. Shows fully open weights, training recipe and GGUFs with smallest around 12GB.",
+    "category": "LLM & Chat",
+    "tags": [
+     "agentic model",
+     "35b moe",
+     "image-text-to-text",
+     "open-source",
+     "gguf"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Fully open small foundation model specialized for mathematical reasoning and agentic search that runs on consumer GPUs.",
+    "said": "Says it ranks well on competitive math and agentic benchmarks, though comparisons use older models and may cherry-pick. Shows released models plus full training pipeline for a decent small open math model.",
+    "category": "LLM & Chat",
+    "tags": [
+     "math reasoning",
+     "agentic search",
+     "7b model",
+     "open-source",
+     "consumer gpu"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Foundation world model learning physics, motion and cause-effect from visual data then decoding actions for robots, cars, drones and game agents.",
+    "said": "Shows controlling humanoids and other machines from one shared world model instead of separate models per robot. Says action decoder translates general physics understanding into specific motor commands across embodiments.",
+    "category": "Robotics",
+    "tags": [
+     "foundation world model",
+     "robot control",
+     "physical intelligence",
+     "humanoid robots",
+     "action decoder"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

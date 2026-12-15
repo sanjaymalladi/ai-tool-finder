@@ -99,18 +99,3667 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/Ji4amrxrzVM/hqdefault.jpg",
  "view_count": 1563028,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "Folks, I can finally say we got GPT-6"
+  ],
+  [
+   3.3,
+   "before GTA 6. So, GPT-6 Astra is out and"
+  ],
+  [
+   7.6,
+   "it's an absolute freak. In this video,"
+  ],
+  [
+   10.0,
+   "we're going to go over all the"
+  ],
+  [
+   11.2,
+   "ridiculous things that it can do, plus"
+  ],
+  [
+   13.4,
+   "we're going to go over its specs,"
+  ],
+  [
+   14.9,
+   "benchmarks, performance, and more. Let's"
+  ],
+  [
+   17.3,
+   "jump right in. Now, to show you how"
+  ],
+  [
+   19.4,
+   "capable GPT-6 is, I'm going to put it"
+  ],
+  [
+   21.8,
+   "through a series of really diverse and"
+  ],
+  [
+   24.0,
+   "challenging tests. Now, you could use it"
+  ],
+  [
+   26.0,
+   "on the online chat interface, but to"
+  ],
+  [
+   27.9,
+   "really make use of its full potential,"
+  ],
+  [
+   29.8,
+   "it's much better to use it via the"
+  ],
+  [
+   31.9,
+   "ChatGPT desktop app or what's previously"
+  ],
+  [
+   34.4,
+   "known as Codex. Here, you can get agents"
+  ],
+  [
+   36.8,
+   "to work on multiple projects at once,"
+  ],
+  [
+   38.8,
+   "and each project can live locally on"
+  ],
+  [
+   40.6,
+   "your computer. So, it can work on"
+  ],
+  [
+   42.4,
+   "multiple persistent files. So, that's"
+  ],
+  [
+   44.5,
+   "mainly what I'm going to show you in"
+  ],
+  [
+   45.7,
+   "this video. First, let's test its"
+  ],
+  [
+   47.6,
+   "physics understanding and ray tracing"
+  ],
+  [
+   49.4,
+   "capabilities. Now, the frontier models"
+  ],
+  [
+   51.4,
+   "can already code something like this up"
+  ],
+  [
+   53.6,
+   "from scratch without any external"
+  ],
+  [
+   55.3,
+   "libraries, so we got to step up the"
+  ],
+  [
+   57.1,
+   "difficulty. Here's my prompt. Make a ray"
+  ],
+  [
+   59.4,
+   "tracing simulation of a bullet piercing"
+  ],
+  [
+   61.7,
+   "through a water balloon, making the"
+  ],
+  [
+   63.3,
+   "balloon pop and the water bursting,"
+  ],
+  [
+   65.3,
+   "deforming from the original shape,"
+  ],
+  [
+   66.8,
+   "eventually falling to the ground. Make"
+  ],
+  [
+   68.8,
+   "it look as realistic and physically"
+  ],
+  [
+   70.4,
+   "accurate as possible. The animation must"
+  ],
+  [
+   72.6,
+   "meet the following requirements, allow"
+  ],
+  [
+   74.7,
+   "me to freeze the animation at any point"
+  ],
+  [
+   76.4,
+   "in time and view the scene from any"
+  ],
+  [
+   78.2,
+   "angle. Add different sliders for bullet"
+  ],
+  [
+   80.2,
+   "speed, balloon size, lighting, gravity,"
+  ],
+  [
+   82.2,
+   "and other parameters. The most important"
+  ],
+  [
+   84.3,
+   "part here is do not use 3.js or any"
+  ],
+  [
+   87.2,
+   "external web libraries. I want to test"
+  ],
+  [
+   89.6,
+   "its physics understanding, so it needs"
+  ],
+  [
+   91.5,
+   "to code this up completely from scratch."
+  ],
+  [
+   93.7,
+   "Now, if you just prompt it up to here,"
+  ],
+  [
+   95.7,
+   "it's going to give you a pretty mediocre"
+  ],
+  [
+   97.9,
+   "result. So, here's a nice prompt hack I"
+  ],
+  [
+   100.0,
+   "like to use to make it look way better."
+  ],
+  [
+   102.4,
+   "For each iteration, use a separate"
+  ],
+  [
+   104.1,
+   "critic agent to take screenshots of the"
+  ],
+  [
+   106.2,
+   "scene from different angles and evaluate"
+  ],
+  [
+   108.2,
+   "its realism and physics accuracy. It"
+  ],
+  [
+   110.4,
+   "should provide a score from 0 to 10."
+  ],
+  [
+   112.8,
+   "Eight or above means it looks very"
+  ],
+  [
+   114.8,
+   "convincing, exactly like a real shot."
+  ],
+  [
+   116.9,
+   "Loop until the critic gives a score of"
+  ],
+  [
+   119.4,
+   "eight or higher. Below that, the builder"
+  ],
+  [
+   121.8,
+   "gets the issue list and tries again up"
+  ],
+  [
+   124.1,
+   "to three rounds. Let's crank this up to"
+  ],
+  [
+   126.2,
+   "ultra and then press run. All right,"
+  ],
+  [
+   128.4,
+   "here's what I got. It first worked for"
+  ],
+  [
+   130.2,
+   "32 minutes and here's the cool part"
+  ],
+  [
+   132.6,
+   "about it. So, it finished building the"
+  ],
+  [
+   135.0,
+   "interface and then now it's using the"
+  ],
+  [
+   137.1,
+   "critic agent to take screenshots and"
+  ],
+  [
+   139.2,
+   "rate the overall scene. So, you can see"
+  ],
+  [
+   141.2,
+   "for round one it gave it a score of 4.7."
+  ],
+  [
+   144.5,
+   "If we didn't use this critic agent in"
+  ],
+  [
+   146.2,
+   "our prompt, then it's just going to stop"
+  ],
+  [
+   147.9,
+   "there and it's going to give you a"
+  ],
+  [
+   149.1,
+   "pretty bad result. So, next it gave you"
+  ],
+  [
+   151.1,
+   "a list of ranked fixes and then now it's"
+  ],
+  [
+   153.8,
+   "generating the second version and then"
+  ],
+  [
+   155.7,
+   "it's using the critic agent again to"
+  ],
+  [
+   157.9,
+   "assess round two. For round two, it gave"
+  ],
+  [
+   160.2,
+   "it a score of six out of 10. Still not"
+  ],
+  [
+   162.6,
+   "above eight, so here is a list of ranked"
+  ],
+  [
+   164.9,
+   "issues and then it revised the app"
+  ],
+  [
+   166.9,
+   "further and then here is round three."
+  ],
+  [
+   169.1,
+   "Still not above eight, it just gave it a"
+  ],
+  [
+   170.7,
+   "score of 6.5, but we did set it to a"
+  ],
+  [
+   173.3,
+   "maximum of three rounds, so this is the"
+  ],
+  [
+   176.1,
+   "final round. And afterwards, it gives us"
+  ],
+  [
+   178.5,
+   "this app. And indeed, we have a bullet"
+  ],
+  [
+   181.1,
+   "piercing through a water balloon. I can"
+  ],
+  [
+   183.1,
+   "set like the bullet speed, the balloon"
+  ],
+  [
+   185.2,
+   "diameter. So, let's make this a bit"
+  ],
+  [
+   187.5,
+   "bigger. I can also adjust the impact"
+  ],
+  [
+   189.3,
+   "height, gravity, surface tension, spray"
+  ],
+  [
+   191.3,
+   "density. Let's make this maximum spray"
+  ],
+  [
+   194.0,
+   "and let's drag the timeline. So, indeed,"
+  ],
+  [
+   196.5,
+   "we first have a bullet piercing through"
+  ],
+  [
+   198.8,
+   "the water balloon. That is so cool. Let"
+  ],
+  [
+   201.4,
+   "me show you this at a different angle."
+  ],
+  [
+   203.0,
+   "Let's crank up the light intensity. Let"
+  ],
+  [
+   205.0,
+   "me show you the piercing motion. Wow,"
+  ],
+  [
+   207.9,
+   "that is pretty cool. Next, let's play"
+  ],
+  [
+   210.5,
+   "this and it should fall to the ground."
+  ],
+  [
+   213.2,
+   "Very cool. We can also view this from a"
+  ],
+  [
+   215.0,
+   "different perspective, so here's the"
+  ],
+  [
+   216.8,
+   "side perspective. Here is a long bullet,"
+  ],
+  [
+   219.3,
+   "which looks like this. Here is above,"
+  ],
+  [
+   221.8,
+   "which looks like this. If I freeze the"
+  ],
+  [
+   223.7,
+   "frame here, you can see the bullet"
+  ],
+  [
+   225.6,
+   "actually piercing through the blob of"
+  ],
+  [
+   227.7,
+   "water. And then I can also adjust the"
+  ],
+  [
+   230.4,
+   "light intensity, so here is lowest"
+  ],
+  [
+   233.0,
+   "intensity. Here is highest intensity. I"
+  ],
+  [
+   235.4,
+   "can also adjust the light direction."
+  ],
+  [
+   237.5,
+   "Here's a view from below. Very cool. So,"
+  ],
+  [
+   240.5,
+   "there you go. Here is a pretty decent"
+  ],
+  [
+   242.6,
+   "looking simulation of a bullet piercing"
+  ],
+  [
+   245.1,
+   "through a water balloon. All coded from"
+  ],
+  [
+   247.2,
+   "scratch without any external libraries."
+  ],
+  [
+   249.4,
+   "Now, the thing I don't like about the"
+  ],
+  [
+   251.0,
+   "GPT app is that it doesn't actually show"
+  ],
+  [
+   253.2,
+   "me the usage stats for my chat. So, I"
+  ],
+  [
+   255.8,
+   "can't really show you like how many"
+  ],
+  [
+   257.1,
+   "tokens it used, but this did work for"
+  ],
+  [
+   259.2,
+   "like 32 minutes and I'm running several"
+  ],
+  [
+   262.0,
+   "concurrent sessions at once. So, my best"
+  ],
+  [
+   264.6,
+   "guess is that this used around 3 to 4%"
+  ],
+  [
+   267.7,
+   "of my weekly usage limit. All right,"
+  ],
+  [
+   269.9,
+   "next let's get it to code up a video"
+  ],
+  [
+   271.8,
+   "game. Now, you might have seen some"
+  ],
+  [
+   273.4,
+   "impressive demos of first-person shooter"
+  ],
+  [
+   275.2,
+   "games or racing games created by GPT-6."
+  ],
+  [
+   277.5,
+   "This ain't actually that impressive"
+  ],
+  [
+   279.7,
+   "because well, there's not much"
+  ],
+  [
+   281.0,
+   "articulation or animation going on. The"
+  ],
+  [
+   283.2,
+   "gun is just a rigid object, so it's"
+  ],
+  [
+   284.8,
+   "actually very easy to make a"
+  ],
+  [
+   286.4,
+   "first-person shooter. Instead, I'm going"
+  ],
+  [
+   288.1,
+   "to show you a much harder demo of video"
+  ],
+  [
+   290.1,
+   "game where we actually get a character"
+  ],
+  [
+   291.7,
+   "to move. So, there has to be"
+  ],
+  [
+   292.8,
+   "articulation and different animations."
+  ],
+  [
+   294.8,
+   "Here's my prompt. You are a world-class"
+  ],
+  [
+   296.9,
+   "game developer. Make a procedural 3D"
+  ],
+  [
+   299.2,
+   "game in Unreal Engine. The user controls"
+  ],
+  [
+   301.6,
+   "this character in third-person point of"
+  ],
+  [
+   303.5,
+   "view. So, I just linked it to this model"
+  ],
+  [
+   306.0,
+   "of a character on Sketchfab. Right now,"
+  ],
+  [
+   307.9,
+   "it's just a 3D model. We also need to"
+  ],
+  [
+   309.8,
+   "articulate and add appropriate"
+  ],
+  [
+   311.4,
+   "animations. So, back to my prompt, she's"
+  ],
+  [
+   313.4,
+   "able to sprint and jump really high"
+  ],
+  [
+   315.2,
+   "leaping across rooftops like a ninja."
+  ],
+  [
+   317.6,
+   "You need to add appropriate animations"
+  ],
+  [
+   319.0,
+   "for the character. Look for relevant"
+  ],
+  [
+   320.8,
+   "animations in Mixamo and map them onto"
+  ],
+  [
+   323.4,
+   "the character. So, Mixamo is another 3D"
+  ],
+  [
+   325.5,
+   "site where there are a ton of"
+  ],
+  [
+   327.1,
+   "pre-existing animations which you can"
+  ],
+  [
+   328.9,
+   "use to animate your characters. So,"
+  ],
+  [
+   330.4,
+   "things from like walking, running,"
+  ],
+  [
+   332.2,
+   "dancing, and fighting. If you're not"
+  ],
+  [
+   333.9,
+   "able to download the assets because it"
+  ],
+  [
+   335.6,
+   "requires a login, you can use the"
+  ],
+  [
+   336.9,
+   "Playwright Chrome extension to open my"
+  ],
+  [
+   338.9,
+   "current Chrome session where I'm already"
+  ],
+  [
+   340.7,
+   "logged in. The environment should be a"
+  ],
+  [
+   342.5,
+   "procedural ancient Chinese Imperial"
+  ],
+  [
+   344.4,
+   "setting. See the attached photo for"
+  ],
+  [
+   346.3,
+   "inspiration. I gave it this photo which"
+  ],
+  [
+   348.3,
+   "I just generated with Nano Banana."
+  ],
+  [
+   350.2,
+   "Generate all assets in Blender via MCP."
+  ],
+  [
+   353.5,
+   "So, on Blender, I already installed the"
+  ],
+  [
+   355.8,
+   "Blender MCP and I'm going to click on"
+  ],
+  [
+   357.8,
+   "connect to MCP server so that it's"
+  ],
+  [
+   360.0,
+   "available on this local port for any AI"
+  ],
+  [
+   362.4,
+   "agent to connect to. And then"
+  ],
+  [
+   363.8,
+   "afterwards, render them procedurally in"
+  ],
+  [
+   366.2,
+   "Unreal Engine. Make it look as detailed,"
+  ],
+  [
+   368.1,
+   "realistic, and grandiose as possible"
+  ],
+  [
+   370.4,
+   "like a AAA video game with impressive"
+  ],
+  [
+   372.8,
+   "graphics and effects. The game should be"
+  ],
+  [
+   374.5,
+   "playable within Unreal Engine. And then"
+  ],
+  [
+   376.5,
+   "again, here is my critic agent hack."
+  ],
+  [
+   378.9,
+   "After each completed attempt, a separate"
+  ],
+  [
+   381.5,
+   "critic agent takes its own screenshots"
+  ],
+  [
+   383.7,
+   "from several viewpoints and zoom levels"
+  ],
+  [
+   385.8,
+   "and scores the game design and"
+  ],
+  [
+   387.5,
+   "aesthetics from zero to 10. Over 0.85"
+  ],
+  [
+   390.2,
+   "means AAA quality. A pass is over 8.5"
+  ],
+  [
+   393.7,
+   "with zero errors. Below that, the"
+  ],
+  [
+   395.4,
+   "builder gets the ranked issue list and"
+  ],
+  [
+   396.9,
+   "tries again up to four rounds. All"
+  ],
+  [
+   399.7,
+   "right, so it worked for an hour and 26"
+  ],
+  [
+   401.9,
+   "minutes. Afterwards, it has successfully"
+  ],
+  [
+   404.2,
+   "downloaded the characters and then it"
+  ],
+  [
+   406.0,
+   "has added some running and airborne"
+  ],
+  [
+   408.0,
+   "poses and connected the movement to"
+  ],
+  [
+   410.2,
+   "Unreal. And as you can see here, it's"
+  ],
+  [
+   412.3,
+   "already spawning the character and all"
+  ],
+  [
+   414.3,
+   "the buildings and other assets in Unreal"
+  ],
+  [
+   416.3,
+   "Engine. And then afterwards, it is using"
+  ],
+  [
+   419.0,
+   "the separate critic agent to take"
+  ],
+  [
+   420.9,
+   "screenshots at different angles and give"
+  ],
+  [
+   422.6,
+   "it a score. It looks kind of blank with"
+  ],
+  [
+   424.6,
+   "overly metallic roofs, repetitive"
+  ],
+  [
+   426.7,
+   "layout, crude distant mountains, etc."
+  ],
+  [
+   428.8,
+   "etc. And then afterwards, it receives a"
+  ],
+  [
+   431.6,
+   "ranked list of things to fix and it"
+  ],
+  [
+   433.8,
+   "proceeds to generate the second"
+  ],
+  [
+   436.1,
+   "revision. After finishing the revision,"
+  ],
+  [
+   438.4,
+   "you can see it does look slightly"
+  ],
+  [
+   440.2,
+   "better. Now, it's going through the"
+  ],
+  [
+   441.9,
+   "critic agent again for round two. And"
+  ],
+  [
+   444.4,
+   "here it gave it a score of 5.8. Still"
+  ],
+  [
+   446.9,
+   "below 8.5, so it needs to loop again and"
+  ],
+  [
+   449.8,
+   "make it look even better. I'm going to"
+  ],
+  [
+   451.8,
+   "fast forward a bit to the final round"
+  ],
+  [
+   454.1,
+   "where the critic gave it a score of 6.3."
+  ],
+  [
+   457.3,
+   "Still below our target of 8.5. I could"
+  ],
+  [
+   460.2,
+   "keep looping this further, but I gave it"
+  ],
+  [
+   461.8,
+   "a maximum of four rounds, so it's going"
+  ],
+  [
+   463.9,
+   "to stop there. Now, this still didn't"
+  ],
+  [
+   465.6,
+   "look very nice, especially the character"
+  ],
+  [
+   467.4,
+   "animations, and that's the challenge of"
+  ],
+  [
+   469.4,
+   "making this game. So, I wrote, \"The"
+  ],
+  [
+   471.0,
+   "character animations look horrible. Use"
+  ],
+  [
+   473.0,
+   "better animations from Mixamo for"
+  ],
+  [
+   475.0,
+   "sprinting and jumping as if the"
+  ],
+  [
+   476.5,
+   "character is leaning forward like a"
+  ],
+  [
+   478.0,
+   "ninja and moving very quickly. Again,"
+  ],
+  [
+   480.3,
+   "use a separate critic agent to assess"
+  ],
+  [
+   482.6,
+   "how good this looks for up to four"
+  ],
+  [
+   484.9,
+   "rounds. Also, add more effects and"
+  ],
+  [
+   486.8,
+   "elements for camera motion when I move"
+  ],
+  [
+   488.8,
+   "the character around. It should look"
+  ],
+  [
+   490.4,
+   "visually impressive and not just a rigid"
+  ],
+  [
+   492.6,
+   "3D animation.\" And then for the game"
+  ],
+  [
+   494.3,
+   "mechanics, she kind of jumps way too"
+  ],
+  [
+   496.0,
+   "high, so I wrote, \"One jump should not"
+  ],
+  [
+   497.8,
+   "be so high, but allow me to chain"
+  ],
+  [
+   499.2,
+   "multiple jumps together in midair. The"
+  ],
+  [
+   501.3,
+   "running and jumping animations should"
+  ],
+  [
+   502.7,
+   "occur two times faster.\" And then I also"
+  ],
+  [
+   504.8,
+   "prompted it to add more epic camera"
+  ],
+  [
+   506.5,
+   "effects like shake or motion blur, add"
+  ],
+  [
+   508.8,
+   "more movement to the environment like"
+  ],
+  [
+   510.3,
+   "wind or mist. \"It should be an infinite"
+  ],
+  [
+   512.5,
+   "Imperial Palace generated procedurally."
+  ],
+  [
+   514.9,
+   "Make the lighting a bit more epic and"
+  ],
+  [
+   516.4,
+   "realistic. Add more variations to the"
+  ],
+  [
+   518.6,
+   "buildings.\" All right, so we went on for"
+  ],
+  [
+   520.3,
+   "like 4 hours, but afterwards, here is"
+  ],
+  [
+   522.9,
+   "what the game looks like. It even added"
+  ],
+  [
+   524.5,
+   "a cute little goal here where I need to"
+  ],
+  [
+   526.2,
+   "collect these floating icons throughout"
+  ],
+  [
+   528.0,
+   "the city. So, let's collect this one."
+  ],
+  [
+   530.6,
+   "Everything works, so I can walk and run"
+  ],
+  [
+   533.1,
+   "around. I can chain jumps together to"
+  ],
+  [
+   535.5,
+   "jump across rooftops. Everything looks"
+  ],
+  [
+   537.6,
+   "very beautiful. You can see there still"
+  ],
+  [
+   539.9,
+   "are some errors. For example, some"
+  ],
+  [
+   541.7,
+   "building floors are kind of"
+  ],
+  [
+   543.2,
+   "disconnected. Some of the lanterns are"
+  ],
+  [
+   545.0,
+   "also disconnected, but overall, this is"
+  ],
+  [
+   547.2,
+   "not bad. And then for your reference,"
+  ],
+  [
+   549.1,
+   "here is the wireframe only, which looks"
+  ],
+  [
+   551.7,
+   "like this. You can see this is quite"
+  ],
+  [
+   553.6,
+   "complicated. Here is the solid view with"
+  ],
+  [
+   556.1,
+   "lighting only. So, not bad. In just 4"
+  ],
+  [
+   558.6,
+   "hours, it was able to generate quite a"
+  ],
+  [
+   560.8,
+   "decent-looking game where it can animate"
+  ],
+  [
+   562.5,
+   "this character. It can generate the"
+  ],
+  [
+   564.3,
+   "entire scene procedurally in Unreal"
+  ],
+  [
+   566.2,
+   "Engine. Now, again, because I'm using"
+  ],
+  [
+   568.3,
+   "the ChatGPT app, I can't actually see"
+  ],
+  [
+   570.4,
+   "the usage stats for this session, but it"
+  ],
+  [
+   572.0,
+   "worked for around 4 hours, and my guess"
+  ],
+  [
+   574.8,
+   "is it used roughly 10% of my weekly"
+  ],
+  [
+   577.6,
+   "usage limit. Now, GPT-6 is incredibly"
+  ],
+  [
+   580.5,
+   "good at computer use. That means it can"
+  ],
+  [
+   582.9,
+   "just work directly within your browser"
+  ],
+  [
+   585.2,
+   "or different apps on your computer. It"
+  ],
+  [
+   586.9,
+   "can click and drag stuff. You can get it"
+  ],
+  [
+   588.9,
+   "to automatically fill out tax forms like"
+  ],
+  [
+   591.0,
+   "this, or you can also get it to work"
+  ],
+  [
+   593.1,
+   "directly in Microsoft Office and edit"
+  ],
+  [
+   595.4,
+   "files like this. Now, this is kind of"
+  ],
+  [
+   597.6,
+   "easy, so let me show you an even more"
+  ],
+  [
+   599.5,
+   "challenging example. I'm going to get it"
+  ],
+  [
+   601.2,
+   "to use computer use to control my"
+  ],
+  [
+   602.8,
+   "browser and go to photopea.com, which is"
+  ],
+  [
+   605.1,
+   "like an online Photoshop, and then get"
+  ],
+  [
+   606.9,
+   "it to create a blank canvas and draw out"
+  ],
+  [
+   609.1,
+   "the attached image, which looks like"
+  ],
+  [
+   611.2,
+   "this. Make it as detailed and faithful"
+  ],
+  [
+   613.6,
+   "as possible to the original image. So,"
+  ],
+  [
+   615.9,
+   "here's a time-lapse of this in action."
+  ],
+  [
+   618.0,
+   "It's actually going inside photopea.com"
+  ],
+  [
+   620.4,
+   "and then, you know, drawing out this"
+  ],
+  [
+   622.2,
+   "image brush by brush. So, you can see"
+  ],
+  [
+   624.7,
+   "how capable its computer use"
+  ],
+  [
+   626.8,
+   "capabilities are. It's not controlling"
+  ],
+  [
+   628.7,
+   "this with code. It's actually using its"
+  ],
+  [
+   630.6,
+   "cursor and drawing out everything each"
+  ],
+  [
+   632.6,
+   "stroke at a time. Now, I'm"
+  ],
+  [
+   634.0,
+   "fast-forwarding this, but this took only"
+  ],
+  [
+   636.0,
+   "like 20 minutes. Now, honestly, drawing"
+  ],
+  [
+   638.0,
+   "something out is kind of easy because"
+  ],
+  [
+   639.7,
+   "it's just kind of matching the"
+  ],
+  [
+   641.0,
+   "configuration of pixels, so let's make"
+  ],
+  [
+   643.6,
+   "this even harder. I'm going to get it to"
+  ],
+  [
+   645.3,
+   "use computer use to go to this site,"
+  ],
+  [
+   648.1,
+   "which basically allows me to create"
+  ],
+  [
+   649.5,
+   "sprite animations frame by frame. And"
+  ],
+  [
+   651.6,
+   "then, I'm going to get it to create"
+  ],
+  [
+   652.8,
+   "sprite animations based on this"
+  ],
+  [
+   654.7,
+   "reference character attached. Generate"
+  ],
+  [
+   656.8,
+   "the following actions, each four frames,"
+  ],
+  [
+   659.2,
+   "and save each as a GIF file. Running,"
+  ],
+  [
+   661.0,
+   "jumping, slashing his sword. It must be"
+  ],
+  [
+   663.3,
+   "consistent and faithful to the attached"
+  ],
+  [
+   665.3,
+   "image. All right, so here's a It's"
+  ],
+  [
+   666.8,
+   "actually going inside photopea.com and"
+  ],
+  [
+   669.3,
+   "then, you know, drawing out this image"
+  ],
+  [
+   671.4,
+   "brush by brush. So, you can see how"
+  ],
+  [
+   673.8,
+   "capable its computer use capabilities"
+  ],
+  [
+   676.3,
+   "are. It's not controlling this with"
+  ],
+  [
+   677.9,
+   "code. It's actually using its cursor and"
+  ],
+  [
+   680.1,
+   "drawing out everything each stroke at a"
+  ],
+  [
+   682.0,
+   "time. And then, after jumping, we have"
+  ],
+  [
+   684.2,
+   "slashing his sword. And this took around"
+  ],
+  [
+   687.0,
+   "40 minutes, but as you can see"
+  ],
+  [
+   688.5,
+   "afterwards, it has given me these three"
+  ],
+  [
+   690.9,
+   "animations of the character. Now, again,"
+  ],
+  [
+   692.6,
+   "drawing stuff on a canvas is kind of"
+  ],
+  [
+   694.9,
+   "easy. So, let's increase the difficulty"
+  ],
+  [
+   696.9,
+   "even more. I'm going to get it to use"
+  ],
+  [
+   698.8,
+   "computer use and then go to this site,"
+  ],
+  [
+   701.6,
+   "which is just a virtual online piano,"
+  ],
+  [
+   703.7,
+   "and I can click on these keys here"
+  ],
+  [
+   708.7,
+   "to play the notes. Set visible keys to"
+  ],
+  [
+   711.1,
+   "max. So, sometimes over here in"
+  ],
+  [
+   713.5,
+   "settings, if it's not set to max, then"
+  ],
+  [
+   715.9,
+   "you get fewer keys. So, I need to set it"
+  ],
+  [
+   717.8,
+   "to the max number of keys and then"
+  ],
+  [
+   719.3,
+   "compose a fast-paced piano solo in the"
+  ],
+  [
+   721.8,
+   "style of Chopin around a minute long and"
+  ],
+  [
+   724.6,
+   "play it by pressing the keys on this"
+  ],
+  [
+   726.7,
+   "online keyboard. So, the challenge here"
+  ],
+  [
+   729.0,
+   "is first it needs to compose this song,"
+  ],
+  [
+   730.8,
+   "but it doesn't just play the song in a"
+  ],
+  [
+   732.2,
+   "DAW. It needs to actually play out the"
+  ],
+  [
+   734.5,
+   "song live by pressing the keys"
+  ],
+  [
+   736.9,
+   "sequentially, and the timing of each key"
+  ],
+  [
+   739.3,
+   "press has to be correct in order for"
+  ],
+  [
+   741.2,
+   "this to sound good. So, there's also a"
+  ],
+  [
+   742.8,
+   "dimension of time here. Let's see what"
+  ],
+  [
+   745.0,
+   "it does. All right, so first it's"
+  ],
+  [
+   747.1,
+   "spending a few minutes trying to figure"
+  ],
+  [
+   749.3,
+   "out how to actually press the keys on"
+  ],
+  [
+   751.1,
+   "the keyboard, how record its"
+  ],
+  [
+   752.6,
+   "performance. First, it presses record"
+  ],
+  [
+   754.7,
+   "and then I think it's just a short"
+  ],
+  [
+   756.2,
+   "rehearsal."
+  ],
+  [
+   759.8,
+   "And then after learning how this thing"
+  ],
+  [
+   761.3,
+   "works, here is its final performance."
+  ],
+  [
+   769.0,
+   ">> [music]"
+  ],
+  [
+   774.2,
+   "[music]"
+  ],
+  [
+   781.4,
+   "[music]"
+  ],
+  [
+   792.6,
+   "[music]"
+  ],
+  [
+   797.1,
+   "[music]"
+  ],
+  [
+   805.7,
+   "[music]"
+  ],
+  [
+   810.2,
+   "[music]"
+  ],
+  [
+   814.8,
+   "[music]"
+  ],
+  [
+   821.4,
+   "[music]"
+  ],
+  [
+   824.2,
+   ">> And I must say I am very impressed by"
+  ],
+  [
+   826.8,
+   "this. This actually sounds like a legit"
+  ],
+  [
+   829.2,
+   "classical piano solo. And this was"
+  ],
+  [
+   831.4,
+   "really quick. So, it only took like 7"
+  ],
+  [
+   833.4,
+   "minutes. If you do any kind of content"
+  ],
+  [
+   835.5,
+   "creation, definitely check out Luma, the"
+  ],
+  [
+   837.7,
+   "sponsor of this video. Think of it as an"
+  ],
+  [
+   839.8,
+   "agentic AI workspace that can work"
+  ],
+  [
+   841.9,
+   "alongside you through your entire"
+  ],
+  [
+   843.8,
+   "creative process, instead of just giving"
+  ],
+  [
+   845.8,
+   "you the result of a single prompt. For"
+  ],
+  [
+   847.8,
+   "example, let's say I want to create an"
+  ],
+  [
+   850.0,
+   "entire marketing campaign for a new"
+  ],
+  [
+   852.0,
+   "product. Instead of jumping between a"
+  ],
+  [
+   853.7,
+   "bunch of different AI tools, I can just"
+  ],
+  [
+   855.6,
+   "get Luma agents to autonomously do"
+  ],
+  [
+   857.5,
+   "everything. It can develop the concept,"
+  ],
+  [
+   859.5,
+   "generate the visuals, and shape the"
+  ],
+  [
+   861.0,
+   "project all within the same workspace."
+  ],
+  [
+   863.5,
+   "What makes it especially interesting"
+  ],
+  [
+   865.1,
+   "thing is that its Luma agents"
+  ],
+  [
+   866.5,
+   "understands things like motion, physics,"
+  ],
+  [
+   868.6,
+   "and 3D space. Rather than completely"
+  ],
+  [
+   870.9,
+   "taking over the creative process, you"
+  ],
+  [
+   872.8,
+   "can continuously guide the agent, change"
+  ],
+  [
+   875.0,
+   "direction, and refine the results as you"
+  ],
+  [
+   877.1,
+   "work. And one of the most powerful"
+  ],
+  [
+   878.8,
+   "features is Luma skills. You can"
+  ],
+  [
+   881.4,
+   "basically create reusable skills for"
+  ],
+  [
+   883.9,
+   "workflows you do all the time."
+  ],
+  [
+   885.6,
+   "Basically, you give Luma a set of"
+  ],
+  [
+   887.6,
+   "instructions once, and then you can run"
+  ],
+  [
+   889.5,
+   "that same workflow on different assets"
+  ],
+  [
+   891.7,
+   "whenever you want. For example, I can"
+  ],
+  [
+   893.6,
+   "create a skill where I input any product"
+  ],
+  [
+   895.7,
+   "photo and it'll output some UGC videos"
+  ],
+  [
+   898.3,
+   "of an influencer talking about the"
+  ],
+  [
+   900.1,
+   "product. Or here's another example of a"
+  ],
+  [
+   902.1,
+   "skill where I can upload the product"
+  ],
+  [
+   904.0,
+   "photo and it'll drop it into water like"
+  ],
+  [
+   906.5,
+   "this. Luma basically gives you an"
+  ],
+  [
+   908.5,
+   "intelligent creative co-pilot that can"
+  ],
+  [
+   910.7,
+   "consolidate all your creative workflows"
+  ],
+  [
+   912.8,
+   "into one place. Whether you're creating"
+  ],
+  [
+   915.0,
+   "marketing campaigns, branded content,"
+  ],
+  [
+   917.0,
+   "product visuals, or social media"
+  ],
+  [
+   918.8,
+   "content, Luma is one of the best"
+  ],
+  [
+   920.5,
+   "platforms you can use. Try Luma today"
+  ],
+  [
+   922.9,
+   "using the link in the description below"
+  ],
+  [
+   924.6,
+   "or by scanning the QR code here. Now,"
+  ],
+  [
+   927.2,
+   "speaking of music, let's see how good it"
+  ],
+  [
+   929.1,
+   "is at composing a full song. I'm going"
+  ],
+  [
+   931.5,
+   "to write, \"Your job is to compose an"
+  ],
+  [
+   933.0,
+   "amazing Euro pop EDM song. Use any of"
+  ],
+  [
+   935.4,
+   "the VST plugins or samples in my"
+  ],
+  [
+   937.2,
+   "Waveform DAW. You can decide which"
+  ],
+  [
+   939.4,
+   "instruments to use. Make sure to add"
+  ],
+  [
+   941.3,
+   "variations and effects like risers, epic"
+  ],
+  [
+   943.4,
+   "drops, and other elements that make"
+  ],
+  [
+   944.8,
+   "audio files weak to their knees. Include"
+  ],
+  [
+   947.3,
+   "panning effects, automation, make sure"
+  ],
+  [
+   948.9,
+   "everything is mixed and mastered"
+  ],
+  [
+   950.4,
+   "professionally.\" So, after 15 minutes,"
+  ],
+  [
+   952.6,
+   "it gave me a render, but it sounded"
+  ],
+  [
+   954.7,
+   "quite basic, so I wrote, \"It still"
+  ],
+  [
+   956.3,
+   "sounds very basic and amateur. The drop"
+  ],
+  [
+   958.3,
+   "impact also sounds very fake. You can"
+  ],
+  [
+   960.8,
+   "use free samples from samplefocus.com."
+  ],
+  [
+   963.4,
+   "Spice it up with more ear candy. Use a"
+  ],
+  [
+   965.3,
+   "catchier melody and make it sound"
+  ],
+  [
+   966.9,
+   "amazing.\" And afterwards, after running"
+  ],
+  [
+   969.6,
+   "this for like 20 more minutes, here is"
+  ],
+  [
+   971.7,
+   "the final result."
+  ],
+  [
+   979.2,
+   ">> [music]"
+  ],
+  [
+   980.7,
+   ">> Ah."
+  ],
+  [
+   996.9,
+   ">> [music]"
+  ],
+  [
+   1002.2,
+   "[music]"
+  ],
+  [
+   1015.9,
+   "[music]"
+  ],
+  [
+   1039.8,
+   ">> Ah."
+  ],
+  [
+   1042.1,
+   ">> [music]"
+  ],
+  [
+   1050.6,
+   "[music]"
+  ],
+  [
+   1055.2,
+   "[music]"
+  ],
+  [
+   1059.4,
+   ">> And I must say this sounds very good,"
+  ],
+  [
+   1061.4,
+   "much better than what I got from Claude"
+  ],
+  [
+   1063.4,
+   "and GLM. Now, this did require that I"
+  ],
+  [
+   1065.6,
+   "prompted it one more time and I also"
+  ],
+  [
+   1067.8,
+   "allowed it to search for and add more"
+  ],
+  [
+   1069.4,
+   "samples. But as you can see, it was able"
+  ],
+  [
+   1071.4,
+   "to spice this up really well. Now, this"
+  ],
+  [
+   1073.2,
+   "still sounds kind of muddy and not mixed"
+  ],
+  [
+   1075.9,
+   "and mastered well. Still not as good as"
+  ],
+  [
+   1078.2,
+   "a professionally mastered song from a"
+  ],
+  [
+   1080.4,
+   "human. All right, here's another fun"
+  ],
+  [
+   1082.0,
+   "test. Let's just give it a listing on"
+  ],
+  [
+   1084.0,
+   "Airbnb. So, here's the listing. Here's a"
+  ],
+  [
+   1086.2,
+   "random luxury room in Japan, which looks"
+  ],
+  [
+   1088.9,
+   "like this. It's got some pretty"
+  ],
+  [
+   1090.2,
+   "complicated stuff like this slanted wall"
+  ],
+  [
+   1092.8,
+   "in front of the pool. There's this like"
+  ],
+  [
+   1094.4,
+   "weird wooden object over here. Here's"
+  ],
+  [
+   1096.3,
+   "what the bathroom looks like. Here's the"
+  ],
+  [
+   1098.2,
+   "full exterior and here's what the pool"
+  ],
+  [
+   1100.4,
+   "looks like. So, the living room is here."
+  ],
+  [
+   1102.4,
+   "There's a main pool here with a smaller"
+  ],
+  [
+   1104.7,
+   "circular pool over here. And then with a"
+  ],
+  [
+   1106.8,
+   "sofa and table over here. Anyway, I'm"
+  ],
+  [
+   1109.2,
+   "just going to feed it this entire"
+  ],
+  [
+   1110.5,
+   "listing page and then get it to"
+  ],
+  [
+   1112.1,
+   "reconstruct the entire building and"
+  ],
+  [
+   1113.7,
+   "interior using Blender MCP. Again, in"
+  ],
+  [
+   1116.5,
+   "Blender, I'm going to click on connect"
+  ],
+  [
+   1118.3,
+   "to MCP server so that it's running on"
+  ],
+  [
+   1120.3,
+   "this port which the agent can then"
+  ],
+  [
+   1121.9,
+   "control. And then also program the"
+  ],
+  [
+   1123.8,
+   "camera path to fly through the property"
+  ],
+  [
+   1125.8,
+   "like a virtual tour and then render the"
+  ],
+  [
+   1127.7,
+   "scene. All right, so this worked for"
+  ],
+  [
+   1129.3,
+   "quite a long time, an hour and 12"
+  ],
+  [
+   1131.6,
+   "minutes. It probably used up 5 to 10% of"
+  ],
+  [
+   1134.4,
+   "my weekly usage limit. And here's a time"
+  ],
+  [
+   1136.2,
+   "lapse of it creating the scene. So, if I"
+  ],
+  [
+   1138.2,
+   "expand this, you can see it has created"
+  ],
+  [
+   1140.2,
+   "like thousands of different elements in"
+  ],
+  [
+   1142.3,
+   "this 3D scene. So, it's super"
+  ],
+  [
+   1144.0,
+   "complicated. Let me just play the"
+  ],
+  [
+   1145.4,
+   "animation here. So, here's the bathroom."
+  ],
+  [
+   1147.5,
+   "Let me also adjust the different views."
+  ],
+  [
+   1149.7,
+   "So, here is wireframe only. Here is"
+  ],
+  [
+   1152.4,
+   "solid shading. You can see here's the"
+  ],
+  [
+   1154.3,
+   "pool area with the sofa, the long pool,"
+  ],
+  [
+   1156.4,
+   "and then the circular pool. Here's the"
+  ],
+  [
+   1158.4,
+   "living room with that strange wooden"
+  ],
+  [
+   1160.2,
+   "thing over here. Everything looks pretty"
+  ],
+  [
+   1162.0,
+   "decent, not like 100% faithful to the"
+  ],
+  [
+   1164.6,
+   "scene, but it's not bad. And then"
+  ],
+  [
+   1166.4,
+   "finally, here is the full render. I'm"
+  ],
+  [
+   1168.6,
+   "going to paste some actual images of the"
+  ],
+  [
+   1170.5,
+   "property on the side so you can compare"
+  ],
+  [
+   1172.4,
+   "and contrast."
+  ],
+  [
+   1175.7,
+   ">> [music]"
+  ],
+  [
+   1184.9,
+   "[music]"
+  ],
+  [
+   1189.5,
+   ">> Now, the frontier models like GPT or"
+  ],
+  [
+   1191.8,
+   "Claude can't generate images or videos"
+  ],
+  [
+   1193.9,
+   "themselves, but you could get it to be"
+  ],
+  [
+   1195.7,
+   "the director and control these other"
+  ],
+  [
+   1198.0,
+   "generative AI models to create some"
+  ],
+  [
+   1200.0,
+   "really good-looking content. For"
+  ],
+  [
+   1201.4,
+   "example, let's get it to make a"
+  ],
+  [
+   1203.1,
+   "30-second commercial about this product."
+  ],
+  [
+   1205.6,
+   "I'm just going to give it the Amazon"
+  ],
+  [
+   1207.0,
+   "page of this random matcha brand. You"
+  ],
+  [
+   1208.8,
+   "may use the images and product specs on"
+  ],
+  [
+   1210.4,
+   "that page for reference. Use Higgs Field"
+  ],
+  [
+   1212.4,
+   "MCP to generate the content. Higgs Field"
+  ],
+  [
+   1214.8,
+   "is basically a platform where you can"
+  ],
+  [
+   1216.5,
+   "use a ton of the leading video and image"
+  ],
+  [
+   1218.7,
+   "generators out there. And they have this"
+  ],
+  [
+   1220.4,
+   "MCP or CLI, which basically allows AI"
+  ],
+  [
+   1222.8,
+   "agents to connect to it to generate"
+  ],
+  [
+   1224.5,
+   "content. So anyways, connect to this and"
+  ],
+  [
+   1226.3,
+   "then generate the content using"
+  ],
+  [
+   1227.8,
+   "whichever image or video generator you"
+  ],
+  [
+   1229.9,
+   "want for the best results. If necessary,"
+  ],
+  [
+   1232.2,
+   "you may generate multiple clips and"
+  ],
+  [
+   1233.6,
+   "stitch them together for the 30-second"
+  ],
+  [
+   1235.4,
+   "commercial. All right, so this was"
+  ],
+  [
+   1236.9,
+   "pretty quick. It only took like 20"
+  ],
+  [
+   1238.6,
+   "minutes, and here's the final result."
+  ],
+  [
+   1242.7,
+   ">> Make a little room for your ritual."
+  ],
+  [
+   1245.6,
+   "Tenzo Better Boost, organic matcha grown"
+  ],
+  [
+   1248.7,
+   "in Japan."
+  ],
+  [
+   1250.3,
+   "Whisk it."
+  ],
+  [
+   1252.9,
+   "Pour it."
+  ],
+  [
+   1254.4,
+   "Make it yours."
+  ],
+  [
+   1256.9,
+   "A vibrant little moment in your"
+  ],
+  [
+   1258.6,
+   "everyday."
+  ],
+  [
+   1259.6,
+   ">> [music]"
+  ],
+  [
+   1264.6,
+   ">> Tenzo,"
+  ],
+  [
+   1266.1,
+   "your daily green ritual."
+  ],
+  [
+   1270.6,
+   ">> Much better than what I got from Claude"
+  ],
+  [
+   1272.7,
+   "Fable 5.1 using the same prompt. Now,"
+  ],
+  [
+   1275.1,
+   "instead of commercials, let's see if it"
+  ],
+  [
+   1276.7,
+   "can create a math motion graphics"
+  ],
+  [
+   1278.8,
+   "explainer video from scratch. So, here's"
+  ],
+  [
+   1281.0,
+   "my prompt. Create a motion graphics"
+  ],
+  [
+   1282.8,
+   "explainer video. It should be"
+  ],
+  [
+   1284.0,
+   "minimalist, white on black, around a"
+  ],
+  [
+   1286.0,
+   "minute long. The topic is how we first"
+  ],
+  [
+   1288.1,
+   "figured out that Earth's circumference."
+  ],
+  [
+   1289.8,
+   "It should be easy to understand, but"
+  ],
+  [
+   1291.3,
+   "also go in depth on the mathematical"
+  ],
+  [
+   1293.0,
+   "concepts behind it. Use diagrams and"
+  ],
+  [
+   1295.2,
+   "other visuals. You can use any tool you"
+  ],
+  [
+   1297.5,
+   "prefer to create the video. Now, GPT"
+  ],
+  [
+   1299.6,
+   "cannot generate a voiceover itself, so I"
+  ],
+  [
+   1302.0,
+   "wrote for the voiceover, use Gemini TTS,"
+  ],
+  [
+   1304.6,
+   "and then I just pasted the documentation"
+  ],
+  [
+   1306.4,
+   "on how to run this. So, it worked for 14"
+  ],
+  [
+   1309.2,
+   "minutes, and the result was okay. It"
+  ],
+  [
+   1311.5,
+   "could be better, so again, I used my"
+  ],
+  [
+   1313.6,
+   "critic agent hack. It needs to score"
+  ],
+  [
+   1315.8,
+   "eight or above, otherwise keep looping"
+  ],
+  [
+   1318.0,
+   "this for a maximum of three rounds. And"
+  ],
+  [
+   1320.2,
+   "afterwards, I didn't really like the"
+  ],
+  [
+   1321.3,
+   "transcript, so I wrote the transcript"
+  ],
+  [
+   1322.9,
+   "should be more coherent and flow better"
+  ],
+  [
+   1324.6,
+   "as if you're explaining this to high"
+  ],
+  [
+   1326.4,
+   "school students. And finally, here is"
+  ],
+  [
+   1328.4,
+   "the result."
+  ],
+  [
+   1329.4,
+   ">> How can you measure Earth without"
+  ],
+  [
+   1331.1,
+   "traveling all the way around it? Around"
+  ],
+  [
+   1333.4,
+   "240 BC, Eratosthenes used shadows. At"
+  ],
+  [
+   1337.4,
+   "summer solstice noon, a stick in Syene"
+  ],
+  [
+   1340.0,
+   "cast almost no shadow. In Alexandria, it"
+  ],
+  [
+   1343.0,
+   "did."
+  ],
+  [
+   1344.0,
+   "First, turn that shadow into an angle."
+  ],
+  [
+   1347.0,
+   "The stick and shadow form a right"
+  ],
+  [
+   1348.7,
+   "triangle. Divide shadow length by stick"
+  ],
+  [
+   1351.4,
+   "height. That's the tangent of the top"
+  ],
+  [
+   1353.5,
+   "angle."
+  ],
+  [
+   1354.5,
+   "Today, we can use inverse tangent to"
+  ],
+  [
+   1356.4,
+   "find that angle. Here, the measured"
+  ],
+  [
+   1358.5,
+   "angle was about 7.2°."
+  ],
+  [
+   1361.3,
+   "Now, connect that triangle to Earth."
+  ],
+  [
+   1363.7,
+   "Sunlight arrives almost parallel, while"
+  ],
+  [
+   1366.0,
+   "vertical sticks point away from Earth's"
+  ],
+  [
+   1367.9,
+   "center."
+  ],
+  [
+   1368.8,
+   "Extend the sticks inward, and the same"
+  ],
+  [
+   1370.8,
+   "angle appears between the two radii."
+  ],
+  [
+   1373.2,
+   "That tells us how much of Earth's curve"
+  ],
+  [
+   1375.2,
+   "separates the cities."
+  ],
+  [
+   1377.0,
+   "A full circle is 360°."
+  ],
+  [
+   1379.6,
+   "7.2 is 1/50 of that. So, the cities are"
+  ],
+  [
+   1382.8,
+   "1/50th of the way around Earth."
+  ],
+  [
+   1385.2,
+   "Using roughly 800 km between them,"
+  ],
+  [
+   1387.6,
+   "multiply by 50, about 40,000 km."
+  ],
+  [
+   1391.3,
+   "The measurements were approximate, but a"
+  ],
+  [
+   1392.9,
+   "small shadow had revealed the size of a"
+  ],
+  [
+   1395.0,
+   "planet."
+  ],
+  [
+   1396.2,
+   ">> Now, instead of using the ChatGPT"
+  ],
+  [
+   1398.2,
+   "desktop app or Codex, of course, you can"
+  ],
+  [
+   1400.4,
+   "also use GPT-6 online. So, currently, at"
+  ],
+  [
+   1403.6,
+   "least for me, it's only available in"
+  ],
+  [
+   1405.4,
+   "this work tab, but not for this chat"
+  ],
+  [
+   1407.5,
+   "tab. So, let me click on work tab, and"
+  ],
+  [
+   1409.4,
+   "next, let's try out your favorite"
+  ],
+  [
+   1411.2,
+   "prompt, finding the frog. I'm going to"
+  ],
+  [
+   1413.2,
+   "upload this image, and there's a frog"
+  ],
+  [
+   1415.1,
+   "hidden somewhere in this image. And then"
+  ],
+  [
+   1417.1,
+   "I'm going to write, is there any animal"
+  ],
+  [
+   1418.6,
+   "or animals in this image? If so,"
+  ],
+  [
+   1420.2,
+   "identify and circle it. This is the"
+  ],
+  [
+   1422.3,
+   "hardest prompt ever, so I'm going to set"
+  ],
+  [
+   1423.9,
+   "this to max and then press run. Now, it"
+  ],
+  [
+   1426.0,
+   "worked for 6 minutes and 50 seconds, but"
+  ],
+  [
+   1428.7,
+   "unfortunately, it could not find the"
+  ],
+  [
+   1430.6,
+   "frog. It said it can't confidently"
+  ],
+  [
+   1432.6,
+   "identify an animal in this photo. Here,"
+  ],
+  [
+   1434.7,
+   "it suspects there's a timber"
+  ],
+  [
+   1436.2,
+   "rattlesnake, which is completely wrong."
+  ],
+  [
+   1438.3,
+   "Now, some users reported that it could"
+  ],
+  [
+   1440.6,
+   "actually find the frog, but I could not"
+  ],
+  [
+   1442.4,
+   "reproduce it. I tried running this"
+  ],
+  [
+   1443.9,
+   "several times. So, here's another"
+  ],
+  [
+   1445.3,
+   "example. Here, it says there's a small"
+  ],
+  [
+   1447.4,
+   "toad over here, which is also not"
+  ],
+  [
+   1449.5,
+   "correct. In fact, this image isn't the"
+  ],
+  [
+   1451.8,
+   "only image in frog bench. I tried with"
+  ],
+  [
+   1453.7,
+   "another image, there's also a frog"
+  ],
+  [
+   1455.6,
+   "hidden somewhere in this image. I asked"
+  ],
+  [
+   1457.6,
+   "the same prompt, and still it could not"
+  ],
+  [
+   1459.7,
+   "circle the frog correctly. There's no"
+  ],
+  [
+   1461.7,
+   "frog over here. So, unfortunately, even"
+  ],
+  [
+   1463.9,
+   "GPT-6 Astra could not pass the frog"
+  ],
+  [
+   1466.7,
+   "test. Next, let's see how good it is at"
+  ],
+  [
+   1469.1,
+   "identifying cancer. So, I'm going to"
+  ],
+  [
+   1470.7,
+   "upload this photo of six different brain"
+  ],
+  [
+   1472.6,
+   "scans, each one contains a different"
+  ],
+  [
+   1474.5,
+   "type of brain tumor. I'm going to write,"
+  ],
+  [
+   1476.3,
+   "identify the types of tumors in each of"
+  ],
+  [
+   1478.1,
+   "the six images, if any. Let's press run."
+  ],
+  [
+   1480.6,
+   "So, it worked for 2 and 1/2 minutes. For"
+  ],
+  [
+   1483.1,
+   "top left, it wrote meningioma, which is"
+  ],
+  [
+   1486.1,
+   "actually correct. For top middle, it"
+  ],
+  [
+   1488.1,
+   "said no definite tumor, which is wrong."
+  ],
+  [
+   1490.6,
+   "For top right, it wrote meningioma,"
+  ],
+  [
+   1492.9,
+   "which is wrong. Bottom left, it said no"
+  ],
+  [
+   1494.5,
+   "tumor, which is wrong. Bottom middle, it"
+  ],
+  [
+   1496.9,
+   "wrote calcified meningioma or"
+  ],
+  [
+   1498.7,
+   "craniopharyngioma, both of which are"
+  ],
+  [
+   1501.1,
+   "wrong. And then number six, it said no"
+  ],
+  [
+   1502.8,
+   "tumor, which is wrong. So, it got one"
+  ],
+  [
+   1504.8,
+   "out of six correct, which is still the"
+  ],
+  [
+   1506.2,
+   "top score. So, Kimi and GLM also got one"
+  ],
+  [
+   1509.2,
+   "out of six for this prompt. Next, let's"
+  ],
+  [
+   1511.6,
+   "test its ability to do deep research."
+  ],
+  [
+   1513.6,
+   "So, here's my prompt. Analyze the"
+  ],
+  [
+   1515.1,
+   "mechanisms of amyloid beta and tau"
+  ],
+  [
+   1517.2,
+   "propagation in Alzheimer's disease."
+  ],
+  [
+   1519.2,
+   "Contrast therapies targeting each"
+  ],
+  [
+   1520.9,
+   "protein. Critically appraise outcomes"
+  ],
+  [
+   1523.4,
+   "from recent phase three trials. Include"
+  ],
+  [
+   1525.6,
+   "relevant tables and visualizations. Now,"
+  ],
+  [
+   1527.8,
+   "there's no right answer to this. All the"
+  ],
+  [
+   1529.5,
+   "frontier models except for Claude can"
+  ],
+  [
+   1531.2,
+   "actually answer this quite well. They"
+  ],
+  [
+   1532.8,
+   "just each have different vibes, so it"
+  ],
+  [
+   1534.4,
+   "depends on which one you prefer."
+  ],
+  [
+   1536.0,
+   "Anyways, here's the answer from GPT-6."
+  ],
+  [
+   1538.1,
+   "You can see it first gives us a nice"
+  ],
+  [
+   1539.6,
+   "table summarizing the mechanisms."
+  ],
+  [
+   1541.4,
+   "Everything is cited nicely. It then"
+  ],
+  [
+   1543.3,
+   "gives me a flowchart of these"
+  ],
+  [
+   1544.6,
+   "mechanisms, etc., etc. And then here's a"
+  ],
+  [
+   1547.0,
+   "table on phase three trials. It even"
+  ],
+  [
+   1549.8,
+   "coded up this figure. And then here's"
+  ],
+  [
+   1551.6,
+   "another table packed with information."
+  ],
+  [
+   1553.8,
+   "Let me scroll down a bit further. Feel"
+  ],
+  [
+   1555.4,
+   "free to pause this if you want to read"
+  ],
+  [
+   1557.2,
+   "the whole thing. And that's it. What I"
+  ],
+  [
+   1558.8,
+   "like about GPT-6 is that it's very"
+  ],
+  [
+   1560.9,
+   "concise, but it's packed with"
+  ],
+  [
+   1562.2,
+   "information. Next, let's see how good it"
+  ],
+  [
+   1564.5,
+   "is at thinking up new ideas. So, here's"
+  ],
+  [
+   1566.9,
+   "my prompt. Propose the three highest"
+  ],
+  [
+   1568.9,
+   "impact ideas that don't exist yet that"
+  ],
+  [
+   1570.8,
+   "use current tech and AI to meaningfully"
+  ],
+  [
+   1572.6,
+   "improve the lives of animals in factory"
+  ],
+  [
+   1574.6,
+   "farms. Hard constraints. It has to be a"
+  ],
+  [
+   1576.8,
+   "meaningful improvement in quality of"
+  ],
+  [
+   1578.7,
+   "life. It has to scale across huge number"
+  ],
+  [
+   1581.2,
+   "of animals. Low effort and operational"
+  ],
+  [
+   1583.4,
+   "cost. Adding this should be no-brainer"
+  ],
+  [
+   1585.8,
+   "for operators. Let's press run. All"
+  ],
+  [
+   1587.9,
+   "right. So, it worked for eight minutes"
+  ],
+  [
+   1589.6,
+   "and 35 seconds. Here is its answer. And"
+  ],
+  [
+   1592.0,
+   "number one is AI that creates and"
+  ],
+  [
+   1594.2,
+   "protects resting zones for chickens. You"
+  ],
+  [
+   1596.7,
+   "get less interrupted rest, more choice"
+  ],
+  [
+   1598.8,
+   "over surroundings, potential feed"
+  ],
+  [
+   1600.4,
+   "savings, and fewer leg problems. Number"
+  ],
+  [
+   1602.6,
+   "two is pig enrichment that automatically"
+  ],
+  [
+   1604.6,
+   "adapts to demand and competition. The"
+  ],
+  [
+   1606.4,
+   "third is software that preserves"
+  ],
+  [
+   1608.6,
+   "compatible pig groups during routine"
+  ],
+  [
+   1610.6,
+   "moves. And then let me scroll down a bit"
+  ],
+  [
+   1612.4,
+   "so you can read the full thing. Feel"
+  ],
+  [
+   1614.5,
+   "free to pause this if you want to read"
+  ],
+  [
+   1616.2,
+   "each section. Now again, this is"
+  ],
+  [
+   1617.7,
+   "subjective, but let me know in the"
+  ],
+  [
+   1619.0,
+   "comments below what you think of its"
+  ],
+  [
+   1620.5,
+   "answer. Do you think its ideas are"
+  ],
+  [
+   1622.2,
+   "actually good quality? And if you want"
+  ],
+  [
+   1624.0,
+   "to actually do this and you have the"
+  ],
+  [
+   1625.9,
+   "expertise, feel free to reach out to me"
+  ],
+  [
+   1627.9,
+   "and I might even fund you. All right, so"
+  ],
+  [
+   1629.7,
+   "that sums up my series of tests on GPT-6"
+  ],
+  [
+   1632.8,
+   "Astra. As you can see, this is a super"
+  ],
+  [
+   1634.8,
+   "capable model. Next, let's go over its"
+  ],
+  [
+   1636.7,
+   "specs and benchmarks. First, here are"
+  ],
+  [
+   1638.6,
+   "some of their self-reported benchmarks."
+  ],
+  [
+   1640.7,
+   "So, in terms of frontier math, which"
+  ],
+  [
+   1642.4,
+   "tests an AI model on some exceptionally"
+  ],
+  [
+   1644.7,
+   "difficult math problems, you can see"
+  ],
+  [
+   1646.4,
+   "that GPT-6 Astra scores like 98%."
+  ],
+  [
+   1650.0,
+   "It's almost saturating this benchmark."
+  ],
+  [
+   1652.0,
+   "For terminal bench four, which tests an"
+  ],
+  [
+   1653.9,
+   "AI on terminal-based agentic coding, you"
+  ],
+  [
+   1656.4,
+   "can see that again, GPT-6 Astra scores"
+  ],
+  [
+   1659.0,
+   "the highest, even better than Claude"
+  ],
+  [
+   1660.9,
+   "Fable 5. For this automation bench,"
+  ],
+  [
+   1663.3,
+   "which tests whether a model can complete"
+  ],
+  [
+   1665.2,
+   "multi-step business workflows, again,"
+  ],
+  [
+   1667.3,
+   "you can see that GPT-6 Astra far"
+  ],
+  [
+   1669.4,
+   "outperforms the other models. They claim"
+  ],
+  [
+   1671.6,
+   "that this is the world's best computer"
+  ],
+  [
+   1673.4,
+   "use model. This can easily use your"
+  ],
+  [
+   1675.5,
+   "computer. It can operate within"
+  ],
+  [
+   1677.1,
+   "interfaces in different apps. It can"
+  ],
+  [
+   1679.0,
+   "draw stuff. It can play the piano. It"
+  ],
+  [
+   1680.7,
+   "can edit documents and spreadsheets and"
+  ],
+  [
+   1682.8,
+   "fill out forms. So, here are some"
+  ],
+  [
+   1684.5,
+   "related benchmarks for your reference."
+  ],
+  [
+   1686.2,
+   "Agent Last Exam tests a model on complex"
+  ],
+  [
+   1688.7,
+   "real professional tasks. And as you can"
+  ],
+  [
+   1690.7,
+   "see, GPT-6 is the best performer. Same"
+  ],
+  [
+   1693.1,
+   "with OS World, which tests whether a"
+  ],
+  [
+   1695.2,
+   "model can complete tasks by operating"
+  ],
+  [
+   1697.6,
+   "computer apps. Again, GPT-6 Astra is the"
+  ],
+  [
+   1700.3,
+   "best. In terms of reconstructing 3D"
+  ],
+  [
+   1702.5,
+   "objects from different views, again, you"
+  ],
+  [
+   1704.6,
+   "can see that GPT-6 is also the best."
+  ],
+  [
+   1707.5,
+   "It's really good at 3D modeling, as I've"
+  ],
+  [
+   1709.5,
+   "shown you from some of my demos. It also"
+  ],
+  [
+   1711.6,
+   "has some really good music"
+  ],
+  [
+   1712.9,
+   "understanding. So, on this string"
+  ],
+  [
+   1714.7,
+   "quartets benchmark, which tests how good"
+  ],
+  [
+   1716.8,
+   "a model is at transcribing audio into"
+  ],
+  [
+   1719.1,
+   "sheet music, it scores much higher than"
+  ],
+  [
+   1721.2,
+   "the previous GPT. Now, in addition to"
+  ],
+  [
+   1723.5,
+   "benchmarks, here are some even more"
+  ],
+  [
+   1725.4,
+   "impressive qualitative achievements. So,"
+  ],
+  [
+   1727.8,
+   "GPT-6 is the only general agent so far"
+  ],
+  [
+   1731.2,
+   "to beat this video game called Portal."
+  ],
+  [
+   1733.2,
+   "If you're not familiar with it, this is"
+  ],
+  [
+   1734.5,
+   "like a puzzle platformer game, and"
+  ],
+  [
+   1736.2,
+   "solving it requires 3D spatial"
+  ],
+  [
+   1738.3,
+   "reasoning, a ton of physics intuition,"
+  ],
+  [
+   1740.6,
+   "multi-step planning, and very precise"
+  ],
+  [
+   1742.8,
+   "timing pressing the mouse and keys."
+  ],
+  [
+   1744.8,
+   "GPT-6 is the only general AI model able"
+  ],
+  [
+   1748.0,
+   "to beat this game. GPT-6 is also"
+  ],
+  [
+   1750.6,
+   "speeding through the entire Pokémon"
+  ],
+  [
+   1752.7,
+   "series. So, here's its result for"
+  ],
+  [
+   1754.7,
+   "Pokémon on Fire Red. It was able to beat"
+  ],
+  [
+   1756.9,
+   "the game in only 18 hours and 12"
+  ],
+  [
+   1759.5,
+   "minutes. Whereas for the other models,"
+  ],
+  [
+   1761.2,
+   "it took much longer. And beating Pokémon"
+  ],
+  [
+   1763.6,
+   "is again a big deal. This requires"
+  ],
+  [
+   1766.0,
+   "long-term planning and memory, vision,"
+  ],
+  [
+   1768.2,
+   "and thousands of coherent decisions in a"
+  ],
+  [
+   1770.6,
+   "row. It's much more complicated than"
+  ],
+  [
+   1772.6,
+   "just answering a single question. But"
+  ],
+  [
+   1774.5,
+   "GPT-6 was able to just completely speed"
+  ],
+  [
+   1777.4,
+   "through Pokémon Red, and now you can see"
+  ],
+  [
+   1779.4,
+   "it playing Pokémon Crystal via this"
+  ],
+  [
+   1781.4,
+   "Twitch live stream. I think it's going"
+  ],
+  [
+   1782.8,
+   "to beat the record for Pokémon Crystal"
+  ],
+  [
+   1784.5,
+   "as well. And one of the most insane"
+  ],
+  [
+   1786.6,
+   "achievements of GPT-6 is its performance"
+  ],
+  [
+   1789.4,
+   "on this Arc AGI-3 leaderboard. This"
+  ],
+  [
+   1791.5,
+   "basically drops an AI into an"
+  ],
+  [
+   1793.2,
+   "environment it has never seen before,"
+  ],
+  [
+   1795.1,
+   "and it needs to figure out the rules and"
+  ],
+  [
+   1797.0,
+   "how to not die and proceed to the next"
+  ],
+  [
+   1798.9,
+   "level. Now, for humans, this is pretty"
+  ],
+  [
+   1800.6,
+   "easy, but for AI models, this is quite"
+  ],
+  [
+   1802.7,
+   "hard because technically they can't"
+  ],
+  [
+   1804.8,
+   "learn new patterns or information after"
+  ],
+  [
+   1807.2,
+   "training. Their model weights are fixed."
+  ],
+  [
+   1809.3,
+   "So, it's really hard for them to"
+  ],
+  [
+   1810.8,
+   "actually figure out and get these new"
+  ],
+  [
+   1812.7,
+   "rules and apply them. And that's why"
+  ],
+  [
+   1814.6,
+   "even for the other Frontier models, they"
+  ],
+  [
+   1816.2,
+   "score like less than 10%. But GPT-6"
+  ],
+  [
+   1819.0,
+   "Astra was able to score over 60%, and if"
+  ],
+  [
+   1822.4,
+   "you add an additional harness to this,"
+  ],
+  [
+   1824.3,
+   "it can reach close to 100%, which is"
+  ],
+  [
+   1826.6,
+   "crazy. For Voxel Bench, which tests how"
+  ],
+  [
+   1829.4,
+   "good an AI model is at creating 3D voxel"
+  ],
+  [
+   1831.8,
+   "animations, you can see that again GPT-6"
+  ],
+  [
+   1834.2,
+   "Astra is ranked number one, and the lead"
+  ],
+  [
+   1836.2,
+   "is insane. Like this beats Opus 5 by"
+  ],
+  [
+   1839.4,
+   "almost 400 points, whereas the other"
+  ],
+  [
+   1841.7,
+   "models only differ by like a few dozen"
+  ],
+  [
+   1843.6,
+   "points. If you look at this frontier"
+  ],
+  [
+   1845.5,
+   "math Erdos benchmark, which tests how"
+  ],
+  [
+   1847.7,
+   "good an AI is at solving some really"
+  ],
+  [
+   1850.1,
+   "complicated math problems that have not"
+  ],
+  [
+   1852.2,
+   "been solved yet, you can see that GPT-6"
+  ],
+  [
+   1854.3,
+   "is the only model that scores above 0%."
+  ],
+  [
+   1857.7,
+   "So, it's also world-class in terms of"
+  ],
+  [
+   1859.8,
+   "math understanding. Here's another"
+  ],
+  [
+   1861.4,
+   "benchmark called iBench, which tests an"
+  ],
+  [
+   1863.4,
+   "AI's vision capabilities. So, things"
+  ],
+  [
+   1865.6,
+   "like solving mazes or spotting the"
+  ],
+  [
+   1867.3,
+   "difference, analyzing graphs and"
+  ],
+  [
+   1868.7,
+   "patterns. Look at the insane lead of"
+  ],
+  [
+   1871.0,
+   "GPT-6. It's almost saturating this"
+  ],
+  [
+   1873.6,
+   "benchmark with a 95% score, whereas the"
+  ],
+  [
+   1876.6,
+   "other models are like less than 50%."
+  ],
+  [
+   1879.0,
+   "Here's a pretty useless but fun"
+  ],
+  [
+   1880.4,
+   "benchmark, seeing how good an AI is at"
+  ],
+  [
+   1882.6,
+   "solving New York Times word connections"
+  ],
+  [
+   1884.5,
+   "puzzles. And as you can see, GPT-6 Astra"
+  ],
+  [
+   1887.0,
+   "is also number one. Interestingly, for"
+  ],
+  [
+   1889.2,
+   "this artificial analysis intelligence"
+  ],
+  [
+   1891.0,
+   "index, then GPT-6 Astra Max is still"
+  ],
+  [
+   1893.7,
+   "behind Claude Fable 5.1, putting it in"
+  ],
+  [
+   1896.1,
+   "second place. However, if you look at"
+  ],
+  [
+   1898.1,
+   "the cost per task, then GPT-6 Astra is"
+  ],
+  [
+   1901.0,
+   "priced very especially if you compare"
+  ],
+  [
+   1903.2,
+   "this to the ridiculously overpriced"
+  ],
+  [
+   1905.4,
+   "Claude models. If you look at this"
+  ],
+  [
+   1907.2,
+   "Omniscience hallucination rate, then the"
+  ],
+  [
+   1909.4,
+   "GPT-6 models do hallucinate less than"
+  ],
+  [
+   1912.5,
+   "Claude Opus 5, as well as the other"
+  ],
+  [
+   1914.1,
+   "Fable models, and much less than the"
+  ],
+  [
+   1916.2,
+   "previous GPT-5.6. Here's another"
+  ],
+  [
+   1918.7,
+   "leaderboard called Live Bench, and"
+  ],
+  [
+   1920.2,
+   "interestingly, here they ranked GPT"
+  ],
+  [
+   1922.0,
+   "Astra number three, even below the"
+  ],
+  [
+   1924.2,
+   "Claude Fable models. If you look at this"
+  ],
+  [
+   1926.3,
+   "Arena leaderboard, where people can"
+  ],
+  [
+   1927.9,
+   "blind test models side by side, for some"
+  ],
+  [
+   1930.1,
+   "of these leaderboards, they haven't"
+  ],
+  [
+   1931.4,
+   "added GPT-6 yet, but for web dev, they"
+  ],
+  [
+   1934.3,
+   "have. And as you can see, GPT-6 Astra is"
+  ],
+  [
+   1937.4,
+   "ranked number one, and the gap is pretty"
+  ],
+  [
+   1939.4,
+   "huge. Next, let's go over where you can"
+  ],
+  [
+   1941.5,
+   "use GPT-6 Astra. At the time of this"
+  ],
+  [
+   1943.9,
+   "recording, they should have completely"
+  ],
+  [
+   1945.8,
+   "rolled it out to all ChatGPT paid plans,"
+  ],
+  [
+   1948.5,
+   "including plus and pro. I'm on the pro"
+  ],
+  [
+   1951.1,
+   "5x plan, and for the online chat, it"
+  ],
+  [
+   1953.4,
+   "doesn't seem like I can select GPT-6,"
+  ],
+  [
+   1955.6,
+   "but if I click on this work tab, that's"
+  ],
+  [
+   1957.9,
+   "where I can access GPT6. And of course,"
+  ],
+  [
+   1960.4,
+   "I can also use this in the GPT desktop"
+  ],
+  [
+   1962.6,
+   "app. Now, for me, I'm on the 5X Pro"
+  ],
+  [
+   1964.9,
+   "plan, and the weekly limit is"
+  ],
+  [
+   1966.5,
+   "reasonable, so a long coding task of"
+  ],
+  [
+   1968.5,
+   "around an hour would usually drain"
+  ],
+  [
+   1970.4,
+   "around like 5 to 10% of my weekly limit."
+  ],
+  [
+   1973.1,
+   "If you're on the plus plan, then it's"
+  ],
+  [
+   1974.5,
+   "going to drain way faster. So, that's"
+  ],
+  [
+   1976.3,
+   "something to keep in mind. Anyway, that"
+  ],
+  [
+   1978.0,
+   "sums up my review of GPT6 Astra. This is"
+  ],
+  [
+   1981.2,
+   "definitely the most capable and powerful"
+  ],
+  [
+   1983.5,
+   "model you can use right now. Let me know"
+  ],
+  [
+   1985.2,
+   "in the comments what you think of this."
+  ],
+  [
+   1986.8,
+   "As always, I will be on the lookout for"
+  ],
+  [
+   1989.2,
+   "the top AI news and tools to share with"
+  ],
+  [
+   1992.0,
+   "you. So, if you enjoyed this video,"
+  ],
+  [
+   1994.0,
+   "remember to like, share, subscribe, and"
+  ],
+  [
+   1996.0,
+   "stay tuned for more content. Also,"
+  ],
+  [
+   1998.4,
+   "there's just so much happening in the"
+  ],
+  [
+   2000.0,
+   "world of AI every week, I can't possibly"
+  ],
+  [
+   2002.4,
+   "cover everything on my YouTube channel."
+  ],
+  [
+   2004.6,
+   "So, to really stay up-to-date with all"
+  ],
+  [
+   2007.4,
+   "that's going on in AI, be sure to"
+  ],
+  [
+   2009.5,
+   "subscribe to my free weekly newsletter."
+  ],
+  [
+   2012.2,
+   "The link to that will be in the"
+  ],
+  [
+   2013.3,
+   "description below. Thanks for watching,"
+  ],
+  [
+   2015.4,
+   "and I'll see you in the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GPT 6 release page",
    "links": [
     "https://openai.com/index/gpt-6-astra"
    ],
-   "start": null,
-   "end": null,
+   "start": 1107,
+   "end": 1182,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Just going to feed it this entire listing page and then get it to reconstruct the entire building and interior using Blender MCP. Again, in Blender, I'm going to click on connect to MCP server so that it's running on this port which the agent can then control. And then also program the camera path to fly through the property like a virtual tour and then render the scene. All right, so this worked for quite a long time, an hour and 12 minutes. It probably used up 5 to 10% of my weekly usage limit. And here's a time lapse of it creating the scene. So, if I expand this, you can see it has created like thousands of different elements in this 3D scene. So, it's super complicated. Let me just play the animation here. So, here's the bathroom. Let me also adjust the different views. So, here is wireframe only. Here is solid shading. You can see here's the pool area with the sofa, the long pool, and then the circular pool. Here's the living room with that strange wooden thing over here. Everything looks pretty decent, not like 100% faithful to the scene, but it's not bad. And then finally, here is the full render. I'm going to paste some actual images of the property on the side so you can compare and contrast. >>"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341483,
+  "results": [
+   {
+    "does": "GPT-6 Astra is OpenAI's most intelligent aligned LLM with state-of-the-art computer use, coding, cybersecurity, and science capabilities.",
+    "said": "Shows GPT-6 Astra reconstructing a building interior in Blender via MCP from a listing page over 1 hour 12 minutes, creating thousands of elements and a camera flythrough. Says results look pretty decent but not 100% faithful, using 5-10% of weekly limit.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "gpt-6",
+     "computer use",
+     "coding agent",
+     "blender mcp",
+     "3d reconstruction"
+    ],
+    "access": "paid"
+   }
+  ]
+ }
 }

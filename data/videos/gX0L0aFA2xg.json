@@ -2776,5 +2776,38 @@
    "chapter_matched": false,
    "excerpt": "Lists, generate the individual scenes through Higgsfield, review the results, and even improve its own prompts, and regenerate anything that needs to be fixed. For example, you can ask it to create a cinematic product ad from just one product image, and Claude can come up with the concept, break it down scene by scene, and directly call Higgsfield's image and video models to generate everything without you having to copy prompts between different tools. Because Opus 5.5 is designed for long-running agentic tasks and has a massive context window, it can keep track of your creative brief, previous generations, feedback, and visual direction throughout an entire project. Higgs Field MCP gives Claude access to models like Seed Dance 2.5, GPT Image 2.5, and the rest of Higgs Field's creative model stack. So, whether you want to make short films, music videos, product campaigns, content series, or anything else, you can just go from a simple idea to finished visuals through one continuous workflow. Try Higgs Field today using the link in the description below. All right, next let's see how good it is at creating 3D models in Blender and coding up a full real estate virtual tour. So, I'm just going to give it this link to a random Airbnb listing. Let me show you some photos first. Here's the living room. There are some sofas and then the dinner table over here. There's"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341330,
+  "results": [
+   {
+    "does": "Claude Opus 5.5 is Anthropic's frontier LLM for agentic coding and long-horizon knowledge work, performing near Fable 5.1 at lower cost.",
+    "said": "Says Opus 5.5 might be the best model in the world, designed for long-horizon agentic coding where it works autonomously for hours calling tools. Says best used via Claude Code harness with local files and multiple projects.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "long-horizon tasks",
+     "knowledge work",
+     "tool calling"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Linked GPT 6 Astra review video, with transcript covering Higgsfield MCP giving Claude access to Seedance 2.5 and GPT Image 2.5 for creative generation.",
+    "said": "Shows Claude making a cinematic product ad from one product image, breaking it into scenes, generating them via Higgsfield, reviewing results, and regenerating fixes. Says one continuous workflow can produce films, music videos, and campaigns.",
+    "category": "Video",
+    "tags": [
+     "gpt-6-astra",
+     "text-to-video",
+     "image-to-video",
+     "higgsfield mcp",
+     "product ad",
+     "seedance"
+    ],
+    "access": "freemium"
+   }
+  ]
+ }
 }

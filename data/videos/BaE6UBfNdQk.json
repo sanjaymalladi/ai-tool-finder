@@ -2336,5 +2336,90 @@
    "chapter_matched": false,
    "excerpt": "Now, for this tutorial, we are going to use an interface called ComfyUI, which is like the most popular platform for running open source image and video generators offline. It's completely free for you to install and use and you can customize a ton of things with it, which is why I highly recommend you use ComfyUI for Quin Image 2.1. Now, if you're not familiar with ComfyUI, see this video first where I go over a full installation tutorial. All right, so assuming you do have ComfyUI installed, the first step is to update this to the latest version. So, simply double-click into this update folder and then double-click on update ComfyUI.bat. So, this will proceed to update your ComfyUI to the latest version. All right. Afterwards, let's press any key to exit this window and then next we can start up ComfyUI. So let me start this up. All right. Once you open up ComfyUI, if you click on templates in the left sidebar and you search for Cuen Image 2.1, you should see several workflows. Text to image, remove background, and image edit. So let's go over the text to image workflow first. Once you click on it, it should look like this. By the way, if you don't see these workflows, I will also link to this page where at the bottom you can download the workflow files and then just drag and drop them onto your ComfyUI interface. All right. Now once you open this up, you might get"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341348,
+  "results": [
+   {
+    "does": "Repackaged Qwen-Image-2.1 model files and ComfyUI workflows for text-to-image, image editing, and background removal.",
+    "said": "Shows downloading BF16 14.2GB or int8 7.2GB diffusion models fitting 8GB VRAM, and dragging workflow files into ComfyUI if templates are missing.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "image editing",
+     "comfyui",
+     "qwen-image",
+     "background removal"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "LoRA fine-tuned for Qwen-Image-2.1 image editing to enhance anime character and facial consistency.",
+    "said": "Shows great facial and character consistency, combining clothing and accessories from multiple photos into one seamless image and preserving complex outfit designs.",
+    "category": "Image",
+    "tags": [
+     "image editing",
+     "lora",
+     "anime",
+     "character consistency",
+     "qwen-image"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Compressed GGUF quantizations of Qwen-Image-2.1 for running the model locally with low VRAM in ComfyUI.",
+    "said": "Says the smallest version is 3.19GB for under 4GB VRAM, recommends int8 conv-rot for 6-8GB, and shows swapping the diffusion loader for a GGUF loader.",
+    "category": "Image",
+    "tags": [
+     "gguf",
+     "quantization",
+     "text-to-image",
+     "image editing",
+     "low vram",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Video tutorial teaching installation and updating of ComfyUI for running open-source image and video generators offline.",
+    "said": "Says ComfyUI is free, popular and highly customizable, recommends it for Qwen Image 2.1, and shows updating via update_ComfyUI.bat before launching.",
+    "category": "Image",
+    "tags": [
+     "comfyui",
+     "tutorial",
+     "image generation",
+     "offline",
+     "open-source"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Video tutorial demonstrating how to run the Ideogram 4 image generation model locally with ComfyUI.",
+    "said": "Says ComfyUI is free and highly customizable for open-source generators, recommends watching the installation tutorial first, and shows updating ComfyUI before launching it.",
+    "category": "Image",
+    "tags": [
+     "ideogram",
+     "tutorial",
+     "image generation",
+     "comfyui",
+     "text-to-image"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Video tutorial demonstrating how to run the Flux Klein image generation model locally with ComfyUI.",
+    "said": "Says ComfyUI is free and highly customizable for open-source generators, recommends watching the installation tutorial first, and shows updating ComfyUI before launching it.",
+    "category": "Image",
+    "tags": [
+     "flux klein",
+     "tutorial",
+     "image generation",
+     "comfyui",
+     "text-to-image"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

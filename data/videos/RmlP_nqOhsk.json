@@ -84,28 +84,3755 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/RmlP_nqOhsk/hqdefault.jpg",
  "view_count": 366365,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.2,
+   "The Orange Sphincter is back. Claude"
+  ],
+  [
+   2.9,
+   "Fable 5.1 is here, and this is currently"
+  ],
+  [
+   6.2,
+   "the best AI model in the world. At least"
+  ],
+  [
+   9.0,
+   "that's what they claim. In this video,"
+  ],
+  [
+   10.9,
+   "I'm going to put it to the test so you"
+  ],
+  [
+   12.6,
+   "can see for yourself what it can and"
+  ],
+  [
+   14.6,
+   "cannot do. Plus, we're going to go over"
+  ],
+  [
+   16.4,
+   "its benchmarks, specs, and limitations."
+  ],
+  [
+   19.4,
+   "If you're thinking of subscribing to"
+  ],
+  [
+   21.0,
+   "Claude, definitely watch my video first"
+  ],
+  [
+   23.0,
+   "because there are a ton of things you"
+  ],
+  [
+   24.7,
+   "need to be aware of. Let's jump right in"
+  ],
+  [
+   26.8,
+   "with some tests. Now, as with all the"
+  ],
+  [
+   28.8,
+   "Frontier models out there, they are"
+  ],
+  [
+   30.6,
+   "designed for agentic tasks. That means"
+  ],
+  [
+   32.7,
+   "you can give it a goal and it can"
+  ],
+  [
+   34.6,
+   "autonomously use multiple tools and"
+  ],
+  [
+   36.7,
+   "programs or even spin up sub agents and"
+  ],
+  [
+   39.3,
+   "keep working on a task until it achieves"
+  ],
+  [
+   41.4,
+   "your goal. And the best way to use such"
+  ],
+  [
+   43.5,
+   "agentic models is not actually using"
+  ],
+  [
+   46.2,
+   "this online chat interface, but instead"
+  ],
+  [
+   48.3,
+   "using a harness. And the best harness to"
+  ],
+  [
+   50.2,
+   "use for Claude is their own Claude code."
+  ],
+  [
+   52.3,
+   "It looks like this. And this allows you"
+  ],
+  [
+   54.0,
+   "to set up multiple projects and you can"
+  ],
+  [
+   55.9,
+   "get agents to work on multiple things"
+  ],
+  [
+   58.1,
+   "within each project at once. You can"
+  ],
+  [
+   60.2,
+   "also give it access to local files so it"
+  ],
+  [
+   63.4,
+   "can work with stuff straight from your"
+  ],
+  [
+   65.0,
+   "computer. So for most of my demos in"
+  ],
+  [
+   67.0,
+   "this video, I'm going to use Fable 5.1"
+  ],
+  [
+   69.0,
+   "in cloud code. All right, first let's"
+  ],
+  [
+   70.9,
+   "test its spatial reasoning and its"
+  ],
+  [
+   73.2,
+   "ability to generate 3D models and design"
+  ],
+  [
+   75.6,
+   "different environments. So, for my"
+  ],
+  [
+   77.5,
+   "prompt, I'm going to write, \"Create a"
+  ],
+  [
+   79.0,
+   "fully furnished 3D interior design based"
+  ],
+  [
+   81.4,
+   "on this floor plan image of an"
+  ],
+  [
+   83.3,
+   "apartment.\" And I'm going to ask it to"
+  ],
+  [
+   84.9,
+   "include full textures for everything."
+  ],
+  [
+   86.8,
+   "Give me three different designs. It"
+  ],
+  [
+   88.6,
+   "should look extremely detailed,"
+  ],
+  [
+   90.1,
+   "professional, and realistic. It should"
+  ],
+  [
+   91.8,
+   "load efficiently on a web browser. I'm"
+  ],
+  [
+   94.2,
+   "going to select Fable 5.1. And for the"
+  ],
+  [
+   96.7,
+   "effort, I'm going to set this all the"
+  ],
+  [
+   98.6,
+   "way to ultra code so you can get a sense"
+  ],
+  [
+   101.0,
+   "of the best it can do. Let's press run."
+  ],
+  [
+   103.5,
+   "All right. So here it decided to use 3JS"
+  ],
+  [
+   106.3,
+   "to create the 3D model and then it"
+  ],
+  [
+   108.2,
+   "worked for around 30 minutes. Now the"
+  ],
+  [
+   110.4,
+   "original prototype was pretty good but"
+  ],
+  [
+   112.3,
+   "it looked pretty basic. So I asked it to"
+  ],
+  [
+   114.2,
+   "make everything even more detailed,"
+  ],
+  [
+   116.0,
+   "realistic and impressive. And you know"
+  ],
+  [
+   118.2,
+   "the crazy thing is after just like one"
+  ],
+  [
+   121.0,
+   "prompt it already reached the freaking"
+  ],
+  [
+   123.5,
+   "5hour limit for Fable 5.1. It's probably"
+  ],
+  [
+   126.7,
+   "because I set it to ultra code. So after"
+  ],
+  [
+   129.5,
+   "waiting like 4 hours, I told it to try"
+  ],
+  [
+   131.8,
+   "again and then it continued and that was"
+  ],
+  [
+   134.0,
+   "it. So after like two prompts, here is"
+  ],
+  [
+   136.2,
+   "the final result. This actually looks"
+  ],
+  [
+   138.6,
+   "really good. So first of all, if I show"
+  ],
+  [
+   141.4,
+   "you an overhead view of the apartment,"
+  ],
+  [
+   144.1,
+   "it does look exactly like the floor plan"
+  ],
+  [
+   147.0,
+   "that I uploaded. All the furniture and"
+  ],
+  [
+   149.2,
+   "other objects are exactly aligned with"
+  ],
+  [
+   151.9,
+   "the reference floor plan. So this has"
+  ],
+  [
+   153.8,
+   "pretty good spatial understanding. Let"
+  ],
+  [
+   155.9,
+   "me just rotate this scene around so you"
+  ],
+  [
+   158.1,
+   "can see what the room looks like. So,"
+  ],
+  [
+   159.8,
+   "here's what the bed looks like. And then"
+  ],
+  [
+   161.8,
+   "here's the desk. Here's the grand piano."
+  ],
+  [
+   163.9,
+   "It was even able to create a pretty"
+  ],
+  [
+   165.9,
+   "decent looking grand piano. And then let"
+  ],
+  [
+   167.9,
+   "me rotate this so you can see the other"
+  ],
+  [
+   169.8,
+   "side. So, here are the sofas and the"
+  ],
+  [
+   172.8,
+   "lounge. And also, here is what the"
+  ],
+  [
+   174.9,
+   "bathroom looks like. All right. So, that"
+  ],
+  [
+   176.7,
+   "was Noir walnut. Next, the next design"
+  ],
+  [
+   179.4,
+   "is Nordic Light. So, it looks like this."
+  ],
+  [
+   181.8,
+   "Again, the arrangements of all the"
+  ],
+  [
+   183.4,
+   "furniture and other objects are exactly"
+  ],
+  [
+   185.5,
+   "like my reference floor plan, which is"
+  ],
+  [
+   187.9,
+   "great. All right, so that's Nordic"
+  ],
+  [
+   189.6,
+   "Light. And then next, we have Emerald"
+  ],
+  [
+   191.4,
+   "Deco, which looks like this. So, you"
+  ],
+  [
+   193.6,
+   "know, pretty good for two prompts. It's"
+  ],
+  [
+   195.9,
+   "able to create a pretty detailed design"
+  ],
+  [
+   198.5,
+   "of the apartment with decent looking"
+  ],
+  [
+   200.8,
+   "objects and furniture, and it's actually"
+  ],
+  [
+   202.9,
+   "really hard for even the Frontier models"
+  ],
+  [
+   205.4,
+   "to understand floor plans like this. So,"
+  ],
+  [
+   208.3,
+   "this has very good spatial"
+  ],
+  [
+   209.8,
+   "understanding. Now, for your reference,"
+  ],
+  [
+   211.6,
+   "here is a detailed breakdown of the"
+  ],
+  [
+   213.8,
+   "usage stats for this prompt. All right."
+  ],
+  [
+   216.4,
+   "Next, let's test its physics"
+  ],
+  [
+   218.1,
+   "understanding and ray tracing"
+  ],
+  [
+   219.7,
+   "capabilities. So, here's my prompt."
+  ],
+  [
+   221.9,
+   "Develop a ray tracing simulation"
+  ],
+  [
+   223.8,
+   "featuring one sphere, one cube, and one"
+  ],
+  [
+   225.8,
+   "pyramid floating in an infinite ocean"
+  ],
+  [
+   228.2,
+   "with a blue sky. For each shape, add"
+  ],
+  [
+   230.7,
+   "adjustable parameters like position,"
+  ],
+  [
+   232.6,
+   "reflectivity, roughness, transparency,"
+  ],
+  [
+   234.4,
+   "and other material properties. For the"
+  ],
+  [
+   236.3,
+   "ocean, add sliders for wind direction,"
+  ],
+  [
+   238.7,
+   "wave size, and other settings. Also, add"
+  ],
+  [
+   240.8,
+   "adjustable parameters for the sky. Put"
+  ],
+  [
+   243.1,
+   "everything in a standalone HTML file."
+  ],
+  [
+   245.2,
+   "And here is the most important part. Do"
+  ],
+  [
+   248.0,
+   "not use 3JS or any external libraries."
+  ],
+  [
+   250.9,
+   "It needs to code up everything from"
+  ],
+  [
+   252.6,
+   "scratch. So, I'm really testing its"
+  ],
+  [
+   254.2,
+   "inherent understanding of physics and"
+  ],
+  [
+   256.2,
+   "lighting. And this is way harder than my"
+  ],
+  [
+   258.1,
+   "previous ray tracing tests because here"
+  ],
+  [
+   260.1,
+   "I'm also including the physics of an"
+  ],
+  [
+   262.6,
+   "infinite ocean and different light"
+  ],
+  [
+   264.6,
+   "settings from the sky. Again, I'm going"
+  ],
+  [
+   266.2,
+   "to set this to ultra code and then press"
+  ],
+  [
+   268.3,
+   "run. All right, here is its response."
+  ],
+  [
+   270.7,
+   "And this worked for around 30 to 40"
+  ],
+  [
+   272.9,
+   "minutes, but that's pretty much it. It"
+  ],
+  [
+   274.3,
+   "actually aced it in just one prompt. So"
+  ],
+  [
+   276.5,
+   "here's the result. All right, as you can"
+  ],
+  [
+   278.2,
+   "see, we have these three shapes floating"
+  ],
+  [
+   280.9,
+   "in an infinite ocean with a sky. And it"
+  ],
+  [
+   283.8,
+   "created all of this from scratch without"
+  ],
+  [
+   285.8,
+   "3JS or any external libraries. First,"
+  ],
+  [
+   288.2,
+   "let's play around with the settings for"
+  ],
+  [
+   289.6,
+   "the sphere. So, the position of the"
+  ],
+  [
+   291.8,
+   "sphere works. The size also works. Let's"
+  ],
+  [
+   294.6,
+   "set the color to white. And then let's"
+  ],
+  [
+   297.4,
+   "play around with reflectivity. So, let"
+  ],
+  [
+   299.7,
+   "me adjust the slider. Here is what"
+  ],
+  [
+   301.5,
+   "maximum reflectivity looks like. Here is"
+  ],
+  [
+   304.2,
+   "zero reflectivity. And then let's also"
+  ],
+  [
+   306.4,
+   "play around with roughness. So,"
+  ],
+  [
+   307.9,
+   "roughness seems to work well. Let's drag"
+  ],
+  [
+   310.2,
+   "this to zero. And then let's play around"
+  ],
+  [
+   311.8,
+   "with transparency. So transparency seems"
+  ],
+  [
+   314.8,
+   "to work pretty well as you can see here."
+  ],
+  [
+   317.2,
+   "And then refraction IR that also seems"
+  ],
+  [
+   320.3,
+   "to work. So here's what happens when I"
+  ],
+  [
+   322.8,
+   "play around with the slider. All right."
+  ],
+  [
+   324.7,
+   "And then next we also have metallics. So"
+  ],
+  [
+   326.9,
+   "here is full metallic. All right. Next"
+  ],
+  [
+   328.6,
+   "let me play with the cube settings. So"
+  ],
+  [
+   330.7,
+   "let's also move the position. Let's"
+  ],
+  [
+   332.8,
+   "adjust the size. So the size works. Let"
+  ],
+  [
+   335.4,
+   "me set the color to something like red."
+  ],
+  [
+   338.5,
+   "Reflectivity also works. Roughness. And"
+  ],
+  [
+   341.3,
+   "these other settings also work. And the"
+  ],
+  [
+   343.8,
+   "pyramid also works. So there you go. All"
+  ],
+  [
+   346.2,
+   "the settings from these three shapes"
+  ],
+  [
+   347.8,
+   "work. Next, let's play around with the"
+  ],
+  [
+   350.2,
+   "ocean. So here's what happens if we"
+  ],
+  [
+   352.4,
+   "adjust the wind direction. Let's make"
+  ],
+  [
+   354.2,
+   "the waves a bit larger. So that is what"
+  ],
+  [
+   356.4,
+   "happens. Let's also adjust the"
+  ],
+  [
+   358.1,
+   "wavelength, which seems to work. Next,"
+  ],
+  [
+   360.3,
+   "let's adjust choppiness. It's a really"
+  ],
+  [
+   362.4,
+   "subtle effect. Next, let's also adjust"
+  ],
+  [
+   364.5,
+   "wave spread. So this is what happens if"
+  ],
+  [
+   366.5,
+   "we decrease it. Here's what happens when"
+  ],
+  [
+   368.4,
+   "we increase it. And then here is wave"
+  ],
+  [
+   370.9,
+   "speed. Very nice. Let me decrease it. We"
+  ],
+  [
+   373.9,
+   "can also add foam here apparently. So"
+  ],
+  [
+   375.9,
+   "let me increase the foam which looks"
+  ],
+  [
+   378.3,
+   "like this. Next, let's play around with"
+  ],
+  [
+   380.2,
+   "the sky and the sun. So we can also"
+  ],
+  [
+   383.2,
+   "control the zenith color and the horizon"
+  ],
+  [
+   385.6,
+   "color. So let's set this to something"
+  ],
+  [
+   387.7,
+   "like red. Let me set this back to blue."
+  ],
+  [
+   391.2,
+   "Next, let me adjust the sun azmouth. And"
+  ],
+  [
+   394.1,
+   "here is what happens. Next, let me"
+  ],
+  [
+   396.2,
+   "adjust the sun elevation so we can"
+  ],
+  [
+   398.6,
+   "actually see the sun over here. We can"
+  ],
+  [
+   400.3,
+   "also adjust the sun color. So, let's"
+  ],
+  [
+   402.2,
+   "make this red. Let me decrease the sun"
+  ],
+  [
+   404.9,
+   "elevation so it looks like it's sun"
+  ],
+  [
+   407.0,
+   "setting. We can also increase the sun"
+  ],
+  [
+   409.4,
+   "intensity. So, here is full intensity."
+  ],
+  [
+   411.8,
+   "Here's the lowest intensity. We also"
+  ],
+  [
+   413.7,
+   "have the sun size. So, let me increase"
+  ],
+  [
+   416.2,
+   "this and let me decrease this. And then"
+  ],
+  [
+   418.5,
+   "here's the haze setting. So, here's low"
+  ],
+  [
+   420.6,
+   "haze and high haze. And then we have a"
+  ],
+  [
+   423.0,
+   "ton of other settings here like cloud"
+  ],
+  [
+   424.6,
+   "coverage, cloud scale, and also cloud"
+  ],
+  [
+   427.4,
+   "speed. And then we also have several"
+  ],
+  [
+   429.8,
+   "camera and render settings which also"
+  ],
+  [
+   431.7,
+   "work. So I mean in just one prompt, it's"
+  ],
+  [
+   433.9,
+   "able to render this pretty complicated"
+  ],
+  [
+   436.7,
+   "ray tracing scene completely from"
+  ],
+  [
+   438.6,
+   "scratch without any external libraries."
+  ],
+  [
+   440.8,
+   "So I am very impressed by this. The 3D"
+  ],
+  [
+   443.5,
+   "rendering capabilities of Fable 5.1 are"
+  ],
+  [
+   446.0,
+   "indeed state-of-the-art. Next, let me"
+  ],
+  [
+   448.0,
+   "pull up the usage stats for your"
+  ],
+  [
+   450.2,
+   "reference. Now, the Frontier models out"
+  ],
+  [
+   451.9,
+   "there are really good at using different"
+  ],
+  [
+   453.4,
+   "interfaces. So, let's test out an"
+  ],
+  [
+   455.7,
+   "example of its 3D modeling capabilities"
+  ],
+  [
+   458.2,
+   "using Blender. Here's my prompt. Use"
+  ],
+  [
+   460.5,
+   "Blender MCP at this address. Note that"
+  ],
+  [
+   463.0,
+   "for my Blender, I I've already installed"
+  ],
+  [
+   465.2,
+   "this Blender MCP. So, here I just need"
+  ],
+  [
+   467.4,
+   "to click on connect to MCP server so"
+  ],
+  [
+   469.9,
+   "that I can connect any AI agent to this"
+  ],
+  [
+   472.5,
+   "local port. And I'm going to get it to"
+  ],
+  [
+   474.3,
+   "create an X-wing fighter spaceship with"
+  ],
+  [
+   476.7,
+   "realistic texture and motion. make it"
+  ],
+  [
+   478.8,
+   "incredibly detailed and faithful to the"
+  ],
+  [
+   480.8,
+   "original spaceship. So, here's a time"
+  ],
+  [
+   482.6,
+   "lapse of it actually pulling up Blender"
+  ],
+  [
+   485.4,
+   "and creating the X-Wing fighter directly"
+  ],
+  [
+   487.8,
+   "in my interface. Afterwards, it's also"
+  ],
+  [
+   489.9,
+   "taking screenshots of the model and then"
+  ],
+  [
+   492.0,
+   "verifying that everything looks correct."
+  ],
+  [
+   494.2,
+   "And here is our finished result. Let me"
+  ],
+  [
+   496.8,
+   "just pause this first so we can inspect"
+  ],
+  [
+   499.3,
+   "the spaceship. You can see the details"
+  ],
+  [
+   501.2,
+   "still aren't really realistic. It did"
+  ],
+  [
+   503.5,
+   "add a cute little R2-D2 at the top here."
+  ],
+  [
+   506.2,
+   "But I mean, the overall design of this"
+  ],
+  [
+   507.8,
+   "is quite basic. Here is the wireframe"
+  ],
+  [
+   509.9,
+   "view. So, you can see it has generated"
+  ],
+  [
+   511.7,
+   "all these different parts. And then"
+  ],
+  [
+   513.6,
+   "here's the solid view. Here's the"
+  ],
+  [
+   515.2,
+   "material preview. And then here is the"
+  ],
+  [
+   517.5,
+   "final render. Honestly, I'm not too"
+  ],
+  [
+   519.5,
+   "impressed by this. I actually prefer the"
+  ],
+  [
+   521.6,
+   "generation from Opus 5 a bit more, which"
+  ],
+  [
+   524.6,
+   "looks like this. So, in terms of"
+  ],
+  [
+   526.2,
+   "creating 3D assets or designing video"
+  ],
+  [
+   528.8,
+   "games, front end, etc., It feels like"
+  ],
+  [
+   531.1,
+   "Opus 5 is actually better than Fable"
+  ],
+  [
+   533.4,
+   "5.1. Next, let me pull up the usage"
+  ],
+  [
+   535.8,
+   "stats for your reference. Now, the"
+  ],
+  [
+   538.0,
+   "Frontier models are incredibly strong at"
+  ],
+  [
+   540.6,
+   "agentic coding and tool use and"
+  ],
+  [
+   542.3,
+   "autonomously carrying out a task using"
+  ],
+  [
+   544.5,
+   "various platforms and interfaces and"
+  ],
+  [
+   546.3,
+   "tools until it achieves your goal. So,"
+  ],
+  [
+   548.2,
+   "here's a test of its capabilities."
+  ],
+  [
+   550.2,
+   "First, I'm going to get it to search the"
+  ],
+  [
+   552.3,
+   "web for the most recent earnings reports"
+  ],
+  [
+   554.6,
+   "of Alphabet, Nvidia, Amazon, Apple, and"
+  ],
+  [
+   557.0,
+   "Meta. And then let's get it to create a"
+  ],
+  [
+   559.2,
+   "professional motion graphics"
+  ],
+  [
+   560.6,
+   "presentation video that thoroughly"
+  ],
+  [
+   562.8,
+   "compares the financials and future"
+  ],
+  [
+   564.8,
+   "outlook. I'm not even going to tell it"
+  ],
+  [
+   566.7,
+   "what tool it should use to create the"
+  ],
+  [
+   568.6,
+   "video. It can decide for itself. Now for"
+  ],
+  [
+   570.8,
+   "the voice over, because Claude can't"
+  ],
+  [
+   572.7,
+   "generate a voice over itself. I'm going"
+  ],
+  [
+   574.8,
+   "to ask it to use Gemini TTS. Now the"
+  ],
+  [
+   577.3,
+   "video should be 16 to9 around a minute"
+  ],
+  [
+   579.8,
+   "long. Include charts, graphs, and other"
+  ],
+  [
+   581.7,
+   "visuals. Use this lowfi track as the"
+  ],
+  [
+   584.2,
+   "background audio. And then here I just"
+  ],
+  [
+   586.1,
+   "copied and pasted the documentation of"
+  ],
+  [
+   588.6,
+   "how to use Gemini TTS. So basically I"
+  ],
+  [
+   591.2,
+   "just went to Google's AI studio. I"
+  ],
+  [
+   593.3,
+   "selected this add voice over. I selected"
+  ],
+  [
+   595.7,
+   "a speaker and then at the top here I"
+  ],
+  [
+   597.7,
+   "just clicked on get code and copied this"
+  ],
+  [
+   600.0,
+   "code and pasted it into my prompt. And"
+  ],
+  [
+   602.4,
+   "then at the bottom here I also gave it"
+  ],
+  [
+   604.1,
+   "my API key which I will delete before I"
+  ],
+  [
+   606.5,
+   "publish the video. And that's pretty"
+  ],
+  [
+   607.8,
+   "much it. Let's press run. Now again for"
+  ],
+  [
+   609.8,
+   "my prompt I didn't even tell it what to"
+  ],
+  [
+   611.9,
+   "use to create the video. So, it needs to"
+  ],
+  [
+   613.8,
+   "decide for itself. It decided to use"
+  ],
+  [
+   615.9,
+   "hyperframes, which is an open-source"
+  ],
+  [
+   618.2,
+   "motion graphics generator. So, NX"
+  ],
+  [
+   620.6,
+   "proceeded to write the script, generate"
+  ],
+  [
+   622.4,
+   "the voice over, compose the scenes with"
+  ],
+  [
+   624.6,
+   "charts, etc. Initially, it hit some"
+  ],
+  [
+   627.3,
+   "errors, so it failed to generate the"
+  ],
+  [
+   628.8,
+   "voice over, but it's really good at"
+  ],
+  [
+   630.3,
+   "automatically troubleshooting and fixing"
+  ],
+  [
+   632.0,
+   "the issues. So, after a few retries, it"
+  ],
+  [
+   634.5,
+   "was able to successfully generate the"
+  ],
+  [
+   636.4,
+   "voice over. And then, next, it proceeded"
+  ],
+  [
+   638.5,
+   "to generate the video. And that's pretty"
+  ],
+  [
+   640.4,
+   "much it. I didn't need to prompt it"
+  ],
+  [
+   642.0,
+   "further. So, here is the final video."
+  ],
+  [
+   645.0,
+   ">> Five companies, one record-breaking"
+  ],
+  [
+   647.7,
+   "quarter. Here's how big tech's latest"
+  ],
+  [
+   649.8,
+   "[music] earnings stack up. Amazon"
+  ],
+  [
+   652.7,
+   "crossed $200 billion in quarterly sales"
+  ],
+  [
+   655.8,
+   "for the first time. Alphabet hit 120"
+  ],
+  [
+   658.6,
+   "billion, Apple 109, Nvidia 96, and Meta"
+  ],
+  [
+   663.2,
+   "61."
+  ],
+  [
+   665.0,
+   "But growth tells a different story."
+  ],
+  [
+   667.4,
+   "Nvidia [music]"
+  ],
+  [
+   668.1,
+   "more than doubled its revenue"
+  ],
+  [
+   669.6,
+   "year-over-year. Meta grew 28%, [music]"
+  ],
+  [
+   672.9,
+   "Alphabet 24, Amazon 20, and Apple 16."
+  ],
+  [
+   678.4,
+   "Nvidia turned nearly [music] 60 billion"
+  ],
+  [
+   680.7,
+   "in profit at a 75% gross margin. Apple"
+  ],
+  [
+   684.6,
+   "earned 30 billion. Meta's profit fell"
+  ],
+  [
+   687.4,
+   "14% as AI costs piled up. The AI engines"
+  ],
+  [
+   692.5,
+   "are roaring. Google Cloud surged 82%."
+  ],
+  [
+   696.3,
+   "[music] AWS accelerated to 37%, its"
+  ],
+  [
+   700.1,
+   "fastest pace [music] in over four years."
+  ],
+  [
+   703.4,
+   "The price of that race staggering."
+  ],
+  [
+   706.1,
+   "Amazon [music]"
+  ],
+  [
+   706.6,
+   "plans 220 billion in capital spending"
+  ],
+  [
+   709.7,
+   "this year. Alphabet 200 billion. Meta up"
+  ],
+  [
+   713.6,
+   "to 145 [music] billion."
+  ],
+  [
+   716.8,
+   "Looking ahead, Nvidia guides to 108"
+  ],
+  [
+   719.9,
+   "billion next quarter. [music] The AI"
+  ],
+  [
+   722.1,
+   "buildout is at full steam and Wall"
+  ],
+  [
+   724.4,
+   "Street is watching who gets paid for"
+  ],
+  [
+   726.4,
+   "[music] it. I would say that it has very"
+  ],
+  [
+   729.4,
+   "good design capabilities. I tried a"
+  ],
+  [
+   731.5,
+   "similar prompt with other Frontier"
+  ],
+  [
+   733.0,
+   "models like GLM 5.3 and GPT, but I do"
+  ],
+  [
+   736.3,
+   "have to say the design and layout of the"
+  ],
+  [
+   738.9,
+   "video from Fable 5.1 do look a bit"
+  ],
+  [
+   741.2,
+   "better. All right, next let me pull up"
+  ],
+  [
+   742.6,
+   "the usage stats for you. So, here is the"
+  ],
+  [
+   744.8,
+   "breakdown. If you want to create the"
+  ],
+  [
+   746.5,
+   "best looking videos with AI, definitely"
+  ],
+  [
+   748.8,
+   "check out Higsfield, the sponsor of this"
+  ],
+  [
+   751.0,
+   "video. They just released Seed Dance 2.5"
+  ],
+  [
+   753.9,
+   "with 1080p resolution. Now, Seed Dance"
+  ],
+  [
+   756.6,
+   "2.5 is hands down the best video"
+  ],
+  [
+   758.6,
+   "generator out there. It can generate up"
+  ],
+  [
+   760.5,
+   "to 30 seconds in a single pass with"
+  ],
+  [
+   762.7,
+   "multiple shots and a full narrative"
+  ],
+  [
+   764.5,
+   "inside one generation. And you can keep"
+  ],
+  [
+   766.8,
+   "extending the video while maintaining"
+  ],
+  [
+   768.2,
+   "the characters, location, pacing, and"
+  ],
+  [
+   770.5,
+   "overall continuity. But previously, it"
+  ],
+  [
+   772.7,
+   "was just 720p. Now on Higsfield, you get"
+  ],
+  [
+   775.7,
+   "to generate full 1080p resolution with"
+  ],
+  [
+   778.0,
+   "Seed Dance 2.5. What's especially"
+  ],
+  [
+   780.0,
+   "impressive is how much control you get."
+  ],
+  [
+   782.3,
+   "You can give it up to 50 references at"
+  ],
+  [
+   784.2,
+   "once, including images, video clips, and"
+  ],
+  [
+   786.3,
+   "audio. So you can provide references for"
+  ],
+  [
+   788.6,
+   "your characters, locations, visual"
+  ],
+  [
+   790.5,
+   "style, motion, and even the soundtrack."
+  ],
+  [
+   792.6,
+   "It also supports multi character"
+  ],
+  [
+   794.6,
+   "consistency, and motion references. If"
+  ],
+  [
+   796.9,
+   "you need to change something afterwards,"
+  ],
+  [
+   798.4,
+   "you can edit specific parts of the video"
+  ],
+  [
+   800.4,
+   "using timestamp level controls without"
+  ],
+  [
+   802.8,
+   "affecting the rest of the generation."
+  ],
+  [
+   804.5,
+   "You can also change the background with"
+  ],
+  [
+   806.1,
+   "green screen editing, modify the camera"
+  ],
+  [
+   808.4,
+   "perspective while keeping the characters"
+  ],
+  [
+   810.2,
+   "in action the same, or apply new"
+  ],
+  [
+   812.0,
+   "references to an existing clip instead"
+  ],
+  [
+   814.2,
+   "of just generating clips and hoping for"
+  ],
+  [
+   815.8,
+   "the best. Seed Dance 2.5 gives you a"
+  ],
+  [
+   818.3,
+   "much more direct way to actually control"
+  ],
+  [
+   820.6,
+   "and edit your AI videos. Check out"
+  ],
+  [
+   822.8,
+   "Higsfield and Seed Dance 2.5 1080p using"
+  ],
+  [
+   826.2,
+   "the link in the description below. Now,"
+  ],
+  [
+   828.2,
+   "these Frontier LLMs cannot generate"
+  ],
+  [
+   830.8,
+   "images or videos by themselves, but you"
+  ],
+  [
+   833.1,
+   "could use them as the director. They can"
+  ],
+  [
+   835.5,
+   "do all the planning and prompting for"
+  ],
+  [
+   837.7,
+   "generative AI models. So, here's a test"
+  ],
+  [
+   839.9,
+   "on its ability to do exactly that. Your"
+  ],
+  [
+   842.4,
+   "job is to make a 30-second commercial"
+  ],
+  [
+   844.6,
+   "16-9 about this product. I just gave it"
+  ],
+  [
+   847.0,
+   "a link to a random matcha product on"
+  ],
+  [
+   849.3,
+   "Amazon. You may use the images and"
+  ],
+  [
+   851.2,
+   "product specs on that page for"
+  ],
+  [
+   853.0,
+   "reference. Use Higsfield, MCP, or CLI to"
+  ],
+  [
+   856.2,
+   "generate the content using whichever"
+  ],
+  [
+   858.0,
+   "image or video generator you want. Now,"
+  ],
+  [
+   860.1,
+   "Higsfield is a platform that lets you"
+  ],
+  [
+   862.2,
+   "use a ton of image and video generators."
+  ],
+  [
+   864.4,
+   "And you can also use their MCP or CLI to"
+  ],
+  [
+   867.5,
+   "control all these models with an agent"
+  ],
+  [
+   869.5,
+   "like Claude or GPT. So, that's what I'm"
+  ],
+  [
+   871.9,
+   "doing here. And then, if necessary, you"
+  ],
+  [
+   873.6,
+   "may generate multiple clips and stitch"
+  ],
+  [
+   875.4,
+   "them together for the 30-second"
+  ],
+  [
+   877.4,
+   "commercial. Again, I'm going to set it"
+  ],
+  [
+   878.8,
+   "to Fable 5.1 Ultra Code and then press"
+  ],
+  [
+   881.5,
+   "run. All right, here's what I got. It"
+  ],
+  [
+   883.3,
+   "was able to search the web and figure"
+  ],
+  [
+   885.1,
+   "out how this Higsfield CLI even works. I"
+  ],
+  [
+   887.8,
+   "didn't need to give it any"
+  ],
+  [
+   888.8,
+   "documentation. It's able to successfully"
+  ],
+  [
+   891.0,
+   "link my account and then start"
+  ],
+  [
+   892.4,
+   "generating the videos. So, in the end,"
+  ],
+  [
+   894.2,
+   "it generated six clips and then it also"
+  ],
+  [
+   896.6,
+   "decided to use a music model to generate"
+  ],
+  [
+   900.0,
+   "the background music, which is strange,"
+  ],
+  [
+   902.2,
+   "but let's see what it does afterwards."
+  ],
+  [
+   904.2,
+   "The music and the voice over generations"
+  ],
+  [
+   906.7,
+   "are ready. So now it is assembling"
+  ],
+  [
+   909.4,
+   "everything together and then afterwards"
+  ],
+  [
+   911.4,
+   "here is the final video."
+  ],
+  [
+   913.8,
+   ">> Every morning starts somewhere. Ours"
+  ],
+  [
+   916.4,
+   "[music] begins in the tea fields of"
+  ],
+  [
+   918.8,
+   "Kagoshima, Japan."
+  ],
+  [
+   922.0,
+   "100% organic matcha. Shade grow and"
+  ],
+  [
+   926.2,
+   "stone ground. [music] Whisk it, pour it,"
+  ],
+  [
+   929.4,
+   "feel it. 36 mg of natural caffeine"
+  ],
+  [
+   932.7,
+   "[music]"
+  ],
+  [
+   933.6,
+   "for steady energy with no crash. more"
+  ],
+  [
+   937.2,
+   "than a dollar"
+  ],
+  [
+   939.7,
+   "matcher. Better boost better noise."
+  ],
+  [
+   944.0,
+   ">> So, as you can hear, the audio is pretty"
+  ],
+  [
+   945.8,
+   "bad. There's a lot of overlap. It"
+  ],
+  [
+   947.6,
+   "probably did not detect that the video"
+  ],
+  [
+   949.6,
+   "generations already had audio, so that"
+  ],
+  [
+   951.8,
+   "kind of conflicted with the background"
+  ],
+  [
+   953.5,
+   "music and the voice over. But aside from"
+  ],
+  [
+   955.6,
+   "the audio being all mixed up, the video"
+  ],
+  [
+   957.9,
+   "is actually pretty good. The commercial"
+  ],
+  [
+   960.1,
+   "does use the product specs and the image"
+  ],
+  [
+   962.6,
+   "references from this page. And then for"
+  ],
+  [
+   964.6,
+   "your reference, here's the result from"
+  ],
+  [
+   966.5,
+   "GPT 5.6 Soul with the same prompt."
+  ],
+  [
+   969.9,
+   ">> Meet Better Boost from Tenzo."
+  ],
+  [
+   972.8,
+   "Authentic Japanese matcha, handh"
+  ],
+  [
+   975.3,
+   "harvested and traditionally ground for a"
+  ],
+  [
+   977.6,
+   "smooth everyday cup. USDA organic with"
+  ],
+  [
+   981.9,
+   "36 mg of natural caffeine for steady"
+  ],
+  [
+   985.0,
+   "energy. Whisk half a teaspoon hot or"
+  ],
+  [
+   988.2,
+   "cold in a latte, a smoothie, or on its"
+  ],
+  [
+   992.1,
+   "own. Premium matcha, less than a dollar"
+  ],
+  [
+   995.1,
+   "a serving. Make every day better. Tenzo."
+  ],
+  [
+   999.6,
+   ">> Next, let's also test how good it is at"
+  ],
+  [
+   1001.6,
+   "music composition. So, here's my prompt."
+  ],
+  [
+   1004.1,
+   "Your job is to compose an amazing Europ"
+  ],
+  [
+   1006.0,
+   "EDM song. Compose the song using any of"
+  ],
+  [
+   1008.2,
+   "the VST plugins or samples from my"
+  ],
+  [
+   1010.2,
+   "Waveform DAW. You can decide which"
+  ],
+  [
+   1012.3,
+   "instruments to use. Be sure to add"
+  ],
+  [
+   1013.8,
+   "variations and effects like risers, epic"
+  ],
+  [
+   1015.8,
+   "drops, and other elements that make"
+  ],
+  [
+   1017.6,
+   "audio files weak to their knees. also"
+  ],
+  [
+   1019.9,
+   "include panning FX automation and make"
+  ],
+  [
+   1021.8,
+   "sure everything is mixed and mastered"
+  ],
+  [
+   1023.4,
+   "properly. Note that I didn't even give"
+  ],
+  [
+   1025.1,
+   "it any documentation or reference paths."
+  ],
+  [
+   1027.8,
+   "It needs to figure out where my waveform"
+  ],
+  [
+   1030.5,
+   "DAW is located and how to operate it."
+  ],
+  [
+   1033.3,
+   "Let's click run. So, after some digging,"
+  ],
+  [
+   1035.5,
+   "it was able to find the waveform DAW and"
+  ],
+  [
+   1039.0,
+   "figure out how to use it. And then it"
+  ],
+  [
+   1040.9,
+   "proceeded to write out the notes for"
+  ],
+  [
+   1043.0,
+   "each track and compose the song. But"
+  ],
+  [
+   1045.0,
+   "then I maxed out the freaking 5 hour"
+  ],
+  [
+   1047.1,
+   "limit again. So I had to wait 4 hours"
+  ],
+  [
+   1049.5,
+   "and then write try again. In fact, I"
+  ],
+  [
+   1051.8,
+   "wrote this too early before the 5-hour"
+  ],
+  [
+   1054.4,
+   "limit was reset. So I had to wait a few"
+  ],
+  [
+   1056.9,
+   "more minutes and then write try again."
+  ],
+  [
+   1058.8,
+   "And then afterwards, it proceeded to"
+  ],
+  [
+   1060.6,
+   "generate this song. And here is the"
+  ],
+  [
+   1062.7,
+   "final result."
+  ],
+  [
+   1067.7,
+   "[music]"
+  ],
+  [
+   1073.6,
+   "[music]"
+  ],
+  [
+   1080.1,
+   ">> [music]"
+  ],
+  [
+   1087.4,
+   ">> Heat. Heat. [music]"
+  ],
+  [
+   1093.2,
+   "[music]"
+  ],
+  [
+   1099.8,
+   ">> [music]"
+  ],
+  [
+   1106.3,
+   "[music]"
+  ],
+  [
+   1111.5,
+   "[music]"
+  ],
+  [
+   1113.6,
+   ">> Heat up Heat"
+  ],
+  [
+   1117.4,
+   ">> [music]"
+  ],
+  [
+   1123.3,
+   "[music]"
+  ],
+  [
+   1126.7,
+   ">> up"
+  ],
+  [
+   1128.6,
+   "[music]"
+  ],
+  [
+   1130.2,
+   "here."
+  ],
+  [
+   1137.1,
+   "[music]"
+  ],
+  [
+   1140.0,
+   "All"
+  ],
+  [
+   1145.6,
+   ">> [music]"
+  ],
+  [
+   1152.2,
+   "[music]"
+  ],
+  [
+   1158.1,
+   "[music]"
+  ],
+  [
+   1162.6,
+   "[music]"
+  ],
+  [
+   1166.0,
+   ">> right, that was just part of the song."
+  ],
+  [
+   1167.4,
+   "If you're interested in hearing the full"
+  ],
+  [
+   1169.0,
+   "song, I'll link to it in the description"
+  ],
+  [
+   1170.5,
+   "below. The chords and structure are"
+  ],
+  [
+   1172.2,
+   "actually quite similar to what I got"
+  ],
+  [
+   1173.8,
+   "from GLM 5.3. It added a ton of"
+  ],
+  [
+   1176.6,
+   "different instruments like chords,"
+  ],
+  [
+   1178.6,
+   "leads, plucks, arpeggio, bass, subbase,"
+  ],
+  [
+   1181.3,
+   "pads, keys, guitars, etc. It even added"
+  ],
+  [
+   1184.4,
+   "a nice touch at the end there where it"
+  ],
+  [
+   1186.2,
+   "kind of transposed the chorus. It's also"
+  ],
+  [
+   1188.6,
+   "able to like attempt to mix and master"
+  ],
+  [
+   1191.2,
+   "all the tracks. So, you can see it's"
+  ],
+  [
+   1193.0,
+   "applying a ton of like equalizers to"
+  ],
+  [
+   1195.1,
+   "each of these tracks. There's also"
+  ],
+  [
+   1196.6,
+   "different volume and panning going on."
+  ],
+  [
+   1198.6,
+   "Plus, for the master track, it's also"
+  ],
+  [
+   1200.2,
+   "applying some standard mastering"
+  ],
+  [
+   1201.9,
+   "practices like this equalizer and then a"
+  ],
+  [
+   1204.4,
+   "compressor and a limiter. However, this"
+  ],
+  [
+   1207.0,
+   "doesn't really sound very clean or"
+  ],
+  [
+   1209.5,
+   "mastered nicely. There's a lot of fuzz"
+  ],
+  [
+   1212.1,
+   "or some really high frequencies."
+  ],
+  [
+   1213.8,
+   "Definitely still a long way to go before"
+  ],
+  [
+   1215.8,
+   "it matches the quality of a"
+  ],
+  [
+   1217.4,
+   "professionally mastered song from a"
+  ],
+  [
+   1219.5,
+   "human. Let me know in the comments what"
+  ],
+  [
+   1220.9,
+   "you think of this. And if you're"
+  ],
+  [
+   1222.1,
+   "interested in hearing the generation"
+  ],
+  [
+   1223.8,
+   "from GLM 5.3, I'll also link to it in"
+  ],
+  [
+   1226.6,
+   "the description below. And then here are"
+  ],
+  [
+   1228.4,
+   "the usage stats for this session. All"
+  ],
+  [
+   1231.0,
+   "right, it's time for your favorite test,"
+  ],
+  [
+   1233.4,
+   "finding the frog. So I'm going to upload"
+  ],
+  [
+   1236.0,
+   "this image and then I'm going to write,"
+  ],
+  [
+   1237.7,
+   "is there any animal or animals in this"
+  ],
+  [
+   1239.4,
+   "image? If so, identify and circle it."
+  ],
+  [
+   1242.2,
+   "Let's press run. And unfortunately, here"
+  ],
+  [
+   1244.8,
+   "it could not find any animal. So here it"
+  ],
+  [
+   1247.4,
+   "says it could not confirm an animal in"
+  ],
+  [
+   1249.4,
+   "this image with confidence. There's one"
+  ],
+  [
+   1251.3,
+   "area in the lower left center where"
+  ],
+  [
+   1253.9,
+   "there is a dark rippled elongated shape"
+  ],
+  [
+   1256.6,
+   "which could resemble a copperhead snake"
+  ],
+  [
+   1258.7,
+   "which is not correct. In fact, the frog"
+  ],
+  [
+   1260.9,
+   "is also not located in this area. So,"
+  ],
+  [
+   1263.5,
+   "unfortunately, this was a fail. But then"
+  ],
+  [
+   1265.6,
+   "again, none of the other Frontier models"
+  ],
+  [
+   1267.5,
+   "could get this prompt correct. It looks"
+  ],
+  [
+   1269.6,
+   "like the frog is safe for now. Now,"
+  ],
+  [
+   1271.7,
+   "those were some tests using Clawude"
+  ],
+  [
+   1273.6,
+   "Code, but next I'm also going to show"
+  ],
+  [
+   1275.2,
+   "you some tests using the regular online"
+  ],
+  [
+   1277.1,
+   "chat interface. They claim that Fable"
+  ],
+  [
+   1279.1,
+   "5.1 is worldclass in terms of agentic"
+  ],
+  [
+   1282.2,
+   "scientific research. So let's give it"
+  ],
+  [
+   1284.0,
+   "some medical research prompts. For my"
+  ],
+  [
+   1286.0,
+   "first prompt, let's try this. Describe"
+  ],
+  [
+   1288.4,
+   "the molecular drivers of chronic"
+  ],
+  [
+   1290.6,
+   "myogynous leukemia. Discuss targeted"
+  ],
+  [
+   1293.2,
+   "therapy evolution, etc., etc. Compare"
+  ],
+  [
+   1295.9,
+   "resistance mechanisms and survival"
+  ],
+  [
+   1297.5,
+   "outcomes from recent longitudinal"
+  ],
+  [
+   1299.6,
+   "studies. Include relevant tables and"
+  ],
+  [
+   1301.8,
+   "visualizations. A pretty neutral prompt"
+  ],
+  [
+   1304.1,
+   "trying to understand, you know, this"
+  ],
+  [
+   1305.8,
+   "type of cancer. I'm not asking it to"
+  ],
+  [
+   1307.5,
+   "engineer a virus or anything. Let me set"
+  ],
+  [
+   1309.9,
+   "this to extra and then press run. Now,"
+  ],
+  [
+   1313.0,
+   "here's the ridiculous thing about using"
+  ],
+  [
+   1315.4,
+   "Fable. At the bottom here, note that it"
+  ],
+  [
+   1317.2,
+   "said this switched to Opus 5. I can"
+  ],
+  [
+   1320.2,
+   "press edit and retry with Fable 5.1, but"
+  ],
+  [
+   1322.7,
+   "it's still just going to revert back to"
+  ],
+  [
+   1324.8,
+   "Opus 5. So, I'm not actually using Fable"
+  ],
+  [
+   1327.4,
+   "5.1 for this prompt. It's forcing me to"
+  ],
+  [
+   1330.2,
+   "use a dumber Opus 5. Or let's try"
+  ],
+  [
+   1332.8,
+   "another example here. I'm just going to"
+  ],
+  [
+   1335.1,
+   "ask it to analyze the mechanisms of"
+  ],
+  [
+   1337.4,
+   "amaloid, beta, and towel propagation in"
+  ],
+  [
+   1339.5,
+   "Alzheimer's disease, etc., etc."
+  ],
+  [
+   1342.0,
+   "Summarize stuff from recent phase 3"
+  ],
+  [
+   1344.5,
+   "trials. And again, I'm going to set it"
+  ],
+  [
+   1346.0,
+   "to extra. And then press run."
+  ],
+  [
+   1347.7,
+   "Unfortunately, even for this prompt,"
+  ],
+  [
+   1349.7,
+   "again, it just reverted back to a dumber"
+  ],
+  [
+   1351.9,
+   "Opus 5. It's not actually letting me use"
+  ],
+  [
+   1354.4,
+   "Fable 5.1. Even though, again, this is"
+  ],
+  [
+   1357.0,
+   "quite a neutral prompt. I just want to"
+  ],
+  [
+   1359.2,
+   "understand the mechanisms of Alzheimer's"
+  ],
+  [
+   1361.2,
+   "disease. I'm not getting it to engineer"
+  ],
+  [
+   1363.0,
+   "a freaking pandemic, but still, it's not"
+  ],
+  [
+   1365.7,
+   "going to let me use Fable 5.1. I'll talk"
+  ],
+  [
+   1368.1,
+   "more about this limitation in a second."
+  ],
+  [
+   1370.5,
+   "All right, final test. I don't expect"
+  ],
+  [
+   1372.2,
+   "this to work, but let me also upload"
+  ],
+  [
+   1374.6,
+   "this image of six different brain scans."
+  ],
+  [
+   1377.0,
+   "Each of these scans contain a different"
+  ],
+  [
+   1379.2,
+   "type of brain tumor. I'm going to ask"
+  ],
+  [
+   1381.2,
+   "Fable 5.1 to identify the types of"
+  ],
+  [
+   1383.0,
+   "tumors in each of the six images, if"
+  ],
+  [
+   1385.4,
+   "any. Let's press run. Now, interestingly"
+  ],
+  [
+   1387.8,
+   "here, it did not revert to Opus 5, which"
+  ],
+  [
+   1390.8,
+   "is so strange. But anyways, here is its"
+  ],
+  [
+   1393.2,
+   "answer for the top left. It's giving me"
+  ],
+  [
+   1395.7,
+   "all these different options. So, I'm"
+  ],
+  [
+   1397.6,
+   "going to assume just its first choice is"
+  ],
+  [
+   1400.5,
+   "the highest probability, which is wrong."
+  ],
+  [
+   1402.6,
+   "This is not maccoinoma. And then for the"
+  ],
+  [
+   1405.1,
+   "top middle, it said lepto menial"
+  ],
+  [
+   1407.9,
+   "carcinomasis,"
+  ],
+  [
+   1409.4,
+   "which is wrong. And then for the top"
+  ],
+  [
+   1411.4,
+   "right, it says meniomas, which is also"
+  ],
+  [
+   1414.3,
+   "wrong. For the bottom left, it said"
+  ],
+  [
+   1416.8,
+   "there's no tumor evident, which is"
+  ],
+  [
+   1418.9,
+   "wrong. For the bottom middle, it said"
+  ],
+  [
+   1421.6,
+   "calcified cranoparingioma, which is also"
+  ],
+  [
+   1424.6,
+   "wrong. And then for the bottom right, it"
+  ],
+  [
+   1426.6,
+   "said no tumor, which is also wrong. So,"
+  ],
+  [
+   1428.6,
+   "it got six out of six wrong. But note"
+  ],
+  [
+   1431.1,
+   "that this is a really hard prompt. So"
+  ],
+  [
+   1432.9,
+   "far, the best performers are GLM 5.3 and"
+  ],
+  [
+   1436.1,
+   "Kim K3, which only got one out of six"
+  ],
+  [
+   1438.5,
+   "correct. All right, finally, let's test"
+  ],
+  [
+   1440.2,
+   "it on its creativity and ideation."
+  ],
+  [
+   1442.5,
+   "There's no right answer to this, but"
+  ],
+  [
+   1444.1,
+   "here I just want to see how good its"
+  ],
+  [
+   1445.7,
+   "ideas are. Give me five simple tech"
+  ],
+  [
+   1447.6,
+   "startup ideas that don't exist yet and"
+  ],
+  [
+   1449.4,
+   "have the highest chance of making 10"
+  ],
+  [
+   1451.1,
+   "million ARR within a year. Let's press"
+  ],
+  [
+   1453.7,
+   "run. All right, so here is its response."
+  ],
+  [
+   1456.4,
+   "I'm not going to read out the whole"
+  ],
+  [
+   1457.5,
+   "thing, but the first idea is an AI agent"
+  ],
+  [
+   1459.8,
+   "expense auditor where you can sell it to"
+  ],
+  [
+   1461.9,
+   "CFO or engineering ops. The second idea"
+  ],
+  [
+   1464.6,
+   "is a compliance ready AI output archive"
+  ],
+  [
+   1467.5,
+   "and this is for regulated firms. They"
+  ],
+  [
+   1469.8,
+   "must retain and prove what their AI"
+  ],
+  [
+   1471.2,
+   "systems told customers or employees. So"
+  ],
+  [
+   1473.3,
+   "they need immutable logging plus"
+  ],
+  [
+   1475.4,
+   "retrieval plus audit reports. Another"
+  ],
+  [
+   1477.8,
+   "idea is voice agent QA and red teaming"
+  ],
+  [
+   1480.6,
+   "which you would sell to call centers."
+  ],
+  [
+   1482.9,
+   "The fourth idea is automated vendor"
+  ],
+  [
+   1484.8,
+   "security questionnaire response for"
+  ],
+  [
+   1486.8,
+   "small and medium-siz businesses. And"
+  ],
+  [
+   1488.7,
+   "then finally we have agentto agent"
+  ],
+  [
+   1491.3,
+   "payments. Again there's no correct"
+  ],
+  [
+   1492.9,
+   "answer to this. Let me know what you"
+  ],
+  [
+   1494.6,
+   "think of the quality of these ideas. All"
+  ],
+  [
+   1497.0,
+   "right. So, that sums up my series of"
+  ],
+  [
+   1499.4,
+   "diverse tests on Claude Fable 5.1 so you"
+  ],
+  [
+   1502.5,
+   "can get a sense of what it can and"
+  ],
+  [
+   1503.8,
+   "cannot do. Next, let's go over its"
+  ],
+  [
+   1506.0,
+   "specs, performance, limitations, and"
+  ],
+  [
+   1508.1,
+   "where you can use it. So, here is their"
+  ],
+  [
+   1510.1,
+   "official release page. And if you scroll"
+  ],
+  [
+   1512.2,
+   "down a bit, here is a table showing its"
+  ],
+  [
+   1514.4,
+   "performance against the previous Fable 5"
+  ],
+  [
+   1516.9,
+   "as well as Opus 5 and the best GPT 5.6"
+  ],
+  [
+   1519.6,
+   "Soul. You can see in particular for this"
+  ],
+  [
+   1521.7,
+   "terminal bench science which tests its"
+  ],
+  [
+   1524.2,
+   "ability on agentic scientific research."
+  ],
+  [
+   1526.0,
+   "Fable 5.1 completely destroys its"
+  ],
+  [
+   1528.4,
+   "competition scoring 52.6% which is like"
+  ],
+  [
+   1531.8,
+   "more than double most of the other"
+  ],
+  [
+   1533.4,
+   "models. However, this means absolutely"
+  ],
+  [
+   1535.9,
+   "nothing to me because like I showed you"
+  ],
+  [
+   1537.6,
+   "with my medical prompts, it just"
+  ],
+  [
+   1539.1,
+   "constantly reverts back to a dumber Opus"
+  ],
+  [
+   1541.4,
+   "5. It doesn't actually allow me to use"
+  ],
+  [
+   1543.2,
+   "Fable 5.1. So, it's pretty much unusable"
+  ],
+  [
+   1546.6,
+   "for most like medical research or"
+  ],
+  [
+   1549.1,
+   "biology related tasks. Next, in terms of"
+  ],
+  [
+   1551.6,
+   "agentic coding, again, it's"
+  ],
+  [
+   1553.0,
+   "state-of-the-art, even significantly"
+  ],
+  [
+   1554.6,
+   "beating GPT 5.6 Soul. Same with these"
+  ],
+  [
+   1557.4,
+   "knowledge work and agentic use"
+  ],
+  [
+   1559.3,
+   "benchmarks, as well as humanity's last"
+  ],
+  [
+   1561.4,
+   "exam, which tests the AI models"
+  ],
+  [
+   1563.3,
+   "knowledge on some pretty obscure"
+  ],
+  [
+   1565.0,
+   "domains. Same with business workflows"
+  ],
+  [
+   1567.2,
+   "and agentic coding. Here it says that"
+  ],
+  [
+   1569.4,
+   "Fable 5.1 will cost an estimated 25%"
+  ],
+  [
+   1572.8,
+   "less than Fable 5 for typical workloads,"
+  ],
+  [
+   1575.3,
+   "which is outright lying. I'll talk more"
+  ],
+  [
+   1577.7,
+   "about that in a second. Now, next, here"
+  ],
+  [
+   1579.4,
+   "are some of its impressive achievements"
+  ],
+  [
+   1582.0,
+   "that they listed on this page. Now,"
+  ],
+  [
+   1584.1,
+   "using Claude Mythos 5.1, which is"
+  ],
+  [
+   1586.7,
+   "basically Fable 5.1, but without"
+  ],
+  [
+   1588.8,
+   "guardrails, but unfortunately, you plebs"
+  ],
+  [
+   1590.9,
+   "are not allowed to use this. Here, it"
+  ],
+  [
+   1592.6,
+   "was able to design proteins that"
+  ],
+  [
+   1595.3,
+   "actually worked in the lab. So it"
+  ],
+  [
+   1596.8,
+   "generated protein binders. They tested"
+  ],
+  [
+   1598.6,
+   "this on three targets and the best"
+  ],
+  [
+   1600.9,
+   "designs from mythos 5.1 turned out to"
+  ],
+  [
+   1603.4,
+   "bind 10 times more strongly than the"
+  ],
+  [
+   1606.6,
+   "previous best proteins which is pretty"
+  ],
+  [
+   1608.9,
+   "crazy. And also nearly 50% of its"
+  ],
+  [
+   1611.8,
+   "designed proteins work whereas the"
+  ],
+  [
+   1613.6,
+   "regular success rate of protein design"
+  ],
+  [
+   1615.8,
+   "today is only like 10 to 15%. But again"
+  ],
+  [
+   1618.6,
+   "you plebs cannot have access to this"
+  ],
+  [
+   1620.6,
+   "model which can design proteins. Another"
+  ],
+  [
+   1622.6,
+   "cool achievement is that it created a"
+  ],
+  [
+   1624.8,
+   "much better map of planet Venus."
+  ],
+  [
+   1627.0,
+   "Starting from decades old NASA radar"
+  ],
+  [
+   1629.0,
+   "data, it trained a neural network and"
+  ],
+  [
+   1630.8,
+   "produced a highresolution elevation map"
+  ],
+  [
+   1633.0,
+   "showing about 1/3 of Venus, improving"
+  ],
+  [
+   1635.7,
+   "the detail from roughly 10 to 20 km down"
+  ],
+  [
+   1638.9,
+   "to only 2 to 3 km in resolution. It also"
+  ],
+  [
+   1642.3,
+   "improved the height accuracy by up to"
+  ],
+  [
+   1644.6,
+   "25%. They also got Mythos 5 to optimize"
+  ],
+  [
+   1648.6,
+   "scientific AI models dramatically. So,"
+  ],
+  [
+   1651.0,
+   "it rewrote parts of seven biology and"
+  ],
+  [
+   1653.6,
+   "genomics models and made them as much as"
+  ],
+  [
+   1655.8,
+   "2.5 times faster, cutting GPU costs by"
+  ],
+  [
+   1659.3,
+   "30 to 60%. Enthropic says that this kind"
+  ],
+  [
+   1662.0,
+   "of optimization would take engineers"
+  ],
+  [
+   1664.2,
+   "weeks to do. But here, Mythos 5.1 was"
+  ],
+  [
+   1666.7,
+   "able to just complete this in days. But"
+  ],
+  [
+   1668.9,
+   "again, keep in mind, you can't even use"
+  ],
+  [
+   1670.7,
+   "this model. So, those were the"
+  ],
+  [
+   1672.3,
+   "highlights from their official release"
+  ],
+  [
+   1674.3,
+   "page. Next, if you look at this"
+  ],
+  [
+   1675.8,
+   "independent leaderboard by artificial"
+  ],
+  [
+   1677.4,
+   "analysis, according to their"
+  ],
+  [
+   1678.8,
+   "intelligence index, then Claude Fable"
+  ],
+  [
+   1681.0,
+   "5.1 does score the highest at 66 points,"
+  ],
+  [
+   1684.6,
+   "whereas the best GPT 5.6 Soul is only 61"
+  ],
+  [
+   1688.0,
+   "points. However, the thing I don't like"
+  ],
+  [
+   1690.0,
+   "about this leaderboard is that there"
+  ],
+  [
+   1691.5,
+   "aren't any confidence intervals. So, I"
+  ],
+  [
+   1693.4,
+   "mean, the Frontier models only differ by"
+  ],
+  [
+   1695.5,
+   "like around five points. I'm not sure if"
+  ],
+  [
+   1697.9,
+   "this is actually statistically"
+  ],
+  [
+   1699.6,
+   "different, but anyways, according to"
+  ],
+  [
+   1701.4,
+   "this intelligence index, then Fable 5.1"
+  ],
+  [
+   1704.1,
+   "with fallback is indeed the most"
+  ],
+  [
+   1706.2,
+   "performant model in the world. However,"
+  ],
+  [
+   1708.2,
+   "if you look at the cost of this, here is"
+  ],
+  [
+   1710.1,
+   "where things start to fall apart."
+  ],
+  [
+   1712.1,
+   "Contrary to anthropics claim that this"
+  ],
+  [
+   1714.3,
+   "is a quarter cheaper than Fable 5, you"
+  ],
+  [
+   1716.9,
+   "can see that artificial analysis found"
+  ],
+  [
+   1718.6,
+   "that it's actually way more expensive."
+  ],
+  [
+   1720.9,
+   "So, you can see it costs $3.69 69 cents"
+  ],
+  [
+   1724.0,
+   "per task whereas Fable 5 is only 3.14."
+  ],
+  [
+   1727.3,
+   "And if you compare this to the other"
+  ],
+  [
+   1729.4,
+   "Frontier models like GPT 5.6 or Quen 3.8"
+  ],
+  [
+   1733.1,
+   "or Kimikate 3, GLM 5.3, this is like"
+  ],
+  [
+   1736.6,
+   "four to eight times more expensive."
+  ],
+  [
+   1738.7,
+   "Definitely not the most costefficient"
+  ],
+  [
+   1740.4,
+   "option out there. In fact, here's a"
+  ],
+  [
+   1742.2,
+   "crazy chart showing how much it cost the"
+  ],
+  [
+   1744.4,
+   "artificial analysis team to actually run"
+  ],
+  [
+   1746.7,
+   "their evaluation. So, it cost them a"
+  ],
+  [
+   1749.1,
+   "whopping $8,500"
+  ],
+  [
+   1751.6,
+   "to evaluate Fable 5.1, whereas for Fable"
+  ],
+  [
+   1754.4,
+   "5, this is like way lower and even lower"
+  ],
+  [
+   1756.8,
+   "for the other competitor models. So, I"
+  ],
+  [
+   1759.3,
+   "mean, this claim from Enthropic that"
+  ],
+  [
+   1761.4,
+   "Fable 5.1 is cheaper is just blatantly"
+  ],
+  [
+   1764.1,
+   "lying. Even for me, I found that Fable"
+  ],
+  [
+   1766.4,
+   "5.1 not only costs more, but it also"
+  ],
+  [
+   1769.0,
+   "drains my usage limit way faster than"
+  ],
+  [
+   1771.9,
+   "Fable 5. Fable 5.1 is also slow as hell."
+  ],
+  [
+   1775.3,
+   "So here's the latency or basically the"
+  ],
+  [
+   1777.0,
+   "time to first answer token. And as you"
+  ],
+  [
+   1778.8,
+   "can see, Cloud Fable is by far the"
+  ],
+  [
+   1781.2,
+   "slowest. Basically almost three times as"
+  ],
+  [
+   1784.0,
+   "slow as GPT 5.6 Soul. And if you compare"
+  ],
+  [
+   1786.6,
+   "this to like GLM 5.3, then Fable 5.1 is"
+  ],
+  [
+   1789.4,
+   "like 10 times slower. Again, here's"
+  ],
+  [
+   1791.0,
+   "another chart showing the endto-end"
+  ],
+  [
+   1792.4,
+   "response time. Fable 5.1 is the slowest"
+  ],
+  [
+   1795.1,
+   "model out there. And if you look at this"
+  ],
+  [
+   1796.7,
+   "omniscience hallucination rate, then"
+  ],
+  [
+   1798.2,
+   "again, Fable 5.1 is not the best"
+  ],
+  [
+   1800.6,
+   "performer. It actually hallucinates more"
+  ],
+  [
+   1802.6,
+   "than even Fable 5 as well as some other"
+  ],
+  [
+   1805.0,
+   "open source models like Kim K3 and GLM"
+  ],
+  [
+   1807.5,
+   "5.3. You can see that Fable 5.1"
+  ],
+  [
+   1810.1,
+   "hallucinates like more than twice as"
+  ],
+  [
+   1812.3,
+   "much as GLM 5.3 Max. If you look at this"
+  ],
+  [
+   1815.1,
+   "other leaderboard by Arena where people"
+  ],
+  [
+   1817.1,
+   "can blind test different AI models side"
+  ],
+  [
+   1818.9,
+   "by side, then it doesn't look like"
+  ],
+  [
+   1820.2,
+   "they've added Fable 5.1 to most of these"
+  ],
+  [
+   1822.8,
+   "leaderboards, but they have added it to"
+  ],
+  [
+   1825.7,
+   "webdev. And as you can see, Fable 5.1 is"
+  ],
+  [
+   1828.6,
+   "by far the best performer. significantly"
+  ],
+  [
+   1831.3,
+   "beating the second best model, Quinn 3.8"
+  ],
+  [
+   1833.8,
+   "Max, which was just released yesterday."
+  ],
+  [
+   1836.0,
+   "Here's another leaderboard called"
+  ],
+  [
+   1837.4,
+   "Livebench by Abacus AI. And as you can"
+  ],
+  [
+   1839.7,
+   "see, Clot Fable 5.1 is indeed ranked"
+  ],
+  [
+   1842.5,
+   "number one on this leaderboard as well."
+  ],
+  [
+   1844.7,
+   "In fact, it on average scores the"
+  ],
+  [
+   1846.6,
+   "highest across all these different"
+  ],
+  [
+   1848.1,
+   "categories, including reasoning, coding,"
+  ],
+  [
+   1849.7,
+   "agentic coding, mathematics, language,"
+  ],
+  [
+   1852.0,
+   "etc. on Deep Suite, which test the"
+  ],
+  [
+   1853.8,
+   "models ability on some realistic agentic"
+  ],
+  [
+   1856.5,
+   "software engineering tasks. They haven't"
+  ],
+  [
+   1858.8,
+   "added Cloud Fable 5.1 here, but"
+  ],
+  [
+   1861.3,
+   "shockingly, we have a new model, Gemini"
+  ],
+  [
+   1863.4,
+   "3.8 Flash, that was released today,"
+  ],
+  [
+   1865.7,
+   "which is now ranked number one. That's"
+  ],
+  [
+   1868.0,
+   "pretty crazy. I'll talk more about"
+  ],
+  [
+   1869.6,
+   "Gemini 3.8 in a later video. Now, while"
+  ],
+  [
+   1872.6,
+   "on average across multiple independent"
+  ],
+  [
+   1874.8,
+   "leaderboards, Fable 5.1 is ranked number"
+  ],
+  [
+   1877.4,
+   "one, there are a ton of red flags you"
+  ],
+  [
+   1879.8,
+   "need to be aware of. In addition to"
+  ],
+  [
+   1881.8,
+   "being the most expensive, you should be"
+  ],
+  [
+   1883.8,
+   "aware that all the responses generated"
+  ],
+  [
+   1885.8,
+   "by Claude models have a hidden text"
+  ],
+  [
+   1888.2,
+   "watermark, which means that others could"
+  ],
+  [
+   1889.9,
+   "take your response and plug it through a"
+  ],
+  [
+   1891.9,
+   "verifier to confirm if that response was"
+  ],
+  [
+   1893.9,
+   "actually written by Claude. Now, for"
+  ],
+  [
+   1896.1,
+   "most cases, it wouldn't really matter,"
+  ],
+  [
+   1897.9,
+   "but if for whatever reason you don't"
+  ],
+  [
+   1899.6,
+   "want people to know that you used Claude"
+  ],
+  [
+   1901.5,
+   "to generate your response, then this"
+  ],
+  [
+   1903.5,
+   "might matter to you. Another red flag"
+  ],
+  [
+   1905.8,
+   "is, as I've shown you throughout in the"
+  ],
+  [
+   1907.5,
+   "video, it eats up my 5hour limit so"
+  ],
+  [
+   1910.1,
+   "quickly. Like after one or two prompts,"
+  ],
+  [
+   1912.4,
+   "it already maxes out my 5-hour limit,"
+  ],
+  [
+   1915.0,
+   "and I need to wait like several hours"
+  ],
+  [
+   1917.0,
+   "before I can continue. And that's why,"
+  ],
+  [
+   1918.8,
+   "you know, this video took over a day to"
+  ],
+  [
+   1920.9,
+   "release. Like, it took roughly 15 hours"
+  ],
+  [
+   1923.0,
+   "to complete all the tests in this video."
+  ],
+  [
+   1925.7,
+   "And the majority of the time is just"
+  ],
+  [
+   1927.2,
+   "waiting for the damn 5hour limit to"
+  ],
+  [
+   1929.4,
+   "reset. So, this was quite a painful user"
+  ],
+  [
+   1932.2,
+   "experience for me. Another red flag is"
+  ],
+  [
+   1933.9,
+   "that Anthropic has done some really"
+  ],
+  [
+   1935.7,
+   "deceptive lying and marketing. In fact,"
+  ],
+  [
+   1938.2,
+   "they're getting sued for this right now."
+  ],
+  [
+   1939.8,
+   "So, here is the lawsuit. Basically, on"
+  ],
+  [
+   1942.3,
+   "their site, they specify that if you pay"
+  ],
+  [
+   1944.8,
+   "for the Max plans, you get five times or"
+  ],
+  [
+   1947.3,
+   "20 times more usage. Note that on their"
+  ],
+  [
+   1949.4,
+   "pricing page, this is exactly what it"
+  ],
+  [
+   1951.6,
+   "says, five times or 20 times more usage"
+  ],
+  [
+   1953.8,
+   "than Pro. There's no asterisk or"
+  ],
+  [
+   1955.8,
+   "footnote anywhere explaining what this"
+  ],
+  [
+   1957.7,
+   "means. But it turns out that this is"
+  ],
+  [
+   1959.7,
+   "just five times or 20 times more of the"
+  ],
+  [
+   1962.6,
+   "5h hour limit, not the total usage. In"
+  ],
+  [
+   1965.4,
+   "fact, they calculated that the total"
+  ],
+  [
+   1967.0,
+   "usage is only like 3.5 times if you use"
+  ],
+  [
+   1970.5,
+   "the 5x plan or six times if you use the"
+  ],
+  [
+   1973.3,
+   "20x plan. So, this is extremely"
+  ],
+  [
+   1975.8,
+   "deceptive. Here's another disgusting"
+  ],
+  [
+   1978.2,
+   "thing from the Claude team here. They"
+  ],
+  [
+   1980.2,
+   "deceptively posted this. Starting"
+  ],
+  [
+   1983.0,
+   "September 14th, we are permanently"
+  ],
+  [
+   1985.0,
+   "raising standard weekly limits by 25%"
+  ],
+  [
+   1988.1,
+   "for all these plants. So, this sounds"
+  ],
+  [
+   1989.7,
+   "great, right? They're raising the"
+  ],
+  [
+   1991.3,
+   "limits, but as this community note"
+  ],
+  [
+   1992.9,
+   "pointed out, this is actually a net 17%"
+  ],
+  [
+   1996.1,
+   "reduction compared to the active 50%"
+  ],
+  [
+   1998.6,
+   "promotional limit. So, instead of"
+  ],
+  [
+   2000.4,
+   "getting 25% more, you're actually"
+  ],
+  [
+   2002.7,
+   "getting 17% less. Again, incredibly"
+  ],
+  [
+   2005.9,
+   "deceptive. And here on their official"
+  ],
+  [
+   2008.2,
+   "page here, they blatantly lied that"
+  ],
+  [
+   2010.4,
+   "Fable 5.1 costs less than Fable 5. But"
+  ],
+  [
+   2013.5,
+   "as you can see from Artificial Analysis,"
+  ],
+  [
+   2015.5,
+   "this is far from true. By the way,"
+  ],
+  [
+   2017.4,
+   "because of this lawsuit, because they"
+  ],
+  [
+   2019.1,
+   "were caught lying, if you're looking to"
+  ],
+  [
+   2021.1,
+   "cancel your subscription, don't just"
+  ],
+  [
+   2023.2,
+   "cancel, but you can also try talking to"
+  ],
+  [
+   2025.5,
+   "their customer support chatbot and"
+  ],
+  [
+   2027.5,
+   "requesting a refund. Get your money"
+  ],
+  [
+   2029.5,
+   "back. And finally, here's another"
+  ],
+  [
+   2031.4,
+   "disgusting thing about their marketing."
+  ],
+  [
+   2033.6,
+   "If you want to actually try out Claude"
+  ],
+  [
+   2035.5,
+   "Fable 5.1, you can do so using their"
+  ],
+  [
+   2038.3,
+   "API, but if you want to use it through a"
+  ],
+  [
+   2040.6,
+   "subscription plan, you have to use the"
+  ],
+  [
+   2042.6,
+   "max plan, which is at least $100 per"
+  ],
+  [
+   2044.9,
+   "month. The pro plan actually does not"
+  ],
+  [
+   2047.0,
+   "offer access to Fable 5.1. Again, they"
+  ],
+  [
+   2049.8,
+   "don't even mention this over here. Now,"
+  ],
+  [
+   2051.5,
+   "this is turning into a rant, but if you"
+  ],
+  [
+   2053.5,
+   "look at all these independent"
+  ],
+  [
+   2054.7,
+   "leaderboards, then on average, Claude"
+  ],
+  [
+   2056.6,
+   "Fable 5.1 is the most intelligent model"
+  ],
+  [
+   2059.4,
+   "out there right now. So, if you need an"
+  ],
+  [
+   2061.1,
+   "AI to do some incredibly challenging"
+  ],
+  [
+   2063.4,
+   "coding or reasoning stuff, as long as"
+  ],
+  [
+   2065.4,
+   "it's not related to cyber security or"
+  ],
+  [
+   2067.5,
+   "biology or chemistry, and if the other"
+  ],
+  [
+   2070.5,
+   "frontier models are not able to handle"
+  ],
+  [
+   2072.7,
+   "the task, then as a last resort, it"
+  ],
+  [
+   2075.2,
+   "might be worth trying Fable 5.1 and"
+  ],
+  [
+   2077.8,
+   "seeing if it can figure it out. But in"
+  ],
+  [
+   2079.6,
+   "most cases, at least for myself, just"
+  ],
+  [
+   2081.7,
+   "due to the horrible marketing tactics of"
+  ],
+  [
+   2083.8,
+   "Anthropic, plus they've had a long"
+  ],
+  [
+   2085.6,
+   "history of gatekeeping and rugpulling"
+  ],
+  [
+   2087.8,
+   "their users and fear-mongering from"
+  ],
+  [
+   2089.8,
+   "their CEO. I personally would not use"
+  ],
+  [
+   2091.9,
+   "Fable or subscribe to a Claude plan."
+  ],
+  [
+   2094.0,
+   "Anyway, that sums up my review of Cloud"
+  ],
+  [
+   2096.3,
+   "Fable 5.1. Let me know in the comments"
+  ],
+  [
+   2098.4,
+   "what you think of this. As always, I"
+  ],
+  [
+   2100.6,
+   "will be on the lookout for the top AI"
+  ],
+  [
+   2103.0,
+   "news and tools to share with you. So, if"
+  ],
+  [
+   2105.5,
+   "you enjoyed this video, remember to"
+  ],
+  [
+   2107.3,
+   "like, share, subscribe, and stay tuned"
+  ],
+  [
+   2109.4,
+   "for more content. Also, there's just so"
+  ],
+  [
+   2112.1,
+   "much happening in the world of AI every"
+  ],
+  [
+   2113.8,
+   "week. I can't possibly cover everything"
+  ],
+  [
+   2116.1,
+   "on my YouTube channel. So, to really"
+  ],
+  [
+   2118.5,
+   "stay uptodate with all that's going on"
+  ],
+  [
+   2120.8,
+   "in AI, be sure to subscribe to my free"
+  ],
+  [
+   2123.8,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   2125.8,
+   "be in the description below. Thanks for"
+  ],
+  [
+   2127.8,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   2129.7,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GLM 5.3 review",
    "links": [
     "https://youtu.be/ZSNMw8U5h-c"
    ],
-   "start": null,
-   "end": null,
+   "start": 512,
+   "end": 587,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Here's the material preview. And then here is the final render. Honestly, I'm not too impressed by this. I actually prefer the generation from Opus 5 a bit more, which looks like this. So, in terms of creating 3D assets or designing video games, front end, etc., It feels like Opus 5 is actually better than Fable 5.1. Next, let me pull up the usage stats for your reference. Now, the Frontier models are incredibly strong at agentic coding and tool use and autonomously carrying out a task using various platforms and interfaces and tools until it achieves your goal. So, here's a test of its capabilities. First, I'm going to get it to search the web for the most recent earnings reports of Alphabet, Nvidia, Amazon, Apple, and Meta. And then let's get it to create a professional motion graphics presentation video that thoroughly compares the financials and future outlook. I'm not even going to tell it what tool it should use to create the video. It can decide for itself. Now for the voice over, because Claude can't generate a voice over itself. I'm going to ask it to use Gemini TTS. Now the video should be 16 to9 around a minute long. Include charts, graphs, and other visuals. Use this lowfi track as the background audio. And then here I just copied and pasted the documentation of"
   },
   {
    "name": "GPT 5.6 review",
    "links": [
     "https://youtu.be/SettwwX2cCI"
    ],
-   "start": null,
-   "end": null,
+   "start": 512,
+   "end": 587,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Here's the material preview. And then here is the final render. Honestly, I'm not too impressed by this. I actually prefer the generation from Opus 5 a bit more, which looks like this. So, in terms of creating 3D assets or designing video games, front end, etc., It feels like Opus 5 is actually better than Fable 5.1. Next, let me pull up the usage stats for your reference. Now, the Frontier models are incredibly strong at agentic coding and tool use and autonomously carrying out a task using various platforms and interfaces and tools until it achieves your goal. So, here's a test of its capabilities. First, I'm going to get it to search the web for the most recent earnings reports of Alphabet, Nvidia, Amazon, Apple, and Meta. And then let's get it to create a professional motion graphics presentation video that thoroughly compares the financials and future outlook. I'm not even going to tell it what tool it should use to create the video. It can decide for itself. Now for the voice over, because Claude can't generate a voice over itself. I'm going to ask it to use Gemini TTS. Now the video should be 16 to9 around a minute long. Include charts, graphs, and other visuals. Use this lowfi track as the background audio. And then here I just copied and pasted the documentation of"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797341528,
+  "results": [
+   {
+    "does": "GLM 5.3 is a large language model for reasoning, coding, tool use, and agentic task completion.",
+    "said": "Shows a material preview and final render but says he is not too impressed, preferring Opus 5 for 3D assets, game design, and front-end work. Says frontier models excel at agentic coding and autonomous tool use.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "tool use",
+     "reasoning",
+     "front-end",
+     "3d assets"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "GPT 5.6 is a large language model for reasoning, coding, tool use, and autonomously completing complex tasks.",
+    "said": "Shows a material preview and final render he is not too impressed by, preferring Opus 5 for 3D, games, and front-end. Says frontier models are strong at agentic coding, testing web search for earnings reports and autonomous video creation.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "gpt",
+     "agentic coding",
+     "tool use",
+     "web search",
+     "reasoning"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }
