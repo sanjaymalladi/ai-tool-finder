@@ -74,18 +74,2051 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/Vpvne2istKg/hqdefault.jpg",
  "view_count": 119632,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "We have two new state-of-the-art video"
+  ],
+  [
+   2.3,
+   "generators that were launched recently,"
+  ],
+  [
+   4.3,
+   "Seed Dance 2.5 and Minimax H3, and both"
+  ],
+  [
+   8.3,
+   "are ridiculously good. In this video,"
+  ],
+  [
+   10.8,
+   "we're going to go over all the"
+  ],
+  [
+   12.0,
+   "incredible things they can do, plus the"
+  ],
+  [
+   14.5,
+   "pros and cons of each, where to use"
+  ],
+  [
+   16.6,
+   "them, their cost, and much more. Let's"
+  ],
+  [
+   19.3,
+   "jump right in. Now, the nice thing about"
+  ],
+  [
+   21.4,
+   "both models is that they are multimodal,"
+  ],
+  [
+   23.7,
+   "which means not only can you give them"
+  ],
+  [
+   25.3,
+   "text prompts, but they can also take in"
+  ],
+  [
+   27.3,
+   "images, videos, and audio to use as"
+  ],
+  [
+   29.6,
+   "references. Now, both models are already"
+  ],
+  [
+   32.0,
+   "capable of a ton of stuff, like taking a"
+  ],
+  [
+   34.0,
+   "video of a green screen and replacing"
+  ],
+  [
+   36.0,
+   "the background, or replacing and adding"
+  ],
+  [
+   37.8,
+   "characters in an existing video. You can"
+  ],
+  [
+   40.2,
+   "also change the weather, the lighting,"
+  ],
+  [
+   42.1,
+   "the camera angle. This is all easy stuff"
+  ],
+  [
+   44.6,
+   "for both models. In this video, I'm"
+  ],
+  [
+   47.0,
+   "going to test them on more extreme and"
+  ],
+  [
+   48.8,
+   "challenging and practical stuff. Let's"
+  ],
+  [
+   51.0,
+   "first talk about fight scenes and other"
+  ],
+  [
+   52.8,
+   "high-action scenes. I'm going to use"
+  ],
+  [
+   54.6,
+   "Seed Dance 2.5 first, and by the way,"
+  ],
+  [
+   56.8,
+   "I'm using this platform called Lumina by"
+  ],
+  [
+   58.8,
+   "BytePlus. This is an all-in-one creative"
+  ],
+  [
+   61.0,
+   "platform for using the latest generative"
+  ],
+  [
+   63.4,
+   "models from ByteDance and other"
+  ],
+  [
+   65.1,
+   "providers. In fact, because Seed Dance"
+  ],
+  [
+   67.3,
+   "is multimodal, let me show you a really"
+  ],
+  [
+   68.6,
+   "cool example where I can input a rough"
+  ],
+  [
+   70.6,
+   "3D animation like this, plus two images"
+  ],
+  [
+   73.2,
+   "of reference characters, and here's my"
+  ],
+  [
+   75.2,
+   "prompt. I'm going to write, \"This"
+  ],
+  [
+   76.2,
+   "character and this character are"
+  ],
+  [
+   77.6,
+   "fighting in an ancient temple. Refer to"
+  ],
+  [
+   80.2,
+   "this video for the pose and movements.\""
+  ],
+  [
+   82.5,
+   "And that's pretty much it. Now, because"
+  ],
+  [
+   84.1,
+   "the original 3D video is 13 seconds, I'm"
+  ],
+  [
+   86.8,
+   "going to select 13 seconds down here."
+  ],
+  [
+   89.8,
+   "The maximum resolution right now is"
+  ],
+  [
+   91.2,
+   "720p, and then I'm going to click"
+  ],
+  [
+   93.2,
+   "generate."
+  ],
+  [
+   106.7,
+   "So, that's the result from Seed Dance."
+  ],
+  [
+   108.6,
+   "Note the character consistency is"
+  ],
+  [
+   110.4,
+   "incredible. The physics and the motion"
+  ],
+  [
+   112.4,
+   "are pretty much flawless. Now, there is"
+  ],
+  [
+   114.3,
+   "one part in the middle here where it"
+  ],
+  [
+   115.8,
+   "decided to do a close-up face-off"
+  ],
+  [
+   117.6,
+   "between the two characters, even though"
+  ],
+  [
+   119.2,
+   "this actually wasn't in the original 3D"
+  ],
+  [
+   121.3,
+   "video. So, I'm not sure where it got"
+  ],
+  [
+   123.1,
+   "that inspiration from, but for the most"
+  ],
+  [
+   124.9,
+   "part, it is very coherent with the"
+  ],
+  [
+   126.9,
+   "motion. All right, next I'm going to do"
+  ],
+  [
+   128.6,
+   "the same thing in Minimax. I'm going to"
+  ],
+  [
+   130.3,
+   "enter the exact same prompt. The 3D"
+  ],
+  [
+   132.0,
+   "reference video is 13.6 seconds, so here"
+  ],
+  [
+   134.8,
+   "I'm going to set it to 14 seconds. And"
+  ],
+  [
+   137.0,
+   "for high low, currently you can only"
+  ],
+  [
+   138.4,
+   "select 2K resolution. Let's click"
+  ],
+  [
+   140.7,
+   "create."
+  ],
+  [
+   143.4,
+   ">> [snorts]"
+  ],
+  [
+   149.3,
+   "[snorts]"
+  ],
+  [
+   155.6,
+   ">> All right, so that's what I got from"
+  ],
+  [
+   156.5,
+   "Minimax. And as you can see, Minimax"
+  ],
+  [
+   159.0,
+   "wasn't actually able to follow the 3D"
+  ],
+  [
+   161.0,
+   "reference. There's a lot of noise and"
+  ],
+  [
+   162.7,
+   "artifacts throughout this fight scene."
+  ],
+  [
+   164.5,
+   "So, in terms of high action shots or"
+  ],
+  [
+   166.8,
+   "fight scenes, Sea Dance is the clear"
+  ],
+  [
+   168.7,
+   "winner. By the way, if you're wondering"
+  ],
+  [
+   170.1,
+   "how to make these 3D assets and"
+  ],
+  [
+   171.9,
+   "animations, there are plenty of free"
+  ],
+  [
+   173.7,
+   "resources you can use. One of them is"
+  ],
+  [
+   175.7,
+   "called Mixamo. You can sign up for free,"
+  ],
+  [
+   177.9,
+   "and it contains a ton of pre-made"
+  ],
+  [
+   179.7,
+   "animations for 3D characters like"
+  ],
+  [
+   181.8,
+   "walking, running, fighting, dancing, or"
+  ],
+  [
+   183.9,
+   "other specific actions. And you can"
+  ],
+  [
+   185.8,
+   "adjust the camera angle to whatever you"
+  ],
+  [
+   187.3,
+   "want, and then press download. Another"
+  ],
+  [
+   189.2,
+   "really helpful open-source platform is"
+  ],
+  [
+   191.2,
+   "called Arty by Nvidia, which I featured"
+  ],
+  [
+   193.5,
+   "on my channel before. And here is where"
+  ],
+  [
+   195.4,
+   "you can create animations of characters"
+  ],
+  [
+   197.4,
+   "moving just with a text prompt. Anyways,"
+  ],
+  [
+   199.5,
+   "back to the video models. For the next"
+  ],
+  [
+   201.4,
+   "test, let's see how good it is at"
+  ],
+  [
+   202.9,
+   "following instructions. So, I'm going to"
+  ],
+  [
+   204.6,
+   "take my classic prompt, a 3D Pixar"
+  ],
+  [
+   206.9,
+   "princess getting chased by a dragon, but"
+  ],
+  [
+   208.9,
+   "I'm going to add a ton of different"
+  ],
+  [
+   210.2,
+   "actions in the scene and see if it can"
+  ],
+  [
+   211.7,
+   "follow them completely. So, it's going"
+  ],
+  [
+   213.5,
+   "to be a 3D Pixar animation, a princess"
+  ],
+  [
+   216.0,
+   "wearing a glittery white dress running"
+  ],
+  [
+   217.6,
+   "away from a massive dragon with glowing"
+  ],
+  [
+   219.3,
+   "red eyes in a forest. The dragon"
+  ],
+  [
+   221.0,
+   "breathes fire, which ignites the ground"
+  ],
+  [
+   222.9,
+   "and the foliage behind her. She ducks"
+  ],
+  [
+   224.7,
+   "beneath a fallen tree as the dragon"
+  ],
+  [
+   226.2,
+   "crashes through it. A flock of glowing"
+  ],
+  [
+   228.0,
+   "blue birds suddenly swarms the dragon's"
+  ],
+  [
+   230.2,
+   "face. The princess grabs a hanging vine"
+  ],
+  [
+   232.6,
+   "and swings, landing inside an abandoned"
+  ],
+  [
+   235.2,
+   "golden bathtub. The bathtub rolls"
+  ],
+  [
+   237.1,
+   "downhill with her inside it. She jumps"
+  ],
+  [
+   239.2,
+   "out moments before it smashes into a"
+  ],
+  [
+   241.0,
+   "boulder. Reaching a river, she jumps"
+  ],
+  [
+   242.8,
+   "onto drifting debris to cross. She jumps"
+  ],
+  [
+   245.0,
+   "from a broken door to a floating barrel,"
+  ],
+  [
+   247.0,
+   "then onto the back of a confused giant"
+  ],
+  [
+   248.8,
+   "turtle. She looks back to see the dragon"
+  ],
+  [
+   250.9,
+   "on the shore roaring in frustration as"
+  ],
+  [
+   252.8,
+   "it can't cross the river. All right, so"
+  ],
+  [
+   254.5,
+   "that was a mouthful. Now, my favorite"
+  ],
+  [
+   256.4,
+   "feature about SeaDance is this allows"
+  ],
+  [
+   258.6,
+   "you to generate videos of up to 30"
+  ],
+  [
+   260.4,
+   "seconds. So, let me drag this all the"
+  ],
+  [
+   261.9,
+   "way to 30, and then let's press"
+  ],
+  [
+   263.6,
+   "generate."
+  ],
+  [
+   294.2,
+   "That was pretty much flawless. It's"
+  ],
+  [
+   296.2,
+   "actually able to follow everything that"
+  ],
+  [
+   298.4,
+   "I specified in the prompts. All right,"
+  ],
+  [
+   300.1,
+   "next, let me do the same thing for"
+  ],
+  [
+   302.0,
+   "MiniMax. So, I'm going to enter the same"
+  ],
+  [
+   303.8,
+   "prompt, and then for MiniMax, it only"
+  ],
+  [
+   305.7,
+   "allows me to generate up to 15 seconds."
+  ],
+  [
+   307.6,
+   "So, let's set that and then press"
+  ],
+  [
+   309.6,
+   "create."
+  ],
+  [
+   325.5,
+   "And surprisingly, the generation from"
+  ],
+  [
+   327.2,
+   "MiniMax is also really good. It managed"
+  ],
+  [
+   329.7,
+   "to squish everything into just 15"
+  ],
+  [
+   331.5,
+   "seconds, and it got most of my prompt"
+  ],
+  [
+   333.6,
+   "correct. It's only missing one minor"
+  ],
+  [
+   335.5,
+   "detail, which is the princess did not"
+  ],
+  [
+   337.8,
+   "jump on a broken door before jumping on"
+  ],
+  [
+   340.4,
+   "a floating barrel. Whereas for SeaDance,"
+  ],
+  [
+   342.3,
+   "it got all the details correct. Still"
+  ],
+  [
+   344.3,
+   "very impressive though for both models."
+  ],
+  [
+   346.6,
+   "All right, next, here's a workflow which"
+  ],
+  [
+   348.5,
+   "might actually be used in real life,"
+  ],
+  [
+   350.6,
+   "especially for animation studios. Let's"
+  ],
+  [
+   353.0,
+   "see if it can take a rough sketch"
+  ],
+  [
+   354.6,
+   "animation like this and generate a fully"
+  ],
+  [
+   356.8,
+   "colored production-ready clip. So,"
+  ],
+  [
+   358.7,
+   "here's what I'm going to put. Based on"
+  ],
+  [
+   360.0,
+   "this reference video, make a realistic"
+  ],
+  [
+   362.5,
+   "high-action cinematic video of a"
+  ],
+  [
+   364.0,
+   "Japanese sorceress fighting a massive"
+  ],
+  [
+   365.8,
+   "rock golem creature. Make sure you use"
+  ],
+  [
+   368.0,
+   "the exact poses, animations, and camera"
+  ],
+  [
+   370.2,
+   "angles from the reference video."
+  ],
+  [
+   381.5,
+   "Now, if you compare this with SeaDance,"
+  ],
+  [
+   383.2,
+   "note that SeaDance is a bit better at"
+  ],
+  [
+   385.0,
+   "actually coloring everything and making"
+  ],
+  [
+   386.8,
+   "it look like a polished production-ready"
+  ],
+  [
+   388.8,
+   "animation. Whereas for MiniMax, it still"
+  ],
+  [
+   391.4,
+   "kind of keeps some of the original"
+  ],
+  [
+   393.0,
+   "sketch elements. So, in this instance,"
+  ],
+  [
+   395.4,
+   "I'd have to give the point to SeaDance."
+  ],
+  [
+   397.5,
+   "Next, here's another practical use case."
+  ],
+  [
+   399.8,
+   "Let's try to get it to create a"
+  ],
+  [
+   401.4,
+   "commercial from just a storyboard and an"
+  ],
+  [
+   403.8,
+   "image of the logo. So, I'm going to"
+  ],
+  [
+   405.4,
+   "write, \"Make an ad for this luxury"
+  ],
+  [
+   406.8,
+   "handbag based on this storyboard and"
+  ],
+  [
+   409.6,
+   "this logo. Include an English"
+  ],
+  [
+   411.1,
+   "voice-over.\""
+  ],
+  [
+   413.4,
+   ">> Infinity."
+  ],
+  [
+   414.8,
+   "A story of timeless elegance."
+  ],
+  [
+   419.0,
+   "Carry the infinite."
+  ],
+  [
+   421.7,
+   ">> So, that was SeaDance's generation,"
+  ],
+  [
+   423.5,
+   "which is pretty good. Next, I'm going to"
+  ],
+  [
+   425.9,
+   "switch over to MiniMax and enter the"
+  ],
+  [
+   427.8,
+   "same prompt."
+  ],
+  [
+   429.2,
+   ">> In a world of fleeting moments,"
+  ],
+  [
+   431.6,
+   "true elegance remains."
+  ],
+  [
+   434.4,
+   "A quiet confidence."
+  ],
+  [
+   436.8,
+   "A journey with no bounds."
+  ],
+  [
+   441.0,
+   "Infinity."
+  ],
+  [
+   442.6,
+   "Beyond time."
+  ],
+  [
+   443.9,
+   ">> Honestly, both are really good."
+  ],
+  [
+   445.9,
+   "Definitely the best models available for"
+  ],
+  [
+   448.1,
+   "this use case. It's hard to pick a"
+  ],
+  [
+   449.7,
+   "winner here, but let me know in the"
+  ],
+  [
+   450.7,
+   "comments what you think. All right,"
+  ],
+  [
+   452.3,
+   "let's step it up a notch. I'm going to"
+  ],
+  [
+   454.0,
+   "upload some simple UI screenshots of an"
+  ],
+  [
+   456.6,
+   "app plus the logo and get it to create a"
+  ],
+  [
+   459.0,
+   "full motion graphic commercial from"
+  ],
+  [
+   460.9,
+   "these assets. So, here's my prompt."
+  ],
+  [
+   462.7,
+   "Here's an app called Artisan Crafts."
+  ],
+  [
+   464.5,
+   "It's a marketplace for people to buy"
+  ],
+  [
+   466.4,
+   "handmade local crafts. Make a"
+  ],
+  [
+   467.8,
+   "professional ad about this. Include"
+  ],
+  [
+   469.8,
+   "voice over from a British female. I'm"
+  ],
+  [
+   472.2,
+   "testing if it can do different accents."
+  ],
+  [
+   474.0,
+   "It should be flat vector motion graphic"
+  ],
+  [
+   475.8,
+   "style. Only use the elements from the"
+  ],
+  [
+   477.5,
+   "attached images. Here is the logo plus"
+  ],
+  [
+   479.9,
+   "the screenshots. Take elements from"
+  ],
+  [
+   481.5,
+   "these attachments for inspiration. This"
+  ],
+  [
+   483.6,
+   "time, let's set it to a vertical video"
+  ],
+  [
+   486.2,
+   "and then press generate."
+  ],
+  [
+   488.5,
+   ">> Discover the story behind every craft."
+  ],
+  [
+   491.9,
+   "Handmade, local, and one of cord."
+  ],
+  [
+   496.2,
+   "Find [music] treasures that tell a"
+  ],
+  [
+   497.4,
+   "story."
+  ],
+  [
+   499.2,
+   "Shop with purpose. Download Artisan"
+  ],
+  [
+   501.9,
+   "Crafts."
+  ],
+  [
+   502.6,
+   ">> I'm also going to enter the same prompt"
+  ],
+  [
+   504.2,
+   "into Mini Max and then press create."
+  ],
+  [
+   506.8,
+   ">> Looking for unique handmade treasures?"
+  ],
+  [
+   509.4,
+   "Welcome to Artisan Crafts. Discover"
+  ],
+  [
+   511.5,
+   "local artisans and beautiful"
+  ],
+  [
+   513.1,
+   "collections. Easily browse through"
+  ],
+  [
+   515.0,
+   "one-of-a-kind pottery, jewelry, and"
+  ],
+  [
+   516.8,
+   "textiles. Find your perfect piece and"
+  ],
+  [
+   519.1,
+   "check out securely. Support creators"
+  ],
+  [
+   521.2,
+   "today."
+  ],
+  [
+   521.8,
+   ">> Both are very similar. If you look"
+  ],
+  [
+   523.7,
+   "closely, there are some slight errors"
+  ],
+  [
+   525.5,
+   "with some of the letters, but other than"
+  ],
+  [
+   527.3,
+   "that, both are pretty decent. Let me"
+  ],
+  [
+   529.4,
+   "know in the comments which one you"
+  ],
+  [
+   530.6,
+   "prefer. All right, here's another"
+  ],
+  [
+   532.0,
+   "practical use case. Let's see if it can"
+  ],
+  [
+   534.0,
+   "create music videos. Because both models"
+  ],
+  [
+   536.7,
+   "are multimodal, you can upload audio for"
+  ],
+  [
+   538.7,
+   "it to use in its generation. Let me"
+  ],
+  [
+   540.6,
+   "input this input track which was"
+  ],
+  [
+   542.1,
+   "generated from the open-source music"
+  ],
+  [
+   543.8,
+   "generator called A-Step."
+  ],
+  [
+   549.2,
+   "And then I'm going to upload this image"
+  ],
+  [
+   551.2,
+   "of a fictional K-pop band plus some"
+  ],
+  [
+   553.3,
+   "typography references. And here's the"
+  ],
+  [
+   555.2,
+   "prompt. Make an MV from this song. Show"
+  ],
+  [
+   557.8,
+   "these K-pop members from this image"
+  ],
+  [
+   560.1,
+   "singing and dancing to the music. Add"
+  ],
+  [
+   562.0,
+   "coarse grain glitch effects and grunge"
+  ],
+  [
+   563.9,
+   "effects. Keep the edit fast and use hard"
+  ],
+  [
+   565.9,
+   "cuts only. Cuts should occur within 3"
+  ],
+  [
+   568.3,
+   "seconds. Make the cuts based on the beat"
+  ],
+  [
+   570.4,
+   "of the song. Use typographic reference"
+  ],
+  [
+   572.3,
+   "from this image. Now, because the song"
+  ],
+  [
+   574.5,
+   "is 15 seconds, let me also drag this to"
+  ],
+  [
+   576.8,
+   "15 seconds and then press create."
+  ],
+  [
+   584.3,
+   ">> [music]"
+  ],
+  [
+   594.2,
+   ">> All right, so Minimax's generation is"
+  ],
+  [
+   595.9,
+   "amazing. The song is exactly the same as"
+  ],
+  [
+   598.4,
+   "my upload. The animations and the cuts"
+  ],
+  [
+   600.4,
+   "do sync with the beat. The characters"
+  ],
+  [
+   602.6,
+   "are singing along and the topography"
+  ],
+  [
+   604.6,
+   "also looks great. This is really"
+  ],
+  [
+   606.7,
+   "impressive. Next, I'm going to run the"
+  ],
+  [
+   608.2,
+   "same prompt using SeaArt Dance 2.5."
+  ],
+  [
+   615.7,
+   ">> [music]"
+  ],
+  [
+   621.6,
+   "[music]"
+  ],
+  [
+   625.6,
+   ">> Now, the generation from ByteDance is a"
+  ],
+  [
+   628.2,
+   "bit weird. So, in terms of generating"
+  ],
+  [
+   630.3,
+   "music videos or videos with these text"
+  ],
+  [
+   632.6,
+   "overlay effects, I would have to give"
+  ],
+  [
+   634.2,
+   "the point to Minimax. I'm really"
+  ],
+  [
+   635.6,
+   "impressed by its generation. On my"
+  ],
+  [
+   637.8,
+   "channel, I featured so many different AI"
+  ],
+  [
+   639.9,
+   "models and tools. It can be very"
+  ],
+  [
+   642.0,
+   "overwhelming. What if you can use all of"
+  ],
+  [
+   644.1,
+   "these models all in one platform? And"
+  ],
+  [
+   646.4,
+   "that brings us to Chat LLM by Abacus AI,"
+  ],
+  [
+   649.8,
+   "the sponsor of this video. Chat LLM is"
+  ],
+  [
+   652.2,
+   "an all-in-one platform for you to use"
+  ],
+  [
+   654.2,
+   "the best AI models out there. You can"
+  ],
+  [
+   656.5,
+   "seamlessly switch between different"
+  ],
+  [
+   658.2,
+   "models in your chats. Plus, you can also"
+  ],
+  [
+   660.6,
+   "use all the top image generators out"
+  ],
+  [
+   662.8,
+   "there as well as the top video models"
+  ],
+  [
+   665.0,
+   "out there, all in one integrated"
+  ],
+  [
+   666.8,
+   "platform. And they're usually very quick"
+  ],
+  [
+   668.6,
+   "to add a model to their site once it"
+  ],
+  [
+   670.2,
+   "comes out. Plus, if you're coding"
+  ],
+  [
+   671.8,
+   "something, they have a really useful"
+  ],
+  [
+   673.8,
+   "agent feature which can do some really"
+  ],
+  [
+   675.8,
+   "complex tasks all autonomously, like"
+  ],
+  [
+   678.2,
+   "creating PowerPoints, websites, and"
+  ],
+  [
+   680.2,
+   "research reports. It's going to"
+  ],
+  [
+   681.8,
+   "supercharge your productivity. Best of"
+  ],
+  [
+   684.1,
+   "all, you can access all these AI models"
+  ],
+  [
+   686.5,
+   "and image and video generators and deep"
+  ],
+  [
+   688.4,
+   "agent for only $10 a month. This is way"
+  ],
+  [
+   691.4,
+   "cheaper than if you paid for each tool"
+  ],
+  [
+   693.6,
+   "separately. Definitely check out Chat"
+  ],
+  [
+   695.7,
+   "LLM in the description below. Now, both"
+  ],
+  [
+   698.0,
+   "models claim they support multiple"
+  ],
+  [
+   699.9,
+   "languages, so let's see how good it is"
+  ],
+  [
+   701.9,
+   "at handling all these different"
+  ],
+  [
+   703.2,
+   "languages. First, we have a Chinese man"
+  ],
+  [
+   705.0,
+   "saying this, then we have an Indian"
+  ],
+  [
+   706.6,
+   "woman saying this, followed by a Spanish"
+  ],
+  [
+   708.5,
+   "woman, German, French, Arabic, Korean,"
+  ],
+  [
+   711.7,
+   "Russian, and Polish. Here are the"
+  ],
+  [
+   713.5,
+   "results from both models."
+  ],
+  [
+   745.3,
+   "Now, I don't speak most of these"
+  ],
+  [
+   747.1,
+   "languages, so let me know in the"
+  ],
+  [
+   748.4,
+   "comments below if any model got any of"
+  ],
+  [
+   750.8,
+   "the languages wrong. Which one do you"
+  ],
+  [
+   752.6,
+   "prefer? Again, both models can already"
+  ],
+  [
+   754.8,
+   "handle like 90% of use cases and"
+  ],
+  [
+   757.3,
+   "scenarios. The prompts that I'm going to"
+  ],
+  [
+   759.0,
+   "test next are really pushing its limits."
+  ],
+  [
+   761.5,
+   "These are prompts that no existing video"
+  ],
+  [
+   763.7,
+   "model could get correct so far. So, my"
+  ],
+  [
+   765.8,
+   "next prompt is this: a solo violinist"
+  ],
+  [
+   768.2,
+   "playing the solo section of Vivaldi's"
+  ],
+  [
+   770.6,
+   "Summer, first movement. It's actually"
+  ],
+  [
+   772.5,
+   "testing the AI on a few things. First,"
+  ],
+  [
+   774.6,
+   "it's testing if it can generate someone"
+  ],
+  [
+   776.2,
+   "playing the violin accurately, including"
+  ],
+  [
+   778.8,
+   "how they move the bow, where they press"
+  ],
+  [
+   780.8,
+   "their fingers, etc. It's also testing"
+  ],
+  [
+   782.9,
+   "whether the AI has knowledge on what"
+  ],
+  [
+   784.8,
+   "this classical piece, Vivaldi's Summer,"
+  ],
+  [
+   786.8,
+   "actually sounds like. A very challenging"
+  ],
+  [
+   788.6,
+   "prompt. Here's the generation from"
+  ],
+  [
+   790.4,
+   "Seedance."
+  ],
+  [
+   801.3,
+   "Now, I got to say the violin movements"
+  ],
+  [
+   803.7,
+   "and playing look very realistic. The way"
+  ],
+  [
+   806.4,
+   "she moves her bow, plus the fingers, are"
+  ],
+  [
+   809.2,
+   "actually mostly in sync with the sound"
+  ],
+  [
+   811.7,
+   "that she's playing. However, this isn't"
+  ],
+  [
+   814.0,
+   "Vivaldi's Summer, so it doesn't seem to"
+  ],
+  [
+   815.9,
+   "have this knowledge built in. Next, here"
+  ],
+  [
+   818.2,
+   "is Minimax's generation."
+  ],
+  [
+   823.3,
+   ">> [music]"
+  ],
+  [
+   829.2,
+   "[music]"
+  ],
+  [
+   830.0,
+   ">> I would say this generation is not that"
+  ],
+  [
+   832.0,
+   "good. It doesn't really understand how a"
+  ],
+  [
+   834.1,
+   "violin should be played, so especially"
+  ],
+  [
+   836.0,
+   "at the end there when he's playing those"
+  ],
+  [
+   837.7,
+   "really fast notes, the bow movements and"
+  ],
+  [
+   839.5,
+   "the fingers aren't really in sync with"
+  ],
+  [
+   841.2,
+   "the music. Plus, this also doesn't sound"
+  ],
+  [
+   843.0,
+   "like Vivaldi's Summer. Next, here's"
+  ],
+  [
+   844.8,
+   "another tricky prompt which no AI video"
+  ],
+  [
+   846.9,
+   "model has gotten correct so far. A"
+  ],
+  [
+   849.0,
+   "professor explaining the Pythagorean"
+  ],
+  [
+   851.0,
+   "theorem on the whiteboard."
+  ],
+  [
+   859.2,
+   ">> So, for any right triangle, a squared"
+  ],
+  [
+   862.0,
+   "plus b squared equals c squared."
+  ],
+  [
+   864.8,
+   "Therefore,"
+  ],
+  [
+   866.7,
+   "a squared plus b squared"
+  ],
+  [
+   870.6,
+   "will always equal c squared, the"
+  ],
+  [
+   873.1,
+   "hypotenuse."
+  ],
+  [
+   874.4,
+   ">> So, as you can see, both models weren't"
+  ],
+  [
+   876.9,
+   "actually able to generate an accurate"
+  ],
+  [
+   879.0,
+   "diagram of the Pythagorean theorem, or"
+  ],
+  [
+   881.2,
+   "like a right triangle with all the sides"
+  ],
+  [
+   883.2,
+   "labeled. They do know about the formula"
+  ],
+  [
+   885.0,
+   "though, so both were able to get the"
+  ],
+  [
+   886.9,
+   "professor to write out the formula."
+  ],
+  [
+   888.6,
+   "Here's another really tricky test. A"
+  ],
+  [
+   890.4,
+   "motion graphic highlighting the country"
+  ],
+  [
+   892.2,
+   "of Peru on the world map. The voiceover"
+  ],
+  [
+   894.3,
+   "is a woman with an Indian accent"
+  ],
+  [
+   896.1,
+   "describing the history of Peru. So, this"
+  ],
+  [
+   898.0,
+   "is testing multiple things. It's testing"
+  ],
+  [
+   899.8,
+   "if it can generate a world map and"
+  ],
+  [
+   901.4,
+   "highlight Peru, plus it's seeing if it"
+  ],
+  [
+   903.6,
+   "can generate a voiceover with an Indian"
+  ],
+  [
+   905.2,
+   "accent, plus it's testing its knowledge"
+  ],
+  [
+   907.6,
+   "on the history of Peru."
+  ],
+  [
+   912.1,
+   ">> Home to the legendary Inca Empire"
+  ],
+  [
+   915.1,
+   "and a rich cultural heritage that"
+  ],
+  [
+   917.2,
+   "endures to this day."
+  ],
+  [
+   922.0,
+   "Peru, a land of ancient mysteries, was"
+  ],
+  [
+   925.7,
+   "once the cradle of the mighty Inca"
+  ],
+  [
+   928.1,
+   "Empire."
+  ],
+  [
+   929.4,
+   ">> So, this was a fail for both models."
+  ],
+  [
+   931.7,
+   "It's not really good at generating world"
+  ],
+  [
+   933.4,
+   "maps. It's not good at highlighting Peru"
+  ],
+  [
+   935.7,
+   "or generating motion graphic style"
+  ],
+  [
+   937.3,
+   "videos. All right, so those were some of"
+  ],
+  [
+   939.0,
+   "my preliminary tests. As you can see,"
+  ],
+  [
+   941.2,
+   "Seed Dance is really good at high action"
+  ],
+  [
+   943.5,
+   "shots and fight scenes. In fact, no"
+  ],
+  [
+   945.4,
+   "video model even comes close to Seed"
+  ],
+  [
+   947.8,
+   "Dance quality. It's also great at"
+  ],
+  [
+   949.5,
+   "character consistency and following"
+  ],
+  [
+   951.4,
+   "instructions. If you have any 3D"
+  ],
+  [
+   953.6,
+   "animations or sketch animations, Seed"
+  ],
+  [
+   955.9,
+   "Dance is by far the best model to turn"
+  ],
+  [
+   957.7,
+   "these into production-ready content. On"
+  ],
+  [
+   960.1,
+   "the other hand, Mini Max seems to be"
+  ],
+  [
+   961.5,
+   "really good at making music videos or"
+  ],
+  [
+   964.1,
+   "videos with text overlay effects. It's"
+  ],
+  [
+   966.6,
+   "actually able to sync the video very"
+  ],
+  [
+   968.6,
+   "well to the music. Both models do really"
+  ],
+  [
+   970.9,
+   "well in terms of generating commercials"
+  ],
+  [
+   973.4,
+   "or generating content from just a"
+  ],
+  [
+   975.2,
+   "storyboard reference. Next, let's"
+  ],
+  [
+   977.0,
+   "compare the specs of each. For Seed"
+  ],
+  [
+   979.0,
+   "Dance 2.5, you can generate videos in"
+  ],
+  [
+   981.2,
+   "all these aspect ratios, and currently"
+  ],
+  [
+   983.2,
+   "you can only generate up to 720p,"
+  ],
+  [
+   985.6,
+   "although they are planning to roll out"
+  ],
+  [
+   987.8,
+   "1080p and 4K resolution in the near"
+  ],
+  [
+   990.2,
+   "future. And currently, my favorite"
+  ],
+  [
+   991.8,
+   "feature about this is this can generate"
+  ],
+  [
+   994.2,
+   "up to 30 seconds in duration. And if"
+  ],
+  [
+   996.8,
+   "that's not enough, you can actually take"
+  ],
+  [
+   998.5,
+   "your generation and input it again to"
+  ],
+  [
+   1000.8,
+   "create another 30-second clip that"
+  ],
+  [
+   1002.8,
+   "extends from that video. So, in theory,"
+  ],
+  [
+   1005.2,
+   "you can kind of create infinite duration"
+  ],
+  [
+   1007.2,
+   "clips if you just keep looping these"
+  ],
+  [
+   1008.9,
+   "extensions. Now, as I've shown you in my"
+  ],
+  [
+   1011.0,
+   "demos, this is a multimodal model, so"
+  ],
+  [
+   1013.0,
+   "this can take in text, audio, images,"
+  ],
+  [
+   1014.9,
+   "and video to use as references. In fact,"
+  ],
+  [
+   1017.5,
+   "this can take in up to 50 reference"
+  ],
+  [
+   1019.8,
+   "inputs, including 30 images, 10 video"
+  ],
+  [
+   1022.7,
+   "clips, and 10 audio clips for its use in"
+  ],
+  [
+   1025.2,
+   "a single pass. So, it's incredibly"
+  ],
+  [
+   1027.2,
+   "versatile. Next, let's go over the cost"
+  ],
+  [
+   1029.2,
+   "of this. So, at least in the Lumina"
+  ],
+  [
+   1031.0,
+   "platform, let me just type in a random"
+  ],
+  [
+   1033.2,
+   "prompt. Let's set this to 16:9 at 10"
+  ],
+  [
+   1037.2,
+   "seconds, this costs 460 credits. If I"
+  ],
+  [
+   1040.2,
+   "upload an image, it doesn't change the"
+  ],
+  [
+   1042.0,
+   "cost. This is still 460. But, if I"
+  ],
+  [
+   1044.1,
+   "upload a video, then the cost increases"
+  ],
+  [
+   1046.1,
+   "to 570. Now, at least on Lumina, you can"
+  ],
+  [
+   1048.9,
+   "subscribe to these plans, which would"
+  ],
+  [
+   1051.0,
+   "give you like a few thousand credits to"
+  ],
+  [
+   1052.8,
+   "start. And if you want to top up, then a"
+  ],
+  [
+   1054.6,
+   "thousand credits costs roughly $10. So,"
+  ],
+  [
+   1057.4,
+   "a 10-second clip costs roughly $5 to $6,"
+  ],
+  [
+   1060.8,
+   "depending on your input references."
+  ],
+  [
+   1062.7,
+   "Definitely the most expensive video"
+  ],
+  [
+   1064.3,
+   "model out there. Let's compare this with"
+  ],
+  [
+   1066.1,
+   "Minimax. I can generate videos with all"
+  ],
+  [
+   1068.4,
+   "these different aspect ratios. I can't"
+  ],
+  [
+   1070.6,
+   "even select the 768p resolution. This"
+  ],
+  [
+   1073.5,
+   "can only generate 2K resolution by"
+  ],
+  [
+   1075.4,
+   "default, and it can generate up to 15"
+  ],
+  [
+   1077.8,
+   "seconds. Let me show you the cost of a"
+  ],
+  [
+   1079.5,
+   "10-second clip. Again, I'm going to just"
+  ],
+  [
+   1081.6,
+   "type in a random prompt. Just a text"
+  ],
+  [
+   1084.0,
+   "prompt would cost 120 credits. Now, if I"
+  ],
+  [
+   1087.1,
+   "input an image, this also doesn't change"
+  ],
+  [
+   1089.4,
+   "the cost. But, if I input a reference"
+  ],
+  [
+   1092.2,
+   "video, then it does change it to 252"
+  ],
+  [
+   1094.8,
+   "credits. You can subscribe to these"
+  ],
+  [
+   1097.1,
+   "Minimax plans, which give you several"
+  ],
+  [
+   1098.9,
+   "thousand credits to start, or you can"
+  ],
+  [
+   1100.6,
+   "also top up credits. So, again, a"
+  ],
+  [
+   1102.7,
+   "thousand credits is roughly $10. So, one"
+  ],
+  [
+   1105.6,
+   "video generation would cost like one to"
+  ],
+  [
+   1107.3,
+   "three dollars, depending on what"
+  ],
+  [
+   1109.4,
+   "references you input. So, Minimax costs"
+  ],
+  [
+   1111.9,
+   "half the price of SeaDance 2.5. Now, in"
+  ],
+  [
+   1114.5,
+   "terms of using the model via API,"
+  ],
+  [
+   1116.8,
+   "SeaDance has not enabled API access yet."
+  ],
+  [
+   1119.6,
+   "I think they are rolling this out next"
+  ],
+  [
+   1121.5,
+   "week. In terms of Minimax, API access is"
+  ],
+  [
+   1124.3,
+   "already out. So, for a 2K resolution"
+  ],
+  [
+   1126.7,
+   "video, it costs roughly 13 cents per"
+  ],
+  [
+   1129.2,
+   "second. So, here's the thing. Minimax is"
+  ],
+  [
+   1131.0,
+   "like half as expensive, and it can"
+  ],
+  [
+   1132.9,
+   "generate 2K resolution videos, whereas"
+  ],
+  [
+   1134.9,
+   "SeaDance can only generate 720p, and"
+  ],
+  [
+   1137.6,
+   "it's like two times more expensive. Now,"
+  ],
+  [
+   1139.4,
+   "the really cool thing is that for"
+  ],
+  [
+   1141.1,
+   "Minimax H3, they are actually releasing"
+  ],
+  [
+   1143.6,
+   "the model to this. So, at least at the"
+  ],
+  [
+   1145.5,
+   "time of this recording, there are still"
+  ],
+  [
+   1147.1,
+   "five hours until they release the model."
+  ],
+  [
+   1149.6,
+   "Apparently, with the quantized version,"
+  ],
+  [
+   1151.2,
+   "this can even fit on just an RTX 3090."
+  ],
+  [
+   1154.2,
+   "So, you don't need like a huge data"
+  ],
+  [
+   1155.7,
+   "center to run this. You can just run"
+  ],
+  [
+   1157.4,
+   "this on a mid-to-high-end consumer GPU."
+  ],
+  [
+   1160.0,
+   "Super exciting, and I will definitely do"
+  ],
+  [
+   1162.4,
+   "a full installation tutorial on this"
+  ],
+  [
+   1164.4,
+   "once it is released. So, that sums up my"
+  ],
+  [
+   1166.9,
+   "review of Seed Dance 2.5 and Minimax H3."
+  ],
+  [
+   1170.8,
+   "These are both definitely the best video"
+  ],
+  [
+   1173.2,
+   "models you can use right now. There are"
+  ],
+  [
+   1175.2,
+   "pros and cons of each, so hopefully this"
+  ],
+  [
+   1177.1,
+   "video gives you a good idea of what to"
+  ],
+  [
+   1179.0,
+   "expect. As always, I will be on the"
+  ],
+  [
+   1181.4,
+   "lookout for the top AI news and tools to"
+  ],
+  [
+   1184.4,
+   "share with you. So, if you enjoyed this"
+  ],
+  [
+   1186.3,
+   "video, remember to like, share,"
+  ],
+  [
+   1188.0,
+   "subscribe, and stay tuned for more"
+  ],
+  [
+   1190.1,
+   "content. Also, there's just so much"
+  ],
+  [
+   1192.4,
+   "happening in the world of AI every week."
+  ],
+  [
+   1194.3,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1196.7,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1198.9,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   1201.2,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1203.9,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1205.9,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1207.8,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1209.9,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Lumina",
    "links": [
     "https://byteplus.pxf.io/n4BX7x"
    ],
-   "start": null,
-   "end": null,
+   "start": 53,
+   "end": 128,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Seed Dance 2.5 first, and by the way, I'm using this platform called Lumina by BytePlus. This is an all-in-one creative platform for using the latest generative models from ByteDance and other providers. In fact, because Seed Dance is multimodal, let me show you a really cool example where I can input a rough 3D animation like this, plus two images of reference characters, and here's my prompt. I'm going to write, \"This character and this character are fighting in an ancient temple. Refer to this video for the pose and movements.\" And that's pretty much it. Now, because the original 3D video is 13 seconds, I'm going to select 13 seconds down here. The maximum resolution right now is 720p, and then I'm going to click generate. So, that's the result from Seed Dance. Note the character consistency is incredible. The physics and the motion are pretty much flawless. Now, there is one part in the middle here where it decided to do a close-up face-off between the two characters, even though this actually wasn't in the original 3D video. So, I'm not sure where it got that inspiration from, but for the most part, it is very coherent with the motion. All right, next I'm going to do the same thing in Minimax. I'm going to"
   },
   {
    "name": "Minimax",
@@ -95,7 +2128,41 @@
    "start": 1143,
    "end": 1211,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, at least at the time of this recording, there are still five hours until they release the model. Apparently, with the quantized version, this can even fit on just an RTX 3090. So, you don't need like a huge data center to run this. You can just run this on a mid-to-high-end consumer GPU. Super exciting, and I will definitely do a full installation tutorial on this once it is released. So, that sums up my review of Seed Dance 2.5 and Minimax H3. These are both definitely the best video models you can use right now. There are pros and cons of each, so hopefully this video gives you a good idea of what to expect. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381739,
+  "results": [
+   {
+    "does": "Lumina by BytePlus is an all-in-one creative platform for accessing ByteDance and other providers' latest generative models, including video generation.",
+    "said": "Shows using Lumina to run Seedance 2.5 with a rough 3D animation plus two character reference images and a text prompt, generating a 13-second 720p video. Says character consistency, physics and motion are incredible and flawless, though it added an unprompted close-up face-off.",
+    "category": "Video",
+    "tags": [
+     "video generation",
+     "text-to-video",
+     "multimodal",
+     "character consistency",
+     "bytedance",
+     "seedance"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "MiniMax H3, via Hailuo AI, creates AI videos and images from text or photos with versatile reference inputs.",
+    "said": "Says the model was five hours from release at recording, but its quantized version reportedly fits on an RTX 3090 on a mid-to-high-end consumer GPU. Says H3 and Seedance 2.5 are the best video models, with pros and cons, and promises an installation tutorial.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "image-to-video",
+     "video generation",
+     "hailuo ai",
+     "minimax h3",
+     "local gpu"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

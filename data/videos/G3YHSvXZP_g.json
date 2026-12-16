@@ -74,28 +74,3121 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/G3YHSvXZP_g/hqdefault.jpg",
  "view_count": 198484,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "Last week the best open-source AI video"
+  ],
+  [
+   2.7,
+   "generator Min Max H3 was released and"
+  ],
+  [
+   6.0,
+   "this is an absolute beast. It can do so"
+  ],
+  [
+   8.5,
+   "many things. It has incredible world"
+  ],
+  [
+   10.5,
+   "knowledge and it's super flexible. Now"
+  ],
+  [
+   12.8,
+   "because this is open-source, the"
+  ],
+  [
+   14.3,
+   "community has built on top of it and now"
+  ],
+  [
+   16.3,
+   "you can do even more things with it. So"
+  ],
+  [
+   18.6,
+   "in this video we are going to go over"
+  ],
+  [
+   20.5,
+   "some faster, better and more interesting"
+  ],
+  [
+   22.9,
+   "ways to run Min Max H3. This is a more"
+  ],
+  [
+   25.7,
+   "advanced tutorial that continues from"
+  ],
+  [
+   28.0,
+   "this video. So if you haven't installed"
+  ],
+  [
+   30.4,
+   "Min Max H3 yet or if you don't know what"
+  ],
+  [
+   32.4,
+   "it is, definitely see this video first."
+  ],
+  [
+   34.9,
+   "Anyways, let's get started. Now this"
+  ],
+  [
+   37.0,
+   "video assumes you already have ComfyUI"
+  ],
+  [
+   38.9,
+   "installed. The first thing you need to"
+  ],
+  [
+   40.4,
+   "do is to update ComfyUI because they've"
+  ],
+  [
+   42.6,
+   "added some additional features which are"
+  ],
+  [
+   44.2,
+   "required to run some of the tools and"
+  ],
+  [
+   46.0,
+   "nodes I'm going to show you in this"
+  ],
+  [
+   47.1,
+   "video. So simply click into the update"
+  ],
+  [
+   49.3,
+   "folder and then click on update"
+  ],
+  [
+   51.0,
+   "comfyui.bat"
+  ],
+  [
+   52.5,
+   "and it'll proceed to update to the"
+  ],
+  [
+   54.5,
+   "latest version of ComfyUI. All right,"
+  ],
+  [
+   56.4,
+   "afterwards let's press any key to"
+  ],
+  [
+   58.2,
+   "continue and then we can start up"
+  ],
+  [
+   60.0,
+   "ComfyUI. All right, after you've opened"
+  ],
+  [
+   61.9,
+   "this up, let's pull up one of the"
+  ],
+  [
+   63.2,
+   "default Min Max workflows. Let's just go"
+  ],
+  [
+   65.7,
+   "with image to video and a quick recap"
+  ],
+  [
+   68.1,
+   "from the previous video. If you click on"
+  ],
+  [
+   69.8,
+   "this workflow here, there are a few ways"
+  ],
+  [
+   72.0,
+   "you can speed this up by inserting a few"
+  ],
+  [
+   74.4,
+   "nodes after this load diffusion model"
+  ],
+  [
+   76.4,
+   "step. So for example, one way is to use"
+  ],
+  [
+   78.8,
+   "this patch sage attention node and"
+  ],
+  [
+   81.2,
+   "connect this between the diffusion model"
+  ],
+  [
+   82.9,
+   "and then basic guider and basic"
+  ],
+  [
+   85.4,
+   "scheduler. And then over here we need to"
+  ],
+  [
+   87.2,
+   "set sage attention to auto. Again, if"
+  ],
+  [
+   89.6,
+   "you're not sure what I'm talking about,"
+  ],
+  [
+   91.1,
+   "definitely see this video first on how"
+  ],
+  [
+   93.4,
+   "to set this up. Another way to speed"
+  ],
+  [
+   95.4,
+   "this up is to use this spectrum node."
+  ],
+  [
+   97.6,
+   "Well, they've actually updated this to a"
+  ],
+  [
+   99.6,
+   "newer version which has even lower"
+  ],
+  [
+   101.8,
+   "quality loss. So what you should do is"
+  ],
+  [
+   104.1,
+   "also update this to the latest version."
+  ],
+  [
+   106.0,
+   "So in your ComfyUI folder, if you click"
+  ],
+  [
+   107.8,
+   "on ComfyUI and then custom nodes, you"
+  ],
+  [
+   110.2,
+   "should see your spectrum folder over"
+  ],
+  [
+   112.0,
+   "here. So let's double click into this"
+  ],
+  [
+   114.0,
+   "and then at the top type in CMD which"
+  ],
+  [
+   116.4,
+   "would open your folder up in command"
+  ],
+  [
+   118.0,
+   "prompt, and then simply type get pulled"
+  ],
+  [
+   120.0,
+   "to update this to the latest version."
+  ],
+  [
+   121.8,
+   "I've updated this yesterday, so it says"
+  ],
+  [
+   123.6,
+   "already up to date. And then afterwards,"
+  ],
+  [
+   125.4,
+   "after restarting ComfyUI, simply double"
+  ],
+  [
+   127.3,
+   "click anywhere on your canvas, and then"
+  ],
+  [
+   129.6,
+   "type in spectrum to add this latest"
+  ],
+  [
+   132.1,
+   "spectrum node. And now it should look"
+  ],
+  [
+   134.0,
+   "like this. So simply connect this after"
+  ],
+  [
+   136.6,
+   "the model and whatever comes after it."
+  ],
+  [
+   138.6,
+   "Make sure you update to the latest"
+  ],
+  [
+   140.0,
+   "spectrum node because it's even better."
+  ],
+  [
+   142.1,
+   "Now, here's another really cool tip."
+  ],
+  [
+   143.9,
+   "Let's say you want to preview the video"
+  ],
+  [
+   146.4,
+   "as it's generating, so that if it"
+  ],
+  [
+   148.4,
+   "doesn't look good, you can just cut the"
+  ],
+  [
+   150.1,
+   "generation halfway instead of waiting"
+  ],
+  [
+   152.0,
+   "for it to complete. Well, the goat"
+  ],
+  [
+   154.0,
+   "called Kijai released a really useful"
+  ],
+  [
+   156.0,
+   "way to make this happen. This requires"
+  ],
+  [
+   158.2,
+   "the model preview override node in KJ"
+  ],
+  [
+   161.0,
+   "nodes, which again we've installed in"
+  ],
+  [
+   163.0,
+   "the previous video. Assuming you do have"
+  ],
+  [
+   165.2,
+   "KJ nodes installed, you probably need to"
+  ],
+  [
+   167.2,
+   "update it first in order for this new"
+  ],
+  [
+   169.4,
+   "method to work. So, simply go in see"
+  ],
+  [
+   171.8,
+   "your ComfyUI, and then custom nodes"
+  ],
+  [
+   173.9,
+   "folder, and then look for KJ nodes, and"
+  ],
+  [
+   176.3,
+   "then double click into the KJ nodes"
+  ],
+  [
+   178.0,
+   "folder, and then at the top type in CMD,"
+  ],
+  [
+   180.9,
+   "and for this folder, again we are going"
+  ],
+  [
+   182.6,
+   "to type in get pulled to update to the"
+  ],
+  [
+   184.7,
+   "latest version. All right, so"
+  ],
+  [
+   186.1,
+   "afterwards, let's exit out of this, and"
+  ],
+  [
+   188.4,
+   "then you also need to download this TAE"
+  ],
+  [
+   191.2,
+   "model. I'll link to this in the"
+  ],
+  [
+   192.6,
+   "description below, but if you click on"
+  ],
+  [
+   194.2,
+   "files and versions, and you click on VAE"
+  ],
+  [
+   196.4,
+   "approx, here's where you can download"
+  ],
+  [
+   198.2,
+   "this TAE safe tensors file, which is"
+  ],
+  [
+   200.5,
+   "pretty tiny. It's less than 10 MB in"
+  ],
+  [
+   202.4,
+   "size. So, let's click download, and this"
+  ],
+  [
+   204.8,
+   "goes in ComfyUI, in models, and then in"
+  ],
+  [
+   207.5,
+   "VAE approx. Make sure you download this"
+  ],
+  [
+   210.0,
+   "in VAE approx and not VAE. All right, so"
+  ],
+  [
+   212.5,
+   "let's click save, and then afterwards,"
+  ],
+  [
+   214.6,
+   "back in our ComfyUI workflow, we just"
+  ],
+  [
+   217.4,
+   "simply need to add this preview node"
+  ],
+  [
+   219.6,
+   "after the load diffusion model. So, let"
+  ],
+  [
+   222.7,
+   "me double click here, and then type"
+  ],
+  [
+   224.7,
+   "model preview override, and you should"
+  ],
+  [
+   226.9,
+   "see this node. So, let's select this,"
+  ],
+  [
+   229.0,
+   "and then place it somewhere here. Note"
+  ],
+  [
+   230.8,
+   "that you do need to update to the latest"
+  ],
+  [
+   233.3,
+   "KJ nodes in order to see this tiny VAE"
+  ],
+  [
+   236.0,
+   "field. All right. So, afterwards, you"
+  ],
+  [
+   238.0,
+   "just connect this with the model and"
+  ],
+  [
+   240.4,
+   "then whatever goes after it. And then"
+  ],
+  [
+   242.6,
+   "here, the fields are pretty"
+  ],
+  [
+   243.8,
+   "self-explanatory. So, the max resolution"
+  ],
+  [
+   246.1,
+   "to preview this is 1024. JPEG quality is"
+  ],
+  [
+   249.4,
+   "80%. Preview frames is how many frames"
+  ],
+  [
+   251.9,
+   "you want to preview here. Since for this"
+  ],
+  [
+   253.8,
+   "example, we are generating a video of 5"
+  ],
+  [
+   256.4,
+   "seconds at 24 frames per second, let's"
+  ],
+  [
+   259.1,
+   "set it to something like 124 preview"
+  ],
+  [
+   262.0,
+   "frames to span the whole 5 seconds. And"
+  ],
+  [
+   264.5,
+   "then this is the preview frames per"
+  ],
+  [
+   266.1,
+   "second. Let's just set it to 12. And"
+  ],
+  [
+   268.0,
+   "then for the tiny VAE, here is where we"
+  ],
+  [
+   270.4,
+   "need to select our newly downloaded VAE"
+  ],
+  [
+   273.4,
+   "H3 safe tensors file. If you don't see"
+  ],
+  [
+   276.1,
+   "this, make sure you press R to refresh"
+  ],
+  [
+   278.5,
+   "your model list after downloading this"
+  ],
+  [
+   280.4,
+   "file. All right, so that's about it."
+  ],
+  [
+   282.4,
+   "Next, let me proceed to click run and"
+  ],
+  [
+   284.8,
+   "you'll see that it's going to give me a"
+  ],
+  [
+   286.5,
+   "preview even before it finishes"
+  ],
+  [
+   288.7,
+   "generating the video. So, you can"
+  ],
+  [
+   290.2,
+   "preview the generation and it gets"
+  ],
+  [
+   292.2,
+   "clearer and clearer as it proceeds from"
+  ],
+  [
+   294.4,
+   "step to step. And if you don't like the"
+  ],
+  [
+   296.4,
+   "look of it, you can just press X to"
+  ],
+  [
+   298.4,
+   "cancel this like halfway so you don't"
+  ],
+  [
+   300.6,
+   "continue wasting compute. Now, this is"
+  ],
+  [
+   302.8,
+   "just a really low resolution video at 12"
+  ],
+  [
+   305.0,
+   "frames per second, but after it's"
+  ],
+  [
+   307.0,
+   "finished generating the video, it'll"
+  ],
+  [
+   308.4,
+   "still save and preview the final video"
+  ],
+  [
+   310.7,
+   "in this save video node. So, that is how"
+  ],
+  [
+   313.8,
+   "you can use this preview method, which I"
+  ],
+  [
+   315.8,
+   "think is super useful. All right, next,"
+  ],
+  [
+   317.8,
+   "let's talk about how to add LoRAs to"
+  ],
+  [
+   319.8,
+   "your workflow. The awesome thing about"
+  ],
+  [
+   321.6,
+   "open source models is that people can"
+  ],
+  [
+   323.7,
+   "build on top of it. They can fine-tune"
+  ],
+  [
+   326.0,
+   "LoRAs for whatever effect or style or"
+  ],
+  [
+   329.0,
+   "camera motion or action or character"
+  ],
+  [
+   331.3,
+   "they want. For example, someone has"
+  ],
+  [
+   333.6,
+   "created this whispering LoRA, another"
+  ],
+  [
+   335.5,
+   "person is creating this looping sketch"
+  ],
+  [
+   337.3,
+   "anime sticker LoRA, another one has"
+  ],
+  [
+   339.6,
+   "created this fictional woman, etc. And"
+  ],
+  [
+   342.2,
+   "then Fowl AI has also created this"
+  ],
+  [
+   344.8,
+   "really useful realism people LoRA, which"
+  ],
+  [
+   348.0,
+   "if you look at a comparison without and"
+  ],
+  [
+   350.4,
+   "with the Laura, you can see that the"
+  ],
+  [
+   351.6,
+   "videos look a lot more realistic. So,"
+  ],
+  [
+   353.6,
+   "especially if you want to create some"
+  ],
+  [
+   355.6,
+   "imperfect casual amateur shots, then"
+  ],
+  [
+   358.4,
+   "this realism people Laura is super"
+  ],
+  [
+   360.6,
+   "useful. So, that's what I'm going to"
+  ],
+  [
+   362.3,
+   "demonstrate in this video. How do we add"
+  ],
+  [
+   364.2,
+   "this realism people Laura into our"
+  ],
+  [
+   366.3,
+   "workflow? First of all, you'll need to"
+  ],
+  [
+   368.2,
+   "download this Laura, so I'll link to"
+  ],
+  [
+   369.9,
+   "this page in the description below. If"
+  ],
+  [
+   371.6,
+   "you click on files and versions, simply"
+  ],
+  [
+   373.8,
+   "download this realism people safe"
+  ],
+  [
+   375.9,
+   "tensors file. It's only 131 megabytes in"
+  ],
+  [
+   378.4,
+   "size. So, let's click download and this"
+  ],
+  [
+   380.9,
+   "goes in comfy UI in models and then in"
+  ],
+  [
+   383.9,
+   "Laura's. Let's click save. All right,"
+  ],
+  [
+   386.0,
+   "afterwards, let me just show you a"
+  ],
+  [
+   387.7,
+   "simple text to video example, so I'm"
+  ],
+  [
+   389.6,
+   "going to pull up the text to video"
+  ],
+  [
+   391.4,
+   "workflow and let's do something like an"
+  ],
+  [
+   393.6,
+   "amateur realistic low quality video of a"
+  ],
+  [
+   396.6,
+   "woman sitting at a cafe. She places her"
+  ],
+  [
+   398.6,
+   "cup down and looks out the window. Now,"
+  ],
+  [
+   400.6,
+   "to add the Laura, simply click on this"
+  ],
+  [
+   402.7,
+   "corner to expand the workflow and you"
+  ],
+  [
+   405.0,
+   "just need to place the Laura after this"
+  ],
+  [
+   407.2,
+   "load diffusion model. In fact, let me"
+  ],
+  [
+   409.4,
+   "also pull up these acceleration steps"
+  ],
+  [
+   412.2,
+   "first to make it even faster. All right,"
+  ],
+  [
+   414.4,
+   "so let's add the Laura node somewhere"
+  ],
+  [
+   416.0,
+   "here. Simply double click on the"
+  ],
+  [
+   417.7,
+   "interface and then type in Laura and"
+  ],
+  [
+   419.5,
+   "there's actually a ton of load Laura"
+  ],
+  [
+   421.1,
+   "nodes you can use. I'm just going to use"
+  ],
+  [
+   423.2,
+   "this one, load Laura, and then place it"
+  ],
+  [
+   425.5,
+   "here. And if you've just downloaded the"
+  ],
+  [
+   427.6,
+   "realism people Laura, simply press R to"
+  ],
+  [
+   430.1,
+   "refresh your model list and then in the"
+  ],
+  [
+   431.8,
+   "drop-down, you should see the realism"
+  ],
+  [
+   434.3,
+   "people Laura over here. So, let's select"
+  ],
+  [
+   436.4,
+   "this. The strength here is basically how"
+  ],
+  [
+   438.0,
+   "much influence you want this Laura to"
+  ],
+  [
+   439.6,
+   "have. One would be 100%. You can make"
+  ],
+  [
+   442.2,
+   "this a bit weaker, so let's go with like"
+  ],
+  [
+   444.6,
+   "0.8 and then let's connect this with the"
+  ],
+  [
+   447.8,
+   "model and then whatever comes after it."
+  ],
+  [
+   450.4,
+   "So, that's pretty much it. Now, there's"
+  ],
+  [
+   452.1,
+   "one more thing you need to be aware of,"
+  ],
+  [
+   453.7,
+   "which is that most Laura's have trigger"
+  ],
+  [
+   455.9,
+   "words. You need to add the trigger word"
+  ],
+  [
+   458.0,
+   "into your prompt for it to work. So, for"
+  ],
+  [
+   460.1,
+   "this example, the trigger word is"
+  ],
+  [
+   461.8,
+   "realism, so let's also add this into our"
+  ],
+  [
+   465.6,
+   "prompt. And that's pretty much it. Let's"
+  ],
+  [
+   467.7,
+   "press run. And here's our generation."
+  ],
+  [
+   475.5,
+   "So, as you can see, it does look a bit"
+  ],
+  [
+   477.3,
+   "more realistic and non-professional."
+  ],
+  [
+   479.6,
+   "Now, speaking of LoRAs, here's another"
+  ],
+  [
+   482.1,
+   "really useful way to speed up your"
+  ],
+  [
+   483.6,
+   "generation by like four to five times."
+  ],
+  [
+   486.2,
+   "Now, you can use this for whichever"
+  ],
+  [
+   487.8,
+   "workflow you want. I'm just going to"
+  ],
+  [
+   489.2,
+   "show you an example of an image to video"
+  ],
+  [
+   490.9,
+   "workflow with this start frame. And we"
+  ],
+  [
+   493.0,
+   "just need to download and add a Turbo"
+  ],
+  [
+   495.7,
+   "LoRA over here. So, let me show you that"
+  ],
+  [
+   498.0,
+   "really quickly. And what a Turbo LoRA"
+  ],
+  [
+   499.7,
+   "does is it basically lets you decrease"
+  ],
+  [
+   502.8,
+   "the number of steps to generate the"
+  ],
+  [
+   504.3,
+   "video from 20 to only like four steps."
+  ],
+  [
+   506.8,
+   "So, it's up to like a five times speed"
+  ],
+  [
+   508.8,
+   "up. Now, there are a ton of these Turbo"
+  ],
+  [
+   510.8,
+   "LoRAs available for Minimax H3. One of"
+  ],
+  [
+   513.2,
+   "the earliest ones is by Larry VRH. This"
+  ],
+  [
+   515.8,
+   "actually is pretty robust. It works"
+  ],
+  [
+   517.6,
+   "pretty well. We also have some Turbo"
+  ],
+  [
+   519.8,
+   "LoRAs from the awesome Light XTV."
+  ],
+  [
+   522.6,
+   "They've created Turbo LoRAs for previous"
+  ],
+  [
+   524.8,
+   "open video models as well like LTX and"
+  ],
+  [
+   527.0,
+   "1. And we also have another one from Joy"
+  ],
+  [
+   530.0,
+   "Fox. Here it says that this is for the"
+  ],
+  [
+   533.1,
+   "BF16 base models, so you can use the Joy"
+  ],
+  [
+   536.1,
+   "Fox one if you are using the BF16 base"
+  ],
+  [
+   539.2,
+   "model, which is 40 GB in size. I think"
+  ],
+  [
+   541.9,
+   "most of you are just using the pruned"
+  ],
+  [
+   543.5,
+   "FP8 or INT8 version, which is a lot"
+  ],
+  [
+   545.5,
+   "smaller. But, if you are using the BF16"
+  ],
+  [
+   547.6,
+   "version, then this Joy Fox one is"
+  ],
+  [
+   549.5,
+   "actually pretty good. It seems to be"
+  ],
+  [
+   551.4,
+   "even higher quality, especially for high"
+  ],
+  [
+   553.9,
+   "action scenes, compared to the Light XTV"
+  ],
+  [
+   556.8,
+   "LoRA. Now, I think for me, their most"
+  ],
+  [
+   559.0,
+   "robust option is to go with the Light"
+  ],
+  [
+   561.2,
+   "XTV version. And it looks like today"
+  ],
+  [
+   563.2,
+   "they've also released some versions that"
+  ],
+  [
+   565.5,
+   "are compatible with ComfyUI. So, there's"
+  ],
+  [
+   567.5,
+   "a four-step version here and an"
+  ],
+  [
+   569.1,
+   "eight-step version here. In addition,"
+  ],
+  [
+   571.2,
+   "Kijai also released his own version of"
+  ],
+  [
+   574.3,
+   "the Light XTV LoRA, which is compatible"
+  ],
+  [
+   576.2,
+   "with ComfyUI, Especially if you have low"
+  ],
+  [
+   578.6,
+   "V RAM or RAM, this resized version is"
+  ],
+  [
+   581.6,
+   "much smaller at only 315 megabytes in"
+  ],
+  [
+   584.2,
+   "size, whereas the normal turbo models"
+  ],
+  [
+   586.6,
+   "are almost 2 gigabytes in size. There's"
+  ],
+  [
+   588.6,
+   "a lot to choose from. I'll link to all"
+  ],
+  [
+   590.3,
+   "of these in the description below, but"
+  ],
+  [
+   591.8,
+   "for this video I'm going to demonstrate"
+  ],
+  [
+   593.7,
+   "using this smaller resized version from"
+  ],
+  [
+   596.3,
+   "Kijai. So, let's click on download and"
+  ],
+  [
+   598.7,
+   "this goes in comfy Y in models and then"
+  ],
+  [
+   601.6,
+   "in Laura's. Let's click save. All right,"
+  ],
+  [
+   603.8,
+   "so afterwards back in our comfy Y"
+  ],
+  [
+   605.6,
+   "workflow. If you haven't added a load"
+  ],
+  [
+   608.2,
+   "Laura node after the diffusion model,"
+  ],
+  [
+   610.4,
+   "load that first and then afterwards"
+  ],
+  [
+   612.5,
+   "let's click down here and select the"
+  ],
+  [
+   614.5,
+   "turbo Laura which I just downloaded."
+  ],
+  [
+   617.0,
+   "Now, each Laura has different optimal"
+  ],
+  [
+   619.1,
+   "configurations. If you're using the"
+  ],
+  [
+   620.7,
+   "Kijai Laura here, he seems to suggest"
+  ],
+  [
+   623.4,
+   "using four steps at 0.75 strength with"
+  ],
+  [
+   627.2,
+   "ERSD or SA solver. So, let's set the"
+  ],
+  [
+   631.0,
+   "strength here to 0.75"
+  ],
+  [
+   633.9,
+   "and then for the algorithm in this drop"
+  ],
+  [
+   636.0,
+   "down, let's select ERSD. The annoying"
+  ],
+  [
+   638.4,
+   "thing about this is it's not in"
+  ],
+  [
+   639.8,
+   "alphabetical order, so ERSD is located"
+  ],
+  [
+   642.7,
+   "here, at least for me. And then for the"
+  ],
+  [
+   644.4,
+   "scheduler, you can set this to either"
+  ],
+  [
+   646.8,
+   "beta or I heard beta 57 also works very"
+  ],
+  [
+   650.0,
+   "well. Now, four steps four is the"
+  ],
+  [
+   652.3,
+   "minimum number of steps you can use with"
+  ],
+  [
+   654.4,
+   "the current turbo models, but if you"
+  ],
+  [
+   656.2,
+   "find that the quality is too low, you"
+  ],
+  [
+   658.1,
+   "could bump this up to like six or eight"
+  ],
+  [
+   660.0,
+   "steps. So, at least for me, let's set"
+  ],
+  [
+   662.0,
+   "this to like six steps. Another thing to"
+  ],
+  [
+   664.4,
+   "note is that if you use ERSD as the"
+  ],
+  [
+   666.9,
+   "sampler, it turns out that the spectrum"
+  ],
+  [
+   669.7,
+   "node doesn't actually work with ERSD."
+  ],
+  [
+   672.3,
+   "So, let's also click on this and press"
+  ],
+  [
+   674.7,
+   "control B to bypass this node. And then"
+  ],
+  [
+   677.6,
+   "let's press run. All right, and here's"
+  ],
+  [
+   679.7,
+   "our result."
+  ],
+  [
+   685.8,
+   "Not too bad, especially since it allows"
+  ],
+  [
+   688.0,
+   "you to speed up your generation by up to"
+  ],
+  [
+   689.6,
+   "five times. Now, at least for me, I"
+  ],
+  [
+   691.6,
+   "don't actually like using a Turbo Lora."
+  ],
+  [
+   694.0,
+   "So, here are some additional ways to"
+  ],
+  [
+   696.4,
+   "speed up your generation or to fit Min"
+  ],
+  [
+   698.3,
+   "Max with even lower VRAM. So, first of"
+  ],
+  [
+   700.9,
+   "all, let me get rid of this lower node."
+  ],
+  [
+   703.3,
+   "Let me re-enable this Spectrum node,"
+  ],
+  [
+   705.8,
+   "which I think is very useful. Now, for"
+  ],
+  [
+   707.6,
+   "Spectrum, I tend to use Res Multi-Step"
+  ],
+  [
+   710.7,
+   "as the sampler, and then for the"
+  ],
+  [
+   712.4,
+   "scheduler, I tend to set it to simple,"
+  ],
+  [
+   714.8,
+   "but feel free to play around with"
+  ],
+  [
+   716.2,
+   "different combinations to see which one"
+  ],
+  [
+   717.8,
+   "works best for you. And since we got rid"
+  ],
+  [
+   719.9,
+   "of the Turbo Lora, let's set the step"
+  ],
+  [
+   721.4,
+   "count back to 20. All right, now instead"
+  ],
+  [
+   723.7,
+   "of using a Turbo model, what we can do"
+  ],
+  [
+   725.6,
+   "instead to make this faster or fit in"
+  ],
+  [
+   727.9,
+   "lower VRAM is to use smaller models. So,"
+  ],
+  [
+   731.0,
+   "there's also this experimental folder"
+  ],
+  [
+   733.4,
+   "from Kijai, and he released several even"
+  ],
+  [
+   735.8,
+   "more compressed models for Min Max. So,"
+  ],
+  [
+   738.4,
+   "for these two up here, he basically"
+  ],
+  [
+   740.2,
+   "released a W4A8 version. This one is for"
+  ],
+  [
+   743.8,
+   "text to video and image to video. This"
+  ],
+  [
+   745.5,
+   "one is for reference to video. And as"
+  ],
+  [
+   747.2,
+   "you can see, each of them are just like"
+  ],
+  [
+   748.9,
+   "12 GB in size, whereas even the smallest"
+  ],
+  [
+   751.8,
+   "pruned F8 or int8 version is 21 GB in"
+  ],
+  [
+   755.4,
+   "size. So, this is almost half the size,"
+  ],
+  [
+   757.5,
+   "which is great. You can probably run"
+  ],
+  [
+   759.6,
+   "this on just like 8 GB of VRAM. So, for"
+  ],
+  [
+   762.0,
+   "me, I'll just show you a text to video"
+  ],
+  [
+   763.5,
+   "example, so I'm going to download this"
+  ],
+  [
+   765.4,
+   "one, and this goes in ComfyUI, in"
+  ],
+  [
+   767.8,
+   "models, and then in diffusion models."
+  ],
+  [
+   770.3,
+   "Let's click save. All right, afterwards,"
+  ],
+  [
+   772.6,
+   "note that Kijai also released a more"
+  ],
+  [
+   775.0,
+   "compressed video VAE, which is only 3 GB"
+  ],
+  [
+   777.8,
+   "in size. If you look at the official Min"
+  ],
+  [
+   780.1,
+   "Max H3 video VAE, this is like 5.2 GB in"
+  ],
+  [
+   783.8,
+   "size. So, again, downloading this will"
+  ],
+  [
+   785.7,
+   "save you like 2 GB of memory. Let's"
+  ],
+  [
+   787.9,
+   "click download, and this goes in"
+  ],
+  [
+   789.6,
+   "ComfyUI, in models, and then in VAE."
+  ],
+  [
+   792.8,
+   "Let's click save. If you want to"
+  ],
+  [
+   794.5,
+   "supercharge your content creation,"
+  ],
+  [
+   796.4,
+   "definitely check out Higgs Field, the"
+  ],
+  [
+   798.0,
+   "sponsor of this video. They've just"
+  ],
+  [
+   800.0,
+   "added the most capable video generator"
+  ],
+  [
+   801.9,
+   "out there, Seed Dance 2.5. The biggest"
+  ],
+  [
+   804.7,
+   "improvement from this model is that you"
+  ],
+  [
+   806.4,
+   "can now generate up to 30 seconds of"
+  ],
+  [
+   808.5,
+   "video in a single pass with multiple"
+  ],
+  [
+   810.7,
+   "shots and an actual narrative with audio"
+  ],
+  [
+   812.8,
+   "built in. You can also extend an"
+  ],
+  [
+   814.9,
+   "existing generation with new shots while"
+  ],
+  [
+   817.1,
+   "keeping the same characters, locations,"
+  ],
+  [
+   819.6,
+   "pacing, and overall look consistent."
+  ],
+  [
+   822.0,
+   "What really stands out is the reference"
+  ],
+  [
+   823.6,
+   "system. You can feed it up to 50"
+  ],
+  [
+   825.6,
+   "references at once, including 30 images,"
+  ],
+  [
+   828.5,
+   "10 videos, and 10 audio files. So, you"
+  ],
+  [
+   831.0,
+   "can provide your characters,"
+  ],
+  [
+   832.2,
+   "environment, visual style, motion, and"
+  ],
+  [
+   834.2,
+   "soundtrack all in one generation. You"
+  ],
+  [
+   836.4,
+   "also get much more control over editing."
+  ],
+  [
+   839.2,
+   "For example, you can specify exactly"
+  ],
+  [
+   841.2,
+   "what happens during different"
+  ],
+  [
+   842.5,
+   "timestamps, change just one section"
+  ],
+  [
+   844.6,
+   "without affecting the rest of the video,"
+  ],
+  [
+   846.6,
+   "or move the same performance into a"
+  ],
+  [
+   848.3,
+   "completely different environment, or"
+  ],
+  [
+   850.2,
+   "even change the camera angle while"
+  ],
+  [
+   851.8,
+   "preserving the characters and action."
+  ],
+  [
+   854.2,
+   "SeeDance 2.5 supports text-to-video,"
+  ],
+  [
+   856.7,
+   "image-to-video, video-to-video, and"
+  ],
+  [
+   858.8,
+   "other references, giving you ultimate"
+  ],
+  [
+   861.0,
+   "flexibility on your video creation. And"
+  ],
+  [
+   863.2,
+   "right now is the best time to try"
+  ],
+  [
+   865.1,
+   "SeeDance 2.5 on Higgs Field because"
+  ],
+  [
+   867.5,
+   "they're offering unlimited SeeDance 2.5"
+  ],
+  [
+   870.4,
+   "for up to 33 days. Terms and conditions"
+  ],
+  [
+   872.8,
+   "apply. And if you're up for the"
+  ],
+  [
+   874.3,
+   "challenge, check out the Higgs Field"
+  ],
+  [
+   876.6,
+   "Global Film Festival, which has a"
+  ],
+  [
+   878.7,
+   "massive $1 million prize pool. Simply"
+  ],
+  [
+   881.7,
+   "create any original film inside Higgs"
+  ],
+  [
+   883.8,
+   "Field. It can be any story or genre, and"
+  ],
+  [
+   886.1,
+   "submit it for a chance to win cash"
+  ],
+  [
+   887.8,
+   "prizes and other rewards. Try SeeDance"
+  ],
+  [
+   890.5,
+   "2.5 in Higgs Field today using the link"
+  ],
+  [
+   893.0,
+   "in the description below."
+  ],
+  [
+   894.8,
+   "All right. Afterwards, simply press R to"
+  ],
+  [
+   896.6,
+   "refresh your model list. And then down"
+  ],
+  [
+   898.6,
+   "here for the unit, you can select this"
+  ],
+  [
+   901.2,
+   "new V4A8 version, which is a lot"
+  ],
+  [
+   904.0,
+   "smaller. And then for the video VAE, you"
+  ],
+  [
+   906.5,
+   "can now select this int8 version, which"
+  ],
+  [
+   908.7,
+   "is again a bit smaller. And with this"
+  ],
+  [
+   911.0,
+   "setup, plus with spectrum and patch sage"
+  ],
+  [
+   914.3,
+   "attention, you could potentially run"
+  ],
+  [
+   916.0,
+   "this pretty quickly with just 8 GB of"
+  ],
+  [
+   918.1,
+   "VRAM. To make this even faster, you"
+  ],
+  [
+   919.8,
+   "could probably reduce the step count to"
+  ],
+  [
+   921.8,
+   "something like 16. I find that often"
+  ],
+  [
+   924.0,
+   "times you don't even need 20 steps. So,"
+  ],
+  [
+   926.0,
+   "let's try an example. I'm going to"
+  ],
+  [
+   927.4,
+   "upload this car and then let's write an"
+  ],
+  [
+   929.9,
+   "orbit shot of the car zooming in and out"
+  ],
+  [
+   931.6,
+   "quickly. And let's press run. And here's"
+  ],
+  [
+   934.0,
+   "our result. Not too bad. All right, so"
+  ],
+  [
+   935.8,
+   "that sums up some additional ways you"
+  ],
+  [
+   937.9,
+   "can speed up your generation or fit this"
+  ],
+  [
+   940.1,
+   "workflow with even lower VRAM. Now, if"
+  ],
+  [
+   942.4,
+   "this official workflow looks pretty"
+  ],
+  [
+   944.6,
+   "complicated to you with all these nodes"
+  ],
+  [
+   946.4,
+   "and noodles, there's actually a much"
+  ],
+  [
+   947.7,
+   "easier and well-designed workflow for"
+  ],
+  [
+   949.6,
+   "you to use. And this is called Comfy UI"
+  ],
+  [
+   951.8,
+   "Mini Max H3 Easy by NKXX188."
+  ],
+  [
+   956.2,
+   "This is actually incredibly simple. You"
+  ],
+  [
+   958.3,
+   "can basically run text image or"
+  ],
+  [
+   960.0,
+   "reference to video all in just one"
+  ],
+  [
+   961.8,
+   "workflow. So, first we need to clone"
+  ],
+  [
+   964.1,
+   "this repository. So, simply click on"
+  ],
+  [
+   966.3,
+   "this green button and then copy this"
+  ],
+  [
+   968.6,
+   "URL. And then in your Comfy UI folder in"
+  ],
+  [
+   971.4,
+   "custom nodes, at the top here type in"
+  ],
+  [
+   973.3,
+   "CMD to open this up in command prompt."
+  ],
+  [
+   975.8,
+   "And then let's type get clone and then"
+  ],
+  [
+   978.1,
+   "paste in the URL over here. Now, for me,"
+  ],
+  [
+   981.2,
+   "I've already downloaded this. That's why"
+  ],
+  [
+   982.7,
+   "it says it already exists. But if it's"
+  ],
+  [
+   984.7,
+   "your first time, it should proceed to"
+  ],
+  [
+   986.4,
+   "download this Mini Max H3 Easy folder in"
+  ],
+  [
+   989.8,
+   "your custom nodes. So, simply open this"
+  ],
+  [
+   992.0,
+   "up and then double-click on this"
+  ],
+  [
+   993.8,
+   "workflow folder. And there are two"
+  ],
+  [
+   995.4,
+   "workflows here. They're quite similar."
+  ],
+  [
+   997.3,
+   "I'm just going to show you this first"
+  ],
+  [
+   998.7,
+   "one. So, let's drag this onto my Comfy"
+  ],
+  [
+   1001.4,
+   "UI interface and you should see this."
+  ],
+  [
+   1003.9,
+   "This is pretty much it. Look how simple"
+  ],
+  [
+   1006.0,
+   "and minimalist this is. So, first of"
+  ],
+  [
+   1008.2,
+   "all, let's load up our models. I'm going"
+  ],
+  [
+   1011.1,
+   "to use the smaller W4A8 model which I"
+  ],
+  [
+   1014.5,
+   "just showed you. Same with the reference"
+  ],
+  [
+   1016.5,
+   "one. And then for video VAE, I'm going"
+  ],
+  [
+   1018.4,
+   "to use this smaller int 8 one. And then"
+  ],
+  [
+   1020.9,
+   "down here, actually let me move this"
+  ],
+  [
+   1022.9,
+   "node up here. This is where I can choose"
+  ],
+  [
+   1025.4,
+   "either image to video or first frame"
+  ],
+  [
+   1027.5,
+   "last frame or reference to video. So, if"
+  ],
+  [
+   1030.1,
+   "I choose image to video, then it's going"
+  ],
+  [
+   1032.2,
+   "to automatically select this model. If I"
+  ],
+  [
+   1034.7,
+   "choose reference to video, it'll"
+  ],
+  [
+   1036.2,
+   "automatically select this model. So,"
+  ],
+  [
+   1038.6,
+   "everything is just built into one"
+  ],
+  [
+   1040.1,
+   "workflow. So, I don't need to switch"
+  ],
+  [
+   1041.7,
+   "between different workflows. Let me set"
+  ],
+  [
+   1043.4,
+   "this back to I to V, and then here's"
+  ],
+  [
+   1045.5,
+   "where I can select the resolution."
+  ],
+  [
+   1047.4,
+   "Again, this looks way cleaner. I don't"
+  ],
+  [
+   1049.1,
+   "need to refer to this table. It's just"
+  ],
+  [
+   1051.2,
+   "the regular like 360, 480, 1080p, which"
+  ],
+  [
+   1054.3,
+   "I'm familiar with. And then here's the"
+  ],
+  [
+   1055.7,
+   "aspect ratio, the duration. That's"
+  ],
+  [
+   1057.6,
+   "pretty much it. You can also expand some"
+  ],
+  [
+   1059.6,
+   "advanced settings like frame rate over"
+  ],
+  [
+   1061.4,
+   "here. And then if you do choose image to"
+  ],
+  [
+   1063.4,
+   "video, then here is where you would"
+  ],
+  [
+   1064.7,
+   "upload an image. Now, the nice thing"
+  ],
+  [
+   1066.4,
+   "about this is, let's say you're doing"
+  ],
+  [
+   1068.1,
+   "reference to video, which allows you to"
+  ],
+  [
+   1070.2,
+   "add different types of media onto here,"
+  ],
+  [
+   1072.4,
+   "right? You can add images, video, and"
+  ],
+  [
+   1074.4,
+   "audio. Well, all you need to do is just"
+  ],
+  [
+   1076.5,
+   "input another node. For example, let's"
+  ],
+  [
+   1079.0,
+   "do load video and put it over here, and"
+  ],
+  [
+   1081.8,
+   "you can also just connect this to the"
+  ],
+  [
+   1083.8,
+   "media input. Or you can also do load"
+  ],
+  [
+   1086.5,
+   "audio. So, let's insert a load audio"
+  ],
+  [
+   1089.0,
+   "node, and we can also connect this"
+  ],
+  [
+   1091.1,
+   "directly to the media output. Again,"
+  ],
+  [
+   1093.2,
+   "this is way cleaner than the official"
+  ],
+  [
+   1095.4,
+   "reference to video workflow, which"
+  ],
+  [
+   1096.9,
+   "forces you to drag your input references"
+  ],
+  [
+   1099.2,
+   "into one of these connections. This is"
+  ],
+  [
+   1101.6,
+   "just way simpler. Another thing I really"
+  ],
+  [
+   1103.8,
+   "like about this is you can actually"
+  ],
+  [
+   1105.8,
+   "refer to your references within your"
+  ],
+  [
+   1108.2,
+   "prompts. So, for example, I can write"
+  ],
+  [
+   1110.4,
+   "characters in and then if I press the at"
+  ],
+  [
+   1113.3,
+   "sign, I can select from my input"
+  ],
+  [
+   1115.4,
+   "references. So, I want to say the"
+  ],
+  [
+   1116.7,
+   "characters in my video are wearing the"
+  ],
+  [
+   1120.0,
+   "headphone in this image and dancing to"
+  ],
+  [
+   1124.6,
+   "the music"
+  ],
+  [
+   1126.2,
+   "from this audio file. And then if you"
+  ],
+  [
+   1128.5,
+   "want, you can also add some additional"
+  ],
+  [
+   1130.6,
+   "acceleration methods here. And then"
+  ],
+  [
+   1132.3,
+   "here's where you would set the sampling"
+  ],
+  [
+   1134.2,
+   "algorithms as well as the step count."
+  ],
+  [
+   1136.2,
+   "And that's pretty much it. It's a lot"
+  ],
+  [
+   1137.7,
+   "simpler to use. So, if you're interested"
+  ],
+  [
+   1139.8,
+   "in this workflow, I'll also link to this"
+  ],
+  [
+   1142.1,
+   "in the description below. Honestly, I"
+  ],
+  [
+   1143.9,
+   "think the ComfyUI team should hire this"
+  ],
+  [
+   1146.4,
+   "guy to design their official workflows."
+  ],
+  [
+   1148.2,
+   "All right, next, here are some"
+  ],
+  [
+   1149.5,
+   "interesting things that you can get Min"
+  ],
+  [
+   1151.2,
+   "Max to do. It turns out you can just"
+  ],
+  [
+   1153.1,
+   "prompt it to generate audio. This can be"
+  ],
+  [
+   1155.5,
+   "like a music or sound effect generator."
+  ],
+  [
+   1157.6,
+   "So, let me exit out of everything and"
+  ],
+  [
+   1159.1,
+   "start from scratch. What you first need"
+  ],
+  [
+   1161.0,
+   "to do is use the image to video"
+  ],
+  [
+   1163.0,
+   "workflow. And for the load image node,"
+  ],
+  [
+   1164.9,
+   "we can just press control B to bypass"
+  ],
+  [
+   1167.2,
+   "this so that there is no image. For the"
+  ],
+  [
+   1169.8,
+   "resolution here, we can decrease this"
+  ],
+  [
+   1171.6,
+   "all the way to the lowest value, which"
+  ],
+  [
+   1173.3,
+   "is 0.1. And here is where we can enter"
+  ],
+  [
+   1176.4,
+   "our sound effect or music that we want"
+  ],
+  [
+   1178.4,
+   "to generate. For example, let's write"
+  ],
+  [
+   1180.4,
+   "cinematic orchestral music for an epic"
+  ],
+  [
+   1182.6,
+   "battle scene. Now, if you expand this"
+  ],
+  [
+   1184.9,
+   "corner, we can keep all the settings the"
+  ],
+  [
+   1186.8,
+   "same, but basically over here, we can"
+  ],
+  [
+   1188.8,
+   "simply click on this create video node"
+  ],
+  [
+   1191.3,
+   "and press control B to bypass it. We can"
+  ],
+  [
+   1193.5,
+   "also bypass the VAE decode node. All we"
+  ],
+  [
+   1196.5,
+   "want to do is take the audio, right? So,"
+  ],
+  [
+   1198.8,
+   "simply double-click anywhere on the"
+  ],
+  [
+   1200.4,
+   "interface and then search for save audio"
+  ],
+  [
+   1203.4,
+   "and you should see this from Comfy"
+  ],
+  [
+   1205.4,
+   "Essentials. So, let's click on this and"
+  ],
+  [
+   1207.4,
+   "place it in here and we simply need to"
+  ],
+  [
+   1209.8,
+   "link the audio output into this. And"
+  ],
+  [
+   1212.4,
+   "here you can select different formats."
+  ],
+  [
+   1214.2,
+   "Let's select MP3 and that's pretty much"
+  ],
+  [
+   1216.5,
+   "it. So, what we're doing is we're"
+  ],
+  [
+   1218.2,
+   "essentially using like the lowest"
+  ],
+  [
+   1220.0,
+   "megapixels available for the video cuz"
+  ],
+  [
+   1222.1,
+   "we don't actually need it and we're only"
+  ],
+  [
+   1224.1,
+   "going to extract and download the audio"
+  ],
+  [
+   1226.4,
+   "from the generation. Let's press run."
+  ],
+  [
+   1228.6,
+   "Now, when you run this, it's going to"
+  ],
+  [
+   1230.0,
+   "say save video is missing. That's"
+  ],
+  [
+   1232.6,
+   "because we disabled the previous steps"
+  ],
+  [
+   1234.9,
+   "for creating the video, but you can"
+  ],
+  [
+   1236.3,
+   "ignore that because it'll still generate"
+  ],
+  [
+   1237.9,
+   "our output."
+  ],
+  [
+   1240.6,
+   ">> [music]"
+  ],
+  [
+   1243.9,
+   ">> So, that is indeed some epic orchestral"
+  ],
+  [
+   1246.6,
+   "music for a battle scene. Here, I'm only"
+  ],
+  [
+   1248.8,
+   "showing you a demo of 5 seconds, but"
+  ],
+  [
+   1251.2,
+   "remember over here for duration, we can"
+  ],
+  [
+   1253.2,
+   "increase this to whatever you want."
+  ],
+  [
+   1255.0,
+   "Here's another example. Well, let's try"
+  ],
+  [
+   1256.6,
+   "something like a man screaming AI never"
+  ],
+  [
+   1258.7,
+   "sleeps and this week has been absolutely"
+  ],
+  [
+   1260.8,
+   "insane. Epic rock background music. And"
+  ],
+  [
+   1263.8,
+   "then for the duration, let's set this a"
+  ],
+  [
+   1265.4,
+   "bit longer to like 8 seconds and then"
+  ],
+  [
+   1268.2,
+   "press run. All right, here's our result."
+  ],
+  [
+   1271.7,
+   ">> AI never sleeps and this week has been"
+  ],
+  [
+   1275.7,
+   "absolutely insane."
+  ],
+  [
+   1278.7,
+   ">> And there you go. It follows my prompt"
+  ],
+  [
+   1280.5,
+   "pretty well. All right, so that's how"
+  ],
+  [
+   1282.0,
+   "you can use MiniMax to just generate"
+  ],
+  [
+   1284.2,
+   "audio. What about using it as an image"
+  ],
+  [
+   1286.5,
+   "generator? It turns out you can do that,"
+  ],
+  [
+   1288.4,
+   "too. So, I'm going to link to this page"
+  ],
+  [
+   1291.0,
+   "in the description below from this user"
+  ],
+  [
+   1293.3,
+   "and they've created a pseudo image"
+  ],
+  [
+   1294.8,
+   "generation workflow for MiniMax. So,"
+  ],
+  [
+   1297.3,
+   "simply download this workflow file"
+  ],
+  [
+   1299.3,
+   "anywhere on your computer and then"
+  ],
+  [
+   1300.9,
+   "afterwards drag and drop the workflow"
+  ],
+  [
+   1303.0,
+   "onto your ComfyUI interface. So, you"
+  ],
+  [
+   1304.8,
+   "might see some missing models here."
+  ],
+  [
+   1306.6,
+   "Let's first go ahead and select the"
+  ],
+  [
+   1308.9,
+   "appropriate models for each of these"
+  ],
+  [
+   1310.4,
+   "nodes. And then afterwards here is where"
+  ],
+  [
+   1312.8,
+   "we would enter our prompt for the image"
+  ],
+  [
+   1315.2,
+   "and let's try something like this. Anime"
+  ],
+  [
+   1317.2,
+   "style, a young woman with long silver"
+  ],
+  [
+   1319.5,
+   "hair and fox-like ears wearing a shrine"
+  ],
+  [
+   1322.4,
+   "maiden outfit, red ribbon sash. She's"
+  ],
+  [
+   1324.8,
+   "kneeling beside an ancient moss-covered"
+  ],
+  [
+   1326.6,
+   "stone lantern gently placing small paper"
+  ],
+  [
+   1329.6,
+   "offering while soft fireflies drift"
+  ],
+  [
+   1331.8,
+   "around her. And then here is where we"
+  ],
+  [
+   1333.6,
+   "can select the aspect ratio. So, sure,"
+  ],
+  [
+   1335.9,
+   "let's go with 2:3 at 1 megapixel"
+  ],
+  [
+   1338.1,
+   "resolution. And here is where we select"
+  ],
+  [
+   1340.2,
+   "how many frames for MiniMax to generate."
+  ],
+  [
+   1342.7,
+   "Now, since I just want an image, I'm"
+  ],
+  [
+   1344.5,
+   "just going to set this value to one. And"
+  ],
+  [
+   1347.1,
+   "then here are all the regular settings."
+  ],
+  [
+   1348.8,
+   "And over here, because I set the length"
+  ],
+  [
+   1351.5,
+   "to one, the batch index should also be"
+  ],
+  [
+   1353.6,
+   "just one. And that's pretty much it."
+  ],
+  [
+   1355.8,
+   "Let's press run. And here we go. Here is"
+  ],
+  [
+   1358.4,
+   "indeed a shrine maiden with white hair"
+  ],
+  [
+   1360.8,
+   "and fox ears next to this temple thing"
+  ],
+  [
+   1363.2,
+   "with fireflies around her. So, that's"
+  ],
+  [
+   1365.1,
+   "how you can also use MiniMax to generate"
+  ],
+  [
+   1367.3,
+   "images. Now, it's not really a frontier"
+  ],
+  [
+   1369.4,
+   "image model. I think Crea 2 and Ideogram"
+  ],
+  [
+   1372.0,
+   "are much better at this. So, at least"
+  ],
+  [
+   1373.8,
+   "for me, I wouldn't really use this as"
+  ],
+  [
+   1375.8,
+   "just a dedicated image model. Next, I"
+  ],
+  [
+   1378.1,
+   "also want to talk more about how to"
+  ],
+  [
+   1380.2,
+   "prompt MiniMax correctly because a good"
+  ],
+  [
+   1382.8,
+   "prompt makes a huge difference in your"
+  ],
+  [
+   1384.9,
+   "video generations. In fact, the Minimax"
+  ],
+  [
+   1386.9,
+   "team has released a full prompt writing"
+  ],
+  [
+   1389.4,
+   "guide for Minimax H3. So, it actually"
+  ],
+  [
+   1391.9,
+   "follows a very fixed format, and this"
+  ],
+  [
+   1394.2,
+   "varies for text-to-video,"
+  ],
+  [
+   1395.6,
+   "image-to-video, and reference-to-video."
+  ],
+  [
+   1397.4,
+   "And if you follow this format, your"
+  ],
+  [
+   1398.7,
+   "videos are going to look a lot nicer."
+  ],
+  [
+   1400.7,
+   "I'll link to these guidelines in the"
+  ],
+  [
+   1402.4,
+   "description below. But for example, for"
+  ],
+  [
+   1404.4,
+   "text-to-video, they recommend that you"
+  ],
+  [
+   1406.3,
+   "include these three fields. So, there's"
+  ],
+  [
+   1409.2,
+   "an integrated multimodal description, so"
+  ],
+  [
+   1411.3,
+   "it describes the visuals, actions,"
+  ],
+  [
+   1413.5,
+   "shots, speaker dialogue, etc. And then"
+  ],
+  [
+   1416.0,
+   "the overall soundscape, so what other"
+  ],
+  [
+   1418.2,
+   "ambient sounds or physical action sounds"
+  ],
+  [
+   1420.4,
+   "or other nonverbal sounds that should"
+  ],
+  [
+   1422.7,
+   "occur in the video, and also any"
+  ],
+  [
+   1424.8,
+   "background music that the characters"
+  ],
+  [
+   1426.8,
+   "cannot hear, but only the audience can"
+  ],
+  [
+   1428.5,
+   "hear. For example, we can take this"
+  ],
+  [
+   1430.5,
+   "simple prompt, \"A woman walks through a"
+  ],
+  [
+   1432.3,
+   "rainy Tokyo street at night and opens"
+  ],
+  [
+   1434.2,
+   "her umbrella.\" And we can enhance it to"
+  ],
+  [
+   1436.6,
+   "fit the following format. So, for"
+  ],
+  [
+   1438.1,
+   "example, the first section should just"
+  ],
+  [
+   1440.9,
+   "describe the scene and all the actions"
+  ],
+  [
+   1442.5,
+   "that occur, including the camera motion,"
+  ],
+  [
+   1445.0,
+   "what exactly she does, so here she"
+  ],
+  [
+   1447.0,
+   "should open a red umbrella, and then the"
+  ],
+  [
+   1449.2,
+   "overall scene, so there should be like"
+  ],
+  [
+   1450.8,
+   "neon reflections shimmering on the wet"
+  ],
+  [
+   1452.8,
+   "pavement, a train passes in the"
+  ],
+  [
+   1454.8,
+   "background. And then next we move on to"
+  ],
+  [
+   1457.2,
+   "the overall soundscape, which should be"
+  ],
+  [
+   1459.2,
+   "this plus any background music. And"
+  ],
+  [
+   1462.0,
+   "here's our result."
+  ],
+  [
+   1468.3,
+   "So, you can see it's much better if you"
+  ],
+  [
+   1470.4,
+   "prompt it this way, and you describe all"
+  ],
+  [
+   1472.3,
+   "the actions, including the background"
+  ],
+  [
+   1473.8,
+   "music, the camera movement, the overall"
+  ],
+  [
+   1475.7,
+   "scene, plus the overall soundscape, and"
+  ],
+  [
+   1478.2,
+   "the background music. So, that's"
+  ],
+  [
+   1479.7,
+   "text-to-video. And then for"
+  ],
+  [
+   1481.0,
+   "image-to-video, it depends if you're"
+  ],
+  [
+   1482.4,
+   "using your input image as the first"
+  ],
+  [
+   1484.6,
+   "frame, or if you're inputting two"
+  ],
+  [
+   1486.4,
+   "images, one for the first frame, one for"
+  ],
+  [
+   1488.4,
+   "the last frame, or if you're just using"
+  ],
+  [
+   1491.1,
+   "the input as the last frame. Let's do a"
+  ],
+  [
+   1493.6,
+   "quick first frame example. So, here it"
+  ],
+  [
+   1496.1,
+   "says the description should first"
+  ],
+  [
+   1497.9,
+   "establish the style, subject,"
+  ],
+  [
+   1499.4,
+   "composition, scene anchors in the image,"
+  ],
+  [
+   1501.8,
+   "and describe the next action. Character"
+  ],
+  [
+   1504.0,
+   "identity, clothing, colors, key objects,"
+  ],
+  [
+   1506.2,
+   "etc. should remain consistent. So, the"
+  ],
+  [
+   1508.4,
+   "recommended structure is the first frame"
+  ],
+  [
+   1510.1,
+   "anchor, action onset, continuous"
+  ],
+  [
+   1512.3,
+   "development, result or reaction. So,"
+  ],
+  [
+   1514.7,
+   "what I tend to do is just copy this into"
+  ],
+  [
+   1516.8,
+   "ChatGPT, and then I would upload my"
+  ],
+  [
+   1519.1,
+   "input image, and then say, \"Give me a"
+  ],
+  [
+   1521.0,
+   "prompt for the video generator based on"
+  ],
+  [
+   1522.6,
+   "the below instructions and this input"
+  ],
+  [
+   1524.7,
+   "image.\" And then I just pasted the"
+  ],
+  [
+   1526.7,
+   "instructions from the MiniMax prompt"
+  ],
+  [
+   1528.6,
+   "guide. So, it gave me this, and then in"
+  ],
+  [
+   1530.6,
+   "my image-to-video workflow, instead of"
+  ],
+  [
+   1532.7,
+   "just writing \"a car driving down a"
+  ],
+  [
+   1534.5,
+   "highway\", I'm going to copy and paste"
+  ],
+  [
+   1536.9,
+   "the prompt from ChatGPT in here, and"
+  ],
+  [
+   1539.1,
+   "then press run. All right, and here's my"
+  ],
+  [
+   1541.2,
+   "result."
+  ],
+  [
+   1545.2,
+   ">> [music]"
+  ],
+  [
+   1547.3,
+   ">> As you can see, this looks much better"
+  ],
+  [
+   1549.3,
+   "than my earlier video where my prompt is"
+  ],
+  [
+   1551.4,
+   "just a car driving down a highway. This"
+  ],
+  [
+   1553.4,
+   "looks a lot more cinematic, the camera"
+  ],
+  [
+   1555.4,
+   "movements, the music, everything is just"
+  ],
+  [
+   1557.6,
+   "a lot better. So, those were some"
+  ],
+  [
+   1559.6,
+   "examples of how to prompt better for"
+  ],
+  [
+   1561.6,
+   "text-to-video and image-to-video."
+  ],
+  [
+   1563.1,
+   "They've also released another prompting"
+  ],
+  [
+   1565.2,
+   "guide for reference-to-video. I'll link"
+  ],
+  [
+   1567.4,
+   "to all of this in the description below."
+  ],
+  [
+   1569.8,
+   "Next, if you're wondering about GGUFs"
+  ],
+  [
+   1572.0,
+   "for MiniMax, we already have a ton"
+  ],
+  [
+   1574.4,
+   "available. For example, this user Abby"
+  ],
+  [
+   1576.7,
+   "Ray has released some GGUFs, and the Q3"
+  ],
+  [
+   1579.8,
+   "version is only 15.6 GB in size. Unsloth"
+  ],
+  [
+   1583.8,
+   "also released his own GGUFs for MiniMax"
+  ],
+  [
+   1586.4,
+   "H3, and the Q2 version is only 6.7 GB in"
+  ],
+  [
+   1590.5,
+   "size. So, you could potentially even fit"
+  ],
+  [
+   1592.1,
+   "this on like just 4 GB of VRAM. However,"
+  ],
+  [
+   1595.1,
+   "at least if you're using ComfyUI, it's"
+  ],
+  [
+   1597.3,
+   "actually no longer recommended to use"
+  ],
+  [
+   1599.7,
+   "GGUFs. It's quite technical, but"
+  ],
+  [
+   1602.0,
+   "basically ComfyUI is actually more"
+  ],
+  [
+   1604.2,
+   "optimized if you just run a quantized"
+  ],
+  [
+   1606.7,
+   "ConvRote version. Even though these are"
+  ],
+  [
+   1608.7,
+   "larger models, with the right"
+  ],
+  [
+   1610.3,
+   "optimizations, you can fit them in much"
+  ],
+  [
+   1612.2,
+   "lower VRAM, and in general, the quality"
+  ],
+  [
+   1614.4,
+   "of these Conv versions is much better"
+  ],
+  [
+   1616.9,
+   "than the GGUF, which tends to have more"
+  ],
+  [
+   1619.0,
+   "compression and sacrifice in quality."
+  ],
+  [
+   1621.2,
+   "But, in case you're still interested in"
+  ],
+  [
+   1623.0,
+   "running GGUFs for whatever reason, then"
+  ],
+  [
+   1625.4,
+   "I mean the Unsloth version is super"
+  ],
+  [
+   1627.5,
+   "tiny. The Q4K version is only 6.7 GB, so"
+  ],
+  [
+   1631.4,
+   "I'll also link to these GGUFs in the"
+  ],
+  [
+   1633.4,
+   "description below. So, that sums up my"
+  ],
+  [
+   1636.0,
+   "more advanced tutorial on how to run"
+  ],
+  [
+   1638.2,
+   "Minimax better and faster and some"
+  ],
+  [
+   1640.6,
+   "additional things you can tweak. The"
+  ],
+  [
+   1642.3,
+   "open-source community is incredibly"
+  ],
+  [
+   1644.3,
+   "fast. There's so many updates that come"
+  ],
+  [
+   1646.3,
+   "out every date. It's really hard to keep"
+  ],
+  [
+   1648.7,
+   "track of everything. If you're"
+  ],
+  [
+   1650.1,
+   "interested in more Minimax updates, be"
+  ],
+  [
+   1652.1,
+   "sure to check out my X or Twitter, where"
+  ],
+  [
+   1654.0,
+   "I will continue to post some interesting"
+  ],
+  [
+   1656.0,
+   "findings. Hopefully, this video was"
+  ],
+  [
+   1657.8,
+   "helpful for you. If you run into any"
+  ],
+  [
+   1659.6,
+   "errors, welcome to copy and paste the"
+  ],
+  [
+   1661.6,
+   "exact error message that you see in the"
+  ],
+  [
+   1663.5,
+   "comments below, and I'll try to help you"
+  ],
+  [
+   1664.9,
+   "troubleshoot as much as possible. As"
+  ],
+  [
+   1667.4,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1669.7,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1672.6,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1674.6,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1676.6,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1678.9,
+   "just so much happening in the world of"
+  ],
+  [
+   1680.7,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1683.1,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1685.6,
+   "really stay up to date with all that's"
+  ],
+  [
+   1687.9,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1690.6,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1692.9,
+   "that will be in the description below."
+  ],
+  [
+   1694.8,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1696.9,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Part 1 Minimax H3 installation tutorial",
    "links": [
     "https://youtu.be/8HutJ9W5pTg"
    ],
-   "start": null,
-   "end": null,
+   "start": 22,
+   "end": 97,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "This is a more advanced tutorial that continues from this video. So if you haven't installed Min Max H3 yet or if you don't know what it is, definitely see this video first. Anyways, let's get started. Now this video assumes you already have ComfyUI installed. The first thing you need to do is to update ComfyUI because they've added some additional features which are required to run some of the tools and nodes I'm going to show you in this video. So simply click into the update folder and then click on update comfyui.bat and it'll proceed to update to the latest version of ComfyUI. All right, afterwards let's press any key to continue and then we can start up ComfyUI. All right, after you've opened this up, let's pull up one of the default Min Max workflows. Let's just go with image to video and a quick recap from the previous video. If you click on this workflow here, there are a few ways you can speed this up by inserting a few nodes after this load diffusion model step. So for example, one way is to use this patch sage attention node and connect this between the diffusion model and then basic guider and basic scheduler. And then over here we need to set sage attention to auto. Again, if you're not sure what I'm talking about, definitely see this video first on how to set this up. Another way to speed this up is to use this spectrum node. Well, they've actually updated this to a"
   },
   {
    "name": "Minimax vs Seedance 2.5",
    "links": [
     "https://youtu.be/Vpvne2istKg"
    ],
-   "start": null,
-   "end": null,
+   "start": 851,
+   "end": 926,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "SeeDance 2.5 supports text-to-video, image-to-video, video-to-video, and other references, giving you ultimate flexibility on your video creation. And right now is the best time to try SeeDance 2.5 on Higgs Field because they're offering unlimited SeeDance 2.5 for up to 33 days. Terms and conditions apply. And if you're up for the challenge, check out the Higgs Field Global Film Festival, which has a massive $1 million prize pool. Simply create any original film inside Higgs Field. It can be any story or genre, and submit it for a chance to win cash prizes and other rewards. Try SeeDance 2.5 in Higgs Field today using the link in the description below. All right. Afterwards, simply press R to refresh your model list. And then down here for the unit, you can select this new V4A8 version, which is a lot smaller. And then for the video VAE, you can now select this int8 version, which is again a bit smaller. And with this setup, plus with spectrum and patch sage attention, you could potentially run this pretty quickly with just 8 GB of VRAM. To make this even faster, you could probably reduce the step count to something like 16. I find that often times you don't even need 20 steps. So, let's try an example. I'm going to"
   },
   {
    "name": "Spectrum",
@@ -105,7 +3198,7 @@
    "start": 93,
    "end": 144,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Another way to speed this up is to use this spectrum node. Well, they've actually updated this to a newer version which has even lower quality loss. So what you should do is also update this to the latest version. So in your ComfyUI folder, if you click on ComfyUI and then custom nodes, you should see your spectrum folder over here. So let's double click into this and then at the top type in CMD which would open your folder up in command prompt, and then simply type get pulled to update this to the latest version. I've updated this yesterday, so it says already up to date. And then afterwards, after restarting ComfyUI, simply double click anywhere on your canvas, and then type in spectrum to add this latest spectrum node. And now it should look like this. So simply connect this after the model and whatever comes after it. Make sure you update to the latest spectrum node because it's even better. Now, here's another really cool tip. Let's say you want to preview the video"
   },
   {
    "name": "Live preview",
@@ -115,27 +3208,27 @@
    "start": 144,
    "end": 315,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "As it's generating, so that if it doesn't look good, you can just cut the generation halfway instead of waiting for it to complete. Well, the goat called Kijai released a really useful way to make this happen. This requires the model preview override node in KJ nodes, which again we've installed in the previous video. Assuming you do have KJ nodes installed, you probably need to update it first in order for this new method to work. So, simply go in see your ComfyUI, and then custom nodes folder, and then look for KJ nodes, and then double click into the KJ nodes folder, and then at the top type in CMD, and for this folder, again we are going to type in get pulled to update to the latest version. All right, so afterwards, let's exit out of this, and then you also need to download this TAE model. I'll link to this in the description below, but if you click on files and versions, and you click on VAE approx, here's where you can download this TAE safe tensors file, which is pretty tiny. It's less than 10 MB in size. So, let's click download, and this goes in ComfyUI, in models, and then in VAE approx. Make sure you download this in VAE approx and not VAE. All right, so let's click save, and then afterwards, back in our ComfyUI workflow, we just simply need to add this preview node after the load diffusion model. So, let me double click here, and then type model preview override, and you should see this node. So, let's select this, and then place it somewhere here. Note that you do need to update to the latest KJ nodes in order to see this tiny VAE field. All right. So, afterwards, you just connect this with the model and then whatever goes after it. And then here, the fields are pretty self-explanatory. So, the max resolution to preview this is 1024. JPEG quality is 80%. Preview frames is how many frames you want to preview here. Since for this example, we are generating a video of 5 seconds at 24 frames per second, let's set it to something like 124 preview frames to span the whole 5 seconds. And then this is the preview frames per second. Let's just set it to 12. And then for the tiny VAE, here is where we need to select our newly downloaded VAE H3 safe tensors file. If you don't see this, make sure you press R to refresh your model list after downloading this file. All right, so that's about it. Next, let me proceed to click run and you'll see that it's going to give me a"
   },
   {
    "name": "Realism lora",
    "links": [
     "https://huggingface.co/fal/MiniMax-H3-Realism-People-LoRA"
    ],
-   "start": null,
-   "end": null,
+   "start": 341,
+   "end": 416,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Then Fowl AI has also created this really useful realism people LoRA, which if you look at a comparison without and with the Laura, you can see that the videos look a lot more realistic. So, especially if you want to create some imperfect casual amateur shots, then this realism people Laura is super useful. So, that's what I'm going to demonstrate in this video. How do we add this realism people Laura into our workflow? First of all, you'll need to download this Laura, so I'll link to this page in the description below. If you click on files and versions, simply download this realism people safe tensors file. It's only 131 megabytes in size. So, let's click download and this goes in comfy UI in models and then in Laura's. Let's click save. All right, afterwards, let me just show you a simple text to video example, so I'm going to pull up the text to video workflow and let's do something like an amateur realistic low quality video of a woman sitting at a cafe. She places her cup down and looks out the window. Now, to add the Laura, simply click on this corner to expand the workflow and you just need to place the Laura after this load diffusion model. In fact, let me also pull up these acceleration steps first to make it even faster. All right, so let's add the Laura node somewhere here. Simply double click on the"
   },
   {
    "name": "Smaller models",
    "links": [
     "https://huggingface.co/Kijai/MiniMax-H3-experimental/tree/main"
    ],
-   "start": null,
-   "end": null,
+   "start": 542,
+   "end": 617,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "FP8 or INT8 version, which is a lot smaller. But, if you are using the BF16 version, then this Joy Fox one is actually pretty good. It seems to be even higher quality, especially for high action scenes, compared to the Light XTV LoRA. Now, I think for me, their most robust option is to go with the Light XTV version. And it looks like today they've also released some versions that are compatible with ComfyUI. So, there's a four-step version here and an eight-step version here. In addition, Kijai also released his own version of the Light XTV LoRA, which is compatible with ComfyUI, Especially if you have low V RAM or RAM, this resized version is much smaller at only 315 megabytes in size, whereas the normal turbo models are almost 2 gigabytes in size. There's a lot to choose from. I'll link to all of these in the description below, but for this video I'm going to demonstrate using this smaller resized version from Kijai. So, let's click on download and this goes in comfy Y in models and then in Laura's. Let's click save. All right, so afterwards back in our comfy Y workflow. If you haven't added a load Laura node after the diffusion model, load that first and then afterwards let's click down here and select the turbo Laura which I just downloaded. Now, each Laura has different optimal"
   },
   {
    "name": "Easy workflow",
@@ -145,17 +3238,17 @@
    "start": 942,
    "end": 1148,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This official workflow looks pretty complicated to you with all these nodes and noodles, there's actually a much easier and well-designed workflow for you to use. And this is called Comfy UI Mini Max H3 Easy by NKXX188. This is actually incredibly simple. You can basically run text image or reference to video all in just one workflow. So, first we need to clone this repository. So, simply click on this green button and then copy this URL. And then in your Comfy UI folder in custom nodes, at the top here type in CMD to open this up in command prompt. And then let's type get clone and then paste in the URL over here. Now, for me, I've already downloaded this. That's why it says it already exists. But if it's your first time, it should proceed to download this Mini Max H3 Easy folder in your custom nodes. So, simply open this up and then double-click on this workflow folder. And there are two workflows here. They're quite similar. I'm just going to show you this first one. So, let's drag this onto my Comfy UI interface and you should see this. This is pretty much it. Look how simple and minimalist this is. So, first of all, let's load up our models. I'm going to use the smaller W4A8 model which I just showed you. Same with the reference one. And then for video VAE, I'm going to use this smaller int 8 one. And then down here, actually let me move this node up here. This is where I can choose either image to video or first frame last frame or reference to video. So, if I choose image to video, then it's going to automatically select this model. If I choose reference to video, it'll automatically select this model. So, everything is just built into one workflow. So, I don't need to switch between different workflows. Let me set this back to I to V, and then here's where I can select the resolution. Again, this looks way cleaner. I don't need to refer to this table. It's just the regular like 360, 480, 1080p, which I'm familiar with. And then here's the aspect ratio, the duration. That's pretty much it. You can also expand some advanced settings like frame rate over here. And then if you do choose image to video, then here is where you would upload an image. Now, the nice thing about this is, let's say you're doing reference to video, which allows you to add different types of media onto here, right? You can add images, video, and audio. Well, all you need to do is just"
   },
   {
    "name": "Image workflow",
    "links": [
     "https://huggingface.co/reverentelusarca/minimax-h3-comfyui-workflows"
    ],
-   "start": null,
-   "end": null,
+   "start": 60,
+   "end": 135,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "This up, let's pull up one of the default Min Max workflows. Let's just go with image to video and a quick recap from the previous video. If you click on this workflow here, there are a few ways you can speed this up by inserting a few nodes after this load diffusion model step. So for example, one way is to use this patch sage attention node and connect this between the diffusion model and then basic guider and basic scheduler. And then over here we need to set sage attention to auto. Again, if you're not sure what I'm talking about, definitely see this video first on how to set this up. Another way to speed this up is to use this spectrum node. Well, they've actually updated this to a newer version which has even lower quality loss. So what you should do is also update this to the latest version. So in your ComfyUI folder, if you click on ComfyUI and then custom nodes, you should see your spectrum folder over here. So let's double click into this and then at the top type in CMD which would open your folder up in command prompt, and then simply type get pulled to update this to the latest version. I've updated this yesterday, so it says already up to date. And then afterwards, after restarting ComfyUI, simply double click anywhere on your canvas, and then type in spectrum to add this latest spectrum node. And now it should look like this. So simply connect this after"
   },
   {
    "name": "GGUFs",
@@ -166,7 +3259,129 @@
    "start": 1571,
    "end": 1698,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "For MiniMax, we already have a ton available. For example, this user Abby Ray has released some GGUFs, and the Q3 version is only 15.6 GB in size. Unsloth also released his own GGUFs for MiniMax H3, and the Q2 version is only 6.7 GB in size. So, you could potentially even fit this on like just 4 GB of VRAM. However, at least if you're using ComfyUI, it's actually no longer recommended to use GGUFs. It's quite technical, but basically ComfyUI is actually more optimized if you just run a quantized ConvRote version. Even though these are larger models, with the right optimizations, you can fit them in much lower VRAM, and in general, the quality of these Conv versions is much better than the GGUF, which tends to have more compression and sacrifice in quality. But, in case you're still interested in running GGUFs for whatever reason, then I mean the Unsloth version is super tiny. The Q4K version is only 6.7 GB, so I'll also link to these GGUFs in the description below. So, that sums up my more advanced tutorial on how to run Minimax better and faster and some additional things you can tweak. The open-source community is incredibly fast. There's so many updates that come out every date. It's really hard to keep track of everything. If you're interested in more Minimax updates, be sure to check out my X or Twitter, where I will continue to post some interesting findings. Hopefully, this video was helpful for you. If you run into any errors, welcome to copy and paste the exact error message that you see in the comments below, and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381647,
+  "results": [
+   {
+    "does": "Tutorial video explaining how to install and set up the MiniMax H3 local video generator in ComfyUI.",
+    "said": "Says this advanced tutorial assumes ComfyUI is already installed, then update ComfyUI via update_comfyui.bat before using default MiniMax workflows and speed-up nodes.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "comfyui",
+     "installation",
+     "text-to-video",
+     "image-to-video"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Comparison video of MiniMax H3 versus Seedance 2.5 local and cloud video generation models and workflows.",
+    "said": "Shows Seedance 2.5 supports text-to-video, image-to-video and video-to-video on Higgsfield. Says smaller V4A8 and INT8 VAE models plus Spectrum and SageAttention can run MiniMax H3 quickly on 8GB VRAM.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "seedance 2.5",
+     "text-to-video",
+     "image-to-video",
+     "higgsfield"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Training-free Spectrum acceleration for ComfyUI MiniMax H3 that forecasts features with Chebyshev ridge regression to skip selected transformer evaluations.",
+    "said": "Says update the Spectrum custom node via git pull in custom_nodes, restart ComfyUI, then connect the latest node after the model for lower quality loss.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "comfyui",
+     "acceleration",
+     "spectrum",
+     "optimization"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Tiny approximate VAE for MiniMax H3 enabling fast live preview during generation in ComfyUI instead of waiting for completion.",
+    "said": "Says update KJNodes, download the under 10MB TAE safetensors to models, and use ModelPreviewOverride to preview live and cancel bad generations early.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "live preview",
+     "tae",
+     "vae",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "LoRA adapter for MiniMax H3 specialized in realistic people with natural skin texture, believable expressions, gestures and film-style lighting.",
+    "said": "Shows comparisons with much more realistic results, especially imperfect casual amateur shots. Says download the 131MB safetensors into ComfyUI models/loras and add it to the workflow.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "realism lora",
+     "people",
+     "text-to-video",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Experimental smaller quantized and resized LightXTV turbo LoRA variants for MiniMax H3 designed for faster generation on low VRAM systems.",
+    "said": "Says Kijai's resized ComfyUI-compatible LightXTV LoRA is only 315MB versus almost 2GB for normal turbo models, ideal for low VRAM or RAM, and demonstrates downloading it to models/loras.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "lightxtv",
+     "lora",
+     "quantized",
+     "low vram"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Compact ComfyUI workflow unifying MiniMax H3 text-to-video, image-to-video, first/last-frame and reference-to-video generation in one simple interface.",
+    "said": "Says clone the repository into custom_nodes with git clone, then drag the workflow onto ComfyUI, calling it incredibly simple versus the complicated official workflow.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "comfyui workflow",
+     "text-to-video",
+     "image-to-video",
+     "reference-to-video"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Collection of ready-made ComfyUI workflows for MiniMax H3, including image-to-video generation with speed-up nodes.",
+    "said": "Shows the default image-to-video workflow, inserting Patch SageAttention after load diffusion model set to auto, and updating Spectrum node to speed generation.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "comfyui workflow",
+     "image-to-video",
+     "sageattention"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Quantized GGUF versions of the 20B-parameter MiniMax H3 image-text-to-video model offering much smaller file sizes for low-memory running.",
+    "said": "Says Unsloth Q2/Q4K GGUFs are only 6.7GB and could fit 4GB VRAM, but warns GGUFs are no longer recommended in ComfyUI versus better-quality ConvRot quantized versions.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "gguf",
+     "quantized",
+     "low vram",
+     "comfyui"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

@@ -84,28 +84,2713 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/8HutJ9W5pTg/hqdefault.jpg",
  "view_count": 443621,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "We have a new open source video"
+  ],
+  [
+   1.9,
+   "generator that you can run locally on"
+  ],
+  [
+   4.0,
+   "your computer. It's called Min Max H3"
+  ],
+  [
+   6.3,
+   "and this is by far the best one"
+  ],
+  [
+   8.6,
+   "available. The best thing is you can"
+  ],
+  [
+   10.6,
+   "even run this with as low as 5 to 6 GB"
+  ],
+  [
+   13.3,
+   "of V RAM. Plus it has audio built in and"
+  ],
+  [
+   15.8,
+   "it's insanely good at character"
+  ],
+  [
+   17.4,
+   "consistency, world knowledge,"
+  ],
+  [
+   19.4,
+   "instruction following, and even"
+  ],
+  [
+   20.9,
+   "generating and syncing to music. It's"
+  ],
+  [
+   23.2,
+   "just way better than any other open"
+  ],
+  [
+   25.0,
+   "model we've seen so far. In this video"
+  ],
+  [
+   27.0,
+   "we're going to go over all the"
+  ],
+  [
+   28.0,
+   "incredible things that it can do. Plus"
+  ],
+  [
+   30.2,
+   "of course I'm going to show you how to"
+  ],
+  [
+   31.6,
+   "install it on your computer so you can"
+  ],
+  [
+   33.8,
+   "run it for free and unlimited times"
+  ],
+  [
+   35.6,
+   "offline. Let's jump right in. First of"
+  ],
+  [
+   38.4,
+   "all, here are some ridiculous"
+  ],
+  [
+   39.9,
+   "generations from the open source model."
+  ],
+  [
+   42.4,
+   "As you can see it has a ton of existing"
+  ],
+  [
+   44.5,
+   "knowledge built in. These were just"
+  ],
+  [
+   46.2,
+   "generated with text prompts and no image"
+  ],
+  [
+   48.2,
+   "references. But as you can see it can do"
+  ],
+  [
+   50.0,
+   "cartoons, it knows all these different"
+  ],
+  [
+   52.1,
+   "characters, TV shows, and movies. It has"
+  ],
+  [
+   55.0,
+   "no problem doing regular scenes of"
+  ],
+  [
+   57.1,
+   "people talking or moving or even high"
+  ],
+  [
+   59.4,
+   "action scenes. It's really good at"
+  ],
+  [
+   61.6,
+   "understanding even unusual actions or"
+  ],
+  [
+   64.0,
+   "prompts. Here's another really tricky"
+  ],
+  [
+   65.6,
+   "prompt of a realistic photo but with"
+  ],
+  [
+   67.7,
+   "hand drawn animations. It's very tricky"
+  ],
+  [
+   70.2,
+   "but as you can see it's able to follow"
+  ],
+  [
+   72.1,
+   "this very well. So it's absolutely"
+  ],
+  [
+   74.1,
+   "exceptional in terms of prompt"
+  ],
+  [
+   75.5,
+   "understanding. It's also great at"
+  ],
+  [
+   77.4,
+   "rendering different animation styles. So"
+  ],
+  [
+   79.3,
+   "here's a clay mation example or here's"
+  ],
+  [
+   81.4,
+   "an anime example. In fact the awesome"
+  ],
+  [
+   83.5,
+   "thing about Min Max is that it's multi"
+  ],
+  [
+   85.6,
+   "modal. So this can take in images,"
+  ],
+  [
+   87.8,
+   "video, and even audio to use as"
+  ],
+  [
+   89.7,
+   "references in its output. Here's an"
+  ],
+  [
+   91.7,
+   "example where we can put these three"
+  ],
+  [
+   94.0,
+   "anime characters together and as you can"
+  ],
+  [
+   95.7,
+   "see it's able to render a video of them"
+  ],
+  [
+   98.4,
+   "very consistently. Plus the jiggle"
+  ],
+  [
+   100.3,
+   "physics are also top notch. Or here we"
+  ],
+  [
+   102.8,
+   "can easily get it to create a commercial"
+  ],
+  [
+   104.8,
+   "from these reference images. Here's"
+  ],
+  [
+   106.9,
+   "another example where we can generate a"
+  ],
+  [
+   108.5,
+   "commercial from just this reference of a"
+  ],
+  [
+   111.1,
+   "Nike shoe. Or here's a short vampire"
+  ],
+  [
+   113.6,
+   "romance drama with these two reference"
+  ],
+  [
+   115.5,
+   "characters and this background."
+  ],
+  [
+   120.1,
+   ">> Hello."
+  ],
+  [
+   121.3,
+   ">> You should not be here."
+  ],
+  [
+   122.7,
+   ">> Who are you?"
+  ],
+  [
+   123.6,
+   ">> The man who owns this house."
+  ],
+  [
+   125.5,
+   ">> You're not human."
+  ],
+  [
+   127.0,
+   ">> And you smell like war."
+  ],
+  [
+   129.1,
+   ">> I'm not afraid of you."
+  ],
+  [
+   130.9,
+   ">> Then you should be."
+  ],
+  [
+   131.9,
+   ">> It also seems to be very good at"
+  ],
+  [
+   133.5,
+   "generating text and interfaces. So,"
+  ],
+  [
+   135.5,
+   "here's an example where I upload a"
+  ],
+  [
+   137.1,
+   "screenshot from this website and it's"
+  ],
+  [
+   139.0,
+   "able to make an animation from this very"
+  ],
+  [
+   141.0,
+   "well. This is also surprisingly good at"
+  ],
+  [
+   143.5,
+   "creating gameplay scenes. We can just"
+  ],
+  [
+   145.6,
+   "upload a screenshot of this first-person"
+  ],
+  [
+   147.6,
+   "shooter and get it to generate some"
+  ],
+  [
+   149.5,
+   "footage of the game. So, this can"
+  ],
+  [
+   151.5,
+   "potentially be very useful for game"
+  ],
+  [
+   153.5,
+   "design and ideation. Here's a more"
+  ],
+  [
+   155.4,
+   "complicated example where I can upload a"
+  ],
+  [
+   157.5,
+   "video of this man walking down the"
+  ],
+  [
+   158.8,
+   "street plus some voxel image references"
+  ],
+  [
+   162.1,
+   "and it's able to transform the scene"
+  ],
+  [
+   163.7,
+   "with these voxel elements. Or here's"
+  ],
+  [
+   165.6,
+   "another example where we can copy all"
+  ],
+  [
+   167.4,
+   "the actions from a reference video on to"
+  ],
+  [
+   169.5,
+   "a new video with different characters"
+  ],
+  [
+   171.8,
+   "based on a reference image. You can also"
+  ],
+  [
+   174.1,
+   "add or remove characters and objects in"
+  ],
+  [
+   176.3,
+   "an existing video, as you can see from"
+  ],
+  [
+   178.1,
+   "this example. It's able to understand"
+  ],
+  [
+   179.9,
+   "and detect one of these characters and"
+  ],
+  [
+   181.4,
+   "make a clone of them. Or here's another"
+  ],
+  [
+   183.2,
+   "example where we can prompt it to"
+  ],
+  [
+   184.8,
+   "replace the scenery with this image"
+  ],
+  [
+   187.4,
+   "after the person opens the blinds. And"
+  ],
+  [
+   189.5,
+   "it's able to execute this flawlessly."
+  ],
+  [
+   192.1,
+   "It's basically like an open-source"
+  ],
+  [
+   194.1,
+   "Gemini Omni. So, those are some demos of"
+  ],
+  [
+   196.7,
+   "all the incredible things that it can"
+  ],
+  [
+   198.2,
+   "do. Hopefully, this gives you a sense of"
+  ],
+  [
+   200.3,
+   "how flexible and powerful MiniMax is. I"
+  ],
+  [
+   203.4,
+   "really can't believe they're just"
+  ],
+  [
+   204.7,
+   "open-sourcing this for us for free."
+  ],
+  [
+   207.2,
+   "Anyway, next let's go over how to"
+  ],
+  [
+   209.2,
+   "install this. So, in this video, we are"
+  ],
+  [
+   211.4,
+   "going to use a platform called ComfyUI"
+  ],
+  [
+   213.5,
+   "to run MiniMax H3. This is one of the"
+  ],
+  [
+   216.0,
+   "most popular platforms for running"
+  ],
+  [
+   218.0,
+   "open-source image, video, and audio"
+  ],
+  [
+   219.6,
+   "generators locally on your computer. So,"
+  ],
+  [
+   222.1,
+   "if you're not familiar with ComfyUI,"
+  ],
+  [
+   223.7,
+   "definitely see this video first where I"
+  ],
+  [
+   225.8,
+   "go over how to install and use it. Now,"
+  ],
+  [
+   228.1,
+   "assuming you do have ComfyUI, the first"
+  ],
+  [
+   230.1,
+   "thing you should do is within your"
+  ],
+  [
+   231.8,
+   "comfyUI folder, double click on this"
+  ],
+  [
+   233.5,
+   "update folder, and then run this update"
+  ],
+  [
+   236.2,
+   "comfyUI.bat file. This will update your"
+  ],
+  [
+   238.7,
+   "comfy to the latest version. All right,"
+  ],
+  [
+   240.6,
+   "after updating, it says press any key to"
+  ],
+  [
+   242.9,
+   "continue, and it'll just automatically"
+  ],
+  [
+   244.6,
+   "exit the terminal. Next, we can start up"
+  ],
+  [
+   246.7,
+   "comfyUI. All right, after opening up"
+  ],
+  [
+   248.6,
+   "comfyUI, simply click on templates on"
+  ],
+  [
+   251.0,
+   "the left sidebar, and then search for"
+  ],
+  [
+   253.6,
+   "Minimax at the top, and you should be"
+  ],
+  [
+   255.9,
+   "able to see a few different workflows."
+  ],
+  [
+   258.4,
+   "Now, in case you don't see these"
+  ],
+  [
+   260.3,
+   "workflows for whatever reason, I'll also"
+  ],
+  [
+   262.6,
+   "link to this page in the description"
+  ],
+  [
+   264.3,
+   "below, where you can manually download"
+  ],
+  [
+   266.8,
+   "the workflow and then just drag and drop"
+  ],
+  [
+   268.4,
+   "it onto your comfyUI interface. Note"
+  ],
+  [
+   270.5,
+   "that some of these have the API tag,"
+  ],
+  [
+   272.4,
+   "which means you're actually running"
+  ],
+  [
+   274.0,
+   "Minimax from the cloud instead of"
+  ],
+  [
+   275.6,
+   "locally, so ignore those ones. What we"
+  ],
+  [
+   277.5,
+   "are going to focus on are these bottom"
+  ],
+  [
+   279.3,
+   "ones: text to video, image to video, and"
+  ],
+  [
+   281.4,
+   "reference to video. Let's go over text"
+  ],
+  [
+   283.6,
+   "to video first. So, let me click on this"
+  ],
+  [
+   285.4,
+   "to open up the workflow, and here it"
+  ],
+  [
+   287.8,
+   "says it has found two errors. So, let's"
+  ],
+  [
+   290.0,
+   "view the details, and here it says it's"
+  ],
+  [
+   292.6,
+   "missing some models. So, first of all,"
+  ],
+  [
+   294.5,
+   "we need to download all the models for"
+  ],
+  [
+   296.2,
+   "this to work. So, I will link to this"
+  ],
+  [
+   298.3,
+   "page in the description below, and you"
+  ],
+  [
+   300.3,
+   "just got to click into each of these"
+  ],
+  [
+   301.5,
+   "folders and download the appropriate"
+  ],
+  [
+   303.1,
+   "model for your computer. Let's click"
+  ],
+  [
+   305.2,
+   "into diffusion models first, and here"
+  ],
+  [
+   307.2,
+   "this first Minimax model called FL2VA,"
+  ],
+  [
+   310.3,
+   "this is basically for text video and"
+  ],
+  [
+   312.5,
+   "image to video. And then, this bottom"
+  ],
+  [
+   314.6,
+   "one, Ref2VA, this is for reference to"
+  ],
+  [
+   316.9,
+   "video. So, I'm going to show you some"
+  ],
+  [
+   318.3,
+   "text video and image to video examples"
+  ],
+  [
+   320.4,
+   "first. So, we're going to download one"
+  ],
+  [
+   322.0,
+   "of these ones. Now, the full model is 66"
+  ],
+  [
+   324.4,
+   "GB, which would probably not fit for"
+  ],
+  [
+   326.5,
+   "most of you. There's also an INT8"
+  ],
+  [
+   328.4,
+   "version, which is 34 GB, and then a"
+  ],
+  [
+   330.8,
+   "pruned FP8 version or a pruned INT8"
+  ],
+  [
+   333.2,
+   "version, which is 21 GB. The nice thing"
+  ],
+  [
+   335.5,
+   "is some users have reported that these"
+  ],
+  [
+   337.4,
+   "models work on as low as just 12 GB of"
+  ],
+  [
+   340.5,
+   "VRAM. And if you have even lower VRAM,"
+  ],
+  [
+   342.7,
+   "don't worry, I'll show you some other"
+  ],
+  [
+   344.2,
+   "options you can use later in the video."
+  ],
+  [
+   346.1,
+   "Now, note that the largest full model is"
+  ],
+  [
+   348.5,
+   "the highest quality, and as it gets more"
+  ],
+  [
+   350.3,
+   "compressed, there is some sacrifice in"
+  ],
+  [
+   352.2,
+   "quality, but it's still very good."
+  ],
+  [
+   353.9,
+   "Anyways, download the version that works"
+  ],
+  [
+   355.5,
+   "on your hardware. Since I have a more"
+  ],
+  [
+   357.5,
+   "recent Nvidia GPU, I'm going to download"
+  ],
+  [
+   359.5,
+   "this FP8 one. And this goes in ComfyUI,"
+  ],
+  [
+   362.4,
+   "in models, and then in diffusion models."
+  ],
+  [
+   365.1,
+   "Let's click save. All right, afterwards,"
+  ],
+  [
+   366.9,
+   "let's go back to the root folder, and"
+  ],
+  [
+   368.9,
+   "then next we also need to download a"
+  ],
+  [
+   370.9,
+   "text encoder. So, this uses"
+  ],
+  [
+   372.7,
+   "Qwen-3-VL-32B"
+  ],
+  [
+   374.8,
+   "as the text encoder. Again, you are"
+  ],
+  [
+   376.9,
+   "given three different versions with"
+  ],
+  [
+   378.8,
+   "different compression. Choose the one"
+  ],
+  [
+   380.3,
+   "that would fit on your device. Now, for"
+  ],
+  [
+   382.2,
+   "the text encoder, this doesn't have to"
+  ],
+  [
+   383.8,
+   "fit on your VRAM. This can also just fit"
+  ],
+  [
+   385.7,
+   "on your RAM. Anyways, this is what I'm"
+  ],
+  [
+   387.2,
+   "going to download, so let's click on"
+  ],
+  [
+   388.7,
+   "download. And this goes in ComfyUI, in"
+  ],
+  [
+   391.1,
+   "models, and then text encoders. Let's"
+  ],
+  [
+   393.6,
+   "click save. All right, finally, we also"
+  ],
+  [
+   395.7,
+   "need to download the VAE. So, let's"
+  ],
+  [
+   397.8,
+   "click on this, and then we need to"
+  ],
+  [
+   399.4,
+   "download both the audio VAE and the"
+  ],
+  [
+   401.4,
+   "video VAE. So, let's proceed to download"
+  ],
+  [
+   403.6,
+   "both. Both of these go in ComfyUI, in"
+  ],
+  [
+   406.4,
+   "models, and then VAE. Let me also"
+  ],
+  [
+   408.9,
+   "download the second one in the same"
+  ],
+  [
+   410.9,
+   "folder. All right, after downloading"
+  ],
+  [
+   412.8,
+   "everything, let's go back to our"
+  ],
+  [
+   414.5,
+   "workflow, and let's press R to refresh"
+  ],
+  [
+   417.8,
+   "our model list, and then over here is"
+  ],
+  [
+   419.7,
+   "where we can open up each of these"
+  ],
+  [
+   421.2,
+   "drop-downs to select the model that we"
+  ],
+  [
+   423.1,
+   "just downloaded. So, for example, for"
+  ],
+  [
+   425.4,
+   "the UNet, I'm going to select this"
+  ],
+  [
+   427.2,
+   "MiniMax FP8. For the clip name, I'm"
+  ],
+  [
+   429.6,
+   "going to select Qwen-3-VL-32B."
+  ],
+  [
+   433.1,
+   "And then for VAE, I'm going to select"
+  ],
+  [
+   435.2,
+   "this one. For audio, let's go with this"
+  ],
+  [
+   437.4,
+   "one. And that's pretty much it. It"
+  ],
+  [
+   439.1,
+   "should remove all the errors and the red"
+  ],
+  [
+   440.8,
+   "outline from this node. And then"
+  ],
+  [
+   442.5,
+   "afterwards, here are some additional"
+  ],
+  [
+   443.9,
+   "settings you can set. So, you can choose"
+  ],
+  [
+   446.0,
+   "from all these different aspect ratios."
+  ],
+  [
+   448.1,
+   "For megapixels, you can refer to this"
+  ],
+  [
+   450.5,
+   "table over here. So, for a 480p video,"
+  ],
+  [
+   453.4,
+   "it'll be 0.4 megapixels. And you can set"
+  ],
+  [
+   455.8,
+   "the duration over here. Now, if you"
+  ],
+  [
+   457.8,
+   "click on this button to expand this"
+  ],
+  [
+   459.7,
+   "workflow, notice that it actually looks"
+  ],
+  [
+   461.6,
+   "like this. And here are some additional"
+  ],
+  [
+   463.6,
+   "settings you can set like the sampler"
+  ],
+  [
+   465.6,
+   "and the scheduler, which are basically"
+  ],
+  [
+   467.4,
+   "the algorithms used to generate the"
+  ],
+  [
+   469.1,
+   "video. I would just leave this at the"
+  ],
+  [
+   470.5,
+   "default, and then this is the number of"
+  ],
+  [
+   472.3,
+   "steps it takes to generate the video."
+  ],
+  [
+   474.0,
+   "Again, I would just leave this at the"
+  ],
+  [
+   475.4,
+   "default of 20 steps for now. All right,"
+  ],
+  [
+   477.4,
+   "so to collapse the workflow, simply"
+  ],
+  [
+   478.9,
+   "click on the parent component up here,"
+  ],
+  [
+   481.1,
+   "which takes you back to this compressed"
+  ],
+  [
+   483.3,
+   "workflow. And that's pretty much it."
+  ],
+  [
+   484.8,
+   "Let's press run. All right, so that"
+  ],
+  [
+   486.2,
+   "wasn't too bad. It took around a minute"
+  ],
+  [
+   488.4,
+   "per second, and here's the generation."
+  ],
+  [
+   490.6,
+   "Notice that this has audio built in."
+  ],
+  [
+   495.2,
+   ">> [music]"
+  ],
+  [
+   497.7,
+   ">> And note that this is automatically"
+  ],
+  [
+   499.0,
+   "saved in your video folder within the"
+  ],
+  [
+   501.3,
+   "output folder. All right, so that's text"
+  ],
+  [
+   503.2,
+   "to video. Next, let's go over an image"
+  ],
+  [
+   505.3,
+   "to video example. So, again, let me pull"
+  ],
+  [
+   507.3,
+   "up templates and then search for Min"
+  ],
+  [
+   509.2,
+   "Max, and then let's select this one,"
+  ],
+  [
+   511.2,
+   "image to video. Again, make sure you"
+  ],
+  [
+   512.7,
+   "select the one that does not have an API"
+  ],
+  [
+   514.8,
+   "tag. So, the workflow will look like"
+  ],
+  [
+   517.0,
+   "this. Now, since we've already"
+  ],
+  [
+   518.4,
+   "downloaded the models from the previous"
+  ],
+  [
+   520.0,
+   "step, we just need to load the models"
+  ],
+  [
+   521.4,
+   "down here. Let me select the model that"
+  ],
+  [
+   523.2,
+   "I downloaded. For the text encoder,"
+  ],
+  [
+   524.8,
+   "it'll be Qwen VL 32B, and after"
+  ],
+  [
+   527.9,
+   "selecting the models, this red outline"
+  ],
+  [
+   529.8,
+   "should be gone. And then here's where we"
+  ],
+  [
+   531.6,
+   "upload an image. So, let me upload this"
+  ],
+  [
+   534.4,
+   "image, and then for the aspect ratio,"
+  ],
+  [
+   536.3,
+   "let's set it to 16:9, and then again at"
+  ],
+  [
+   539.0,
+   "480p. You can also choose the method on"
+  ],
+  [
+   542.0,
+   "how you want to rescale the image. For"
+  ],
+  [
+   544.4,
+   "me, I just tend to leave it at the"
+  ],
+  [
+   545.5,
+   "default of nearest exact, which works"
+  ],
+  [
+   547.8,
+   "very well. And then again, over here, I"
+  ],
+  [
+   549.6,
+   "can set the duration. And let me just"
+  ],
+  [
+   551.6,
+   "add a simple prompt here, and that's"
+  ],
+  [
+   553.1,
+   "pretty much it. Let's press run. All"
+  ],
+  [
+   555.2,
+   "right, so that again took around 5"
+  ],
+  [
+   556.9,
+   "minutes, so around a minute per second."
+  ],
+  [
+   559.0,
+   "Here's the result."
+  ],
+  [
+   565.6,
+   "All right, so that's image to video."
+  ],
+  [
+   567.8,
+   "Next, let's go over the third and final"
+  ],
+  [
+   570.6,
+   "workflow, which is reference to video."
+  ],
+  [
+   573.2,
+   "This is the most powerful workflow you"
+  ],
+  [
+   575.3,
+   "can use. So, let me first click into the"
+  ],
+  [
+   577.2,
+   "workflow, and once you click into it,"
+  ],
+  [
+   579.6,
+   "again, you might see some errors and"
+  ],
+  [
+   581.9,
+   "missing models. So, let's go ahead and"
+  ],
+  [
+   585.0,
+   "fix all these red outlines. Now, for"
+  ],
+  [
+   587.0,
+   "this reference to video workflow, for"
+  ],
+  [
+   589.1,
+   "the load diffusion model, make sure you"
+  ],
+  [
+   591.0,
+   "download one of these four models. The"
+  ],
+  [
+   593.8,
+   "lowest prune versions are like 21 GB,"
+  ],
+  [
+   596.4,
+   "and some users have reported to even"
+  ],
+  [
+   598.6,
+   "successfully run this on as low as 12 GB"
+  ],
+  [
+   601.1,
+   "of VRAM. Anyways, for me, I'm going to"
+  ],
+  [
+   603.0,
+   "download this FP8 version, so let's"
+  ],
+  [
+   604.8,
+   "click download, and this goes in"
+  ],
+  [
+   606.4,
+   "ComfyUI, in models, and then in"
+  ],
+  [
+   608.8,
+   "diffusion models. Let's click save. All"
+  ],
+  [
+   611.3,
+   "right, so afterwards, back here, let's"
+  ],
+  [
+   613.1,
+   "press R to refresh our model list, and"
+  ],
+  [
+   616.0,
+   "then in this drop down, I can select"
+  ],
+  [
+   618.0,
+   "this ref to video model. And then"
+  ],
+  [
+   620.4,
+   "afterwards, for load clip, we can just"
+  ],
+  [
+   622.9,
+   "select the Gemma 32B model, which I"
+  ],
+  [
+   625.7,
+   "downloaded for the previous workflow."
+  ],
+  [
+   627.6,
+   "And then for the video and audio VAE,"
+  ],
+  [
+   629.5,
+   "looks like it has already selected these"
+  ],
+  [
+   631.4,
+   "by default. All right, so the model"
+  ],
+  [
+   633.6,
+   "selection is done. Next, let's go over"
+  ],
+  [
+   636.1,
+   "the workflow. So, what reference to"
+  ],
+  [
+   638.4,
+   "video does is this can take in images or"
+  ],
+  [
+   641.1,
+   "even video or audio to use as input. Let"
+  ],
+  [
+   643.8,
+   "me first show you an image example. So,"
+  ],
+  [
+   646.2,
+   "over here is where you can plug in"
+  ],
+  [
+   648.4,
+   "multiple images over here for it to use"
+  ],
+  [
+   651.4,
+   "as a reference. Now, by default, this"
+  ],
+  [
+   653.4,
+   "workflow has two load image nodes. If"
+  ],
+  [
+   655.7,
+   "you just need one, you can just simply"
+  ],
+  [
+   657.6,
+   "click on this and press control B to"
+  ],
+  [
+   660.3,
+   "bypass it to just load one image. But"
+  ],
+  [
+   662.6,
+   "for me, I'm going to show you an example"
+  ],
+  [
+   664.4,
+   "of two images, so let me un-bypass this,"
+  ],
+  [
+   666.8,
+   "and then let me upload some images. All"
+  ],
+  [
+   668.8,
+   "right, so I'm going to upload this"
+  ],
+  [
+   670.2,
+   "character plus this car, and then down"
+  ],
+  [
+   672.6,
+   "here is where I would enter the prompt."
+  ],
+  [
+   674.8,
+   "Note how you would refer to your"
+  ],
+  [
+   677.1,
+   "attachments in the prompt. So, you would"
+  ],
+  [
+   678.6,
+   "type something like picture one or"
+  ],
+  [
+   680.1,
+   "picture two. All right, so here's my"
+  ],
+  [
+   681.9,
+   "prompt. The woman in picture one walking"
+  ],
+  [
+   684.5,
+   "to the side of the car in picture two,"
+  ],
+  [
+   686.3,
+   "she opens the door and gets in the car"
+  ],
+  [
+   688.1,
+   "in a dark, misty forest at night. Here's"
+  ],
+  [
+   690.7,
+   "where you would select the aspect ratio."
+  ],
+  [
+   692.6,
+   "So, again, you can choose from all these"
+  ],
+  [
+   693.9,
+   "different aspect ratios, and here's"
+  ],
+  [
+   695.7,
+   "where you can choose the resolution. So"
+  ],
+  [
+   697.8,
+   "you can refer to this table over here."
+  ],
+  [
+   700.2,
+   "0.4 megapixels is roughly 480p. And then"
+  ],
+  [
+   703.3,
+   "here is where you would select the"
+  ],
+  [
+   704.9,
+   "duration of the video. So right now it's"
+  ],
+  [
+   706.6,
+   "set at 5 seconds. And that's pretty much"
+  ],
+  [
+   708.8,
+   "it. Let's press run. All right, and"
+  ],
+  [
+   710.8,
+   "afterwards here is our result."
+  ],
+  [
+   713.3,
+   ">> [music]"
+  ],
+  [
+   718.0,
+   ">> All right, now instead of just using two"
+  ],
+  [
+   719.8,
+   "images, let me show you an example where"
+  ],
+  [
+   721.8,
+   "we can upload a reference video instead."
+  ],
+  [
+   724.4,
+   "So I'm going to get rid of this load"
+  ],
+  [
+   725.9,
+   "image node, and double click anywhere on"
+  ],
+  [
+   728.3,
+   "the canvas, and then search for load"
+  ],
+  [
+   730.6,
+   "video. Now this one load video by comfy"
+  ],
+  [
+   732.8,
+   "essentials does not work. You'll need to"
+  ],
+  [
+   734.9,
+   "use this load video upload node instead."
+  ],
+  [
+   737.5,
+   "So let's put this over here, and then"
+  ],
+  [
+   739.7,
+   "let me upload this green screen video."
+  ],
+  [
+   742.2,
+   "And then let's connect this to the ref"
+  ],
+  [
+   744.8,
+   "video zero input up here. And for the"
+  ],
+  [
+   747.8,
+   "format, I'm going to set it to none. And"
+  ],
+  [
+   749.8,
+   "then for the image, let me change this"
+  ],
+  [
+   751.4,
+   "to a dark background like this. For my"
+  ],
+  [
+   754.1,
+   "prompt, I'm going to write replace the"
+  ],
+  [
+   755.3,
+   "background in video one with the dark"
+  ],
+  [
+   757.0,
+   "bamboo forest in photo one. And that's"
+  ],
+  [
+   759.4,
+   "pretty much it. Let's press run. All"
+  ],
+  [
+   761.2,
+   "right, here's our result."
+  ],
+  [
+   767.5,
+   "Now instead of video, you can also"
+  ],
+  [
+   769.2,
+   "upload audio. In fact, its audio and"
+  ],
+  [
+   771.4,
+   "music understanding is amazing. So let"
+  ],
+  [
+   773.9,
+   "me get rid of this load video node, and"
+  ],
+  [
+   776.4,
+   "next let me click anywhere on the"
+  ],
+  [
+   778.1,
+   "canvas, and search for load audio. And"
+  ],
+  [
+   780.4,
+   "we need to use this one load audio"
+  ],
+  [
+   782.2,
+   "upload. So let me click on this and add"
+  ],
+  [
+   784.3,
+   "it anywhere here. And for the audio, let"
+  ],
+  [
+   786.2,
+   "me upload this track."
+  ],
+  [
+   788.6,
+   ">> [music and singing]"
+  ],
+  [
+   797.1,
+   "[music]"
+  ],
+  [
+   799.1,
+   "[singing]"
+  ],
+  [
+   802.8,
+   ">> All right, so afterwards let's drag this"
+  ],
+  [
+   805.4,
+   "to the reference audio node over here."
+  ],
+  [
+   808.1,
+   "For the duration, this should be 14"
+  ],
+  [
+   810.5,
+   "seconds. And then for the image, let's"
+  ],
+  [
+   812.8,
+   "upload this image of a woman singing."
+  ],
+  [
+   815.1,
+   "Now, because this is 14 seconds, let me"
+  ],
+  [
+   816.9,
+   "also set the duration to around 14"
+  ],
+  [
+   820.2,
+   "seconds. And then for the prompt, I'm"
+  ],
+  [
+   821.6,
+   "going to write a music video of photo"
+  ],
+  [
+   823.5,
+   "one singing this song, audio one. She is"
+  ],
+  [
+   826.4,
+   "singing passionately on a windy cliff."
+  ],
+  [
+   828.4,
+   "Her hair is blowing in the wind. Let's"
+  ],
+  [
+   830.5,
+   "press run. All right, and here's the"
+  ],
+  [
+   832.2,
+   "result."
+  ],
+  [
+   833.8,
+   ">> [music and singing]"
+  ],
+  [
+   839.1,
+   "[music]"
+  ],
+  [
+   843.6,
+   "[music and singing]"
+  ],
+  [
+   847.7,
+   ">> So, as you can see, you can easily"
+  ],
+  [
+   849.1,
+   "create music videos from this. In fact,"
+  ],
+  [
+   850.8,
+   "this is a pretty bad example. You can"
+  ],
+  [
+   852.6,
+   "probably prompt it further and add more"
+  ],
+  [
+   854.4,
+   "elements and different transitions and"
+  ],
+  [
+   856.0,
+   "cuts to make this even more epic. All"
+  ],
+  [
+   857.9,
+   "right, so that sums up how you can use"
+  ],
+  [
+   859.8,
+   "all these different inputs including"
+  ],
+  [
+   861.2,
+   "images, video, and audio using this"
+  ],
+  [
+   863.4,
+   "reference to video workflow. All right,"
+  ],
+  [
+   865.3,
+   "next let me show you how to speed up"
+  ],
+  [
+   866.8,
+   "your generations even more. Now, like I"
+  ],
+  [
+   868.9,
+   "said, at least for me, the base int8 or"
+  ],
+  [
+   871.4,
+   "fp8 model can generate at around 1"
+  ],
+  [
+   873.5,
+   "minute per second. However, there are"
+  ],
+  [
+   875.2,
+   "many hacks you can use to speed this up"
+  ],
+  [
+   877.2,
+   "by like 30 to 40%. So, I'll link to this"
+  ],
+  [
+   879.7,
+   "page in the description below. The first"
+  ],
+  [
+   881.6,
+   "thing you need to do is to download Sage"
+  ],
+  [
+   883.8,
+   "Attention. Now, it's kind of a pain, but"
+  ],
+  [
+   886.0,
+   "I'll make this as beginner-friendly as"
+  ],
+  [
+   887.6,
+   "possible. So, in order to download Sage"
+  ],
+  [
+   889.6,
+   "Attention, you need to download the"
+  ],
+  [
+   891.1,
+   "version that matches your PyTorch and"
+  ],
+  [
+   893.0,
+   "CUDA version. So, to check your PyTorch"
+  ],
+  [
+   895.4,
+   "version, in your ComfyUI folder, note"
+  ],
+  [
+   897.4,
+   "that I'm using the Windows portable"
+  ],
+  [
+   899.0,
+   "version, you should see this Python"
+  ],
+  [
+   900.7,
+   "embedded folder. So, double-click on"
+  ],
+  [
+   902.4,
+   "this, and then at the top here, type in"
+  ],
+  [
+   904.2,
+   "cmd to open your Python embedded folder"
+  ],
+  [
+   907.4,
+   "up in your command prompt. And you just"
+  ],
+  [
+   909.5,
+   "need to paste in this line here. I'll"
+  ],
+  [
+   911.2,
+   "put this in the description or a comment"
+  ],
+  [
+   913.6,
+   "so you can just easily copy and paste"
+  ],
+  [
+   915.2,
+   "it. But basically, this uses Python to"
+  ],
+  [
+   917.4,
+   "run this snippet of code. It imports"
+  ],
+  [
+   919.5,
+   "torch, and then it prints out the"
+  ],
+  [
+   921.1,
+   "version of torch. So, let's press enter"
+  ],
+  [
+   923.9,
+   "and you can see here I am using torch"
+  ],
+  [
+   926.4,
+   "version 2.6 and it's using CUDA 12.4."
+  ],
+  [
+   930.4,
+   "And one thing I forgot to mention is you"
+  ],
+  [
+   932.3,
+   "also need to figure out the Python"
+  ],
+  [
+   934.3,
+   "version that ComfyUI uses. So, again, in"
+  ],
+  [
+   936.4,
+   "your Python embedded folder at the top"
+  ],
+  [
+   938.2,
+   "here, type in CMD to open this up in"
+  ],
+  [
+   940.4,
+   "command prompt and then type in"
+  ],
+  [
+   942.6,
+   "So, you can see"
+  ],
+  [
+   945.8,
+   "for me I'm using Python version 3.11."
+  ],
+  [
+   949.0,
+   "All right. So, now that you have your"
+  ],
+  [
+   951.0,
+   "PyTorch and CUDA and Python versions,"
+  ],
+  [
+   953.4,
+   "simply click on this page, which I will"
+  ],
+  [
+   955.8,
+   "also link to in the description below,"
+  ],
+  [
+   957.4,
+   "and over here simply look for this"
+  ],
+  [
+   959.5,
+   "SageAttention that fits your CUDA"
+  ],
+  [
+   961.4,
+   "version plus your torch version plus"
+  ],
+  [
+   963.3,
+   "your Python version. Once you found the"
+  ],
+  [
+   965.0,
+   "right one, simply click on it to"
+  ],
+  [
+   966.6,
+   "download it to wherever you want. All"
+  ],
+  [
+   968.4,
+   "right. After downloading the pre-built"
+  ],
+  [
+   970.4,
+   "SageAttention wheel, you can just"
+  ],
+  [
+   972.6,
+   "install the wheel using pip install in"
+  ],
+  [
+   974.9,
+   "your terminal. If you do have the"
+  ],
+  [
+   976.4,
+   "Windows portable version, then simply"
+  ],
+  [
+   978.4,
+   "click into your Python embedded folder"
+  ],
+  [
+   980.4,
+   "and then at the top here type in CMD to"
+  ],
+  [
+   982.4,
+   "open this up in command prompt. And then"
+  ],
+  [
+   984.3,
+   "afterwards, we need to type python.exe"
+  ],
+  [
+   987.0,
+   "{dash} m pip install. Then you would"
+  ],
+  [
+   989.1,
+   "basically copy the path to your"
+  ],
+  [
+   991.1,
+   "downloaded file and paste it in here."
+  ],
+  [
+   993.3,
+   "So, after pressing enter, it should"
+  ],
+  [
+   994.8,
+   "proceed to install SageAttention for"
+  ],
+  [
+   997.0,
+   "your system. Now, for me I see this"
+  ],
+  [
+   999.0,
+   "message because I already have it"
+  ],
+  [
+   1000.6,
+   "installed. The next step is you also"
+  ],
+  [
+   1002.5,
+   "need to install KJ nodes. So, I'll link"
+  ],
+  [
+   1004.7,
+   "to this page in the description below."
+  ],
+  [
+   1006.8,
+   "Here are the instructions on how to"
+  ],
+  [
+   1008.6,
+   "install this. The first step is to clone"
+  ],
+  [
+   1010.5,
+   "this repo into the custom nodes folder."
+  ],
+  [
+   1012.6,
+   "So, going back into our ComfyUI folder,"
+  ],
+  [
+   1014.4,
+   "simply click on ComfyUI and then custom"
+  ],
+  [
+   1016.9,
+   "nodes and then at the top type in CMD to"
+  ],
+  [
+   1019.7,
+   "open your custom nodes folder in command"
+  ],
+  [
+   1022.0,
+   "prompt. Afterwards, on this KJ nodes"
+  ],
+  [
+   1024.1,
+   "page I'm going to click on this green"
+  ],
+  [
+   1025.5,
+   "button and then copy this URL and then"
+  ],
+  [
+   1028.3,
+   "back in my terminal I'm going to type in"
+  ],
+  [
+   1030.0,
+   "git clone and then paste the URL in"
+  ],
+  [
+   1032.6,
+   "here. So, this is going to proceed to"
+  ],
+  [
+   1034.6,
+   "clone this repository into a folder"
+  ],
+  [
+   1036.9,
+   "within your custom nodes folder. And"
+  ],
+  [
+   1038.7,
+   "then afterwards, you also need to"
+  ],
+  [
+   1040.2,
+   "install the dependencies for this. So,"
+  ],
+  [
+   1042.6,
+   "in your ComfyUI Windows portable root"
+  ],
+  [
+   1044.4,
+   "folder, at the top here, simply type in"
+  ],
+  [
+   1046.1,
+   "CMD to open this folder up in your"
+  ],
+  [
+   1048.1,
+   "terminal, and then copy and paste this"
+  ],
+  [
+   1050.2,
+   "line into here. So, this is going to"
+  ],
+  [
+   1052.4,
+   "proceed to install all the requirements"
+  ],
+  [
+   1054.8,
+   "for KJ nodes. All right, that's all you"
+  ],
+  [
+   1057.2,
+   "need to do. Simply restart ComfyUI, and"
+  ],
+  [
+   1059.8,
+   "after restarting, let me show you how to"
+  ],
+  [
+   1061.3,
+   "apply this to either the text-to-video"
+  ],
+  [
+   1063.3,
+   "workflow or the image-to-video workflow."
+  ],
+  [
+   1065.4,
+   "It's exactly the same thing. Again, the"
+  ],
+  [
+   1067.1,
+   "workflow looks like this. Simply click"
+  ],
+  [
+   1069.0,
+   "on this corner to expand the workflow,"
+  ],
+  [
+   1071.5,
+   "and what you need to do to speed this up"
+  ],
+  [
+   1073.2,
+   "is to place some additional nodes after"
+  ],
+  [
+   1075.3,
+   "this load diffusion model node. So, let"
+  ],
+  [
+   1077.8,
+   "me double-click anywhere on the canvas"
+  ],
+  [
+   1079.7,
+   "and search for patch, and you should see"
+  ],
+  [
+   1081.4,
+   "this patch sage attention node after"
+  ],
+  [
+   1084.1,
+   "you've downloaded the KJ nodes. So, let"
+  ],
+  [
+   1086.3,
+   "me select this and place it onto the"
+  ],
+  [
+   1088.2,
+   "canvas. And for this sage attention"
+  ],
+  [
+   1090.4,
+   "setting, let's set it to auto. And we"
+  ],
+  [
+   1092.6,
+   "basically need to connect the model to"
+  ],
+  [
+   1094.5,
+   "here, and then connect the outputs to"
+  ],
+  [
+   1096.6,
+   "where the model normally goes. In our"
+  ],
+  [
+   1098.4,
+   "case, it would be the basic guider and"
+  ],
+  [
+   1100.7,
+   "the basic scheduler. So, that's one way"
+  ],
+  [
+   1102.6,
+   "on how you can speed up the generation"
+  ],
+  [
+   1104.3,
+   "by like 20 to 30%. Another quick hack is"
+  ],
+  [
+   1107.4,
+   "you can double-click anywhere on the"
+  ],
+  [
+   1108.7,
+   "canvas and then type in easy cache, and"
+  ],
+  [
+   1111.2,
+   "you just need to select this one, easy"
+  ],
+  [
+   1113.0,
+   "cache, which should already be"
+  ],
+  [
+   1114.3,
+   "available. This is part of the default"
+  ],
+  [
+   1116.0,
+   "Comfy nodes. So, let's put this anywhere"
+  ],
+  [
+   1118.2,
+   "on the canvas, and this basically can go"
+  ],
+  [
+   1120.3,
+   "in between these two nodes. So, let me"
+  ],
+  [
+   1122.8,
+   "reconnect the model to here, and then"
+  ],
+  [
+   1125.1,
+   "reconnect the output to here. So, by"
+  ],
+  [
+   1127.3,
+   "adding this additional easy cache node,"
+  ],
+  [
+   1129.2,
+   "it can also speed up the generation by"
+  ],
+  [
+   1131.0,
+   "an additional 5 to 10%. And you can"
+  ],
+  [
+   1133.4,
+   "stack both of these together. Here's"
+  ],
+  [
+   1135.3,
+   "another hack on how you can speed this"
+  ],
+  [
+   1137.2,
+   "up even further. So, here's another node"
+  ],
+  [
+   1139.4,
+   "called ComfyUI Spectrum, and this is"
+  ],
+  [
+   1141.3,
+   "specifically designed for MiniMax H3. If"
+  ],
+  [
+   1144.0,
+   "you scroll down a bit, here is how you"
+  ],
+  [
+   1145.6,
+   "can install this. So, simply go into"
+  ],
+  [
+   1147.4,
+   "your custom nodes folder, and then at"
+  ],
+  [
+   1149.4,
+   "the top here, type in CMD to open this"
+  ],
+  [
+   1151.6,
+   "up in command prompt. And then"
+  ],
+  [
+   1153.3,
+   "afterwards, I will copy this line and"
+  ],
+  [
+   1156.0,
+   "paste it in here. And this is going to"
+  ],
+  [
+   1157.7,
+   "clone the repo into our custom nodes"
+  ],
+  [
+   1159.6,
+   "folder. All right. Now, after restarting"
+  ],
+  [
+   1161.5,
+   "ComfyUI, simply double-click anywhere on"
+  ],
+  [
+   1164.1,
+   "the canvas and then search for spectrum"
+  ],
+  [
+   1166.4,
+   "apply and you should see spectrum apply"
+  ],
+  [
+   1168.7,
+   "Minimax H3. So, simply add this node to"
+  ],
+  [
+   1171.6,
+   "the canvas and you can put this anywhere"
+  ],
+  [
+   1173.4,
+   "before the basic guider and basic"
+  ],
+  [
+   1175.6,
+   "scheduler. So, let's just link it over"
+  ],
+  [
+   1178.8,
+   "here. So, here are three different"
+  ],
+  [
+   1180.7,
+   "methods you can use to speed up your"
+  ],
+  [
+   1182.1,
+   "generation. So, that's how you can speed"
+  ],
+  [
+   1183.6,
+   "up text to video and image to video."
+  ],
+  [
+   1185.9,
+   "Now, the reference to video workflow"
+  ],
+  [
+   1187.8,
+   "looks a bit different, right? It looks"
+  ],
+  [
+   1189.3,
+   "like this. But, it's the same logic. So,"
+  ],
+  [
+   1191.0,
+   "we basically need to add the nodes after"
+  ],
+  [
+   1193.4,
+   "this load diffusion model. So, let me"
+  ],
+  [
+   1195.4,
+   "show you that really quickly. I'm going"
+  ],
+  [
+   1197.6,
+   "to search for batch stage attention and"
+  ],
+  [
+   1200.0,
+   "then add it here. I'm going to connect"
+  ],
+  [
+   1201.6,
+   "the model to here and then connect the"
+  ],
+  [
+   1203.0,
+   "outputs to basic guider and basic"
+  ],
+  [
+   1206.4,
+   "scheduler. And then afterwards, let's"
+  ],
+  [
+   1208.0,
+   "also add easy cash and then put it"
+  ],
+  [
+   1210.9,
+   "between these two nodes. So, that's how"
+  ],
+  [
+   1213.3,
+   "you can also speed up the reference to"
+  ],
+  [
+   1215.2,
+   "video workflow. All right. Now, like I"
+  ],
+  [
+   1217.2,
+   "said, the pruned models are reported to"
+  ],
+  [
+   1219.4,
+   "even work on 12 GB of VRAM. But, if you"
+  ],
+  [
+   1221.9,
+   "have even lower VRAM, well, you can use"
+  ],
+  [
+   1223.8,
+   "another platform called 1 to GP. Here,"
+  ],
+  [
+   1226.5,
+   "the author says that you can run Minimax"
+  ],
+  [
+   1229.2,
+   "H3 with as low as 5 GB of VRAM at 480p"
+  ],
+  [
+   1233.0,
+   "resolution. So, that's some insane"
+  ],
+  [
+   1235.0,
+   "optimization. Now, I've already gone"
+  ],
+  [
+   1236.7,
+   "over how to install 1 to GP in a"
+  ],
+  [
+   1239.0,
+   "previous tutorial. It's basically the"
+  ],
+  [
+   1241.1,
+   "same instructions as before. So, I'll"
+  ],
+  [
+   1243.0,
+   "link to this page in the description"
+  ],
+  [
+   1244.8,
+   "below if you're interested in installing"
+  ],
+  [
+   1246.8,
+   "1 to GP. Now, it's still quite early."
+  ],
+  [
+   1249.2,
+   "They've only released Minimax H3 for a"
+  ],
+  [
+   1251.4,
+   "few days, but we already have lower"
+  ],
+  [
+   1253.6,
+   "support for this. If you're not familiar"
+  ],
+  [
+   1255.5,
+   "with the term lower, this is basically a"
+  ],
+  [
+   1257.8,
+   "fine-tuned model which allows you to"
+  ],
+  [
+   1259.8,
+   "generate a certain character or style or"
+  ],
+  [
+   1262.6,
+   "action or effect. The awesome thing is"
+  ],
+  [
+   1264.9,
+   "one of the best toolkits for training"
+  ],
+  [
+   1266.8,
+   "Laura's called the Austras AI toolkit"
+  ],
+  [
+   1269.0,
+   "has already added support for Minimax"
+  ],
+  [
+   1271.6,
+   "H3. So, you can use this to train your"
+  ],
+  [
+   1274.4,
+   "own Minimax H3 Laura's. Now, this is"
+  ],
+  [
+   1276.8,
+   "quite technical and beyond the scope of"
+  ],
+  [
+   1278.4,
+   "this tutorial, but if you are"
+  ],
+  [
+   1280.0,
+   "interested, I will link to this page in"
+  ],
+  [
+   1282.3,
+   "the description below. Finally, it's"
+  ],
+  [
+   1284.2,
+   "important to also talk about the"
+  ],
+  [
+   1286.1,
+   "licensing of this. So, note that this is"
+  ],
+  [
+   1288.5,
+   "extremely permissive. Here it says you"
+  ],
+  [
+   1291.0,
+   "can basically use this for anything you"
+  ],
+  [
+   1292.8,
+   "want including commercial usage as long"
+  ],
+  [
+   1295.1,
+   "as your commercial products and services"
+  ],
+  [
+   1296.8,
+   "do not generate more than 20 million USD"
+  ],
+  [
+   1299.8,
+   "or equivalent in yearly revenue. If it"
+  ],
+  [
+   1302.1,
+   "does, then you'll need to contact them"
+  ],
+  [
+   1303.6,
+   "to work out an agreement. However, note"
+  ],
+  [
+   1305.7,
+   "that all these territories including the"
+  ],
+  [
+   1307.6,
+   "EU, UK, Korea, and the US are excluded"
+  ],
+  [
+   1311.4,
+   "from this Minimax community license. If"
+  ],
+  [
+   1313.6,
+   "you are in one of these places, you"
+  ],
+  [
+   1315.6,
+   "cannot use or run or modify this open"
+  ],
+  [
+   1318.3,
+   "model or its outputs unless you apply"
+  ],
+  [
+   1321.0,
+   "for a separate license. Now, this might"
+  ],
+  [
+   1323.4,
+   "sound extremely restrictive, but it's"
+  ],
+  [
+   1325.5,
+   "not. They just want to be legally safe"
+  ],
+  [
+   1327.5,
+   "because they are facing lawsuits from"
+  ],
+  [
+   1329.6,
+   "like I think Disney and some other"
+  ],
+  [
+   1331.5,
+   "companies. I mean, these places are"
+  ],
+  [
+   1333.4,
+   "basically legal landmines, so they got"
+  ],
+  [
+   1335.7,
+   "to be cautious. The nice thing is it's"
+  ],
+  [
+   1337.3,
+   "actually fairly easy for you to just"
+  ],
+  [
+   1339.1,
+   "fill out this form and get approved, so"
+  ],
+  [
+   1341.4,
+   "you can actually run the model if you're"
+  ],
+  [
+   1343.3,
+   "located in any of those places. In fact,"
+  ],
+  [
+   1345.9,
+   "I'll link to this page in the"
+  ],
+  [
+   1347.1,
+   "description below where it explains more"
+  ],
+  [
+   1349.2,
+   "about why they are doing this. And if"
+  ],
+  [
+   1350.9,
+   "you scroll down a bit here, it contains"
+  ],
+  [
+   1352.5,
+   "the application form which you can fill"
+  ],
+  [
+   1354.2,
+   "out so you can actually use this if"
+  ],
+  [
+   1355.9,
+   "you're in the US or the other excluded"
+  ],
+  [
+   1357.6,
+   "places. All right, so that sums up my"
+  ],
+  [
+   1359.8,
+   "installation tutorial of Minimax H3."
+  ],
+  [
+   1362.8,
+   "This is by far the best and most"
+  ],
+  [
+   1365.4,
+   "flexible open-source image generator you"
+  ],
+  [
+   1367.9,
+   "can use right now. It's incredibly"
+  ],
+  [
+   1369.7,
+   "knowledgeable. It can generate all these"
+  ],
+  [
+   1371.6,
+   "different characters and art styles and"
+  ],
+  [
+   1373.6,
+   "different actions. It's amazing at"
+  ],
+  [
+   1375.9,
+   "following your prompt plus its"
+  ],
+  [
+   1377.6,
+   "multimodal capabilities are a godsend."
+  ],
+  [
+   1380.2,
+   "Let me know in the comments what you"
+  ],
+  [
+   1381.5,
+   "think of this, what other cool or"
+  ],
+  [
+   1383.4,
+   "impressive things were you able to get"
+  ],
+  [
+   1385.3,
+   "it to generate. If you run into any"
+  ],
+  [
+   1387.3,
+   "errors with the installation, welcome to"
+  ],
+  [
+   1389.3,
+   "copy and paste the exact error message"
+  ],
+  [
+   1391.4,
+   "that you see in the comments below and"
+  ],
+  [
+   1393.0,
+   "I'll try to help you troubleshoot as"
+  ],
+  [
+   1394.6,
+   "much as possible. As always, I will be"
+  ],
+  [
+   1397.2,
+   "on the lookout for the top AI news and"
+  ],
+  [
+   1400.0,
+   "tools to share with you. So, if you"
+  ],
+  [
+   1401.9,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1403.8,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1405.9,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1408.5,
+   "happening in the world of AI every week."
+  ],
+  [
+   1410.4,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1412.8,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1415.0,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   1417.3,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1420.0,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1421.9,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1423.9,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1426.0,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "See part 2 for more Minimax H3 tips and tricks",
    "links": [
     "https://youtu.be/G3YHSvXZP_g"
    ],
-   "start": null,
-   "end": null,
+   "start": 197,
+   "end": 272,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Hopefully, this gives you a sense of how flexible and powerful MiniMax is. I really can't believe they're just open-sourcing this for us for free. Anyway, next let's go over how to install this. So, in this video, we are going to use a platform called ComfyUI to run MiniMax H3. This is one of the most popular platforms for running open-source image, video, and audio generators locally on your computer. So, if you're not familiar with ComfyUI, definitely see this video first where I go over how to install and use it. Now, assuming you do have ComfyUI, the first thing you should do is within your comfyUI folder, double click on this update folder, and then run this update comfyUI.bat file. This will update your comfy to the latest version. All right, after updating, it says press any key to continue, and it'll just automatically exit the terminal. Next, we can start up comfyUI. All right, after opening up comfyUI, simply click on templates on the left sidebar, and then search for Minimax at the top, and you should be able to see a few different workflows. Now, in case you don't see these workflows for whatever reason, I'll also link to this page in the description below, where you can manually download the workflow and then just drag and drop it onto your comfyUI interface. Note that some of these have the API tag,"
   },
   {
    "name": "Try Minimax online",
    "links": [
     "https://hailuoai.pxf.io/0G19e3"
    ],
-   "start": null,
-   "end": null,
+   "start": 197,
+   "end": 272,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Hopefully, this gives you a sense of how flexible and powerful MiniMax is. I really can't believe they're just open-sourcing this for us for free. Anyway, next let's go over how to install this. So, in this video, we are going to use a platform called ComfyUI to run MiniMax H3. This is one of the most popular platforms for running open-source image, video, and audio generators locally on your computer. So, if you're not familiar with ComfyUI, definitely see this video first where I go over how to install and use it. Now, assuming you do have ComfyUI, the first thing you should do is within your comfyUI folder, double click on this update folder, and then run this update comfyUI.bat file. This will update your comfy to the latest version. All right, after updating, it says press any key to continue, and it'll just automatically exit the terminal. Next, we can start up comfyUI. All right, after opening up comfyUI, simply click on templates on the left sidebar, and then search for Minimax at the top, and you should be able to see a few different workflows. Now, in case you don't see these workflows for whatever reason, I'll also link to this page in the description below, where you can manually download the workflow and then just drag and drop it onto your comfyUI interface. Note that some of these have the API tag,"
   },
   {
    "name": "Minimax H3 models",
@@ -115,77 +2800,77 @@
    "start": 0,
    "end": 39,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a new open source video generator that you can run locally on your computer. It's called Min Max H3 and this is by far the best one available. The best thing is you can even run this with as low as 5 to 6 GB of V RAM. Plus it has audio built in and it's insanely good at character consistency, world knowledge, instruction following, and even generating and syncing to music. It's just way better than any other open model we've seen so far. In this video we're going to go over all the incredible things that it can do. Plus of course I'm going to show you how to install it on your computer so you can run it for free and unlimited times offline. Let's jump right in. First of all, here are some ridiculous"
   },
   {
    "name": "Workflows and files",
    "links": [
     "https://docs.comfy.org/tutorials/video/minimax/minimax-h3"
    ],
-   "start": null,
-   "end": null,
+   "start": 252,
+   "end": 327,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Minimax at the top, and you should be able to see a few different workflows. Now, in case you don't see these workflows for whatever reason, I'll also link to this page in the description below, where you can manually download the workflow and then just drag and drop it onto your comfyUI interface. Note that some of these have the API tag, which means you're actually running Minimax from the cloud instead of locally, so ignore those ones. What we are going to focus on are these bottom ones: text to video, image to video, and reference to video. Let's go over text to video first. So, let me click on this to open up the workflow, and here it says it has found two errors. So, let's view the details, and here it says it's missing some models. So, first of all, we need to download all the models for this to work. So, I will link to this page in the description below, and you just got to click into each of these folders and download the appropriate model for your computer. Let's click into diffusion models first, and here this first Minimax model called FL2VA, this is basically for text video and image to video. And then, this bottom one, Ref2VA, this is for reference to video. So, I'm going to show you some text video and image to video examples first. So, we're going to download one of these ones. Now, the full model is 66 GB, which would probably not fit for most of you. There's also an INT8"
   },
   {
    "name": "ComfyUI tutorial",
    "links": [
     "https://youtu.be/g74Cq9Ip2ik"
    ],
-   "start": null,
-   "end": null,
+   "start": 1236,
+   "end": 1311,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Over how to install 1 to GP in a previous tutorial. It's basically the same instructions as before. So, I'll link to this page in the description below if you're interested in installing 1 to GP. Now, it's still quite early. They've only released Minimax H3 for a few days, but we already have lower support for this. If you're not familiar with the term lower, this is basically a fine-tuned model which allows you to generate a certain character or style or action or effect. The awesome thing is one of the best toolkits for training Laura's called the Austras AI toolkit has already added support for Minimax H3. So, you can use this to train your own Minimax H3 Laura's. Now, this is quite technical and beyond the scope of this tutorial, but if you are interested, I will link to this page in the description below. Finally, it's important to also talk about the licensing of this. So, note that this is extremely permissive. Here it says you can basically use this for anything you want including commercial usage as long as your commercial products and services do not generate more than 20 million USD or equivalent in yearly revenue. If it does, then you'll need to contact them to work out an agreement. However, note that all these territories including the EU, UK, Korea, and the US are excluded"
   },
   {
    "name": "Wan2GP tutorial",
    "links": [
     "https://youtu.be/KaQbt6NYrzY"
    ],
-   "start": null,
-   "end": null,
+   "start": 1236,
+   "end": 1311,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Over how to install 1 to GP in a previous tutorial. It's basically the same instructions as before. So, I'll link to this page in the description below if you're interested in installing 1 to GP. Now, it's still quite early. They've only released Minimax H3 for a few days, but we already have lower support for this. If you're not familiar with the term lower, this is basically a fine-tuned model which allows you to generate a certain character or style or action or effect. The awesome thing is one of the best toolkits for training Laura's called the Austras AI toolkit has already added support for Minimax H3. So, you can use this to train your own Minimax H3 Laura's. Now, this is quite technical and beyond the scope of this tutorial, but if you are interested, I will link to this page in the description below. Finally, it's important to also talk about the licensing of this. So, note that this is extremely permissive. Here it says you can basically use this for anything you want including commercial usage as long as your commercial products and services do not generate more than 20 million USD or equivalent in yearly revenue. If it does, then you'll need to contact them to work out an agreement. However, note that all these territories including the EU, UK, Korea, and the US are excluded"
   },
   {
    "name": "Minimax vs Seedance",
    "links": [
     "https://youtu.be/RJT19JEug38"
    ],
-   "start": null,
-   "end": null,
+   "start": 197,
+   "end": 272,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Hopefully, this gives you a sense of how flexible and powerful MiniMax is. I really can't believe they're just open-sourcing this for us for free. Anyway, next let's go over how to install this. So, in this video, we are going to use a platform called ComfyUI to run MiniMax H3. This is one of the most popular platforms for running open-source image, video, and audio generators locally on your computer. So, if you're not familiar with ComfyUI, definitely see this video first where I go over how to install and use it. Now, assuming you do have ComfyUI, the first thing you should do is within your comfyUI folder, double click on this update folder, and then run this update comfyUI.bat file. This will update your comfy to the latest version. All right, after updating, it says press any key to continue, and it'll just automatically exit the terminal. Next, we can start up comfyUI. All right, after opening up comfyUI, simply click on templates on the left sidebar, and then search for Minimax at the top, and you should be able to see a few different workflows. Now, in case you don't see these workflows for whatever reason, I'll also link to this page in the description below, where you can manually download the workflow and then just drag and drop it onto your comfyUI interface. Note that some of these have the API tag,"
   },
   {
    "name": "Sage attention wheels",
    "links": [
     "https://github.com/woct0rdho/SageAttention/releases"
    ],
-   "start": null,
-   "end": null,
+   "start": 880,
+   "end": 955,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Thing you need to do is to download Sage Attention. Now, it's kind of a pain, but I'll make this as beginner-friendly as possible. So, in order to download Sage Attention, you need to download the version that matches your PyTorch and CUDA version. So, to check your PyTorch version, in your ComfyUI folder, note that I'm using the Windows portable version, you should see this Python embedded folder. So, double-click on this, and then at the top here, type in cmd to open your Python embedded folder up in your command prompt. And you just need to paste in this line here. I'll put this in the description or a comment so you can just easily copy and paste it. But basically, this uses Python to run this snippet of code. It imports torch, and then it prints out the version of torch. So, let's press enter and you can see here I am using torch version 2.6 and it's using CUDA 12.4. And one thing I forgot to mention is you also need to figure out the Python version that ComfyUI uses. So, again, in your Python embedded folder at the top here, type in CMD to open this up in command prompt and then type in So, you can see for me I'm using Python version 3.11. All right. So, now that you have your PyTorch and CUDA and Python versions, simply click on this page, which I will"
   },
   {
    "name": "KJ nodes",
    "links": [
     "https://github.com/kijai/ComfyUI-KJNodes"
    ],
-   "start": null,
-   "end": null,
+   "start": 650,
+   "end": 725,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Now, by default, this workflow has two load image nodes. If you just need one, you can just simply click on this and press control B to bypass it to just load one image. But for me, I'm going to show you an example of two images, so let me un-bypass this, and then let me upload some images. All right, so I'm going to upload this character plus this car, and then down here is where I would enter the prompt. Note how you would refer to your attachments in the prompt. So, you would type something like picture one or picture two. All right, so here's my prompt. The woman in picture one walking to the side of the car in picture two, she opens the door and gets in the car in a dark, misty forest at night. Here's where you would select the aspect ratio. So, again, you can choose from all these different aspect ratios, and here's where you can choose the resolution. So you can refer to this table over here. 0.4 megapixels is roughly 480p. And then here is where you would select the duration of the video. So right now it's set at 5 seconds. And that's pretty much it. Let's press run. All right, and afterwards here is our result. >> >> All right, now instead of just using two images, let me show you an example where we can upload a reference video instead. So I'm going to get rid of this load"
   },
   {
    "name": "Spectrum",
    "links": [
     "https://github.com/xmarre/ComfyUI-Spectrum-MiniMax-H3"
    ],
-   "start": null,
-   "end": null,
+   "start": 1136,
+   "end": 1211,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "So, here's another node called ComfyUI Spectrum, and this is specifically designed for MiniMax H3. If you scroll down a bit, here is how you can install this. So, simply go into your custom nodes folder, and then at the top here, type in CMD to open this up in command prompt. And then afterwards, I will copy this line and paste it in here. And this is going to clone the repo into our custom nodes folder. All right. Now, after restarting ComfyUI, simply double-click anywhere on the canvas and then search for spectrum apply and you should see spectrum apply Minimax H3. So, simply add this node to the canvas and you can put this anywhere before the basic guider and basic scheduler. So, let's just link it over here. So, here are three different methods you can use to speed up your generation. So, that's how you can speed up text to video and image to video. Now, the reference to video workflow looks a bit different, right? It looks like this. But, it's the same logic. So, we basically need to add the nodes after this load diffusion model. So, let me show you that really quickly. I'm going to search for batch stage attention and then add it here. I'm going to connect the model to here and then connect the outputs to basic guider and basic scheduler. And then afterwards, let's also add easy cash and then put it between these two nodes. So, that's how"
   },
   {
    "name": "More on license",
@@ -195,7 +2880,159 @@
    "start": 1286,
    "end": 1427,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, note that this is extremely permissive. Here it says you can basically use this for anything you want including commercial usage as long as your commercial products and services do not generate more than 20 million USD or equivalent in yearly revenue. If it does, then you'll need to contact them to work out an agreement. However, note that all these territories including the EU, UK, Korea, and the US are excluded from this Minimax community license. If you are in one of these places, you cannot use or run or modify this open model or its outputs unless you apply for a separate license. Now, this might sound extremely restrictive, but it's not. They just want to be legally safe because they are facing lawsuits from like I think Disney and some other companies. I mean, these places are basically legal landmines, so they got to be cautious. The nice thing is it's actually fairly easy for you to just fill out this form and get approved, so you can actually run the model if you're located in any of those places. In fact, I'll link to this page in the description below where it explains more about why they are doing this. And if you scroll down a bit here, it contains the application form which you can fill out so you can actually use this if you're in the US or the other excluded places. All right, so that sums up my installation tutorial of Minimax H3. This is by far the best and most flexible open-source image generator you can use right now. It's incredibly knowledgeable. It can generate all these different characters and art styles and different actions. It's amazing at following your prompt plus its multimodal capabilities are a godsend. Let me know in the comments what you think of this, what other cool or impressive things were you able to get it to generate. If you run into any errors with the installation, welcome to copy and paste the exact error message that you see in the comments below and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381719,
+  "results": [
+   {
+    "does": "Follow-up YouTube tutorial with additional tips and tricks for using the MiniMax H3 local video generator.",
+    "said": "Says MiniMax H3 is flexible, powerful and surprisingly open-sourced for free, then directs viewers to ComfyUI installation steps.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "tutorial",
+     "tips and tricks",
+     "video generation",
+     "local ai"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Hailuo AI online platform for creating AI videos and images from text or photos using MiniMax H3.",
+    "said": "Says MiniMax H3 is flexible and powerful and open-sourced for free, while this tutorial focuses on running it locally in ComfyUI.",
+    "category": "Video",
+    "tags": [
+     "hailuo ai",
+     "minimax h3",
+     "text-to-video",
+     "image-to-video",
+     "online generator"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Repackaged MiniMax H3 model files for ComfyUI including diffusion checkpoints and quantized Qwen3-VL text encoder weights.",
+    "said": "Says MiniMax H3 is by far the best open local video generator, runs in 5 to 6 GB VRAM, has built-in audio, and excels at character consistency, instruction following and music sync.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "text-to-video",
+     "image-to-video",
+     "reference-to-video",
+     "open weights",
+     "local generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "ComfyUI guide for using open-weights MiniMax H3 with text-to-video, image-to-video and reference-to-video workflows and native stereo audio.",
+    "said": "Says to manually download workflows from this page and drag-drop into ComfyUI if templates are missing, ignore API cloud workflows, and download each required model file.",
+    "category": "Video",
+    "tags": [
+     "comfyui",
+     "minimax h3",
+     "workflows",
+     "text-to-video",
+     "reference-to-video",
+     "documentation"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "YouTube tutorial explaining how to install and use ComfyUI to run open-source image, video and audio generators locally.",
+    "said": "Says viewers unfamiliar with ComfyUI should watch this tutorial first before updating ComfyUI and loading the MiniMax H3 templates.",
+    "category": "Other",
+    "tags": [
+     "comfyui",
+     "tutorial",
+     "installation",
+     "local generation",
+     "workflows"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "YouTube tutorial for installing Wan2GP, a local runner for video generation models including MiniMax H3.",
+    "said": "Says Wan2GP installation follows a previous tutorial, links the page for interested viewers, and notes early MiniMax H3 LoRA training support via AI Toolkit.",
+    "category": "Video",
+    "tags": [
+     "wan2gp",
+     "tutorial",
+     "installation",
+     "local video generation",
+     "minimax h3"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "YouTube comparison video pitting MiniMax H3 against Seedance video generation models.",
+    "said": "Says MiniMax H3 is flexible, powerful and open-sourced for free, then moves on to installing it locally through ComfyUI templates.",
+    "category": "Video",
+    "tags": [
+     "minimax h3",
+     "seedance",
+     "comparison",
+     "text-to-video",
+     "video generation"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Windows wheels fork of SageAttention providing quantized attention acceleration for faster diffusion model generation on supported GPUs.",
+    "said": "Says downloading SageAttention is a pain but beginner-friendly, requiring matching PyTorch, CUDA and Python versions checked via command prompt in the Python embedded folder.",
+    "category": "Other",
+    "tags": [
+     "sageattention",
+     "acceleration",
+     "comfyui",
+     "optimization",
+     "windows wheels"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Collection of utility, model optimization and quality-of-life custom nodes for ComfyUI installed via the custom_nodes folder.",
+    "said": "Shows bypassing a second load image node with Control B for single-image use, uploading character and car images, and prompting with picture one and picture two references.",
+    "category": "Other",
+    "tags": [
+     "comfyui",
+     "custom nodes",
+     "kj nodes",
+     "optimization",
+     "workflow utilities"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Training-free Spectrum acceleration node for ComfyUI MiniMax H3 that forecasts diffusion features to skip selected transformer evaluations.",
+    "said": "Shows cloning the repo into custom_nodes, restarting ComfyUI, adding Spectrum Apply MiniMax H3 before the guider and scheduler, and using three methods to speed generation.",
+    "category": "Other",
+    "tags": [
+     "spectrum",
+     "minimax h3",
+     "acceleration",
+     "comfyui",
+     "custom node",
+     "speedup"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Hugging Face discussion explaining MiniMax H3 open-weight license territory limits and separate licensing for EU, UK, South Korea and US.",
+    "said": "Says the license is extremely permissive for commercial use under 20 million USD yearly revenue, but excluded territories need a separate license, which is fairly easy to obtain.",
+    "category": "Other",
+    "tags": [
+     "minimax h3",
+     "license",
+     "open weights",
+     "commercial use",
+     "hugging face"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

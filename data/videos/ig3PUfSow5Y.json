@@ -54,38 +54,1951 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/ig3PUfSow5Y/hqdefault.jpg",
  "view_count": 210285,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "LTX 2.5 just came out and this is the"
+  ],
+  [
+   3.1,
+   "fastest open source model you can use"
+  ],
+  [
+   5.4,
+   "right now. In this video, we're going to"
+  ],
+  [
+   7.0,
+   "go over its specs and new features."
+  ],
+  [
+   8.9,
+   "Plus, of course, I'm going to show you"
+  ],
+  [
+   10.2,
+   "how to install it on your computer so"
+  ],
+  [
+   12.2,
+   "you can use it for free and unlimited"
+  ],
+  [
+   14.2,
+   "times offline. Let's jump right in. Now,"
+  ],
+  [
+   17.4,
+   "this is an improvement over their"
+  ],
+  [
+   19.1,
+   "previous LTX 2.3 model. So, let's go"
+  ],
+  [
+   21.8,
+   "over some of the biggest changes. First"
+  ],
+  [
+   23.7,
+   "of all, they introduced something called"
+  ],
+  [
+   25.6,
+   "diffusion fidelity rendering. How this"
+  ],
+  [
+   27.4,
+   "works is instead of spending the same"
+  ],
+  [
+   29.2,
+   "amount of compute everywhere, it"
+  ],
+  [
+   31.0,
+   "actually automatically allocates compute"
+  ],
+  [
+   33.1,
+   "according to the scene complexity. So,"
+  ],
+  [
+   35.0,
+   "for example, if the scene is really"
+  ],
+  [
+   36.7,
+   "difficult with a lot of details or a lot"
+  ],
+  [
+   38.6,
+   "of action, then it'll allocate more"
+  ],
+  [
+   40.2,
+   "compute to that spot. But, if the scene"
+  ],
+  [
+   42.3,
+   "is a lot simpler with fewer movements,"
+  ],
+  [
+   44.8,
+   "then it's going to allocate less"
+  ],
+  [
+   46.4,
+   "compute. So, this automatically helps"
+  ],
+  [
+   48.3,
+   "you optimize efficiency. Another new"
+  ],
+  [
+   50.2,
+   "feature is you can now generate"
+  ],
+  [
+   52.0,
+   "multi-shot videos. In other words, one"
+  ],
+  [
+   54.2,
+   "generation could have multiple cuts of"
+  ],
+  [
+   56.4,
+   "the scene at different angles, but"
+  ],
+  [
+   58.1,
+   "everything would still remain consistent"
+  ],
+  [
+   60.2,
+   "including the characters, the objects,"
+  ],
+  [
+   62.2,
+   "and the overall scene. They also claim"
+  ],
+  [
+   64.0,
+   "that this has much cleaner motion and"
+  ],
+  [
+   66.2,
+   "better prompt understanding compared to"
+  ],
+  [
+   68.0,
+   "the previous LTX 2.3. The nice thing"
+  ],
+  [
+   70.3,
+   "about it is you can generate up to 4K in"
+  ],
+  [
+   73.2,
+   "resolution and up to 50 frames per"
+  ],
+  [
+   75.1,
+   "second. You can safely generate videos"
+  ],
+  [
+   77.3,
+   "of up to 20 seconds and you could"
+  ],
+  [
+   79.0,
+   "potentially even extend it further"
+  ],
+  [
+   80.6,
+   "depending on how much VRAM you have. And"
+  ],
+  [
+   82.8,
+   "this thing is insanely fast. At least"
+  ],
+  [
+   85.3,
+   "for me on my computer, it's more than"
+  ],
+  [
+   87.2,
+   "two times faster than MiniMax H3. Plus,"
+  ],
+  [
+   89.8,
+   "the nice thing about this is it supports"
+  ],
+  [
+   92.0,
+   "existing LTX 2 LORAs. And there are"
+  ],
+  [
+   94.4,
+   "already a ton of LORAs available that"
+  ],
+  [
+   96.9,
+   "were created by the community that can"
+  ],
+  [
+   98.7,
+   "help you generate different styles or"
+  ],
+  [
+   100.4,
+   "different effects, etc. So, this can be"
+  ],
+  [
+   102.5,
+   "very powerful and flexible. Now, of"
+  ],
+  [
+   104.7,
+   "course, a ton of you are wondering how"
+  ],
+  [
+   106.1,
+   "this compares to MiniMax H3. I did a ton"
+  ],
+  [
+   108.4,
+   "of direct comparisons in my last video,"
+  ],
+  [
+   110.2,
+   "so I'll link to this in the description"
+  ],
+  [
+   111.6,
+   "below if you want to check it out. So,"
+  ],
+  [
+   113.0,
+   "next, let's go over how to install and"
+  ],
+  [
+   115.2,
+   "use LTX 2.5. Here it says the minimum"
+  ],
+  [
+   117.8,
+   "VRAM is 16 GB, but with some"
+  ],
+  [
+   120.3,
+   "optimization, which I'll show you later"
+  ],
+  [
+   122.2,
+   "in the video, you could also potentially"
+  ],
+  [
+   123.8,
+   "run this with 12 GB or less. Now, for"
+  ],
+  [
+   126.2,
+   "this tutorial, we are going to use"
+  ],
+  [
+   127.8,
+   "ComfyUI, which is the most popular"
+  ],
+  [
+   130.3,
+   "platform for running open-source image"
+  ],
+  [
+   132.0,
+   "and video generators offline. So, I'm"
+  ],
+  [
+   133.9,
+   "going to assume you already have ComfyUI"
+  ],
+  [
+   135.8,
+   "installed. If you don't, definitely see"
+  ],
+  [
+   138.0,
+   "this video first for a full installation"
+  ],
+  [
+   140.4,
+   "tutorial. All right, the first thing you"
+  ],
+  [
+   142.1,
+   "need to do is to update ComfyUI to the"
+  ],
+  [
+   144.2,
+   "latest version in order to see the"
+  ],
+  [
+   145.9,
+   "workflows. So, in your root ComfyUI"
+  ],
+  [
+   148.2,
+   "folder, simply click into the update"
+  ],
+  [
+   149.8,
+   "folder, and then click on update"
+  ],
+  [
+   151.4,
+   "comfyui.bat. And this will proceed to"
+  ],
+  [
+   154.2,
+   "update Comfy to the latest version. And"
+  ],
+  [
+   156.4,
+   "then afterwards, it says press any key"
+  ],
+  [
+   158.2,
+   "to continue, so let's press any key to"
+  ],
+  [
+   160.3,
+   "exit out of this. And then next, we can"
+  ],
+  [
+   162.1,
+   "start up ComfyUI. So, let me start it"
+  ],
+  [
+   164.1,
+   "up. All right, afterwards, in your"
+  ],
+  [
+   165.9,
+   "ComfyUI, on the left sidebar, simply"
+  ],
+  [
+   167.9,
+   "click on templates, and then search for"
+  ],
+  [
+   170.3,
+   "LTX 2.5. And you should see this. And if"
+  ],
+  [
+   173.6,
+   "for whatever reason you don't see this"
+  ],
+  [
+   175.7,
+   "workflow in your templates, I'll also"
+  ],
+  [
+   177.2,
+   "link to this page where if you scroll"
+  ],
+  [
+   178.9,
+   "down a bit, here it contains the"
+  ],
+  [
+   180.5,
+   "workflow, which you can manually"
+  ],
+  [
+   182.1,
+   "download and drag and drop onto your"
+  ],
+  [
+   183.8,
+   "interface. Now, there are several pro"
+  ],
+  [
+   185.4,
+   "workflows with this crown icon. These"
+  ],
+  [
+   187.8,
+   "are paid. This connects to their cloud"
+  ],
+  [
+   189.6,
+   "service. So, what we're going to use"
+  ],
+  [
+   191.1,
+   "instead are the free and offline ones,"
+  ],
+  [
+   193.4,
+   "which are over here. So, let's first go"
+  ],
+  [
+   196.1,
+   "over text-to-video. After we open this"
+  ],
+  [
+   198.3,
+   "up, it's going to show us several"
+  ],
+  [
+   199.6,
+   "errors. Specifically, we are missing"
+  ],
+  [
+   201.6,
+   "some models. So, let's proceed to"
+  ],
+  [
+   203.2,
+   "download all the models first. So, I'm"
+  ],
+  [
+   205.0,
+   "going to link to this page in the"
+  ],
+  [
+   206.3,
+   "description below. We need to download"
+  ],
+  [
+   208.2,
+   "several of these files. So, first, let's"
+  ],
+  [
+   209.8,
+   "click into diffusion models, and then"
+  ],
+  [
+   211.7,
+   "here is where you can download either a"
+  ],
+  [
+   213.6,
+   "dev model or a distilled model. Now, the"
+  ],
+  [
+   216.2,
+   "dev model requires around 20 to 30 steps"
+  ],
+  [
+   218.9,
+   "to run one generation, so it's a bit"
+  ],
+  [
+   220.4,
+   "slower. I would not recommend using this"
+  ],
+  [
+   222.5,
+   "to generate videos. This is more for"
+  ],
+  [
+   225.1,
+   "training LoRAs. So, if you just want to"
+  ],
+  [
+   227.4,
+   "generate videos, it's better to go with"
+  ],
+  [
+   228.9,
+   "a distilled model, which can generate a"
+  ],
+  [
+   231.1,
+   "video in just like four to six steps."
+  ],
+  [
+   233.5,
+   "Now, within the distilled LoRAs, there"
+  ],
+  [
+   235.0,
+   "are different compressed versions. The"
+  ],
+  [
+   237.0,
+   "full BF16 one is 42 GB in size, which"
+  ],
+  [
+   240.0,
+   "will likely not fit for most of you. We"
+  ],
+  [
+   241.8,
+   "also have a INT8 ComfyUI version, which"
+  ],
+  [
+   244.2,
+   "is 22 GB. This should probably fit"
+  ],
+  [
+   247.2,
+   "comfortably with like 16 GB of VRAM with"
+  ],
+  [
+   249.6,
+   "some optimization. Or, if you have the"
+  ],
+  [
+   251.9,
+   "right GPU, you can also go for this FP4"
+  ],
+  [
+   254.6,
+   "one, which is only 19 GB. For me, I'm"
+  ],
+  [
+   257.3,
+   "going to download this INT8 one, so"
+  ],
+  [
+   259.5,
+   "let's press download. And this goes into"
+  ],
+  [
+   261.4,
+   "ComfyUI in models, and then diffusion"
+  ],
+  [
+   264.3,
+   "models. Let's click save. All right,"
+  ],
+  [
+   266.3,
+   "afterwards, let's go back to the root"
+  ],
+  [
+   268.1,
+   "folder, and then we also need to click"
+  ],
+  [
+   269.6,
+   "on this latent upscale model, and let's"
+  ],
+  [
+   272.2,
+   "download this spatial upscaler, which is"
+  ],
+  [
+   274.5,
+   "around a GB in size. So, let's click on"
+  ],
+  [
+   276.7,
+   "download, and this also goes in ComfyUI"
+  ],
+  [
+   279.4,
+   "in models, and then in latent upscale"
+  ],
+  [
+   281.9,
+   "models. Let's click save. All right,"
+  ],
+  [
+   284.0,
+   "afterwards, let's go back to the root"
+  ],
+  [
+   285.4,
+   "folder. And then next, we need to also"
+  ],
+  [
+   287.5,
+   "download the text encoder. So, here they"
+  ],
+  [
+   289.8,
+   "were also updated the Gemma 4 text"
+  ],
+  [
+   291.8,
+   "encoder, which is supposed to be better"
+  ],
+  [
+   293.4,
+   "than the previous version for LTX 2.3."
+  ],
+  [
+   296.2,
+   "Again, we are given two different"
+  ],
+  [
+   297.4,
+   "versions. This one is more compressed,"
+  ],
+  [
+   298.8,
+   "it's only 16 GB, so let's download this"
+  ],
+  [
+   301.5,
+   "one. And this goes in ComfyUI in models,"
+  ],
+  [
+   304.6,
+   "and then in text encoders. Let's click"
+  ],
+  [
+   306.8,
+   "save. Finally, we also need to download"
+  ],
+  [
+   308.7,
+   "the VAE for this. So, let's click into"
+  ],
+  [
+   310.6,
+   "this VAE folder, and then we need to"
+  ],
+  [
+   312.4,
+   "download the audio VAE, so let's click"
+  ],
+  [
+   314.8,
+   "download. So, this goes into ComfyUI in"
+  ],
+  [
+   317.7,
+   "models, and then VAE. And then"
+  ],
+  [
+   320.0,
+   "afterwards, we also need to download one"
+  ],
+  [
+   321.7,
+   "of these video VAEs. Now, this ComfyUI"
+  ],
+  [
+   324.0,
+   "one is slightly smaller, so I'm going to"
+  ],
+  [
+   325.9,
+   "go with this one. Let's click download,"
+  ],
+  [
+   328.0,
+   "and this also goes in models, and then"
+  ],
+  [
+   330.5,
+   "VAE. Let's click save. All right, those"
+  ],
+  [
+   332.9,
+   "are all the files that you need to"
+  ],
+  [
+   334.0,
+   "download to get started. So, back in our"
+  ],
+  [
+   336.3,
+   "ComfyUI workflow, after you've"
+  ],
+  [
+   338.4,
+   "downloaded the models, simply press R to"
+  ],
+  [
+   340.3,
+   "refresh your model list. And then for"
+  ],
+  [
+   342.9,
+   "the model drop-downs, simply select the"
+  ],
+  [
+   344.9,
+   "one that you downloaded. So, for me, for"
+  ],
+  [
+   346.8,
+   "this one, I'm going to select this LTX"
+  ],
+  [
+   348.8,
+   "2.5 model. For video VAE, I'm going to"
+  ],
+  [
+   351.6,
+   "select this one. For audio VAE, I'm"
+  ],
+  [
+   354.4,
+   "going to select the audio VAE. And then,"
+  ],
+  [
+   356.4,
+   "for the text encoder, I'm going to"
+  ],
+  [
+   358.1,
+   "select Gemma 4. And then, for the"
+  ],
+  [
+   360.4,
+   "spatial upscaler, I'm going to select"
+  ],
+  [
+   362.2,
+   "this. And then, for the prompt enhance"
+  ],
+  [
+   363.9,
+   "model, you can just select any existing"
+  ],
+  [
+   366.3,
+   "thing you have because we are going to"
+  ],
+  [
+   367.7,
+   "turn this off. The prompt enhancer is"
+  ],
+  [
+   369.4,
+   "going to take up more compute, and I"
+  ],
+  [
+   370.9,
+   "don't think it's necessary. So,"
+  ],
+  [
+   372.4,
+   "afterwards, after loading the models,"
+  ],
+  [
+   374.0,
+   "the red outline and the errors should"
+  ],
+  [
+   375.8,
+   "disappear. So, next, we can proceed to"
+  ],
+  [
+   378.4,
+   "generate the video. Here are some"
+  ],
+  [
+   379.6,
+   "additional settings. So, for prompt"
+  ],
+  [
+   381.0,
+   "enhance, this basically uses whatever"
+  ],
+  [
+   383.2,
+   "model you have here to enhance your"
+  ],
+  [
+   385.2,
+   "prompt further. But, of course, it's"
+  ],
+  [
+   386.5,
+   "going to take up more time and compute,"
+  ],
+  [
+   388.4,
+   "so I just tend to turn this off. And"
+  ],
+  [
+   390.4,
+   "then, here's where you would set the"
+  ],
+  [
+   391.5,
+   "duration. Let's just keep it at 5"
+  ],
+  [
+   393.2,
+   "seconds, but this can do up to 20"
+  ],
+  [
+   394.9,
+   "seconds safely. You can probably even do"
+  ],
+  [
+   397.3,
+   "longer if your hardware can handle it."
+  ],
+  [
+   399.4,
+   "And then, here is the frame rate. Here"
+  ],
+  [
+   401.2,
+   "is where we would set the aspect ratio"
+  ],
+  [
+   403.3,
+   "and then the resolution. And then, up"
+  ],
+  [
+   404.9,
+   "here is where we would enter our"
+  ],
+  [
+   406.6,
+   "prompts. I'm just going to leave it at"
+  ],
+  [
+   408.2,
+   "this prompt. Now, if you click this icon"
+  ],
+  [
+   410.4,
+   "in the corner, it will expand the"
+  ],
+  [
+   412.1,
+   "workflow. And let me just go over how"
+  ],
+  [
+   414.4,
+   "this works in simple terms. Now, up here"
+  ],
+  [
+   416.6,
+   "is where we can use the optional prompt"
+  ],
+  [
+   418.6,
+   "enhancer to edit the prompt further, but"
+  ],
+  [
+   421.4,
+   "since we switched it off, this part"
+  ],
+  [
+   423.4,
+   "would be disabled. It's actually first"
+  ],
+  [
+   425.5,
+   "going to generate low resolution in the"
+  ],
+  [
+   427.9,
+   "first pass, and then it's going to plug"
+  ],
+  [
+   430.2,
+   "it through our upscaler. Remember, we"
+  ],
+  [
+   432.4,
+   "loaded a spatial upscaler over here. And"
+  ],
+  [
+   434.8,
+   "that upscaler is basically going to"
+  ],
+  [
+   437.2,
+   "upscale the video into our desired"
+  ],
+  [
+   439.2,
+   "resolution. And that's what makes LTX"
+  ],
+  [
+   441.2,
+   "generation so fast. It's because it"
+  ],
+  [
+   443.4,
+   "first generates a low resolution video"
+  ],
+  [
+   445.5,
+   "in its first pass, which is very quick,"
+  ],
+  [
+   447.2,
+   "and then it uses an upscaler to generate"
+  ],
+  [
+   449.1,
+   "the full resolution in the second pass."
+  ],
+  [
+   451.3,
+   "Anyway, that is how the workflow works."
+  ],
+  [
+   453.4,
+   "Next, let's press run to generate the"
+  ],
+  [
+   455.5,
+   "video. All right, so you can see this"
+  ],
+  [
+   457.7,
+   "was very quick. It only took like 20"
+  ],
+  [
+   460.0,
+   "seconds to generate the video. And"
+  ],
+  [
+   462.3,
+   "here's our result."
+  ],
+  [
+   469.4,
+   "All right, so that was text-to-video."
+  ],
+  [
+   470.9,
+   "Next, let's go over image-to-video. So,"
+  ],
+  [
+   473.1,
+   "if you click on templates and then"
+  ],
+  [
+   474.7,
+   "search for LCX 2.5 again, you should see"
+  ],
+  [
+   477.6,
+   "this image-to-video workflow. So, let's"
+  ],
+  [
+   479.9,
+   "click on this. And when you start this,"
+  ],
+  [
+   481.8,
+   "it's going to show some errors again"
+  ],
+  [
+   483.4,
+   "because we need to select the"
+  ],
+  [
+   485.2,
+   "appropriate models. So, let me do that"
+  ],
+  [
+   486.7,
+   "really quickly. It's the exact same"
+  ],
+  [
+   488.3,
+   "models as what we downloaded before. And"
+  ],
+  [
+   490.6,
+   "then afterwards, here is where we can"
+  ],
+  [
+   492.2,
+   "upload an image. So, let me upload this"
+  ],
+  [
+   494.8,
+   "image of a cat rock band. And then over"
+  ],
+  [
+   497.0,
+   "here is where we would input our prompt."
+  ],
+  [
+   499.2,
+   "So, let me enter this. And again, here's"
+  ],
+  [
+   501.1,
+   "where we would select the aspect ratio"
+  ],
+  [
+   502.6,
+   "and the resolution. Now, for me, since"
+  ],
+  [
+   505.0,
+   "this is a vertical video, let's set this"
+  ],
+  [
+   507.1,
+   "to 9 by 16. And then over here is where"
+  ],
+  [
+   510.3,
+   "we would set the duration. Again, we are"
+  ],
+  [
+   511.9,
+   "going to set prompt enhance to off."
+  ],
+  [
+   514.2,
+   "Here's where we would select the frame"
+  ],
+  [
+   515.7,
+   "rate. And that's pretty much it. And"
+  ],
+  [
+   517.2,
+   "then if you expand the workflow, again,"
+  ],
+  [
+   519.4,
+   "it looks the same as the text-to-image"
+  ],
+  [
+   521.1,
+   "workflow. So, here is where we have the"
+  ],
+  [
+   522.7,
+   "optional prompt enhancer, which we have"
+  ],
+  [
+   525.0,
+   "disabled. First, it runs the video"
+  ],
+  [
+   527.3,
+   "through a single low-resolution pass."
+  ],
+  [
+   529.6,
+   "And then it uses the upscaler to"
+  ],
+  [
+   531.6,
+   "basically upscale the video to our"
+  ],
+  [
+   533.8,
+   "desired resolution. And that's pretty"
+  ],
+  [
+   535.7,
+   "much it. Let's press run. All right, so"
+  ],
+  [
+   538.2,
+   "again, that was incredibly quick. That"
+  ],
+  [
+   540.4,
+   "only took like 20 seconds. And here's"
+  ],
+  [
+   543.2,
+   "the result."
+  ],
+  [
+   547.6,
+   ">> [music and singing]"
+  ],
+  [
+   548.9,
+   ">> Very nice. So, that is image-to-video."
+  ],
+  [
+   551.5,
+   "Next, let's go over the final workflow."
+  ],
+  [
+   553.0,
+   "So, again, I'm going to click on"
+  ],
+  [
+   554.0,
+   "templates and then at the top here, type"
+  ],
+  [
+   556.0,
+   "in LCX 2.5. And then let's click on this"
+  ],
+  [
+   559.0,
+   "first frame, last frame workflow. So,"
+  ],
+  [
+   561.5,
+   "again, similar to the last"
+  ],
+  [
+   562.8,
+   "image-to-video workflow, but here we are"
+  ],
+  [
+   565.0,
+   "going to enter one image for the first"
+  ],
+  [
+   566.6,
+   "frame and one image for the last frame."
+  ],
+  [
+   569.0,
+   "First, for each model, let me select my"
+  ],
+  [
+   570.8,
+   "downloaded model as before. So, I'm"
+  ],
+  [
+   573.2,
+   "going to do that really quickly. And"
+  ],
+  [
+   575.2,
+   "then afterwards, again, we are going to"
+  ],
+  [
+   576.7,
+   "set prompt enhance to false. Let's set"
+  ],
+  [
+   578.8,
+   "the duration to five and for the width"
+  ],
+  [
+   581.7,
+   "and height, let's just leave it at this."
+  ],
+  [
+   583.7,
+   "And then let me upload an image for the"
+  ],
+  [
+   585.8,
+   "first frame and I'm going to upload this"
+  ],
+  [
+   588.2,
+   "image for the last frame. All right, so"
+  ],
+  [
+   589.9,
+   "we have these two images. So let me"
+  ],
+  [
+   592.0,
+   "write this prompt. So it's going to be a"
+  ],
+  [
+   593.9,
+   "fast zoom through the city and then"
+  ],
+  [
+   596.1,
+   "ending with this frame. If we expand the"
+  ],
+  [
+   598.0,
+   "workflow, it's the same as before. Here"
+  ],
+  [
+   600.4,
+   "at the top is the optional prompt"
+  ],
+  [
+   601.9,
+   "enhancer which we disabled. Now"
+  ],
+  [
+   603.7,
+   "interestingly for here there is no first"
+  ],
+  [
+   606.3,
+   "pass at low resolution and then plugging"
+  ],
+  [
+   608.0,
+   "it through the upscaler. There's no"
+  ],
+  [
+   610.0,
+   "upscaler present in this workflow. So"
+  ],
+  [
+   612.2,
+   "first frame last frame might take a bit"
+  ],
+  [
+   613.9,
+   "longer than the previous workflows."
+  ],
+  [
+   616.0,
+   "Anyway, let's press run and see what we"
+  ],
+  [
+   618.5,
+   "get. All right, so that took around 30"
+  ],
+  [
+   621.4,
+   "seconds, which is 10 seconds more than"
+  ],
+  [
+   624.0,
+   "just an image to video workflow, but"
+  ],
+  [
+   625.7,
+   "still very manageable. That's what I"
+  ],
+  [
+   627.2,
+   "love about LTX is that this is like two"
+  ],
+  [
+   629.4,
+   "to three times faster than MiniMax H3."
+  ],
+  [
+   631.8,
+   "Anyway, here is our results."
+  ],
+  [
+   638.0,
+   "Now the awesome thing about LTX 2.5 is"
+  ],
+  [
+   640.6,
+   "that this is compatible with previous"
+  ],
+  [
+   643.1,
+   "LTX 2 Laura's. If you're not familiar"
+  ],
+  [
+   645.5,
+   "with the term Laura, this is basically"
+  ],
+  [
+   647.0,
+   "like a fine-tuned model by the community"
+  ],
+  [
+   649.3,
+   "which can help you generate a certain"
+  ],
+  [
+   651.0,
+   "character or action or style or effect."
+  ],
+  [
+   654.3,
+   "For example, we have a Laura for fantasy"
+  ],
+  [
+   657.0,
+   "realism. We have this Laura for better"
+  ],
+  [
+   659.3,
+   "motion. We have this Laura for a K-pop"
+  ],
+  [
+   661.6,
+   "dance. We have this Laura for"
+  ],
+  [
+   663.6,
+   "transforming into a creature, I guess,"
+  ],
+  [
+   665.6,
+   "or we have this retro 90s anime style"
+  ],
+  [
+   668.4,
+   "Laura. In fact, let me download this and"
+  ],
+  [
+   670.4,
+   "show you how to load it into LTX 2.5. So"
+  ],
+  [
+   673.3,
+   "I'm going to click on download here and"
+  ],
+  [
+   675.0,
+   "this goes in ComfyUI in models and then"
+  ],
+  [
+   677.8,
+   "Laura's. Let's click save. All right,"
+  ],
+  [
+   680.0,
+   "afterwards let me open up a text to"
+  ],
+  [
+   682.4,
+   "video workflow so I can show you how to"
+  ],
+  [
+   684.5,
+   "generate a simple video with this retro"
+  ],
+  [
+   686.9,
+   "anime Laura. So for my prompt, I'm going"
+  ],
+  [
+   689.0,
+   "to write anime style a girl walking"
+  ],
+  [
+   690.8,
+   "through a regular street in Tokyo."
+  ],
+  [
+   692.8,
+   "Pretty simple prompt. And then, if we"
+  ],
+  [
+   694.7,
+   "expand the workflow, we basically need"
+  ],
+  [
+   696.7,
+   "to add the Laura after this diffusion"
+  ],
+  [
+   699.3,
+   "model. So, let me double-click anywhere"
+  ],
+  [
+   701.0,
+   "on the interface, and then search for"
+  ],
+  [
+   703.1,
+   "Laura. There are various load Laura"
+  ],
+  [
+   705.5,
+   "nodes you can choose. I'm just going to"
+  ],
+  [
+   707.0,
+   "go with the simplest one, which is load"
+  ],
+  [
+   708.6,
+   "Laura by comfy, and let's set this"
+  ],
+  [
+   710.8,
+   "somewhere here. And here is where I can"
+  ],
+  [
+   713.0,
+   "select the retro anime Laura, which I"
+  ],
+  [
+   715.4,
+   "just downloaded. And then, for the"
+  ],
+  [
+   716.7,
+   "strength, this is how much influence you"
+  ],
+  [
+   718.1,
+   "want the Laura to have on your"
+  ],
+  [
+   719.3,
+   "generation. Let's set this to something"
+  ],
+  [
+   721.2,
+   "like 90%. So, basically, we need to"
+  ],
+  [
+   724.1,
+   "connect this Laura to this load"
+  ],
+  [
+   726.4,
+   "diffusion model, and then whatever goes"
+  ],
+  [
+   728.5,
+   "after it. So, this goes all the way to"
+  ],
+  [
+   731.0,
+   "this model input over here, as well as"
+  ],
+  [
+   734.0,
+   "this model input over here."
+  ],
+  [
+   736.2,
+   "Now, for most Lauras, it also requires a"
+  ],
+  [
+   739.0,
+   "trigger word. So, for example, this"
+  ],
+  [
+   741.6,
+   "retro anime Laura requires one of these"
+  ],
+  [
+   743.8,
+   "trigger words, depending on, you know,"
+  ],
+  [
+   745.1,
+   "what type of retro anime you want to"
+  ],
+  [
+   746.8,
+   "generate. So, let's try this Akira one."
+  ],
+  [
+   749.3,
+   "I'm going to copy this, and then back to"
+  ],
+  [
+   750.9,
+   "our workflow. For my prompt, I'm also"
+  ],
+  [
+   753.4,
+   "going to input this trigger word. And"
+  ],
+  [
+   755.8,
+   "that's pretty much it. Let's press run."
+  ],
+  [
+   757.9,
+   "All right, here's our result."
+  ],
+  [
+   764.4,
+   "It does look like retro anime style. So,"
+  ],
+  [
+   766.7,
+   "that's how you can load a Laura onto"
+  ],
+  [
+   768.7,
+   "your workflow. All right, now, like I"
+  ],
+  [
+   770.2,
+   "said, the official page says that the"
+  ],
+  [
+   772.6,
+   "minimum VRAM is 16 GB. Even if you use"
+  ],
+  [
+   775.5,
+   "the int8 conv rot model, this is like 22"
+  ],
+  [
+   778.4,
+   "GB in size. So, what if you have even"
+  ],
+  [
+   781.1,
+   "lower VRAM? Well, fortunately, the"
+  ],
+  [
+   782.9,
+   "community has already created more"
+  ],
+  [
+   785.4,
+   "compressed GGUF versions of LTX 2.5. I"
+  ],
+  [
+   789.1,
+   "recommend this one by Abby Ray. So, I'll"
+  ],
+  [
+   791.5,
+   "link to this page in the description"
+  ],
+  [
+   793.0,
+   "below. And if you click on files and"
+  ],
+  [
+   794.8,
+   "versions, note that they've released"
+  ],
+  [
+   796.6,
+   "GGUFs of various compressions. The"
+  ],
+  [
+   798.7,
+   "smallest one, Q3 small, is only 12.6 GB"
+  ],
+  [
+   802.9,
+   "in size. So, this would likely fit"
+  ],
+  [
+   805.2,
+   "within 12 GB of VRAM. So, let me just"
+  ],
+  [
+   807.7,
+   "show you an example downloading the"
+  ],
+  [
+   809.6,
+   "smallest one. I'm going to click on"
+  ],
+  [
+   811.0,
+   "download, and this goes in ComfyUI in"
+  ],
+  [
+   813.7,
+   "models, and then in unit. Let's click"
+  ],
+  [
+   816.3,
+   "save. Afterwards, back in our ComfyUI,"
+  ],
+  [
+   818.6,
+   "you can run this GGUF with any of the"
+  ],
+  [
+   821.2,
+   "workflows. Let me just show you a simple"
+  ],
+  [
+   823.3,
+   "text-to-video example. Now, we just need"
+  ],
+  [
+   825.3,
+   "to change one thing in this workflow,"
+  ],
+  [
+   827.3,
+   "which is if you expand the workflow over"
+  ],
+  [
+   829.6,
+   "here, instead of load diffusion model,"
+  ],
+  [
+   831.4,
+   "we need to replace this node with the"
+  ],
+  [
+   833.6,
+   "unit loader. So, let me double-click"
+  ],
+  [
+   835.8,
+   "anywhere on the interface, and then"
+  ],
+  [
+   837.4,
+   "search for unit, and we need to use this"
+  ],
+  [
+   839.8,
+   "one, unit loader GGUF. So, let's click"
+  ],
+  [
+   843.1,
+   "on this and place it here. Now, a nice"
+  ],
+  [
+   845.2,
+   "trick you can do to take the same"
+  ],
+  [
+   846.7,
+   "connections and drag it onto this new"
+  ],
+  [
+   848.8,
+   "node is to hold down shift and then"
+  ],
+  [
+   851.6,
+   "click on the connections and then move"
+  ],
+  [
+   853.6,
+   "it over here. And then, I'm going to do"
+  ],
+  [
+   855.2,
+   "the same for this one, and that's pretty"
+  ],
+  [
+   857.8,
+   "much it. Now, let me get rid of this"
+  ],
+  [
+   860.3,
+   "load diffusion model node. I can just"
+  ],
+  [
+   862.4,
+   "press Ctrl B to bypass this, and then if"
+  ],
+  [
+   864.6,
+   "I escape to go back to the parent"
+  ],
+  [
+   866.7,
+   "workflow, here for this model field, I"
+  ],
+  [
+   869.1,
+   "can click on the drop-down and select my"
+  ],
+  [
+   871.4,
+   "newly downloaded unit GGUF. And that's"
+  ],
+  [
+   874.5,
+   "pretty much it. So, let's click run."
+  ],
+  [
+   877.2,
+   "And here's our result."
+  ],
+  [
+   883.8,
+   "As you can see, even the smallest Q3"
+  ],
+  [
+   886.0,
+   "version isn't too bad. So, that's how"
+  ],
+  [
+   888.0,
+   "you can run LTX 2.5 with potentially"
+  ],
+  [
+   890.4,
+   "even lower VRAM. So, we've covered all"
+  ],
+  [
+   892.7,
+   "the basics already. We covered"
+  ],
+  [
+   894.1,
+   "text-to-video, image-to-video, first"
+  ],
+  [
+   895.7,
+   "frame, last frame, how to load LoRAs,"
+  ],
+  [
+   897.4,
+   "how to use GGUFs. Here are some more"
+  ],
+  [
+   899.8,
+   "advanced stuff. So, this LTX upscaler"
+  ],
+  [
+   902.4,
+   "can also be used with other models. For"
+  ],
+  [
+   904.9,
+   "example, we can first generate a video"
+  ],
+  [
+   906.7,
+   "using Minimax, and then link it through"
+  ],
+  [
+   909.6,
+   "the LTX 2.5 upscaler to make this even"
+  ],
+  [
+   912.7,
+   "higher resolution. Now, it's hit or miss"
+  ],
+  [
+   914.7,
+   "at times. Sometimes the upscaler is not"
+  ],
+  [
+   916.8,
+   "really good, especially if you need to"
+  ],
+  [
+   918.4,
+   "upscale high action scenes, but for like"
+  ],
+  [
+   920.5,
+   "slow moving shots, then it is pretty"
+  ],
+  [
+   922.2,
+   "decent. It's a bit too technical for"
+  ],
+  [
+   924.3,
+   "this video, but if you're interested, I"
+  ],
+  [
+   926.4,
+   "will link to this workflow by this user"
+  ],
+  [
+   929.2,
+   "in the description below. Another"
+  ],
+  [
+   931.1,
+   "powerful feature is this LTX director"
+  ],
+  [
+   933.9,
+   "node. This is basically a mini video"
+  ],
+  [
+   936.2,
+   "editor inside ComfyUI, so you can"
+  ],
+  [
+   938.5,
+   "combine different workflows together"
+  ],
+  [
+   940.8,
+   "like text to video, image to video,"
+  ],
+  [
+   942.4,
+   "first frame, last frame, or even custom"
+  ],
+  [
+   944.3,
+   "audio, and you can generate multiple"
+  ],
+  [
+   946.1,
+   "clips and stitch them together. Now,"
+  ],
+  [
+   948.4,
+   "this was previously designed for LTX"
+  ],
+  [
+   950.7,
+   "2.3, but this also works with LTX 2.5."
+  ],
+  [
+   954.2,
+   "Again, this is very technical and beyond"
+  ],
+  [
+   955.8,
+   "the scope of this tutorial, but if"
+  ],
+  [
+   957.4,
+   "you're interested, I will link to this"
+  ],
+  [
+   959.6,
+   "GitHub repo by What Dreams Cost, which"
+  ],
+  [
+   961.9,
+   "contain all the instructions on how to"
+  ],
+  [
+   963.8,
+   "download and set up LTX director."
+  ],
+  [
+   965.8,
+   "Anyway, that sums up my tutorial on LTX"
+  ],
+  [
+   968.4,
+   "2.5. This is incredibly efficient and"
+  ],
+  [
+   971.2,
+   "definitely the fastest video generator"
+  ],
+  [
+   973.2,
+   "out there. This can do long videos and"
+  ],
+  [
+   975.4,
+   "even handle 4K resolution. There's"
+  ],
+  [
+   977.7,
+   "already a ton of lower support for this,"
+  ],
+  [
+   979.8,
+   "so you can generate a ton of things with"
+  ],
+  [
+   981.8,
+   "this. Let me know in the comments what"
+  ],
+  [
+   983.2,
+   "you think of this. If you run into any"
+  ],
+  [
+   984.8,
+   "errors with the installation, welcome to"
+  ],
+  [
+   986.8,
+   "copy and paste the exact error message"
+  ],
+  [
+   988.9,
+   "that you see in the comments below and"
+  ],
+  [
+   990.4,
+   "I'll try to help you troubleshoot as"
+  ],
+  [
+   992.1,
+   "much as possible. As always, I will be"
+  ],
+  [
+   994.8,
+   "on the lookout for the top AI news and"
+  ],
+  [
+   997.5,
+   "tools to share with you. So, if you"
+  ],
+  [
+   999.4,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1001.3,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1003.4,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1006.0,
+   "happening in the world of AI every week."
+  ],
+  [
+   1007.9,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1010.3,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1012.5,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   1014.8,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1017.6,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1019.5,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1021.5,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1023.5,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Minimax H3 vs LTX 2.5",
    "links": [
     "https://youtu.be/62HSUsS0ypo?t=880"
    ],
-   "start": null,
-   "end": null,
+   "start": 84,
+   "end": 159,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "For me on my computer, it's more than two times faster than MiniMax H3. Plus, the nice thing about this is it supports existing LTX 2 LORAs. And there are already a ton of LORAs available that were created by the community that can help you generate different styles or different effects, etc. So, this can be very powerful and flexible. Now, of course, a ton of you are wondering how this compares to MiniMax H3. I did a ton of direct comparisons in my last video, so I'll link to this in the description below if you want to check it out. So, next, let's go over how to install and use LTX 2.5. Here it says the minimum VRAM is 16 GB, but with some optimization, which I'll show you later in the video, you could also potentially run this with 12 GB or less. Now, for this tutorial, we are going to use ComfyUI, which is the most popular platform for running open-source image and video generators offline. So, I'm going to assume you already have ComfyUI installed. If you don't, definitely see this video first for a full installation tutorial. All right, the first thing you need to do is to update ComfyUI to the latest version in order to see the workflows. So, in your root ComfyUI folder, simply click into the update folder, and then click on update comfyui.bat. And this will proceed to update Comfy to the latest version. And then afterwards, it says press any key to continue, so let's press any key to"
   },
   {
    "name": "Comfy workflow",
    "links": [
     "https://docs.comfy.org/tutorials/video/ltx/ltx-2-5"
    ],
-   "start": null,
-   "end": null,
+   "start": 142,
+   "end": 217,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Latest version in order to see the workflows. So, in your root ComfyUI folder, simply click into the update folder, and then click on update comfyui.bat. And this will proceed to update Comfy to the latest version. And then afterwards, it says press any key to continue, so let's press any key to exit out of this. And then next, we can start up ComfyUI. So, let me start it up. All right, afterwards, in your ComfyUI, on the left sidebar, simply click on templates, and then search for LTX 2.5. And you should see this. And if for whatever reason you don't see this workflow in your templates, I'll also link to this page where if you scroll down a bit, here it contains the workflow, which you can manually download and drag and drop onto your interface. Now, there are several pro workflows with this crown icon. These are paid. This connects to their cloud service. So, what we're going to use instead are the free and offline ones, which are over here. So, let's first go over text-to-video. After we open this up, it's going to show us several errors. Specifically, we are missing some models. So, let's proceed to download all the models first. So, I'm going to link to this page in the description below. We need to download several of these files. So, first, let's click into diffusion models, and then here is where you can download either a dev model or a distilled model. Now, the dev model requires around 20 to 30 steps"
   },
   {
    "name": "LTX models",
    "links": [
     "https://huggingface.co/Lightricks/LTX-2.5"
    ],
-   "start": null,
-   "end": null,
+   "start": 198,
+   "end": 273,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Specifically, we are missing some models. So, let's proceed to download all the models first. So, I'm going to link to this page in the description below. We need to download several of these files. So, first, let's click into diffusion models, and then here is where you can download either a dev model or a distilled model. Now, the dev model requires around 20 to 30 steps to run one generation, so it's a bit slower. I would not recommend using this to generate videos. This is more for training LoRAs. So, if you just want to generate videos, it's better to go with a distilled model, which can generate a video in just like four to six steps. Now, within the distilled LoRAs, there are different compressed versions. The full BF16 one is 42 GB in size, which will likely not fit for most of you. We also have a INT8 ComfyUI version, which is 22 GB. This should probably fit comfortably with like 16 GB of VRAM with some optimization. Or, if you have the right GPU, you can also go for this FP4 one, which is only 19 GB. For me, I'm going to download this INT8 one, so let's press download. And this goes into ComfyUI in models, and then diffusion models. Let's click save. All right, afterwards, let's go back to the root folder, and then we also need to click on this latent upscale model, and let's download this spatial upscaler, which is"
   },
   {
    "name": "Minimax + LTX upscaler",
@@ -95,7 +2008,7 @@
    "start": 900,
    "end": 932,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Can also be used with other models. For example, we can first generate a video using Minimax, and then link it through the LTX 2.5 upscaler to make this even higher resolution. Now, it's hit or miss at times. Sometimes the upscaler is not really good, especially if you need to upscale high action scenes, but for like slow moving shots, then it is pretty decent. It's a bit too technical for this video, but if you're interested, I will link to this workflow by this user in the description below. Another powerful feature is this LTX director"
   },
   {
    "name": "LTX Director",
@@ -105,7 +2018,81 @@
    "start": 932,
    "end": 1024,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is basically a mini video editor inside ComfyUI, so you can combine different workflows together like text to video, image to video, first frame, last frame, or even custom audio, and you can generate multiple clips and stitch them together. Now, this was previously designed for LTX 2.3, but this also works with LTX 2.5. Again, this is very technical and beyond the scope of this tutorial, but if you're interested, I will link to this GitHub repo by What Dreams Cost, which contain all the instructions on how to download and set up LTX director. Anyway, that sums up my tutorial on LTX 2.5. This is incredibly efficient and definitely the fastest video generator out there. This can do long videos and even handle 4K resolution. There's already a ton of lower support for this, so you can generate a ton of things with this. Let me know in the comments what you think of this. If you run into any errors with the installation, welcome to copy and paste the exact error message that you see in the comments below and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381554,
+  "results": [
+   {
+    "does": "Compares the LTX 2.5 video generator against MiniMax H3 for speed and quality.",
+    "said": "Says LTX 2.5 is more than twice as fast as MiniMax H3 on his computer, supports existing LTX 2 LoRAs for styles/effects, needs 16GB VRAM minimum but can run on 12GB with optimization.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "video comparison",
+     "ltx-2.5",
+     "minimax-h3",
+     "loras"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Provides ComfyUI workflows for Lightricks LTX-2.5 open-weights video model including text-to-video, image-to-video, first-last-frame, DFR, multishot, synced audio and 4K HDR.",
+    "said": "Says update ComfyUI via update_comfyui.bat, then open Templates and search LTX 2.5, or manually download and drag workflow; avoid crown pro paid cloud workflows and use free offline ones.",
+    "category": "Video",
+    "tags": [
+     "comfyui",
+     "text-to-video",
+     "image-to-video",
+     "ltx-2.5",
+     "workflow",
+     "synced-audio"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Lightricks LTX-2.5 image-to-video model weights for download and local generation, with dev and distilled variants in multiple quantized sizes.",
+    "said": "Says dev model needs 20-30 steps and is for LoRA training, while distilled generates in 4-6 steps; recommends INT8 22GB for 16GB VRAM, notes BF16 42GB and FP4 19GB options.",
+    "category": "Video",
+    "tags": [
+     "image-to-video",
+     "ltx-2.5",
+     "distilled-model",
+     "quantized",
+     "hugging-face",
+     "loras"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "ComfyUI workflow that upscales videos generated by MiniMax H3 or other models using LTX 2.5 upscaler to higher resolution.",
+    "said": "Says it is hit or miss, poor for high-action scenes but pretty decent for slow-moving shots, and too technical for this video so he links the workflow.",
+    "category": "Video",
+    "tags": [
+     "video-upscaler",
+     "comfyui",
+     "ltx-2.5",
+     "minimax-h3",
+     "workflow"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Custom ComfyUI nodes providing LTX Director, a mini video editor to combine text-to-video, image-to-video, first/last frame and custom audio clips and stitch them.",
+    "said": "Says it was designed for LTX 2.3 but also works with LTX 2.5, is very technical and beyond this tutorial, and links the GitHub repo with setup instructions.",
+    "category": "Video",
+    "tags": [
+     "video-editor",
+     "comfyui",
+     "ltx-director",
+     "text-to-video",
+     "image-to-video",
+     "custom-nodes"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

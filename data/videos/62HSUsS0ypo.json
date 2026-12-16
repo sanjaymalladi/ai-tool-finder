@@ -129,8 +129,4853 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/62HSUsS0ypo/hqdefault.jpg",
  "view_count": 160183,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.3,
+   "absolutely exhausting. Deep Seek"
+  ],
+  [
+   5.9,
+   "releases their latest model. XAI also"
+  ],
+  [
+   8.5,
+   "releases their best model Grok 4.6, and"
+  ],
+  [
+   11.0,
+   "then ZAI also drops their latest and"
+  ],
+  [
+   14.0,
+   "best model GLM 5.3, which is the best"
+  ],
+  [
+   16.8,
+   "open-source model you can use right now."
+  ],
+  [
+   18.7,
+   "Google also releases their best and"
+  ],
+  [
+   20.8,
+   "fastest model Gemini 3.7. We have not"
+  ],
+  [
+   23.7,
+   "one, but two state-of-the-art"
+  ],
+  [
+   25.4,
+   "open-source video models. We also have a"
+  ],
+  [
+   27.8,
+   "new state-of-the-art open-source music"
+  ],
+  [
+   30.2,
+   "generator, which is so tiny it can even"
+  ],
+  [
+   32.2,
+   "fit on most low-end GPUs. Alibaba"
+  ],
+  [
+   35.2,
+   "releases by far the best medium-sized"
+  ],
+  [
+   37.7,
+   "model you can use offline, Qwen 3.8 27B."
+  ],
+  [
+   41.1,
+   "We have a new state-of-the-art"
+  ],
+  [
+   42.4,
+   "text-to-speech generator, and a lot"
+  ],
+  [
+   44.6,
+   "more. Let's jump right in. First up, we"
+  ],
+  [
+   47.2,
+   "have a new open-source video editor"
+  ],
+  [
+   49.1,
+   "called Joy AI Video Edit. This can edit"
+  ],
+  [
+   52.4,
+   "existing videos just with a prompt in"
+  ],
+  [
+   54.4,
+   "natural language, and this thing is"
+  ],
+  [
+   56.2,
+   "blazing fast. First of all, here are"
+  ],
+  [
+   58.3,
+   "some examples. For example, we can take"
+  ],
+  [
+   60.3,
+   "this input video and transform their"
+  ],
+  [
+   62.6,
+   "outfits and the setting into a castle"
+  ],
+  [
+   65.0,
+   "aristocratic style. Or we can easily"
+  ],
+  [
+   67.6,
+   "specify which characters to remove in a"
+  ],
+  [
+   70.1,
+   "video, and it's able to seamlessly fill"
+  ],
+  [
+   72.5,
+   "in the background. Or we can turn all"
+  ],
+  [
+   74.5,
+   "these dogs white and add party hats, and"
+  ],
+  [
+   76.7,
+   "also turn the sunglasses from this one"
+  ],
+  [
+   79.2,
+   "dog into hot pink. The awesome thing"
+  ],
+  [
+   81.3,
+   "about this is this also allows you to"
+  ],
+  [
+   84.0,
+   "edit videos in pretty much real time."
+  ],
+  [
+   86.2,
+   "So, here's a demo of this real-time"
+  ],
+  [
+   88.1,
+   "interface where this person is like"
+  ],
+  [
+   90.4,
+   "swapping the outfit, and as you can see"
+  ],
+  [
+   92.6,
+   "the latency is just like around a"
+  ],
+  [
+   94.4,
+   "second. So, this is incredibly fast. And"
+  ],
+  [
+   96.9,
+   "as you can see from this video editing"
+  ],
+  [
+   98.8,
+   "benchmark, the quality of its edits are"
+  ],
+  [
+   101.4,
+   "as good as Bernini R or even the"
+  ],
+  [
+   103.3,
+   "closed-source Kling 3 Omni, but you can"
+  ],
+  [
+   105.5,
+   "see this can process things way faster."
+  ],
+  [
+   108.0,
+   "In terms of the specs of this, this is a"
+  ],
+  [
+   109.8,
+   "16-billion-parameter multimodal"
+  ],
+  [
+   112.0,
+   "diffusion transformer model, and this"
+  ],
+  [
+   113.9,
+   "can generate 720p videos at over 30"
+  ],
+  [
+   116.8,
+   "frames per second. And this is actually"
+  ],
+  [
+   118.6,
+   "an auto regressive diffusion model,"
+  ],
+  [
+   120.8,
+   "which means it's designed to process the"
+  ],
+  [
+   122.7,
+   "video chunk by chunk. The nice thing is"
+  ],
+  [
+   124.8,
+   "they've released the weights to this"
+  ],
+  [
+   126.1,
+   "already, and it's under the Apache 2"
+  ],
+  [
+   127.9,
+   "license, which has very minimal"
+  ],
+  [
+   129.4,
+   "restrictions. You can even use this for"
+  ],
+  [
+   131.2,
+   "commercial purposes. So, on this page,"
+  ],
+  [
+   133.3,
+   "it contains all the instructions on how"
+  ],
+  [
+   135.2,
+   "to download and run this. And if you"
+  ],
+  [
+   137.0,
+   "inspect the video model, this is 32.5 GB"
+  ],
+  [
+   140.7,
+   "in size, so you do need a high-end GPU"
+  ],
+  [
+   143.0,
+   "to run this. If you're interested in"
+  ],
+  [
+   144.8,
+   "reading further, I'll link to this main"
+  ],
+  [
+   146.8,
+   "page in the description below. Also this"
+  ],
+  [
+   149.1,
+   "week, Tencent releases a very useful AI"
+  ],
+  [
+   151.3,
+   "called Scope. This basically gives AI"
+  ],
+  [
+   153.8,
+   "video models much better control over"
+  ],
+  [
+   156.4,
+   "camera movement. You see, how this works"
+  ],
+  [
+   158.2,
+   "is you would give it an input image plus"
+  ],
+  [
+   160.4,
+   "a camera path. And it can generate a"
+  ],
+  [
+   162.5,
+   "video that follows that camera movement"
+  ],
+  [
+   165.1,
+   "consistently. So, here are some"
+  ],
+  [
+   166.5,
+   "examples. Here's a pullback and rise"
+  ],
+  [
+   168.8,
+   "example with the same input image. And"
+  ],
+  [
+   171.5,
+   "then also using the same image, here is"
+  ],
+  [
+   173.5,
+   "a push sweep example. Or instead, here's"
+  ],
+  [
+   176.2,
+   "an S curve reveal. Again, you can see"
+  ],
+  [
+   178.2,
+   "the camera movement reference in the"
+  ],
+  [
+   180.1,
+   "bottom corner. Here's another example of"
+  ],
+  [
+   182.0,
+   "a crane up. Or instead, we can take the"
+  ],
+  [
+   184.0,
+   "same image and then have it dolly in."
+  ],
+  [
+   186.7,
+   "So, a very useful framework if you want"
+  ],
+  [
+   188.8,
+   "to control the exact camera movement by"
+  ],
+  [
+   191.5,
+   "specifying a path. At the top here,"
+  ],
+  [
+   193.5,
+   "they've already released the code to"
+  ],
+  [
+   195.0,
+   "this. So, if you scroll down a bit here,"
+  ],
+  [
+   196.9,
+   "it contains all the instructions on how"
+  ],
+  [
+   198.7,
+   "to download and run this locally on your"
+  ],
+  [
+   200.6,
+   "computer. Note that this is based off of"
+  ],
+  [
+   202.7,
+   "12.2 and Diff Singer Studio. And it's"
+  ],
+  [
+   205.2,
+   "under the Apache 2 license, which has"
+  ],
+  [
+   206.9,
+   "very minimal restrictions. If you're"
+  ],
+  [
+   208.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   210.2,
+   "to this main page in the description"
+  ],
+  [
+   212.1,
+   "below. Also this week, Deep Seek"
+  ],
+  [
+   214.1,
+   "releases their latest model Deep Seek V4"
+  ],
+  [
+   217.0,
+   "Pro August 13th. This is a massive 1.7"
+  ],
+  [
+   220.5,
+   "trillion parameter mixture of experts"
+  ],
+  [
+   222.3,
+   "model, and this is similar to the"
+  ],
+  [
+   224.1,
+   "previous Pro version, but they've also"
+  ],
+  [
+   226.2,
+   "added this D-Spark speculative decoding."
+  ],
+  [
+   228.9,
+   "If you're not familiar with D-Spark,"
+  ],
+  [
+   230.8,
+   "it's a pretty big deal. I already did a"
+  ],
+  [
+   232.6,
+   "full explainer video on it, so see this"
+  ],
+  [
+   234.8,
+   "video to learn more. Anyway, as you can"
+  ],
+  [
+   236.7,
+   "see, this latest V4 Pro version even"
+  ],
+  [
+   240.0,
+   "performs as well as the leading open"
+  ],
+  [
+   242.2,
+   "models, GLM, Kimiko 3, as well as some"
+  ],
+  [
+   244.6,
+   "top closed models like Opus across all"
+  ],
+  [
+   247.2,
+   "these different knowledge and agentic"
+  ],
+  [
+   249.2,
+   "coding benchmarks, including Humanity's"
+  ],
+  [
+   251.3,
+   "Last Exam, Terminal Bench, DeepSue, etc."
+  ],
+  [
+   254.3,
+   "Now, if you look at this independent"
+  ],
+  [
+   255.8,
+   "leaderboard by Artificial Analysis, then"
+  ],
+  [
+   257.6,
+   "you can see that DeepSeek V4 is over"
+  ],
+  [
+   259.9,
+   "here, so slightly below the open Kimiko"
+  ],
+  [
+   262.6,
+   "3 and tied with GLM 5.2. Still a few"
+  ],
+  [
+   266.6,
+   "points behind the leading closed models"
+  ],
+  [
+   268.6,
+   "like GPT and Grok 4.6. However, if you"
+  ],
+  [
+   271.6,
+   "look at the cost of this, here is where"
+  ],
+  [
+   273.8,
+   "DeepSeek V4 just destroys its"
+  ],
+  [
+   276.4,
+   "competition. You can see that at just 6"
+  ],
+  [
+   278.6,
+   "cents per task, this is way cheaper than"
+  ],
+  [
+   281.3,
+   "Kimiko 3 as well as GPT 5.6 and the"
+  ],
+  [
+   284.3,
+   "ridiculously overpriced Claude models."
+  ],
+  [
+   286.7,
+   "So, in terms of intelligence versus"
+  ],
+  [
+   288.4,
+   "price, this is actually the best model"
+  ],
+  [
+   290.8,
+   "to use. Here's a chart mapping out"
+  ],
+  [
+   292.6,
+   "intelligence versus cost, and ideally"
+  ],
+  [
+   295.3,
+   "you want to be in this upper left"
+  ],
+  [
+   297.0,
+   "corner, and as you can see, DeepSeek V4"
+  ],
+  [
+   298.9,
+   "is like the only model that's really"
+  ],
+  [
+   300.7,
+   "within this quadrant. Now, at 1.7"
+  ],
+  [
+   303.4,
+   "trillion parameters, this model is quite"
+  ],
+  [
+   305.3,
+   "huge, so the total size of the raw model"
+  ],
+  [
+   308.0,
+   "is 893 GB in size. You'll need to stack"
+  ],
+  [
+   311.3,
+   "like multiple accelerators to run this,"
+  ],
+  [
+   313.6,
+   "but because this is open source, the"
+  ],
+  [
+   315.4,
+   "community is already working on creating"
+  ],
+  [
+   317.9,
+   "more quantized and compressed versions"
+  ],
+  [
+   320.0,
+   "of this that can run with lower memory."
+  ],
+  [
+   321.7,
+   "So, for example, Unsloth will likely"
+  ],
+  [
+   323.8,
+   "release some GGUFs of this very soon."
+  ],
+  [
+   326.2,
+   "Now, in addition to this new V4 Pro"
+  ],
+  [
+   329.1,
+   "model, DeepSeek also finally releases"
+  ],
+  [
+   332.0,
+   "their own harness called DeepSeek"
+  ],
+  [
+   333.8,
+   "Harness. If you're not familiar with the"
+  ],
+  [
+   335.5,
+   "term harness, this is basically like a"
+  ],
+  [
+   337.4,
+   "framework that orchestrates an agentic"
+  ],
+  [
+   339.6,
+   "model. For example, Claude Code would be"
+  ],
+  [
+   341.8,
+   "the harness for Claude, or Codex would"
+  ],
+  [
+   344.0,
+   "be the harness for GPT. And well, in the"
+  ],
+  [
+   346.2,
+   "past, DeepSeek had lacked their own"
+  ],
+  [
+   348.5,
+   "harness. So, you had to use it in some"
+  ],
+  [
+   350.5,
+   "other third-party frameworks like Hermes"
+  ],
+  [
+   352.6,
+   "or Open Claw. But, this week they"
+  ],
+  [
+   354.4,
+   "finally released their own harness. Now,"
+  ],
+  [
+   356.8,
+   "in general, it's best to use the harness"
+  ],
+  [
+   358.9,
+   "that's built by the same company as the"
+  ],
+  [
+   360.8,
+   "model. So, in the future, I would expect"
+  ],
+  [
+   363.2,
+   "that this would be the best harness to"
+  ],
+  [
+   365.2,
+   "use for DeepSeek models. Now, currently,"
+  ],
+  [
+   367.5,
+   "this is still in developer preview, and"
+  ],
+  [
+   369.4,
+   "it's iterating rapidly, so expect"
+  ],
+  [
+   371.4,
+   "compatibility breaking changes. But, if"
+  ],
+  [
+   373.4,
+   "you are interested in getting ahead"
+  ],
+  [
+   375.0,
+   "start and trying this out, here it"
+  ],
+  [
+   376.3,
+   "contains all the instructions on how to"
+  ],
+  [
+   378.6,
+   "download and run this. If you're"
+  ],
+  [
+   380.3,
+   "interested in reading further, I'll link"
+  ],
+  [
+   382.0,
+   "to this main page in the description"
+  ],
+  [
+   384.0,
+   "below. Also this week, xAI releases"
+  ],
+  [
+   386.8,
+   "their top model Grok 4.6. And this is a"
+  ],
+  [
+   390.4,
+   "big deal. They've actually caught up to"
+  ],
+  [
+   392.6,
+   "frontier. As you can see from this"
+  ],
+  [
+   394.3,
+   "artificial analysis intelligence index,"
+  ],
+  [
+   396.8,
+   "Grok 4.6 is just as good as the leading"
+  ],
+  [
+   399.8,
+   "GPT 5.6 Soul Max plus Claude Fable 5."
+  ],
+  [
+   403.3,
+   "For GDP val, which measures how well an"
+  ],
+  [
+   406.2,
+   "AI model performs on real professional"
+  ],
+  [
+   408.7,
+   "jobs that contribute to the economy, you"
+  ],
+  [
+   411.2,
+   "can see that Grok 4.6 even outperforms"
+  ],
+  [
+   413.5,
+   "Fable 5 and GPT 5.6. For Deep Swe, which"
+  ],
+  [
+   417.1,
+   "is a measure of agentic software"
+  ],
+  [
+   419.2,
+   "engineering capabilities, you can see"
+  ],
+  [
+   420.6,
+   "that it's still quite behind GPT 5.6."
+  ],
+  [
+   423.9,
+   "But, in terms of these other agentic"
+  ],
+  [
+   425.6,
+   "coding benchmarks, then it does seem to"
+  ],
+  [
+   427.9,
+   "do slightly better than GPT. Now, like"
+  ],
+  [
+   430.6,
+   "most frontier models out there, this is"
+  ],
+  [
+   432.3,
+   "trained on a wide range of agentic"
+  ],
+  [
+   434.6,
+   "reinforcement learning tasks, including"
+  ],
+  [
+   436.5,
+   "knowledge work, general coding, kernel"
+  ],
+  [
+   438.4,
+   "optimization, web dev, etc. And here it"
+  ],
+  [
+   440.8,
+   "says that it's particularly strong at"
+  ],
+  [
+   442.5,
+   "turning a vague idea into a working"
+  ],
+  [
+   444.8,
+   "first version, including interactive and"
+  ],
+  [
+   446.8,
+   "visual projects. It also appears to do"
+  ],
+  [
+   448.8,
+   "more self-checking during longer tasks,"
+  ],
+  [
+   450.8,
+   "meaning it can inspect its own work"
+  ],
+  [
+   452.5,
+   "before continuing. If you look at the"
+  ],
+  [
+   454.3,
+   "official artificial analysis"
+  ],
+  [
+   455.7,
+   "leaderboard, then you can see that Grok"
+  ],
+  [
+   457.0,
+   "4.6 is tied with GPT 5.6 and 1 point"
+  ],
+  [
+   460.7,
+   "above Chimera 3. It's speed is also"
+  ],
+  [
+   462.8,
+   "quite impressive. Not as fast as"
+  ],
+  [
+   464.8,
+   "DeepSeek-V4-Pro, but still faster than"
+  ],
+  [
+   467.7,
+   "GPT or the Claude models. The cost is"
+  ],
+  [
+   470.2,
+   "also very impressive. This is the same"
+  ],
+  [
+   472.1,
+   "as Qwen 1.5 3, which is cheaper than"
+  ],
+  [
+   474.1,
+   "GPT-5.6. So, a very cost-efficient"
+  ],
+  [
+   476.9,
+   "option at Frontier Intelligence. Now,"
+  ],
+  [
+   479.2,
+   "this is closed and paid. Here it says"
+  ],
+  [
+   481.2,
+   "Grok 4.6 is available in Cursor and Grok"
+  ],
+  [
+   483.8,
+   "Build, and also available via API and"
+  ],
+  [
+   486.5,
+   "other providers. If you're interested in"
+  ],
+  [
+   488.6,
+   "reading further, I'll link to this main"
+  ],
+  [
+   490.5,
+   "page in the description below. Now, last"
+  ],
+  [
+   492.8,
+   "week I mentioned that Alibaba announced"
+  ],
+  [
+   495.0,
+   "Qwen 3.8 Max, which is their massive 2.4"
+  ],
+  [
+   498.0,
+   "trillion parameter model, and this is"
+  ],
+  [
+   499.8,
+   "the first ever Max model, which they say"
+  ],
+  [
+   502.0,
+   "will be open source. Well, this week"
+  ],
+  [
+   504.1,
+   "they stuck to their word, and they"
+  ],
+  [
+   505.4,
+   "actually released the entire model. So,"
+  ],
+  [
+   507.8,
+   "this is a 2.4 trillion parameter"
+  ],
+  [
+   510.1,
+   "mixture-of-experts model. When you use"
+  ],
+  [
+   512.1,
+   "it, only 95 billion parameters are"
+  ],
+  [
+   514.1,
+   "active, so this is fairly efficient. And"
+  ],
+  [
+   516.1,
+   "if you look at all these agentic coding"
+  ],
+  [
+   517.8,
+   "benchmarks, as well as general"
+  ],
+  [
+   519.2,
+   "capabilities and knowledge, for most of"
+  ],
+  [
+   521.4,
+   "them, Qwen 3.8 Max does come close or"
+  ],
+  [
+   524.2,
+   "even match the performance of the"
+  ],
+  [
+   525.7,
+   "leading frontier closed models, which is"
+  ],
+  [
+   528.2,
+   "very impressive. If you look at this"
+  ],
+  [
+   530.0,
+   "leaderboard, you can see it's only two"
+  ],
+  [
+   531.8,
+   "points below Qwen 1.5 3, but it does"
+  ],
+  [
+   533.9,
+   "score better than DeepSeek-V4, and it's"
+  ],
+  [
+   536.1,
+   "edging very close to Claude and GPT-5.6."
+  ],
+  [
+   539.4,
+   "Now, this is open source, so you can"
+  ],
+  [
+   541.0,
+   "download it and run it for free locally"
+  ],
+  [
+   543.0,
+   "if you have the hardware, but if you"
+  ],
+  [
+   544.2,
+   "don't, you can also use it via their"
+  ],
+  [
+   545.7,
+   "API. And here's the cost per task, so it"
+  ],
+  [
+   548.8,
+   "does seem to be slightly more expensive"
+  ],
+  [
+   550.6,
+   "than Qwen 1.5, but still cheaper than"
+  ],
+  [
+   552.2,
+   "GPT and Claude. Now, at 2.4 trillion"
+  ],
+  [
+   555.2,
+   "parameters, this is a massive model at"
+  ],
+  [
+   557.8,
+   "4.8 terabytes in size. So, you're going"
+  ],
+  [
+   560.5,
+   "to need to stack like a ton of"
+  ],
+  [
+   562.3,
+   "accelerators to actually fit everything."
+  ],
+  [
+   564.5,
+   "But because this is open source, I'm"
+  ],
+  [
+   566.2,
+   "sure there's going to be more quantized"
+  ],
+  [
+   567.6,
+   "versions of this coming very soon. Still"
+  ],
+  [
+   569.7,
+   "though, props to the Alibaba team for"
+  ],
+  [
+   571.7,
+   "spending millions of dollars and a ton"
+  ],
+  [
+   573.8,
+   "of time and compute to train such a"
+  ],
+  [
+   575.6,
+   "massive model, and then just releasing"
+  ],
+  [
+   577.3,
+   "this intelligence for free. If you're"
+  ],
+  [
+   579.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   580.8,
+   "to this main page in the description"
+  ],
+  [
+   582.7,
+   "below. Also this week, Xiaomi releases a"
+  ],
+  [
+   585.2,
+   "really useful AI for creating audio"
+  ],
+  [
+   587.4,
+   "called Mod A Shang LM Gen. This allows"
+  ],
+  [
+   590.2,
+   "you to generate complete audio scenes"
+  ],
+  [
+   592.3,
+   "including things like speech, music,"
+  ],
+  [
+   594.6,
+   "sound effects, and environmental noises."
+  ],
+  [
+   596.5,
+   "So, here's a demo of some sound effects"
+  ],
+  [
+   598.4,
+   "with environmental noises."
+  ],
+  [
+   609.1,
+   "Very nice. The cool thing is this can"
+  ],
+  [
+   611.1,
+   "also generate music. Here's an example"
+  ],
+  [
+   612.9,
+   "of some music played by a brass quintet."
+  ],
+  [
+   617.7,
+   ">> [music]"
+  ],
+  [
+   624.2,
+   "[music]"
+  ],
+  [
+   625.9,
+   ">> Now this ain't a dedicated music"
+  ],
+  [
+   627.7,
+   "generator, so the quality isn't as good"
+  ],
+  [
+   629.7,
+   "as, you know, the best open music models"
+  ],
+  [
+   631.7,
+   "out there, but pretty impressive how"
+  ],
+  [
+   633.0,
+   "it's able to understand and also"
+  ],
+  [
+   634.9,
+   "generate music. Now, like I said, this"
+  ],
+  [
+   636.5,
+   "can also incorporate speech in its"
+  ],
+  [
+   638.6,
+   "generations. So, for example, we can"
+  ],
+  [
+   640.2,
+   "have a male voice describing the"
+  ],
+  [
+   641.6,
+   "vehicle's condition with engine idling"
+  ],
+  [
+   643.6,
+   "in the background, and here's the"
+  ],
+  [
+   644.8,
+   "transcript he should say."
+  ],
+  [
+   647.5,
+   ">> The top is in excellent shape. It does"
+  ],
+  [
+   650.0,
+   "have a gray interior."
+  ],
+  [
+   654.9,
+   ">> Or here's another example with a female"
+  ],
+  [
+   657.1,
+   "speaking this out with some instrumental"
+  ],
+  [
+   659.2,
+   "background music."
+  ],
+  [
+   660.2,
+   ">> Get it right? If you don't have any"
+  ],
+  [
+   662.0,
+   "clients, you don't have a law practice,"
+  ],
+  [
+   664.1,
+   "and that's why business development"
+  ],
+  [
+   666.0,
+   "really [music] is the most important"
+  ],
+  [
+   667.9,
+   "skill that a private practice lawyer can"
+  ],
+  [
+   669.8,
+   "teach you."
+  ],
+  [
+   670.5,
+   ">> This can also handle emotions and"
+  ],
+  [
+   672.8,
+   "different languages. For example, we can"
+  ],
+  [
+   674.4,
+   "get a really angry person expressing"
+  ],
+  [
+   676.5,
+   "intense frustration and rage, and let's"
+  ],
+  [
+   679.3,
+   "get him to speak out this Chinese."
+  ],
+  [
+   685.4,
+   "So, a super flexible tool for generating"
+  ],
+  [
+   687.9,
+   "all types of audio within the same"
+  ],
+  [
+   689.8,
+   "generation. The nice thing is they've"
+  ],
+  [
+   691.2,
+   "released this already, so if you click"
+  ],
+  [
+   692.7,
+   "on this GitHub repo, it contains all the"
+  ],
+  [
+   694.8,
+   "instructions on how to download and run"
+  ],
+  [
+   696.6,
+   "this locally on your computer. The model"
+  ],
+  [
+   698.7,
+   "is also fairly tiny, so the total size"
+  ],
+  [
+   700.9,
+   "of everything is like less than 12 GB in"
+  ],
+  [
+   703.7,
+   "size, so you can easily fit this on like"
+  ],
+  [
+   705.4,
+   "a mid-end GPU. If you're interested in"
+  ],
+  [
+   707.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   709.2,
+   "page in the description below. What if"
+  ],
+  [
+   711.3,
+   "you never have to take notes again, but"
+  ],
+  [
+   713.1,
+   "you could still record everything that"
+  ],
+  [
+   714.7,
+   "happened? Well, definitely check out"
+  ],
+  [
+   716.6,
+   "Second Brain by JenSpark, the sponsor of"
+  ],
+  [
+   719.0,
+   "this video. They just released a"
+  ],
+  [
+   720.6,
+   "personal memory system called Second"
+  ],
+  [
+   722.5,
+   "Brain. This can autonomously capture"
+  ],
+  [
+   724.4,
+   "everything for you, including meetings,"
+  ],
+  [
+   726.2,
+   "conversations, ideas, and turn it into"
+  ],
+  [
+   728.7,
+   "something you can actually use later."
+  ],
+  [
+   730.2,
+   "It's a combination of a tiny wearable"
+  ],
+  [
+   732.0,
+   "device and an AI-powered platform. The"
+  ],
+  [
+   734.4,
+   "hardware part is called Second Brain"
+  ],
+  [
+   736.4,
+   "Note. This is a tiny wearable recorder"
+  ],
+  [
+   738.7,
+   "that's about the size of a credit card."
+  ],
+  [
+   740.2,
+   "It snaps onto your phone or slips right"
+  ],
+  [
+   742.0,
+   "into your wallet, so it's always with"
+  ],
+  [
+   743.6,
+   "you. It packs a 35-hour battery, a"
+  ],
+  [
+   746.0,
+   "four-microphone array with bone"
+  ],
+  [
+   748.1,
+   "conduction for clear audio capture, and"
+  ],
+  [
+   750.4,
+   "even records directly to its own 64 GB"
+  ],
+  [
+   753.5,
+   "of local storage. To start recording,"
+  ],
+  [
+   755.6,
+   "just press and hold the button for a"
+  ],
+  [
+   757.3,
+   "couple of seconds until you feel a"
+  ],
+  [
+   758.8,
+   "vibration. And whenever someone says"
+  ],
+  [
+   760.7,
+   "something important, just tap the button"
+  ],
+  [
+   762.3,
+   "once to bookmark the exact moment, so"
+  ],
+  [
+   764.5,
+   "you can jump straight back to it later."
+  ],
+  [
+   766.3,
+   "And this is where the software side"
+  ],
+  [
+   767.8,
+   "comes in. Second Brain connects to the"
+  ],
+  [
+   769.7,
+   "tools you already use, like email,"
+  ],
+  [
+   771.6,
+   "calendar, Notion, Google Workspace, and"
+  ],
+  [
+   773.5,
+   "even CRM platforms like HubSpot. With"
+  ],
+  [
+   776.0,
+   "your permission, all of that becomes"
+  ],
+  [
+   777.7,
+   "your personal context layer. Instead of"
+  ],
+  [
+   779.6,
+   "dumping everything into one giant"
+  ],
+  [
+   781.4,
+   "folder, it organizes your life for"
+  ],
+  [
+   783.4,
+   "people, companies, projects, and"
+  ],
+  [
+   785.1,
+   "knowledge, almost like a personal"
+  ],
+  [
+   786.4,
+   "Wikipedia built from your own work. You"
+  ],
+  [
+   788.7,
+   "can open up a meeting, instantly see"
+  ],
+  [
+   790.6,
+   "polished AI summaries, jump directly to"
+  ],
+  [
+   792.8,
+   "your bookmarked highlights, search for"
+  ],
+  [
+   794.5,
+   "conversations across weeks or months, or"
+  ],
+  [
+   797.0,
+   "trace how an idea evolved over time."
+  ],
+  [
+   799.2,
+   "Unlike normal AI chats that start fresh"
+  ],
+  [
+   801.3,
+   "every session, every meeting or"
+  ],
+  [
+   803.0,
+   "conversation compounds over time, so"
+  ],
+  [
+   805.0,
+   "your memory keeps getting smarter"
+  ],
+  [
+   806.4,
+   "instead of resetting. And because it"
+  ],
+  [
+   808.1,
+   "understands all this context, it can"
+  ],
+  [
+   809.9,
+   "answer questions across everything"
+  ],
+  [
+   811.6,
+   "you've recorded. And if you wanted to"
+  ],
+  [
+   813.4,
+   "actually take action, you can switch"
+  ],
+  [
+   815.0,
+   "over to GenSpark Super Agent, which uses"
+  ],
+  [
+   817.6,
+   "the same context to help draft emails,"
+  ],
+  [
+   819.8,
+   "create proposals, build documents, and"
+  ],
+  [
+   822.2,
+   "more. Setup is incredibly simple. Just"
+  ],
+  [
+   824.6,
+   "update the GenSpark app, unlock Second"
+  ],
+  [
+   826.9,
+   "Brain, and pair your Second Brain note,"
+  ],
+  [
+   829.0,
+   "and you're ready to go. From then on,"
+  ],
+  [
+   830.5,
+   "everything records, syncs, and organizes"
+  ],
+  [
+   832.6,
+   "itself automatically. Second Brain gives"
+  ],
+  [
+   834.8,
+   "you a memory that never forgets and only"
+  ],
+  [
+   836.9,
+   "gets better over time. This is a limited"
+  ],
+  [
+   838.8,
+   "first release, so if you want to grab it"
+  ],
+  [
+   840.8,
+   "with 10% off, check out the link in the"
+  ],
+  [
+   842.9,
+   "description below. Also this week, we"
+  ],
+  [
+   845.2,
+   "have yet another open-source video model"
+  ],
+  [
+   848.1,
+   "called LTX 2.5. Now, this has previously"
+  ],
+  [
+   851.2,
+   "been a very good model. It has audio"
+  ],
+  [
+   853.6,
+   "natively built in. It can handle a ton"
+  ],
+  [
+   855.3,
+   "of different scenes and artistic styles"
+  ],
+  [
+   857.2,
+   "and motion. One of the biggest upgrades"
+  ],
+  [
+   858.8,
+   "is this native multi-shot feature, where"
+  ],
+  [
+   861.2,
+   "it can generate multiple shots of a"
+  ],
+  [
+   862.8,
+   "scene in a single clip. But again, so"
+  ],
+  [
+   864.8,
+   "can the other current frontier models."
+  ],
+  [
+   866.9,
+   "They say it has cleaner motions, so it's"
+  ],
+  [
+   868.7,
+   "smoother and more natural results. It's"
+  ],
+  [
+   870.4,
+   "also better at understanding your"
+  ],
+  [
+   871.7,
+   "prompts, and this is insanely fast. This"
+  ],
+  [
+   874.4,
+   "is definitely the fastest open video"
+  ],
+  [
+   876.5,
+   "model you can use. Now, of course, a ton"
+  ],
+  [
+   878.2,
+   "of you are looking for a comparison"
+  ],
+  [
+   879.8,
+   "between this and MiniMax H3, so here it"
+  ],
+  [
+   882.6,
+   "is. I tested it on a series of diverse"
+  ],
+  [
+   885.1,
+   "and tricky prompts. My first test is a"
+  ],
+  [
+   887.0,
+   "fight scene, so I inputted this image"
+  ],
+  [
+   889.7,
+   "plus this prompt, and here's the result"
+  ],
+  [
+   892.2,
+   "from both."
+  ],
+  [
+   913.3,
+   "Both are not great, but MiniMax does"
+  ],
+  [
+   915.2,
+   "look way more coherent, whereas for LTX"
+  ],
+  [
+   917.9,
+   "2.5, the motion is kind of awful. They"
+  ],
+  [
+   920.0,
+   "kind of switched sides halfway, and then"
+  ],
+  [
+   922.4,
+   "the dude with the white suit somehow"
+  ],
+  [
+   924.7,
+   "slipped on the floor or something and"
+  ],
+  [
+   926.2,
+   "fell down. It's just very weird. Next,"
+  ],
+  [
+   928.7,
+   "here's a subtle expression and emotion"
+  ],
+  [
+   931.1,
+   "test. I imported this image, and the"
+  ],
+  [
+   933.1,
+   "prompt is she opens a letter, spark of"
+  ],
+  [
+   934.8,
+   "hope still in her expression, but after"
+  ],
+  [
+   936.9,
+   "she reads it, extreme grief presses"
+  ],
+  [
+   939.0,
+   "against her carefully held composure."
+  ],
+  [
+   941.0,
+   "Her eyes grow heavy and glassy, lower"
+  ],
+  [
+   943.3,
+   "lids trembling before a single tear"
+  ],
+  [
+   945.6,
+   "slips free and tracks slowly down her"
+  ],
+  [
+   948.0,
+   "cheek."
+  ],
+  [
+   968.7,
+   "Both are not great, but if I had to pick"
+  ],
+  [
+   970.3,
+   "a winner, again, I would choose Min Max."
+  ],
+  [
+   972.4,
+   "It just looks slightly more realistic"
+  ],
+  [
+   974.6,
+   "and faithful to my prompt. Next, here's"
+  ],
+  [
+   977.0,
+   "our tricky continuous shot prompt. A"
+  ],
+  [
+   979.3,
+   "satellite view of planet Earth, then"
+  ],
+  [
+   981.1,
+   "zoom into a drone view of New York City,"
+  ],
+  [
+   983.0,
+   "then zoom into an office building, then"
+  ],
+  [
+   984.8,
+   "zoom into a view of a person scrolling"
+  ],
+  [
+   986.7,
+   "Tik Tok. One continuous shot."
+  ],
+  [
+   1008.7,
+   "Again, if I were to choose a winner, I"
+  ],
+  [
+   1010.4,
+   "would go with Min Max. LTX tried so"
+  ],
+  [
+   1012.8,
+   "hard, but this is just a lot of places"
+  ],
+  [
+   1014.6,
+   "where Min Max handled this better. All"
+  ],
+  [
+   1016.4,
+   "right, next, here's a test on its camera"
+  ],
+  [
+   1018.4,
+   "movements. So, I imported this image,"
+  ],
+  [
+   1020.6,
+   "and then let's start with a forward"
+  ],
+  [
+   1022.4,
+   "dolly through this dark hallway, and"
+  ],
+  [
+   1024.7,
+   "then transition into a smooth orbit"
+  ],
+  [
+   1026.5,
+   "around a woman in the doorway before"
+  ],
+  [
+   1028.7,
+   "rising to a high crane shot that reveals"
+  ],
+  [
+   1030.8,
+   "the empty room behind her."
+  ],
+  [
+   1052.1,
+   ">> I would say I prefer LTX's generation"
+  ],
+  [
+   1054.3,
+   "better here. The camera actually orbited"
+  ],
+  [
+   1056.4,
+   "as well. Whereas for Mini Max, I didn't"
+  ],
+  [
+   1057.9,
+   "really see that orbit. And then next,"
+  ],
+  [
+   1060.0,
+   "here's an anime example. So, I inputted"
+  ],
+  [
+   1062.1,
+   "this image plus it's going to be a slow"
+  ],
+  [
+   1064.1,
+   "zoom in. The guy says this and the girl"
+  ],
+  [
+   1066.0,
+   "says this."
+  ],
+  [
+   1086.8,
+   "Now here clearly you can see that Mini"
+  ],
+  [
+   1088.8,
+   "Max is better. For LTX, it kind of"
+  ],
+  [
+   1090.9,
+   "changed the faces of the characters."
+  ],
+  [
+   1092.6,
+   "Whereas for Mini Max, it kept the"
+  ],
+  [
+   1094.4,
+   "consistency. Everything looks very"
+  ],
+  [
+   1096.1,
+   "natural. This looks like a legit anime"
+  ],
+  [
+   1098.5,
+   "scene. And then here's another example"
+  ],
+  [
+   1100.2,
+   "testing its text rendering capabilities."
+  ],
+  [
+   1102.3,
+   "So, the couple is kissing. We push in"
+  ],
+  [
+   1104.4,
+   "and then tilt up to show the sky with"
+  ],
+  [
+   1106.5,
+   "the text and they lived happily ever"
+  ],
+  [
+   1108.6,
+   "after."
+  ],
+  [
+   1129.0,
+   "So, in terms of text rendering as you"
+  ],
+  [
+   1130.6,
+   "can see again, Mini Max is the clear"
+  ],
+  [
+   1132.8,
+   "winner. For LTX, there were some"
+  ],
+  [
+   1134.7,
+   "misspellings plus the text didn't look"
+  ],
+  [
+   1136.6,
+   "as good. And then finally, my favorite"
+  ],
+  [
+   1138.4,
+   "prompt which no AI model has gotten"
+  ],
+  [
+   1140.6,
+   "correct so far, a professor explaining"
+  ],
+  [
+   1142.9,
+   "the Pythagorean theorem on the"
+  ],
+  [
+   1144.5,
+   "whiteboard."
+  ],
+  [
+   1147.9,
+   ">> The Pythagorean theorem states that in"
+  ],
+  [
+   1150.0,
+   "In right angle triangle"
+  ],
+  [
+   1152.4,
+   "the square of the hypotenuse"
+  ],
+  [
+   1159.9,
+   "And so, the square of the hypotenuse"
+  ],
+  [
+   1162.3,
+   "equals the sum of the squares of the"
+  ],
+  [
+   1163.9,
+   "other two sides."
+  ],
+  [
+   1165.0,
+   ">> Well, both were not entirely correct."
+  ],
+  [
+   1166.8,
+   "Again, I would have to give the points"
+  ],
+  [
+   1168.2,
+   "to MiniMax, which could actually explain"
+  ],
+  [
+   1170.6,
+   "what it is. Plus, the dude actually"
+  ],
+  [
+   1172.4,
+   "wrote the correct equation on the"
+  ],
+  [
+   1174.3,
+   "whiteboard. So, that was a quick summary"
+  ],
+  [
+   1176.9,
+   "and comparison of LTX versus MiniMax"
+  ],
+  [
+   1179.2,
+   "across a series of diverse prompts. So,"
+  ],
+  [
+   1181.1,
+   "in almost cases, the quality of MiniMax"
+  ],
+  [
+   1183.5,
+   "is definitely better, but the advantage"
+  ],
+  [
+   1185.6,
+   "of LTX is it's extremely fast. I can"
+  ],
+  [
+   1188.3,
+   "generate the same video in like half the"
+  ],
+  [
+   1190.1,
+   "time compared to MiniMax. And awesome"
+  ],
+  [
+   1192.4,
+   "thing is they've released the model to"
+  ],
+  [
+   1194.0,
+   "this already. So, if you click on this"
+  ],
+  [
+   1196.1,
+   "download open weights button, here it"
+  ],
+  [
+   1197.8,
+   "contains all the models you need to"
+  ],
+  [
+   1199.2,
+   "download. They've already added support"
+  ],
+  [
+   1201.0,
+   "for ComfyUI, so they have a int8 config"
+  ],
+  [
+   1204.0,
+   "version, which is only 22 GB in size."
+  ],
+  [
+   1206.8,
+   "Plus, other platforms like Run Diffusion"
+  ],
+  [
+   1208.8,
+   "has also added LTX 2.5 for you to use."
+  ],
+  [
+   1212.0,
+   "And the best thing about LTX 2.5 is it"
+  ],
+  [
+   1214.4,
+   "also works with previous LTX 2 LoRAs."
+  ],
+  [
+   1217.4,
+   "So, you don't need to retrain any"
+  ],
+  [
+   1219.4,
+   "existing LoRAs to make it compatible"
+  ],
+  [
+   1221.3,
+   "with 2.5. If you're interested in"
+  ],
+  [
+   1223.6,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1225.4,
+   "page in the description below. And let"
+  ],
+  [
+   1227.2,
+   "me know in the comments if you want me"
+  ],
+  [
+   1228.5,
+   "to do a full tutorial on this. I'm"
+  ],
+  [
+   1230.3,
+   "thinking of skipping this because"
+  ],
+  [
+   1231.8,
+   "there's really no point since we already"
+  ],
+  [
+   1233.4,
+   "have MiniMax, but let me know if you"
+  ],
+  [
+   1234.8,
+   "still want a tutorial. Also this week,"
+  ],
+  [
+   1236.8,
+   "we have some interesting updates from"
+  ],
+  [
+   1238.5,
+   "Google. Even though they're not really"
+  ],
+  [
+   1240.6,
+   "caught up in the AI model race, Google"
+  ],
+  [
+   1242.4,
+   "DeepMind continues to release some"
+  ],
+  [
+   1244.2,
+   "really useful AI tools. So, last week I"
+  ],
+  [
+   1246.6,
+   "talked about Weather Next, which is a"
+  ],
+  [
+   1248.2,
+   "state-of-the-art method for predicting"
+  ],
+  [
+   1249.9,
+   "cyclones. And this week, they released a"
+  ],
+  [
+   1251.9,
+   "sign language-to-text model. So, this"
+  ],
+  [
+   1254.0,
+   "allows a deaf or hard-of-hearing person"
+  ],
+  [
+   1256.4,
+   "to use sign language directly on their"
+  ],
+  [
+   1258.5,
+   "phone's camera, and this AI will turn"
+  ],
+  [
+   1260.3,
+   "that into text. So, instead of typing a"
+  ],
+  [
+   1262.4,
+   "message, they can just use sign"
+  ],
+  [
+   1263.7,
+   "language, and it'll turn that into text."
+  ],
+  [
+   1266.0,
+   "Using the live transcribe feature, you"
+  ],
+  [
+   1268.0,
+   "can also just use sign language during a"
+  ],
+  [
+   1270.0,
+   "conversation and have the system produce"
+  ],
+  [
+   1271.7,
+   "text in real time. Here, Google says"
+  ],
+  [
+   1273.7,
+   "that this model was trained on over"
+  ],
+  [
+   1275.4,
+   "100,000 hours of data across more than"
+  ],
+  [
+   1278.0,
+   "50 sign languages. And this is currently"
+  ],
+  [
+   1280.6,
+   "the most capable sign language"
+  ],
+  [
+   1282.3,
+   "translation model to date. It achieved a"
+  ],
+  [
+   1284.6,
+   "remarkable score of 70 on this"
+  ],
+  [
+   1286.7,
+   "benchmark, which is significantly higher"
+  ],
+  [
+   1288.6,
+   "than any previously reported score. So,"
+  ],
+  [
+   1290.9,
+   "the model currently launches with"
+  ],
+  [
+   1292.7,
+   "American Sign Language, and this will be"
+  ],
+  [
+   1295.0,
+   "available on the Gboard keyboard and"
+  ],
+  [
+   1297.6,
+   "live transcribe on Pixel 11. And there's"
+  ],
+  [
+   1299.9,
+   "going to be support for more devices and"
+  ],
+  [
+   1301.8,
+   "more languages very soon. So, a very"
+  ],
+  [
+   1304.3,
+   "useful tool for people who are deaf or"
+  ],
+  [
+   1307.2,
+   "have hearing issues. If you're"
+  ],
+  [
+   1308.7,
+   "interested in learning more, I'll link"
+  ],
+  [
+   1310.0,
+   "to this main page in the description"
+  ],
+  [
+   1312.0,
+   "below. Also this week, OpenAI previews"
+  ],
+  [
+   1314.8,
+   "their ultra-fast mode for their best"
+  ],
+  [
+   1317.4,
+   "model GPT-5.6 Soul. Specifically, this"
+  ],
+  [
+   1319.9,
+   "can generate up to 750 output tokens per"
+  ],
+  [
+   1323.2,
+   "second, which is 14 times faster than"
+  ],
+  [
+   1325.6,
+   "its standard speed. This is, of course,"
+  ],
+  [
+   1327.7,
+   "important in like incidents response and"
+  ],
+  [
+   1329.8,
+   "reliability. For example, when something"
+  ],
+  [
+   1332.0,
+   "critical fails, then you need to handle"
+  ],
+  [
+   1333.9,
+   "it immediately. Same with like financial"
+  ],
+  [
+   1335.8,
+   "research and security, especially with"
+  ],
+  [
+   1337.6,
+   "real-time quant trading, then you'll"
+  ],
+  [
+   1339.1,
+   "need an AI that can respond super"
+  ],
+  [
+   1340.8,
+   "quickly. Same with customer support and"
+  ],
+  [
+   1342.9,
+   "voice and so on. Here's the insane speed"
+  ],
+  [
+   1345.1,
+   "of ultra-fast on the left compared to"
+  ],
+  [
+   1347.3,
+   "the standard speed on the right. You can"
+  ],
+  [
+   1349.4,
+   "see within seconds, ultra-fast has"
+  ],
+  [
+   1351.3,
+   "already completed this task, whereas the"
+  ],
+  [
+   1353.4,
+   "standard version is still working on it."
+  ],
+  [
+   1355.4,
+   "The important detail here is that this"
+  ],
+  [
+   1357.4,
+   "is powered through their partnership"
+  ],
+  [
+   1359.0,
+   "with Cerebras, which enables much faster"
+  ],
+  [
+   1361.3,
+   "inference. To give you a sense of how"
+  ],
+  [
+   1362.9,
+   "crazy 750 output tokens per second is,"
+  ],
+  [
+   1366.3,
+   "here is a chart showing the output"
+  ],
+  [
+   1368.0,
+   "tokens per second of the top models. You"
+  ],
+  [
+   1369.9,
+   "can see like the leading Grok or Claude"
+  ],
+  [
+   1372.3,
+   "and GPT models are only 60-something"
+  ],
+  [
+   1374.2,
+   "tokens per second. GLM 5.2 is 111. Even"
+  ],
+  [
+   1378.0,
+   "the fastest Gemini 1.5, which was"
+  ],
+  [
+   1380.3,
+   "released today, is only 340 tokens per"
+  ],
+  [
+   1383.2,
+   "second. So, this new ultra-fast GPT is"
+  ],
+  [
+   1386.1,
+   "like more than double the speed of"
+  ],
+  [
+   1388.0,
+   "Gemini 3.7 Flash, which is crazy. Now,"
+  ],
+  [
+   1390.7,
+   "before you get too excited, here it says"
+  ],
+  [
+   1392.6,
+   "this ultra-fast mode is available in a"
+  ],
+  [
+   1394.8,
+   "limited preview only to a select group"
+  ],
+  [
+   1397.8,
+   "of customers, so basically in private"
+  ],
+  [
+   1399.9,
+   "preview. They are planning to expand"
+  ],
+  [
+   1401.9,
+   "access as capacity grows. If you're"
+  ],
+  [
+   1404.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1405.8,
+   "to this main page in the description"
+  ],
+  [
+   1407.6,
+   "below. Also this week we have a super"
+  ],
+  [
+   1410.2,
+   "exciting update for local AI users. So,"
+  ],
+  [
+   1413.5,
+   "Alibaba just dropped their latest"
+  ],
+  [
+   1415.6,
+   "medium-sized model Qwen 3.8 27B. If"
+  ],
+  [
+   1418.9,
+   "you're not familiar with the 27B sized"
+  ],
+  [
+   1421.0,
+   "models, basically this is by far the"
+  ],
+  [
+   1423.5,
+   "most popular medium-sized model that you"
+  ],
+  [
+   1425.8,
+   "can run locally on a high-end device."
+  ],
+  [
+   1428.1,
+   "For example, the previous Qwen 3.6 27B"
+  ],
+  [
+   1431.3,
+   "has gotten over 7 million downloads. No"
+  ],
+  [
+   1434.1,
+   "other medium-sized model even comes"
+  ],
+  [
+   1435.9,
+   "close to it including Meta Muse Glimmer"
+  ],
+  [
+   1438.6,
+   "or Google's Gemma or or any other"
+  ],
+  [
+   1440.9,
+   "competitors. Qwen 3.6 was just way"
+  ],
+  [
+   1443.3,
+   "better. Well, this week they released an"
+  ],
+  [
+   1445.4,
+   "even better version Qwen 3.8 27B. And"
+  ],
+  [
+   1448.7,
+   "here are the results of this. You can"
+  ],
+  [
+   1450.5,
+   "see across most of these agentic"
+  ],
+  [
+   1453.0,
+   "performance and coding benchmarks as"
+  ],
+  [
+   1454.8,
+   "well as general knowledge, it even"
+  ],
+  [
+   1457.0,
+   "outperforms Opus 4.6 Max. That's crazy."
+  ],
+  [
+   1461.0,
+   "Like we now have the performance and"
+  ],
+  [
+   1463.0,
+   "intelligence of Opus 4.6 Max, which you"
+  ],
+  [
+   1465.4,
+   "can run locally on just a high-end GPU."
+  ],
+  [
+   1468.1,
+   "God bless the Alibaba team. Now, here"
+  ],
+  [
+   1470.4,
+   "are the specs of this. First of all,"
+  ],
+  [
+   1472.2,
+   "this is designed to do very well in"
+  ],
+  [
+   1474.2,
+   "agentic coding and knowledge work tasks."
+  ],
+  [
+   1476.6,
+   "Plus, this is multimodal, so it has"
+  ],
+  [
+   1478.8,
+   "native support for image and video"
+  ],
+  [
+   1480.7,
+   "understanding, which is fantastic. This"
+  ],
+  [
+   1482.8,
+   "is a 27 billion parameter dense model"
+  ],
+  [
+   1485.0,
+   "with a vision encoder, and you can"
+  ],
+  [
+   1486.7,
+   "extend this to up to a million token"
+  ],
+  [
+   1488.8,
+   "context window. If you look at this"
+  ],
+  [
+   1490.5,
+   "independent leaderboard by Artificial"
+  ],
+  [
+   1492.0,
+   "Analysis on similar sized models, they"
+  ],
+  [
+   1494.2,
+   "haven't added Qwen 3.8 27B yet, but as"
+  ],
+  [
+   1496.8,
+   "you can see, the previous 3.6 version is"
+  ],
+  [
+   1499.3,
+   "already number one. So, you can expect"
+  ],
+  [
+   1501.3,
+   "the 3.8 to perform even better. Now,"
+  ],
+  [
+   1503.6,
+   "like I said, they've already"
+  ],
+  [
+   1504.8,
+   "open-sourced this. So, if you click on"
+  ],
+  [
+   1506.6,
+   "files and versions, you can see that the"
+  ],
+  [
+   1508.3,
+   "full model is 56 GB in size, which can"
+  ],
+  [
+   1511.6,
+   "easily fit on a high-end GPU. They also"
+  ],
+  [
+   1514.2,
+   "released a more quantized FP8 version,"
+  ],
+  [
+   1516.6,
+   "which is only 30 GB in size. And on"
+  ],
+  [
+   1518.8,
+   "Sloth, has already released some GGUFs"
+  ],
+  [
+   1521.1,
+   "on this. And get this, the smallest Q2"
+  ],
+  [
+   1523.6,
+   "one is only 9 GB in size. So, you can"
+  ],
+  [
+   1525.7,
+   "easily fit this on even a low to mid"
+  ],
+  [
+   1527.5,
+   "GPU. It's crazy to imagine that we"
+  ],
+  [
+   1529.9,
+   "basically have the intelligence of Opus"
+  ],
+  [
+   1531.8,
+   "4.6 Max squished into just 9 GB. Anyway,"
+  ],
+  [
+   1535.0,
+   "on this Hugging Face page, it contains"
+  ],
+  [
+   1536.7,
+   "instructions on how to download and run"
+  ],
+  [
+   1538.6,
+   "this locally on your computer. If you're"
+  ],
+  [
+   1540.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1542.3,
+   "to this main page in the description"
+  ],
+  [
+   1544.2,
+   "below. Also this week, my favorite AI"
+  ],
+  [
+   1546.4,
+   "lab ZAI has finally dropped their latest"
+  ],
+  [
+   1549.7,
+   "model GLM 5.3. And this is an absolute"
+  ],
+  [
+   1553.1,
+   "beast. Let's jump in with the benchmark"
+  ],
+  [
+   1555.1,
+   "scores. So, if you compare this latest"
+  ],
+  [
+   1557.1,
+   "5.3 against the previous version 5.2,"
+  ],
+  [
+   1559.8,
+   "which is the green bar, you can see the"
+  ],
+  [
+   1561.4,
+   "improvement is pretty crazy. For"
+  ],
+  [
+   1563.4,
+   "Criminal Bench, you can see it vastly"
+  ],
+  [
+   1565.2,
+   "outperforms the leading open model Kimik"
+  ],
+  [
+   1567.8,
+   "3. For Deep Seek, also a huge"
+  ],
+  [
+   1569.8,
+   "improvement compared to GLM 5.2. For"
+  ],
+  [
+   1572.5,
+   "Agent's Last Exam, it's pretty much"
+  ],
+  [
+   1574.0,
+   "frontier. Same with GDP Eval, which"
+  ],
+  [
+   1576.3,
+   "tests any AI models performance on"
+  ],
+  [
+   1578.2,
+   "real-world economically valuable"
+  ],
+  [
+   1580.1,
+   "knowledge work across various jobs. You"
+  ],
+  [
+   1582.6,
+   "can see that it is the world's best"
+  ],
+  [
+   1584.8,
+   "model. Same with Bench, it's the best"
+  ],
+  [
+   1587.0,
+   "model in the world. And then for"
+  ],
+  [
+   1588.4,
+   "Humanities Last Exam, this tests how"
+  ],
+  [
+   1590.2,
+   "knowledgeable an AI is on like really"
+  ],
+  [
+   1592.4,
+   "obscure subjects. Again, it's edging"
+  ],
+  [
+   1594.6,
+   "very close to the leading Claude and GPT"
+  ],
+  [
+   1597.5,
+   "models. And you know, what's even more"
+  ],
+  [
+   1599.2,
+   "impressive about this is they didn't"
+  ],
+  [
+   1601.0,
+   "make a new model from scratch. Heck,"
+  ],
+  [
+   1603.1,
+   "they just took GLM 5.2. They didn't even"
+  ],
+  [
+   1605.9,
+   "make the model bigger or fundamentally"
+  ],
+  [
+   1608.0,
+   "change the architecture. They just took"
+  ],
+  [
+   1610.0,
+   "it and post-trained it harder. They gave"
+  ],
+  [
+   1611.9,
+   "it more environments, more diverse"
+  ],
+  [
+   1613.5,
+   "tasks, and basically more compute"
+  ],
+  [
+   1615.4,
+   "post-training this GLM 5.2. And from"
+  ],
+  [
+   1618.2,
+   "that alone, it already led to major"
+  ],
+  [
+   1620.8,
+   "gains, especially in complex coding and"
+  ],
+  [
+   1622.9,
+   "long-horizon tasks and cybersecurity. In"
+  ],
+  [
+   1625.8,
+   "fact, this thing is an absolute beast in"
+  ],
+  [
+   1627.8,
+   "terms of cybersecurity. You can see in"
+  ],
+  [
+   1629.6,
+   "terms of Cyber Gym, it's pretty much the"
+  ],
+  [
+   1631.6,
+   "best model in the world, even"
+  ],
+  [
+   1633.4,
+   "outperforming Fable 5 and GPT 5.6. And"
+  ],
+  [
+   1636.8,
+   "in terms of Exploit Bench and Exploit"
+  ],
+  [
+   1638.7,
+   "Gym, again, note the insane improvement"
+  ],
+  [
+   1641.3,
+   "over the previous GLM 5.2 as well as the"
+  ],
+  [
+   1644.7,
+   "current open leader Kimmy K3. This is"
+  ],
+  [
+   1647.0,
+   "currently the best open model you can"
+  ],
+  [
+   1649.5,
+   "use for cybersecurity tasks. ZAI reports"
+  ],
+  [
+   1652.8,
+   "that this GLM 5.3 has already found"
+  ],
+  [
+   1655.2,
+   "thousands of vulnerabilities across"
+  ],
+  [
+   1657.3,
+   "hundreds of open-source projects. Now,"
+  ],
+  [
+   1659.3,
+   "the same capabilities that make a model"
+  ],
+  [
+   1661.0,
+   "useful for finding and fixing security"
+  ],
+  [
+   1663.6,
+   "problems can also make it more capable"
+  ],
+  [
+   1665.8,
+   "of carrying out attacks, right? So,"
+  ],
+  [
+   1668.0,
+   "that's why ZAI is doing some additional"
+  ],
+  [
+   1670.8,
+   "safety testing before they publicly"
+  ],
+  [
+   1672.5,
+   "release the weights to this. So, it says"
+  ],
+  [
+   1674.3,
+   "that they're going to open source this"
+  ],
+  [
+   1675.8,
+   "in around 2 weeks. But currently, you"
+  ],
+  [
+   1678.2,
+   "can subscribe to the Z Code plan and"
+  ],
+  [
+   1680.5,
+   "then try out GLM 5.3 in whatever coding"
+  ],
+  [
+   1683.4,
+   "agent you want. Now, today is reserved"
+  ],
+  [
+   1685.8,
+   "for my weekly news video, but I will"
+  ],
+  [
+   1687.8,
+   "definitely post a full review on GLM 5.3"
+  ],
+  [
+   1690.5,
+   "including all the impressive things that"
+  ],
+  [
+   1692.2,
+   "it can do probably tomorrow. So, stay"
+  ],
+  [
+   1694.5,
+   "tuned for that. For now, if you're"
+  ],
+  [
+   1695.9,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1697.5,
+   "to this main page in the description"
+  ],
+  [
+   1699.3,
+   "below. Also this week, Google releases"
+  ],
+  [
+   1702.1,
+   "their best and fastest model Gemini 3.5"
+  ],
+  [
+   1705.3,
+   "Flash. Now, as a flash model, this is"
+  ],
+  [
+   1707.6,
+   "not meant to be the most intelligent and"
+  ],
+  [
+   1709.4,
+   "performant model out there, but if you"
+  ],
+  [
+   1711.4,
+   "look at its abilities compared with"
+  ],
+  [
+   1713.2,
+   "other small or flash models such as"
+  ],
+  [
+   1715.4,
+   "Sonnet 5 or GPT 5.6 Tera, then you can"
+  ],
+  [
+   1718.1,
+   "see that at least according to this like"
+  ],
+  [
+   1720.2,
+   "frontier code benchmark, Gemini 3.7"
+  ],
+  [
+   1722.5,
+   "Flash is number one. Here's its"
+  ],
+  [
+   1724.5,
+   "performance on Deep Sweep, not as good"
+  ],
+  [
+   1726.5,
+   "as GPT 5.6 Turbo, but it is pretty"
+  ],
+  [
+   1729.2,
+   "close. For web dev, Gemini 3.7 Flash is"
+  ],
+  [
+   1732.0,
+   "pretty good. Same with PDF document"
+  ],
+  [
+   1734.3,
+   "comprehension. The nice thing about"
+  ],
+  [
+   1736.0,
+   "Gemini models is they're multimodal. So,"
+  ],
+  [
+   1738.0,
+   "they can not only take in text, but also"
+  ],
+  [
+   1739.8,
+   "images, video, and audio, and documents."
+  ],
+  [
+   1742.2,
+   "It's still one of my favorite models to"
+  ],
+  [
+   1743.6,
+   "use when I need to upload a video for it"
+  ],
+  [
+   1745.8,
+   "to analyze or upload some audio for it"
+  ],
+  [
+   1747.9,
+   "to transcribe. Here's an example where"
+  ],
+  [
+   1750.0,
+   "we can get it to create a 3D game using"
+  ],
+  [
+   1752.5,
+   "assets from Nano Banana. And as you can"
+  ],
+  [
+   1754.6,
+   "see, Gemini 3.7 Flash is able to execute"
+  ],
+  [
+   1757.8,
+   "this very well. Or here's an example"
+  ],
+  [
+   1759.8,
+   "where we can get it to create this"
+  ],
+  [
+   1761.6,
+   "interactive parallax website where if"
+  ],
+  [
+   1764.1,
+   "you scroll down the website, it changes"
+  ],
+  [
+   1765.9,
+   "the view of the scene. And here's our"
+  ],
+  [
+   1767.6,
+   "final result. Note that these images"
+  ],
+  [
+   1769.4,
+   "were generated with Nano Banana. Or"
+  ],
+  [
+   1771.4,
+   "here's another example where we can just"
+  ],
+  [
+   1773.0,
+   "enter a PDF and get it to create a"
+  ],
+  [
+   1775.2,
+   "website from the information in the"
+  ],
+  [
+   1777.1,
+   "document. Here's a chart on its Deep"
+  ],
+  [
+   1778.9,
+   "Sweep performance. It's quite messy, but"
+  ],
+  [
+   1781.4,
+   "as you can see, Gemini 3.7 Flash is all"
+  ],
+  [
+   1783.6,
+   "the way over here. At least compared"
+  ],
+  [
+   1785.4,
+   "with the other Gemini models in blue, it"
+  ],
+  [
+   1787.6,
+   "is the cheapest and the most performant."
+  ],
+  [
+   1789.5,
+   "However, if you compare this with this"
+  ],
+  [
+   1791.9,
+   "green bar over here, which I believe is"
+  ],
+  [
+   1793.6,
+   "GPT 5.6 Luna, then as you can see from"
+  ],
+  [
+   1796.2,
+   "this green dot here, it's still more"
+  ],
+  [
+   1798.0,
+   "performant than Gemini 3.7 and it's like"
+  ],
+  [
+   1800.9,
+   "three times cheaper. If you look at this"
+  ],
+  [
+   1803.0,
+   "leaderboard by Artificial Analysis, then"
+  ],
+  [
+   1805.0,
+   "3.7 Flash does perform better than the"
+  ],
+  [
+   1807.8,
+   "max version of GPT Luna. And as you can"
+  ],
+  [
+   1810.9,
+   "see here, the strength of Gemini 3.7"
+  ],
+  [
+   1813.1,
+   "Flash is that it's incredibly fast. It"
+  ],
+  [
+   1815.8,
+   "has 340 output tokens per second, which"
+  ],
+  [
+   1818.8,
+   "is way faster than any of the other"
+  ],
+  [
+   1821.1,
+   "competitors. But the thing is, it is"
+  ],
+  [
+   1823.5,
+   "more expensive than the other small"
+  ],
+  [
+   1825.5,
+   "models. For example, here you can see"
+  ],
+  [
+   1827.4,
+   "that Gemini 3.7 is 40 cents per task,"
+  ],
+  [
+   1830.0,
+   "whereas for GPT 5.6 Luna Max, it only"
+  ],
+  [
+   1833.1,
+   "costs 5 cents per task. So, if you want"
+  ],
+  [
+   1835.7,
+   "to use Gemini 3.7, it's basically a"
+  ],
+  [
+   1837.6,
+   "trade-off between speed versus cost."
+  ],
+  [
+   1839.9,
+   "It's more expensive, but it's a lot"
+  ],
+  [
+   1841.4,
+   "faster than GPT Luna. Now, here it says"
+  ],
+  [
+   1844.0,
+   "that 3.7 flash is available in Google's"
+  ],
+  [
+   1847.2,
+   "anti-gravity, which is like their agent"
+  ],
+  [
+   1849.1,
+   "decoding platform, as well as Google's"
+  ],
+  [
+   1851.0,
+   "AI studio and Android studio. And then"
+  ],
+  [
+   1852.9,
+   "for individuals, this is available in"
+  ],
+  [
+   1855.0,
+   "the Gemini app, but only for pro and"
+  ],
+  [
+   1857.2,
+   "ultra subscribers in supported"
+  ],
+  [
+   1858.9,
+   "countries. Anyway, if you're interested"
+  ],
+  [
+   1860.5,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1862.2,
+   "main page in the description below. Also"
+  ],
+  [
+   1864.5,
+   "this week, Minimax continues to cook. If"
+  ],
+  [
+   1866.8,
+   "you haven't been up to date, basically"
+  ],
+  [
+   1868.4,
+   "last week Minimax dropped by far the"
+  ],
+  [
+   1870.9,
+   "best open-source video model out there,"
+  ],
+  [
+   1873.0,
+   "Minimax H3. Well, this week they cooked"
+  ],
+  [
+   1875.7,
+   "again by dropping the best open-source"
+  ],
+  [
+   1878.2,
+   "music generator out there, Minimax music"
+  ],
+  [
+   1880.6,
+   "3. This can generate a variety of songs"
+  ],
+  [
+   1883.2,
+   "in different styles, and like other"
+  ],
+  [
+   1885.3,
+   "music generators, you can basically"
+  ],
+  [
+   1886.8,
+   "enter a prompt describing the genre, the"
+  ],
+  [
+   1888.9,
+   "speed, even the key, the instruments to"
+  ],
+  [
+   1891.3,
+   "use, the overall vibe, etc. And then you"
+  ],
+  [
+   1893.5,
+   "would specify lyrics, so you can include"
+  ],
+  [
+   1895.6,
+   "meta tags like intro, outro, verse,"
+  ],
+  [
+   1898.0,
+   "bridge, chorus, etc. And it can generate"
+  ],
+  [
+   1900.3,
+   "some super clean and"
+  ],
+  [
+   1901.8,
+   "professional-sounding songs if you give"
+  ],
+  [
+   1903.6,
+   "it the right prompt. The best thing"
+  ],
+  [
+   1905.0,
+   "about this is it's super tiny. So, the"
+  ],
+  [
+   1907.8,
+   "full model is only 9.8 GB in size, which"
+  ],
+  [
+   1910.7,
+   "should already fit on like mid-end GPUs,"
+  ],
+  [
+   1913.0,
+   "but there's also an int8 in size. So,"
+  ],
+  [
+   1915.0,
+   "this can even fit on like most low-end"
+  ],
+  [
+   1919.7,
+   "GPUs, making this super accessible. Now,"
+  ],
+  [
+   1922.3,
+   "I already did a full tutorial and review"
+  ],
+  [
+   1924.8,
+   "on this, so I'm not going to repeat too"
+  ],
+  [
+   1926.4,
+   "much here. See this video if you're"
+  ],
+  [
+   1928.4,
+   "interested in learning more. Also this"
+  ],
+  [
+   1930.5,
+   "week, we have a new state-of-the-art"
+  ],
+  [
+   1932.0,
+   "text-to-speech generator called Index"
+  ],
+  [
+   1934.3,
+   "TTS 2.5. Now, previously I did a"
+  ],
+  [
+   1936.9,
+   "tutorial on version 2, which was already"
+  ],
+  [
+   1939.2,
+   "state-of-the-art back then. This version"
+  ],
+  [
+   1941.1,
+   "is even better. So, how this works is"
+  ],
+  [
+   1943.4,
+   "this can just take a few seconds of a"
+  ],
+  [
+   1945.4,
+   "reference voice and make them say"
+  ],
+  [
+   1947.0,
+   "anything. For example, here's our input"
+  ],
+  [
+   1948.8,
+   "voice."
+  ],
+  [
+   1949.4,
+   ">> Caring for others, never let your bags"
+  ],
+  [
+   1951.9,
+   "out of your sight, especially when you"
+  ],
+  [
+   1953.5,
+   "are crossing international borders."
+  ],
+  [
+   1955.5,
+   ">> And then let's get the voice to speak"
+  ],
+  [
+   1958.0,
+   "this out. Here's the generation from"
+  ],
+  [
+   1959.8,
+   "Index TTS."
+  ],
+  [
+   1961.2,
+   ">> Animal Liberation and the Royal Society"
+  ],
+  [
+   1964.1,
+   "for the Prevention of Cruelty to"
+  ],
+  [
+   1966.0,
+   "Animals, RSPCA,"
+  ],
+  [
+   1968.0,
+   "are again calling for the mandatory"
+  ],
+  [
+   1969.6,
+   "installation of CCTV cameras in all"
+  ],
+  [
+   1972.4,
+   "Australian abattoirs."
+  ],
+  [
+   1973.6,
+   ">> As you can hear, it sounds extremely"
+  ],
+  [
+   1975.6,
+   "similar to the input voice. This can"
+  ],
+  [
+   1977.5,
+   "also handle emotions, so here's an angry"
+  ],
+  [
+   1979.7,
+   "example. Here's the input voice first."
+  ],
+  [
+   1981.6,
+   ">> In what bucolic school offense he had"
+  ],
+  [
+   1984.4,
+   "been taught was beyond imagining."
+  ],
+  [
+   1986.9,
+   ">> All right, so let's get that voice to"
+  ],
+  [
+   1989.1,
+   "speak this out."
+  ],
+  [
+   1990.4,
+   ">> If you'd ever treated me like a human"
+  ],
+  [
+   1992.4,
+   "being,"
+  ],
+  [
+   1993.8,
+   "would they have dared to do this?"
+  ],
+  [
+   1996.4,
+   ">> And this can also handle multiple"
+  ],
+  [
+   1998.0,
+   "languages. So, here's a surprise example"
+  ],
+  [
+   2000.2,
+   "with Spanish. Here's the input voice"
+  ],
+  [
+   2002.3,
+   "first."
+  ],
+  [
+   2008.9,
+   "All right, and let's get that voice to"
+  ],
+  [
+   2011.0,
+   "read out this transcript."
+  ],
+  [
+   2026.4,
+   "So, a super flexible tool, one of the"
+  ],
+  [
+   2028.4,
+   "best use cases for this is you can clone"
+  ],
+  [
+   2031.0,
+   "the reference voice and get them to"
+  ],
+  [
+   2032.6,
+   "speak out a different language. So,"
+  ],
+  [
+   2034.2,
+   "here's an example where we can take this"
+  ],
+  [
+   2036.5,
+   "scene and use Index TTS to dub it from"
+  ],
+  [
+   2038.8,
+   "Chinese to Spanish."
+  ],
+  [
+   2055.8,
+   "This is definitely one of the most"
+  ],
+  [
+   2056.8,
+   "flexible and highest quality"
+  ],
+  [
+   2058.3,
+   "text-to-speech generators you can use"
+  ],
+  [
+   2059.8,
+   "right now. The nice thing is, as with"
+  ],
+  [
+   2061.6,
+   "the previous models, they've already"
+  ],
+  [
+   2063.0,
+   "open-sourced Index TTS 2.5. So, on this"
+  ],
+  [
+   2066.1,
+   "page, it contains all the instructions"
+  ],
+  [
+   2067.8,
+   "on how to download and run this. If you"
+  ],
+  [
+   2069.7,
+   "check out their Hugging Face, note that"
+  ],
+  [
+   2071.2,
+   "the total size of everything is only"
+  ],
+  [
+   2073.0,
+   "like 5.5 GB in size. So, this should be"
+  ],
+  [
+   2075.8,
+   "able to fit on most consumer devices. If"
+  ],
+  [
+   2078.0,
+   "you're interested in reading further,"
+  ],
+  [
+   2079.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   2081.1,
+   "description below. Now, in addition to"
+  ],
+  [
+   2083.3,
+   "LCM 2.5, we have yet another open-source"
+  ],
+  [
+   2086.7,
+   "video generator this week called Magai"
+  ],
+  [
+   2089.0,
+   "2. Now, while LCM 2.5 is small and fast,"
+  ],
+  [
+   2092.4,
+   "this one is like the complete opposite."
+  ],
+  [
+   2094.6,
+   "This thing is a huge model at 114"
+  ],
+  [
+   2097.2,
+   "billion parameters, but it's a mixture"
+  ],
+  [
+   2099.0,
+   "of experts, so when it only 6 parameters"
+  ],
+  [
+   2101.9,
+   "are active. And like the other frontier"
+  ],
+  [
+   2104.3,
+   "models out there, this also has audio"
+  ],
+  [
+   2106.4,
+   "baked in. Now, there are limitations to"
+  ],
+  [
+   2108.4,
+   "this. Currently, this only supports"
+  ],
+  [
+   2110.2,
+   "10-second generations. This also has a"
+  ],
+  [
+   2112.6,
+   "refiner component, which can generate"
+  ],
+  [
+   2114.2,
+   "results up to 1080p. But, the other"
+  ],
+  [
+   2116.2,
+   "frontier models out there can actually"
+  ],
+  [
+   2117.8,
+   "generate even higher resolution. Now,"
+  ],
+  [
+   2119.6,
+   "like I said, this thing is massive. The"
+  ],
+  [
+   2121.4,
+   "model itself is like 228 GB. You"
+  ],
+  [
+   2124.3,
+   "definitely won't be able to run this on"
+  ],
+  [
+   2125.9,
+   "consumer hardware. In fact, here it says"
+  ],
+  [
+   2128.0,
+   "you're going to need some Nvidia Hopper"
+  ],
+  [
+   2129.6,
+   "GPUs, and not just one, but eight of"
+  ],
+  [
+   2131.8,
+   "them. So, honestly, while it's"
+  ],
+  [
+   2133.4,
+   "commendable that they open-source this,"
+  ],
+  [
+   2135.0,
+   "I don't think it's actually usable for"
+  ],
+  [
+   2136.8,
+   "most consumers, at least not locally."
+  ],
+  [
+   2138.7,
+   "But, if you're still interested,"
+  ],
+  [
+   2139.9,
+   "especially in reading the architecture"
+  ],
+  [
+   2141.5,
+   "and the details behind this, I will link"
+  ],
+  [
+   2143.3,
+   "to this main page in the description"
+  ],
+  [
+   2145.0,
+   "below. Next up, we have a super tiny AI"
+  ],
+  [
+   2148.0,
+   "model, which is really useful for"
+  ],
+  [
+   2149.9,
+   "running offline on small devices. You"
+  ],
+  [
+   2152.4,
+   "see, for large language models, even"
+  ],
+  [
+   2154.2,
+   "like the smallest ones are billions of"
+  ],
+  [
+   2156.6,
+   "parameters in size, which often require"
+  ],
+  [
+   2159.1,
+   "a few gigabytes of VRAM on your GPU."
+  ],
+  [
+   2162.0,
+   "Well, what if you don't even have that?"
+  ],
+  [
+   2163.5,
+   "That's where this cactus needle model"
+  ],
+  [
+   2165.9,
+   "comes in. So, this is designed for"
+  ],
+  [
+   2167.6,
+   "devices that are way too small and weak"
+  ],
+  [
+   2169.5,
+   "to run larger models. The specs here are"
+  ],
+  [
+   2171.7,
+   "kind of crazy. So, this needle 2 is only"
+  ],
+  [
+   2174.2,
+   "45 million parameters, not even 100"
+  ],
+  [
+   2177.1,
+   "million or a billion parameters. The"
+  ],
+  [
+   2179.2,
+   "whole thing is packaged into a 14 MB"
+  ],
+  [
+   2182.3,
+   "binary that runs using about just 28 MB"
+  ],
+  [
+   2186.4,
+   "of RAM. So, you don't even need VRAM on"
+  ],
+  [
+   2188.8,
+   "a GPU to run this. Now, of course, a"
+  ],
+  [
+   2191.0,
+   "model that's this small would be way"
+  ],
+  [
+   2193.1,
+   "less intelligent than a larger model,"
+  ],
+  [
+   2195.4,
+   "but this is still useful for things like"
+  ],
+  [
+   2198.0,
+   "controlling devices, calling tools, or"
+  ],
+  [
+   2200.2,
+   "extracting information from documents."
+  ],
+  [
+   2202.5,
+   "Where it falls short is if you try to"
+  ],
+  [
+   2204.6,
+   "get it to do some really long horizon"
+  ],
+  [
+   2206.8,
+   "agentic or reasoning task, which"
+  ],
+  [
+   2208.7,
+   "requires more intellectual power, then"
+  ],
+  [
+   2210.7,
+   "it probably won't be able to do that"
+  ],
+  [
+   2212.2,
+   "very well. And this thing is insanely"
+  ],
+  [
+   2214.5,
+   "fast and lightweight. So, get this. This"
+  ],
+  [
+   2217.0,
+   "can decode at 500 tokens per second on a"
+  ],
+  [
+   2219.4,
+   "Raspberry Pi 5, or even up to 1,500"
+  ],
+  [
+   2222.7,
+   "tokens per second on VR devices, as well"
+  ],
+  [
+   2225.1,
+   "as 700 tokens per second on cheap phones"
+  ],
+  [
+   2227.5,
+   "under 200 bucks. So, here's a chart"
+  ],
+  [
+   2229.5,
+   "showing its performance versus total"
+  ],
+  [
+   2231.6,
+   "parameters, and as you can see, Needle 2"
+  ],
+  [
+   2233.4,
+   "is all the way over here. Not the most"
+  ],
+  [
+   2235.3,
+   "performant, but it's way smaller. The"
+  ],
+  [
+   2237.4,
+   "awesome thing is they've released this"
+  ],
+  [
+   2239.0,
+   "already. So, if you click on this icon"
+  ],
+  [
+   2241.2,
+   "and you scroll down a bit, here it"
+  ],
+  [
+   2242.4,
+   "contains the instructions on how to"
+  ],
+  [
+   2244.1,
+   "download and run this locally on pretty"
+  ],
+  [
+   2246.2,
+   "much any device. If you're interested in"
+  ],
+  [
+   2248.2,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2250.0,
+   "page in the description below. Also this"
+  ],
+  [
+   2252.4,
+   "week, Tencent XuanYan continues to"
+  ],
+  [
+   2254.4,
+   "release some really useful tools for 3D"
+  ],
+  [
+   2256.9,
+   "generation. So, this week they released"
+  ],
+  [
+   2259.0,
+   "World Claw. How this works is instead of"
+  ],
+  [
+   2261.3,
+   "just making one object at a time, the"
+  ],
+  [
+   2263.3,
+   "goal is to generate entire open 3D"
+  ],
+  [
+   2265.8,
+   "worlds from an open-ended text"
+  ],
+  [
+   2267.8,
+   "description. So, here are some examples"
+  ],
+  [
+   2269.6,
+   "where you can get it to generate a snowy"
+  ],
+  [
+   2272.2,
+   "village, or we can generate a desert"
+  ],
+  [
+   2274.2,
+   "battlefield, and this contains"
+  ],
+  [
+   2276.1,
+   "everything from like the depth and"
+  ],
+  [
+   2277.7,
+   "normal information, all the way down to"
+  ],
+  [
+   2279.8,
+   "even generating individual objects. Now,"
+  ],
+  [
+   2282.2,
+   "of course, with all these things"
+  ],
+  [
+   2283.9,
+   "generated for you, it's really easy to"
+  ],
+  [
+   2286.5,
+   "reuse this entire world downstream. For"
+  ],
+  [
+   2289.2,
+   "example, in video game design and"
+  ],
+  [
+   2291.1,
+   "production. And how this works is quite"
+  ],
+  [
+   2292.9,
+   "interesting. So, it uses multiple agents"
+  ],
+  [
+   2295.4,
+   "to first plan the world, including the"
+  ],
+  [
+   2297.6,
+   "layout, the materials, the terrain, etc."
+  ],
+  [
+   2300.0,
+   "And then it generates all these assets"
+  ],
+  [
+   2302.0,
+   "sequentially from coarse to fine. And"
+  ],
+  [
+   2304.0,
+   "then it also inspects and refined it to"
+  ],
+  [
+   2306.3,
+   "make sure that everything is physically"
+  ],
+  [
+   2307.8,
+   "consistent. They have released a GitHub"
+  ],
+  [
+   2309.7,
+   "to this. Currently, there's no"
+  ],
+  [
+   2311.1,
+   "indication whether they will open source"
+  ],
+  [
+   2312.8,
+   "this, but if you are interested in"
+  ],
+  [
+   2314.6,
+   "learning more and checking out more"
+  ],
+  [
+   2316.0,
+   "examples, I'll link to this main page in"
+  ],
+  [
+   2318.2,
+   "the description below. Also this week,"
+  ],
+  [
+   2320.2,
+   "we have a really interesting robotics"
+  ],
+  [
+   2322.2,
+   "model called the Dyna 2, and they're"
+  ],
+  [
+   2324.2,
+   "tackling one of the biggest problems in"
+  ],
+  [
+   2326.0,
+   "robotics, which is how do you train a"
+  ],
+  [
+   2328.1,
+   "robot what to do without collecting a"
+  ],
+  [
+   2330.2,
+   "ton of robot specific training data."
+  ],
+  [
+   2332.8,
+   "Well, the answer is surprisingly simple."
+  ],
+  [
+   2334.6,
+   "Just learn from humans. So, Dyna is a"
+  ],
+  [
+   2337.1,
+   "world action model trained on more than"
+  ],
+  [
+   2339.2,
+   "1 million hours of first-person human"
+  ],
+  [
+   2341.7,
+   "videos, which is roughly like 170 years"
+  ],
+  [
+   2344.4,
+   "of continuous experience. These include"
+  ],
+  [
+   2346.8,
+   "things like folding clothes, cooking,"
+  ],
+  [
+   2348.8,
+   "cleaning, assembling objects, etc. The"
+  ],
+  [
+   2351.4,
+   "model learns not just what things look"
+  ],
+  [
+   2353.3,
+   "like, but how the world changes when"
+  ],
+  [
+   2355.3,
+   "someone interacts with them. Then the"
+  ],
+  [
+   2356.9,
+   "researchers tested whether this"
+  ],
+  [
+   2359.0,
+   "knowledge can transfer to robots. And"
+  ],
+  [
+   2361.7,
+   "here's the really interesting result."
+  ],
+  [
+   2363.4,
+   "They found a scaling law, meaning that"
+  ],
+  [
+   2365.4,
+   "as they increased the amount of human"
+  ],
+  [
+   2367.5,
+   "data used for training, performance also"
+  ],
+  [
+   2370.0,
+   "improved on robot data that the model"
+  ],
+  [
+   2372.1,
+   "had never seen. So, this model can be"
+  ],
+  [
+   2374.0,
+   "adapted to different robots with only a"
+  ],
+  [
+   2376.5,
+   "small amount of robot data. And so, with"
+  ],
+  [
+   2379.4,
+   "this model as the brain inside these"
+  ],
+  [
+   2381.7,
+   "robots, it's now able to do a ton of"
+  ],
+  [
+   2383.7,
+   "different tasks from folding clothes,"
+  ],
+  [
+   2385.8,
+   "cleaning, and manipulating different"
+  ],
+  [
+   2387.4,
+   "objects. So, a very fascinating work"
+  ],
+  [
+   2389.4,
+   "which shows that we don't actually need"
+  ],
+  [
+   2391.2,
+   "to collect a ton of robot data to train"
+  ],
+  [
+   2393.6,
+   "robots well. We can just plug it with a"
+  ],
+  [
+   2395.4,
+   "ton of videos of humans doing stuff, and"
+  ],
+  [
+   2397.8,
+   "this is enough to teach a robot how to"
+  ],
+  [
+   2399.9,
+   "interact with the world. If you're"
+  ],
+  [
+   2401.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2403.2,
+   "to this main page in the description"
+  ],
+  [
+   2405.0,
+   "below. Also this week, NVIDIA releases"
+  ],
+  [
+   2407.9,
+   "their latest open-source model called"
+  ],
+  [
+   2409.9,
+   "NeMoTron 3.5 Lightning. They also"
+  ],
+  [
+   2412.2,
+   "released a model router called NeMo"
+  ],
+  [
+   2414.3,
+   "SwitchYard, which helps you"
+  ],
+  [
+   2415.7,
+   "automatically pick the best model for"
+  ],
+  [
+   2417.6,
+   "each task. Now, this new NeMoTron 3.5"
+  ],
+  [
+   2420.4,
+   "Lightning is a pretty small 30 billion"
+  ],
+  [
+   2422.3,
+   "parameter mixture of experts model. This"
+  ],
+  [
+   2424.4,
+   "has a 1 million token context window."
+  ],
+  [
+   2426.4,
+   "Now, if you compare the intelligence of"
+  ],
+  [
+   2428.1,
+   "NeMoTron 3 Lightning against other"
+  ],
+  [
+   2430.2,
+   "similar-sized models, then it is"
+  ],
+  [
+   2432.3,
+   "considerably less intelligent than like"
+  ],
+  [
+   2434.5,
+   "Qwen 3.6, which is all the way over"
+  ],
+  [
+   2436.5,
+   "here. But, it does come close to like"
+  ],
+  [
+   2438.1,
+   "Qwen 3.5 as well as Gemma 4. While it's"
+  ],
+  [
+   2440.8,
+   "not the most intelligent in its size"
+  ],
+  [
+   2442.8,
+   "range, the advantage of this is it's"
+  ],
+  [
+   2445.0,
+   "incredibly fast. So, here are its output"
+  ],
+  [
+   2447.3,
+   "tokens per second, and as you can see,"
+  ],
+  [
+   2449.1,
+   "this is way faster, pretty much double"
+  ],
+  [
+   2451.5,
+   "the speed of Qwen 3.6, which is over"
+  ],
+  [
+   2453.7,
+   "here, and even faster than Gemini 3.6"
+  ],
+  [
+   2456.2,
+   "Flash, which is already one of the"
+  ],
+  [
+   2458.0,
+   "fastest models out there. So, if you"
+  ],
+  [
+   2460.0,
+   "care about speed, then this is"
+  ],
+  [
+   2461.7,
+   "definitely the fastest model in around"
+  ],
+  [
+   2464.1,
+   "the 30 billion parameter size range. And"
+  ],
+  [
+   2466.2,
+   "then, they also released NeMo"
+  ],
+  [
+   2467.6,
+   "SwitchYard, which is an open-source"
+  ],
+  [
+   2469.6,
+   "router that picks the best model for"
+  ],
+  [
+   2471.7,
+   "each task. Think of it like a traffic"
+  ],
+  [
+   2473.7,
+   "controller for AI models. So, if you"
+  ],
+  [
+   2475.6,
+   "give it a complicated workflow, it might"
+  ],
+  [
+   2477.7,
+   "decide to give the task to a more"
+  ],
+  [
+   2480.1,
+   "intelligent agent, whereas if you give"
+  ],
+  [
+   2481.8,
+   "it a simpler task, then it might give it"
+  ],
+  [
+   2483.7,
+   "to a smaller and faster agent, which"
+  ],
+  [
+   2485.8,
+   "would help you optimize speed and cost."
+  ],
+  [
+   2487.9,
+   "Here, they showed that if you use NeMo"
+  ],
+  [
+   2489.4,
+   "SwitchYard with Opus 4.8 as well as"
+  ],
+  [
+   2491.9,
+   "these other models, then not only does"
+  ],
+  [
+   2493.7,
+   "it actually complete more tasks than"
+  ],
+  [
+   2495.8,
+   "just using Opus 4.8, but it's like three"
+  ],
+  [
+   2498.1,
+   "times less expensive. The nice thing is,"
+  ],
+  [
+   2500.4,
+   "both the NeMoTron Lightning model plus"
+  ],
+  [
+   2502.5,
+   "the SwitchYard model are open-source."
+  ],
+  [
+   2504.4,
+   "So, here they've released the model on"
+  ],
+  [
+   2506.2,
+   "Hugging Face, and the total size of"
+  ],
+  [
+   2507.8,
+   "everything is only around 22 GB in size,"
+  ],
+  [
+   2510.3,
+   "at least for the FP4 version. So, you"
+  ],
+  [
+   2512.3,
+   "should be able to fit this on mid to"
+  ],
+  [
+   2513.7,
+   "high-end GPUs. Again, if you care about"
+  ],
+  [
+   2515.7,
+   "speed, this is the fastest medium-sized"
+  ],
+  [
+   2518.1,
+   "model you can use right now. If you're"
+  ],
+  [
+   2519.9,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2521.6,
+   "to this main page in the description"
+  ],
+  [
+   2523.5,
+   "below. Also this week, we have a pretty"
+  ],
+  [
+   2525.6,
+   "interesting project called Matrix, which"
+  ],
+  [
+   2527.8,
+   "is spelled like this, and this is trying"
+  ],
+  [
+   2529.8,
+   "to simulate the entire human population"
+  ],
+  [
+   2532.5,
+   "with 8.3 billion persona agents. You"
+  ],
+  [
+   2535.5,
+   "see, a lot of money and effort are"
+  ],
+  [
+   2537.1,
+   "poured into like surveying people, for"
+  ],
+  [
+   2539.0,
+   "example, for census reports, sentiment"
+  ],
+  [
+   2541.3,
+   "analysis, or getting users to test"
+  ],
+  [
+   2543.5,
+   "websites or apps to see the user journey"
+  ],
+  [
+   2545.9,
+   "and what needs to be improved. Well,"
+  ],
+  [
+   2547.6,
+   "instead of getting real people to do"
+  ],
+  [
+   2549.1,
+   "these tasks, what if we could just"
+  ],
+  [
+   2550.8,
+   "simulate their actions using AI agents?"
+  ],
+  [
+   2553.3,
+   "In other words, how do you test a"
+  ],
+  [
+   2554.5,
+   "product on millions or even billions of"
+  ],
+  [
+   2557.2,
+   "different kinds of people without"
+  ],
+  [
+   2558.9,
+   "actually finding billions of these"
+  ],
+  [
+   2560.4,
+   "people. So, the idea is to create these"
+  ],
+  [
+   2562.9,
+   "simulated users or what they call"
+  ],
+  [
+   2564.9,
+   "persona agents representing different"
+  ],
+  [
+   2567.1,
+   "human characteristics, and then let"
+  ],
+  [
+   2569.0,
+   "those agents interact with the products."
+  ],
+  [
+   2571.0,
+   "Here, they describe their system as"
+  ],
+  [
+   2572.5,
+   "having 8.3 billion persona agents with"
+  ],
+  [
+   2575.6,
+   "1,290 persona attributes and more than"
+  ],
+  [
+   2578.9,
+   "1,000 applications. So, if you're"
+  ],
+  [
+   2581.2,
+   "building an app, for example, you could"
+  ],
+  [
+   2583.3,
+   "use this to have thousands of simulated"
+  ],
+  [
+   2585.5,
+   "users with different backgrounds,"
+  ],
+  [
+   2587.2,
+   "preferences, and behaviors interact with"
+  ],
+  [
+   2589.0,
+   "it. So, it's kind of like simulating"
+  ],
+  [
+   2591.0,
+   "thousands of different people using the"
+  ],
+  [
+   2592.6,
+   "app. This can also simulate like surveys"
+  ],
+  [
+   2595.3,
+   "or shopping sites where you could get"
+  ],
+  [
+   2597.5,
+   "these simulated users to try to check"
+  ],
+  [
+   2599.7,
+   "out. Or for an AI chatbot, they could"
+  ],
+  [
+   2601.7,
+   "test things like helpfulness, safety, or"
+  ],
+  [
+   2603.9,
+   "reliability across multiple"
+  ],
+  [
+   2605.5,
+   "conversations. And in the end, you get"
+  ],
+  [
+   2607.4,
+   "feedback, scores, and interaction data."
+  ],
+  [
+   2609.9,
+   "Now, the main pushback of this is, of"
+  ],
+  [
+   2611.4,
+   "course, these aren't real people. These"
+  ],
+  [
+   2613.7,
+   "are just simulated people, so how"
+  ],
+  [
+   2615.7,
+   "closely does this data actually match"
+  ],
+  [
+   2618.3,
+   "real humans? How closely do their"
+  ],
+  [
+   2620.6,
+   "activities and their preferences and"
+  ],
+  [
+   2622.8,
+   "personalities actually match real"
+  ],
+  [
+   2624.6,
+   "humans? It's too early to say for now,"
+  ],
+  [
+   2627.0,
+   "but this is quite a fascinating concept."
+  ],
+  [
+   2629.1,
+   "And come to think of it, maybe we are"
+  ],
+  [
+   2630.7,
+   "also just persona agents living in a"
+  ],
+  [
+   2632.9,
+   "simulation. Let me know what you think"
+  ],
+  [
+   2634.3,
+   "of this in the comments below. Anyway,"
+  ],
+  [
+   2636.0,
+   "if you're interested in reading more,"
+  ],
+  [
+   2637.4,
+   "I'll link to this main page in the"
+  ],
+  [
+   2639.0,
+   "description below. Also this week, Meta"
+  ],
+  [
+   2641.2,
+   "releases a medium-sized model called"
+  ],
+  [
+   2643.7,
+   "Muse glimmer, which is open source. So,"
+  ],
+  [
+   2646.3,
+   "this is a 30-billion parameter dense"
+  ],
+  [
+   2648.5,
+   "model, so this is not a mixture of"
+  ],
+  [
+   2650.2,
+   "experts. And this is under the Apache 2"
+  ],
+  [
+   2652.5,
+   "license. Now, on their official release"
+  ],
+  [
+   2654.6,
+   "page here, they're comparing this to"
+  ],
+  [
+   2656.6,
+   "Gemma 4 and Qwen 3.6, which are similar"
+  ],
+  [
+   2659.6,
+   "sized. And this does look misleading"
+  ],
+  [
+   2661.6,
+   "because the best performer is actually"
+  ],
+  [
+   2663.5,
+   "highlighted in black, not in blue. So,"
+  ],
+  [
+   2666.1,
+   "as you can see, it does beat Gemma 4,"
+  ],
+  [
+   2668.2,
+   "but for some of these instances, Qwen"
+  ],
+  [
+   2670.4,
+   "3.6 does perform better. Now, Meta is"
+  ],
+  [
+   2672.9,
+   "known to post some pretty misleading and"
+  ],
+  [
+   2675.4,
+   "cherry-picked results. So, if you"
+  ],
+  [
+   2677.0,
+   "instead look at this artificial analysis"
+  ],
+  [
+   2679.7,
+   "leaderboard, then you can see that Muse"
+  ],
+  [
+   2681.1,
+   "Glimmer does not, in fact, outperform"
+  ],
+  [
+   2683.5,
+   "Qwen 3.6. Note that Qwen 3.6 has even"
+  ],
+  [
+   2686.9,
+   "fewer parameters than Muse Glimmer."
+  ],
+  [
+   2688.9,
+   "Plus, we are expecting a Qwen 3.8"
+  ],
+  [
+   2691.7,
+   "version coming very soon. But if you are"
+  ],
+  [
+   2693.6,
+   "interested, you can click on this"
+  ],
+  [
+   2694.9,
+   "download model link, and here you can"
+  ],
+  [
+   2696.7,
+   "see the full model is around 60 GB in"
+  ],
+  [
+   2700.1,
+   "size. They've also released some"
+  ],
+  [
+   2702.1,
+   "compressed GGUF versions of this, which"
+  ],
+  [
+   2704.7,
+   "are much smaller. Now, I think this"
+  ],
+  [
+   2706.4,
+   "release is quite underwhelming compared"
+  ],
+  [
+   2708.1,
+   "to Qwen 3.6. But if you are interested"
+  ],
+  [
+   2710.6,
+   "in trying this out, I'll link to this"
+  ],
+  [
+   2712.0,
+   "page in the description below. And that"
+  ],
+  [
+   2714.1,
+   "sums up all the highlights in AI this"
+  ],
+  [
+   2716.7,
+   "week. Let me know in the comments what"
+  ],
+  [
+   2718.7,
+   "you think of all of this. Which piece of"
+  ],
+  [
+   2720.6,
+   "news was your favorite, and which tool"
+  ],
+  [
+   2722.9,
+   "are you most looking forward to trying"
+  ],
+  [
+   2725.0,
+   "out? As always, I will be on the lookout"
+  ],
+  [
+   2727.9,
+   "for the top AI news and tools to share"
+  ],
+  [
+   2730.6,
+   "with you. So, if you enjoyed this video,"
+  ],
+  [
+   2732.9,
+   "remember to like, share, subscribe, and"
+  ],
+  [
+   2735.0,
+   "stay tuned for more content. Also,"
+  ],
+  [
+   2737.2,
+   "there's just so much happening in the"
+  ],
+  [
+   2738.9,
+   "world of AI every week, I can't possibly"
+  ],
+  [
+   2741.2,
+   "cover everything on my YouTube channel."
+  ],
+  [
+   2743.4,
+   "So, to really stay up-to-date with all"
+  ],
+  [
+   2746.3,
+   "that's going on in AI, be sure to"
+  ],
+  [
+   2748.4,
+   "subscribe to my free weekly newsletter."
+  ],
+  [
+   2751.0,
+   "The link to that will be in the"
+  ],
+  [
+   2752.2,
+   "description below. Thanks for watching,"
+  ],
+  [
+   2754.3,
+   "and I'll see you in the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "JoyAI video edit",
@@ -140,7 +4985,7 @@
    "start": 47,
    "end": 148,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new open-source video editor called Joy AI Video Edit. This can edit existing videos just with a prompt in natural language, and this thing is blazing fast. First of all, here are some examples. For example, we can take this input video and transform their outfits and the setting into a castle aristocratic style. Or we can easily specify which characters to remove in a video, and it's able to seamlessly fill in the background. Or we can turn all these dogs white and add party hats, and also turn the sunglasses from this one dog into hot pink. The awesome thing about this is this also allows you to edit videos in pretty much real time. So, here's a demo of this real-time interface where this person is like swapping the outfit, and as you can see the latency is just like around a second. So, this is incredibly fast. And as you can see from this video editing benchmark, the quality of its edits are as good as Bernini R or even the closed-source Kling 3 Omni, but you can see this can process things way faster. In terms of the specs of this, this is a 16-billion-parameter multimodal diffusion transformer model, and this can generate 720p videos at over 30 frames per second. And this is actually an auto regressive diffusion model, which means it's designed to process the video chunk by chunk. The nice thing is they've released the weights to this already, and it's under the Apache 2 license, which has very minimal restrictions. You can even use this for commercial purposes. So, on this page, it contains all the instructions on how to download and run this. And if you inspect the video model, this is 32.5 GB in size, so you do need a high-end GPU to run this. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "Scope",
@@ -150,7 +4995,7 @@
    "start": 148,
    "end": 212,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Tencent releases a very useful AI called Scope. This basically gives AI video models much better control over camera movement. You see, how this works is you would give it an input image plus a camera path. And it can generate a video that follows that camera movement consistently. So, here are some examples. Here's a pullback and rise example with the same input image. And then also using the same image, here is a push sweep example. Or instead, here's an S curve reveal. Again, you can see the camera movement reference in the bottom corner. Here's another example of a crane up. Or instead, we can take the same image and then have it dolly in. So, a very useful framework if you want to control the exact camera movement by specifying a path. At the top here, they've already released the code to this. So, if you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Note that this is based off of 12.2 and Diff Singer Studio. And it's under the Apache 2 license, which has very minimal restrictions. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Deepseek V4 0813",
@@ -160,7 +5005,7 @@
    "start": 212,
    "end": 328,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Deep Seek releases their latest model Deep Seek V4 Pro August 13th. This is a massive 1.7 trillion parameter mixture of experts model, and this is similar to the previous Pro version, but they've also added this D-Spark speculative decoding. If you're not familiar with D-Spark, it's a pretty big deal. I already did a full explainer video on it, so see this video to learn more. Anyway, as you can see, this latest V4 Pro version even performs as well as the leading open models, GLM, Kimiko 3, as well as some top closed models like Opus across all these different knowledge and agentic coding benchmarks, including Humanity's Last Exam, Terminal Bench, DeepSue, etc. Now, if you look at this independent leaderboard by Artificial Analysis, then you can see that DeepSeek V4 is over here, so slightly below the open Kimiko 3 and tied with GLM 5.2. Still a few points behind the leading closed models like GPT and Grok 4.6. However, if you look at the cost of this, here is where DeepSeek V4 just destroys its competition. You can see that at just 6 cents per task, this is way cheaper than Kimiko 3 as well as GPT 5.6 and the ridiculously overpriced Claude models. So, in terms of intelligence versus price, this is actually the best model to use. Here's a chart mapping out intelligence versus cost, and ideally you want to be in this upper left corner, and as you can see, DeepSeek V4 is like the only model that's really within this quadrant. Now, at 1.7 trillion parameters, this model is quite huge, so the total size of the raw model is 893 GB in size. You'll need to stack like multiple accelerators to run this, but because this is open source, the community is already working on creating more quantized and compressed versions of this that can run with lower memory. So, for example, Unsloth will likely release some GGUFs of this very soon. Now, in addition to this new V4 Pro"
   },
   {
    "name": "Deepseek harness",
@@ -170,7 +5015,7 @@
    "start": 328,
    "end": 384,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "DeepSeek also finally releases their own harness called DeepSeek Harness. If you're not familiar with the term harness, this is basically like a framework that orchestrates an agentic model. For example, Claude Code would be the harness for Claude, or Codex would be the harness for GPT. And well, in the past, DeepSeek had lacked their own harness. So, you had to use it in some other third-party frameworks like Hermes or Open Claw. But, this week they finally released their own harness. Now, in general, it's best to use the harness that's built by the same company as the model. So, in the future, I would expect that this would be the best harness to use for DeepSeek models. Now, currently, this is still in developer preview, and it's iterating rapidly, so expect compatibility breaking changes. But, if you are interested in getting ahead start and trying this out, here it contains all the instructions on how to download and run this. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Grok 4.6",
@@ -180,7 +5025,7 @@
    "start": 384,
    "end": 491,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, xAI releases their top model Grok 4.6. And this is a big deal. They've actually caught up to frontier. As you can see from this artificial analysis intelligence index, Grok 4.6 is just as good as the leading GPT 5.6 Soul Max plus Claude Fable 5. For GDP val, which measures how well an AI model performs on real professional jobs that contribute to the economy, you can see that Grok 4.6 even outperforms Fable 5 and GPT 5.6. For Deep Swe, which is a measure of agentic software engineering capabilities, you can see that it's still quite behind GPT 5.6. But, in terms of these other agentic coding benchmarks, then it does seem to do slightly better than GPT. Now, like most frontier models out there, this is trained on a wide range of agentic reinforcement learning tasks, including knowledge work, general coding, kernel optimization, web dev, etc. And here it says that it's particularly strong at turning a vague idea into a working first version, including interactive and visual projects. It also appears to do more self-checking during longer tasks, meaning it can inspect its own work before continuing. If you look at the official artificial analysis leaderboard, then you can see that Grok 4.6 is tied with GPT 5.6 and 1 point above Chimera 3. It's speed is also quite impressive. Not as fast as DeepSeek-V4-Pro, but still faster than GPT or the Claude models. The cost is also very impressive. This is the same as Qwen 1.5 3, which is cheaper than GPT-5.6. So, a very cost-efficient option at Frontier Intelligence. Now, this is closed and paid. Here it says Grok 4.6 is available in Cursor and Grok Build, and also available via API and other providers. If you're interested in reading further, I'll link to this main page in the description below. Now, last"
   },
   {
    "name": "Qwen 3.8 max",
@@ -190,7 +5035,7 @@
    "start": 491,
    "end": 583,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week I mentioned that Alibaba announced Qwen 3.8 Max, which is their massive 2.4 trillion parameter model, and this is the first ever Max model, which they say will be open source. Well, this week they stuck to their word, and they actually released the entire model. So, this is a 2.4 trillion parameter mixture-of-experts model. When you use it, only 95 billion parameters are active, so this is fairly efficient. And if you look at all these agentic coding benchmarks, as well as general capabilities and knowledge, for most of them, Qwen 3.8 Max does come close or even match the performance of the leading frontier closed models, which is very impressive. If you look at this leaderboard, you can see it's only two points below Qwen 1.5 3, but it does score better than DeepSeek-V4, and it's edging very close to Claude and GPT-5.6. Now, this is open source, so you can download it and run it for free locally if you have the hardware, but if you don't, you can also use it via their API. And here's the cost per task, so it does seem to be slightly more expensive than Qwen 1.5, but still cheaper than GPT and Claude. Now, at 2.4 trillion parameters, this is a massive model at 4.8 terabytes in size. So, you're going to need to stack like a ton of accelerators to actually fit everything. But because this is open source, I'm sure there's going to be more quantized versions of this coming very soon. Still though, props to the Alibaba team for spending millions of dollars and a ton of time and compute to train such a massive model, and then just releasing this intelligence for free. If you're interested in reading further, I'll link to this main page in the description below. Also this week, Xiaomi releases a"
   },
   {
    "name": "MiDasheng",
@@ -200,7 +5045,7 @@
    "start": 583,
    "end": 712,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Really useful AI for creating audio called Mod A Shang LM Gen. This allows you to generate complete audio scenes including things like speech, music, sound effects, and environmental noises. So, here's a demo of some sound effects with environmental noises. Very nice. The cool thing is this can also generate music. Here's an example of some music played by a brass quintet. >> >> Now this ain't a dedicated music generator, so the quality isn't as good as, you know, the best open music models out there, but pretty impressive how it's able to understand and also generate music. Now, like I said, this can also incorporate speech in its generations. So, for example, we can have a male voice describing the vehicle's condition with engine idling in the background, and here's the transcript he should say. >> The top is in excellent shape. It does have a gray interior. >> Or here's another example with a female speaking this out with some instrumental background music. >> Get it right? If you don't have any clients, you don't have a law practice, and that's why business development really is the most important skill that a private practice lawyer can teach you. >> This can also handle emotions and different languages. For example, we can get a really angry person expressing intense frustration and rage, and let's get him to speak out this Chinese. So, a super flexible tool for generating all types of audio within the same generation. The nice thing is they've released this already, so if you click on this GitHub repo, it contains all the instructions on how to download and run this locally on your computer. The model is also fairly tiny, so the total size of everything is like less than 12 GB in size, so you can easily fit this on like a mid-end GPU. If you're interested in reading further, I'll link to this main page in the description below. What if you never have to take notes again, but"
   },
   {
    "name": "LTX 2.5",
@@ -210,7 +5055,7 @@
    "start": 844,
    "end": 1238,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have yet another open-source video model called LTX 2.5. Now, this has previously been a very good model. It has audio natively built in. It can handle a ton of different scenes and artistic styles and motion. One of the biggest upgrades is this native multi-shot feature, where it can generate multiple shots of a scene in a single clip. But again, so can the other current frontier models. They say it has cleaner motions, so it's smoother and more natural results. It's also better at understanding your prompts, and this is insanely fast. This is definitely the fastest open video model you can use. Now, of course, a ton of you are looking for a comparison between this and MiniMax H3, so here it is. I tested it on a series of diverse and tricky prompts. My first test is a fight scene, so I inputted this image plus this prompt, and here's the result from both. Both are not great, but MiniMax does look way more coherent, whereas for LTX 2.5, the motion is kind of awful. They kind of switched sides halfway, and then the dude with the white suit somehow slipped on the floor or something and fell down. It's just very weird. Next, here's a subtle expression and emotion test. I imported this image, and the prompt is she opens a letter, spark of hope still in her expression, but after she reads it, extreme grief presses against her carefully held composure. Her eyes grow heavy and glassy, lower lids trembling before a single tear slips free and tracks slowly down her cheek. Both are not great, but if I had to pick a winner, again, I would choose Min Max. It just looks slightly more realistic and faithful to my prompt. Next, here's our tricky continuous shot prompt. A satellite view of planet Earth, then zoom into a drone view of New York City, then zoom into an office building, then zoom into a view of a person scrolling Tik Tok. One continuous shot. Again, if I were to choose a winner, I would go with Min Max. LTX tried so hard, but this is just a lot of places where Min Max handled this better. All right, next, here's a test on its camera movements. So, I imported this image, and then let's start with a forward dolly through this dark hallway, and then transition into a smooth orbit around a woman in the doorway before rising to a high crane shot that reveals the empty room behind her. >> I would say I prefer LTX's generation better here. The camera actually orbited as well. Whereas for Mini Max, I didn't"
   },
   {
    "name": "Sign to text",
@@ -220,7 +5065,7 @@
    "start": 1238,
    "end": 1313,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Even though they're not really caught up in the AI model race, Google DeepMind continues to release some really useful AI tools. So, last week I talked about Weather Next, which is a state-of-the-art method for predicting cyclones. And this week, they released a sign language-to-text model. So, this allows a deaf or hard-of-hearing person to use sign language directly on their phone's camera, and this AI will turn that into text. So, instead of typing a message, they can just use sign language, and it'll turn that into text. Using the live transcribe feature, you can also just use sign language during a conversation and have the system produce text in real time. Here, Google says that this model was trained on over 100,000 hours of data across more than 50 sign languages. And this is currently the most capable sign language translation model to date. It achieved a remarkable score of 70 on this benchmark, which is significantly higher than any previously reported score. So, the model currently launches with American Sign Language, and this will be available on the Gboard keyboard and live transcribe on Pixel 11. And there's going to be support for more devices and more languages very soon. So, a very useful tool for people who are deaf or have hearing issues. If you're interested in learning more, I'll link to this main page in the description below. Also this week, OpenAI previews"
   },
   {
    "name": "GPT Ultrafast",
@@ -230,7 +5075,7 @@
    "start": 1313,
    "end": 1408,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Their ultra-fast mode for their best model GPT-5.6 Soul. Specifically, this can generate up to 750 output tokens per second, which is 14 times faster than its standard speed. This is, of course, important in like incidents response and reliability. For example, when something critical fails, then you need to handle it immediately. Same with like financial research and security, especially with real-time quant trading, then you'll need an AI that can respond super quickly. Same with customer support and voice and so on. Here's the insane speed of ultra-fast on the left compared to the standard speed on the right. You can see within seconds, ultra-fast has already completed this task, whereas the standard version is still working on it. The important detail here is that this is powered through their partnership with Cerebras, which enables much faster inference. To give you a sense of how crazy 750 output tokens per second is, here is a chart showing the output tokens per second of the top models. You can see like the leading Grok or Claude and GPT models are only 60-something tokens per second. GLM 5.2 is 111. Even the fastest Gemini 1.5, which was released today, is only 340 tokens per second. So, this new ultra-fast GPT is like more than double the speed of Gemini 3.7 Flash, which is crazy. Now, before you get too excited, here it says this ultra-fast mode is available in a limited preview only to a select group of customers, so basically in private preview. They are planning to expand access as capacity grows. If you're interested in reading further, I'll link to this main page in the description below. Also this week we have a super"
   },
   {
    "name": "Qwen 3.8 27B",
@@ -240,7 +5085,7 @@
    "start": 1408,
    "end": 1544,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, Alibaba just dropped their latest medium-sized model Qwen 3.8 27B. If you're not familiar with the 27B sized models, basically this is by far the most popular medium-sized model that you can run locally on a high-end device. For example, the previous Qwen 3.6 27B has gotten over 7 million downloads. No other medium-sized model even comes close to it including Meta Muse Glimmer or Google's Gemma or or any other competitors. Qwen 3.6 was just way better. Well, this week they released an even better version Qwen 3.8 27B. And here are the results of this. You can see across most of these agentic performance and coding benchmarks as well as general knowledge, it even outperforms Opus 4.6 Max. That's crazy. Like we now have the performance and intelligence of Opus 4.6 Max, which you can run locally on just a high-end GPU. God bless the Alibaba team. Now, here are the specs of this. First of all, this is designed to do very well in agentic coding and knowledge work tasks. Plus, this is multimodal, so it has native support for image and video understanding, which is fantastic. This is a 27 billion parameter dense model with a vision encoder, and you can extend this to up to a million token context window. If you look at this independent leaderboard by Artificial Analysis on similar sized models, they haven't added Qwen 3.8 27B yet, but as you can see, the previous 3.6 version is already number one. So, you can expect the 3.8 to perform even better. Now, like I said, they've already open-sourced this. So, if you click on files and versions, you can see that the full model is 56 GB in size, which can easily fit on a high-end GPU. They also released a more quantized FP8 version, which is only 30 GB in size. And on Sloth, has already released some GGUFs on this. And get this, the smallest Q2 one is only 9 GB in size. So, you can easily fit this on even a low to mid GPU. It's crazy to imagine that we basically have the intelligence of Opus 4.6 Max squished into just 9 GB. Anyway, on this Hugging Face page, it contains instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "GLM 5.3",
@@ -250,7 +5095,7 @@
    "start": 1544,
    "end": 1700,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, my favorite AI lab ZAI has finally dropped their latest model GLM 5.3. And this is an absolute beast. Let's jump in with the benchmark scores. So, if you compare this latest 5.3 against the previous version 5.2, which is the green bar, you can see the improvement is pretty crazy. For Criminal Bench, you can see it vastly outperforms the leading open model Kimik 3. For Deep Seek, also a huge improvement compared to GLM 5.2. For Agent's Last Exam, it's pretty much frontier. Same with GDP Eval, which tests any AI models performance on real-world economically valuable knowledge work across various jobs. You can see that it is the world's best model. Same with Bench, it's the best model in the world. And then for Humanities Last Exam, this tests how knowledgeable an AI is on like really obscure subjects. Again, it's edging very close to the leading Claude and GPT models. And you know, what's even more impressive about this is they didn't make a new model from scratch. Heck, they just took GLM 5.2. They didn't even make the model bigger or fundamentally change the architecture. They just took it and post-trained it harder. They gave it more environments, more diverse tasks, and basically more compute post-training this GLM 5.2. And from that alone, it already led to major gains, especially in complex coding and long-horizon tasks and cybersecurity. In fact, this thing is an absolute beast in terms of cybersecurity. You can see in terms of Cyber Gym, it's pretty much the best model in the world, even outperforming Fable 5 and GPT 5.6. And in terms of Exploit Bench and Exploit Gym, again, note the insane improvement over the previous GLM 5.2 as well as the current open leader Kimmy K3. This is currently the best open model you can use for cybersecurity tasks. ZAI reports that this GLM 5.3 has already found thousands of vulnerabilities across hundreds of open-source projects. Now, the same capabilities that make a model useful for finding and fixing security problems can also make it more capable of carrying out attacks, right? So, that's why ZAI is doing some additional safety testing before they publicly release the weights to this. So, it says that they're going to open source this in around 2 weeks. But currently, you can subscribe to the Z Code plan and then try out GLM 5.3 in whatever coding agent you want. Now, today is reserved for my weekly news video, but I will"
   },
   {
    "name": "Gemini 3.7 Flash",
@@ -260,7 +5105,7 @@
    "start": 1700,
    "end": 1863,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Their best and fastest model Gemini 3.5 Flash. Now, as a flash model, this is not meant to be the most intelligent and performant model out there, but if you look at its abilities compared with other small or flash models such as Sonnet 5 or GPT 5.6 Tera, then you can see that at least according to this like frontier code benchmark, Gemini 3.7 Flash is number one. Here's its performance on Deep Sweep, not as good as GPT 5.6 Turbo, but it is pretty close. For web dev, Gemini 3.7 Flash is pretty good. Same with PDF document comprehension. The nice thing about Gemini models is they're multimodal. So, they can not only take in text, but also images, video, and audio, and documents. It's still one of my favorite models to use when I need to upload a video for it to analyze or upload some audio for it to transcribe. Here's an example where we can get it to create a 3D game using assets from Nano Banana. And as you can see, Gemini 3.7 Flash is able to execute this very well. Or here's an example where we can get it to create this interactive parallax website where if you scroll down the website, it changes the view of the scene. And here's our final result. Note that these images were generated with Nano Banana. Or here's another example where we can just enter a PDF and get it to create a website from the information in the document. Here's a chart on its Deep Sweep performance. It's quite messy, but as you can see, Gemini 3.7 Flash is all the way over here. At least compared with the other Gemini models in blue, it is the cheapest and the most performant. However, if you compare this with this green bar over here, which I believe is GPT 5.6 Luna, then as you can see from this green dot here, it's still more performant than Gemini 3.7 and it's like three times cheaper. If you look at this leaderboard by Artificial Analysis, then 3.7 Flash does perform better than the max version of GPT Luna. And as you can see here, the strength of Gemini 3.7 Flash is that it's incredibly fast. It has 340 output tokens per second, which is way faster than any of the other competitors. But the thing is, it is more expensive than the other small models. For example, here you can see that Gemini 3.7 is 40 cents per task, whereas for GPT 5.6 Luna Max, it only costs 5 cents per task. So, if you want to use Gemini 3.7, it's basically a trade-off between speed versus cost. It's more expensive, but it's a lot"
   },
   {
    "name": "Minimax Music 3 tutorial",
@@ -270,7 +5115,7 @@
    "start": 1863,
    "end": 1933,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "If you haven't been up to date, basically last week Minimax dropped by far the best open-source video model out there, Minimax H3. Well, this week they cooked again by dropping the best open-source music generator out there, Minimax music 3. This can generate a variety of songs in different styles, and like other music generators, you can basically enter a prompt describing the genre, the speed, even the key, the instruments to use, the overall vibe, etc. And then you would specify lyrics, so you can include meta tags like intro, outro, verse, bridge, chorus, etc. And it can generate some super clean and professional-sounding songs if you give it the right prompt. The best thing about this is it's super tiny. So, the full model is only 9.8 GB in size, which should already fit on like mid-end GPUs, but there's also an int8 in size. So, this can even fit on like most low-end GPUs, making this super accessible. Now, I already did a full tutorial and review on this, so I'm not going to repeat too much here. See this video if you're interested in learning more. Also this week, we have a new state-of-the-art text-to-speech generator called Index"
   },
   {
    "name": "Index TTS 2.5",
@@ -280,7 +5125,7 @@
    "start": 1933,
    "end": 2082,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now, previously I did a tutorial on version 2, which was already state-of-the-art back then. This version is even better. So, how this works is this can just take a few seconds of a reference voice and make them say anything. For example, here's our input voice. >> Caring for others, never let your bags out of your sight, especially when you are crossing international borders. >> And then let's get the voice to speak this out. Here's the generation from Index TTS. >> Animal Liberation and the Royal Society for the Prevention of Cruelty to Animals, RSPCA, are again calling for the mandatory installation of CCTV cameras in all Australian abattoirs. >> As you can hear, it sounds extremely similar to the input voice. This can also handle emotions, so here's an angry example. Here's the input voice first. >> In what bucolic school offense he had been taught was beyond imagining. >> All right, so let's get that voice to speak this out. >> If you'd ever treated me like a human being, would they have dared to do this? >> And this can also handle multiple languages. So, here's a surprise example with Spanish. Here's the input voice first. All right, and let's get that voice to read out this transcript. So, a super flexible tool, one of the best use cases for this is you can clone the reference voice and get them to speak out a different language. So, here's an example where we can take this scene and use Index TTS to dub it from Chinese to Spanish. This is definitely one of the most flexible and highest quality text-to-speech generators you can use right now. The nice thing is, as with the previous models, they've already open-sourced Index TTS 2.5. So, on this page, it contains all the instructions on how to download and run this. If you check out their Hugging Face, note that the total size of everything is only like 5.5 GB in size. So, this should be able to fit on most consumer devices. If you're interested in reading further, I'll link to this main page in the description below. Now, in addition to"
   },
   {
    "name": "Index TTS tutorial",
@@ -290,7 +5135,7 @@
    "start": 1933,
    "end": 2082,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now, previously I did a tutorial on version 2, which was already state-of-the-art back then. This version is even better. So, how this works is this can just take a few seconds of a reference voice and make them say anything. For example, here's our input voice. >> Caring for others, never let your bags out of your sight, especially when you are crossing international borders. >> And then let's get the voice to speak this out. Here's the generation from Index TTS. >> Animal Liberation and the Royal Society for the Prevention of Cruelty to Animals, RSPCA, are again calling for the mandatory installation of CCTV cameras in all Australian abattoirs. >> As you can hear, it sounds extremely similar to the input voice. This can also handle emotions, so here's an angry example. Here's the input voice first. >> In what bucolic school offense he had been taught was beyond imagining. >> All right, so let's get that voice to speak this out. >> If you'd ever treated me like a human being, would they have dared to do this? >> And this can also handle multiple languages. So, here's a surprise example with Spanish. Here's the input voice first. All right, and let's get that voice to read out this transcript. So, a super flexible tool, one of the best use cases for this is you can clone the reference voice and get them to speak out a different language. So, here's an example where we can take this scene and use Index TTS to dub it from Chinese to Spanish. This is definitely one of the most flexible and highest quality text-to-speech generators you can use right now. The nice thing is, as with the previous models, they've already open-sourced Index TTS 2.5. So, on this page, it contains all the instructions on how to download and run this. If you check out their Hugging Face, note that the total size of everything is only like 5.5 GB in size. So, this should be able to fit on most consumer devices. If you're interested in reading further, I'll link to this main page in the description below. Now, in addition to"
   },
   {
    "name": "Magi 2",
@@ -300,7 +5145,7 @@
    "start": 2082,
    "end": 2145,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "LCM 2.5, we have yet another open-source video generator this week called Magai 2. Now, while LCM 2.5 is small and fast, this one is like the complete opposite. This thing is a huge model at 114 billion parameters, but it's a mixture of experts, so when it only 6 parameters are active. And like the other frontier models out there, this also has audio baked in. Now, there are limitations to this. Currently, this only supports 10-second generations. This also has a refiner component, which can generate results up to 1080p. But, the other frontier models out there can actually generate even higher resolution. Now, like I said, this thing is massive. The model itself is like 228 GB. You definitely won't be able to run this on consumer hardware. In fact, here it says you're going to need some Nvidia Hopper GPUs, and not just one, but eight of them. So, honestly, while it's commendable that they open-source this, I don't think it's actually usable for most consumers, at least not locally. But, if you're still interested, especially in reading the architecture and the details behind this, I will link to this main page in the description"
   },
   {
    "name": "Cactus Needle",
@@ -310,7 +5155,7 @@
    "start": 2145,
    "end": 2252,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Next up, we have a super tiny AI model, which is really useful for running offline on small devices. You see, for large language models, even like the smallest ones are billions of parameters in size, which often require a few gigabytes of VRAM on your GPU. Well, what if you don't even have that? That's where this cactus needle model comes in. So, this is designed for devices that are way too small and weak to run larger models. The specs here are kind of crazy. So, this needle 2 is only 45 million parameters, not even 100 million or a billion parameters. The whole thing is packaged into a 14 MB binary that runs using about just 28 MB of RAM. So, you don't even need VRAM on a GPU to run this. Now, of course, a model that's this small would be way less intelligent than a larger model, but this is still useful for things like controlling devices, calling tools, or extracting information from documents. Where it falls short is if you try to get it to do some really long horizon agentic or reasoning task, which requires more intellectual power, then it probably won't be able to do that very well. And this thing is insanely fast and lightweight. So, get this. This can decode at 500 tokens per second on a Raspberry Pi 5, or even up to 1,500 tokens per second on VR devices, as well as 700 tokens per second on cheap phones under 200 bucks. So, here's a chart showing its performance versus total parameters, and as you can see, Needle 2 is all the way over here. Not the most performant, but it's way smaller. The awesome thing is they've released this already. So, if you click on this icon and you scroll down a bit, here it contains the instructions on how to download and run this locally on pretty much any device. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "WorldClaw",
@@ -320,7 +5165,7 @@
    "start": 2252,
    "end": 2322,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Tencent XuanYan continues to release some really useful tools for 3D generation. So, this week they released World Claw. How this works is instead of just making one object at a time, the goal is to generate entire open 3D worlds from an open-ended text description. So, here are some examples where you can get it to generate a snowy village, or we can generate a desert battlefield, and this contains everything from like the depth and normal information, all the way down to even generating individual objects. Now, of course, with all these things generated for you, it's really easy to reuse this entire world downstream. For example, in video game design and production. And how this works is quite interesting. So, it uses multiple agents to first plan the world, including the layout, the materials, the terrain, etc. And then it generates all these assets sequentially from coarse to fine. And then it also inspects and refined it to make sure that everything is physically consistent. They have released a GitHub to this. Currently, there's no indication whether they will open source this, but if you are interested in learning more and checking out more examples, I'll link to this main page in the description below. Also this week, we have a really interesting robotics"
   },
   {
    "name": "Dyna 2",
@@ -330,7 +5175,7 @@
    "start": 2322,
    "end": 2405,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Model called the Dyna 2, and they're tackling one of the biggest problems in robotics, which is how do you train a robot what to do without collecting a ton of robot specific training data. Well, the answer is surprisingly simple. Just learn from humans. So, Dyna is a world action model trained on more than 1 million hours of first-person human videos, which is roughly like 170 years of continuous experience. These include things like folding clothes, cooking, cleaning, assembling objects, etc. The model learns not just what things look like, but how the world changes when someone interacts with them. Then the researchers tested whether this knowledge can transfer to robots. And here's the really interesting result. They found a scaling law, meaning that as they increased the amount of human data used for training, performance also improved on robot data that the model had never seen. So, this model can be adapted to different robots with only a small amount of robot data. And so, with this model as the brain inside these robots, it's now able to do a ton of different tasks from folding clothes, cleaning, and manipulating different objects. So, a very fascinating work which shows that we don't actually need to collect a ton of robot data to train robots well. We can just plug it with a ton of videos of humans doing stuff, and this is enough to teach a robot how to interact with the world. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Nemotron Lightning",
@@ -340,7 +5185,7 @@
    "start": 2405,
    "end": 2525,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, NVIDIA releases their latest open-source model called NeMoTron 3.5 Lightning. They also released a model router called NeMo SwitchYard, which helps you automatically pick the best model for each task. Now, this new NeMoTron 3.5 Lightning is a pretty small 30 billion parameter mixture of experts model. This has a 1 million token context window. Now, if you compare the intelligence of NeMoTron 3 Lightning against other similar-sized models, then it is considerably less intelligent than like Qwen 3.6, which is all the way over here. But, it does come close to like Qwen 3.5 as well as Gemma 4. While it's not the most intelligent in its size range, the advantage of this is it's incredibly fast. So, here are its output tokens per second, and as you can see, this is way faster, pretty much double the speed of Qwen 3.6, which is over here, and even faster than Gemini 3.6 Flash, which is already one of the fastest models out there. So, if you care about speed, then this is definitely the fastest model in around the 30 billion parameter size range. And then, they also released NeMo SwitchYard, which is an open-source router that picks the best model for each task. Think of it like a traffic controller for AI models. So, if you give it a complicated workflow, it might decide to give the task to a more intelligent agent, whereas if you give it a simpler task, then it might give it to a smaller and faster agent, which would help you optimize speed and cost. Here, they showed that if you use NeMo SwitchYard with Opus 4.8 as well as these other models, then not only does it actually complete more tasks than just using Opus 4.8, but it's like three times less expensive. The nice thing is, both the NeMoTron Lightning model plus the SwitchYard model are open-source. So, here they've released the model on Hugging Face, and the total size of everything is only around 22 GB in size, at least for the FP4 version. So, you should be able to fit this on mid to high-end GPUs. Again, if you care about speed, this is the fastest medium-sized model you can use right now. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a pretty"
   },
   {
    "name": "MatrAIx",
@@ -350,7 +5195,7 @@
    "start": 2525,
    "end": 2640,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Interesting project called Matrix, which is spelled like this, and this is trying to simulate the entire human population with 8.3 billion persona agents. You see, a lot of money and effort are poured into like surveying people, for example, for census reports, sentiment analysis, or getting users to test websites or apps to see the user journey and what needs to be improved. Well, instead of getting real people to do these tasks, what if we could just simulate their actions using AI agents? In other words, how do you test a product on millions or even billions of different kinds of people without actually finding billions of these people. So, the idea is to create these simulated users or what they call persona agents representing different human characteristics, and then let those agents interact with the products. Here, they describe their system as having 8.3 billion persona agents with 1,290 persona attributes and more than 1,000 applications. So, if you're building an app, for example, you could use this to have thousands of simulated users with different backgrounds, preferences, and behaviors interact with it. So, it's kind of like simulating thousands of different people using the app. This can also simulate like surveys or shopping sites where you could get these simulated users to try to check out. Or for an AI chatbot, they could test things like helpfulness, safety, or reliability across multiple conversations. And in the end, you get feedback, scores, and interaction data. Now, the main pushback of this is, of course, these aren't real people. These are just simulated people, so how closely does this data actually match real humans? How closely do their activities and their preferences and personalities actually match real humans? It's too early to say for now, but this is quite a fascinating concept. And come to think of it, maybe we are also just persona agents living in a simulation. Let me know what you think of this in the comments below. Anyway, if you're interested in reading more, I'll link to this main page in the description below. Also this week, Meta"
   },
   {
    "name": "Muse Glimmer",
@@ -360,7 +5205,311 @@
    "start": 2640,
    "end": 2757,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases a medium-sized model called Muse glimmer, which is open source. So, this is a 30-billion parameter dense model, so this is not a mixture of experts. And this is under the Apache 2 license. Now, on their official release page here, they're comparing this to Gemma 4 and Qwen 3.6, which are similar sized. And this does look misleading because the best performer is actually highlighted in black, not in blue. So, as you can see, it does beat Gemma 4, but for some of these instances, Qwen 3.6 does perform better. Now, Meta is known to post some pretty misleading and cherry-picked results. So, if you instead look at this artificial analysis leaderboard, then you can see that Muse Glimmer does not, in fact, outperform Qwen 3.6. Note that Qwen 3.6 has even fewer parameters than Muse Glimmer. Plus, we are expecting a Qwen 3.8 version coming very soon. But if you are interested, you can click on this download model link, and here you can see the full model is around 60 GB in size. They've also released some compressed GGUF versions of this, which are much smaller. Now, I think this release is quite underwhelming compared to Qwen 3.6. But if you are interested in trying this out, I'll link to this page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381606,
+  "results": [
+   {
+    "does": "Real-time instruction-guided video editing system that edits live or uploaded video streams causally frame-by-frame from natural language prompts.",
+    "said": "Shows outfit/setting transforms, character removal, dog color/hat changes with ~1s latency. Says quality matches Bernini-R and Kling 3 Omni but much faster, 16B multimodal model.",
+    "category": "Video",
+    "tags": [
+     "video editing",
+     "real-time",
+     "instruction-guided",
+     "text-to-video-edit",
+     "open-ended video"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "SCoPE adds camera-ray positional encoding to video diffusion transformers for precise camera-path control from an input image.",
+    "said": "Shows same image generating pullback, push sweep, S-curve, crane up and dolly-in videos following specified paths. Says code released under Apache 2 for local download and run.",
+    "category": "Video",
+    "tags": [
+     "camera control",
+     "video diffusion",
+     "positional encoding",
+     "camera path"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "1.7 trillion parameter mixture-of-experts text generation model with D-Spark speculative decoding for knowledge and agentic coding.",
+    "said": "Says performs near leading open models GLM, Kimi K3 and closed Opus on knowledge/agentic benchmarks. Shows Artificial Analysis slightly below Kimi K3, tied GLM 5.2, but only 6 cents per task.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "mixture of experts",
+     "agentic coding",
+     "speculative decoding",
+     "text generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Open-source agent harness framework built on everything-is-a-plugin architecture to orchestrate DeepSeek models for agentic tasks.",
+    "said": "Says it's DeepSeek's own harness like Claude Code/Codex, replacing third-party Hermes/OpenClaw and best for its models, but still developer preview with breaking changes.",
+    "category": "Agents & Automation",
+    "tags": [
+     "agent harness",
+     "deepseek",
+     "plugin architecture",
+     "coding agent",
+     "orchestration"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Frontier LLM focused on long-running agents, complex multi-step tasks, coding, research, and interactive visual work.",
+    "said": "Says matches GPT 5.6 Sol Max and Claude Fable 5 on Artificial Analysis, beats them on GDPval, trails GPT on DeepSWE but leads other agentic coding benchmarks.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "long-running agents",
+     "frontier model",
+     "reasoning"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "2.4 trillion parameter mixture-of-experts model with 95 billion active parameters for agentic coding, knowledge, and general tasks.",
+    "said": "Says released open-source as promised, matching or nearing leading closed frontier models on agentic coding and knowledge benchmarks. Shows scoring above DeepSeek-V4, close to Claude/GPT-5.6, runnable locally or via slightly pricier API.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "mixture of experts",
+     "open source",
+     "agentic coding",
+     "text generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Unified audio scene generation framework using LLM and audio tokenizer to generate mixed speech, music, sound effects, and ambience from text.",
+    "said": "Shows demos of environmental sound effects, brass quintet music, and male/female speech over engine/music backgrounds. Says music quality trails dedicated open music models but impressive for unified generation.",
+    "category": "Audio & Music",
+    "tags": [
+     "audio generation",
+     "text-to-audio",
+     "speech music sfx",
+     "audio scene",
+     "flow matching"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Open-source foundation video model generating multi-shot scenes with native audio, stronger prompt adherence, and efficient local performance.",
+    "said": "Says native multi-shot, cleaner motion, better prompt understanding, and fastest open video model. Shows comparison vs MiniMax H3 where fight scene motion was awful, characters switched sides and slipped, less coherent than H3.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "multi-shot",
+     "open weights",
+     "video generation",
+     "native audio"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Google DeepMind sign-language-to-text model translating sign language from phone camera into text in real time.",
+    "said": "Says trained on 100,000+ hours across 50+ sign languages, scores 70 on benchmark far above prior work. Says launches with American Sign Language on Gboard and Live Transcribe.",
+    "category": "Voice & Speech",
+    "tags": [
+     "sign language",
+     "speech to text",
+     "translation",
+     "accessibility",
+     "real-time"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "OpenAI API service tier running GPT-5.6 Sol up to 14x faster, up to 750 output tokens per second via Cerebras.",
+    "said": "Shows Ultrafast completing tasks in seconds while standard version still working. Says ideal for incident response, finance, security, support and voice, far above ~60 tokens/s of leading models.",
+    "category": "LLM & Chat",
+    "tags": [
+     "fast inference",
+     "llm api",
+     "gpt-5.6",
+     "cerebras",
+     "low latency"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "28B-parameter multimodal medium model for agentic coding and knowledge work, runnable locally on high-end GPUs.",
+    "said": "Says outperforms Opus 4.6 Max on most agentic, coding and knowledge benchmarks despite local size. Notes native image/video understanding and prior 27B popularity with 7M+ downloads.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "multimodal",
+     "local model",
+     "agentic coding",
+     "27b"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Updated GLM model improving GLM 5.2 performance across agentic coding, knowledge work, and reasoning benchmarks without larger architecture.",
+    "said": "Shows huge gains over GLM 5.2, beating Kimi K3 and ranking world's best on GDPval and other benchmarks, near frontier on Humanity's Last Exam. Says improvement came without making model bigger or changing architecture fundamentally.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "agentic coding",
+     "benchmarks",
+     "reasoning",
+     "knowledge work"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Google's fastest Flash model for coding and agents, multimodal across text, image, video, audio, and documents.",
+    "said": "Says ranks number one among small/flash models on FrontierCode, close to GPT on DeepSWE, strong web dev and PDF comprehension. Shows creating 3D game with Nano Banana assets and interactive parallax website.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "multimodal",
+     "coding agent",
+     "flash model",
+     "video understanding"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Open-source music generation model creating songs from genre, tempo, key, instruments, vibe prompts and structured lyrics with section tags.",
+    "said": "Says generates clean professional songs with right prompt, calling it best open music generator. Notes tiny 9.8GB full model fits mid-end GPUs, int8 fits low-end GPUs.",
+    "category": "Audio & Music",
+    "tags": [
+     "music generation",
+     "text-to-music",
+     "song generation",
+     "lyrics",
+     "open source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Text-to-speech model cloning a voice from seconds of reference audio to speak arbitrary text with emotion and multilingual support.",
+    "said": "Shows cloned voice speaking new text extremely similar to input, plus angry emotional delivery and multilingual examples. Says version 2.5 improves on already state-of-the-art version 2.",
+    "category": "Voice & Speech",
+    "tags": [
+     "text-to-speech",
+     "voice cloning",
+     "tts",
+     "emotional speech",
+     "multilingual"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Tutorial demonstrating IndexTTS 2.5 voice cloning from short reference audio for expressive multilingual text-to-speech.",
+    "said": "Shows cloned voice extremely similar to input, angry emotional example, and multilingual examples. Says this version improves on state-of-the-art version 2 previously covered in a tutorial.",
+    "category": "Voice & Speech",
+    "tags": [
+     "text-to-speech",
+     "voice cloning",
+     "tutorial",
+     "tts",
+     "emotional speech"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "114B-parameter mixture-of-experts unified audio-video generation model activating 6B parameters per token, generating up to 1080p.",
+    "said": "Says limited to 10-second generations and lower resolution than frontier rivals despite native audio. Notes 228GB model needs eight Nvidia Hopper GPUs, not usable on consumer hardware locally.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "audio-video",
+     "mixture of experts",
+     "114b",
+     "video generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Tiny 8-29MB foundation model for mobile and microcontrollers handling tool calls and extraction offline with minimal RAM.",
+    "said": "Says 45M-parameter Needle 2 packs into 14MB binary using ~28MB RAM, no GPU VRAM needed. Says useful for device control, tool calling and extraction, but weak at long-horizon reasoning/agentic tasks.",
+    "category": "LLM & Chat",
+    "tags": [
+     "tiny model",
+     "on-device",
+     "edge ai",
+     "tool calling",
+     "offline llm"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Agentic system generating entire explorable editable 3D open worlds from open-ended text prompts with layout, terrain, materials and objects.",
+    "said": "Shows snowy village and desert battlefield worlds with depth/normals and individual objects reusable for games. Says multi-agent planning, coarse-to-fine generation and inspection/refinement; GitHub released but open-sourcing unclear.",
+    "category": "3D",
+    "tags": [
+     "3d world generation",
+     "text-to-3d",
+     "open world",
+     "game assets",
+     "agentic"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "World-action model pretrained on over one million hours of egocentric human video to transfer manipulation skills to robots.",
+    "said": "Says scaling human data improves unseen robot performance, showing human-to-robot transfer scaling law. Says model adapts to different robots with small robot data for tasks like folding clothes and cooking.",
+    "category": "Robotics",
+    "tags": [
+     "robotics",
+     "world action model",
+     "human video",
+     "transfer learning",
+     "manipulation"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "NVIDIA's lightweight 30B mixture-of-experts open model with 1M context for long-running agentic AI, plus NeMo Switchyard router.",
+    "said": "Says less intelligent than Qwen 3.6, close to Qwen 3.5/Gemma 4, but roughly double Qwen speed and faster than Gemini 3.6 Flash. Says fastest around 30B size.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "mixture of experts",
+     "fast inference",
+     "agentic ai",
+     "open model"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Platform simulating 8.3 billion persona agents with 1,290 attributes across 1,000+ apps to test products and train personal agents.",
+    "said": "Says simulated users can replace real surveys, census, sentiment analysis and usability testing at massive scale. Shows idea of testing apps on thousands of diverse simulated users with different backgrounds/preferences.",
+    "category": "Agents & Automation",
+    "tags": [
+     "persona agents",
+     "simulation",
+     "agent evaluation",
+     "user testing",
+     "rl environments"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Meta's open 30B dense model for always-on local agents, tuned for tool use, long tasks, and failure recovery.",
+    "said": "Says Meta's comparison is misleading/cherry-picked, Artificial Analysis shows it trails smaller Qwen 3.6, and full model is ~60GB with smaller GGUFs available.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "local agent",
+     "tool use",
+     "open source",
+     "30b dense"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

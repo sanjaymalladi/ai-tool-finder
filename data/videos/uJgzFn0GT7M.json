@@ -99,8 +99,3617 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/uJgzFn0GT7M/hqdefault.jpg",
  "view_count": 129766,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.6,
+   "absolutely insane. We have a new open"
+  ],
+  [
+   7.2,
+   "source AI for medical research and"
+  ],
+  [
+   9.6,
+   "reporting. Alibaba releases their latest"
+  ],
+  [
+   11.9,
+   "Qwen model, and it's an absolute beast."
+  ],
+  [
+   14.5,
+   "This AI can compose an entire symphony"
+  ],
+  [
+   16.7,
+   "from scratch. We have another AI that"
+  ],
+  [
+   18.6,
+   "can create super realistic singing"
+  ],
+  [
+   20.7,
+   "voices."
+  ],
+  [
+   27.8,
+   "OpenAI's internal model just solved some"
+  ],
+  [
+   30.4,
+   "massive math breakthroughs. We have a"
+  ],
+  [
+   32.4,
+   "new open source AI for creating 3D CAD"
+  ],
+  [
+   35.3,
+   "files. Google releases and open sources"
+  ],
+  [
+   37.9,
+   "their state-of-the-art AI for predicting"
+  ],
+  [
+   39.8,
+   "cyclones and natural disasters. We have"
+  ],
+  [
+   42.2,
+   "a new all-in-one 3D model generator and"
+  ],
+  [
+   44.8,
+   "editor, plus this can also segment a"
+  ],
+  [
+   47.2,
+   "model into separate parts. We have some"
+  ],
+  [
+   49.3,
+   "exciting robotics demos and a lot more."
+  ],
+  [
+   52.2,
+   "So let's jump right in. First up, we"
+  ],
+  [
+   54.5,
+   "have a new AI for creating symphony"
+  ],
+  [
+   57.0,
+   "music. It's called Symphony Gen, and"
+  ],
+  [
+   59.2,
+   "this is designed to create full"
+  ],
+  [
+   60.9,
+   "orchestral music while giving you"
+  ],
+  [
+   63.0,
+   "control over the underlying harmony. So"
+  ],
+  [
+   65.6,
+   "here are a few examples."
+  ],
+  [
+   69.4,
+   "[music]"
+  ],
+  [
+   77.3,
+   "[music]"
+  ],
+  [
+   82.5,
+   "[music]"
+  ],
+  [
+   90.4,
+   "[music]"
+  ],
+  [
+   98.3,
+   "[music]"
+  ],
+  [
+   99.2,
+   "Now this is actually quite challenging"
+  ],
+  [
+   100.7,
+   "because the model has to coordinate many"
+  ],
+  [
+   102.7,
+   "instruments and notes and the overall"
+  ],
+  [
+   104.6,
+   "structure of the piece at the same time."
+  ],
+  [
+   106.8,
+   "And actually what this does is it first"
+  ],
+  [
+   108.9,
+   "generates a harmony skeleton and then it"
+  ],
+  [
+   111.6,
+   "expands the outline into a complete"
+  ],
+  [
+   113.4,
+   "orchestral arrangement. So think of it"
+  ],
+  [
+   115.1,
+   "as first sketching the chords and the"
+  ],
+  [
+   117.1,
+   "music direction and then filling in the"
+  ],
+  [
+   119.4,
+   "notes for instrument. For example, you"
+  ],
+  [
+   121.7,
+   "can start with a major chord and here"
+  ],
+  [
+   124.0,
+   "are a few examples with this start."
+  ],
+  [
+   133.0,
+   "[music]"
+  ],
+  [
+   140.2,
+   "[music]"
+  ],
+  [
+   144.7,
+   "All right, so as you can hear, they kind"
+  ],
+  [
+   146.1,
+   "of start with the same major chord. The"
+  ],
+  [
+   147.9,
+   "nice thing is you can also input your"
+  ],
+  [
+   149.9,
+   "own harmony skeleton or it can also take"
+  ],
+  [
+   152.3,
+   "the harmony skeleton from an existing"
+  ],
+  [
+   154.2,
+   "piece. For example, here's an original"
+  ],
+  [
+   156.3,
+   "piece and then I'm going to play you the"
+  ],
+  [
+   158.2,
+   "AI generated piece which takes"
+  ],
+  [
+   160.1,
+   "inspiration from this harmony skeleton."
+  ],
+  [
+   163.8,
+   "[music]"
+  ],
+  [
+   173.6,
+   "[music]"
+  ],
+  [
+   178.8,
+   "[music]"
+  ],
+  [
+   180.9,
+   "So as you can hear, it has roughly the"
+  ],
+  [
+   182.6,
+   "same chord pattern and tempo as the"
+  ],
+  [
+   184.8,
+   "original XR. The awesome thing is"
+  ],
+  [
+   186.5,
+   "they've released the models to this"
+  ],
+  [
+   187.9,
+   "already. So if you click on this code"
+  ],
+  [
+   189.8,
+   "button and you scroll down a bit, here"
+  ],
+  [
+   191.6,
+   "it contains all the instructions on how"
+  ],
+  [
+   193.5,
+   "to download and run this locally on your"
+  ],
+  [
+   195.8,
+   "computer. Now the models to this are"
+  ],
+  [
+   197.6,
+   "fairly tiny. It's only like under 5 MB"
+  ],
+  [
+   200.7,
+   "in size, so you should be able to fit"
+  ],
+  [
+   202.4,
+   "this on most consumer devices. If you're"
+  ],
+  [
+   204.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   206.3,
+   "to this main page in the description"
+  ],
+  [
+   208.1,
+   "below. Also this week, if you're into 3D"
+  ],
+  [
+   210.8,
+   "modeling or printing, this AI is super"
+  ],
+  [
+   213.1,
+   "useful. It's called Mac which stands for"
+  ],
+  [
+   215.1,
+   "multi-agent CAD and this is a really"
+  ],
+  [
+   217.5,
+   "efficient AI that can help you create"
+  ],
+  [
+   219.7,
+   "printable 3D models in CAD format and"
+  ],
+  [
+   222.4,
+   "all it takes is a text prompt. So for"
+  ],
+  [
+   225.2,
+   "example, here's the text prompt on the"
+  ],
+  [
+   227.0,
+   "left and it'll generate a CAD file which"
+  ],
+  [
+   229.4,
+   "you can print out in 3D as you can see"
+  ],
+  [
+   231.5,
+   "on the right. Here are some additional"
+  ],
+  [
+   233.4,
+   "examples for your reference. As you can"
+  ],
+  [
+   235.3,
+   "see, it can design a ton of different"
+  ],
+  [
+   237.3,
+   "objects with different shapes and"
+  ],
+  [
+   238.9,
+   "articulations. Here are some additional"
+  ],
+  [
+   240.8,
+   "examples for your reference and you also"
+  ],
+  [
+   242.7,
+   "see the cost per prompt listed below"
+  ],
+  [
+   245.4,
+   "each example. And as you can see after"
+  ],
+  [
+   247.7,
+   "adding this multi-agent CAT system it's"
+  ],
+  [
+   251.0,
+   "a lot more efficient. It's able to"
+  ],
+  [
+   253.0,
+   "complete the task most of the time at"
+  ],
+  [
+   254.9,
+   "like 10 times lower the cost compared"
+  ],
+  [
+   257.3,
+   "with if you didn't implement this"
+  ],
+  [
+   258.8,
+   "system. In fact, if you compare this to"
+  ],
+  [
+   260.6,
+   "another text-to-CAD model called CAD"
+  ],
+  [
+   262.8,
+   "skills you can see that this new Mac one"
+  ],
+  [
+   265.0,
+   "uses 116 times fewer tokens. It costs 13"
+  ],
+  [
+   268.9,
+   "times less plus the pass rate is also"
+  ],
+  [
+   271.7,
+   "much higher. And getting this setup is"
+  ],
+  [
+   273.4,
+   "also super simple. This is model"
+  ],
+  [
+   275.4,
+   "agnostic, so they used Quinn, but you"
+  ],
+  [
+   277.6,
+   "can also switch it up with another"
+  ],
+  [
+   279.2,
+   "model. Now, if you're interested in"
+  ],
+  [
+   280.8,
+   "running this on this page if you scroll"
+  ],
+  [
+   282.6,
+   "down a bit it contains all the"
+  ],
+  [
+   284.3,
+   "instructions on how to download and run"
+  ],
+  [
+   286.3,
+   "this locally on your computer. If you're"
+  ],
+  [
+   288.4,
+   "interested in reading further I'll link"
+  ],
+  [
+   290.1,
+   "to this main page in the description"
+  ],
+  [
+   292.0,
+   "below. Also this week Alibaba dropped"
+  ],
+  [
+   294.7,
+   "their latest animation system One"
+  ],
+  [
+   297.1,
+   "Animate Two. This basically takes a"
+  ],
+  [
+   299.6,
+   "photo of any character plus a reference"
+  ],
+  [
+   302.1,
+   "video and it'll animate the character"
+  ],
+  [
+   304.0,
+   "according to the reference video as you"
+  ],
+  [
+   306.4,
+   "can see in this example. Note that it"
+  ],
+  [
+   308.4,
+   "works with hands and fingers as well."
+  ],
+  [
+   310.8,
+   "Plus this doesn't even have to be human"
+  ],
+  [
+   312.8,
+   "characters. So here's an example where"
+  ],
+  [
+   314.9,
+   "we can animate this teddy bear instead."
+  ],
+  [
+   317.6,
+   "And in addition to hand and fingers this"
+  ],
+  [
+   319.7,
+   "can also transfer facial expressions"
+  ],
+  [
+   322.2,
+   "from a reference video as you can see in"
+  ],
+  [
+   324.5,
+   "this example. The nice thing is this can"
+  ],
+  [
+   326.7,
+   "also animate multiple characters. So for"
+  ],
+  [
+   328.9,
+   "example you can input a photo with two"
+  ],
+  [
+   330.9,
+   "characters plus a video with two"
+  ],
+  [
+   332.7,
+   "characters and it'll transfer their"
+  ],
+  [
+   334.2,
+   "movements over very naturally like this."
+  ],
+  [
+   337.0,
+   "Alternatively you can just use a"
+  ],
+  [
+   338.8,
+   "reference video with one person but use"
+  ],
+  [
+   341.2,
+   "that to animate multiple characters in a"
+  ],
+  [
+   343.4,
+   "photo as you can see in this example."
+  ],
+  [
+   345.5,
+   "And the nice thing about One Animate Two"
+  ],
+  [
+   347.2,
+   "is that you can also animate characters"
+  ],
+  [
+   349.3,
+   "with irregular body proportions. So it"
+  ],
+  [
+   351.3,
+   "doesn't have to be just human to human."
+  ],
+  [
+   353.3,
+   "Another new feature about One Animate"
+  ],
+  [
+   355.1,
+   "Two is you can also determine the camera"
+  ],
+  [
+   357.9,
+   "angle. Here's an example with the same"
+  ],
+  [
+   359.7,
+   "inputs, but you can also change the view"
+  ],
+  [
+   361.8,
+   "to the left or to the right. And the"
+  ],
+  [
+   363.6,
+   "nice thing is they've also released a"
+  ],
+  [
+   365.6,
+   "smaller version called One Anime Two"
+  ],
+  [
+   367.8,
+   "Lite, which even allows for real-time"
+  ],
+  [
+   370.1,
+   "streaming if you have the right"
+  ],
+  [
+   371.4,
+   "hardware. You can see like the latency"
+  ],
+  [
+   373.3,
+   "is under a second. So this can be really"
+  ],
+  [
+   375.5,
+   "useful for streaming. Now I've featured"
+  ],
+  [
+   377.5,
+   "a ton of these tools before including"
+  ],
+  [
+   379.7,
+   "One Anime and Dream Actor, but this new"
+  ],
+  [
+   382.5,
+   "One Anime Two is a lot more detailed and"
+  ],
+  [
+   385.2,
+   "consistent and natural. Now they didn't"
+  ],
+  [
+   387.6,
+   "compare this with another leading"
+  ],
+  [
+   389.7,
+   "animation tool called Scale Two. I think"
+  ],
+  [
+   391.8,
+   "the quality of this versus Scale Two is"
+  ],
+  [
+   393.8,
+   "very similar. The awesome thing is"
+  ],
+  [
+   395.8,
+   "they've released this already. Now the"
+  ],
+  [
+   397.6,
+   "full One Anime is around 33 GB, so"
+  ],
+  [
+   400.3,
+   "you'll need a high-end GPU to run this."
+  ],
+  [
+   402.3,
+   "And there's also already support for"
+  ],
+  [
+   404.2,
+   "ComfyUI. They've released an int eight"
+  ],
+  [
+   406.3,
+   "version which is half the size and this"
+  ],
+  [
+   408.2,
+   "should be able to fit on just a mid-tier"
+  ],
+  [
+   410.1,
+   "GPU. If you're interested in reading"
+  ],
+  [
+   412.1,
+   "further, I'll link to this main page in"
+  ],
+  [
+   414.1,
+   "the description below. Also this week we"
+  ],
+  [
+   416.3,
+   "have a new AI called Vocal Render and"
+  ],
+  [
+   418.7,
+   "like the name implies, this can generate"
+  ],
+  [
+   420.6,
+   "singing voices for songs and it actually"
+  ],
+  [
+   423.2,
+   "sounds incredibly realistic and"
+  ],
+  [
+   425.4,
+   "expressive. So here's what it does. This"
+  ],
+  [
+   427.5,
+   "takes in lyrics and then the melody in"
+  ],
+  [
+   429.4,
+   "MIDI notes and that's about it. So from"
+  ],
+  [
+   431.8,
+   "this it can output a very expressive"
+  ],
+  [
+   434.3,
+   "voice singing out these lyrics. Now they"
+  ],
+  [
+   436.7,
+   "released two different models, Vocal"
+  ],
+  [
+   438.4,
+   "Render and Vocal Render Pro. The Pro"
+  ],
+  [
+   440.3,
+   "version just sounds a bit better. Let's"
+  ],
+  [
+   442.3,
+   "listen to both. [gasps]"
+  ],
+  [
+   449.9,
+   "And then here is an example with the Pro"
+  ],
+  [
+   452.0,
+   "version."
+  ],
+  [
+   459.3,
+   "Now if you compare this with other"
+  ],
+  [
+   461.1,
+   "singing [snorts] voice generators like"
+  ],
+  [
+   462.4,
+   "Vivo Two or Soul X, you can hear that"
+  ],
+  [
+   464.7,
+   "Vocal Render is a lot better. So let me"
+  ],
+  [
+   466.5,
+   "just play you the other competitors as"
+  ],
+  [
+   468.0,
+   "well."
+  ],
+  [
+   474.2,
+   "[gasps]"
+  ],
+  [
+   478.8,
+   "[singing]"
+  ],
+  [
+   481.0,
+   "As you can hear, Vivo there didn't even"
+  ],
+  [
+   482.8,
+   "follow the pitch that was specified. And"
+  ],
+  [
+   484.9,
+   "how this works is actually quite"
+  ],
+  [
+   486.1,
+   "interesting. It reads the lyrics and the"
+  ],
+  [
+   488.4,
+   "musical notes together and predicts how"
+  ],
+  [
+   490.7,
+   "the performance should flow, and it"
+  ],
+  [
+   492.5,
+   "automatically decides the final timing"
+  ],
+  [
+   494.6,
+   "and the audio length. This is especially"
+  ],
+  [
+   496.5,
+   "useful when one syllable stretches"
+  ],
+  [
+   498.3,
+   "across several notes. So under the hood,"
+  ],
+  [
+   500.5,
+   "an auto regressive component first"
+  ],
+  [
+   502.5,
+   "builds a broad sketch of the singing"
+  ],
+  [
+   504.3,
+   "style and timing, and then a diffusion"
+  ],
+  [
+   506.6,
+   "model fills in the finer details"
+  ],
+  [
+   508.5,
+   "including pitch, vocal tone,"
+  ],
+  [
+   510.3,
+   "articulation, and local audio texture."
+  ],
+  [
+   512.7,
+   "Now the awesome thing is they've"
+  ],
+  [
+   513.9,
+   "released the model already. So if you"
+  ],
+  [
+   515.6,
+   "click on this view repository button and"
+  ],
+  [
+   518.0,
+   "you scroll down a bit here, it contains"
+  ],
+  [
+   519.6,
+   "all the instructions on how to download"
+  ],
+  [
+   521.7,
+   "and run this locally on your computer."
+  ],
+  [
+   523.9,
+   "Plus they've also released the code on"
+  ],
+  [
+   525.4,
+   "how to train this yourself. And that's"
+  ],
+  [
+   528.0,
+   "because currently they've only trained"
+  ],
+  [
+   529.7,
+   "the model on Chinese, but you can also"
+  ],
+  [
+   531.5,
+   "train your own checkpoint with any"
+  ],
+  [
+   533.1,
+   "language you want. So you just need to"
+  ],
+  [
+   535.1,
+   "follow the training instructions on this"
+  ],
+  [
+   537.2,
+   "page. Now like I said, they have two"
+  ],
+  [
+   539.0,
+   "different variants, a pro and a normal"
+  ],
+  [
+   540.9,
+   "variant. Both of them are under 10 GB in"
+  ],
+  [
+   543.8,
+   "size, so you should be able to fit this"
+  ],
+  [
+   546.1,
+   "on most consumer GPUs. Anyway, if you're"
+  ],
+  [
+   548.4,
+   "looking to generate really realistic and"
+  ],
+  [
+   550.5,
+   "expressive singing voices with AI, then"
+  ],
+  [
+   553.2,
+   "this vocal render model is one of the"
+  ],
+  [
+   555.1,
+   "best you can use so far. If you're"
+  ],
+  [
+   557.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   558.7,
+   "to this main page in the description"
+  ],
+  [
+   560.5,
+   "below. Also this week Tencent Hunyuan"
+  ],
+  [
+   562.9,
+   "releases a really cool 3D editing model"
+  ],
+  [
+   565.6,
+   "called Hunyuan 3D Buffalo. This is"
+  ],
+  [
+   568.1,
+   "basically a unified model that can"
+  ],
+  [
+   570.2,
+   "generate, understand, edit, and separate"
+  ],
+  [
+   572.7,
+   "3D objects. So here are some examples."
+  ],
+  [
+   575.3,
+   "We can simply edit 3D models with a text"
+  ],
+  [
+   577.9,
+   "prompt. For example, we can input this"
+  ],
+  [
+   579.8,
+   "model and then write turn the head into"
+  ],
+  [
+   581.6,
+   "a bull's head, and here is the result."
+  ],
+  [
+   584.4,
+   "Or here we can write remove the sale and"
+  ],
+  [
+   586.7,
+   "it indeed removes the sale from this 3D"
+  ],
+  [
+   588.9,
+   "model. Or here's an example where we can"
+  ],
+  [
+   590.9,
+   "add glasses to the frog like this. Or we"
+  ],
+  [
+   593.4,
+   "can take this robot and put spiked"
+  ],
+  [
+   595.5,
+   "gauntlets on both hands, and indeed that"
+  ],
+  [
+   598.5,
+   "is what it does. It's also able to"
+  ],
+  [
+   600.4,
+   "generate 3D models from just a text"
+  ],
+  [
+   602.1,
+   "prompt. So here are some examples for"
+  ],
+  [
+   604.0,
+   "your reference. The cool thing is this"
+  ],
+  [
+   605.9,
+   "can also take in any 3D model and"
+  ],
+  [
+   608.0,
+   "separate it into individual parts like"
+  ],
+  [
+   610.2,
+   "this. Or here's another example where we"
+  ],
+  [
+   612.4,
+   "can separate this model into these"
+  ],
+  [
+   614.6,
+   "separate parts. So while most AI 3D"
+  ],
+  [
+   616.9,
+   "model generators can only do one of"
+  ],
+  [
+   618.9,
+   "these things, this new Hunyuan 3D"
+  ],
+  [
+   621.2,
+   "Buffalo is designed to be a unified"
+  ],
+  [
+   623.5,
+   "model that can both generate and edit"
+  ],
+  [
+   625.9,
+   "and segment 3D models, making it super"
+  ],
+  [
+   628.7,
+   "flexible. The nice thing is at the top"
+  ],
+  [
+   630.6,
+   "of the page here it says the code is"
+  ],
+  [
+   632.7,
+   "coming soon. So it looks like they are"
+  ],
+  [
+   634.5,
+   "planning to release the code and models"
+  ],
+  [
+   636.0,
+   "to this, which is fantastic. For now, if"
+  ],
+  [
+   638.4,
+   "you're interested in reading further,"
+  ],
+  [
+   639.9,
+   "I'll link to this main page in the"
+  ],
+  [
+   641.5,
+   "description below. Next up, we have a"
+  ],
+  [
+   643.4,
+   "new AI called Leap Talk, and this can"
+  ],
+  [
+   645.7,
+   "generate talking avatars in real time."
+  ],
+  [
+   648.5,
+   "So this just takes in any reference"
+  ],
+  [
+   650.7,
+   "image of a person, any speech audio, and"
+  ],
+  [
+   653.2,
+   "it outputs a lip-synced talking head"
+  ],
+  [
+   655.3,
+   "video in pretty much real time."
+  ],
+  [
+   657.0,
+   ">> Can the security and smooth passage of"
+  ],
+  [
+   659.0,
+   "international waterways be fundamentally"
+  ],
+  [
+   661.4,
+   "safeguarded? All parties should work"
+  ],
+  [
+   663.5,
+   "together to de-escalate the situation"
+  ],
+  [
+   666.1,
+   "and prevent regional instability from"
+  ],
+  [
+   668.1,
+   "having a greater impact on the global"
+  ],
+  [
+   670.1,
+   "economy and energy security."
+  ],
+  [
+   672.2,
+   ">> Now this talking head does look very"
+  ],
+  [
+   674.1,
+   "rigid. She doesn't move as naturally as"
+  ],
+  [
+   676.4,
+   "some of the other frontier avatar"
+  ],
+  [
+   678.2,
+   "generators out there, but the strength"
+  ],
+  [
+   680.3,
+   "of this model is that it's incredibly"
+  ],
+  [
+   682.4,
+   "fast. So if you look at the latency of"
+  ],
+  [
+   684.8,
+   "Leap Talk compared to other avatar"
+  ],
+  [
+   686.4,
+   "generators like Hello 3 or Echo Mimic,"
+  ],
+  [
+   689.0,
+   "which I featured on my channel before,"
+  ],
+  [
+   690.7,
+   "Leap Talk is like thousands of times"
+  ],
+  [
+   692.3,
+   "faster. And they claim that on an H200"
+  ],
+  [
+   694.5,
+   "GPU, this can achieve up to 200 frames"
+  ],
+  [
+   697.4,
+   "per second, which is crazy. So if you're"
+  ],
+  [
+   699.8,
+   "looking for a lightweight real-time"
+  ],
+  [
+   701.9,
+   "talking head generator, this is likely"
+  ],
+  [
+   703.8,
+   "the fastest option available right now."
+  ],
+  [
+   706.0,
+   "And the awesome thing is they've"
+  ],
+  [
+   707.0,
+   "released this already. So if you click"
+  ],
+  [
+   708.6,
+   "on this code button and you scroll down"
+  ],
+  [
+   710.6,
+   "a bit, here it contains all the"
+  ],
+  [
+   711.9,
+   "instructions on how to download and run"
+  ],
+  [
+   714.1,
+   "this locally on your computer. If you're"
+  ],
+  [
+   716.3,
+   "interested in reading further, I'll link"
+  ],
+  [
+   717.9,
+   "to this main page in the description"
+  ],
+  [
+   719.8,
+   "below. If you want to supercharge your"
+  ],
+  [
+   721.7,
+   "content creation, definitely check out"
+  ],
+  [
+   723.5,
+   "Higgsfield, the sponsor of this video."
+  ],
+  [
+   725.7,
+   "They've just added the best video"
+  ],
+  [
+   727.4,
+   "generator out there, Seed Dance 2.5. The"
+  ],
+  [
+   730.3,
+   "biggest improvement from this model is"
+  ],
+  [
+   732.1,
+   "that you can now generate up to 30"
+  ],
+  [
+   733.9,
+   "seconds of video in a single pass with"
+  ],
+  [
+   736.0,
+   "multiple shots and an actual narrative"
+  ],
+  [
+   738.2,
+   "with audio built-in. You can also extend"
+  ],
+  [
+   740.8,
+   "an existing generation with new shots"
+  ],
+  [
+   742.8,
+   "while keeping the same characters,"
+  ],
+  [
+   744.4,
+   "locations, pacing, and overall"
+  ],
+  [
+   746.6,
+   "consistency. What really stands out is"
+  ],
+  [
+   748.7,
+   "the reference system. You can feed it up"
+  ],
+  [
+   750.8,
+   "to 50 references at once including 30"
+  ],
+  [
+   753.8,
+   "images, 10 videos, and 10 audio files."
+  ],
+  [
+   757.1,
+   "You can provide your characters,"
+  ],
+  [
+   758.7,
+   "environment, visual style, motion, and"
+  ],
+  [
+   760.8,
+   "soundtrack all in one generation. It can"
+  ],
+  [
+   763.4,
+   "even use a simple 3D clay render as a"
+  ],
+  [
+   765.9,
+   "reference to understand the camera"
+  ],
+  [
+   767.7,
+   "movement, lighting, and overall"
+  ],
+  [
+   769.4,
+   "composition of the scene. You also get"
+  ],
+  [
+   771.5,
+   "much more control over editing. For"
+  ],
+  [
+   773.8,
+   "example, you can specify exactly what"
+  ],
+  [
+   776.2,
+   "happens during different timestamps,"
+  ],
+  [
+   778.2,
+   "change just one section without"
+  ],
+  [
+   780.1,
+   "affecting the rest of the video or move"
+  ],
+  [
+   782.1,
+   "the same performance into a completely"
+  ],
+  [
+   783.9,
+   "different environment or even change the"
+  ],
+  [
+   785.6,
+   "camera angle while preserving the"
+  ],
+  [
+   787.6,
+   "characters and action. Sea Dance 2.5"
+  ],
+  [
+   790.3,
+   "supports text to video, image to video,"
+  ],
+  [
+   792.9,
+   "video to video, and other references. So"
+  ],
+  [
+   795.4,
+   "whether you want to create short films,"
+  ],
+  [
+   797.6,
+   "action scenes, music videos,"
+  ],
+  [
+   799.2,
+   "commercials, or any other content, it"
+  ],
+  [
+   801.2,
+   "gives you a lot more control while"
+  ],
+  [
+   802.8,
+   "keeping everything consistent. You can"
+  ],
+  [
+   804.7,
+   "try Sea Dance 2.5 on Higgsfield today"
+  ],
+  [
+   807.6,
+   "using the link in the description below."
+  ],
+  [
+   809.7,
+   "Now around two weeks ago, Moonshot AI"
+  ],
+  [
+   811.8,
+   "released Kimi K 3 and this is a massive"
+  ],
+  [
+   814.5,
+   "2.8 trillion parameter model which they"
+  ],
+  [
+   817.4,
+   "open sourced. And back then this was not"
+  ],
+  [
+   820.0,
+   "only the best open source model out"
+  ],
+  [
+   821.5,
+   "there, but it has even caught up to"
+  ],
+  [
+   823.1,
+   "Frontier. For some of these benchmarks,"
+  ],
+  [
+   825.0,
+   "it's as good or even better than like"
+  ],
+  [
+   827.1,
+   "GPT 5.6 or Fable 5. Well, it's not over"
+  ],
+  [
+   830.8,
+   "yet. So this week Alibaba releases Qwen"
+  ],
+  [
+   833.6,
+   "3.8 Max. This is also a massive 2.4"
+  ],
+  [
+   837.2,
+   "trillion parameter model and this is"
+  ],
+  [
+   839.3,
+   "also the first time that they will open"
+  ],
+  [
+   841.3,
+   "source a Max class model which is super"
+  ],
+  [
+   844.1,
+   "exciting. Here they say the weights will"
+  ],
+  [
+   846.2,
+   "be released next week. And check out the"
+  ],
+  [
+   848.4,
+   "benchmark scores of this in terms of"
+  ],
+  [
+   850.5,
+   "these agentic software engineering"
+  ],
+  [
+   852.2,
+   "tasks. You can see that in some cases"
+  ],
+  [
+   854.5,
+   "this new Qwen 3.8 Max, is the dark blue,"
+  ],
+  [
+   857.1,
+   "even matches the performance of Fable 5"
+  ],
+  [
+   859.5,
+   "and GPT 5.6 So, and it already beats"
+  ],
+  [
+   862.0,
+   "Opus 4.8, which is the dark gray bar."
+  ],
+  [
+   864.9,
+   "Very impressive for an open source"
+  ],
+  [
+   866.7,
+   "model. Now, like most frontier models,"
+  ],
+  [
+   869.0,
+   "this is designed to work across a ton of"
+  ],
+  [
+   871.0,
+   "steps, autonomously use tools, inspect"
+  ],
+  [
+   873.2,
+   "results, and continue working until it"
+  ],
+  [
+   875.6,
+   "reaches your specified goal. Here in"
+  ],
+  [
+   878.2,
+   "this demonstration, it was given an"
+  ],
+  [
+   880.2,
+   "empty folder and it was told to create a"
+  ],
+  [
+   882.0,
+   "self-improving harness system from"
+  ],
+  [
+   884.2,
+   "scratch that turns feedback into GitHub"
+  ],
+  [
+   886.6,
+   "issues, automatically claims and codes"
+  ],
+  [
+   888.5,
+   "them, and merges working changes, and"
+  ],
+  [
+   890.5,
+   "keeps evolving the tool over time. And"
+  ],
+  [
+   892.8,
+   "the crazy thing is this worked for about"
+  ],
+  [
+   894.9,
+   "16 days without any human help. It just"
+  ],
+  [
+   897.9,
+   "kept doing this until it achieved the"
+  ],
+  [
+   900.0,
+   "goal, and in the end, it made like 265"
+  ],
+  [
+   902.6,
+   "commits and 127 pull requests. Or here's"
+  ],
+  [
+   905.9,
+   "another example where it was given a"
+  ],
+  [
+   908.1,
+   "recent paper for training language"
+  ],
+  [
+   910.3,
+   "models, and it was told to basically"
+  ],
+  [
+   912.3,
+   "reproduce the paper and then beat it."
+  ],
+  [
+   914.5,
+   "So, it worked autonomously for like 5"
+  ],
+  [
+   916.8,
+   "days. It wrote thousands of code from"
+  ],
+  [
+   919.0,
+   "scratch, rebuilt the entire experiment,"
+  ],
+  [
+   921.4,
+   "matched the paper's results, and then"
+  ],
+  [
+   923.4,
+   "invented and tested 18 of its own"
+  ],
+  [
+   925.9,
+   "improvement ideas. And its final method"
+  ],
+  [
+   928.5,
+   "actually beat the original paper by 2.7"
+  ],
+  [
+   931.0,
+   "points on a really hard competitive math"
+  ],
+  [
+   933.2,
+   "benchmark. That's crazy. I mean, this is"
+  ],
+  [
+   935.0,
+   "just a very recent paper, but you can"
+  ],
+  [
+   936.7,
+   "just plug it into this AI to figure out"
+  ],
+  [
+   938.6,
+   "an even better result. So, I mean, the"
+  ],
+  [
+   940.8,
+   "age of autonomous scientific improvement"
+  ],
+  [
+   943.4,
+   "is already here. Or here's another crazy"
+  ],
+  [
+   945.9,
+   "example where it was told to design and"
+  ],
+  [
+   948.1,
+   "optimize a chip. So, it started from"
+  ],
+  [
+   950.3,
+   "basically nothing. It designed, coded,"
+  ],
+  [
+   952.7,
+   "simulated, and repeatedly improved this"
+  ],
+  [
+   955.3,
+   "cryptographic hardware accelerator. It"
+  ],
+  [
+   957.4,
+   "was able to produce a physical layout"
+  ],
+  [
+   959.5,
+   "that's like 12 times smaller than the"
+  ],
+  [
+   961.6,
+   "baseline while meeting timing targets."
+  ],
+  [
+   964.0,
+   "Now, if you look at this leaderboard by"
+  ],
+  [
+   965.9,
+   "Artificial Analysis, then you can see"
+  ],
+  [
+   967.5,
+   "that Qwen 3.8 is just 1 point below Kimi"
+  ],
+  [
+   970.8,
+   "K3 while being like 400 billion"
+  ],
+  [
+   973.3,
+   "parameters smaller. So, I mean, once"
+  ],
+  [
+   975.0,
+   "they release the weights to this, this"
+  ],
+  [
+   976.6,
+   "will be like the second best open model"
+  ],
+  [
+   978.9,
+   "out there. And they're edging very close"
+  ],
+  [
+   980.9,
+   "to GPT 5.6 and Claude Fable. The thing I"
+  ],
+  [
+   983.9,
+   "don't like about artificial analysis is"
+  ],
+  [
+   985.6,
+   "they don't have any confidence"
+  ],
+  [
+   986.7,
+   "intervals, so it's hard to say whether"
+  ],
+  [
+   988.6,
+   "these top five models are actually"
+  ],
+  [
+   990.3,
+   "significantly better in terms of"
+  ],
+  [
+   992.0,
+   "performance. Now currently you can use"
+  ],
+  [
+   994.0,
+   "Qwen 3.8 Max via their API and as you"
+  ],
+  [
+   996.7,
+   "can see it's slightly more expensive"
+  ],
+  [
+   998.5,
+   "than Kimi but still cheaper than GPT 5.6"
+  ],
+  [
+   1001.0,
+   "and much cheaper than Claude Opus or"
+  ],
+  [
+   1003.1,
+   "Claude Fable, which I would not"
+  ],
+  [
+   1004.5,
+   "recommend. Like I said, they are"
+  ],
+  [
+   1006.1,
+   "planning to release the weights next"
+  ],
+  [
+   1007.6,
+   "week, but for now you can try this out"
+  ],
+  [
+   1009.1,
+   "via Qwen Cloud. If you're interested in"
+  ],
+  [
+   1011.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1013.3,
+   "page in the description below. Next up,"
+  ],
+  [
+   1015.6,
+   "Google DeepMind releases a really"
+  ],
+  [
+   1017.5,
+   "exciting update called Weather Next too."
+  ],
+  [
+   1020.0,
+   "This is basically an AI that can help"
+  ],
+  [
+   1022.2,
+   "predict hurricanes and tropical cyclones"
+  ],
+  [
+   1024.5,
+   "way earlier than other methods and way"
+  ],
+  [
+   1027.1,
+   "more accurately. You see the difficult"
+  ],
+  [
+   1029.0,
+   "thing about hurricane forecasting is you"
+  ],
+  [
+   1031.2,
+   "normally need one kind of model to"
+  ],
+  [
+   1033.1,
+   "predict where a storm will go and"
+  ],
+  [
+   1035.3,
+   "another high resolution model to predict"
+  ],
+  [
+   1037.3,
+   "how strong it'll become. But Weather"
+  ],
+  [
+   1039.4,
+   "Next basically combines both jobs into a"
+  ],
+  [
+   1042.3,
+   "single model. It's able to predict the"
+  ],
+  [
+   1044.5,
+   "storm's track, intensity, and wind"
+  ],
+  [
+   1046.5,
+   "structure. In fact, it can generate"
+  ],
+  [
+   1048.4,
+   "forecasts as far as 15 days in advance"
+  ],
+  [
+   1051.9,
+   "and it can run an ensemble of a thousand"
+  ],
+  [
+   1054.6,
+   "different possible scenarios to estimate"
+  ],
+  [
+   1057.0,
+   "the probability of where it's headed."
+  ],
+  [
+   1059.0,
+   "It's also way more accurate at"
+  ],
+  [
+   1060.9,
+   "predicting the track intensity and"
+  ],
+  [
+   1063.1,
+   "extent. So this latest Weather Next"
+  ],
+  [
+   1065.6,
+   "model is the blue line here and as you"
+  ],
+  [
+   1067.5,
+   "can see its error rate is much lower"
+  ],
+  [
+   1069.7,
+   "than the other methods even as you"
+  ],
+  [
+   1071.4,
+   "increase the lead time to like five days"
+  ],
+  [
+   1073.5,
+   "in advance. Here's another example where"
+  ],
+  [
+   1075.6,
+   "if you compare the error rates with"
+  ],
+  [
+   1077.5,
+   "other competitors' cyclone prediction"
+  ],
+  [
+   1079.2,
+   "models, you can see that Weather Next"
+  ],
+  [
+   1080.9,
+   "has a much lower error rate. In fact,"
+  ],
+  [
+   1083.3,
+   "Google says Weather Next provides more"
+  ],
+  [
+   1085.5,
+   "than 24 hours of additional forecasting"
+  ],
+  [
+   1089.0,
+   "lead time compared with leading systems."
+  ],
+  [
+   1091.2,
+   "What's more impressive is it does it"
+  ],
+  [
+   1093.1,
+   "using weather data at roughly 28 by 28"
+  ],
+  [
+   1095.8,
+   "kilometer resolution, which is around a"
+  ],
+  [
+   1098.0,
+   "hundred times coarser than traditional"
+  ],
+  [
+   1100.3,
+   "models, which require much higher"
+  ],
+  [
+   1102.0,
+   "resolution data. So that means a full 15"
+  ],
+  [
+   1104.5,
+   "day forecast can just be generated in"
+  ],
+  [
+   1106.7,
+   "under a minute on just one TPU, which is"
+  ],
+  [
+   1109.0,
+   "Google's Tensor Processing Unit. Here it"
+  ],
+  [
+   1111.1,
+   "says they basically trained this AI on"
+  ],
+  [
+   1113.2,
+   "nearly 20 terabytes of global"
+  ],
+  [
+   1115.5,
+   "atmospheric data, including nearly 5,000"
+  ],
+  [
+   1118.7,
+   "historical storms. So the model is able"
+  ],
+  [
+   1120.8,
+   "to learn these complex weather patterns"
+  ],
+  [
+   1123.1,
+   "and how to identify extreme weather. The"
+  ],
+  [
+   1125.4,
+   "awesome thing is not only have they"
+  ],
+  [
+   1127.3,
+   "published a Nature paper on this, but"
+  ],
+  [
+   1128.9,
+   "they are also open sourcing the code and"
+  ],
+  [
+   1131.2,
+   "model to this. So anyone can just"
+  ],
+  [
+   1133.5,
+   "download and run this or build on top of"
+  ],
+  [
+   1135.4,
+   "it. So if you click on this link, it"
+  ],
+  [
+   1137.0,
+   "takes you to their GitHub repo. And if"
+  ],
+  [
+   1139.1,
+   "you scroll down a bit here, it contains"
+  ],
+  [
+   1140.7,
+   "all the instructions on how to set this"
+  ],
+  [
+   1142.6,
+   "up. They're also releasing Weather Bench"
+  ],
+  [
+   1144.6,
+   "2 Mini, which is a compact version which"
+  ],
+  [
+   1146.6,
+   "you can run in Google Colab for free. So"
+  ],
+  [
+   1149.4,
+   "props to Google for open sourcing this."
+  ],
+  [
+   1151.7,
+   "This AI is actually super helpful and"
+  ],
+  [
+   1153.8,
+   "it'll save a ton of lives by predicting,"
+  ],
+  [
+   1156.0,
+   "you know, these natural disasters"
+  ],
+  [
+   1157.3,
+   "earlier and more accurately. If you're"
+  ],
+  [
+   1159.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1160.8,
+   "to this main page in the description"
+  ],
+  [
+   1162.7,
+   "below. Also this week, OpenAI announced"
+  ],
+  [
+   1165.1,
+   "something pretty remarkable. You see,"
+  ],
+  [
+   1167.4,
+   "there are rumors that their next model,"
+  ],
+  [
+   1169.6,
+   "GPT-6, will be rolled out very soon."
+  ],
+  [
+   1172.1,
+   "Well, this is internally code named"
+  ],
+  [
+   1174.4,
+   "Astra and it looks like they used an"
+  ],
+  [
+   1176.5,
+   "internal version of Astra to solve 10"
+  ],
+  [
+   1179.9,
+   "longstanding open math problems, which"
+  ],
+  [
+   1182.3,
+   "is pretty insane. These aren't just math"
+  ],
+  [
+   1184.4,
+   "questions with known answers. They"
+  ],
+  [
+   1186.4,
+   "include open problems across geometry,"
+  ],
+  [
+   1188.7,
+   "coding theory, group theory, quantum"
+  ],
+  [
+   1191.0,
+   "complexity, cryptography, and"
+  ],
+  [
+   1193.2,
+   "combinatorics, which no human could ever"
+  ],
+  [
+   1195.6,
+   "solve before. But here with this"
+  ],
+  [
+   1197.9,
+   "internal version of Astra, it was able"
+  ],
+  [
+   1200.2,
+   "to either resolve the problem or make"
+  ],
+  [
+   1202.1,
+   "substantial new progress. Now this is"
+  ],
+  [
+   1204.3,
+   "very technical, especially if you don't"
+  ],
+  [
+   1206.1,
+   "have any math background, but in"
+  ],
+  [
+   1207.8,
+   "summary, one example establishes the"
+  ],
+  [
+   1210.0,
+   "existence of these non-sophic groups,"
+  ],
+  [
+   1212.4,
+   "which addresses a major question in"
+  ],
+  [
+   1214.1,
+   "group theory. And then it was also able"
+  ],
+  [
+   1216.3,
+   "to resolve multiple Erdős problems. And"
+  ],
+  [
+   1219.3,
+   "then there were other examples where"
+  ],
+  [
+   1220.7,
+   "it's able to improve the bounds in"
+  ],
+  [
+   1223.1,
+   "sphere and encoding theory. Now, these"
+  ],
+  [
+   1225.4,
+   "problems are basically really hard to"
+  ],
+  [
+   1227.1,
+   "solve, but once it finds the answer,"
+  ],
+  [
+   1229.3,
+   "it's really easy to prove that the"
+  ],
+  [
+   1230.9,
+   "answer is correct in case you're"
+  ],
+  [
+   1232.7,
+   "wondering. And you know, probably the"
+  ],
+  [
+   1234.1,
+   "craziest detail is the cost. So, OpenAI"
+  ],
+  [
+   1237.1,
+   "estimates that all of the model tokens"
+  ],
+  [
+   1239.0,
+   "used to discover these 10 solutions cost"
+  ],
+  [
+   1241.9,
+   "only $2,000 at their API rates. That's"
+  ],
+  [
+   1245.2,
+   "crazy if you think about it. They only"
+  ],
+  [
+   1246.9,
+   "needed to spend $2,000 of compute to"
+  ],
+  [
+   1249.7,
+   "crack 10 mathematical breakthroughs"
+  ],
+  [
+   1251.7,
+   "which no human could ever solve. We are"
+  ],
+  [
+   1254.1,
+   "right in the middle of the scientific"
+  ],
+  [
+   1256.0,
+   "acceleration. In the past few months,"
+  ],
+  [
+   1257.7,
+   "we've already seen some huge"
+  ],
+  [
+   1259.1,
+   "breakthroughs in like medicine, physics,"
+  ],
+  [
+   1260.9,
+   "and of course, math. So, it's really"
+  ],
+  [
+   1263.0,
+   "exciting times. They've also released"
+  ],
+  [
+   1265.2,
+   "the reasoning walkthroughs on how the AI"
+  ],
+  [
+   1267.7,
+   "actually came up with the solution to"
+  ],
+  [
+   1269.5,
+   "each of these problems. This is"
+  ],
+  [
+   1271.1,
+   "extremely technical math stuff, but if"
+  ],
+  [
+   1273.3,
+   "you are interested in digging through"
+  ],
+  [
+   1274.9,
+   "the details, I will link to this main"
+  ],
+  [
+   1277.1,
+   "page in the description below. Also this"
+  ],
+  [
+   1279.5,
+   "week, Alibaba's Damo Academy released a"
+  ],
+  [
+   1282.1,
+   "really useful open source model called"
+  ],
+  [
+   1284.7,
+   "ClinFusion. This is basically a model"
+  ],
+  [
+   1287.1,
+   "for holistic medical understanding."
+  ],
+  [
+   1289.8,
+   "Basically, you can give it medical"
+  ],
+  [
+   1291.2,
+   "images like X-rays, scans, or even"
+  ],
+  [
+   1293.5,
+   "native 3D imaging together with a text"
+  ],
+  [
+   1296.2,
+   "prompt, and it can answer medical"
+  ],
+  [
+   1298.1,
+   "questions or generate clinical reports."
+  ],
+  [
+   1300.6,
+   "The big problem with medical AI models"
+  ],
+  [
+   1303.0,
+   "is that different imaging types are"
+  ],
+  [
+   1304.7,
+   "extremely different. But basically, what"
+  ],
+  [
+   1307.0,
+   "ClinFusion does is it uses a combined"
+  ],
+  [
+   1309.7,
+   "vision encoder designed to understand"
+  ],
+  [
+   1312.0,
+   "all this medical data inside just one"
+  ],
+  [
+   1314.5,
+   "system, including 2D and 3D medical"
+  ],
+  [
+   1317.3,
+   "data. And from this, you can see the"
+  ],
+  [
+   1319.0,
+   "results are extremely strong. It beats"
+  ],
+  [
+   1321.6,
+   "leading and close source models on most"
+  ],
+  [
+   1323.7,
+   "of these multimodal benchmarks, even"
+  ],
+  [
+   1325.5,
+   "outperforming proprietary models like"
+  ],
+  [
+   1327.6,
+   "GPT-5.2."
+  ],
+  [
+   1329.2,
+   "Although, note that this is quite an old"
+  ],
+  [
+   1331.6,
+   "GPT. Right now, we're already at version"
+  ],
+  [
+   1333.7,
+   "5.6. Now, onto the specs of this, they"
+  ],
+  [
+   1336.1,
+   "released two different models. There's a"
+  ],
+  [
+   1338.0,
+   "32 billion parameter model which is"
+  ],
+  [
+   1339.9,
+   "higher quality, and this is quite large"
+  ],
+  [
+   1342.3,
+   "at 72 gigabytes in size. And then we"
+  ],
+  [
+   1345.0,
+   "have an 8 billion parameter version,"
+  ],
+  [
+   1347.0,
+   "which is only 24 gigabytes in size. So,"
+  ],
+  [
+   1349.5,
+   "you should be able to fit this on like a"
+  ],
+  [
+   1351.2,
+   "mid to high-end GPU. This is probably"
+  ],
+  [
+   1353.5,
+   "the best open source model for medical"
+  ],
+  [
+   1356.2,
+   "analysis you can use in that size range."
+  ],
+  [
+   1358.7,
+   "So, if you're interested in trying this"
+  ],
+  [
+   1360.1,
+   "out, on this page it contains all the"
+  ],
+  [
+   1361.8,
+   "instructions on how to download and run"
+  ],
+  [
+   1363.8,
+   "this locally on your computer. If you're"
+  ],
+  [
+   1366.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1367.8,
+   "to this main page in the description"
+  ],
+  [
+   1369.7,
+   "below. In human robotics news, we have"
+  ],
+  [
+   1372.5,
+   "this new demo from Persona AI. So, here"
+  ],
+  [
+   1375.7,
+   "it's demonstrating its Gen 1 humanoid"
+  ],
+  [
+   1378.1,
+   "robot performing a real welding task"
+  ],
+  [
+   1381.0,
+   "through teleoperation. So, as you can"
+  ],
+  [
+   1382.8,
+   "see, the dude on the left is wearing"
+  ],
+  [
+   1384.7,
+   "this VR headset and it's controlling"
+  ],
+  [
+   1387.5,
+   "this Gen 1 humanoid robot in real time."
+  ],
+  [
+   1390.5,
+   "And it's even able to do this welding"
+  ],
+  [
+   1393.0,
+   "task, which requires very precise and"
+  ],
+  [
+   1395.6,
+   "stable movements. Now, this is quite a"
+  ],
+  [
+   1397.7,
+   "simple example, but this is a"
+  ],
+  [
+   1399.5,
+   "demonstration of how we can eventually"
+  ],
+  [
+   1401.9,
+   "deploy robots in some high risk or"
+  ],
+  [
+   1404.5,
+   "dangerous industrial environments and"
+  ],
+  [
+   1406.5,
+   "then get them to work there while an"
+  ],
+  [
+   1408.2,
+   "expert controls them remotely somewhere"
+  ],
+  [
+   1410.3,
+   "else via teleoperation. In other"
+  ],
+  [
+   1412.4,
+   "robotics news, UBTECH Robotics also"
+  ],
+  [
+   1415.4,
+   "previews their swarm intelligence model"
+  ],
+  [
+   1418.1,
+   "in action. Here you're seeing several of"
+  ],
+  [
+   1420.5,
+   "their new wheeled industrial humanoid"
+  ],
+  [
+   1422.9,
+   "robot called the Cruiser Y1, and they're"
+  ],
+  [
+   1425.5,
+   "all working in this warehouse. They're"
+  ],
+  [
+   1427.2,
+   "all taking stuff from pallets and then"
+  ],
+  [
+   1429.5,
+   "putting it to the right location. Now,"
+  ],
+  [
+   1431.5,
+   "not only do each of these have a brain,"
+  ],
+  [
+   1433.5,
+   "but there's also an overarching swarm"
+  ],
+  [
+   1436.0,
+   "intelligence system which coordinates"
+  ],
+  [
+   1438.1,
+   "all of them together. So, there's no"
+  ],
+  [
+   1439.7,
+   "redundancy, there's no overlap, and so"
+  ],
+  [
+   1441.7,
+   "this allows you to control like"
+  ],
+  [
+   1443.4,
+   "basically an army of robots to do a task"
+  ],
+  [
+   1445.7,
+   "concurrently. In other humanoid robot"
+  ],
+  [
+   1447.8,
+   "news, Xiaomi has released a new robot"
+  ],
+  [
+   1450.4,
+   "foundation model called Xiaomi Robotics"
+  ],
+  [
+   1452.7,
+   "1, and it's designed to let robots"
+  ],
+  [
+   1455.1,
+   "handle everyday objects and practical"
+  ],
+  [
+   1457.5,
+   "tasks. So, things like picking up"
+  ],
+  [
+   1459.8,
+   "objects and placing them in different"
+  ],
+  [
+   1461.7,
+   "places, as you can see in this example,"
+  ],
+  [
+   1464.2,
+   "it's even able to zip up this bag very"
+  ],
+  [
+   1466.3,
+   "effectively and it's able to pack a"
+  ],
+  [
+   1468.6,
+   "suitcase like this. It's able to"
+  ],
+  [
+   1471.0,
+   "navigate across the room to find various"
+  ],
+  [
+   1473.7,
+   "objects to put in the suitcase."
+  ],
+  [
+   1475.7,
+   "Basically, how this works is you just"
+  ],
+  [
+   1477.4,
+   "give the robot an instruction using"
+  ],
+  [
+   1479.7,
+   "natural language, and it looks at the"
+  ],
+  [
+   1481.6,
+   "environment through its cameras. It"
+  ],
+  [
+   1482.9,
+   "understands what needs to happen. It"
+  ],
+  [
+   1485.0,
+   "plans everything out, and then it"
+  ],
+  [
+   1486.6,
+   "actually carries out that action. What"
+  ],
+  [
+   1488.3,
+   "makes this model especially interesting"
+  ],
+  [
+   1490.1,
+   "is how Xiaomi trained it. So normally,"
+  ],
+  [
+   1492.2,
+   "collecting robot training data means"
+  ],
+  [
+   1494.1,
+   "having humans remotely control real"
+  ],
+  [
+   1496.6,
+   "robots for thousands of hours, which is"
+  ],
+  [
+   1499.0,
+   "expensive and difficult to scale."
+  ],
+  [
+   1500.9,
+   "However, Xiaomi collected around 100,000"
+  ],
+  [
+   1503.4,
+   "hours of video using just a handheld"
+  ],
+  [
+   1505.8,
+   "gripper with a camera. So the human"
+  ],
+  [
+   1508.1,
+   "simply carried this device around while"
+  ],
+  [
+   1510.5,
+   "performing normal tasks in their homes"
+  ],
+  [
+   1512.5,
+   "or factories or offices. The model first"
+  ],
+  [
+   1514.7,
+   "learns general manipulation skills from"
+  ],
+  [
+   1517.3,
+   "all this human data. Then Xiaomi adapts"
+  ],
+  [
+   1519.8,
+   "it to actual robot bodies using another"
+  ],
+  [
+   1522.4,
+   "roughly 10,000 hours of real robot data."
+  ],
+  [
+   1525.5,
+   "The awesome thing is they've actually"
+  ],
+  [
+   1527.0,
+   "released the models to this, including"
+  ],
+  [
+   1529.1,
+   "details of how they trained this. So if"
+  ],
+  [
+   1531.3,
+   "you're building your own robots or if"
+  ],
+  [
+   1533.4,
+   "you're looking for ways to train a"
+  ],
+  [
+   1535.0,
+   "robotics model, this would be a great"
+  ],
+  [
+   1536.9,
+   "resource for you. If you're interested"
+  ],
+  [
+   1538.8,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1540.5,
+   "main page in the description below. Also"
+  ],
+  [
+   1542.8,
+   "this week, we have what they claim a"
+  ],
+  [
+   1544.7,
+   "self-evolving model called Big Bang."
+  ],
+  [
+   1548.0,
+   "This is an experimental language model"
+  ],
+  [
+   1549.9,
+   "with a pretty wild idea. Instead of"
+  ],
+  [
+   1552.0,
+   "humans constantly designing better"
+  ],
+  [
+   1553.9,
+   "training questions to improve the AI,"
+  ],
+  [
+   1556.8,
+   "what if the AI could generate"
+  ],
+  [
+   1558.2,
+   "increasingly difficult training data for"
+  ],
+  [
+   1560.3,
+   "itself? So Big Bang starts with the open"
+  ],
+  [
+   1563.1,
+   "source Qwen 3.6 35B, but all its"
+  ],
+  [
+   1566.5,
+   "post-training data comes from an"
+  ],
+  [
+   1568.2,
+   "automated system where generator agents"
+  ],
+  [
+   1570.8,
+   "create and solve difficult scientific"
+  ],
+  [
+   1573.3,
+   "and technical problems. And then"
+  ],
+  [
+   1574.8,
+   "afterwards, we also have this critic"
+  ],
+  [
+   1576.8,
+   "agent which tries to find mistakes and"
+  ],
+  [
+   1578.9,
+   "reject weak examples. And then finally,"
+  ],
+  [
+   1581.4,
+   "we also have a meta-critic agent which"
+  ],
+  [
+   1583.4,
+   "checks whether these difficult problems"
+  ],
+  [
+   1585.6,
+   "actually make the model better on real"
+  ],
+  [
+   1587.6,
+   "research tasks, and the results are"
+  ],
+  [
+   1589.5,
+   "surprisingly strong compared to just the"
+  ],
+  [
+   1591.9,
+   "base model, Qwen 3.6 35B, you can see"
+  ],
+  [
+   1594.4,
+   "that it scores much higher in terms of"
+  ],
+  [
+   1596.5,
+   "Browse Comp and SWE-bench, which are"
+  ],
+  [
+   1598.4,
+   "like agentic coding benchmarks, as well"
+  ],
+  [
+   1601.3,
+   "as Frontier Science. You can see that"
+  ],
+  [
+   1603.3,
+   "this is an especially huge leap. The"
+  ],
+  [
+   1605.5,
+   "base model only scored like 12 points,"
+  ],
+  [
+   1607.6,
+   "but here it scored like 46 points. Same"
+  ],
+  [
+   1610.1,
+   "with Humanities Last Exam, a massive"
+  ],
+  [
+   1612.3,
+   "improvement, and also About Mystery, and"
+  ],
+  [
+   1614.4,
+   "also Paper Bench. Now, calling this"
+  ],
+  [
+   1616.6,
+   "self-evolving is a bit misleading, but I"
+  ],
+  [
+   1619.0,
+   "think what they meant here is this"
+  ],
+  [
+   1620.7,
+   "framework can be looped again and again."
+  ],
+  [
+   1622.6,
+   "So you can keep getting it to create"
+  ],
+  [
+   1624.3,
+   "more and more challenging synthetic data"
+  ],
+  [
+   1626.9,
+   "to keep improving the AI model. But of"
+  ],
+  [
+   1628.9,
+   "course, at some point you're going to"
+  ],
+  [
+   1630.0,
+   "hit a wall in terms of intelligence and"
+  ],
+  [
+   1631.8,
+   "performance. The awesome thing is"
+  ],
+  [
+   1633.5,
+   "they've released this already. So if you"
+  ],
+  [
+   1635.5,
+   "click on this code button and you scroll"
+  ],
+  [
+   1637.4,
+   "down a bit, here it contains all the"
+  ],
+  [
+   1638.9,
+   "instructions on how to download and run"
+  ],
+  [
+   1641.1,
+   "this locally on your computer. If you're"
+  ],
+  [
+   1643.3,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1645.0,
+   "to this main page in the description"
+  ],
+  [
+   1646.9,
+   "below. Also this week, Meta quietly"
+  ],
+  [
+   1649.5,
+   "releases their latest AI model, Muse"
+  ],
+  [
+   1652.5,
+   "Spark 1.2. This is their updated version"
+  ],
+  [
+   1655.4,
+   "that's now much more focused on"
+  ],
+  [
+   1657.2,
+   "real-world coding and agentic workflows."
+  ],
+  [
+   1659.7,
+   "The idea is to give it an entire"
+  ],
+  [
+   1661.5,
+   "software project and let it work across"
+  ],
+  [
+   1663.7,
+   "multiple files, call tools, and keep"
+  ],
+  [
+   1666.3,
+   "going through longer tasks. This"
+  ],
+  [
+   1668.2,
+   "supports a 1 million token context"
+  ],
+  [
+   1670.4,
+   "window, so you can potentially fit a ton"
+  ],
+  [
+   1672.6,
+   "of information into your prompt at once."
+  ],
+  [
+   1674.8,
+   "It's also multimodal, so it can take in"
+  ],
+  [
+   1677.1,
+   "things like text, images, video, audio,"
+  ],
+  [
+   1679.2,
+   "and documents as input, although coding"
+  ],
+  [
+   1681.8,
+   "is one of its main focuses. As you can"
+  ],
+  [
+   1684.0,
+   "see from their self-reported benchmarks,"
+  ],
+  [
+   1686.0,
+   "it is quite a big leap compared to the"
+  ],
+  [
+   1688.4,
+   "previous Muse Spark 1.1, and it's edging"
+  ],
+  [
+   1691.0,
+   "pretty close to the top models out"
+  ],
+  [
+   1692.6,
+   "there, including Opus 5. However, note"
+  ],
+  [
+   1695.3,
+   "that these self-reported benchmarks are"
+  ],
+  [
+   1697.2,
+   "very misleading. They just use GPT 5.6"
+  ],
+  [
+   1700.6,
+   "Terra instead of Soul, which is the"
+  ],
+  [
+   1702.6,
+   "larger model. So it looks like they're"
+  ],
+  [
+   1704.2,
+   "intentionally just including a dumber"
+  ],
+  [
+   1706.1,
+   "GPT model on their page. So instead, if"
+  ],
+  [
+   1708.7,
+   "you look at this Independent Artificial"
+  ],
+  [
+   1710.5,
+   "Analysis Leaderboard, then you can see"
+  ],
+  [
+   1712.2,
+   "that Muse Spark 1.2 actually all the way"
+  ],
+  [
+   1715.0,
+   "down here, way behind Qwen 3.8, Qwen K3,"
+  ],
+  [
+   1718.8,
+   "and GPT 5.6 Soul Max. So it's not even"
+  ],
+  [
+   1722.4,
+   "within like the top 10. However, if you"
+  ],
+  [
+   1724.6,
+   "look at the cost per task, then this is"
+  ],
+  [
+   1726.5,
+   "quite cheap, even cheaper than Gemini"
+  ],
+  [
+   1728.8,
+   "3.6 Flash and Qwen K3, and much cheaper"
+  ],
+  [
+   1731.9,
+   "than the Opus models. Now, this is"
+  ],
+  [
+   1734.1,
+   "closed source and for now you can only"
+  ],
+  [
+   1735.8,
+   "use it via their API. If you look at"
+  ],
+  [
+   1738.0,
+   "another leaderboard called Val's Index,"
+  ],
+  [
+   1739.9,
+   "which looks at how good an AI model is"
+  ],
+  [
+   1742.0,
+   "across finance and coding tasks, then"
+  ],
+  [
+   1744.0,
+   "you can see that again, Musepark is all"
+  ],
+  [
+   1746.0,
+   "the way down here, even below GPT 5.6"
+  ],
+  [
+   1748.6,
+   "Soul and Qwen K3. However, it does cost"
+  ],
+  [
+   1751.8,
+   "the least compared to the other models."
+  ],
+  [
+   1753.7,
+   "So this could be a fairly cost-efficient"
+  ],
+  [
+   1755.5,
+   "option. For now, note that you can only"
+  ],
+  [
+   1757.6,
+   "use Musepark 1.1 via their API and this"
+  ],
+  [
+   1760.5,
+   "is closed source. In addition to"
+  ],
+  [
+   1762.5,
+   "Musepark, they also introduced something"
+  ],
+  [
+   1764.4,
+   "called Muse Code, which is a coding"
+  ],
+  [
+   1766.5,
+   "agent exactly like OpenAI's Codex or Z"
+  ],
+  [
+   1769.5,
+   "Code, Kimi Code, etc. Now, like I"
+  ],
+  [
+   1771.6,
+   "mentioned before, the best harness to"
+  ],
+  [
+   1773.7,
+   "use to run an AI model is the harness"
+  ],
+  [
+   1775.8,
+   "designed by the same company. So if"
+  ],
+  [
+   1777.5,
+   "you're using GPT, then it's best to use"
+  ],
+  [
+   1779.5,
+   "Codex. If you're using Kimi, it's best"
+  ],
+  [
+   1781.4,
+   "to use Kimi Code. If you're using GLM,"
+  ],
+  [
+   1783.6,
+   "it's best to use Z Code. And the same"
+  ],
+  [
+   1785.3,
+   "goes for Musepark. So if you decide to"
+  ],
+  [
+   1787.5,
+   "use this, then the best way to use it is"
+  ],
+  [
+   1789.6,
+   "through Muse Code. Anyway, on this page,"
+  ],
+  [
+   1791.7,
+   "it contains all the documentation on how"
+  ],
+  [
+   1793.9,
+   "to download and run this. So if you're"
+  ],
+  [
+   1795.8,
+   "interested, I'll link to this page in"
+  ],
+  [
+   1797.7,
+   "the description below. Also this week,"
+  ],
+  [
+   1799.5,
+   "we have a very interesting harness"
+  ],
+  [
+   1801.4,
+   "framework called Long Horizon Harness,"
+  ],
+  [
+   1803.5,
+   "and this is designed to help AI agents"
+  ],
+  [
+   1805.4,
+   "complete really complex tasks that can"
+  ],
+  [
+   1807.5,
+   "take a ton of steps or a really long"
+  ],
+  [
+   1809.3,
+   "time, like hours or days. You see, we"
+  ],
+  [
+   1811.7,
+   "already have a ton of agentic harnesses"
+  ],
+  [
+   1813.6,
+   "today like Codex, which is now renamed"
+  ],
+  [
+   1815.8,
+   "into ChatGPT or also Claude Code, Z"
+  ],
+  [
+   1818.5,
+   "Code, Kimi Code, Open Claw, or Hermes."
+  ],
+  [
+   1821.0,
+   "But they all face one problem, which is"
+  ],
+  [
+   1822.9,
+   "that if you get it to do a really long"
+  ],
+  [
+   1824.6,
+   "task, then it has trouble fitting and"
+  ],
+  [
+   1826.6,
+   "remembering everything. So as the"
+  ],
+  [
+   1828.3,
+   "history becomes longer and longer, the"
+  ],
+  [
+   1830.7,
+   "agent could forget the original goal. It"
+  ],
+  [
+   1833.0,
+   "could make some incorrect summaries and"
+  ],
+  [
+   1834.8,
+   "completely go off on a"
+  ],
+  [
+   1836.3,
+   "it can repeat work or even mistakenly"
+  ],
+  [
+   1838.7,
+   "claim that something is finished. Well,"
+  ],
+  [
+   1840.5,
+   "what this long horizon does is it"
+  ],
+  [
+   1842.2,
+   "replaces that approach with three"
+  ],
+  [
+   1844.1,
+   "separate roles. There's a manager, an"
+  ],
+  [
+   1845.9,
+   "executor, and an auditor. The manager"
+  ],
+  [
+   1848.2,
+   "decides the next small task based on"
+  ],
+  [
+   1850.6,
+   "only verified progress. The executor"
+  ],
+  [
+   1853.0,
+   "receives that one task in a fresh"
+  ],
+  [
+   1855.0,
+   "context and performs the actual work."
+  ],
+  [
+   1857.2,
+   "And then the auditor independently"
+  ],
+  [
+   1858.6,
+   "checks the files, the fixes, etc., and"
+  ],
+  [
+   1860.8,
+   "confirms what really changed. Only stuff"
+  ],
+  [
+   1863.3,
+   "that was verified by the auditor are"
+  ],
+  [
+   1865.6,
+   "saved for the next round. So think of"
+  ],
+  [
+   1867.9,
+   "this as like a construction project"
+  ],
+  [
+   1869.6,
+   "where the manager assigns the work, the"
+  ],
+  [
+   1871.8,
+   "builder completes it, and an independent"
+  ],
+  [
+   1873.9,
+   "inspector signs off before anything is"
+  ],
+  [
+   1876.4,
+   "marked finished. And the nice thing is"
+  ],
+  [
+   1878.0,
+   "this system works across different"
+  ],
+  [
+   1880.1,
+   "agentic harnesses like Cloud Code, Codex"
+  ],
+  [
+   1882.4,
+   "CLI, Gemini CLI, Z Code, Kimi Code, and"
+  ],
+  [
+   1885.4,
+   "other compatible systems. And here are"
+  ],
+  [
+   1887.2,
+   "some really impressive results. If they"
+  ],
+  [
+   1889.9,
+   "add this long horizon harness using Kwen"
+  ],
+  [
+   1892.2,
+   "3.7 in Cloud Code, you can see that it"
+  ],
+  [
+   1894.9,
+   "was able to increase its Weave Bench"
+  ],
+  [
+   1897.2,
+   "score by 28.9%."
+  ],
+  [
+   1899.5,
+   "It's also able to triple the completion"
+  ],
+  [
+   1902.0,
+   "rate of OS World 2. And then for"
+  ],
+  [
+   1904.2,
+   "terminal bench, it's also able to"
+  ],
+  [
+   1906.0,
+   "increase the score by like 7.5%, which"
+  ],
+  [
+   1909.0,
+   "is a huge deal. Here's the terminal"
+  ],
+  [
+   1910.7,
+   "bench leaderboard. And as you can see,"
+  ],
+  [
+   1912.2,
+   "if you add this LH harness to GPT-5.6"
+  ],
+  [
+   1915.2,
+   "Luna using Codex, it's able to achieve a"
+  ],
+  [
+   1918.2,
+   "much higher score than without this"
+  ],
+  [
+   1920.4,
+   "harness. It's all the way down here."
+  ],
+  [
+   1922.4,
+   "Same with if you add the harness to"
+  ],
+  [
+   1924.1,
+   "Cloud Code and Kwen 3.7, it's able to"
+  ],
+  [
+   1926.4,
+   "achieve a much higher score than without"
+  ],
+  [
+   1928.3,
+   "it, which is down here. Now, if you add"
+  ],
+  [
+   1930.5,
+   "this harness layer on top, of course, it"
+  ],
+  [
+   1932.7,
+   "is expected to use some more tokens. For"
+  ],
+  [
+   1935.2,
+   "example, for both Weave Bench and OS"
+  ],
+  [
+   1937.3,
+   "World, it uses a lot more tokens than"
+  ],
+  [
+   1939.2,
+   "without it, but it does achieve a much"
+  ],
+  [
+   1941.5,
+   "higher score or success rate. So there's"
+  ],
+  [
+   1943.7,
+   "a tradeoff there. Interestingly, for"
+  ],
+  [
+   1945.3,
+   "terminal bench, not only did it achieve"
+  ],
+  [
+   1947.0,
+   "a higher score, but it also used fewer"
+  ],
+  [
+   1949.0,
+   "tokens. Anyway, a very fascinating"
+  ],
+  [
+   1950.9,
+   "framework which could potentially"
+  ],
+  [
+   1952.5,
+   "improve the performance of any long"
+  ],
+  [
+   1954.8,
+   "horizon tasks that you're running. The"
+  ],
+  [
+   1956.8,
+   "awesome thing is they've released this"
+  ],
+  [
+   1958.0,
+   "already. So if click on this code repo"
+  ],
+  [
+   1960.3,
+   "button and you scroll down a bit, here"
+  ],
+  [
+   1962.4,
+   "it contains all the instructions on how"
+  ],
+  [
+   1964.2,
+   "to download this for whichever agentic"
+  ],
+  [
+   1966.3,
+   "system you're using. If you're"
+  ],
+  [
+   1967.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1969.5,
+   "to this main page in the description"
+  ],
+  [
+   1971.4,
+   "below. And that sums up all the"
+  ],
+  [
+   1973.4,
+   "highlights in AI this week. Let me know"
+  ],
+  [
+   1976.4,
+   "in the comments what you think of all of"
+  ],
+  [
+   1977.9,
+   "this, which piece of news was your"
+  ],
+  [
+   1979.7,
+   "favorite, and which tool are you most"
+  ],
+  [
+   1981.9,
+   "looking forward to trying out? As"
+  ],
+  [
+   1984.5,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1986.7,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1989.6,
+   "So if you enjoyed this video, remember"
+  ],
+  [
+   1991.6,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1993.6,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1995.9,
+   "just so much happening in the world of"
+  ],
+  [
+   1997.7,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   2000.1,
+   "everything on my YouTube channel. So to"
+  ],
+  [
+   2002.6,
+   "really stay up to date with all that's"
+  ],
+  [
+   2005.0,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2007.6,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2009.9,
+   "that will be in the description below."
+  ],
+  [
+   2011.9,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   2014.0,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "SymphonyGen",
@@ -110,7 +3719,7 @@
    "start": 53,
    "end": 209,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new AI for creating symphony music. It's called Symphony Gen, and this is designed to create full orchestral music while giving you control over the underlying harmony. So here are a few examples. Now this is actually quite challenging because the model has to coordinate many instruments and notes and the overall structure of the piece at the same time. And actually what this does is it first generates a harmony skeleton and then it expands the outline into a complete orchestral arrangement. So think of it as first sketching the chords and the music direction and then filling in the notes for instrument. For example, you can start with a major chord and here are a few examples with this start. All right, so as you can hear, they kind of start with the same major chord. The nice thing is you can also input your own harmony skeleton or it can also take the harmony skeleton from an existing piece. For example, here's an original piece and then I'm going to play you the AI generated piece which takes inspiration from this harmony skeleton. So as you can hear, it has roughly the same chord pattern and tempo as the original XR. The awesome thing is they've released the models to this already. So if you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Now the models to this are fairly tiny. It's only like under 5 MB in size, so you should be able to fit this on most consumer devices. If you're interested in reading further, I'll link to this main page in the description below. Also this week, if you're into 3D"
   },
   {
    "name": "MAC",
@@ -120,7 +3729,7 @@
    "start": 209,
    "end": 295,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Modeling or printing, this AI is super useful. It's called Mac which stands for multi-agent CAD and this is a really efficient AI that can help you create printable 3D models in CAD format and all it takes is a text prompt. So for example, here's the text prompt on the left and it'll generate a CAD file which you can print out in 3D as you can see on the right. Here are some additional examples for your reference. As you can see, it can design a ton of different objects with different shapes and articulations. Here are some additional examples for your reference and you also see the cost per prompt listed below each example. And as you can see after adding this multi-agent CAT system it's a lot more efficient. It's able to complete the task most of the time at like 10 times lower the cost compared with if you didn't implement this system. In fact, if you compare this to another text-to-CAD model called CAD skills you can see that this new Mac one uses 116 times fewer tokens. It costs 13 times less plus the pass rate is also much higher. And getting this setup is also super simple. This is model agnostic, so they used Quinn, but you can also switch it up with another model. Now, if you're interested in running this on this page if you scroll down a bit it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further I'll link to this main page in the description below. Also this week Alibaba dropped their latest animation system One"
   },
   {
    "name": "Wan Animate 2",
@@ -130,7 +3739,7 @@
    "start": 295,
    "end": 414,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This basically takes a photo of any character plus a reference video and it'll animate the character according to the reference video as you can see in this example. Note that it works with hands and fingers as well. Plus this doesn't even have to be human characters. So here's an example where we can animate this teddy bear instead. And in addition to hand and fingers this can also transfer facial expressions from a reference video as you can see in this example. The nice thing is this can also animate multiple characters. So for example you can input a photo with two characters plus a video with two characters and it'll transfer their movements over very naturally like this. Alternatively you can just use a reference video with one person but use that to animate multiple characters in a photo as you can see in this example. And the nice thing about One Animate Two is that you can also animate characters with irregular body proportions. So it doesn't have to be just human to human. Another new feature about One Animate Two is you can also determine the camera angle. Here's an example with the same inputs, but you can also change the view to the left or to the right. And the nice thing is they've also released a smaller version called One Anime Two Lite, which even allows for real-time streaming if you have the right hardware. You can see like the latency is under a second. So this can be really useful for streaming. Now I've featured a ton of these tools before including One Anime and Dream Actor, but this new One Anime Two is a lot more detailed and consistent and natural. Now they didn't compare this with another leading animation tool called Scale Two. I think the quality of this versus Scale Two is very similar. The awesome thing is they've released this already. Now the full One Anime is around 33 GB, so you'll need a high-end GPU to run this. And there's also already support for ComfyUI. They've released an int eight version which is half the size and this should be able to fit on just a mid-tier GPU. If you're interested in reading further, I'll link to this main page in"
   },
   {
    "name": "VocalRender",
@@ -140,7 +3749,7 @@
    "start": 414,
    "end": 561,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week we have a new AI called Vocal Render and like the name implies, this can generate singing voices for songs and it actually sounds incredibly realistic and expressive. So here's what it does. This takes in lyrics and then the melody in MIDI notes and that's about it. So from this it can output a very expressive voice singing out these lyrics. Now they released two different models, Vocal Render and Vocal Render Pro. The Pro version just sounds a bit better. Let's listen to both. [gasps] And then here is an example with the Pro version. Now if you compare this with other singing [snorts] voice generators like Vivo Two or Soul X, you can hear that Vocal Render is a lot better. So let me just play you the other competitors as well. [gasps] [singing] As you can hear, Vivo there didn't even follow the pitch that was specified. And how this works is actually quite interesting. It reads the lyrics and the musical notes together and predicts how the performance should flow, and it automatically decides the final timing and the audio length. This is especially useful when one syllable stretches across several notes. So under the hood, an auto regressive component first builds a broad sketch of the singing style and timing, and then a diffusion model fills in the finer details including pitch, vocal tone, articulation, and local audio texture. Now the awesome thing is they've released the model already. So if you click on this view repository button and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Plus they've also released the code on how to train this yourself. And that's because currently they've only trained the model on Chinese, but you can also train your own checkpoint with any language you want. So you just need to follow the training instructions on this page. Now like I said, they have two different variants, a pro and a normal variant. Both of them are under 10 GB in size, so you should be able to fit this on most consumer GPUs. Anyway, if you're looking to generate really realistic and expressive singing voices with AI, then this vocal render model is one of the best you can use so far. If you're interested in reading further, I'll link to this main page in the description below. Also this week Tencent Hunyuan"
   },
   {
    "name": "Hunyuan3D Buffalo",
@@ -150,7 +3759,7 @@
    "start": 561,
    "end": 642,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases a really cool 3D editing model called Hunyuan 3D Buffalo. This is basically a unified model that can generate, understand, edit, and separate 3D objects. So here are some examples. We can simply edit 3D models with a text prompt. For example, we can input this model and then write turn the head into a bull's head, and here is the result. Or here we can write remove the sale and it indeed removes the sale from this 3D model. Or here's an example where we can add glasses to the frog like this. Or we can take this robot and put spiked gauntlets on both hands, and indeed that is what it does. It's also able to generate 3D models from just a text prompt. So here are some examples for your reference. The cool thing is this can also take in any 3D model and separate it into individual parts like this. Or here's another example where we can separate this model into these separate parts. So while most AI 3D model generators can only do one of these things, this new Hunyuan 3D Buffalo is designed to be a unified model that can both generate and edit and segment 3D models, making it super flexible. The nice thing is at the top of the page here it says the code is coming soon. So it looks like they are planning to release the code and models to this, which is fantastic. For now, if you're interested in reading further, I'll link to this main page in the description below. Next up, we have a"
   },
   {
    "name": "LeapTalk",
@@ -160,7 +3769,7 @@
    "start": 642,
    "end": 720,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "New AI called Leap Talk, and this can generate talking avatars in real time. So this just takes in any reference image of a person, any speech audio, and it outputs a lip-synced talking head video in pretty much real time. >> Can the security and smooth passage of international waterways be fundamentally safeguarded? All parties should work together to de-escalate the situation and prevent regional instability from having a greater impact on the global economy and energy security. >> Now this talking head does look very rigid. She doesn't move as naturally as some of the other frontier avatar generators out there, but the strength of this model is that it's incredibly fast. So if you look at the latency of Leap Talk compared to other avatar generators like Hello 3 or Echo Mimic, which I featured on my channel before, Leap Talk is like thousands of times faster. And they claim that on an H200 GPU, this can achieve up to 200 frames per second, which is crazy. So if you're looking for a lightweight real-time talking head generator, this is likely the fastest option available right now. And the awesome thing is they've released this already. So if you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. If you want to supercharge your"
   },
   {
    "name": "Qwen 3.8 Max",
@@ -170,7 +3779,7 @@
    "start": 811,
    "end": 1014,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Released Kimi K 3 and this is a massive 2.8 trillion parameter model which they open sourced. And back then this was not only the best open source model out there, but it has even caught up to Frontier. For some of these benchmarks, it's as good or even better than like GPT 5.6 or Fable 5. Well, it's not over yet. So this week Alibaba releases Qwen 3.8 Max. This is also a massive 2.4 trillion parameter model and this is also the first time that they will open source a Max class model which is super exciting. Here they say the weights will be released next week. And check out the benchmark scores of this in terms of these agentic software engineering tasks. You can see that in some cases this new Qwen 3.8 Max, is the dark blue, even matches the performance of Fable 5 and GPT 5.6 So, and it already beats Opus 4.8, which is the dark gray bar. Very impressive for an open source model. Now, like most frontier models, this is designed to work across a ton of steps, autonomously use tools, inspect results, and continue working until it reaches your specified goal. Here in this demonstration, it was given an empty folder and it was told to create a self-improving harness system from scratch that turns feedback into GitHub issues, automatically claims and codes them, and merges working changes, and keeps evolving the tool over time. And the crazy thing is this worked for about 16 days without any human help. It just kept doing this until it achieved the goal, and in the end, it made like 265 commits and 127 pull requests. Or here's another example where it was given a recent paper for training language models, and it was told to basically reproduce the paper and then beat it. So, it worked autonomously for like 5 days. It wrote thousands of code from scratch, rebuilt the entire experiment, matched the paper's results, and then invented and tested 18 of its own improvement ideas. And its final method actually beat the original paper by 2.7 points on a really hard competitive math benchmark. That's crazy. I mean, this is just a very recent paper, but you can just plug it into this AI to figure out an even better result. So, I mean, the age of autonomous scientific improvement is already here. Or here's another crazy example where it was told to design and optimize a chip. So, it started from basically nothing. It designed, coded, simulated, and repeatedly improved this"
   },
   {
    "name": "WeatherNext",
@@ -180,7 +3789,7 @@
    "start": 1014,
    "end": 1163,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google DeepMind releases a really exciting update called Weather Next too. This is basically an AI that can help predict hurricanes and tropical cyclones way earlier than other methods and way more accurately. You see the difficult thing about hurricane forecasting is you normally need one kind of model to predict where a storm will go and another high resolution model to predict how strong it'll become. But Weather Next basically combines both jobs into a single model. It's able to predict the storm's track, intensity, and wind structure. In fact, it can generate forecasts as far as 15 days in advance and it can run an ensemble of a thousand different possible scenarios to estimate the probability of where it's headed. It's also way more accurate at predicting the track intensity and extent. So this latest Weather Next model is the blue line here and as you can see its error rate is much lower than the other methods even as you increase the lead time to like five days in advance. Here's another example where if you compare the error rates with other competitors' cyclone prediction models, you can see that Weather Next has a much lower error rate. In fact, Google says Weather Next provides more than 24 hours of additional forecasting lead time compared with leading systems. What's more impressive is it does it using weather data at roughly 28 by 28 kilometer resolution, which is around a hundred times coarser than traditional models, which require much higher resolution data. So that means a full 15 day forecast can just be generated in under a minute on just one TPU, which is Google's Tensor Processing Unit. Here it says they basically trained this AI on nearly 20 terabytes of global atmospheric data, including nearly 5,000 historical storms. So the model is able to learn these complex weather patterns and how to identify extreme weather. The awesome thing is not only have they published a Nature paper on this, but they are also open sourcing the code and model to this. So anyone can just download and run this or build on top of it. So if you click on this link, it takes you to their GitHub repo. And if you scroll down a bit here, it contains all the instructions on how to set this up. They're also releasing Weather Bench 2 Mini, which is a compact version which you can run in Google Colab for free. So props to Google for open sourcing this. This AI is actually super helpful and"
   },
   {
    "name": "GPT math breakthroughs",
@@ -190,7 +3799,7 @@
    "start": 1163,
    "end": 1279,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "You see, there are rumors that their next model, GPT-6, will be rolled out very soon. Well, this is internally code named Astra and it looks like they used an internal version of Astra to solve 10 longstanding open math problems, which is pretty insane. These aren't just math questions with known answers. They include open problems across geometry, coding theory, group theory, quantum complexity, cryptography, and combinatorics, which no human could ever solve before. But here with this internal version of Astra, it was able to either resolve the problem or make substantial new progress. Now this is very technical, especially if you don't have any math background, but in summary, one example establishes the existence of these non-sophic groups, which addresses a major question in group theory. And then it was also able to resolve multiple Erdős problems. And then there were other examples where it's able to improve the bounds in sphere and encoding theory. Now, these problems are basically really hard to solve, but once it finds the answer, it's really easy to prove that the answer is correct in case you're wondering. And you know, probably the craziest detail is the cost. So, OpenAI estimates that all of the model tokens used to discover these 10 solutions cost only $2,000 at their API rates. That's crazy if you think about it. They only needed to spend $2,000 of compute to crack 10 mathematical breakthroughs which no human could ever solve. We are right in the middle of the scientific acceleration. In the past few months, we've already seen some huge breakthroughs in like medicine, physics, and of course, math. So, it's really exciting times. They've also released the reasoning walkthroughs on how the AI actually came up with the solution to each of these problems. This is extremely technical math stuff, but if you are interested in digging through the details, I will link to this main page in the description below. Also this"
   },
   {
    "name": "ClinFusion",
@@ -200,7 +3809,7 @@
    "start": 1279,
    "end": 1370,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Alibaba's Damo Academy released a really useful open source model called ClinFusion. This is basically a model for holistic medical understanding. Basically, you can give it medical images like X-rays, scans, or even native 3D imaging together with a text prompt, and it can answer medical questions or generate clinical reports. The big problem with medical AI models is that different imaging types are extremely different. But basically, what ClinFusion does is it uses a combined vision encoder designed to understand all this medical data inside just one system, including 2D and 3D medical data. And from this, you can see the results are extremely strong. It beats leading and close source models on most of these multimodal benchmarks, even outperforming proprietary models like GPT-5.2. Although, note that this is quite an old GPT. Right now, we're already at version 5.6. Now, onto the specs of this, they released two different models. There's a 32 billion parameter model which is higher quality, and this is quite large at 72 gigabytes in size. And then we have an 8 billion parameter version, which is only 24 gigabytes in size. So, you should be able to fit this on like a mid to high-end GPU. This is probably the best open source model for medical analysis you can use in that size range. So, if you're interested in trying this out, on this page it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. In human robotics news, we have"
   },
   {
    "name": "Xiaomi robotics 1",
@@ -210,7 +3819,7 @@
    "start": 1448,
    "end": 1544,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Foundation model called Xiaomi Robotics 1, and it's designed to let robots handle everyday objects and practical tasks. So, things like picking up objects and placing them in different places, as you can see in this example, it's even able to zip up this bag very effectively and it's able to pack a suitcase like this. It's able to navigate across the room to find various objects to put in the suitcase. Basically, how this works is you just give the robot an instruction using natural language, and it looks at the environment through its cameras. It understands what needs to happen. It plans everything out, and then it actually carries out that action. What makes this model especially interesting is how Xiaomi trained it. So normally, collecting robot training data means having humans remotely control real robots for thousands of hours, which is expensive and difficult to scale. However, Xiaomi collected around 100,000 hours of video using just a handheld gripper with a camera. So the human simply carried this device around while performing normal tasks in their homes or factories or offices. The model first learns general manipulation skills from all this human data. Then Xiaomi adapts it to actual robot bodies using another roughly 10,000 hours of real robot data. The awesome thing is they've actually released the models to this, including details of how they trained this. So if you're building your own robots or if you're looking for ways to train a robotics model, this would be a great resource for you. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we have what they claim a"
   },
   {
    "name": "Big Bang",
@@ -220,7 +3829,7 @@
    "start": 1544,
    "end": 1647,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is an experimental language model with a pretty wild idea. Instead of humans constantly designing better training questions to improve the AI, what if the AI could generate increasingly difficult training data for itself? So Big Bang starts with the open source Qwen 3.6 35B, but all its post-training data comes from an automated system where generator agents create and solve difficult scientific and technical problems. And then afterwards, we also have this critic agent which tries to find mistakes and reject weak examples. And then finally, we also have a meta-critic agent which checks whether these difficult problems actually make the model better on real research tasks, and the results are surprisingly strong compared to just the base model, Qwen 3.6 35B, you can see that it scores much higher in terms of Browse Comp and SWE-bench, which are like agentic coding benchmarks, as well as Frontier Science. You can see that this is an especially huge leap. The base model only scored like 12 points, but here it scored like 46 points. Same with Humanities Last Exam, a massive improvement, and also About Mystery, and also Paper Bench. Now, calling this self-evolving is a bit misleading, but I think what they meant here is this framework can be looped again and again. So you can keep getting it to create more and more challenging synthetic data to keep improving the AI model. But of course, at some point you're going to hit a wall in terms of intelligence and performance. The awesome thing is they've released this already. So if you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also this week, Meta quietly"
   },
   {
    "name": "Muse Spark 1.2",
@@ -230,7 +3839,7 @@
    "start": 1647,
    "end": 1800,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases their latest AI model, Muse Spark 1.2. This is their updated version that's now much more focused on real-world coding and agentic workflows. The idea is to give it an entire software project and let it work across multiple files, call tools, and keep going through longer tasks. This supports a 1 million token context window, so you can potentially fit a ton of information into your prompt at once. It's also multimodal, so it can take in things like text, images, video, audio, and documents as input, although coding is one of its main focuses. As you can see from their self-reported benchmarks, it is quite a big leap compared to the previous Muse Spark 1.1, and it's edging pretty close to the top models out there, including Opus 5. However, note that these self-reported benchmarks are very misleading. They just use GPT 5.6 Terra instead of Soul, which is the larger model. So it looks like they're intentionally just including a dumber GPT model on their page. So instead, if you look at this Independent Artificial Analysis Leaderboard, then you can see that Muse Spark 1.2 actually all the way down here, way behind Qwen 3.8, Qwen K3, and GPT 5.6 Soul Max. So it's not even within like the top 10. However, if you look at the cost per task, then this is quite cheap, even cheaper than Gemini 3.6 Flash and Qwen K3, and much cheaper than the Opus models. Now, this is closed source and for now you can only use it via their API. If you look at another leaderboard called Val's Index, which looks at how good an AI model is across finance and coding tasks, then you can see that again, Musepark is all the way down here, even below GPT 5.6 Soul and Qwen K3. However, it does cost the least compared to the other models. So this could be a fairly cost-efficient option. For now, note that you can only use Musepark 1.1 via their API and this is closed source. In addition to Musepark, they also introduced something called Muse Code, which is a coding agent exactly like OpenAI's Codex or Z Code, Kimi Code, etc. Now, like I mentioned before, the best harness to use to run an AI model is the harness designed by the same company. So if you're using GPT, then it's best to use Codex. If you're using Kimi, it's best to use Kimi Code. If you're using GLM, it's best to use Z Code. And the same goes for Musepark. So if you decide to use this, then the best way to use it is through Muse Code. Anyway, on this page,"
   },
   {
    "name": "Long Horizon Harness",
@@ -240,7 +3849,186 @@
    "start": 1800,
    "end": 2015,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Framework called Long Horizon Harness, and this is designed to help AI agents complete really complex tasks that can take a ton of steps or a really long time, like hours or days. You see, we already have a ton of agentic harnesses today like Codex, which is now renamed into ChatGPT or also Claude Code, Z Code, Kimi Code, Open Claw, or Hermes. But they all face one problem, which is that if you get it to do a really long task, then it has trouble fitting and remembering everything. So as the history becomes longer and longer, the agent could forget the original goal. It could make some incorrect summaries and completely go off on a it can repeat work or even mistakenly claim that something is finished. Well, what this long horizon does is it replaces that approach with three separate roles. There's a manager, an executor, and an auditor. The manager decides the next small task based on only verified progress. The executor receives that one task in a fresh context and performs the actual work. And then the auditor independently checks the files, the fixes, etc., and confirms what really changed. Only stuff that was verified by the auditor are saved for the next round. So think of this as like a construction project where the manager assigns the work, the builder completes it, and an independent inspector signs off before anything is marked finished. And the nice thing is this system works across different agentic harnesses like Cloud Code, Codex CLI, Gemini CLI, Z Code, Kimi Code, and other compatible systems. And here are some really impressive results. If they add this long horizon harness using Kwen 3.7 in Cloud Code, you can see that it was able to increase its Weave Bench score by 28.9%. It's also able to triple the completion rate of OS World 2. And then for terminal bench, it's also able to increase the score by like 7.5%, which is a huge deal. Here's the terminal bench leaderboard. And as you can see, if you add this LH harness to GPT-5.6 Luna using Codex, it's able to achieve a much higher score than without this harness. It's all the way down here. Same with if you add the harness to Cloud Code and Kwen 3.7, it's able to achieve a much higher score than without it, which is down here. Now, if you add this harness layer on top, of course, it is expected to use some more tokens. For example, for both Weave Bench and OS World, it uses a lot more tokens than"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381676,
+  "results": [
+   {
+    "does": "Generates full orchestral symphony music by first creating a harmony skeleton then expanding it into complete orchestration.",
+    "said": "Shows examples starting from same major chord and re-orchestrating existing pieces from their harmony skeletons. Says coordinating many instruments and structure simultaneously is challenging.",
+    "category": "Audio & Music",
+    "tags": [
+     "orchestral music generation",
+     "harmony skeleton",
+     "music composition",
+     "ai symphony"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Turns natural language design briefs into editable CAD geometry for single printable parts or assembled multi-component mechanisms.",
+    "said": "Shows text prompts generating printable CAD models with varied shapes and articulations. Says multi-agent system uses 116 times fewer tokens and 13 times lower cost than CAD Skills with higher pass rate.",
+    "category": "3D",
+    "tags": [
+     "text-to-cad",
+     "3d printing",
+     "multi-agent",
+     "cad generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Animates a character photo using a reference video, transferring motion, hand and finger movement, and facial expressions.",
+    "said": "Shows human, teddy bear, and multi-character animation with natural transfer and irregular body proportions. Says it also transfers facial expressions and lets users determine camera angle.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "character animation",
+     "image-to-video",
+     "motion transfer",
+     "pose transfer",
+     "facial expression transfer"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Synthesizes expressive singing voices from lyrics and MIDI melody notes using a score-native model.",
+    "said": "Shows VocalRender and Pro singing examples, saying Pro sounds better and both are more realistic than VIVO 2 and SoulX. Says it jointly reads lyrics and notes to predict timing and length.",
+    "category": "Voice & Speech",
+    "tags": [
+     "singing voice synthesis",
+     "text-to-singing",
+     "midi to singing",
+     "lyrics to song"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Unified model that generates, understands, edits, and segments 3D objects from text prompts and existing models.",
+    "said": "Shows text edits like turning a head into a bull's head, removing a sail, and adding glasses or gauntlets. Says it also generates 3D from text and separates models into parts.",
+    "category": "3D",
+    "tags": [
+     "text-to-3d",
+     "3d editing",
+     "3d segmentation",
+     "3d generation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates lip-synced talking head videos in real time from a reference person image and speech audio.",
+    "said": "Shows a lip-synced talking head demo but says movement looks rigid versus frontier avatar generators. Says it is thousands of times faster, reaching up to 200 FPS on an H200 GPU.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "talking head",
+     "lip sync",
+     "real-time avatar",
+     "streaming generation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "2.4 trillion parameter LLM for coding, office work, research, and long-horizon autonomous agentic tasks.",
+    "said": "Says benchmarks show it matches Fable 5 and GPT 5.6 on some agentic coding tasks and beats Opus 4.8. Says weights will open-source next week and it works autonomously across many steps using tools.",
+    "category": "LLM & Chat",
+    "tags": [
+     "large language model",
+     "agentic coding",
+     "open weights",
+     "2.4t parameters",
+     "long-horizon tasks"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Predicts tropical cyclone track, intensity, and wind structure up to 15 days ahead in a single unified model.",
+    "said": "Shows lower track and intensity error than competitors even at five-day lead times. Says it runs 1,000-scenario ensembles and gives roughly an extra day of cyclone warning.",
+    "category": "Research & Science",
+    "tags": [
+     "weather forecasting",
+     "cyclone prediction",
+     "hurricane forecasting",
+     "ensemble forecasting"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Uses an internal Astra model to resolve or advance ten long-standing open problems in mathematics and theoretical computer science.",
+    "said": "Says Astra resolved or progressed on problems across geometry, group theory, cryptography, and combinatorics, including multiple Erdős problems. Says answers are hard to find but easy to verify once found.",
+    "category": "Research & Science",
+    "tags": [
+     "math reasoning",
+     "open problems",
+     "theorem proving",
+     "gpt-6 astra"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Vision-centric multimodal LLM that answers questions and generates clinical reports from 2D and 3D medical images with text prompts.",
+    "said": "Shows strong results beating leading closed models including GPT-5.2 on most medical multimodal benchmarks. Says it uses one combined vision encoder for 2D and 3D data, in 32B and 8B versions.",
+    "category": "Research & Science",
+    "tags": [
+     "medical ai",
+     "multimodal llm",
+     "medical imaging",
+     "clinical reports",
+     "x-ray analysis"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Vision-language-action robot foundation model that follows natural language instructions to manipulate everyday objects in unseen environments.",
+    "said": "Shows robot picking objects, zipping a bag, packing a suitcase, and navigating to find items. Says it was trained on about 100,000 hours collected with a handheld camera gripper instead of teleoperated robots.",
+    "category": "Robotics",
+    "tags": [
+     "vision-language-action",
+     "robot manipulation",
+     "embodied ai",
+     "mobile manipulation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "35B agentic LLM post-trained on self-generated difficult problems created and critiqued by generator, critic, and meta-critic agents.",
+    "said": "Says it greatly outperforms base Qwen3.6-35B on BrowseComp, SWE-bench, and Frontier Science, jumping from about 12 to 46 points. Says generator, critic, and meta-critic agents create and filter its training data.",
+    "category": "LLM & Chat",
+    "tags": [
+     "agentic llm",
+     "self-generated data",
+     "swe-bench",
+     "long-horizon search",
+     "qwen fine-tune"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Coding-optimized multimodal LLM and agent for long-horizon multi-file software projects with tool use and 1M context.",
+    "said": "Says it handles entire projects across files with tools over long tasks and supports 1 million token multimodal input. Says Meta benchmarks are misleading for using GPT-5.6 Terra instead of larger Sol model.",
+    "category": "Coding",
+    "tags": [
+     "coding agent",
+     "software engineering",
+     "multimodal llm",
+     "1m context",
+     "agentic coding"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Manage-Execute-Audit runtime that helps agents complete long-horizon tasks through verified, independently audited state transitions.",
+    "said": "Says existing harnesses forget goals, drift, repeat work, or falsely claim completion on long tasks. Says manager, executor, and auditor roles use verified progress and fresh context per subtask.",
+    "category": "Agents & Automation",
+    "tags": [
+     "long-horizon agents",
+     "agent harness",
+     "manage-execute-audit",
+     "verified progress"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

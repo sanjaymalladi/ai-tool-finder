@@ -94,8 +94,3125 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/OrcBSpADCGk/hqdefault.jpg",
  "view_count": 127611,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane. ByteDance releases"
+  ],
+  [
+   7.5,
+   "the best video model out there, Seed"
+  ],
+  [
+   9.7,
+   "Dance 2.5. MiniMax also releases their"
+  ],
+  [
+   12.6,
+   "best video model, MiniMax H3. And the"
+  ],
+  [
+   15.1,
+   "awesome thing is this will be open"
+  ],
+  [
+   16.6,
+   "source. Deep Seek releases their newest"
+  ],
+  [
+   19.2,
+   "model and they pulled off the impossible"
+  ],
+  [
+   21.4,
+   "again. It's as good as GLM and Opus but"
+  ],
+  [
+   24.5,
+   "like a hundred times cheaper and way"
+  ],
+  [
+   26.8,
+   "smaller. We have a new open source model"
+  ],
+  [
+   28.8,
+   "that's trained entirely on AMD chips,"
+  ],
+  [
+   31.4,
+   "not Nvidia. This AI can turn an image"
+  ],
+  [
+   34.0,
+   "into transparent layers which you can"
+  ],
+  [
+   35.8,
+   "edit further. We have some new video"
+  ],
+  [
+   38.1,
+   "world models which you can interact with"
+  ],
+  [
+   40.3,
+   "in real time. Google releases their"
+  ],
+  [
+   42.5,
+   "latest robotics model and a lot more. So"
+  ],
+  [
+   45.2,
+   "let's jump right in. First up, Netflix"
+  ],
+  [
+   48.0,
+   "releases a really cool open source AI"
+  ],
+  [
+   50.3,
+   "called IDV2V. In the simplest sense,"
+  ],
+  [
+   52.9,
+   "this can basically change the style of"
+  ],
+  [
+   55.6,
+   "the scene without affecting the identity"
+  ],
+  [
+   57.8,
+   "or the movement of the characters. So"
+  ],
+  [
+   59.8,
+   "you can just plug in an existing video"
+  ],
+  [
+   61.7,
+   "and then edit one keyframe to show the"
+  ],
+  [
+   64.2,
+   "new look you want and then the system"
+  ],
+  [
+   66.0,
+   "will spread that style across the entire"
+  ],
+  [
+   68.3,
+   "video. So you can change things like the"
+  ],
+  [
+   70.4,
+   "background, lighting, clothing, or"
+  ],
+  [
+   72.8,
+   "overall style while keeping the face and"
+  ],
+  [
+   74.9,
+   "expressions and movements of the"
+  ],
+  [
+   76.4,
+   "character the same as the original clip."
+  ],
+  [
+   79.0,
+   "Now at the top of the page, if you click"
+  ],
+  [
+   80.7,
+   "on this GitHub button and you scroll"
+  ],
+  [
+   82.4,
+   "down a bit, here it contains all the"
+  ],
+  [
+   84.1,
+   "instructions on how to download and run"
+  ],
+  [
+   86.2,
+   "this locally on your computer. Notice"
+  ],
+  [
+   88.5,
+   "that this can generate videos of up to"
+  ],
+  [
+   90.4,
+   "720p and this is pretty huge. So the"
+  ],
+  [
+   93.3,
+   "main model is like almost 80 gigabytes"
+  ],
+  [
+   95.6,
+   "in size. So this would only fit on like"
+  ],
+  [
+   97.9,
+   "really high-end consumer hardware. But"
+  ],
+  [
+   99.8,
+   "hopefully there will be more compressed"
+  ],
+  [
+   101.5,
+   "versions of this in the future. If"
+  ],
+  [
+   103.1,
+   "you're interested in reading further,"
+  ],
+  [
+   104.6,
+   "I'll link to this main page in the"
+  ],
+  [
+   106.4,
+   "description below. Also this week we"
+  ],
+  [
+   108.6,
+   "have a new open source transcription"
+  ],
+  [
+   110.4,
+   "tool which is really powerful. It's"
+  ],
+  [
+   112.3,
+   "called Whisper Whisper 2 and this can"
+  ],
+  [
+   114.6,
+   "basically take any audio and turn it"
+  ],
+  [
+   117.0,
+   "into text like this. The cool thing is"
+  ],
+  [
+   119.6,
+   "this actually has two different outputs."
+  ],
+  [
+   121.8,
+   "If you turn on the verbatim mode, this"
+  ],
+  [
+   123.8,
+   "includes everything including stutters,"
+  ],
+  [
+   125.9,
+   "hesitations, laughter, or other meta"
+  ],
+  [
+   127.9,
+   "tags, plus repeats like this. Now,"
+  ],
+  [
+   130.5,
+   "alternatively, you can also turn on the"
+  ],
+  [
+   132.8,
+   "intended mode, which would get rid of"
+  ],
+  [
+   134.7,
+   "all these hesitations and meta tags and"
+  ],
+  [
+   136.8,
+   "give you the fully polished transcript."
+  ],
+  [
+   139.2,
+   "So, a super flexible tool. Not only"
+  ],
+  [
+   141.2,
+   "that, but this also gives you precise"
+  ],
+  [
+   143.3,
+   "word level timing. In fact, let's try"
+  ],
+  [
+   145.5,
+   "this out. They've already released a"
+  ],
+  [
+   147.1,
+   "free hugging face space for you to try"
+  ],
+  [
+   149.0,
+   "this out online. Here is where you can"
+  ],
+  [
+   150.9,
+   "upload any audio. So, let's upload this"
+  ],
+  [
+   153.7,
+   "one. We are going to generate this in"
+  ],
+  [
+   155.4,
+   "verbatim mode."
+  ],
+  [
+   156.6,
+   ">> However, due to the slow communication"
+  ],
+  [
+   159.0,
+   "channels, styles in the West could lag"
+  ],
+  [
+   161.9,
+   "behind by 25 to 30 years."
+  ],
+  [
+   164.8,
+   ">> All right, so that was the audio and as"
+  ],
+  [
+   167.0,
+   "you can see, the transcript is indeed"
+  ],
+  [
+   168.6,
+   "correct and it also gives you the start"
+  ],
+  [
+   171.0,
+   "and end times for each word. Or here's"
+  ],
+  [
+   173.2,
+   "another example. Let me play you the"
+  ],
+  [
+   174.7,
+   "audio first."
+  ],
+  [
+   175.9,
+   ">> And so, my fellow Americans,"
+  ],
+  [
+   179.0,
+   "ask not"
+  ],
+  [
+   181.1,
+   "what your country can do for you,"
+  ],
+  [
+   183.9,
+   "ask what you can do for your country."
+  ],
+  [
+   186.9,
+   ">> And as you can see, it's able to provide"
+  ],
+  [
+   188.8,
+   "me the transcript here, plus the timing"
+  ],
+  [
+   190.8,
+   "for each word. Now, this supports all"
+  ],
+  [
+   193.0,
+   "these different languages as you can see"
+  ],
+  [
+   194.6,
+   "here, and if you look at this self-made"
+  ],
+  [
+   196.7,
+   "benchmark, then Crisper Whisper 2 is"
+  ],
+  [
+   198.9,
+   "indeed even better than 11 Labs or some"
+  ],
+  [
+   201.3,
+   "other leading transcription tools. And"
+  ],
+  [
+   203.6,
+   "if you look at this benchmark on word"
+  ],
+  [
+   205.6,
+   "level timestamps, then as you can see,"
+  ],
+  [
+   207.6,
+   "Crisper Whisper also contains the least"
+  ],
+  [
+   209.6,
+   "amount of errors. The awesome thing is"
+  ],
+  [
+   211.5,
+   "they've released the models to this. So,"
+  ],
+  [
+   213.3,
+   "if you click on this button, they've"
+  ],
+  [
+   214.8,
+   "released four different models in this"
+  ],
+  [
+   216.4,
+   "family. The smallest one is 0.2 billion"
+  ],
+  [
+   219.2,
+   "parameters, and this is less than 500"
+  ],
+  [
+   221.9,
+   "megabytes in size, so you can easily fit"
+  ],
+  [
+   223.9,
+   "this on most consumer devices. You don't"
+  ],
+  [
+   225.9,
+   "even need a GPU. And then, the largest"
+  ],
+  [
+   228.2,
+   "one is 2 billion parameters. This one is"
+  ],
+  [
+   230.9,
+   "3 gigabytes in size, which is still"
+  ],
+  [
+   233.0,
+   "fairly tiny. You should be able to fit"
+  ],
+  [
+   234.8,
+   "this in most GPUs. And then if you"
+  ],
+  [
+   236.8,
+   "scroll down the Hugging Face page here,"
+  ],
+  [
+   239.2,
+   "it contains all the instructions on how"
+  ],
+  [
+   241.4,
+   "to download and run this locally on your"
+  ],
+  [
+   243.8,
+   "computer. If you're interested in"
+  ],
+  [
+   245.6,
+   "reading further, I'll link to this main"
+  ],
+  [
+   247.4,
+   "page in the description below. Also this"
+  ],
+  [
+   249.9,
+   "week, the Goat DeepSeek is back with"
+  ],
+  [
+   252.4,
+   "another mind-blowing model. They just"
+  ],
+  [
+   254.4,
+   "released the latest version of DeepSeek"
+  ],
+  [
+   256.5,
+   "V4 Flash, and even though this is a"
+  ],
+  [
+   258.7,
+   "flash model, it even performs as good as"
+  ],
+  [
+   261.6,
+   "some of the full open-source models out"
+  ],
+  [
+   263.6,
+   "there, including MiniMax M3, and it's"
+  ],
+  [
+   266.6,
+   "just one point below JLM 5.2. This"
+  ],
+  [
+   269.8,
+   "scores way higher than even the previous"
+  ],
+  [
+   271.8,
+   "DeepSeek V4 Pro version, and as you can"
+  ],
+  [
+   274.0,
+   "see it's like 10 points above the"
+  ],
+  [
+   276.1,
+   "previous DeepSeek V4 Flash. What an"
+  ],
+  [
+   278.8,
+   "insane upgrade. Note that here it says"
+  ],
+  [
+   281.4,
+   "it has the same model structure as"
+  ],
+  [
+   283.3,
+   "DeepSeek V4 Flash DSpark. In fact, this"
+  ],
+  [
+   285.9,
+   "is a really important architecture"
+  ],
+  [
+   287.4,
+   "breakthrough, which helped it improve"
+  ],
+  [
+   289.2,
+   "efficiency and throughput by a huge"
+  ],
+  [
+   291.3,
+   "amount. I did a full explainer video on"
+  ],
+  [
+   293.9,
+   "DSpark, so definitely see this video if"
+  ],
+  [
+   296.3,
+   "you're interested in learning more. If"
+  ],
+  [
+   297.9,
+   "you look at these benchmarks on agentic"
+  ],
+  [
+   300.0,
+   "coding, software engineering, and"
+  ],
+  [
+   301.5,
+   "cybersecurity, you can see that it"
+  ],
+  [
+   303.2,
+   "absolutely clobbers the previous V4 Pro"
+  ],
+  [
+   306.0,
+   "version. And for some instances, it even"
+  ],
+  [
+   308.0,
+   "beats or matches JLM 5.2 or Opus 4.8."
+  ],
+  [
+   312.4,
+   "Keep in mind this is like 70% smaller"
+  ],
+  [
+   315.2,
+   "than JLM 5.2, and it's also 100 times"
+  ],
+  [
+   318.7,
+   "cheaper than Claude Opus. DeepSeek V4"
+  ],
+  [
+   321.5,
+   "Flash costs around 3 cents per million"
+  ],
+  [
+   323.7,
+   "tokens, making it by far the cheapest"
+  ],
+  [
+   326.4,
+   "model at Frontier Intelligence. And if"
+  ],
+  [
+   328.7,
+   "you look all the way on the other side,"
+  ],
+  [
+   330.4,
+   "GPT 5.6 and Claude Opus and Claude Fable"
+  ],
+  [
+   333.1,
+   "are all the way over here. So in terms"
+  ],
+  [
+   335.3,
+   "of performance versus cost, this is by"
+  ],
+  [
+   338.0,
+   "far the best option to use. It's just"
+  ],
+  [
+   340.1,
+   "incredibly efficient and just way"
+  ],
+  [
+   342.2,
+   "cheaper than the other frontier models."
+  ],
+  [
+   344.3,
+   "Now as expected from the Goat, they've"
+  ],
+  [
+   346.3,
+   "also released the model to this already."
+  ],
+  [
+   349.0,
+   "It's already out for you to download on"
+  ],
+  [
+   350.6,
+   "Hugging Face and this is only 167 GB in"
+  ],
+  [
+   353.6,
+   "size. So, this can easily fit on just"
+  ],
+  [
+   355.7,
+   "like one DGX Spark. Now, because this is"
+  ],
+  [
+   358.2,
+   "open source, the community has acted"
+  ],
+  [
+   360.1,
+   "fast and for example, Unsloth has"
+  ],
+  [
+   362.1,
+   "already released GGUF versions of this."
+  ],
+  [
+   364.5,
+   "The crazy thing is the smallest one-bit"
+  ],
+  [
+   367.0,
+   "version is only like 82.5 GB in size."
+  ],
+  [
+   370.4,
+   "So, you can potentially fit this on just"
+  ],
+  [
+   372.2,
+   "like one or two pieces of high-end"
+  ],
+  [
+   373.7,
+   "hardware. And keep in mind, this has the"
+  ],
+  [
+   375.6,
+   "intelligence of GLM 5.2 or Opus 4.8."
+  ],
+  [
+   379.2,
+   "It's pretty crazy that you can now run"
+  ],
+  [
+   381.0,
+   "this level of intelligence locally. If"
+  ],
+  [
+   383.2,
+   "you're interested in reading further,"
+  ],
+  [
+   384.8,
+   "I'll link to this main page in the"
+  ],
+  [
+   386.6,
+   "description below. Also this week, we"
+  ],
+  [
+   388.7,
+   "have quite a useful AI called Redesign."
+  ],
+  [
+   391.4,
+   "This basically turns a flat image into"
+  ],
+  [
+   393.8,
+   "layers. So, you can edit each component"
+  ],
+  [
+   395.8,
+   "or move them around. And with this, you"
+  ],
+  [
+   397.8,
+   "can customize or micro-edit certain"
+  ],
+  [
+   399.9,
+   "things like recoloring the elements or"
+  ],
+  [
+   402.4,
+   "repositioning certain things or changing"
+  ],
+  [
+   404.7,
+   "the size of elements. So, think of this"
+  ],
+  [
+   407.2,
+   "as like turning a screenshot back into"
+  ],
+  [
+   409.0,
+   "something closer to a Figma or Photoshop"
+  ],
+  [
+   411.2,
+   "project. Now, this actually orchestrates"
+  ],
+  [
+   413.1,
+   "a ton of different AI tools at once. It"
+  ],
+  [
+   415.2,
+   "uses PaddleOCR. In terms of generating"
+  ],
+  [
+   417.4,
+   "the layers, it uses Kwen Image Layered,"
+  ],
+  [
+   419.6,
+   "which I featured on my channel before."
+  ],
+  [
+   421.2,
+   "And then for detecting and segmenting"
+  ],
+  [
+   423.3,
+   "different elements, it uses Dino and SAM"
+  ],
+  [
+   425.6,
+   "too. Now, according to these benchmarks,"
+  ],
+  [
+   427.4,
+   "it seems like this new redesign even"
+  ],
+  [
+   429.1,
+   "does better than some other"
+  ],
+  [
+   430.5,
+   "image-to-layer generators like Kwen"
+  ],
+  [
+   432.8,
+   "Image Layered. At the top of the page,"
+  ],
+  [
+   434.4,
+   "they've released everything already. So,"
+  ],
+  [
+   435.8,
+   "if you click on this code button and you"
+  ],
+  [
+   438.0,
+   "scroll down a bit here, it contains all"
+  ],
+  [
+   439.5,
+   "the instructions on how to download and"
+  ],
+  [
+   441.5,
+   "run this locally on your computer. And"
+  ],
+  [
+   443.9,
+   "this is actually fairly tiny at less"
+  ],
+  [
+   445.7,
+   "than 4 GB in size. However, at least"
+  ],
+  [
+   448.2,
+   "according to this base code, it also"
+  ],
+  [
+   451.0,
+   "does require, apparently, an OpenAI API"
+  ],
+  [
+   453.7,
+   "key. But you could tweak the code"
+  ],
+  [
+   455.1,
+   "further to swap this out for a local"
+  ],
+  [
+   457.0,
+   "model to run it completely for free. If"
+  ],
+  [
+   459.1,
+   "you're interested in reading further,"
+  ],
+  [
+   460.7,
+   "I'll link to this main page in the"
+  ],
+  [
+   462.5,
+   "description below. Around 2 weeks ago,"
+  ],
+  [
+   464.9,
+   "Moonshot AI released Kimiko 3, which is"
+  ],
+  [
+   467.4,
+   "currently the most powerful open-source"
+  ],
+  [
+   469.8,
+   "model you can use right now. Now, on"
+  ],
+  [
+   471.7,
+   "their release page, they said that the"
+  ],
+  [
+   473.1,
+   "model weights will be released on July"
+  ],
+  [
+   475.4,
+   "27th. Well, as promised, this week, on"
+  ],
+  [
+   478.6,
+   "July 27th, they released the full Kimiko"
+  ],
+  [
+   481.4,
+   "3 model on Hugging Face. So, here are"
+  ],
+  [
+   483.7,
+   "some specs. This is a massive 2.8"
+  ],
+  [
+   486.1,
+   "trillion parameter mixture of experts"
+  ],
+  [
+   488.2,
+   "model, so think of it as like a team of"
+  ],
+  [
+   490.0,
+   "specialists working together at once."
+  ],
+  [
+   491.6,
+   "And when you use it, only 104 billion of"
+  ],
+  [
+   494.2,
+   "these parameters are active. For the"
+  ],
+  [
+   495.9,
+   "architecture, it uses Kimiko delta"
+  ],
+  [
+   498.0,
+   "attention and attention residuals, which"
+  ],
+  [
+   500.0,
+   "were also designed by them. In fact, if"
+  ],
+  [
+   501.9,
+   "you want to learn more about attention"
+  ],
+  [
+   503.2,
+   "residuals, which is actually a really"
+  ],
+  [
+   504.8,
+   "fascinating breakthrough, see this video"
+  ],
+  [
+   506.9,
+   "to learn more. And also, this has vision"
+  ],
+  [
+   509.2,
+   "capabilities natively baked in. And they"
+  ],
+  [
+   511.6,
+   "used this Moon VIC vision encoder to"
+  ],
+  [
+   514.1,
+   "make it happen. Now, if you click on"
+  ],
+  [
+   515.7,
+   "files and versions, as expected with a"
+  ],
+  [
+   517.6,
+   "2.8 trillion parameter model, this is"
+  ],
+  [
+   520.1,
+   "like 1.56 terabytes in size. So, you're"
+  ],
+  [
+   523.2,
+   "going to need to stack like multiple"
+  ],
+  [
+   525.1,
+   "enterprise GPUs in order to run this."
+  ],
+  [
+   527.5,
+   "However, because this is open-source,"
+  ],
+  [
+   529.3,
+   "the community is already really quick to"
+  ],
+  [
+   531.7,
+   "help quantize and compress this further."
+  ],
+  [
+   533.8,
+   "So, for example, Unsloth released some"
+  ],
+  [
+   535.9,
+   "compressed GGUF versions of Kimiko 3."
+  ],
+  [
+   538.7,
+   "And the 1-bit version is only like 594"
+  ],
+  [
+   542.2,
+   "GB. Still massive, but this is a really"
+  ],
+  [
+   544.6,
+   "big drop from like 1.6 terabytes in"
+  ],
+  [
+   547.0,
+   "size. Anyway, if you want to download"
+  ],
+  [
+   548.6,
+   "this or check out the technical details,"
+  ],
+  [
+   550.7,
+   "I will link to this Hugging Face page in"
+  ],
+  [
+   553.4,
+   "the description below. Also this week,"
+  ],
+  [
+   555.5,
+   "AMD releases their very own open-source"
+  ],
+  [
+   558.7,
+   "model called Instella MoE. And this is"
+  ],
+  [
+   561.3,
+   "quite a big deal. You see, Nvidia has"
+  ],
+  [
+   563.8,
+   "basically dominated the AI space because"
+  ],
+  [
+   566.0,
+   "most AI tools are built off of their"
+  ],
+  [
+   568.1,
+   "CUDA platform. It's really hard to train"
+  ],
+  [
+   570.4,
+   "and run AI models on non-CUDA chips. But"
+  ],
+  [
+   573.3,
+   "here, AMD has trained this Instella"
+  ],
+  [
+   576.0,
+   "mixture of experts model from scratch on"
+  ],
+  [
+   578.6,
+   "their AMD Instinct and using the AMD"
+  ],
+  [
+   580.8,
+   "Rockum software stack. First of all,"
+  ],
+  [
+   582.9,
+   "here are some specs of this. So, this"
+  ],
+  [
+   584.8,
+   "has 16 billion total parameters and this"
+  ],
+  [
+   587.1,
+   "is a mixture of experts models. So,"
+  ],
+  [
+   588.8,
+   "think of it as like a team of specialist"
+  ],
+  [
+   590.8,
+   "AIs working together. So, when you use"
+  ],
+  [
+   592.7,
+   "it, only 2.8 billion parameters are"
+  ],
+  [
+   595.3,
+   "active, making it fairly efficient. The"
+  ],
+  [
+   597.6,
+   "cool thing is this reportedly beats"
+  ],
+  [
+   599.8,
+   "other similar-sized models, including"
+  ],
+  [
+   602.0,
+   "Gemma 4E4B and a smaller version of Quen"
+  ],
+  [
+   604.8,
+   "3.5. The awesome thing is they're not"
+  ],
+  [
+   607.1,
+   "just releasing the final model, they're"
+  ],
+  [
+   609.2,
+   "actually publishing the checkpoints from"
+  ],
+  [
+   611.0,
+   "pre-training, mid-training, and all"
+  ],
+  [
+   612.7,
+   "these subsequent stages, along with the"
+  ],
+  [
+   614.5,
+   "training recipes and the code. It uses"
+  ],
+  [
+   616.9,
+   "what they call a multi-head latent"
+  ],
+  [
+   618.8,
+   "attention to make the attention and"
+  ],
+  [
+   620.6,
+   "memory more efficient. And then they"
+  ],
+  [
+   622.1,
+   "also use something called a far skip"
+  ],
+  [
+   623.9,
+   "collective, which helps overlap"
+  ],
+  [
+   625.7,
+   "communication and computation across"
+  ],
+  [
+   627.9,
+   "GPUs. This is a bit technical, but on"
+  ],
+  [
+   629.9,
+   "this page they document how exactly they"
+  ],
+  [
+   632.2,
+   "did all these stages of training to"
+  ],
+  [
+   634.5,
+   "create the model. And then if you click"
+  ],
+  [
+   636.2,
+   "on this GitHub repo down here, it"
+  ],
+  [
+   638.4,
+   "contains all the instructions on how to"
+  ],
+  [
+   640.2,
+   "download and run this, as well as the"
+  ],
+  [
+   641.9,
+   "training scripts. And then if you click"
+  ],
+  [
+   643.4,
+   "on their hugging face repo, note that"
+  ],
+  [
+   645.3,
+   "the final version after training on"
+  ],
+  [
+   647.0,
+   "reinforcement learning, this is called"
+  ],
+  [
+   648.8,
+   "Think and this is roughly 32 GB in size."
+  ],
+  [
+   652.1,
+   "So, it's a medium-sized model, similar"
+  ],
+  [
+   654.0,
+   "to Quen 3.6, which should be able to fit"
+  ],
+  [
+   656.4,
+   "on high-end hardware. If you're"
+  ],
+  [
+   658.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   659.7,
+   "to this main page in the description"
+  ],
+  [
+   661.6,
+   "below. Also this week, one of my"
+  ],
+  [
+   663.7,
+   "favorite image generators, Audiogram,"
+  ],
+  [
+   665.8,
+   "has released a new tool called object"
+  ],
+  [
+   667.6,
+   "remover. And here's how it works. You"
+  ],
+  [
+   669.4,
+   "can simply brush over the object that"
+  ],
+  [
+   671.4,
+   "you want to remove and it'll"
+  ],
+  [
+   672.6,
+   "automatically highlight that object and"
+  ],
+  [
+   674.9,
+   "then remove it for you. It's as simple"
+  ],
+  [
+   676.6,
+   "as that. Here are some other examples"
+  ],
+  [
+   678.3,
+   "for your reference. So, we can select"
+  ],
+  [
+   680.2,
+   "this bike and remove it and notice that"
+  ],
+  [
+   682.2,
+   "it also removes the shadow of the bike."
+  ],
+  [
+   684.5,
+   "Or here's another really tricky example"
+  ],
+  [
+   686.5,
+   "where I want to remove this plant, but"
+  ],
+  [
+   688.6,
+   "there's also a lamp that's kind of"
+  ],
+  [
+   689.8,
+   "occluded plus some books in front of it."
+  ],
+  [
+   692.4,
+   "But as you can see, it's able to remove"
+  ],
+  [
+   694.0,
+   "the plant while also preserving the"
+  ],
+  [
+   696.2,
+   "lights and the books. Plus, it also is"
+  ],
+  [
+   698.2,
+   "able to remove the plant's reflection on"
+  ],
+  [
+   700.4,
+   "the floor. And here's another example."
+  ],
+  [
+   702.2,
+   "Now, at least according to this removal"
+  ],
+  [
+   703.9,
+   "bench, you can see that Ideogram Object"
+  ],
+  [
+   706.1,
+   "Remover has the lowest error rate"
+  ],
+  [
+   708.0,
+   "compared to other models like Nano"
+  ],
+  [
+   709.7,
+   "Banana 2 and GPT Image 2 Medium. So, if"
+  ],
+  [
+   712.2,
+   "you're looking for a free object remover"
+  ],
+  [
+   714.6,
+   "which you can run online, this is a nice"
+  ],
+  [
+   716.5,
+   "option for you to use. You can sign up"
+  ],
+  [
+   718.2,
+   "for free and you get some daily credits"
+  ],
+  [
+   720.0,
+   "to run some generations. If you're"
+  ],
+  [
+   721.6,
+   "interested, I'll link to this in the"
+  ],
+  [
+   723.1,
+   "description below. If you want to"
+  ],
+  [
+   724.6,
+   "supercharge your content creation,"
+  ],
+  [
+   726.3,
+   "definitely check out Higgsfield, the"
+  ],
+  [
+   727.9,
+   "sponsor of this video. Think of it as an"
+  ],
+  [
+   730.1,
+   "all-in-one AI creation platform built"
+  ],
+  [
+   732.6,
+   "specifically for creators. Instead of"
+  ],
+  [
+   734.5,
+   "jumping between a bunch of different"
+  ],
+  [
+   736.2,
+   "tools, Higgsfield gives you access to"
+  ],
+  [
+   738.0,
+   "the world's leading models in one place,"
+  ],
+  [
+   740.2,
+   "including Seed Dance, Kling, and more."
+  ],
+  [
+   742.8,
+   "And they've just added the ability to"
+  ],
+  [
+   744.2,
+   "generate 4K videos with Seed Dance 2.0,"
+  ],
+  [
+   747.0,
+   "so you can generate ultra-sharp videos"
+  ],
+  [
+   749.0,
+   "with incredible details. They're also"
+  ],
+  [
+   751.4,
+   "going to roll out the best video"
+  ],
+  [
+   752.9,
+   "generator out there, Seed Dance 2.5,"
+  ],
+  [
+   755.4,
+   "very soon, so stay tuned for that. This"
+  ],
+  [
+   757.8,
+   "supports multiple inputs, so you can"
+  ],
+  [
+   759.7,
+   "combine text, images, video, and audio"
+  ],
+  [
+   762.0,
+   "to control the final results more"
+  ],
+  [
+   764.0,
+   "precisely. And using this in Higgsfield"
+  ],
+  [
+   766.1,
+   "makes everything way easier. For"
+  ],
+  [
+   768.1,
+   "example, they have Marketing Studio,"
+  ],
+  [
+   769.9,
+   "which is really useful if you're making"
+  ],
+  [
+   771.6,
+   "marketing content. You can paste a"
+  ],
+  [
+   773.5,
+   "product link or upload a product image,"
+  ],
+  [
+   775.7,
+   "and it can generate multiple ad formats"
+  ],
+  [
+   777.6,
+   "in one workflow, like UGC videos,"
+  ],
+  [
+   780.3,
+   "tutorials, unboxings, product reviews,"
+  ],
+  [
+   782.6,
+   "and more. They also have Cinema Studio,"
+  ],
+  [
+   784.8,
+   "which is built as a full end-to-end"
+  ],
+  [
+   786.9,
+   "filmmaking pipeline. Instead of just"
+  ],
+  [
+   788.9,
+   "typing a prompt and hoping the video"
+  ],
+  [
+   790.6,
+   "looks good, Cinema Studio lets you plan"
+  ],
+  [
+   792.9,
+   "scenes, control the camera, add specific"
+  ],
+  [
+   794.9,
+   "characters, reduce locations, and keep"
+  ],
+  [
+   797.4,
+   "everything consistent across the whole"
+  ],
+  [
+   799.4,
+   "project. From idea to final output,"
+  ],
+  [
+   801.6,
+   "Higgsfield gives you way more control"
+  ],
+  [
+   803.3,
+   "over the whole creative process. Whether"
+  ],
+  [
+   805.6,
+   "you're making ads, social videos, AI"
+  ],
+  [
+   807.7,
+   "influencers, product launches, cinematic"
+  ],
+  [
+   810.2,
+   "clips, or any other content, this is one"
+  ],
+  [
+   812.8,
+   "of the easiest platforms to start"
+  ],
+  [
+   814.5,
+   "creating with AI. Try Hicksfield today"
+  ],
+  [
+   816.8,
+   "using the link in the description below."
+  ],
+  [
+   818.8,
+   "Also this week, Thinking Machines, which"
+  ],
+  [
+   820.8,
+   "is an AI lab that was started by"
+  ],
+  [
+   822.8,
+   "OpenAI's former CTO, they just released"
+  ],
+  [
+   825.8,
+   "a new open-source model called Inkling"
+  ],
+  [
+   827.7,
+   "Small. Now, last week they released the"
+  ],
+  [
+   829.9,
+   "full Inkling model, which is really"
+  ],
+  [
+   831.8,
+   "good. This is an omnimodal model that"
+  ],
+  [
+   833.6,
+   "can understand text, audio, images, and"
+  ],
+  [
+   835.9,
+   "video. Well, this week they released a"
+  ],
+  [
+   837.8,
+   "smaller version of this, which is"
+  ],
+  [
+   839.5,
+   "roughly a quarter of the size. It's"
+  ],
+  [
+   841.7,
+   "still pretty huge though at 276 billion"
+  ],
+  [
+   844.4,
+   "total parameters, and when you use it,"
+  ],
+  [
+   846.2,
+   "12 billion of these are active. And its"
+  ],
+  [
+   848.3,
+   "performance is actually really"
+  ],
+  [
+   849.5,
+   "impressive given the cost. So, the red"
+  ],
+  [
+   851.8,
+   "line is Inkling Small. As you can see,"
+  ],
+  [
+   854.2,
+   "it's able to actually achieve, in some"
+  ],
+  [
+   856.2,
+   "cases, even higher performance than the"
+  ],
+  [
+   858.4,
+   "full model, but using less compute. And"
+  ],
+  [
+   860.7,
+   "then here's the performance of Inkling"
+  ],
+  [
+   862.1,
+   "Small across these different benchmarks"
+  ],
+  [
+   864.2,
+   "compared with DeepSeek V4 Flash. Note"
+  ],
+  [
+   866.6,
+   "that this is the older version. They"
+  ],
+  [
+   867.9,
+   "released a new version this week. And"
+  ],
+  [
+   869.6,
+   "then also Gemini 3.5 Flash Lights and"
+  ],
+  [
+   872.2,
+   "GPT-5.6 Luna. So, Inkling Small holds up"
+  ],
+  [
+   875.0,
+   "pretty well, but as you can see, the"
+  ],
+  [
+   876.5,
+   "main advantage of this is it also can"
+  ],
+  [
+   878.6,
+   "take in audio, whereas the other models"
+  ],
+  [
+   881.1,
+   "don't really perform so well in terms of"
+  ],
+  [
+   883.1,
+   "audio capabilities. Now, on Artificial"
+  ],
+  [
+   885.5,
+   "Analysis, you can see that Inkling Small"
+  ],
+  [
+   887.4,
+   "is over here, just 1 point below the"
+  ],
+  [
+   889.9,
+   "full Inkling model, so it is a lot more"
+  ],
+  [
+   891.9,
+   "cost efficient. However, it's still"
+  ],
+  [
+   894.1,
+   "behind some of the other similar-sized"
+  ],
+  [
+   896.0,
+   "open-source models like the latest"
+  ],
+  [
+   897.7,
+   "DeepSeek V4 Flash. So, in terms of"
+  ],
+  [
+   899.9,
+   "intelligence, Inkling Small isn't the"
+  ],
+  [
+   901.8,
+   "best, but I do like its multimodal"
+  ],
+  [
+   904.1,
+   "capabilities, especially if you need an"
+  ],
+  [
+   906.2,
+   "open-source model that can also analyze"
+  ],
+  [
+   908.2,
+   "audio and images, then this would be one"
+  ],
+  [
+   910.4,
+   "of the best options to use. The awesome"
+  ],
+  [
+   912.2,
+   "thing is this is already out. So, if you"
+  ],
+  [
+   914.3,
+   "click on this Hugging Face link, and you"
+  ],
+  [
+   916.4,
+   "scroll down a bit, here it contains all"
+  ],
+  [
+   918.0,
+   "the instructions on how to download"
+  ],
+  [
+   919.8,
+   "this. Note that at over 200 billion"
+  ],
+  [
+   922.0,
+   "parameters, this is still quite huge at"
+  ],
+  [
+   924.0,
+   "532 GB in size. So, you'll need to stack"
+  ],
+  [
+   927.4,
+   "like multiple DGX sparks in order to run"
+  ],
+  [
+   929.8,
+   "this. If you're interested in reading"
+  ],
+  [
+   931.7,
+   "further, I'll link to this main page in"
+  ],
+  [
+   933.8,
+   "the description below. Also this week,"
+  ],
+  [
+   935.9,
+   "we have a new system for robotics called"
+  ],
+  [
+   938.0,
+   "Prism. This helps robots control their"
+  ],
+  [
+   940.7,
+   "bodies and react to physical contact"
+  ],
+  [
+   942.9,
+   "more effectively. So, what this does is"
+  ],
+  [
+   945.1,
+   "it takes an ordinary robot sensor"
+  ],
+  [
+   947.0,
+   "readings, images, or other instructions"
+  ],
+  [
+   949.8,
+   "and it outputs the movement actions for"
+  ],
+  [
+   952.2,
+   "the robot. And if you compare Prism with"
+  ],
+  [
+   954.4,
+   "other similar algorithms, you can see"
+  ],
+  [
+   956.0,
+   "that Prism has a much higher success"
+  ],
+  [
+   957.8,
+   "rate, whereas the other ones are more"
+  ],
+  [
+   959.4,
+   "likely to fail, especially when"
+  ],
+  [
+   961.1,
+   "manipulating objects. Here are some"
+  ],
+  [
+   962.8,
+   "additional examples for your reference."
+  ],
+  [
+   964.9,
+   "You see, the problem is that the actions"
+  ],
+  [
+   967.1,
+   "that robot takes shouldn't depend on"
+  ],
+  [
+   969.0,
+   "just one metric alone. It should come"
+  ],
+  [
+   971.3,
+   "from different measurements like force,"
+  ],
+  [
+   973.6,
+   "velocity, contact, friction, joint"
+  ],
+  [
+   976.2,
+   "angle, etc. Well, this algorithm"
+  ],
+  [
+   978.1,
+   "basically looks at all of these"
+  ],
+  [
+   979.5,
+   "combinations of different signals to"
+  ],
+  [
+   981.4,
+   "help the robot make a more informed"
+  ],
+  [
+   983.6,
+   "decision and action. And the results are"
+  ],
+  [
+   985.8,
+   "surprisingly strong. So, you can see"
+  ],
+  [
+   987.6,
+   "across these different metrics, this new"
+  ],
+  [
+   989.4,
+   "Prism algorithm has a much higher"
+  ],
+  [
+   991.2,
+   "success rate and lower error rate. Now,"
+  ],
+  [
+   993.4,
+   "at the top of the page, they've already"
+  ],
+  [
+   994.8,
+   "released the code to this. So, if you"
+  ],
+  [
+   996.6,
+   "scroll down a bit here, it contains all"
+  ],
+  [
+   998.2,
+   "the instructions on how to download and"
+  ],
+  [
+   1000.4,
+   "run this yourself. If you're interested"
+  ],
+  [
+   1002.2,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1004.0,
+   "main page in the description below. Also"
+  ],
+  [
+   1006.6,
+   "this week, ByteDance releases what is"
+  ],
+  [
+   1008.3,
+   "probably the best video model out there,"
+  ],
+  [
+   1010.6,
+   "Seed Dance 2.5. By the way, their"
+  ],
+  [
+   1013.4,
+   "previous model, Seed Dance 2, was"
+  ],
+  [
+   1015.8,
+   "already the best video model out there."
+  ],
+  [
+   1017.9,
+   "No other generator really comes close to"
+  ],
+  [
+   1019.9,
+   "beating it. Well, Seed Dance 2.5 is even"
+  ],
+  [
+   1023.3,
+   "better. It's incredibly good at"
+  ],
+  [
+   1025.4,
+   "high-action fight scenes and character"
+  ],
+  [
+   1027.2,
+   "consistency, as you can see from some of"
+  ],
+  [
+   1029.4,
+   "these demos. The nice thing about it is"
+  ],
+  [
+   1031.5,
+   "it's multimodal. So, you can input"
+  ],
+  [
+   1034.1,
+   "reference videos for it to edit. Here's"
+  ],
+  [
+   1036.2,
+   "an example where you can input a simple"
+  ],
+  [
+   1038.3,
+   "3D scene like this and get it to"
+  ],
+  [
+   1040.2,
+   "generate a full video that follows the"
+  ],
+  [
+   1042.2,
+   "composition. Or you can upload an"
+  ],
+  [
+   1044.3,
+   "existing video with a green screen and"
+  ],
+  [
+   1046.2,
+   "get SeeDance to turn the scene into"
+  ],
+  [
+   1047.9,
+   "something else. It's as easy as that."
+  ],
+  [
+   1050.3,
+   "You can also input a storyboard like"
+  ],
+  [
+   1052.6,
+   "this and easily get it to generate a"
+  ],
+  [
+   1054.7,
+   "full video that follows all these"
+  ],
+  [
+   1056.6,
+   "different shots. My favorite feature is"
+  ],
+  [
+   1058.7,
+   "that this can generate videos of up to"
+  ],
+  [
+   1061.0,
+   "30 seconds long. This enables you to do"
+  ],
+  [
+   1063.3,
+   "a lot more, whereas the other models can"
+  ],
+  [
+   1065.1,
+   "only do around 15 to 20 seconds max."
+  ],
+  [
+   1067.8,
+   "Currently, this can only generate videos"
+  ],
+  [
+   1069.4,
+   "of up to 720p, but they are going to"
+  ],
+  [
+   1072.0,
+   "release the ability to generate 1080p"
+  ],
+  [
+   1074.0,
+   "and 4K resolution videos in the near"
+  ],
+  [
+   1076.2,
+   "future. Now, this can take up to 50"
+  ],
+  [
+   1078.4,
+   "reference inputs including audio,"
+  ],
+  [
+   1080.8,
+   "images, and video. So, it's incredibly"
+  ],
+  [
+   1083.5,
+   "versatile. For example, I can upload all"
+  ],
+  [
+   1085.4,
+   "these images and get it to incorporate"
+  ],
+  [
+   1087.1,
+   "everything into the video. Now,"
+  ],
+  [
+   1089.0,
+   "currently, this is already out for"
+  ],
+  [
+   1091.0,
+   "certain countries on various ByteDance"
+  ],
+  [
+   1093.1,
+   "platforms like Dreamina, but if you're"
+  ],
+  [
+   1095.1,
+   "in the US, it's not available yet. Now,"
+  ],
+  [
+   1097.5,
+   "this is one of the most expensive video"
+  ],
+  [
+   1099.8,
+   "models to use. For example, a 10-second"
+  ],
+  [
+   1102.5,
+   "clip would cost roughly 460 credits, and"
+  ],
+  [
+   1105.9,
+   "at least currently in their Illumina"
+  ],
+  [
+   1108.0,
+   "platform, you can top up 1,000 credits"
+  ],
+  [
+   1110.4,
+   "for 10 bucks. So, 460 credits is roughly"
+  ],
+  [
+   1113.4,
+   "$4.60."
+  ],
+  [
+   1114.9,
+   "So, this is much more expensive than"
+  ],
+  [
+   1116.4,
+   "MiniMax H3. Also note that API access is"
+  ],
+  [
+   1119.4,
+   "not out yet. They're planning to roll"
+  ],
+  [
+   1121.4,
+   "this out next week. But, here's the"
+  ],
+  [
+   1123.2,
+   "thing. This is the best video model out"
+  ],
+  [
+   1125.8,
+   "there, especially for high-action scenes"
+  ],
+  [
+   1127.7,
+   "or scenes with tricky physics and"
+  ],
+  [
+   1129.8,
+   "motion. This is still way cheaper than"
+  ],
+  [
+   1131.7,
+   "filming everything yourself. Now, I'm"
+  ],
+  [
+   1133.6,
+   "planning to do a full review video on"
+  ],
+  [
+   1135.3,
+   "this very soon, probably tomorrow or the"
+  ],
+  [
+   1137.6,
+   "day after that. So, stay tuned. If"
+  ],
+  [
+   1139.7,
+   "you're interested in reading further,"
+  ],
+  [
+   1141.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   1143.0,
+   "description below. Also this week,"
+  ],
+  [
+   1145.0,
+   "MiniMax releases their latest model"
+  ],
+  [
+   1147.1,
+   "MiniMax H3. By the way, this is the"
+  ],
+  [
+   1149.6,
+   "company behind High Law. So, I think now"
+  ],
+  [
+   1151.9,
+   "they're just rebranding HighLaw into the"
+  ],
+  [
+   1154.1,
+   "MiniMax H series. Now, this is a super"
+  ],
+  [
+   1156.7,
+   "powerful and flexible multimodal model,"
+  ],
+  [
+   1159.4,
+   "which means you can input text, images,"
+  ],
+  [
+   1161.4,
+   "video, and audio to use as references."
+  ],
+  [
+   1163.8,
+   "And this can generate 2K resolution"
+  ],
+  [
+   1166.0,
+   "videos, as you can see from this really"
+  ],
+  [
+   1168.0,
+   "detailed example. Here's an example"
+  ],
+  [
+   1169.9,
+   "where we can input these two images and"
+  ],
+  [
+   1172.1,
+   "get it to generate a trailer, and here's"
+  ],
+  [
+   1174.2,
+   "the result."
+  ],
+  [
+   1184.6,
+   ">> It was waiting for me."
+  ],
+  [
+   1188.3,
+   ">> Or here's another example where I can"
+  ],
+  [
+   1190.1,
+   "input this storyboard plus this logo,"
+  ],
+  [
+   1193.0,
+   "and then get it to make an ad for this"
+  ],
+  [
+   1195.5,
+   "luxury handbag based on the storyboard"
+  ],
+  [
+   1197.6,
+   "and logo. And here's the complete"
+  ],
+  [
+   1199.4,
+   "commercial."
+  ],
+  [
+   1201.9,
+   ">> [music]"
+  ],
+  [
+   1207.8,
+   "[music]"
+  ],
+  [
+   1213.1,
+   "[music]"
+  ],
+  [
+   1215.2,
+   ">> Here's an even more impressive example"
+  ],
+  [
+   1216.8,
+   "where we can input images of this bold"
+  ],
+  [
+   1218.9,
+   "red and blue comic strip effect, and"
+  ],
+  [
+   1221.0,
+   "it's able to create a very nice video"
+  ],
+  [
+   1222.6,
+   "from this. Now, because this can take a"
+  ],
+  [
+   1224.7,
+   "video, you can also input a green screen"
+  ],
+  [
+   1226.9,
+   "video like this plus the background"
+  ],
+  [
+   1229.2,
+   "which you want to use and easily add"
+  ],
+  [
+   1230.9,
+   "that to the scene. Or here's another"
+  ],
+  [
+   1232.6,
+   "example with audio. I'm going to input"
+  ],
+  [
+   1235.0,
+   "this audio track which was made from the"
+  ],
+  [
+   1237.0,
+   "open-source music generator a step"
+  ],
+  [
+   1240.6,
+   ">> [music]"
+  ],
+  [
+   1242.9,
+   ">> And then I'm going to upload this image"
+  ],
+  [
+   1244.7,
+   "of some random K-pop group and also a"
+  ],
+  [
+   1246.8,
+   "few reference panels of some text, and"
+  ],
+  [
+   1249.3,
+   "let's get it to make an MV from this"
+  ],
+  [
+   1250.9,
+   "song. Show these K-pop members from this"
+  ],
+  [
+   1253.5,
+   "image singing and dancing to the music."
+  ],
+  [
+   1255.8,
+   "Add coarse grain, glitch effects, grunge"
+  ],
+  [
+   1257.9,
+   "effects. Keep the edit fast and use hard"
+  ],
+  [
+   1259.8,
+   "cuts only. Cuts should occur within 3"
+  ],
+  [
+   1262.2,
+   "seconds based on the beat of the song."
+  ],
+  [
+   1264.0,
+   "Use the typographic reference from my"
+  ],
+  [
+   1266.0,
+   "second image. And here's the result."
+  ],
+  [
+   1273.3,
+   ">> [music]"
+  ],
+  [
+   1281.8,
+   "[music]"
+  ],
+  [
+   1283.2,
+   ">> Currently, you can try this on their"
+  ],
+  [
+   1284.5,
+   "online platform. It allows you to select"
+  ],
+  [
+   1286.9,
+   "all these different aspect ratios and up"
+  ],
+  [
+   1288.7,
+   "to 2K in resolution, and you can set"
+  ],
+  [
+   1291.5,
+   "this up to 15 seconds. Now, if I select"
+  ],
+  [
+   1294.5,
+   "10 seconds, note that it costs 120"
+  ],
+  [
+   1297.1,
+   "credits, and similar to ByteDance, it"
+  ],
+  [
+   1300.1,
+   "costs $10 to top up 1,000 credits. So,"
+  ],
+  [
+   1303.1,
+   "120 credits is roughly $1.20, around"
+  ],
+  [
+   1306.3,
+   "like three times cheaper than SeeDance"
+  ],
+  [
+   1308.5,
+   "2.5. The really awesome thing is they"
+  ],
+  [
+   1311.2,
+   "are actually going to open source this."
+  ],
+  [
+   1313.3,
+   "They'll likely release the model"
+  ],
+  [
+   1314.8,
+   "sometime next week, and I'll definitely"
+  ],
+  [
+   1316.8,
+   "make a full review and installation"
+  ],
+  [
+   1318.9,
+   "tutorial on this once it's out. So, stay"
+  ],
+  [
+   1321.1,
+   "tuned for that. I think this is going to"
+  ],
+  [
+   1322.9,
+   "be the best open video model For now, if"
+  ],
+  [
+   1325.8,
+   "you're interested in trying this out, I"
+  ],
+  [
+   1327.4,
+   "will link to this main release page in"
+  ],
+  [
+   1329.5,
+   "the description below. Also this week,"
+  ],
+  [
+   1331.6,
+   "Google DeepMind releases a really"
+  ],
+  [
+   1333.4,
+   "exciting update for robotics. So, they"
+  ],
+  [
+   1336.2,
+   "just introduced Gemini Robotics 2. This"
+  ],
+  [
+   1339.2,
+   "is a new family of models designed to"
+  ],
+  [
+   1341.2,
+   "control a robot from its feet all the"
+  ],
+  [
+   1343.4,
+   "way to its fingertips. You see, the"
+  ],
+  [
+   1345.2,
+   "previous Gemini Robotics model mainly"
+  ],
+  [
+   1347.6,
+   "focused on upper body and table top"
+  ],
+  [
+   1349.5,
+   "tasks, but this version can combine"
+  ],
+  [
+   1351.8,
+   "walking, balancing, reaching, grasping,"
+  ],
+  [
+   1354.3,
+   "and reasoning all in one continuous"
+  ],
+  [
+   1356.1,
+   "sequence. For example, you can tell this"
+  ],
+  [
+   1358.6,
+   "Apollo 2 humanoid robot to do a certain"
+  ],
+  [
+   1361.2,
+   "action, and with this model as the"
+  ],
+  [
+   1363.4,
+   "brain, it can understand the"
+  ],
+  [
+   1364.9,
+   "instruction, locate the object, walk"
+  ],
+  [
+   1367.0,
+   "towards it to pick it up, and then move"
+  ],
+  [
+   1368.7,
+   "across the room to reach the target and"
+  ],
+  [
+   1371.3,
+   "place the object in the correct"
+  ],
+  [
+   1372.8,
+   "location. Now, they've actually released"
+  ],
+  [
+   1374.8,
+   "three different models. The main one is"
+  ],
+  [
+   1377.1,
+   "Gemini Robotics 2, and this is their"
+  ],
+  [
+   1379.2,
+   "vision language action model. So, this"
+  ],
+  [
+   1381.4,
+   "turns your natural language instructions"
+  ],
+  [
+   1383.6,
+   "and the robot's vision via cameras on"
+  ],
+  [
+   1385.8,
+   "its face into physical motor commands,"
+  ],
+  [
+   1388.4,
+   "basically into actions that the robot"
+  ],
+  [
+   1390.4,
+   "should carry out. And then they also"
+  ],
+  [
+   1392.2,
+   "released Gemini Robotics ER2. So, this"
+  ],
+  [
+   1395.0,
+   "is a higher-level reasoning system. This"
+  ],
+  [
+   1397.1,
+   "is designed to understand the"
+  ],
+  [
+   1398.5,
+   "environment, the room, plan tasks, and"
+  ],
+  [
+   1400.9,
+   "then it's also designed to correct the"
+  ],
+  [
+   1403.0,
+   "failure, and it can also coordinate with"
+  ],
+  [
+   1405.0,
+   "multiple robots. And then there's Gemini"
+  ],
+  [
+   1407.0,
+   "Robotics on device 2. This is a smaller"
+  ],
+  [
+   1409.5,
+   "version that can run locally on a robot"
+  ],
+  [
+   1411.6,
+   "without needing to connect to the"
+  ],
+  [
+   1412.9,
+   "internet. So, this is a completely"
+  ],
+  [
+   1414.4,
+   "offline model. The system also brings"
+  ],
+  [
+   1416.6,
+   "much better hand control compared to the"
+  ],
+  [
+   1418.9,
+   "previous version. As you can see, it's"
+  ],
+  [
+   1420.6,
+   "able to perform a ton of tasks that"
+  ],
+  [
+   1423.3,
+   "require a lot of dexterous finger"
+  ],
+  [
+   1425.2,
+   "movements like unscrewing a light bulb"
+  ],
+  [
+   1427.5,
+   "or tying a trash bag or sealing a Ziploc"
+  ],
+  [
+   1430.5,
+   "bag. Now, at the bottom here, you can"
+  ],
+  [
+   1432.3,
+   "actually try out Gemini Robotics 2 in AI"
+  ],
+  [
+   1435.4,
+   "Studio, and you can also sign up for"
+  ],
+  [
+   1437.6,
+   "their trusted tester program. If you're"
+  ],
+  [
+   1439.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1441.5,
+   "to this main page in the description"
+  ],
+  [
+   1443.4,
+   "below. Also this week, we have a new"
+  ],
+  [
+   1445.4,
+   "video world model called Wonder. And"
+  ],
+  [
+   1447.5,
+   "like other world models, this allows you"
+  ],
+  [
+   1449.4,
+   "to generate an interactive world which"
+  ],
+  [
+   1451.8,
+   "you can explore in real time. Notice"
+  ],
+  [
+   1454.0,
+   "that this is just video, but you can"
+  ],
+  [
+   1455.8,
+   "press all these keys here to navigate"
+  ],
+  [
+   1458.0,
+   "around the scene. As you can see, this"
+  ],
+  [
+   1459.8,
+   "works with a variety of different"
+  ],
+  [
+   1461.2,
+   "environments and characters. So, here's"
+  ],
+  [
+   1463.2,
+   "a more anime digital art example. The"
+  ],
+  [
+   1465.3,
+   "quality is not perfect. There's still"
+  ],
+  [
+   1467.0,
+   "some noise and inconsistencies around"
+  ],
+  [
+   1468.9,
+   "the edges. And then here's an example of"
+  ],
+  [
+   1470.7,
+   "another artistic style. And then here"
+  ],
+  [
+   1472.6,
+   "are some realistic examples for your"
+  ],
+  [
+   1474.6,
+   "reference. Now, the really cool thing is"
+  ],
+  [
+   1476.8,
+   "instead of just inputting an image as"
+  ],
+  [
+   1478.7,
+   "the starting frame, you can even input a"
+  ],
+  [
+   1480.8,
+   "video as you can see in these demos."
+  ],
+  [
+   1483.3,
+   "This will render the same movements as"
+  ],
+  [
+   1485.4,
+   "the video, but it allows you to now walk"
+  ],
+  [
+   1487.7,
+   "around the scene as if you're viewing"
+  ],
+  [
+   1489.5,
+   "the video in 3D. Now, again, this is far"
+  ],
+  [
+   1492.0,
+   "from perfect. There's a ton of noise and"
+  ],
+  [
+   1493.8,
+   "artifacts with its generations, but this"
+  ],
+  [
+   1496.4,
+   "is a pretty cool feature. And then"
+  ],
+  [
+   1497.9,
+   "here's another example of a fight scene,"
+  ],
+  [
+   1499.4,
+   "but you can like press these keys to"
+  ],
+  [
+   1501.6,
+   "change the camera perspective and walk"
+  ],
+  [
+   1503.2,
+   "around this scene. Now, at the top of"
+  ],
+  [
+   1504.7,
+   "the page, it does say the code and the"
+  ],
+  [
+   1506.9,
+   "models are coming soon. Now, this is"
+  ],
+  [
+   1508.9,
+   "from Adobe, which haven't really"
+  ],
+  [
+   1510.3,
+   "released anything, so hopefully they"
+  ],
+  [
+   1511.9,
+   "will stick to their word and release the"
+  ],
+  [
+   1513.7,
+   "model to this. For now, if you're"
+  ],
+  [
+   1515.4,
+   "interested, I'll link to this main page"
+  ],
+  [
+   1517.6,
+   "in the description below. Also this"
+  ],
+  [
+   1519.6,
+   "week, Google has added a new voice"
+  ],
+  [
+   1521.9,
+   "feature to the Gemini app. Now,"
+  ],
+  [
+   1523.8,
+   "currently this is only for Mac OS."
+  ],
+  [
+   1525.6,
+   "Hopefully, they will also release a"
+  ],
+  [
+   1527.2,
+   "Windows version in the future. This is"
+  ],
+  [
+   1529.0,
+   "basically an AI-powered writing and"
+  ],
+  [
+   1531.0,
+   "editing tool. You simply hold down the"
+  ],
+  [
+   1533.0,
+   "function key and speak naturally into"
+  ],
+  [
+   1535.5,
+   "pretty much any application on your Mac,"
+  ],
+  [
+   1538.2,
+   "and it will use Gemini as the"
+  ],
+  [
+   1540.0,
+   "transcription model. It transcribes what"
+  ],
+  [
+   1542.0,
+   "you say, and it also removes filler"
+  ],
+  [
+   1543.7,
+   "words or mistakes or repeats. It also"
+  ],
+  [
+   1546.1,
+   "understands when you correct yourself"
+  ],
+  [
+   1547.7,
+   "halfway through a sentence. It's also"
+  ],
+  [
+   1549.6,
+   "able to help you clean up formatting,"
+  ],
+  [
+   1551.5,
+   "add the correct punctuation, etc. And it"
+  ],
+  [
+   1554.2,
+   "inserts the text directly where your"
+  ],
+  [
+   1556.3,
+   "cursor is located. So, it's very similar"
+  ],
+  [
+   1558.6,
+   "to other AI dictation apps like Typeless"
+  ],
+  [
+   1561.4,
+   "or Whisper Flow. You can also enable"
+  ],
+  [
+   1563.5,
+   "Gemini reasoning, which gives the system"
+  ],
+  [
+   1565.5,
+   "permission to perform more complex"
+  ],
+  [
+   1567.4,
+   "tasks. For example, you can highlight"
+  ],
+  [
+   1569.6,
+   "some documents and ask Gemini to"
+  ],
+  [
+   1571.4,
+   "summarize the content. So, I think this"
+  ],
+  [
+   1573.5,
+   "is a really useful tool. I hope they"
+  ],
+  [
+   1575.6,
+   "roll it out to Windows and mobile"
+  ],
+  [
+   1577.5,
+   "platforms as well. For now, if you have"
+  ],
+  [
+   1579.7,
+   "a Mac and you're interested in learning"
+  ],
+  [
+   1581.6,
+   "more, I'll link to this main release"
+  ],
+  [
+   1583.6,
+   "page in the description below. Also this"
+  ],
+  [
+   1585.7,
+   "week, we have a new AI called Phi-0."
+  ],
+  [
+   1588.2,
+   "This is a new video world model built"
+  ],
+  [
+   1590.2,
+   "around what the authors call physical"
+  ],
+  [
+   1592.5,
+   "language. The main idea is that instead"
+  ],
+  [
+   1594.8,
+   "of immediately generating the next video"
+  ],
+  [
+   1596.8,
+   "frames, you get the model to first"
+  ],
+  [
+   1599.0,
+   "reason about how everything should move"
+  ],
+  [
+   1601.3,
+   "and change physically. Then it goes"
+  ],
+  [
+   1603.1,
+   "through the video generator to actually"
+  ],
+  [
+   1604.6,
+   "render those frames. And from that, it's"
+  ],
+  [
+   1606.7,
+   "actually very good at predicting what"
+  ],
+  [
+   1608.6,
+   "happens next. And so this has a variety"
+  ],
+  [
+   1610.6,
+   "of applications. For example, you can"
+  ],
+  [
+   1612.8,
+   "use this to generate interactive worlds."
+  ],
+  [
+   1615.3,
+   "It can predict how the scene should move"
+  ],
+  [
+   1617.2,
+   "if you press a certain combination of"
+  ],
+  [
+   1619.0,
+   "keys. Or you can also use this to create"
+  ],
+  [
+   1621.6,
+   "videos for autonomous driving. And the"
+  ],
+  [
+   1623.6,
+   "same thing applies for creating videos"
+  ],
+  [
+   1625.8,
+   "to train robots. And if you look at its"
+  ],
+  [
+   1627.9,
+   "performance on physical coherence and"
+  ],
+  [
+   1630.2,
+   "understanding, then you can see that on"
+  ],
+  [
+   1632.0,
+   "average it even outperforms other"
+  ],
+  [
+   1633.7,
+   "similar world models. Now, at the top of"
+  ],
+  [
+   1635.7,
+   "the page they've released a code button"
+  ],
+  [
+   1637.6,
+   "to this. And here it says the code is"
+  ],
+  [
+   1639.5,
+   "coming soon. So, stay tuned for that. If"
+  ],
+  [
+   1642.0,
+   "you're interested in reading further,"
+  ],
+  [
+   1643.6,
+   "I'll link to this main page in the"
+  ],
+  [
+   1645.4,
+   "description below. And that sums up all"
+  ],
+  [
+   1647.8,
+   "the highlights in AI this week. Let me"
+  ],
+  [
+   1650.7,
+   "know in the comments what you think of"
+  ],
+  [
+   1652.2,
+   "all of this. Which piece of news was"
+  ],
+  [
+   1654.0,
+   "your favorite? And which tool are you"
+  ],
+  [
+   1656.2,
+   "most looking forward to trying out? As"
+  ],
+  [
+   1659.0,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1661.2,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1664.1,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1666.2,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1668.1,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1670.5,
+   "just so much happening in the world of"
+  ],
+  [
+   1672.2,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1674.6,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1677.1,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1679.5,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1682.1,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1684.4,
+   "that will be in the description below."
+  ],
+  [
+   1686.4,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1688.4,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "ID V2V",
@@ -105,7 +3222,7 @@
    "start": 46,
    "end": 107,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases a really cool open source AI called IDV2V. In the simplest sense, this can basically change the style of the scene without affecting the identity or the movement of the characters. So you can just plug in an existing video and then edit one keyframe to show the new look you want and then the system will spread that style across the entire video. So you can change things like the background, lighting, clothing, or overall style while keeping the face and expressions and movements of the character the same as the original clip. Now at the top of the page, if you click on this GitHub button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Notice that this can generate videos of up to 720p and this is pretty huge. So the main model is like almost 80 gigabytes in size. So this would only fit on like really high-end consumer hardware. But hopefully there will be more compressed versions of this in the future. If you're interested in reading further, I'll link to this main page in the description below. Also this week we"
   },
   {
    "name": "Crisper Whisper",
@@ -115,7 +3232,7 @@
    "start": 107,
    "end": 248,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new open source transcription tool which is really powerful. It's called Whisper Whisper 2 and this can basically take any audio and turn it into text like this. The cool thing is this actually has two different outputs. If you turn on the verbatim mode, this includes everything including stutters, hesitations, laughter, or other meta tags, plus repeats like this. Now, alternatively, you can also turn on the intended mode, which would get rid of all these hesitations and meta tags and give you the fully polished transcript. So, a super flexible tool. Not only that, but this also gives you precise word level timing. In fact, let's try this out. They've already released a free hugging face space for you to try this out online. Here is where you can upload any audio. So, let's upload this one. We are going to generate this in verbatim mode. >> However, due to the slow communication channels, styles in the West could lag behind by 25 to 30 years. >> All right, so that was the audio and as you can see, the transcript is indeed correct and it also gives you the start and end times for each word. Or here's another example. Let me play you the audio first. >> And so, my fellow Americans, ask not what your country can do for you, ask what you can do for your country. >> And as you can see, it's able to provide me the transcript here, plus the timing for each word. Now, this supports all these different languages as you can see here, and if you look at this self-made benchmark, then Crisper Whisper 2 is indeed even better than 11 Labs or some other leading transcription tools. And if you look at this benchmark on word level timestamps, then as you can see, Crisper Whisper also contains the least amount of errors. The awesome thing is they've released the models to this. So, if you click on this button, they've released four different models in this family. The smallest one is 0.2 billion parameters, and this is less than 500 megabytes in size, so you can easily fit this on most consumer devices. You don't even need a GPU. And then, the largest one is 2 billion parameters. This one is 3 gigabytes in size, which is still fairly tiny. You should be able to fit this in most GPUs. And then if you scroll down the Hugging Face page here, it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main"
   },
   {
    "name": "Deepseek V4 Flash 0731",
@@ -125,17 +3242,17 @@
    "start": 248,
    "end": 388,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, the Goat DeepSeek is back with another mind-blowing model. They just released the latest version of DeepSeek V4 Flash, and even though this is a flash model, it even performs as good as some of the full open-source models out there, including MiniMax M3, and it's just one point below JLM 5.2. This scores way higher than even the previous DeepSeek V4 Pro version, and as you can see it's like 10 points above the previous DeepSeek V4 Flash. What an insane upgrade. Note that here it says it has the same model structure as DeepSeek V4 Flash DSpark. In fact, this is a really important architecture breakthrough, which helped it improve efficiency and throughput by a huge amount. I did a full explainer video on DSpark, so definitely see this video if you're interested in learning more. If you look at these benchmarks on agentic coding, software engineering, and cybersecurity, you can see that it absolutely clobbers the previous V4 Pro version. And for some instances, it even beats or matches JLM 5.2 or Opus 4.8. Keep in mind this is like 70% smaller than JLM 5.2, and it's also 100 times cheaper than Claude Opus. DeepSeek V4 Flash costs around 3 cents per million tokens, making it by far the cheapest model at Frontier Intelligence. And if you look all the way on the other side, GPT 5.6 and Claude Opus and Claude Fable are all the way over here. So in terms of performance versus cost, this is by far the best option to use. It's just incredibly efficient and just way cheaper than the other frontier models. Now as expected from the Goat, they've also released the model to this already. It's already out for you to download on Hugging Face and this is only 167 GB in size. So, this can easily fit on just like one DGX Spark. Now, because this is open source, the community has acted fast and for example, Unsloth has already released GGUF versions of this. The crazy thing is the smallest one-bit version is only like 82.5 GB in size. So, you can potentially fit this on just like one or two pieces of high-end hardware. And keep in mind, this has the intelligence of GLM 5.2 or Opus 4.8. It's pretty crazy that you can now run this level of intelligence locally. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we"
   },
   {
    "name": "DSpark explainer",
    "links": [
     "https://youtu.be/J0D7qV3nl7w"
    ],
-   "start": null,
-   "end": null,
+   "start": 288,
+   "end": 363,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Efficiency and throughput by a huge amount. I did a full explainer video on DSpark, so definitely see this video if you're interested in learning more. If you look at these benchmarks on agentic coding, software engineering, and cybersecurity, you can see that it absolutely clobbers the previous V4 Pro version. And for some instances, it even beats or matches JLM 5.2 or Opus 4.8. Keep in mind this is like 70% smaller than JLM 5.2, and it's also 100 times cheaper than Claude Opus. DeepSeek V4 Flash costs around 3 cents per million tokens, making it by far the cheapest model at Frontier Intelligence. And if you look all the way on the other side, GPT 5.6 and Claude Opus and Claude Fable are all the way over here. So in terms of performance versus cost, this is by far the best option to use. It's just incredibly efficient and just way cheaper than the other frontier models. Now as expected from the Goat, they've also released the model to this already. It's already out for you to download on Hugging Face and this is only 167 GB in size. So, this can easily fit on just like one DGX Spark. Now, because this is open source, the community has acted fast and for example, Unsloth has already released GGUF versions of this."
   },
   {
    "name": "Redesign",
@@ -145,7 +3262,7 @@
    "start": 388,
    "end": 463,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have quite a useful AI called Redesign. This basically turns a flat image into layers. So, you can edit each component or move them around. And with this, you can customize or micro-edit certain things like recoloring the elements or repositioning certain things or changing the size of elements. So, think of this as like turning a screenshot back into something closer to a Figma or Photoshop project. Now, this actually orchestrates a ton of different AI tools at once. It uses PaddleOCR. In terms of generating the layers, it uses Kwen Image Layered, which I featured on my channel before. And then for detecting and segmenting different elements, it uses Dino and SAM too. Now, according to these benchmarks, it seems like this new redesign even does better than some other image-to-layer generators like Kwen Image Layered. At the top of the page, they've released everything already. So, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. And this is actually fairly tiny at less than 4 GB in size. However, at least according to this base code, it also does require, apparently, an OpenAI API key. But you could tweak the code further to swap this out for a local model to run it completely for free. If you're interested in reading further, I'll link to this main page in the description below. Around 2 weeks ago,"
   },
   {
    "name": "Kimi K3",
@@ -155,17 +3272,17 @@
    "start": 463,
    "end": 556,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Moonshot AI released Kimiko 3, which is currently the most powerful open-source model you can use right now. Now, on their release page, they said that the model weights will be released on July 27th. Well, as promised, this week, on July 27th, they released the full Kimiko 3 model on Hugging Face. So, here are some specs. This is a massive 2.8 trillion parameter mixture of experts model, so think of it as like a team of specialists working together at once. And when you use it, only 104 billion of these parameters are active. For the architecture, it uses Kimiko delta attention and attention residuals, which were also designed by them. In fact, if you want to learn more about attention residuals, which is actually a really fascinating breakthrough, see this video to learn more. And also, this has vision capabilities natively baked in. And they used this Moon VIC vision encoder to make it happen. Now, if you click on files and versions, as expected with a 2.8 trillion parameter model, this is like 1.56 terabytes in size. So, you're going to need to stack like multiple enterprise GPUs in order to run this. However, because this is open-source, the community is already really quick to help quantize and compress this further. So, for example, Unsloth released some compressed GGUF versions of Kimiko 3. And the 1-bit version is only like 594 GB. Still massive, but this is a really big drop from like 1.6 terabytes in size. Anyway, if you want to download this or check out the technical details, I will link to this Hugging Face page in the description below. Also this week, AMD releases their very own open-source"
   },
   {
    "name": "Attention Residuals explainer",
    "links": [
     "https://youtu.be/2IfAVV7ewO0"
    ],
-   "start": null,
-   "end": null,
+   "start": 495,
+   "end": 570,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Architecture, it uses Kimiko delta attention and attention residuals, which were also designed by them. In fact, if you want to learn more about attention residuals, which is actually a really fascinating breakthrough, see this video to learn more. And also, this has vision capabilities natively baked in. And they used this Moon VIC vision encoder to make it happen. Now, if you click on files and versions, as expected with a 2.8 trillion parameter model, this is like 1.56 terabytes in size. So, you're going to need to stack like multiple enterprise GPUs in order to run this. However, because this is open-source, the community is already really quick to help quantize and compress this further. So, for example, Unsloth released some compressed GGUF versions of Kimiko 3. And the 1-bit version is only like 594 GB. Still massive, but this is a really big drop from like 1.6 terabytes in size. Anyway, if you want to download this or check out the technical details, I will link to this Hugging Face page in the description below. Also this week, AMD releases their very own open-source model called Instella MoE. And this is quite a big deal. You see, Nvidia has basically dominated the AI space because most AI tools are built off of their CUDA platform. It's really hard to train"
   },
   {
    "name": "Instella",
@@ -175,7 +3292,7 @@
    "start": 556,
    "end": 661,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And this is quite a big deal. You see, Nvidia has basically dominated the AI space because most AI tools are built off of their CUDA platform. It's really hard to train and run AI models on non-CUDA chips. But here, AMD has trained this Instella mixture of experts model from scratch on their AMD Instinct and using the AMD Rockum software stack. First of all, here are some specs of this. So, this has 16 billion total parameters and this is a mixture of experts models. So, think of it as like a team of specialist AIs working together. So, when you use it, only 2.8 billion parameters are active, making it fairly efficient. The cool thing is this reportedly beats other similar-sized models, including Gemma 4E4B and a smaller version of Quen 3.5. The awesome thing is they're not just releasing the final model, they're actually publishing the checkpoints from pre-training, mid-training, and all these subsequent stages, along with the training recipes and the code. It uses what they call a multi-head latent attention to make the attention and memory more efficient. And then they also use something called a far skip collective, which helps overlap communication and computation across GPUs. This is a bit technical, but on this page they document how exactly they did all these stages of training to create the model. And then if you click on this GitHub repo down here, it contains all the instructions on how to download and run this, as well as the training scripts. And then if you click on their hugging face repo, note that the final version after training on reinforcement learning, this is called Think and this is roughly 32 GB in size. So, it's a medium-sized model, similar to Quen 3.6, which should be able to fit on high-end hardware. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Ideogram obj remover",
@@ -185,7 +3302,7 @@
    "start": 661,
    "end": 724,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, one of my favorite image generators, Audiogram, has released a new tool called object remover. And here's how it works. You can simply brush over the object that you want to remove and it'll automatically highlight that object and then remove it for you. It's as simple as that. Here are some other examples for your reference. So, we can select this bike and remove it and notice that it also removes the shadow of the bike. Or here's another really tricky example where I want to remove this plant, but there's also a lamp that's kind of occluded plus some books in front of it. But as you can see, it's able to remove the plant while also preserving the lights and the books. Plus, it also is able to remove the plant's reflection on the floor. And here's another example. Now, at least according to this removal bench, you can see that Ideogram Object Remover has the lowest error rate compared to other models like Nano Banana 2 and GPT Image 2 Medium. So, if you're looking for a free object remover which you can run online, this is a nice option for you to use. You can sign up for free and you get some daily credits to run some generations. If you're interested, I'll link to this in the description below. If you want to"
   },
   {
    "name": "Inkling Small",
@@ -195,7 +3312,7 @@
    "start": 819,
    "end": 933,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Is an AI lab that was started by OpenAI's former CTO, they just released a new open-source model called Inkling Small. Now, last week they released the full Inkling model, which is really good. This is an omnimodal model that can understand text, audio, images, and video. Well, this week they released a smaller version of this, which is roughly a quarter of the size. It's still pretty huge though at 276 billion total parameters, and when you use it, 12 billion of these are active. And its performance is actually really impressive given the cost. So, the red line is Inkling Small. As you can see, it's able to actually achieve, in some cases, even higher performance than the full model, but using less compute. And then here's the performance of Inkling Small across these different benchmarks compared with DeepSeek V4 Flash. Note that this is the older version. They released a new version this week. And then also Gemini 3.5 Flash Lights and GPT-5.6 Luna. So, Inkling Small holds up pretty well, but as you can see, the main advantage of this is it also can take in audio, whereas the other models don't really perform so well in terms of audio capabilities. Now, on Artificial Analysis, you can see that Inkling Small is over here, just 1 point below the full Inkling model, so it is a lot more cost efficient. However, it's still behind some of the other similar-sized open-source models like the latest DeepSeek V4 Flash. So, in terms of intelligence, Inkling Small isn't the best, but I do like its multimodal capabilities, especially if you need an open-source model that can also analyze audio and images, then this would be one of the best options to use. The awesome thing is this is already out. So, if you click on this Hugging Face link, and you scroll down a bit, here it contains all the instructions on how to download this. Note that at over 200 billion parameters, this is still quite huge at 532 GB in size. So, you'll need to stack like multiple DGX sparks in order to run this. If you're interested in reading further, I'll link to this main page in"
   },
   {
    "name": "Prism",
@@ -205,7 +3322,7 @@
    "start": 933,
    "end": 1006,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have a new system for robotics called Prism. This helps robots control their bodies and react to physical contact more effectively. So, what this does is it takes an ordinary robot sensor readings, images, or other instructions and it outputs the movement actions for the robot. And if you compare Prism with other similar algorithms, you can see that Prism has a much higher success rate, whereas the other ones are more likely to fail, especially when manipulating objects. Here are some additional examples for your reference. You see, the problem is that the actions that robot takes shouldn't depend on just one metric alone. It should come from different measurements like force, velocity, contact, friction, joint angle, etc. Well, this algorithm basically looks at all of these combinations of different signals to help the robot make a more informed decision and action. And the results are surprisingly strong. So, you can see across these different metrics, this new Prism algorithm has a much higher success rate and lower error rate. Now, at the top of the page, they've already released the code to this. So, if you scroll down a bit here, it contains all the instructions on how to download and run this yourself. If you're interested in reading further, I'll link to this main page in the description below. Also"
   },
   {
    "name": "Seedance 2.5",
@@ -215,7 +3332,7 @@
    "start": 1006,
    "end": 1144,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "ByteDance releases what is probably the best video model out there, Seed Dance 2.5. By the way, their previous model, Seed Dance 2, was already the best video model out there. No other generator really comes close to beating it. Well, Seed Dance 2.5 is even better. It's incredibly good at high-action fight scenes and character consistency, as you can see from some of these demos. The nice thing about it is it's multimodal. So, you can input reference videos for it to edit. Here's an example where you can input a simple 3D scene like this and get it to generate a full video that follows the composition. Or you can upload an existing video with a green screen and get SeeDance to turn the scene into something else. It's as easy as that. You can also input a storyboard like this and easily get it to generate a full video that follows all these different shots. My favorite feature is that this can generate videos of up to 30 seconds long. This enables you to do a lot more, whereas the other models can only do around 15 to 20 seconds max. Currently, this can only generate videos of up to 720p, but they are going to release the ability to generate 1080p and 4K resolution videos in the near future. Now, this can take up to 50 reference inputs including audio, images, and video. So, it's incredibly versatile. For example, I can upload all these images and get it to incorporate everything into the video. Now, currently, this is already out for certain countries on various ByteDance platforms like Dreamina, but if you're in the US, it's not available yet. Now, this is one of the most expensive video models to use. For example, a 10-second clip would cost roughly 460 credits, and at least currently in their Illumina platform, you can top up 1,000 credits for 10 bucks. So, 460 credits is roughly $4.60. So, this is much more expensive than MiniMax H3. Also note that API access is not out yet. They're planning to roll this out next week. But, here's the thing. This is the best video model out there, especially for high-action scenes or scenes with tricky physics and motion. This is still way cheaper than filming everything yourself. Now, I'm planning to do a full review video on this very soon, probably tomorrow or the day after that. So, stay tuned. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "Minimax H3",
@@ -225,7 +3342,7 @@
    "start": 1144,
    "end": 1330,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "MiniMax releases their latest model MiniMax H3. By the way, this is the company behind High Law. So, I think now they're just rebranding HighLaw into the MiniMax H series. Now, this is a super powerful and flexible multimodal model, which means you can input text, images, video, and audio to use as references. And this can generate 2K resolution videos, as you can see from this really detailed example. Here's an example where we can input these two images and get it to generate a trailer, and here's the result. >> It was waiting for me. >> Or here's another example where I can input this storyboard plus this logo, and then get it to make an ad for this luxury handbag based on the storyboard and logo. And here's the complete commercial. >> >> Here's an even more impressive example where we can input images of this bold red and blue comic strip effect, and it's able to create a very nice video from this. Now, because this can take a video, you can also input a green screen video like this plus the background which you want to use and easily add that to the scene. Or here's another example with audio. I'm going to input this audio track which was made from the open-source music generator a step >> >> And then I'm going to upload this image of some random K-pop group and also a few reference panels of some text, and let's get it to make an MV from this song. Show these K-pop members from this image singing and dancing to the music. Add coarse grain, glitch effects, grunge effects. Keep the edit fast and use hard cuts only. Cuts should occur within 3 seconds based on the beat of the song. Use the typographic reference from my second image. And here's the result. >> >> Currently, you can try this on their online platform. It allows you to select all these different aspect ratios and up to 2K in resolution, and you can set this up to 15 seconds. Now, if I select 10 seconds, note that it costs 120 credits, and similar to ByteDance, it costs $10 to top up 1,000 credits. So, 120 credits is roughly $1.20, around like three times cheaper than SeeDance 2.5. The really awesome thing is they are actually going to open source this. They'll likely release the model sometime next week, and I'll definitely make a full review and installation tutorial on this once it's out. So, stay tuned for that. I think this is going to be the best open video model For now, if"
   },
   {
    "name": "Gemini Robotics 2",
@@ -235,7 +3352,7 @@
    "start": 1330,
    "end": 1444,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google DeepMind releases a really exciting update for robotics. So, they just introduced Gemini Robotics 2. This is a new family of models designed to control a robot from its feet all the way to its fingertips. You see, the previous Gemini Robotics model mainly focused on upper body and table top tasks, but this version can combine walking, balancing, reaching, grasping, and reasoning all in one continuous sequence. For example, you can tell this Apollo 2 humanoid robot to do a certain action, and with this model as the brain, it can understand the instruction, locate the object, walk towards it to pick it up, and then move across the room to reach the target and place the object in the correct location. Now, they've actually released three different models. The main one is Gemini Robotics 2, and this is their vision language action model. So, this turns your natural language instructions and the robot's vision via cameras on its face into physical motor commands, basically into actions that the robot should carry out. And then they also released Gemini Robotics ER2. So, this is a higher-level reasoning system. This is designed to understand the environment, the room, plan tasks, and then it's also designed to correct the failure, and it can also coordinate with multiple robots. And then there's Gemini Robotics on device 2. This is a smaller version that can run locally on a robot without needing to connect to the internet. So, this is a completely offline model. The system also brings much better hand control compared to the previous version. As you can see, it's able to perform a ton of tasks that require a lot of dexterous finger movements like unscrewing a light bulb or tying a trash bag or sealing a Ziploc bag. Now, at the bottom here, you can actually try out Gemini Robotics 2 in AI Studio, and you can also sign up for their trusted tester program. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a new"
   },
   {
    "name": "Wonder",
@@ -245,7 +3362,7 @@
    "start": 1444,
    "end": 1519,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And like other world models, this allows you to generate an interactive world which you can explore in real time. Notice that this is just video, but you can press all these keys here to navigate around the scene. As you can see, this works with a variety of different environments and characters. So, here's a more anime digital art example. The quality is not perfect. There's still some noise and inconsistencies around the edges. And then here's an example of another artistic style. And then here are some realistic examples for your reference. Now, the really cool thing is instead of just inputting an image as the starting frame, you can even input a video as you can see in these demos. This will render the same movements as the video, but it allows you to now walk around the scene as if you're viewing the video in 3D. Now, again, this is far from perfect. There's a ton of noise and artifacts with its generations, but this is a pretty cool feature. And then here's another example of a fight scene, but you can like press these keys to change the camera perspective and walk around this scene. Now, at the top of the page, it does say the code and the models are coming soon. Now, this is from Adobe, which haven't really released anything, so hopefully they will stick to their word and release the model to this. For now, if you're interested, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "Gemini voice typing",
@@ -255,7 +3372,7 @@
    "start": 1519,
    "end": 1586,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google has added a new voice feature to the Gemini app. Now, currently this is only for Mac OS. Hopefully, they will also release a Windows version in the future. This is basically an AI-powered writing and editing tool. You simply hold down the function key and speak naturally into pretty much any application on your Mac, and it will use Gemini as the transcription model. It transcribes what you say, and it also removes filler words or mistakes or repeats. It also understands when you correct yourself halfway through a sentence. It's also able to help you clean up formatting, add the correct punctuation, etc. And it inserts the text directly where your cursor is located. So, it's very similar to other AI dictation apps like Typeless or Whisper Flow. You can also enable Gemini reasoning, which gives the system permission to perform more complex tasks. For example, you can highlight some documents and ask Gemini to summarize the content. So, I think this is a really useful tool. I hope they roll it out to Windows and mobile platforms as well. For now, if you have a Mac and you're interested in learning more, I'll link to this main release page in the description below. Also this week, we have a new AI called Phi-0."
   },
   {
    "name": "Phi Zero",
@@ -265,7 +3382,234 @@
    "start": 1586,
    "end": 1690,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is a new video world model built around what the authors call physical language. The main idea is that instead of immediately generating the next video frames, you get the model to first reason about how everything should move and change physically. Then it goes through the video generator to actually render those frames. And from that, it's actually very good at predicting what happens next. And so this has a variety of applications. For example, you can use this to generate interactive worlds. It can predict how the scene should move if you press a certain combination of keys. Or you can also use this to create videos for autonomous driving. And the same thing applies for creating videos to train robots. And if you look at its performance on physical coherence and understanding, then you can see that on average it even outperforms other similar world models. Now, at the top of the page they've released a code button to this. And here it says the code is coming soon. So, stay tuned for that. If you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite? And which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381766,
+  "results": [
+   {
+    "does": "Restylizes existing videos from one edited keyframe, changing background, lighting, clothing and style while preserving identity, expressions and movement.",
+    "said": "Says it spreads the new look across the entire video, with GitHub instructions to run locally. Notes up to 720p but main model is almost 80GB, requiring high-end consumer hardware.",
+    "category": "Video",
+    "tags": [
+     "video-to-video",
+     "restylization",
+     "identity-preserving",
+     "keyframe editing",
+     "style transfer"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Provides controllable multilingual verbatim speech recognition with precise word-level timing and longform transcription.",
+    "said": "Shows verbatim mode capturing stutters, hesitations, laughter and repeats, versus intended mode giving polished transcript. Says free Hugging Face Space demo transcribes uploaded audio correctly with start and end times.",
+    "category": "Voice & Speech",
+    "tags": [
+     "speech-to-text",
+     "verbatim transcription",
+     "word timing",
+     "multilingual",
+     "whisper"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Text generation LLM, 304B parameters, using DSpark architecture for efficient agentic coding, software engineering and cybersecurity.",
+    "said": "Says it performs near GLM 5.2 and MiniMax M3, 10 points above previous V4 Flash, clobbering V4 Pro on benchmarks. Notes ~70% smaller than GLM 5.2 and 100x cheaper than Opus.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "text generation",
+     "agentic coding",
+     "open weights",
+     "deepseek"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Explainer video on DSpark architecture that improves DeepSeek V4 Flash efficiency and throughput.",
+    "said": "Says DSpark helped V4 Flash beat V4 Pro, match GLM 5.2/Opus 4.8 in places, cost ~3 cents per million tokens. Notes model is 167GB and fits on one DGX Spark.",
+    "category": "LLM & Chat",
+    "tags": [
+     "dspark",
+     "architecture",
+     "deepseek",
+     "efficiency",
+     "explainer"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Turns a flat raster image into editable layered design with real text, vector shapes, images and z-order exported as JSON.",
+    "said": "Shows turning screenshot-like image into Figma/Photoshop-style layers for recoloring, moving and resizing. Says it orchestrates PaddleOCR, Qwen Image Layered, DINO and SAM, beats Qwen Image Layered, under 4GB to run locally.",
+    "category": "Image",
+    "tags": [
+     "image-to-layers",
+     "editable design",
+     "ocr",
+     "segmentation",
+     "figma export"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "2.8T parameter mixture-of-experts image-text model with 104B active parameters, Kimi Delta Attention, Attention Residuals and native vision.",
+    "said": "Says it's currently most powerful open-source model, weights released July 27 on Hugging Face. Notes 1.56TB size needs multiple enterprise GPUs, though Unsloth GGUF 1-bit is 594GB.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "multimodal",
+     "mixture of experts",
+     "vision",
+     "open weights"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Explainer video on Attention Residuals, architecture breakthrough used in Kimi K3.",
+    "said": "Says Attention Residuals is a fascinating breakthrough designed by Moonshot and used alongside Kimi Delta Attention in Kimi K3. Mentions MoonViT vision encoder and quantized GGUF versions.",
+    "category": "LLM & Chat",
+    "tags": [
+     "attention residuals",
+     "kimi k3",
+     "architecture",
+     "llm",
+     "explainer"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "AMD fully open 16B MoE language model with 2.8B active parameters, trained from scratch on Instinct MI300/MI325 GPUs with ROCm.",
+    "said": "Says training on AMD ROCm not CUDA is a big deal, and it beats Gemma 4 E4B and smaller Qwen 3.5. Notes AMD releases checkpoints, training recipes and code, using multi-head latent attention.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "mixture of experts",
+     "amd rocm",
+     "open source",
+     "language model"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Brush-based object remover that automatically highlights and removes selected objects from images, including shadows and reflections.",
+    "said": "Shows removing a bike with its shadow, and a plant while preserving occluded lamp, books and removing floor reflection. Says benchmark shows lowest error rate vs Nano Banana 2 and GPT Image 2 Medium, free online.",
+    "category": "Image",
+    "tags": [
+     "object removal",
+     "image editing",
+     "inpainting",
+     "brush tool",
+     "ideogram"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Omnimodal open-source model understanding text, audio, images and video, with 276B total and 12B active parameters.",
+    "said": "Says smaller version is quarter size of full Inkling yet sometimes higher performance with less compute. Shows benchmarks vs DeepSeek V4 Flash, Gemini 3.5 Flash Lite and GPT-5.6 Luna, noting audio input advantage.",
+    "category": "LLM & Chat",
+    "tags": [
+     "omnimodal",
+     "llm",
+     "text audio image video",
+     "mixture of experts",
+     "open weights"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Robot control algorithm using polynomial interactions of force, velocity, contact, friction and joint signals to output movement actions.",
+    "said": "Shows much higher success and lower error than other algorithms, especially manipulation, across locomotion, manipulation and recovery. Says combining multiple physical signals leads to more informed decisions.",
+    "category": "Robotics",
+    "tags": [
+     "robot control",
+     "locomotion",
+     "manipulation",
+     "polynomial interactions",
+     "physical signals"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Multimodal text/image/video-to-video model generating up to 30-second videos with strong action scenes and character consistency.",
+    "said": "Says it's probably best video model, better than Seedance 2, excelling at fight scenes and consistency. Shows editing from 3D scene, green screen video and storyboard, with 30s vs rivals' 15-20s.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "video editing",
+     "storyboard to video",
+     "character consistency",
+     "multimodal video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "General-purpose omni-modal model generating up to 15-second 2K video with native stereo audio from text, images, video and audio.",
+    "said": "Shows generating trailers and luxury handbag ads from images, storyboard and logo, plus comic-style video and green-screen compositing. Says it's rebranded Hailuo H series, excelling at instruction following and text rendering.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "image-to-video",
+     "video with audio",
+     "2k video",
+     "multimodal generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Family of vision-language-action models giving humanoid robots whole-body control from walking and balancing to grasping and reasoning.",
+    "said": "Shows Apollo 2 humanoid understanding instruction, locating object, walking to pick it up and placing it correctly in one sequence. Says three models released, main VLA turns language and camera vision into motor commands.",
+    "category": "Robotics",
+    "tags": [
+     "robotics",
+     "vision language action",
+     "humanoid robot",
+     "whole body control",
+     "gemini robotics"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Interactive video world model for image- and video-conditioned world generation that users can explore and navigate in real time.",
+    "said": "Shows navigating scenes with keyboard across anime, artistic and realistic styles, and walking around video input in 3D. Says quality imperfect with noise and edge inconsistencies, but feature is cool.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "interactive video",
+     "image-to-world",
+     "video-to-world",
+     "explorable scenes"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "macOS Gemini app voice feature that transcribes speech into clean edited text inserted directly into any application.",
+    "said": "Says hold Fn key and speak naturally; it removes fillers, mistakes and repeats, fixes punctuation/formatting and handles mid-sentence corrections. Notes macOS-only for now, similar to Typeless/Whisper Flow, with optional reasoning for summaries.",
+    "category": "Voice & Speech",
+    "tags": [
+     "voice typing",
+     "dictation",
+     "speech-to-text",
+     "macos",
+     "ai editing"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "World model reasoning in compact discrete physical language before rendering video, predicting physical evolution from unlabeled videos.",
+    "said": "Says it outperforms similar world models on physical coherence, predicting next movement for interactive worlds, driving and robot training videos. Notes code coming soon on project page.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "physical language",
+     "video prediction",
+     "interactive worlds",
+     "robot training"
+    ],
+    "access": "research-only"
+   }
+  ]
+ }
 }

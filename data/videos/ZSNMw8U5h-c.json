@@ -84,18 +84,3334 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/ZSNMw8U5h-c/hqdefault.jpg",
  "view_count": 155797,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.1,
+   "We have a new number one open-source"
+  ],
+  [
+   2.3,
+   "model. So, my favorite lab ZAI just"
+  ],
+  [
+   4.8,
+   "released GLM 5.3. And this is an"
+  ],
+  [
+   7.9,
+   "absolute beast. For most instances, it"
+  ],
+  [
+   10.3,
+   "even matches the performance of Cloud"
+  ],
+  [
+   12.3,
+   "Fable and the best GPT model. So, in"
+  ],
+  [
+   14.6,
+   "this video, I'm going to put it through"
+  ],
+  [
+   15.9,
+   "a series of really tricky prompts so you"
+  ],
+  [
+   17.8,
+   "can get a sense of what it can and"
+  ],
+  [
+   19.3,
+   "cannot do. Plus, we're going to go over"
+  ],
+  [
+   21.1,
+   "its specs and performance and where you"
+  ],
+  [
+   23.4,
+   "can use it. Let's jump right in. Thanks"
+  ],
+  [
+   26.2,
+   "to HubSpot for sponsoring this video."
+  ],
+  [
+   28.2,
+   "Let's start things off with some demos."
+  ],
+  [
+   30.3,
+   "Now, like most Frontier models out"
+  ],
+  [
+   31.9,
+   "there, GLM 5.3 is specifically designed"
+  ],
+  [
+   34.8,
+   "for agentic coding and long horizon"
+  ],
+  [
+   37.0,
+   "tasks. You can give it a goal and it can"
+  ],
+  [
+   39.4,
+   "reason through multiple steps,"
+  ],
+  [
+   41.0,
+   "autonomously call tools, and keep"
+  ],
+  [
+   43.0,
+   "pushing for hours or even days until it"
+  ],
+  [
+   45.3,
+   "achieves your goal. Now, currently, the"
+  ],
+  [
+   47.3,
+   "best place to use GLM 5.3 is through a"
+  ],
+  [
+   50.2,
+   "harness or a gentic framework called"
+  ],
+  [
+   52.7,
+   "Zcode. It's kind of like cloud code for"
+  ],
+  [
+   55.0,
+   "cloud or codeex for OpenAI. ZAI also"
+  ],
+  [
+   58.2,
+   "released their own harness which is"
+  ],
+  [
+   59.9,
+   "called Zcode. So this is available for"
+  ],
+  [
+   62.2,
+   "all these different platforms. It should"
+  ],
+  [
+   64.0,
+   "look like this and it's very similar to"
+  ],
+  [
+   65.8,
+   "Codeex where you can get agents to work"
+  ],
+  [
+   68.1,
+   "on multiple projects at once on your"
+  ],
+  [
+   70.5,
+   "computer. And once you subscribe for an"
+  ],
+  [
+   72.7,
+   "account, you should see GLM 5.3. Let's"
+  ],
+  [
+   76.5,
+   "start with a really tricky task already."
+  ],
+  [
+   78.7,
+   "Create a browser friendly replicate of"
+  ],
+  [
+   81.3,
+   "Windows 11. Include common apps and"
+  ],
+  [
+   83.5,
+   "programs like Microsoft Office,"
+  ],
+  [
+   85.4,
+   "Microsoft Store. Make sure there are"
+  ],
+  [
+   87.0,
+   "apps I can actually download. Photos,"
+  ],
+  [
+   89.1,
+   "file explorer, media player, Discord,"
+  ],
+  [
+   91.7,
+   "Slack, and Spotify. Make sure these"
+  ],
+  [
+   93.8,
+   "programs actually work. Make sure it"
+  ],
+  [
+   95.4,
+   "runs efficiently on a regular web"
+  ],
+  [
+   97.2,
+   "browser. I'm going to set the thinking"
+  ],
+  [
+   99.0,
+   "level to max. And let's press run. And"
+  ],
+  [
+   101.5,
+   "this was actually fairly quick, so it"
+  ],
+  [
+   103.2,
+   "thought for 22 minutes. First, it's"
+  ],
+  [
+   105.2,
+   "building the core components such as the"
+  ],
+  [
+   107.4,
+   "OS, and then the procedural music"
+  ],
+  [
+   109.7,
+   "system, a virtual file system, the"
+  ],
+  [
+   111.7,
+   "Windows manager, etc., etc. Then it's"
+  ],
+  [
+   114.6,
+   "programming the basic apps such as"
+  ],
+  [
+   116.5,
+   "notepad, calculator, settings, etc. It's"
+  ],
+  [
+   119.0,
+   "also spanning separate agents each"
+  ],
+  [
+   121.3,
+   "building a separate app. So we have one"
+  ],
+  [
+   123.7,
+   "agent building out the office apps. We"
+  ],
+  [
+   125.8,
+   "have another agent building Discord and"
+  ],
+  [
+   127.4,
+   "Slack, another one building explorers,"
+  ],
+  [
+   129.4,
+   "photo paint, and another one for the"
+  ],
+  [
+   131.3,
+   "store apps. And then afterwards, it"
+  ],
+  [
+   133.3,
+   "tries to load this up in its browser and"
+  ],
+  [
+   135.8,
+   "verify that everything works. It even"
+  ],
+  [
+   137.8,
+   "takes a screenshot to test everything"
+  ],
+  [
+   139.9,
+   "out. and it found several bugs by itself"
+  ],
+  [
+   142.7,
+   "and it's automatically fixing each one."
+  ],
+  [
+   145.0,
+   "So afterwards, after some further tweaks"
+  ],
+  [
+   147.1,
+   "for various apps, we are finally done."
+  ],
+  [
+   150.0,
+   "So here is its final result. Let's test"
+  ],
+  [
+   153.2,
+   "this out. So here is the login screen."
+  ],
+  [
+   156.5,
+   "Let's click sign in. And here is a"
+  ],
+  [
+   159.1,
+   "decent looking Windows replica which"
+  ],
+  [
+   161.1,
+   "just lives on my web browser. Now notice"
+  ],
+  [
+   163.3,
+   "that the icons here don't really look"
+  ],
+  [
+   165.2,
+   "correct. First, let me play with the"
+  ],
+  [
+   167.0,
+   "settings here. So, let's turn on"
+  ],
+  [
+   169.5,
+   "nightlight. Indeed, that makes the"
+  ],
+  [
+   172.1,
+   "entire interface a bit yellowower. So,"
+  ],
+  [
+   174.1,
+   "that's correct. Let's turn down"
+  ],
+  [
+   176.2,
+   "brightness. So, that also works. It does"
+  ],
+  [
+   178.4,
+   "like virtually dim the display. We can"
+  ],
+  [
+   180.4,
+   "also click on settings here, which"
+  ],
+  [
+   182.0,
+   "contain all these different settings"
+  ],
+  [
+   184.1,
+   "just like the actual Windows interface."
+  ],
+  [
+   186.2,
+   "We can also change the wallpaper like"
+  ],
+  [
+   188.2,
+   "this as you can see from the background"
+  ],
+  [
+   190.3,
+   "here. And then we can also change this"
+  ],
+  [
+   192.5,
+   "to dark mode as you can see here. Let's"
+  ],
+  [
+   194.7,
+   "set this back to light mode and exit."
+  ],
+  [
+   197.4,
+   "And let's first play around with some of"
+  ],
+  [
+   199.0,
+   "the Microsoft Office apps. So if I click"
+  ],
+  [
+   201.3,
+   "on the start menu, you can see it"
+  ],
+  [
+   202.8,
+   "already created a dummy document. So let"
+  ],
+  [
+   204.6,
+   "me open this up. And everything indeed"
+  ],
+  [
+   206.9,
+   "works here. Let me try to bold"
+  ],
+  [
+   209.4,
+   "everything. So bold works. Italicize"
+  ],
+  [
+   211.9,
+   "works. I can change the font of this and"
+  ],
+  [
+   214.6,
+   "also the size. Everything just works."
+  ],
+  [
+   217.3,
+   "Now over here, let me click on save. And"
+  ],
+  [
+   220.2,
+   "if I exit out of this and then I open up"
+  ],
+  [
+   222.7,
+   "the document again, you can see that my"
+  ],
+  [
+   224.4,
+   "changes are actually saved. Very nice."
+  ],
+  [
+   226.6,
+   "Next, let's pull up this imaginary"
+  ],
+  [
+   229.2,
+   "spreadsheet. And it seems like"
+  ],
+  [
+   230.9,
+   "everything works. So indeed, these"
+  ],
+  [
+   232.6,
+   "formulas at the top work. The sum"
+  ],
+  [
+   234.6,
+   "formula also works. So instead, let me"
+  ],
+  [
+   236.8,
+   "change one of these values to 300"
+  ],
+  [
+   239.8,
+   "instead. And you can see the values for"
+  ],
+  [
+   242.3,
+   "this cell and this cell are indeed"
+  ],
+  [
+   244.3,
+   "updated. In fact, let me make this a bit"
+  ],
+  [
+   246.4,
+   "crazier. So, let's set this to like"
+  ],
+  [
+   248.4,
+   "2,000. So, now we have this. And let me"
+  ],
+  [
+   251.8,
+   "save this. And again, if I exit out of"
+  ],
+  [
+   253.8,
+   "this, and then if I select this sheet"
+  ],
+  [
+   256.2,
+   "again, you can see that my changes are"
+  ],
+  [
+   257.9,
+   "indeed saved. Finally, let's pull up"
+  ],
+  [
+   259.9,
+   "PowerPoint. So, it also gave me a dummy"
+  ],
+  [
+   262.4,
+   "product launch file. And it looks like"
+  ],
+  [
+   264.3,
+   "this. Now, this is fairly basic. So, I"
+  ],
+  [
+   267.4,
+   "can't really drag and drop any text"
+  ],
+  [
+   269.4,
+   "boxes onto here. It's missing a lot of"
+  ],
+  [
+   271.7,
+   "PowerPoint functions. So, this is"
+  ],
+  [
+   273.5,
+   "actually a similar flaw that I got with"
+  ],
+  [
+   275.2,
+   "Opus 5. it wasn't able to give me"
+  ],
+  [
+   277.4,
+   "additional editing options for"
+  ],
+  [
+   279.4,
+   "PowerPoint at least from its initial"
+  ],
+  [
+   281.3,
+   "try. Afterwards, let's open up the app"
+  ],
+  [
+   283.4,
+   "store and let's download things like"
+  ],
+  [
+   285.7,
+   "clock and also weather and also let's"
+  ],
+  [
+   288.8,
+   "try calculator paint sticky notes and"
+  ],
+  [
+   292.3,
+   "sure let's also try tic-tac-toe. Let's"
+  ],
+  [
+   295.0,
+   "try out some of these apps. So for paint"
+  ],
+  [
+   297.4,
+   "indeed the brush size and the brush"
+  ],
+  [
+   299.2,
+   "color also works. Let me also try some"
+  ],
+  [
+   301.6,
+   "shapes. So the shapes also work. This is"
+  ],
+  [
+   304.6,
+   "a fully functional paint app that works"
+  ],
+  [
+   306.7,
+   "right inside my browser. Next up, let's"
+  ],
+  [
+   308.6,
+   "try sticky notes. So, let's add a new"
+  ],
+  [
+   310.6,
+   "note. So, this also works. Let me exit"
+  ],
+  [
+   313.5,
+   "of this. And then next, let's try Slack."
+  ],
+  [
+   316.8,
+   "So, it's even able to code up an"
+  ],
+  [
+   319.4,
+   "interface that actually looks like"
+  ],
+  [
+   320.7,
+   "Slack. And then, let me try messaging"
+  ],
+  [
+   322.6,
+   "someone. Hi there. And it's actually"
+  ],
+  [
+   324.6,
+   "simulating someone replying. Now, this"
+  ],
+  [
+   327.1,
+   "is just pre-programmed. So, it's not"
+  ],
+  [
+   329.0,
+   "actually running through an LLM and"
+  ],
+  [
+   331.0,
+   "actually reading my question and"
+  ],
+  [
+   332.7,
+   "replying back. So if I ask like who are"
+  ],
+  [
+   334.7,
+   "you? You can see that it's just randomly"
+  ],
+  [
+   336.5,
+   "writing something else. But still pretty"
+  ],
+  [
+   338.2,
+   "cool how it's able to code up this"
+  ],
+  [
+   340.2,
+   "entire Slack looking interface inside"
+  ],
+  [
+   342.7,
+   "this Windows OS which is entirely"
+  ],
+  [
+   344.6,
+   "browserbased. Next let's also open up"
+  ],
+  [
+   346.9,
+   "Spotify. And here it also coded up a"
+  ],
+  [
+   349.0,
+   "Spotify looking interface with some"
+  ],
+  [
+   350.8,
+   "songs. Let's play a few of these and see"
+  ],
+  [
+   352.5,
+   "if it actually works."
+  ],
+  [
+   357.0,
+   "[music]"
+  ],
+  [
+   364.8,
+   ">> [music]"
+  ],
+  [
+   371.4,
+   "[music]"
+  ],
+  [
+   372.5,
+   ">> That sounds pretty basic. It's just"
+  ],
+  [
+   373.9,
+   "using a synth, but pretty impressive how"
+  ],
+  [
+   375.9,
+   "it's able to code up all these songs"
+  ],
+  [
+   377.8,
+   "which we can play in this Spotify"
+  ],
+  [
+   379.4,
+   "interface. And then next, let's open up"
+  ],
+  [
+   381.5,
+   "weather, which looks something like"
+  ],
+  [
+   383.0,
+   "this. And if I open up file explorer, it"
+  ],
+  [
+   385.4,
+   "looks like this, which does resemble the"
+  ],
+  [
+   387.7,
+   "Windows file explorer. So, it's super"
+  ],
+  [
+   389.7,
+   "impressive how it made all of this in"
+  ],
+  [
+   391.7,
+   "just one prompt in a bit over 20"
+  ],
+  [
+   394.0,
+   "minutes. Now, there are some subtle"
+  ],
+  [
+   395.7,
+   "errors with various places. For example,"
+  ],
+  [
+   397.8,
+   "the icons don't really look correct, but"
+  ],
+  [
+   399.4,
+   "I'm sure you can prompt it further to"
+  ],
+  [
+   400.8,
+   "correct all of these. And for your"
+  ],
+  [
+   402.2,
+   "reference, here are the usage stats for"
+  ],
+  [
+   404.2,
+   "this task. Now, the nice thing about"
+  ],
+  [
+   405.8,
+   "Frontier Models is they can autonomously"
+  ],
+  [
+   408.2,
+   "call and control different tools. So,"
+  ],
+  [
+   410.4,
+   "let's see if it can autonomously create"
+  ],
+  [
+   412.2,
+   "3D models in Blender. I'm going to write"
+  ],
+  [
+   414.4,
+   "using Blender MCP at this address, make"
+  ],
+  [
+   416.6,
+   "a realistic animated V8 engine. And then"
+  ],
+  [
+   419.1,
+   "what I did was in Blender, I already"
+  ],
+  [
+   421.2,
+   "added this Blender MCP add-on. And I"
+  ],
+  [
+   424.0,
+   "just need to press this button to"
+  ],
+  [
+   425.8,
+   "connect to the server on this local"
+  ],
+  [
+   427.4,
+   "port. So once that's connected, then"
+  ],
+  [
+   429.5,
+   "this agent should be able to control it"
+  ],
+  [
+   431.7,
+   "through this address. Let's press run."
+  ],
+  [
+   434.1,
+   "All right. So here you can see it"
+  ],
+  [
+   435.4,
+   "gradually figuring out all the"
+  ],
+  [
+   437.4,
+   "components of this V8 engine and"
+  ],
+  [
+   439.4,
+   "actually building it within my Blender"
+  ],
+  [
+   442.0,
+   "interface. Very cool. And now it's also"
+  ],
+  [
+   445.4,
+   "figuring out the animations for this. So"
+  ],
+  [
+   447.7,
+   "it also has that figured out. Now I"
+  ],
+  [
+   450.2,
+   "wanted to make this look even better. So"
+  ],
+  [
+   452.1,
+   "I wrote make sure it looks as detailed"
+  ],
+  [
+   454.4,
+   "and realistic as possible. Make sure the"
+  ],
+  [
+   457.5,
+   "components are in the right places. So"
+  ],
+  [
+   459.8,
+   "it continues working for a bit and"
+  ],
+  [
+   461.7,
+   "refining the details. However, I think"
+  ],
+  [
+   463.6,
+   "this is an exploded view. There are"
+  ],
+  [
+   465.4,
+   "bolts and rods just floating around it"
+  ],
+  [
+   467.8,
+   "which are not correct. So, I wrote there"
+  ],
+  [
+   469.8,
+   "are bolts and other parts scattered"
+  ],
+  [
+   471.4,
+   "around the engine. Make sure these parts"
+  ],
+  [
+   473.1,
+   "are assembled properly within the engine"
+  ],
+  [
+   475.4,
+   "instead of floating around it. And then"
+  ],
+  [
+   477.2,
+   "afterwards, it fixed that part. And here"
+  ],
+  [
+   479.2,
+   "is our final V8 engine. Look how"
+  ],
+  [
+   482.4,
+   "beautiful and complex this is. You can"
+  ],
+  [
+   484.7,
+   "see all the moving parts here. This is"
+  ],
+  [
+   486.8,
+   "very complicated, but GLM 5.3 was able"
+  ],
+  [
+   489.5,
+   "to handle this very well. Here's the"
+  ],
+  [
+   492.0,
+   "solid shading view. And then here's the"
+  ],
+  [
+   494.2,
+   "wireframe view. You can see how complex"
+  ],
+  [
+   496.5,
+   "this thing is. I can click on each of"
+  ],
+  [
+   498.6,
+   "these individual parts. You can see the"
+  ],
+  [
+   500.4,
+   "pistons and everything. Here are like"
+  ],
+  [
+   501.9,
+   "various springs and different"
+  ],
+  [
+   503.1,
+   "components. In fact, if I expand this"
+  ],
+  [
+   505.3,
+   "list on the right, you can see it had to"
+  ],
+  [
+   507.8,
+   "create like over 100 components for this"
+  ],
+  [
+   510.6,
+   "V8 engine, which is pretty crazy. And"
+  ],
+  [
+   512.7,
+   "then finally, here is the rendered view"
+  ],
+  [
+   514.8,
+   "with the correct lighting. Very cool."
+  ],
+  [
+   516.8,
+   "So, in just like three prompts, it was"
+  ],
+  [
+   519.0,
+   "able to code up a very detailed animated"
+  ],
+  [
+   521.1,
+   "V8 engine right within Blender. All"
+  ],
+  [
+   523.4,
+   "right, so that took roughly an hour."
+  ],
+  [
+   525.0,
+   "Here are the usage stats for that"
+  ],
+  [
+   526.8,
+   "session. All right, next. Here's an even"
+  ],
+  [
+   528.7,
+   "trickier prompt. Let's get it to create"
+  ],
+  [
+   530.4,
+   "a 3D fighting game with actual"
+  ],
+  [
+   532.5,
+   "characters. So, I'm going to write make"
+  ],
+  [
+   534.0,
+   "a 3D fighting game in an arena between"
+  ],
+  [
+   536.2,
+   "these two characters. I'm going to link"
+  ],
+  [
+   537.9,
+   "to this Asuna character in SketchFab. It"
+  ],
+  [
+   540.8,
+   "needs to go ahead and download this"
+  ],
+  [
+   542.2,
+   "itself. And then I'm also going to link"
+  ],
+  [
+   543.8,
+   "to this Longhai 3D character. Now, these"
+  ],
+  [
+   546.2,
+   "characters by itself might not contain"
+  ],
+  [
+   548.2,
+   "any fighting animations. It does contain"
+  ],
+  [
+   550.0,
+   "the bones and articulations, but we also"
+  ],
+  [
+   551.8,
+   "need to animate these characters. So, I"
+  ],
+  [
+   553.5,
+   "wrote, \"You also need to add separate"
+  ],
+  [
+   555.0,
+   "animations for each character, such as"
+  ],
+  [
+   556.5,
+   "running, blocking, jumping, and"
+  ],
+  [
+   557.9,
+   "attacking or slashing with their swords."
+  ],
+  [
+   559.9,
+   "Look for relevant animations in Maximo"
+  ],
+  [
+   562.2,
+   "and map them onto the characters.\" So,"
+  ],
+  [
+   564.2,
+   "it also needs to go to this Maximo site"
+  ],
+  [
+   566.6,
+   "and search for relevant animations to"
+  ],
+  [
+   569.2,
+   "map onto the 3D model. So, this contains"
+  ],
+  [
+   572.0,
+   "various animations like jumping,"
+  ],
+  [
+   573.9,
+   "running, and attacking. Now, here's the"
+  ],
+  [
+   575.7,
+   "trick. You need to be logged into both"
+  ],
+  [
+   577.7,
+   "these platforms in order to download the"
+  ],
+  [
+   579.6,
+   "models. So, I wrote, if you're not able"
+  ],
+  [
+   581.8,
+   "to download the assets because it"
+  ],
+  [
+   583.1,
+   "requires a login, you can also use this"
+  ],
+  [
+   584.9,
+   "Playright Chrome extension to open my"
+  ],
+  [
+   587.5,
+   "current Chrome session where I'm already"
+  ],
+  [
+   589.1,
+   "logged in to Sketchvab and Mix Mode. And"
+  ],
+  [
+   591.3,
+   "then afterwards, make it look like a"
+  ],
+  [
+   592.9,
+   "professional AAA fighting game. Add"
+  ],
+  [
+   594.8,
+   "effects where necessary. It should run"
+  ],
+  [
+   596.5,
+   "efficiently on a regular web browser."
+  ],
+  [
+   598.5,
+   "Let's press run. This was a very"
+  ],
+  [
+   600.8,
+   "complicated task, so it took GLM much"
+  ],
+  [
+   603.1,
+   "longer than expected. First of all, it"
+  ],
+  [
+   605.0,
+   "had trouble connecting to my Chrome via"
+  ],
+  [
+   607.4,
+   "the Playright Chrome extensions. So, I"
+  ],
+  [
+   609.6,
+   "gave it explicit instructions on how to"
+  ],
+  [
+   611.7,
+   "connect to the extension. And then"
+  ],
+  [
+   613.6,
+   "afterwards, it works and it proceeds to"
+  ],
+  [
+   615.6,
+   "download the models from SketchFab. And"
+  ],
+  [
+   617.8,
+   "then after a ton of trial and error, it"
+  ],
+  [
+   619.4,
+   "also was able to successfully download"
+  ],
+  [
+   621.3,
+   "the animations from Maximo. But then the"
+  ],
+  [
+   623.4,
+   "game was really messed up. So, I wrote,"
+  ],
+  [
+   625.2,
+   "I don't see Asuna at all, and Longhai is"
+  ],
+  [
+   627.4,
+   "not holding his sword correctly. It"
+  ],
+  [
+   628.8,
+   "seems detached. And still, Asuna was not"
+  ],
+  [
+   631.0,
+   "visible. So, I wrote, Asuna is not"
+  ],
+  [
+   632.6,
+   "visible at all. And then afterwards, it"
+  ],
+  [
+   634.7,
+   "still was not correct. Longhai is not"
+  ],
+  [
+   637.0,
+   "holding a sword and not slashing his"
+  ],
+  [
+   638.6,
+   "sword. Make sure you map the animations"
+  ],
+  [
+   640.5,
+   "correctly and verify that it looks"
+  ],
+  [
+   642.0,
+   "correct. So after a ton of back and"
+  ],
+  [
+   644.4,
+   "forth and handholding, it was able to"
+  ],
+  [
+   646.3,
+   "map the animations correctly. But then I"
+  ],
+  [
+   648.3,
+   "wanted to make their actions faster and"
+  ],
+  [
+   649.8,
+   "then also add some nice effects during"
+  ],
+  [
+   651.5,
+   "attacks or when I get attacked, make it"
+  ],
+  [
+   653.1,
+   "look like a professional AAA game. Do"
+  ],
+  [
+   655.4,
+   "not use bloom or any glow effects. And"
+  ],
+  [
+   657.5,
+   "then also I wanted to make the"
+  ],
+  [
+   658.7,
+   "background look better. So I wrote this."
+  ],
+  [
+   660.9,
+   "It still didn't look good. So, I wrote,"
+  ],
+  [
+   662.2,
+   "\"Change the background to look like an"
+  ],
+  [
+   663.6,
+   "ancient Greek arena. Make it as detailed"
+  ],
+  [
+   665.8,
+   "and realistic as possible.\" Also, the"
+  ],
+  [
+   668.0,
+   "character seems submerged halfway into"
+  ],
+  [
+   669.7,
+   "the ground. Fix this and make sure the"
+  ],
+  [
+   671.0,
+   "physics are completely correct, etc.,"
+  ],
+  [
+   673.1,
+   "etc. Finally, after a ton of prompting"
+  ],
+  [
+   675.4,
+   "and handholding, it actually delivered a"
+  ],
+  [
+   677.2,
+   "pretty good looking game. So, here's the"
+  ],
+  [
+   679.0,
+   "result. As you can see, I can like"
+  ],
+  [
+   681.8,
+   "control Asuna and slash around and"
+  ],
+  [
+   685.0,
+   "everything works. Like, I can jump back."
+  ],
+  [
+   687.0,
+   "I can press shift to dodge. And you can"
+  ],
+  [
+   689.3,
+   "see there are some nice animations when"
+  ],
+  [
+   691.1,
+   "I successfully hit the opponent or when"
+  ],
+  [
+   693.4,
+   "I get hit. It's not perfect, but overall"
+  ],
+  [
+   696.2,
+   "it's a legit fighting game that actually"
+  ],
+  [
+   698.2,
+   "maps the animations from these 3D"
+  ],
+  [
+   700.6,
+   "models. An incredibly hard prompt, but"
+  ],
+  [
+   702.6,
+   "it was able to pull this off. Now, for"
+  ],
+  [
+   704.6,
+   "your reference, here are the usage stats"
+  ],
+  [
+   706.3,
+   "for this session. If you've been playing"
+  ],
+  [
+   708.5,
+   "around with AI, you'll probably find"
+  ],
+  [
+   710.4,
+   "that choosing the right AI model can be"
+  ],
+  [
+   712.9,
+   "very confusing. Different models are"
+  ],
+  [
+   715.0,
+   "better for different things, and picking"
+  ],
+  [
+   716.9,
+   "the wrong one can waste a lot of time."
+  ],
+  [
+   719.0,
+   "That's why I partnered with HubSpot to"
+  ],
+  [
+   721.0,
+   "create the AI model cheat sheet bundle,"
+  ],
+  [
+   723.3,
+   "because picking the right model up front"
+  ],
+  [
+   725.1,
+   "saves you hours of trial and error. The"
+  ],
+  [
+   727.4,
+   "bundle includes an LLM selection cheat"
+  ],
+  [
+   729.7,
+   "sheet that breaks down today's top"
+  ],
+  [
+   731.4,
+   "models in simple language. It explains"
+  ],
+  [
+   733.9,
+   "what each model is actually good at,"
+  ],
+  [
+   735.9,
+   "where it falls short, and when you"
+  ],
+  [
+   737.8,
+   "should use it. So whether you need help"
+  ],
+  [
+   739.7,
+   "with writing, summarization, coding,"
+  ],
+  [
+   742.2,
+   "reasoning, or analyzing images, you can"
+  ],
+  [
+   744.6,
+   "quickly find the model that's best"
+  ],
+  [
+   746.2,
+   "suited for the job. And then there's"
+  ],
+  [
+   747.8,
+   "also this task to model decision matrix."
+  ],
+  [
+   750.6,
+   "This maps 10 of the most common AI"
+  ],
+  [
+   752.9,
+   "tasks, including coding and research, to"
+  ],
+  [
+   755.0,
+   "specific models designed to handle them"
+  ],
+  [
+   757.4,
+   "best. So you can skip the guesswork and"
+  ],
+  [
+   759.4,
+   "go straight to the right one. It works"
+  ],
+  [
+   761.6,
+   "really well alongside the cheat sheet,"
+  ],
+  [
+   763.4,
+   "which helps you understand the strengths"
+  ],
+  [
+   765.0,
+   "and weaknesses of each model. The best"
+  ],
+  [
+   767.0,
+   "way to use them is a simple two-step."
+  ],
+  [
+   769.8,
+   "Check the decision matrix first to"
+  ],
+  [
+   771.9,
+   "identify the right model in seconds and"
+  ],
+  [
+   773.6,
+   "then use the cheat sheet to understand"
+  ],
+  [
+   775.1,
+   "its strengths and limitations before you"
+  ],
+  [
+   777.2,
+   "start prompting. You can access my full"
+  ],
+  [
+   779.4,
+   "bundle for free using the link in the"
+  ],
+  [
+   781.8,
+   "description below. Thanks to HubSpot for"
+  ],
+  [
+   784.2,
+   "sponsoring this video. Next, because"
+  ],
+  [
+   785.8,
+   "Frontier models are good at just"
+  ],
+  [
+   787.1,
+   "autonomously using different tools,"
+  ],
+  [
+   789.2,
+   "let's also test its music composition"
+  ],
+  [
+   791.4,
+   "capabilities using a DAW. So, I'm going"
+  ],
+  [
+   793.7,
+   "to write, \"Your job is to compose an"
+  ],
+  [
+   795.3,
+   "amazing Europ song. Compose the song"
+  ],
+  [
+   797.4,
+   "using the virtual instruments in my"
+  ],
+  [
+   799.4,
+   "waveform DAW. You can decide which"
+  ],
+  [
+   801.5,
+   "instruments to use. Choose from existing"
+  ],
+  [
+   803.8,
+   "instruments in my DAW. Be sure to add"
+  ],
+  [
+   806.0,
+   "variations and effects like risers, epic"
+  ],
+  [
+   808.2,
+   "drops, and other elements that make"
+  ],
+  [
+   809.8,
+   "audio files weak to their knees. Also"
+  ],
+  [
+   812.2,
+   "include panning, FX automation, and make"
+  ],
+  [
+   814.3,
+   "sure everything is mixed and mastered"
+  ],
+  [
+   816.1,
+   "properly. And that's pretty much it. So,"
+  ],
+  [
+   817.9,
+   "I just have my waveform DAW over here. I"
+  ],
+  [
+   820.6,
+   "didn't even tell it where it is. It"
+  ],
+  [
+   822.3,
+   "needed to search for my DAW and then"
+  ],
+  [
+   824.8,
+   "kind of hack inside it to find"
+  ],
+  [
+   826.9,
+   "everything, figure out how it works,"
+  ],
+  [
+   828.9,
+   "figure out all the instruments, and then"
+  ],
+  [
+   830.4,
+   "compose the song from scratch. So, it"
+  ],
+  [
+   832.5,
+   "took around 53 minutes. It is quite"
+  ],
+  [
+   835.4,
+   "slow, but after a ton of work, it"
+  ],
+  [
+   837.4,
+   "finished composing this Neon Skyline"
+  ],
+  [
+   839.8,
+   "song. And that's pretty much it. Let me"
+  ],
+  [
+   841.5,
+   "play this for you."
+  ],
+  [
+   858.7,
+   ">> [music]"
+  ],
+  [
+   864.6,
+   "[music]"
+  ],
+  [
+   867.8,
+   ">> Heat. Hey, Heat."
+  ],
+  [
+   870.5,
+   "[music]"
+  ],
+  [
+   879.0,
+   ">> [music]"
+  ],
+  [
+   884.7,
+   ">> Heat. [music] Heat."
+  ],
+  [
+   891.5,
+   "[music]"
+  ],
+  [
+   894.4,
+   "Heat. Heat."
+  ],
+  [
+   898.7,
+   "[music]"
+  ],
+  [
+   907.8,
+   "[music]"
+  ],
+  [
+   914.4,
+   "[music]"
+  ],
+  [
+   920.9,
+   ">> [music]"
+  ],
+  [
+   927.5,
+   "[music]"
+  ],
+  [
+   937.1,
+   ">> All right. So, that was the part of the"
+  ],
+  [
+   939.0,
+   "song. It's quite a long song, so I won't"
+  ],
+  [
+   940.8,
+   "bore you with the whole thing. I've"
+  ],
+  [
+   942.6,
+   "uploaded it on my X if you want to check"
+  ],
+  [
+   944.4,
+   "out the full song, but as you can see,"
+  ],
+  [
+   946.2,
+   "it does have inherent like music"
+  ],
+  [
+   947.8,
+   "understanding capabilities. It's able to"
+  ],
+  [
+   949.6,
+   "program pretty decent percussion"
+  ],
+  [
+   951.5,
+   "rhythms. It's able to add risers and"
+  ],
+  [
+   954.1,
+   "impacts. It's able to orchestrate all"
+  ],
+  [
+   956.5,
+   "these different synths including super"
+  ],
+  [
+   958.6,
+   "saw chords, the lead synth, arpeggios,"
+  ],
+  [
+   961.4,
+   "ambient pads, etc. It's able to add like"
+  ],
+  [
+   964.0,
+   "sweeps and crashes. Plus, it also was"
+  ],
+  [
+   966.6,
+   "able to apply mastering. So you can see"
+  ],
+  [
+   968.4,
+   "like it's adding this equalizer and a"
+  ],
+  [
+   970.5,
+   "compressor and a limiter just like you"
+  ],
+  [
+   973.0,
+   "would do for a normal mastering"
+  ],
+  [
+   974.8,
+   "workflow. I actually like this"
+  ],
+  [
+   976.3,
+   "generation better than what I got from"
+  ],
+  [
+   978.2,
+   "Opus 5. Now here are the usage stats for"
+  ],
+  [
+   981.0,
+   "this session. All right, here's one of"
+  ],
+  [
+   982.6,
+   "my classic prompts. So let's see if we"
+  ],
+  [
+   984.6,
+   "can search the web for financial"
+  ],
+  [
+   986.2,
+   "information, analyze it, and compile not"
+  ],
+  [
+   988.8,
+   "just a report, but make a video"
+  ],
+  [
+   990.9,
+   "presentation with nice motion graphics"
+  ],
+  [
+   993.2,
+   "animations and a voiceover. So, I'm"
+  ],
+  [
+   995.4,
+   "going to write from the most recent"
+  ],
+  [
+   996.8,
+   "earning reports of Tencent, Alibaba, and"
+  ],
+  [
+   999.0,
+   "BU. Create a professional presentation"
+  ],
+  [
+   1001.4,
+   "video that thoroughly compares their"
+  ],
+  [
+   1003.0,
+   "financials and future outlook. Include a"
+  ],
+  [
+   1005.6,
+   "voice over using Gemini TTS. It should"
+  ],
+  [
+   1007.9,
+   "be a motion graphics video. I'm not even"
+  ],
+  [
+   1009.8,
+   "going to tell it how to make the video."
+  ],
+  [
+   1011.8,
+   "It needs to decide by itself. It should"
+  ],
+  [
+   1013.9,
+   "be 16 to9 black background around a"
+  ],
+  [
+   1016.2,
+   "minute long. Include graphs, charts, and"
+  ],
+  [
+   1018.6,
+   "other visuals. Use this piece as the"
+  ],
+  [
+   1021.2,
+   "background music. And then here's an"
+  ],
+  [
+   1022.9,
+   "example of how to use Gemini TTS. I"
+  ],
+  [
+   1025.0,
+   "basically copy and pasted the API"
+  ],
+  [
+   1027.3,
+   "documentation on how to use the"
+  ],
+  [
+   1029.1,
+   "voiceover. And then finally, I just"
+  ],
+  [
+   1030.6,
+   "pasted my API key down here, which I'm"
+  ],
+  [
+   1033.0,
+   "going to delete before I publish the"
+  ],
+  [
+   1034.6,
+   "video. Let's press run. All right, so it"
+  ],
+  [
+   1036.7,
+   "worked for 45 minutes. Note that I"
+  ],
+  [
+   1039.7,
+   "didn't even tell it how to create the"
+  ],
+  [
+   1041.4,
+   "video, but it just automatically decided"
+  ],
+  [
+   1043.7,
+   "to use this Hyperframes skill to create"
+  ],
+  [
+   1046.6,
+   "the video. So, Hyperframes is basically"
+  ],
+  [
+   1048.6,
+   "an open- source platform by Hen for you"
+  ],
+  [
+   1051.1,
+   "to create motion graphics and then"
+  ],
+  [
+   1053.0,
+   "afterwards it proceeds to analyze the"
+  ],
+  [
+   1055.0,
+   "financials, generate the voice over,"
+  ],
+  [
+   1057.0,
+   "etc., etc. And it gave me a final video."
+  ],
+  [
+   1059.7,
+   "Now, this seems to be an inherent error"
+  ],
+  [
+   1061.8,
+   "with hyperframes, which is that it tends"
+  ],
+  [
+   1063.5,
+   "to just lowercase everything. So, I"
+  ],
+  [
+   1065.4,
+   "wrote right now the text is all"
+  ],
+  [
+   1066.9,
+   "lowercase, add uppercase where"
+  ],
+  [
+   1068.6,
+   "appropriate, for example, the first"
+  ],
+  [
+   1070.1,
+   "letter of names and also AI. So, it"
+  ],
+  [
+   1072.2,
+   "rerendered everything. And then here's"
+  ],
+  [
+   1074.3,
+   "the final video. Three Chinese tech"
+  ],
+  [
+   1076.4,
+   "giants, three very different quarters,"
+  ],
+  [
+   1078.7,
+   "and [music] one identical bet. 10 cent"
+  ],
+  [
+   1081.0,
+   "is the compounder. Revenue up 11% to 205"
+  ],
+  [
+   1084.8,
+   "billion yuan. Ads up 22. Games up 17."
+  ],
+  [
+   1089.0,
+   "Profit up 9, but capex up 176%. Alibaba"
+  ],
+  [
+   1094.0,
+   "is the investor. Cloud revenue up 38%."
+  ],
+  [
+   1097.4,
+   "11 straight quarters of tripledigit AI"
+  ],
+  [
+   1099.7,
+   "growth. The cost operating [music]"
+  ],
+  [
+   1101.8,
+   "profit down 84% and free cash flow deep"
+  ],
+  [
+   1104.7,
+   "in the red. BYU is the transformer."
+  ],
+  [
+   1107.0,
+   "[music] Legacy ads down 22% but AI cloud"
+  ],
+  [
+   1110.4,
+   "up 79. And for the first time, non-ad"
+  ],
+  [
+   1113.4,
+   "revenue passed advertising entirely."
+  ],
+  [
+   1115.7,
+   "Head-to-head, Alibaba posts the biggest"
+  ],
+  [
+   1117.8,
+   "topline. 10 cent the fastest growth. Bu"
+  ],
+  [
+   1121.2,
+   "the smallest but the sharpest pivot. The"
+  ],
+  [
+   1123.6,
+   "common thread. All three are pouring"
+  ],
+  [
+   1125.8,
+   "billions [music] into AI infrastructure,"
+  ],
+  [
+   1128.0,
+   "trading today's profits for tomorrow's"
+  ],
+  [
+   1130.2,
+   "compute. Watch the next catalysts. BYU"
+  ],
+  [
+   1132.8,
+   "reports August 18th. Alibaba August"
+  ],
+  [
+   1135.2,
+   "20th. The AI bill is coming due and the"
+  ],
+  [
+   1137.9,
+   "race is just starting. This is"
+  ],
+  [
+   1139.9,
+   "information, not investment advice."
+  ],
+  [
+   1141.9,
+   ">> Overall, not bad. Here are the usage"
+  ],
+  [
+   1143.9,
+   "stats for this session. All right. Next,"
+  ],
+  [
+   1146.1,
+   "here's a test on how good it is at"
+  ],
+  [
+   1147.7,
+   "generating new ideas. There's no right"
+  ],
+  [
+   1149.5,
+   "answer to this, but here's the prompt."
+  ],
+  [
+   1151.7,
+   "Give me five simple tech startup ideas"
+  ],
+  [
+   1153.8,
+   "that don't exist yet and have the"
+  ],
+  [
+   1155.5,
+   "highest chance of making 10 million ARR"
+  ],
+  [
+   1157.7,
+   "within 1 year. All right, here's what I"
+  ],
+  [
+   1160.0,
+   "got. So, it thought for a minute 22"
+  ],
+  [
+   1162.4,
+   "seconds. And here are the ideas it"
+  ],
+  [
+   1164.3,
+   "provided. So a denial resolution"
+  ],
+  [
+   1166.5,
+   "automation for healthcare providers. You"
+  ],
+  [
+   1169.1,
+   "just need 60 to 100 customers to get 10"
+  ],
+  [
+   1171.9,
+   "million ARR or US state AI employment"
+  ],
+  [
+   1174.7,
+   "law compliance platform or"
+  ],
+  [
+   1176.7,
+   "interconnection and power procurement"
+  ],
+  [
+   1178.9,
+   "paperwork AI for data center developers"
+  ],
+  [
+   1182.2,
+   "governance for employeebuilt vibecoded"
+  ],
+  [
+   1184.7,
+   "internal apps. Billing compliance audit"
+  ],
+  [
+   1187.4,
+   "layer for AI medical scribes. This is"
+  ],
+  [
+   1189.7,
+   "quite subjective. There's no like"
+  ],
+  [
+   1191.4,
+   "objectively right answer to this, but"
+  ],
+  [
+   1193.4,
+   "let me know in the comments what you"
+  ],
+  [
+   1194.6,
+   "think of the quality of its answer. All"
+  ],
+  [
+   1196.4,
+   "right, it's time for your favorite test,"
+  ],
+  [
+   1198.7,
+   "finding the frog. So, I'm going to"
+  ],
+  [
+   1200.9,
+   "upload this image and then write, \"Is"
+  ],
+  [
+   1203.2,
+   "there any animal in this image? If so,"
+  ],
+  [
+   1205.3,
+   "identify and circle it.\" Now, one of the"
+  ],
+  [
+   1207.4,
+   "main drawbacks of GLM is it doesn't have"
+  ],
+  [
+   1209.5,
+   "vision capabilities. So, it's not really"
+  ],
+  [
+   1211.8,
+   "good at analyzing images. So, it has to"
+  ],
+  [
+   1214.1,
+   "call different Python tools to analyze"
+  ],
+  [
+   1215.9,
+   "the image. And then it's like cropping"
+  ],
+  [
+   1217.8,
+   "various sections to get a closer look."
+  ],
+  [
+   1219.8,
+   "And then finally, it says that there's a"
+  ],
+  [
+   1222.1,
+   "cat in this image, which is completely"
+  ],
+  [
+   1224.5,
+   "wrong. And here is where it circled."
+  ],
+  [
+   1226.7,
+   "Now, since it identified a cat, this is"
+  ],
+  [
+   1228.8,
+   "completely wrong. It's a classic"
+  ],
+  [
+   1230.4,
+   "hallucination. So, unfortunately, GLM"
+  ],
+  [
+   1232.8,
+   "5.3 was not able to pass the frog test,"
+  ],
+  [
+   1235.2,
+   "but none of the other Frontier models"
+  ],
+  [
+   1236.7,
+   "could pass it either. I'm still waiting"
+  ],
+  [
+   1238.3,
+   "for a model to actually ace this test."
+  ],
+  [
+   1240.7,
+   "All right, next. Let's see how good it"
+  ],
+  [
+   1242.2,
+   "is at doing deep research. So for my"
+  ],
+  [
+   1244.3,
+   "prompt, I'm going to get it to analyze"
+  ],
+  [
+   1245.7,
+   "the pathophysiology of atherosclerosis."
+  ],
+  [
+   1248.6,
+   "Compare lipid lowering and"
+  ],
+  [
+   1249.9,
+   "anti-inflammatory strategies, etc.,"
+  ],
+  [
+   1252.3,
+   "etc., include relevant tables and"
+  ],
+  [
+   1254.2,
+   "visualizations. And here's what I got."
+  ],
+  [
+   1256.2,
+   "It only worked for 11 minutes. And"
+  ],
+  [
+   1258.3,
+   "first, it gives me a nice table on the"
+  ],
+  [
+   1260.0,
+   "pathophysiology. Everything is very"
+  ],
+  [
+   1262.2,
+   "concise and jam-packed with data. And"
+  ],
+  [
+   1264.7,
+   "then next here are some lipid lowering"
+  ],
+  [
+   1266.6,
+   "strategies. and then anti-inflammatory"
+  ],
+  [
+   1268.9,
+   "strategies evaluation and then"
+  ],
+  [
+   1271.0,
+   "conclusions. It also generated some"
+  ],
+  [
+   1273.2,
+   "figures. So, let me open that folder up."
+  ],
+  [
+   1275.4,
+   "Here is figure one and then figure two."
+  ],
+  [
+   1277.7,
+   "It even tried to code up some diagram"
+  ],
+  [
+   1279.8,
+   "although this looks very basic and"
+  ],
+  [
+   1281.5,
+   "probably not accurate. And then here's"
+  ],
+  [
+   1283.4,
+   "figure three comparing all these"
+  ],
+  [
+   1285.5,
+   "different trials. And then figure four."
+  ],
+  [
+   1287.8,
+   "So, it's quite thorough in doing deep"
+  ],
+  [
+   1290.0,
+   "research. It feels better than Opus 5,"
+  ],
+  [
+   1292.5,
+   "but maybe not as good as GPT 5.6 six or"
+  ],
+  [
+   1295.1,
+   "Kim 3 in terms of deep research. And"
+  ],
+  [
+   1297.5,
+   "then here are the usage stats for this"
+  ],
+  [
+   1299.6,
+   "session. All right. Next, let's see if"
+  ],
+  [
+   1301.5,
+   "it can identify different types of"
+  ],
+  [
+   1303.3,
+   "tumors. So, I'm going to upload this"
+  ],
+  [
+   1305.7,
+   "image of six brain scans, each with a"
+  ],
+  [
+   1308.0,
+   "different type of brain tumor. I'm going"
+  ],
+  [
+   1309.7,
+   "to upload it here and then ask it to"
+  ],
+  [
+   1311.7,
+   "identify types of tumors in each of the"
+  ],
+  [
+   1313.7,
+   "six images, if any. Now, again, GLM 5.3"
+  ],
+  [
+   1317.0,
+   "does not have vision capabilities"
+  ],
+  [
+   1318.8,
+   "natively baked in. So, I don't expect it"
+  ],
+  [
+   1320.9,
+   "to get this correct. It needs to"
+  ],
+  [
+   1322.6,
+   "autonomously pull from some vision"
+  ],
+  [
+   1324.3,
+   "analysis tools. And interestingly here,"
+  ],
+  [
+   1326.7,
+   "even though I asked it in English, it"
+  ],
+  [
+   1328.2,
+   "responded in Chinese. So I asked it to"
+  ],
+  [
+   1330.8,
+   "translate your answers to English. And"
+  ],
+  [
+   1332.8,
+   "here are the results. So it suggested"
+  ],
+  [
+   1335.0,
+   "that the top left is a glyoma or"
+  ],
+  [
+   1337.3,
+   "glyoblastoma,"
+  ],
+  [
+   1338.8,
+   "which is not correct. For number two, it"
+  ],
+  [
+   1340.9,
+   "said no tumor, which is not correct."
+  ],
+  [
+   1342.9,
+   "Number three is also not correct. Number"
+  ],
+  [
+   1344.9,
+   "four, it predicted glyoma, which is"
+  ],
+  [
+   1347.1,
+   "actually correct. And then number five,"
+  ],
+  [
+   1348.8,
+   "it predicted lowgrade tuma versus"
+  ],
+  [
+   1351.1,
+   "low-grade gloma, which is wrong. And"
+  ],
+  [
+   1353.4,
+   "then number six, it predicted"
+  ],
+  [
+   1354.7,
+   "metastasis, which is also wrong. So it"
+  ],
+  [
+   1357.4,
+   "got one out of six correct, which is"
+  ],
+  [
+   1359.4,
+   "actually state-of-the-art. So only Kim"
+  ],
+  [
+   1361.4,
+   "K3 was also able to get one out of six"
+  ],
+  [
+   1363.6,
+   "correct, whereas even Opus 5 or Fable 5"
+  ],
+  [
+   1366.4,
+   "failed to get any of these results"
+  ],
+  [
+   1368.3,
+   "correct. And then here are the usage"
+  ],
+  [
+   1370.0,
+   "stats for your reference. So that sums"
+  ],
+  [
+   1372.9,
+   "up my series of really tricky and"
+  ],
+  [
+   1374.8,
+   "diverse tests on GLM 5.3. Hopefully this"
+  ],
+  [
+   1377.7,
+   "gives you a good sense of what it can"
+  ],
+  [
+   1379.0,
+   "and cannot do. For regular stuff like"
+  ],
+  [
+   1381.4,
+   "writing emails, summarizing things,"
+  ],
+  [
+   1383.0,
+   "doing research, finding information,"
+  ],
+  [
+   1385.4,
+   "data analysis. I mean, all the Frontier"
+  ],
+  [
+   1387.4,
+   "models, including GLM, can already"
+  ],
+  [
+   1389.1,
+   "handle this very well. So, these tests"
+  ],
+  [
+   1391.1,
+   "are kind of designed to show you their"
+  ],
+  [
+   1392.6,
+   "maximum potential and their limitations."
+  ],
+  [
+   1394.9,
+   "All right, next, let's go over the specs"
+  ],
+  [
+   1396.4,
+   "and benchmarks of this. The crazy thing"
+  ],
+  [
+   1398.5,
+   "about GLM 5.3 is it's basically the same"
+  ],
+  [
+   1401.8,
+   "model and architecture as GLM 5.2. All"
+  ],
+  [
+   1405.0,
+   "they did was post-trained it even"
+  ],
+  [
+   1407.1,
+   "harder. Like they didn't need to"
+  ],
+  [
+   1408.6,
+   "redesign this from scratch. They just"
+  ],
+  [
+   1410.2,
+   "fed it more training scenarios and more"
+  ],
+  [
+   1412.2,
+   "diverse tasks. And I mean look at the"
+  ],
+  [
+   1414.4,
+   "insane improvement compared to GLM 5.2"
+  ],
+  [
+   1417.4,
+   "which is the green bar. That's pretty"
+  ],
+  [
+   1419.4,
+   "crazy. So in terms of terminal bench,"
+  ],
+  [
+   1421.6,
+   "huge improvement. In terms of deep suite"
+  ],
+  [
+   1423.5,
+   "it's pretty much as good as Kim K3 or"
+  ],
+  [
+   1425.8,
+   "Fable 5. For agents last exam it's"
+  ],
+  [
+   1428.4,
+   "pretty much frontier. For GDP val it's"
+  ],
+  [
+   1431.3,
+   "the best model in the world. So, this"
+  ],
+  [
+   1433.1,
+   "measures how well an AI performs in"
+  ],
+  [
+   1435.5,
+   "realistic, economically viable knowledge"
+  ],
+  [
+   1438.1,
+   "work across various jobs. For humanity's"
+  ],
+  [
+   1440.6,
+   "last exam, this is like testing an AI"
+  ],
+  [
+   1442.8,
+   "model's knowledge on some really obscure"
+  ],
+  [
+   1444.7,
+   "scientific subjects. It scores"
+  ],
+  [
+   1446.7,
+   "surprisingly well. Again, pretty much"
+  ],
+  [
+   1448.7,
+   "matching the performance of Fable and"
+  ],
+  [
+   1451.0,
+   "GPT 5.6. And then for Automation Bench,"
+  ],
+  [
+   1453.8,
+   "it is the best model in the world. In"
+  ],
+  [
+   1455.8,
+   "terms of agentic coding, it's on par"
+  ],
+  [
+   1457.9,
+   "with the best models out there. for this"
+  ],
+  [
+   1459.9,
+   "Frontier Suite benchmark. You can see"
+  ],
+  [
+   1461.8,
+   "GLM 5.3 is ranked number two. It's also"
+  ],
+  [
+   1465.0,
+   "incredibly good in terms of agentic"
+  ],
+  [
+   1467.4,
+   "knowledge work. So I think the most"
+  ],
+  [
+   1469.3,
+   "insightful takeaway here is that this"
+  ],
+  [
+   1471.5,
+   "shows how much capability can still be"
+  ],
+  [
+   1473.8,
+   "extracted from an existing model just"
+  ],
+  [
+   1476.1,
+   "through better training. The emphasis"
+  ],
+  [
+   1478.0,
+   "also shifted from just solving simple"
+  ],
+  [
+   1480.7,
+   "coding problems to more like real"
+  ],
+  [
+   1482.5,
+   "engineering jobs. A particularly"
+  ],
+  [
+   1484.6,
+   "important insight is that the bottleneck"
+  ],
+  [
+   1486.7,
+   "in post-training is the quality and"
+  ],
+  [
+   1488.9,
+   "scalability of the environments rather"
+  ],
+  [
+   1491.0,
+   "than the model itself. So ZAI actually"
+  ],
+  [
+   1493.7,
+   "built systems that automatically"
+  ],
+  [
+   1495.6,
+   "generate these environments and then"
+  ],
+  [
+   1497.8,
+   "create or synthesize verifiers, test"
+  ],
+  [
+   1500.6,
+   "whether tasks are actually solvable and"
+  ],
+  [
+   1502.8,
+   "then also look for reward hacking"
+  ],
+  [
+   1504.5,
+   "shortcuts. This lets them turn messy"
+  ],
+  [
+   1506.9,
+   "real world workflows into training"
+  ],
+  [
+   1508.9,
+   "environments that the model can learn"
+  ],
+  [
+   1510.6,
+   "from using reinforcement learning and"
+  ],
+  [
+   1512.4,
+   "their post-training framework which is"
+  ],
+  [
+   1514.2,
+   "called slime which is also open- source."
+  ],
+  [
+   1516.7,
+   "You can check out their GitHub here"
+  ],
+  [
+   1518.2,
+   "which contains all the instructions on"
+  ],
+  [
+   1519.9,
+   "how you can run this yourself. This"
+  ],
+  [
+   1521.7,
+   "slime infrastructure made long horizon"
+  ],
+  [
+   1523.9,
+   "reinforcement learning way more"
+  ],
+  [
+   1525.5,
+   "efficient increasing end to-end training"
+  ],
+  [
+   1527.6,
+   "throughput by more than 2.3 times. In"
+  ],
+  [
+   1530.2,
+   "other words, the big insight from GPC"
+  ],
+  [
+   1532.5,
+   "5.3 isn't the model itself, but actually"
+  ],
+  [
+   1535.4,
+   "just improving the training"
+  ],
+  [
+   1536.7,
+   "infrastructure and methodology. Now,"
+  ],
+  [
+   1538.6,
+   "there are three performance levels you"
+  ],
+  [
+   1540.5,
+   "can set for GLM 5.3, low, high, and max."
+  ],
+  [
+   1544.3,
+   "And as you can see, even the low version"
+  ],
+  [
+   1546.6,
+   "performs much better than the max"
+  ],
+  [
+   1548.4,
+   "version of GLM 5.2. So, this is a huge"
+  ],
+  [
+   1551.2,
+   "improvement from the previous model. And"
+  ],
+  [
+   1552.9,
+   "the performance already beats Opus 4.8,"
+  ],
+  [
+   1555.3,
+   "and it's edging pretty close to Claude"
+  ],
+  [
+   1557.4,
+   "Fable 5. Now, GLM 5.3 is not available"
+  ],
+  [
+   1560.2,
+   "via API yet. They're rolling this out"
+  ],
+  [
+   1562.2,
+   "soon. That's why we haven't seen GLM 5.3"
+  ],
+  [
+   1565.6,
+   "in this artificial analysis leaderboard"
+  ],
+  [
+   1567.5,
+   "yet or the official Deep Suite or other"
+  ],
+  [
+   1570.0,
+   "third party leaderboards. They do"
+  ],
+  [
+   1571.5,
+   "require API access to the model. This is"
+  ],
+  [
+   1574.0,
+   "also insanely good at cyber security."
+  ],
+  [
+   1576.6,
+   "So, you can see from this Cyber Gym"
+  ],
+  [
+   1578.4,
+   "benchmark, it's the best in the world,"
+  ],
+  [
+   1580.6,
+   "even beating Mythos 5 and GPT 5.6 Soul."
+  ],
+  [
+   1583.9,
+   "for exploit bench and exploit gym. You"
+  ],
+  [
+   1586.1,
+   "can see it's a huge jump from the"
+  ],
+  [
+   1588.5,
+   "previous JLM 5.2, and it's way better"
+  ],
+  [
+   1591.2,
+   "than Kim K3 for both benchmarks. In"
+  ],
+  [
+   1593.8,
+   "fact, here's the crazy thing. This GLM"
+  ],
+  [
+   1596.2,
+   "5.3 has uncovered over 2,400"
+  ],
+  [
+   1599.5,
+   "vulnerabilities hidden in existing"
+  ],
+  [
+   1601.8,
+   "software, including 1,97"
+  ],
+  [
+   1604.6,
+   "classified as high risk or critical."
+  ],
+  [
+   1607.2,
+   "These are basically security flaws that"
+  ],
+  [
+   1609.7,
+   "no one is aware of but are in widely"
+  ],
+  [
+   1611.9,
+   "used projects such as the Linux kernel,"
+  ],
+  [
+   1614.4,
+   "Apple Safari or WebKit, FreeBSD, etc."
+  ],
+  [
+   1618.0,
+   "It's crazy how like some of these flaws"
+  ],
+  [
+   1619.9,
+   "have basically existed but were never"
+  ],
+  [
+   1622.4,
+   "discovered for decades. For example, the"
+  ],
+  [
+   1624.7,
+   "oldest flaw was introduced in 1981 and"
+  ],
+  [
+   1628.2,
+   "the average vulnerability is like 26.6"
+  ],
+  [
+   1631.1,
+   "years old. And what makes this"
+  ],
+  [
+   1632.6,
+   "significant is that there are still"
+  ],
+  [
+   1634.3,
+   "serious security holes hiding in"
+  ],
+  [
+   1636.7,
+   "software that's been used for decades."
+  ],
+  [
+   1638.5,
+   "Finding one vulnerability is not"
+  ],
+  [
+   1640.2,
+   "unusual, but identifying more than"
+  ],
+  [
+   1642.3,
+   "2,000, including more than a thousand"
+  ],
+  [
+   1645.0,
+   "severe ones, is a massive deal. This"
+  ],
+  [
+   1647.6,
+   "demonstrates how good GLM 5.3 is at"
+  ],
+  [
+   1650.8,
+   "cyber security. Now, of course, with"
+  ],
+  [
+   1652.7,
+   "great power also comes great"
+  ],
+  [
+   1654.5,
+   "responsibility. So, the GLM team also"
+  ],
+  [
+   1657.1,
+   "released this free hugging face space"
+  ],
+  [
+   1659.2,
+   "called Open Vone. This basically lets"
+  ],
+  [
+   1661.9,
+   "anyone submit an open-source GitHub repo"
+  ],
+  [
+   1665.0,
+   "so that you can get GLM to scan it for"
+  ],
+  [
+   1667.6,
+   "security holes. You simply paste in a"
+  ],
+  [
+   1669.9,
+   "GitHub link. The system cues it up and"
+  ],
+  [
+   1671.8,
+   "it hands it to their vulnerability"
+  ],
+  [
+   1673.7,
+   "hunter engine. It runs the scan using"
+  ],
+  [
+   1676.0,
+   "GLM and it basically looks for security"
+  ],
+  [
+   1678.2,
+   "flaws, but the actual details stay"
+  ],
+  [
+   1680.2,
+   "locked down. They're encrypted and only"
+  ],
+  [
+   1682.3,
+   "go to the verified project owners once"
+  ],
+  [
+   1684.3,
+   "it's ready and they can decide what to"
+  ],
+  [
+   1686.2,
+   "do with this or whether to disclose"
+  ],
+  [
+   1687.7,
+   "this. Think of it like a free security"
+  ],
+  [
+   1689.7,
+   "checkup for open- source projects that"
+  ],
+  [
+   1691.8,
+   "most solo maintainers or small teams"
+  ],
+  [
+   1694.2,
+   "can't afford otherwise. The whole flow"
+  ],
+  [
+   1696.2,
+   "is designed so that the public never"
+  ],
+  [
+   1698.2,
+   "sees these vulnerability details unless"
+  ],
+  [
+   1700.8,
+   "the maintainers themselves choose to"
+  ],
+  [
+   1702.6,
+   "share them. For example, it has already"
+  ],
+  [
+   1704.7,
+   "scanned Hermes agent lang chain llama"
+  ],
+  [
+   1707.3,
+   "CPP and as you can see it actually found"
+  ],
+  [
+   1709.7,
+   "a ton of vulnerabilities with some of"
+  ],
+  [
+   1711.8,
+   "them being critical. For example, for"
+  ],
+  [
+   1713.6,
+   "Hermes it found 21 vulnerabilities."
+  ],
+  [
+   1716.6,
+   "That's pretty crazy. All right, next"
+  ],
+  [
+   1718.3,
+   "let's go over where you can use this."
+  ],
+  [
+   1720.0,
+   "So, for now, you'll need to subscribe to"
+  ],
+  [
+   1722.2,
+   "the GLM coding plan. Link is in the"
+  ],
+  [
+   1724.6,
+   "description below. In order to use GLM"
+  ],
+  [
+   1727.2,
+   "5.3, after you subscribe, you can use it"
+  ],
+  [
+   1729.3,
+   "in Zcode or another coding harness."
+  ],
+  [
+   1731.7,
+   "You'll need to subscribe to a coding"
+  ],
+  [
+   1733.3,
+   "plan because it's not available via API"
+  ],
+  [
+   1735.4,
+   "yet, although they are going to roll"
+  ],
+  [
+   1737.0,
+   "this out very soon. Also note that for"
+  ],
+  [
+   1739.1,
+   "now, it's not yet available on their"
+  ],
+  [
+   1741.2,
+   "online chat. You can only use it via"
+  ],
+  [
+   1743.6,
+   "Zcode or another coding harness. But the"
+  ],
+  [
+   1746.1,
+   "good news is like the previous GLM"
+  ],
+  [
+   1748.1,
+   "models they are planning to open source"
+  ],
+  [
+   1749.8,
+   "this. So here it says we will release"
+  ],
+  [
+   1751.5,
+   "the weights in two weeks after the"
+  ],
+  [
+   1753.3,
+   "launch once safety evaluation and"
+  ],
+  [
+   1755.2,
+   "hardening are complete. And because this"
+  ],
+  [
+   1757.3,
+   "is essentially the same model as GLM 5.2"
+  ],
+  [
+   1760.1,
+   "it's just a post-trained harder it's the"
+  ],
+  [
+   1762.4,
+   "same size. So we can see that GLM 5.2 is"
+  ],
+  [
+   1765.0,
+   "744 billion parameters and this is a"
+  ],
+  [
+   1767.7,
+   "mixture of experts models. So 40 billion"
+  ],
+  [
+   1770.1,
+   "parameters of those are active when you"
+  ],
+  [
+   1771.9,
+   "use it. The full model is 1.5 tab in"
+  ],
+  [
+   1774.7,
+   "size. They also released an FB8 version"
+  ],
+  [
+   1776.9,
+   "which is much smaller at 756 GB in size."
+  ],
+  [
+   1780.3,
+   "There are also some even more compressed"
+  ],
+  [
+   1782.6,
+   "GGF versions from Unsloth. The smallest"
+  ],
+  [
+   1785.2,
+   "Q1 version is like only 217 GB in size."
+  ],
+  [
+   1789.1,
+   "So you could even fit this on just one"
+  ],
+  [
+   1790.7,
+   "DJ Spark. Now I'm really early to this."
+  ],
+  [
+   1793.1,
+   "These are all the benchmark scores we"
+  ],
+  [
+   1794.6,
+   "have for now. Once other independent"
+  ],
+  [
+   1796.3,
+   "leaderboards like Artificial Analysis"
+  ],
+  [
+   1797.9,
+   "adds GLM 5.3, I'll probably update you"
+  ],
+  [
+   1800.3,
+   "in a future video. So that sums up my"
+  ],
+  [
+   1802.6,
+   "review of GLM 5.3. Hopefully this gives"
+  ],
+  [
+   1805.4,
+   "you a good sense of what it can and"
+  ],
+  [
+   1807.0,
+   "cannot do. Overall, I think its"
+  ],
+  [
+   1808.5,
+   "intelligence and performance are very"
+  ],
+  [
+   1810.4,
+   "similar to Kimik K3. Definitely in"
+  ],
+  [
+   1813.0,
+   "coding and cyber security, it's much"
+  ],
+  [
+   1815.1,
+   "better. I would say Kim K3 is slightly"
+  ],
+  [
+   1817.8,
+   "better in terms of visuals and 3D and"
+  ],
+  [
+   1820.5,
+   "also deep research. If you have had a"
+  ],
+  [
+   1822.8,
+   "chance to try it out, let me know in the"
+  ],
+  [
+   1824.1,
+   "comments what you think of it so far. As"
+  ],
+  [
+   1825.9,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1828.2,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1831.0,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1833.0,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1835.0,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1837.4,
+   "just so much happening in the world of"
+  ],
+  [
+   1839.1,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1841.6,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1844.1,
+   "really stay uptodate with all that's"
+  ],
+  [
+   1846.5,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1849.1,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1851.4,
+   "that will be in the description below."
+  ],
+  [
+   1853.3,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1855.4,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Get 10% off Z Coding",
    "links": [
     "https://z.ai/subscribe?im_ref=08823wwcsxyZRplUtW2z3Wn7UkuTChQrhyqt1M0&sharedid=&irpid=4934152&irgwc=1&afsrc=1&ic=JQJSQOIM0W"
    ],
-   "start": null,
-   "end": null,
+   "start": 31,
+   "end": 106,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "GLM 5.3 is specifically designed for agentic coding and long horizon tasks. You can give it a goal and it can reason through multiple steps, autonomously call tools, and keep pushing for hours or even days until it achieves your goal. Now, currently, the best place to use GLM 5.3 is through a harness or a gentic framework called Zcode. It's kind of like cloud code for cloud or codeex for OpenAI. ZAI also released their own harness which is called Zcode. So this is available for all these different platforms. It should look like this and it's very similar to Codeex where you can get agents to work on multiple projects at once on your computer. And once you subscribe for an account, you should see GLM 5.3. Let's start with a really tricky task already. Create a browser friendly replicate of Windows 11. Include common apps and programs like Microsoft Office, Microsoft Store. Make sure there are apps I can actually download. Photos, file explorer, media player, Discord, Slack, and Spotify. Make sure these programs actually work. Make sure it runs efficiently on a regular web browser. I'm going to set the thinking level to max. And let's press run. And this was actually fairly quick, so it thought for 22 minutes. First, it's building the core components such as the"
   }
- ]
+ ],
+ "llm": {
+  "model": "meta/muse-ember-1.1:free",
+  "at": 1797381566,
+  "results": [
+   {
+    "does": "GLM Coding Plan provides GLM-5.4, GLM-5.3 and related models for AI coding in agents and IDEs like Claude Code, Cline, and OpenCode.",
+    "said": "Says GLM 5.3 is designed for agentic, long-horizon coding, reasoning through steps and calling tools for hours or days. Shows using ZCode harness, similar to Codex, to run agents on multiple projects and test it building a browser Windows 11 replica.",
+    "category": "Coding",
+    "tags": [
+     "agentic coding",
+     "glm-5.3",
+     "coding agents",
+     "ide integration",
+     "long-horizon tasks"
+    ],
+    "access": "paid"
+   }
+  ]
+ }
 }
