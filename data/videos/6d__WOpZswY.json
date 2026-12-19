@@ -84,48 +84,3343 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/6d__WOpZswY/hqdefault.jpg",
  "view_count": 478807,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "We have a new number one open source"
+  ],
+  [
+   2.2,
+   "model and the gap is insane. So, my"
+  ],
+  [
+   4.8,
+   "favorite lab ZAI just released GLM 5.2"
+  ],
+  [
+   8.3,
+   "and get this. It's by far the best open"
+  ],
+  [
+   11.3,
+   "model out there plus it even beats the"
+  ],
+  [
+   13.2,
+   "best GPT and the best Gemini across"
+  ],
+  [
+   16.3,
+   "multiple benchmarks. That's how"
+  ],
+  [
+   18.2,
+   "ridiculously capable this model is. In"
+  ],
+  [
+   21.3,
+   "this video, we're going to go over all"
+  ],
+  [
+   22.7,
+   "the incredible things that it can do"
+  ],
+  [
+   24.3,
+   "plus we're going to go over its specs,"
+  ],
+  [
+   25.8,
+   "performance, and benchmarks against"
+  ],
+  [
+   27.5,
+   "other competitors as well as how and"
+  ],
+  [
+   29.6,
+   "where to use it. Let's jump right in."
+  ],
+  [
+   32.0,
+   "Now, there are various places where you"
+  ],
+  [
+   33.8,
+   "can use this new GLM 5.2. You can try it"
+  ],
+  [
+   36.7,
+   "for free using their online chat"
+  ],
+  [
+   38.7,
+   "interface which I'll link to in the"
+  ],
+  [
+   40.4,
+   "description below. It's just chat.z.ai"
+  ],
+  [
+   42.9,
+   "and then at the top here is where you"
+  ],
+  [
+   44.5,
+   "should be able to select the latest GLM"
+  ],
+  [
+   47.0,
+   "5.2. However, for all these top frontier"
+  ],
+  [
+   50.4,
+   "models, they can already do simple stuff"
+  ],
+  [
+   52.4,
+   "like drafting emails, summarizing"
+  ],
+  [
+   54.3,
+   "things, even helping you write an essay."
+  ],
+  [
+   56.5,
+   "This is way too easy. In fact, if you"
+  ],
+  [
+   58.5,
+   "use GLM 5.2 in the chat interface, it's"
+  ],
+  [
+   61.5,
+   "not really doing it justice. To really"
+  ],
+  [
+   63.6,
+   "unleash its full potential, you should"
+  ],
+  [
+   65.2,
+   "try to use these frontier models with"
+  ],
+  [
+   67.5,
+   "agentic frameworks or harnesses like"
+  ],
+  [
+   69.8,
+   "Open Claw or Hermes or Claude Code. Or"
+  ],
+  [
+   72.6,
+   "ZAI also has their own agentic framework"
+  ],
+  [
+   75.8,
+   "called Z Code which you can download for"
+  ],
+  [
+   78.2,
+   "free. It supports Mac, Windows, and"
+  ],
+  [
+   80.5,
+   "Linux. And after you download that, it"
+  ],
+  [
+   82.1,
+   "should look something like this. It's"
+  ],
+  [
+   83.4,
+   "pretty much a Codex clone, actually. So,"
+  ],
+  [
+   85.8,
+   "very similar to Codex and what I like"
+  ],
+  [
+   87.8,
+   "about it is then you can set up multiple"
+  ],
+  [
+   89.8,
+   "projects with each project being in a"
+  ],
+  [
+   91.7,
+   "folder and it can work on multiple files"
+  ],
+  [
+   93.8,
+   "within a project like this. All right,"
+  ],
+  [
+   96.1,
+   "for the first task, let's make it super"
+  ],
+  [
+   98.0,
+   "hard already. I'm going to get it to"
+  ],
+  [
+   99.7,
+   "build a fully interactive 3D digital"
+  ],
+  [
+   101.9,
+   "twin of Earth that has the following"
+  ],
+  [
+   103.6,
+   "features. Allow users to zoom seamlessly"
+  ],
+  [
+   106.4,
+   "from outer space down to individual city"
+  ],
+  [
+   108.6,
+   "streets. When I hover over a city, the"
+  ],
+  [
+   111.0,
+   "country's outline should be highlighted"
+  ],
+  [
+   112.8,
+   "and there should be a pop-up displaying"
+  ],
+  [
+   114.2,
+   "stats like area, population, GDP. Show a"
+  ],
+  [
+   117.1,
+   "realistic Planet Earth with toggles for"
+  ],
+  [
+   119.4,
+   "atmospheric cloud cover, flight traffic,"
+  ],
+  [
+   121.8,
+   "day and night, and then night mode to"
+  ],
+  [
+   123.7,
+   "show city streets. Make sure it loads"
+  ],
+  [
+   125.9,
+   "efficiently on a regular web browser."
+  ],
+  [
+   128.1,
+   "I'm going to use GLM 5.2 and then set"
+  ],
+  [
+   131.1,
+   "the thinking mode to max. Let's press"
+  ],
+  [
+   133.5,
+   "run. All right, so it gave me an initial"
+  ],
+  [
+   135.6,
+   "prototype, but there were some minor"
+  ],
+  [
+   137.2,
+   "things that were not working. For"
+  ],
+  [
+   138.8,
+   "example, the cloud cover and the country"
+  ],
+  [
+   140.7,
+   "borders didn't work, so I just prompted"
+  ],
+  [
+   142.7,
+   "it further, and then it worked for"
+  ],
+  [
+   144.3,
+   "another 3 minutes and 47 seconds. And"
+  ],
+  [
+   146.6,
+   "then also the flight traffic looked"
+  ],
+  [
+   148.3,
+   "pretty ugly, so I prompted it to animate"
+  ],
+  [
+   151.1,
+   "the flights with path streaks. It worked"
+  ],
+  [
+   153.1,
+   "for another 3 minutes, and that's pretty"
+  ],
+  [
+   155.3,
+   "much it. So, afterwards, here is our"
+  ],
+  [
+   157.5,
+   "Planet Earth. First of all, it includes"
+  ],
+  [
+   159.9,
+   "various toggles, so let's go over these."
+  ],
+  [
+   161.7,
+   "For satellite imagery, it's basically"
+  ],
+  [
+   163.4,
+   "just the image of Earth, so let's turn"
+  ],
+  [
+   165.4,
+   "this back on. For cloud cover, it tries"
+  ],
+  [
+   168.2,
+   "to overlay some cloud cover layer on the"
+  ],
+  [
+   171.0,
+   "Earth like this, but it doesn't really"
+  ],
+  [
+   172.8,
+   "work well, so this is still broken. Let"
+  ],
+  [
+   175.3,
+   "me turn that back off, and then you can"
+  ],
+  [
+   177.4,
+   "see that country borders work, and then"
+  ],
+  [
+   179.7,
+   "if I hover over each country, it does"
+  ],
+  [
+   182.1,
+   "show me the stats like area, population,"
+  ],
+  [
+   185.2,
+   "and GDP. And then, next, let's turn on"
+  ],
+  [
+   187.9,
+   "flight traffic, and this looks"
+  ],
+  [
+   189.7,
+   "beautiful, very nice. So, let's turn off"
+  ],
+  [
+   192.2,
+   "flight traffic, and then day and night"
+  ],
+  [
+   194.1,
+   "terminator looks like this, so half of"
+  ],
+  [
+   196.7,
+   "the Earth is daytime and the other half"
+  ],
+  [
+   199.2,
+   "is nighttime. So, that works. Next, here"
+  ],
+  [
+   202.3,
+   "are night city lights, so that also"
+  ],
+  [
+   204.8,
+   "works, very nice. Let me turn that off."
+  ],
+  [
+   207.4,
+   "Next, let's try zooming in to individual"
+  ],
+  [
+   209.8,
+   "cities. So, let's try New York, and"
+  ],
+  [
+   212.1,
+   "indeed it automatically flies me to New"
+  ],
+  [
+   214.8,
+   "York, and it zooms all the way in to"
+  ],
+  [
+   217.6,
+   "city street view. You can even zoom all"
+  ],
+  [
+   219.8,
+   "the way in to see people and cars. And"
+  ],
+  [
+   222.3,
+   "then, next, let's try Tokyo. So, it's"
+  ],
+  [
+   224.6,
+   "going to zoom out and then zoom into"
+  ],
+  [
+   226.9,
+   "Tokyo, and here's what we get. So, you"
+  ],
+  [
+   229.2,
+   "know, most features just work. Now, it"
+  ],
+  [
+   231.3,
+   "did require some additional prompting,"
+  ],
+  [
+   233.4,
+   "so it took like around 15 minutes for it"
+  ],
+  [
+   236.1,
+   "to complete the entire thing, whereas"
+  ],
+  [
+   238.0,
+   "the best of the best model out there,"
+  ],
+  [
+   239.8,
+   "Claude Fable 5, which you can't even use"
+  ],
+  [
+   241.8,
+   "right now, that was able to get it in"
+  ],
+  [
+   243.4,
+   "pretty much just one prompt. That being"
+  ],
+  [
+   245.2,
+   "said, for an open-source model, this is"
+  ],
+  [
+   246.7,
+   "still extremely impressive. Next, let's"
+  ],
+  [
+   249.2,
+   "try something even trickier and probably"
+  ],
+  [
+   251.2,
+   "more relevant to everyday workflows. I'm"
+  ],
+  [
+   253.8,
+   "going to get it to work with a ton of"
+  ],
+  [
+   255.4,
+   "tools at once to create a promo video."
+  ],
+  [
+   257.8,
+   "So, the prompt is from this product"
+  ],
+  [
+   259.4,
+   "page, which I just put the Wise landing"
+  ],
+  [
+   261.6,
+   "page, which looks like this. Let me just"
+  ],
+  [
+   263.4,
+   "scroll down a bit so you can see what"
+  ],
+  [
+   265.1,
+   "this looks like. Create a promo video"
+  ],
+  [
+   267.1,
+   "about this product, but also you need to"
+  ],
+  [
+   269.5,
+   "include a voiceover using Gemini TTS."
+  ],
+  [
+   272.1,
+   "And then you also need to use this"
+  ],
+  [
+   273.8,
+   "Hyperframes framework to create the"
+  ],
+  [
+   275.6,
+   "animation. And I just simply linked to"
+  ],
+  [
+   278.0,
+   "the GitHub repo of Hyperframes. This is"
+  ],
+  [
+   280.1,
+   "an open-source package that allows you"
+  ],
+  [
+   282.2,
+   "to create animations using code. So,"
+  ],
+  [
+   284.5,
+   "here's what the GitHub repo looks like."
+  ],
+  [
+   286.2,
+   "It needs to go to this webpage and"
+  ],
+  [
+   288.4,
+   "figure out how to install this itself. I"
+  ],
+  [
+   290.7,
+   "didn't give it any explicit instructions"
+  ],
+  [
+   292.6,
+   "on how to do so. You could also feed it"
+  ],
+  [
+   294.2,
+   "another tool like Remotion if you"
+  ],
+  [
+   295.8,
+   "prefer. And then it should be 16:9,"
+  ],
+  [
+   298.6,
+   "around a minute long. Use this track as"
+  ],
+  [
+   301.0,
+   "the background audio. It's just some"
+  ],
+  [
+   302.4,
+   "random background music. Reduce the"
+  ],
+  [
+   304.2,
+   "volume so the voiceover can be heard"
+  ],
+  [
+   305.9,
+   "clearly. And then here's an example of"
+  ],
+  [
+   307.8,
+   "how to use Gemini TTS. So, what I did"
+  ],
+  [
+   310.5,
+   "was I just went to AI Studio from Google"
+  ],
+  [
+   313.6,
+   "and then clicked on speech and music and"
+  ],
+  [
+   315.8,
+   "then Gemini Flash TTS. And then I just"
+  ],
+  [
+   318.3,
+   "clicked on the add voiceover. I selected"
+  ],
+  [
+   320.5,
+   "a voice down here, so let's go with this"
+  ],
+  [
+   322.6,
+   "voice."
+  ],
+  [
+   323.4,
+   ">> What's a skill you'd like to develop?"
+  ],
+  [
+   325.3,
+   ">> And then afterwards, I just put enter"
+  ],
+  [
+   327.7,
+   "transcript here. And then at the top, I"
+  ],
+  [
+   330.1,
+   "clicked on get code. I copied the code"
+  ],
+  [
+   332.4,
+   "and then just pasted it into Z AI. And"
+  ],
+  [
+   334.6,
+   "then I also gave it my API key at the"
+  ],
+  [
+   336.3,
+   "bottom here. And that's pretty much it."
+  ],
+  [
+   338.2,
+   "And afterwards, it gave me the final"
+  ],
+  [
+   339.8,
+   "deliverable. That's it. I didn't need to"
+  ],
+  [
+   341.6,
+   "prompt it any further. So, here's the"
+  ],
+  [
+   343.4,
+   "video."
+  ],
+  [
+   346.3,
+   ">> Sending money across borders shouldn't"
+  ],
+  [
+   348.4,
+   "cost you a fortune."
+  ],
+  [
+   350.4,
+   "Meet Wise, the international account"
+  ],
+  [
+   352.9,
+   "built for a world [music] without"
+  ],
+  [
+   354.4,
+   "borders."
+  ],
+  [
+   355.5,
+   "Hold and convert over 40 currencies at"
+  ],
+  [
+   357.8,
+   "the real mid-market exchange rate. No"
+  ],
+  [
+   360.4,
+   "hidden markups, no surprise fees. Just"
+  ],
+  [
+   363.1,
+   "money that [music] moves the way it"
+  ],
+  [
+   364.3,
+   "should."
+  ],
+  [
+   365.4,
+   "Send to family, pay suppliers, or get"
+  ],
+  [
+   367.8,
+   "paid like a local with your own account"
+  ],
+  [
+   369.9,
+   "details for up to nine currencies for up"
+  ],
+  [
+   372.2,
+   "to nine currencies. Spend anywhere with"
+  ],
+  [
+   375.2,
+   "the [music] Wise debit card and keep"
+  ],
+  [
+   376.9,
+   "every cent you save."
+  ],
+  [
+   378.8,
+   "From the everyday to the enterprise,"
+  ],
+  [
+   380.8,
+   "over 16 million people and businesses"
+  ],
+  [
+   383.5,
+   "already trust Wise with their money."
+  ],
+  [
+   385.1,
+   "[music]"
+  ],
+  [
+   386.0,
+   "One account, 40 plus currencies, zero"
+  ],
+  [
+   389.0,
+   "nonsense."
+  ],
+  [
+   390.2,
+   "Join them at wise.com [music]"
+  ],
+  [
+   391.8,
+   "and start sending money the smarter way."
+  ],
+  [
+   394.2,
+   "Yours for less."
+  ],
+  [
+   397.0,
+   ">> So, you can see how capable this model"
+  ],
+  [
+   399.0,
+   "is. The thing I like about JLM is it"
+  ],
+  [
+   401.4,
+   "requires very minimal hand-holding. It"
+  ],
+  [
+   403.6,
+   "just works right out of the box most of"
+  ],
+  [
+   405.2,
+   "the time and it has very few errors. By"
+  ],
+  [
+   407.8,
+   "the way, let me also hover over the"
+  ],
+  [
+   409.6,
+   "stats so you can see the tokens used and"
+  ],
+  [
+   412.1,
+   "the cash hit rate for just this one"
+  ],
+  [
+   414.0,
+   "prompt. So, it used roughly 100k tokens"
+  ],
+  [
+   416.7,
+   "and it took around 20 minutes to"
+  ],
+  [
+   418.5,
+   "complete. All right, next let's test how"
+  ],
+  [
+   420.5,
+   "good it is at generating 3D models. So,"
+  ],
+  [
+   422.8,
+   "I'm going to input this. Create a"
+  ],
+  [
+   424.6,
+   "beautiful 3D animated model of a V8"
+  ],
+  [
+   427.2,
+   "engine. Include a slider to show a"
+  ],
+  [
+   429.2,
+   "smooth transition from the fully"
+  ],
+  [
+   431.6,
+   "assembled engine into an exploded view"
+  ],
+  [
+   434.2,
+   "which shows the inner workings such as"
+  ],
+  [
+   436.1,
+   "pistons, spark plugs, valves, connecting"
+  ],
+  [
+   438.3,
+   "rods, and central crankshaft in motion."
+  ],
+  [
+   440.7,
+   "Use a single HTML file. All right, so it"
+  ],
+  [
+   443.0,
+   "worked for 13 minutes and in just one"
+  ],
+  [
+   445.5,
+   "prompt, here's what we got. Let's open"
+  ],
+  [
+   447.5,
+   "this index.html file and here is our V8"
+  ],
+  [
+   450.8,
+   "engine. Very nice. Let's explode this"
+  ],
+  [
+   453.8,
+   "and as you can see the explosion works."
+  ],
+  [
+   456.1,
+   "It's very nicely animated. We can even"
+  ],
+  [
+   458.6,
+   "like increase the engine speed to make"
+  ],
+  [
+   460.6,
+   "this even faster or decrease it. Really"
+  ],
+  [
+   463.5,
+   "cool. So, it's very capable at creating"
+  ],
+  [
+   466.0,
+   "3D models. Let me also show you the"
+  ],
+  [
+   468.6,
+   "tokens used. So, this was really quick"
+  ],
+  [
+   470.6,
+   "and lightweight and only used like"
+  ],
+  [
+   472.1,
+   "28,000 tokens plus the average cash hit"
+  ],
+  [
+   475.0,
+   "rate is 96% or here's an even trickier"
+  ],
+  [
+   478.2,
+   "example which Claude Fable could not"
+  ],
+  [
+   480.6,
+   "even get correct. Create a beautiful 3D"
+  ],
+  [
+   483.4,
+   "animated model of a traditional"
+  ],
+  [
+   485.0,
+   "mechanical watch including inner"
+  ],
+  [
+   487.3,
+   "workings such as the dials, hands, hour"
+  ],
+  [
+   489.3,
+   "markers, etc. Show the watch mechanism"
+  ],
+  [
+   491.9,
+   "in motion with the gears turning,"
+  ],
+  [
+   493.9,
+   "balance wheel oscillating, etc. etc."
+  ],
+  [
+   496.5,
+   "Let's see if it can handle this. All"
+  ],
+  [
+   497.9,
+   "right, so it proceeded to code this up."
+  ],
+  [
+   500.4,
+   "Now, creating a watch is a lot trickier,"
+  ],
+  [
+   502.4,
+   "so it did hit an error. I just pasted"
+  ],
+  [
+   504.8,
+   "the error back into here and then it"
+  ],
+  [
+   506.9,
+   "fixed the error and then I just wanted"
+  ],
+  [
+   508.7,
+   "to make it even more appealing, so I"
+  ],
+  [
+   510.4,
+   "wrote explode it further and allow me to"
+  ],
+  [
+   512.2,
+   "turn on or off layers, make it even more"
+  ],
+  [
+   514.9,
+   "visually impressive. And here is our"
+  ],
+  [
+   517.2,
+   "result. Let's explode this so can see"
+  ],
+  [
+   520.7,
+   "the individual components separated."
+  ],
+  [
+   522.7,
+   "Everything looks decent and the clock is"
+  ],
+  [
+   525.7,
+   "moving. The minute, hour, and second"
+  ],
+  [
+   528.1,
+   "hands are all correct plus the time"
+  ],
+  [
+   530.1,
+   "scale also looks correct. Now, let's"
+  ],
+  [
+   532.2,
+   "turn on or off certain layers. So, we"
+  ],
+  [
+   534.3,
+   "have the sapphire crystal. Let's turn"
+  ],
+  [
+   536.4,
+   "that off. Hands, so that works. Let's"
+  ],
+  [
+   538.9,
+   "try the dials and markers. That works."
+  ],
+  [
+   541.1,
+   "Let me get rid of this bulky metal case"
+  ],
+  [
+   543.8,
+   "over here so you can see the inner"
+  ],
+  [
+   545.8,
+   "components. All right, so the components"
+  ],
+  [
+   547.8,
+   "look like this. However, if I zoom into"
+  ],
+  [
+   550.2,
+   "the gears, here's where we start to see"
+  ],
+  [
+   552.2,
+   "some errors. So, you can see that I"
+  ],
+  [
+   554.3,
+   "guess some of these dials are moving."
+  ],
+  [
+   557.0,
+   "The others are not really moving plus"
+  ],
+  [
+   558.6,
+   "they're not really aligned. So, this is"
+  ],
+  [
+   560.3,
+   "an incredibly challenging prompt and"
+  ],
+  [
+   562.1,
+   "note that even Claude Fable 5 was not"
+  ],
+  [
+   564.5,
+   "able to get this correct. It was not"
+  ],
+  [
+   566.3,
+   "able to get the dials to align"
+  ],
+  [
+   568.1,
+   "completely. Nevertheless, still a very"
+  ],
+  [
+   570.0,
+   "impressive generation. I did not expect"
+  ],
+  [
+   572.0,
+   "it to get it 100% correct. Note that"
+  ],
+  [
+   575.1,
+   "here it used around 80,000 tokens with"
+  ],
+  [
+   577.8,
+   "an average cash hit rate of around 94%."
+  ],
+  [
+   580.8,
+   "Now, you don't have to use GLM 5.2"
+  ],
+  [
+   583.8,
+   "within Z Code. You can also use another"
+  ],
+  [
+   586.2,
+   "harness like Claude Code or Open Claude"
+  ],
+  [
+   588.3,
+   "or Hermes. So, let me also show you a"
+  ],
+  [
+   590.3,
+   "quick example of that. A lot of people"
+  ],
+  [
+   592.3,
+   "don't know this, but you can actually"
+  ],
+  [
+   593.6,
+   "use Claude Code or even Codex with"
+  ],
+  [
+   595.7,
+   "models other than Claude or GPT. I'll"
+  ],
+  [
+   598.4,
+   "link to this page in the description"
+  ],
+  [
+   600.0,
+   "below in case you want to link this to"
+  ],
+  [
+   602.0,
+   "Claude Code. So, what you need to do is"
+  ],
+  [
+   604.3,
+   "first of all sign up for a plan and then"
+  ],
+  [
+   606.0,
+   "use the API key and then install this"
+  ],
+  [
+   608.4,
+   "coding helper. So, I'm just going to"
+  ],
+  [
+   610.1,
+   "copy this line and then on my computer"
+  ],
+  [
+   612.1,
+   "I'm going to open command prompt and"
+  ],
+  [
+   613.8,
+   "then paste this in. And then afterwards"
+  ],
+  [
+   615.8,
+   "it gives you a ton of options. For"
+  ],
+  [
+   617.4,
+   "example, for API key you'll need to"
+  ],
+  [
+   619.8,
+   "input an API key if this is your first"
+  ],
+  [
+   621.8,
+   "time using it. So, let me paste this in"
+  ],
+  [
+   623.6,
+   "here and then press enter. Then"
+  ],
+  [
+   625.3,
+   "afterwards you would select the agentic"
+  ],
+  [
+   627.8,
+   "platform you want to configure. So, yes,"
+  ],
+  [
+   629.6,
+   "let's go with Claude Code and then you"
+  ],
+  [
+   631.6,
+   "just need to select the first option to"
+  ],
+  [
+   633.4,
+   "update Claude Code to use GLM instead."
+  ],
+  [
+   636.0,
+   "So, let's press enter and that's pretty"
+  ],
+  [
+   638.2,
+   "much it. So, you can either start Claude"
+  ],
+  [
+   640.1,
+   "Code or I would recommend exiting the"
+  ],
+  [
+   642.0,
+   "terminal and starting from scratch. Now,"
+  ],
+  [
+   643.9,
+   "there's one more step you need to do"
+  ],
+  [
+   645.3,
+   "which is if you click on how to switch"
+  ],
+  [
+   647.2,
+   "models down here you also need to"
+  ],
+  [
+   649.7,
+   "explicitly state like which GLM model to"
+  ],
+  [
+   652.7,
+   "use to replace Haiku, Sonnet, or Opus."
+  ],
+  [
+   655.6,
+   "And you would enter this in your Claude"
+  ],
+  [
+   657.4,
+   "settings.json file which is usually"
+  ],
+  [
+   659.6,
+   "located in your user folder. So, for"
+  ],
+  [
+   661.6,
+   "example, for me it's located over here."
+  ],
+  [
+   663.9,
+   "So, let me open this in VS Code or you"
+  ],
+  [
+   666.3,
+   "can also open this in Notepad or"
+  ],
+  [
+   668.5,
+   "whatever. And then we just need to copy"
+  ],
+  [
+   670.0,
+   "and paste in these four lines into this"
+  ],
+  [
+   671.8,
+   "environment field. So, let me just paste"
+  ],
+  [
+   673.7,
+   "it over here and fix the formatting and"
+  ],
+  [
+   676.4,
+   "then press control S to save this."
+  ],
+  [
+   678.3,
+   "That's pretty much it. So, afterwards if"
+  ],
+  [
+   680.4,
+   "I open up a terminal and then use Claude"
+  ],
+  [
+   682.7,
+   "Code, you can see that now I'm using GLM"
+  ],
+  [
+   685.2,
+   "5.2 as the model. Or if I type in"
+  ],
+  [
+   687.9,
+   "{slash} model, you can see that these"
+  ],
+  [
+   690.0,
+   "GLM models have now replaced the default"
+  ],
+  [
+   692.6,
+   "Claude models. So, that's how you can"
+  ],
+  [
+   694.5,
+   "use GLM in Claude code. If you prefer"
+  ],
+  [
+   697.2,
+   "Claude code instead of, you know, Z code"
+  ],
+  [
+   699.3,
+   "or some other agentic framework. Let's"
+  ],
+  [
+   701.4,
+   "try a quick example with Claude code."
+  ],
+  [
+   703.2,
+   "So, I'm going to write develop a ray"
+  ],
+  [
+   704.6,
+   "tracing simulation featuring one sphere,"
+  ],
+  [
+   706.5,
+   "one cube, and one pyramid. It should be"
+  ],
+  [
+   708.6,
+   "a blue sky with a checkered ground. Add"
+  ],
+  [
+   710.6,
+   "adjustable parameters like position,"
+  ],
+  [
+   712.8,
+   "reflectivity, roughness, transparency,"
+  ],
+  [
+   714.3,
+   "and other material properties for each"
+  ],
+  [
+   716.0,
+   "shape. The key here is do not use 3.js"
+  ],
+  [
+   719.1,
+   "or other external libraries. It needs to"
+  ],
+  [
+   721.7,
+   "code this up completely from scratch."
+  ],
+  [
+   724.1,
+   "So, this tests its understanding of"
+  ],
+  [
+   725.8,
+   "physics and lighting. AI agents can help"
+  ],
+  [
+   728.2,
+   "you do a ton of work. But, did you know"
+  ],
+  [
+   730.2,
+   "with the right tools, you can even use"
+  ],
+  [
+   732.0,
+   "them for content creation? That's where"
+  ],
+  [
+   734.3,
+   "Higgsfield, the sponsor of this video,"
+  ],
+  [
+   736.2,
+   "comes in. With Higgsfield MCP, you can"
+  ],
+  [
+   739.0,
+   "turn Claude Codex, Open Claude, Hermes,"
+  ],
+  [
+   741.8,
+   "or other agent systems into a full"
+  ],
+  [
+   744.1,
+   "creative production studio. You give it"
+  ],
+  [
+   746.4,
+   "one prompt, and it can help turn that"
+  ],
+  [
+   748.5,
+   "idea into images, videos, ads, marketing"
+  ],
+  [
+   751.2,
+   "concepts, and full creative workflows."
+  ],
+  [
+   753.8,
+   "What makes this so powerful is that"
+  ],
+  [
+   756.0,
+   "great AI content usually comes down to"
+  ],
+  [
+   758.2,
+   "great prompting. And Claude or other"
+  ],
+  [
+   760.0,
+   "agents are extremely good at"
+  ],
+  [
+   761.4,
+   "understanding what you mean, refining"
+  ],
+  [
+   763.4,
+   "your idea, and directing the right"
+  ],
+  [
+   765.4,
+   "creative steps. So, instead of manually"
+  ],
+  [
+   767.4,
+   "trying to write the perfect prompt,"
+  ],
+  [
+   769.0,
+   "Claude can act like your creative"
+  ],
+  [
+   770.6,
+   "director while Higgsfield handles the"
+  ],
+  [
+   773.0,
+   "actual generation. For example, with"
+  ],
+  [
+   775.3,
+   "Higgsfield MCP, you can connect"
+  ],
+  [
+   777.4,
+   "Higgsfield directly inside Claude. That"
+  ],
+  [
+   780.1,
+   "means Claude can plan the concept, write"
+  ],
+  [
+   782.4,
+   "the creative brief, and generate videos"
+  ],
+  [
+   784.4,
+   "through Higgsfield, and even place the"
+  ],
+  [
+   786.2,
+   "final assets into your working"
+  ],
+  [
+   787.8,
+   "directory. No switching tabs, no"
+  ],
+  [
+   790.0,
+   "creating prompts back and forth, and no"
+  ],
+  [
+   792.0,
+   "separate creative handoff. You can use"
+  ],
+  [
+   794.0,
+   "it for things like making launch videos,"
+  ],
+  [
+   796.1,
+   "creating UGC style ads, rebuilding viral"
+  ],
+  [
+   799.2,
+   "formats in your own brand, or even"
+  ],
+  [
+   801.4,
+   "building full marketing campaigns from"
+  ],
+  [
+   803.4,
+   "one thread. And if you want everything"
+  ],
+  [
+   805.5,
+   "in one place, Higgsfield supercomputer"
+  ],
+  [
+   808.0,
+   "gives you a full AI creative team inside"
+  ],
+  [
+   810.6,
+   "a single chat. You can choose Claude or"
+  ],
+  [
+   812.9,
+   "another agent as the brain and then let"
+  ],
+  [
+   815.1,
+   "it work with Higgsfield's creative"
+  ],
+  [
+   816.9,
+   "models like C Dance 2.0, Cinema Studio,"
+  ],
+  [
+   819.9,
+   "and Marketing Studio to go from idea to"
+  ],
+  [
+   822.5,
+   "finished deliverable. Whether you're"
+  ],
+  [
+   824.2,
+   "making ads, launch videos, or social"
+  ],
+  [
+   826.5,
+   "media content, Higgsfield is a"
+  ],
+  [
+   828.4,
+   "game-changer that will supercharge your"
+  ],
+  [
+   830.2,
+   "production workflow. Try today using the"
+  ],
+  [
+   832.6,
+   "link in the description below. All"
+  ],
+  [
+   834.4,
+   "right, so afterwards it proceeds to code"
+  ],
+  [
+   836.9,
+   "this up and it even spun it up in a"
+  ],
+  [
+   838.8,
+   "local server and then took a screenshot"
+  ],
+  [
+   841.2,
+   "to verify that everything works. Now,"
+  ],
+  [
+   843.6,
+   "this doesn't have vision capabilities by"
+  ],
+  [
+   845.4,
+   "default, so it's just using another tool"
+  ],
+  [
+   847.6,
+   "to verify that the interface is working."
+  ],
+  [
+   850.0,
+   "For example, that the sky is blue and"
+  ],
+  [
+   852.3,
+   "there's a checkered ground. And"
+  ],
+  [
+   853.6,
+   "afterwards, that was it. That took"
+  ],
+  [
+   855.0,
+   "around 20 minutes, but let's pull this"
+  ],
+  [
+   857.4,
+   "up and indeed we have a very beautiful"
+  ],
+  [
+   860.4,
+   "ray tracing simulation of these three"
+  ],
+  [
+   862.4,
+   "shapes built from scratch without 3.js"
+  ],
+  [
+   865.1,
+   "or any external libraries. Really"
+  ],
+  [
+   867.3,
+   "impressive. In fact, this loads even"
+  ],
+  [
+   869.7,
+   "better than what I got from Claude"
+  ],
+  [
+   871.3,
+   "Fable, which had some very weird latency"
+  ],
+  [
+   873.5,
+   "issues. Next, let's play around with all"
+  ],
+  [
+   875.4,
+   "these settings. So, the position of the"
+  ],
+  [
+   878.4,
+   "sphere works. The radius also works. And"
+  ],
+  [
+   882.1,
+   "then let's play with the reflectivity."
+  ],
+  [
+   883.8,
+   "So, decreasing this would make it"
+  ],
+  [
+   885.9,
+   "non-reflective. Increasing this would"
+  ],
+  [
+   887.7,
+   "make it super-reflective, as you can see"
+  ],
+  [
+   889.7,
+   "here. Let's also play with the"
+  ],
+  [
+   891.3,
+   "roughness. So, the roughness slider"
+  ],
+  [
+   893.2,
+   "works. Let's drag this all the way to"
+  ],
+  [
+   894.8,
+   "zero. And you can clearly see the other"
+  ],
+  [
+   897.5,
+   "shapes reflected in the sphere."
+  ],
+  [
+   899.9,
+   "Actually, let me set the color to white"
+  ],
+  [
+   902.3,
+   "and then let's increase the transparency"
+  ],
+  [
+   904.7,
+   "while also decreasing the reflectivity"
+  ],
+  [
+   907.4,
+   "to make this fully transparent. And then"
+  ],
+  [
+   909.3,
+   "I can play with the IOR settings like"
+  ],
+  [
+   911.3,
+   "this. So, everything just works. Very"
+  ],
+  [
+   913.6,
+   "cool. Let's also play with emissions."
+  ],
+  [
+   915.8,
+   "That just turns it brighter like a light"
+  ],
+  [
+   917.6,
+   "source. Interesting. Let's also play"
+  ],
+  [
+   920.0,
+   "with the cube settings. The position"
+  ],
+  [
+   921.7,
+   "sliders work. the size also works. Let's"
+  ],
+  [
+   924.3,
+   "also change the color. Let's make this"
+  ],
+  [
+   926.2,
+   "super reflective and zero roughness. And"
+  ],
+  [
+   928.8,
+   "then moving on to the pyramid, let's"
+  ],
+  [
+   930.9,
+   "also adjust the settings of this. So,"
+  ],
+  [
+   932.7,
+   "the pyramid also works. Let's change the"
+  ],
+  [
+   934.8,
+   "color to red and then let's make this"
+  ],
+  [
+   937.9,
+   "incredibly opaque. So, I'm going to drag"
+  ],
+  [
+   940.1,
+   "the reflectivity to zero, roughness all"
+  ],
+  [
+   942.4,
+   "the way to one, and then transparency to"
+  ],
+  [
+   944.5,
+   "zero. And then let me drag this closer"
+  ],
+  [
+   947.2,
+   "to the cube. So, if I view it like over"
+  ],
+  [
+   951.2,
+   "here, you can see all the physical"
+  ],
+  [
+   952.9,
+   "properties of these three shapes are"
+  ],
+  [
+   955.1,
+   "accurate. So, the sphere is completely"
+  ],
+  [
+   957.2,
+   "transparent, so I should not see any"
+  ],
+  [
+   958.8,
+   "reflections in the sphere. The pyramid"
+  ],
+  [
+   961.0,
+   "is completely opaque. The cube is"
+  ],
+  [
+   963.0,
+   "completely reflective, so I should see"
+  ],
+  [
+   965.4,
+   "the reflection of the sphere and the"
+  ],
+  [
+   967.1,
+   "pyramid within the cube. So, everything"
+  ],
+  [
+   969.3,
+   "is correct. Really cool. There's also"
+  ],
+  [
+   971.4,
+   "additional settings here like adjusting"
+  ],
+  [
+   973.4,
+   "the sun's setting. Very cool. And the"
+  ],
+  [
+   975.8,
+   "sun's elevation as well as the intensity"
+  ],
+  [
+   978.4,
+   "and the ambience. I can even adjust the"
+  ],
+  [
+   980.4,
+   "light color, so let's set this to"
+  ],
+  [
+   981.8,
+   "something like red, and indeed it turns"
+  ],
+  [
+   984.4,
+   "the light to red. And then I can even"
+  ],
+  [
+   986.0,
+   "change the sky color, so let's change"
+  ],
+  [
+   988.6,
+   "this to something like green, and that"
+  ],
+  [
+   991.0,
+   "works. I can change the checkered"
+  ],
+  [
+   993.0,
+   "background, so let's set this to"
+  ],
+  [
+   994.5,
+   "something like red. I can adjust the"
+  ],
+  [
+   996.4,
+   "checkered scale as well as the"
+  ],
+  [
+   998.4,
+   "reflectivity of the ground and even the"
+  ],
+  [
+   1000.4,
+   "camera distance and camera height. So,"
+  ],
+  [
+   1003.0,
+   "in just one prompt, zero shot, it was"
+  ],
+  [
+   1005.0,
+   "able to code this ray tracing simulation"
+  ],
+  [
+   1007.4,
+   "completely from scratch without any"
+  ],
+  [
+   1009.0,
+   "external libraries. And I actually like"
+  ],
+  [
+   1011.4,
+   "this a lot better than what I got from"
+  ],
+  [
+   1012.9,
+   "Claude Fable 5. Again, the thing I like"
+  ],
+  [
+   1014.9,
+   "about JLM 5.2 or even the previous JLM"
+  ],
+  [
+   1017.8,
+   "models is that everything just tends to"
+  ],
+  [
+   1019.9,
+   "work right out of the box. You have to"
+  ],
+  [
+   1021.5,
+   "do very minimal hand holding. It"
+  ],
+  [
+   1023.4,
+   "contains very few errors and if it does,"
+  ],
+  [
+   1025.5,
+   "you can often just fix it with one or"
+  ],
+  [
+   1026.9,
+   "two follow up prompts. All right, next"
+  ],
+  [
+   1028.7,
+   "let's test how good it is at music"
+  ],
+  [
+   1030.5,
+   "composition. So, first I'm going to get"
+  ],
+  [
+   1032.2,
+   "it to make a music interface. I'm going"
+  ],
+  [
+   1034.2,
+   "to get it to create a DAW with these"
+  ],
+  [
+   1035.9,
+   "instruments: piano, synth pluck,"
+  ],
+  [
+   1038.1,
+   "strings, drums, and bass. For each"
+  ],
+  [
+   1040.3,
+   "instrument, there should be a piano roll"
+  ],
+  [
+   1041.9,
+   "interface where I can drag and drop"
+  ],
+  [
+   1043.1,
+   "notes on the timeline. Each track should"
+  ],
+  [
+   1045.3,
+   "have pan, volume, and other standard"
+  ],
+  [
+   1047.0,
+   "settings. Add play, pause, and other"
+  ],
+  [
+   1048.8,
+   "settings, etc. All right, so it was able"
+  ],
+  [
+   1051.1,
+   "to code this up, no problem. I didn't"
+  ],
+  [
+   1053.1,
+   "even need to prompt it further. The"
+  ],
+  [
+   1054.6,
+   "previous model could also do this, so"
+  ],
+  [
+   1056.4,
+   "it's nothing impressive. What I really"
+  ],
+  [
+   1058.0,
+   "wanted to test is how good it is at"
+  ],
+  [
+   1060.2,
+   "composing music. So, next I put, \"By"
+  ],
+  [
+   1062.5,
+   "default, show a powerful, expressive"
+  ],
+  [
+   1064.8,
+   "32-bar song rich in complexity that"
+  ],
+  [
+   1067.4,
+   "would win a Grammy. Include effects,"
+  ],
+  [
+   1069.4,
+   "automation, proper panning for each"
+  ],
+  [
+   1070.9,
+   "track. Make sure everything is mastered"
+  ],
+  [
+   1073.0,
+   "well.\" So, it worked for 8 minutes and"
+  ],
+  [
+   1075.2,
+   "23 seconds. It composed a song with the"
+  ],
+  [
+   1077.9,
+   "full arc, including intro, verse,"
+  ],
+  [
+   1079.9,
+   "pre-chorus, chorus. And then afterwards,"
+  ],
+  [
+   1082.0,
+   "there were some alignment issues, so I"
+  ],
+  [
+   1084.3,
+   "wrote some notes on the piano roll are"
+  ],
+  [
+   1086.1,
+   "above the view. Add vertical scroll so I"
+  ],
+  [
+   1088.6,
+   "can scroll higher, and that's pretty"
+  ],
+  [
+   1090.3,
+   "much it. So, it worked for an additional"
+  ],
+  [
+   1092.4,
+   "34 seconds. So, let's open this up and"
+  ],
+  [
+   1094.7,
+   "play it. All right, here's our 32-bar"
+  ],
+  [
+   1097.1,
+   "Grammy-Award-winning song."
+  ],
+  [
+   1100.4,
+   ">> [music]"
+  ],
+  [
+   1107.6,
+   "[music]"
+  ],
+  [
+   1119.4,
+   "[music]"
+  ],
+  [
+   1125.3,
+   "[music]"
+  ],
+  [
+   1131.9,
+   "[music]"
+  ],
+  [
+   1138.4,
+   "[music]"
+  ],
+  [
+   1144.3,
+   "[music]"
+  ],
+  [
+   1152.2,
+   "[music]"
+  ],
+  [
+   1162.0,
+   "[music]"
+  ],
+  [
+   1167.9,
+   "[music]"
+  ],
+  [
+   1170.4,
+   ">> So, it's not bad. It definitely won't"
+  ],
+  [
+   1172.7,
+   "win a Grammy. It's still lacking in"
+  ],
+  [
+   1174.7,
+   "complexity. It did add some cool effects"
+  ],
+  [
+   1177.0,
+   "like reverb and delay. However, it"
+  ],
+  [
+   1179.6,
+   "didn't really auto pan the tracks like I"
+  ],
+  [
+   1181.4,
+   "prompted it to. It also did not add"
+  ],
+  [
+   1183.6,
+   "automation across the tracks. So, quite"
+  ],
+  [
+   1186.0,
+   "basic, but nevertheless still very"
+  ],
+  [
+   1187.6,
+   "impressive. This actually sounds very"
+  ],
+  [
+   1189.3,
+   "similar to the generation I got from"
+  ],
+  [
+   1191.5,
+   "Claude Fable 5. In fact, if you want to"
+  ],
+  [
+   1193.4,
+   "hear the generation from Fable, see this"
+  ],
+  [
+   1195.9,
+   "video. All right, next let's also see if"
+  ],
+  [
+   1198.3,
+   "it can create some complex mathematical"
+  ],
+  [
+   1201.2,
+   "animations using a package called Manim."
+  ],
+  [
+   1203.6,
+   "So, my prompt is create a beautiful"
+  ],
+  [
+   1205.0,
+   "Manim animation where four your circles"
+  ],
+  [
+   1206.9,
+   "draw a waterfall. Use rotating circles"
+  ],
+  [
+   1209.9,
+   "connected by vector arms with the end"
+  ],
+  [
+   1211.7,
+   "points tracing the butterfly's wings,"
+  ],
+  [
+   1213.4,
+   "body, and antenna, etc., etc. Save the"
+  ],
+  [
+   1216.4,
+   "output as MP4. The challenge here is I"
+  ],
+  [
+   1219.1,
+   "don't even have Manim installed on here."
+  ],
+  [
+   1221.8,
+   "So, it needs to also figure out how to"
+  ],
+  [
+   1223.9,
+   "install the package Manim first in order"
+  ],
+  [
+   1226.4,
+   "to create the animation. All right, so"
+  ],
+  [
+   1228.3,
+   "first it needs to set up the environment"
+  ],
+  [
+   1230.2,
+   "and download required packages like"
+  ],
+  [
+   1232.3,
+   "Manim, NumPy, SciPy, etc. These are all"
+  ],
+  [
+   1235.2,
+   "packages that are required to make the"
+  ],
+  [
+   1237.2,
+   "video. And then afterwards, it proceeded"
+  ],
+  [
+   1239.3,
+   "to create the animation. Plus, it also"
+  ],
+  [
+   1241.2,
+   "used its built-in image analysis tool to"
+  ],
+  [
+   1243.8,
+   "verify that the frames actually consist"
+  ],
+  [
+   1246.7,
+   "of a butterfly. It also was able to"
+  ],
+  [
+   1248.5,
+   "self-verify and catch some bugs along"
+  ],
+  [
+   1250.7,
+   "the way. Now, I didn't like the look of"
+  ],
+  [
+   1252.2,
+   "the butterfly too much, so I wrote make"
+  ],
+  [
+   1254.0,
+   "the butterfly more detailed with sharper"
+  ],
+  [
+   1255.9,
+   "top wings. Make sure everything is"
+  ],
+  [
+   1258.0,
+   "accurate. Also, for animations, make"
+  ],
+  [
+   1259.8,
+   "sure the circles and butterfly outline"
+  ],
+  [
+   1261.6,
+   "are visible. Make the circle outlines"
+  ],
+  [
+   1263.4,
+   "brighter because they were too dull"
+  ],
+  [
+   1264.8,
+   "before. So, it worked for another 22"
+  ],
+  [
+   1267.0,
+   "minutes. Keep in mind, a portion of this"
+  ],
+  [
+   1268.9,
+   "time is spent like just rendering the"
+  ],
+  [
+   1270.5,
+   "video. Here is what we got. So, indeed,"
+  ],
+  [
+   1273.2,
+   "this looks like a butterfly, kind of."
+  ],
+  [
+   1275.9,
+   "And here it's using 12 circles. So, it's"
+  ],
+  [
+   1278.7,
+   "a very basic butterfly shape. Here it's"
+  ],
+  [
+   1281.0,
+   "adding even more circles to make it even"
+  ],
+  [
+   1282.9,
+   "more intricate. And then here it's"
+  ],
+  [
+   1284.8,
+   "adding even more details. And finally,"
+  ],
+  [
+   1287.0,
+   "here even more details. And you know,"
+  ],
+  [
+   1289.3,
+   "this animation does look correct. So,"
+  ],
+  [
+   1291.4,
+   "overall, very impressive. All right,"
+  ],
+  [
+   1293.2,
+   "those were some of my tests using Z"
+  ],
+  [
+   1295.6,
+   "code. Next, let's also test it on some"
+  ],
+  [
+   1298.5,
+   "regular stuff using just the online chat"
+  ],
+  [
+   1300.8,
+   "interface. You can try this out for"
+  ],
+  [
+   1302.3,
+   "free. And at the top here is where you"
+  ],
+  [
+   1304.1,
+   "can select the latest GLM 5.2. Now, GLM"
+  ],
+  [
+   1307.5,
+   "does not have vision capabilities,"
+  ],
+  [
+   1309.5,
+   "unlike their competitor MiniMax M3,"
+  ],
+  [
+   1312.1,
+   "which is multimodal. So, it can still"
+  ],
+  [
+   1314.7,
+   "use external tools to analyze images,"
+  ],
+  [
+   1317.4,
+   "but it doesn't have like native image"
+  ],
+  [
+   1319.6,
+   "understanding. I'm going to try it on my"
+  ],
+  [
+   1321.5,
+   "classic test. So, I'm going to feed it"
+  ],
+  [
+   1323.0,
+   "this image, and there's a frog hidden"
+  ],
+  [
+   1325.0,
+   "somewhere in this image. I don't expect"
+  ],
+  [
+   1327.5,
+   "it to get it correct because it doesn't"
+  ],
+  [
+   1328.8,
+   "even have vision capabilities, but let's"
+  ],
+  [
+   1331.0,
+   "see how it does. So, I'm going to upload"
+  ],
+  [
+   1333.1,
+   "this frog image over here, and then ask"
+  ],
+  [
+   1335.4,
+   "it to find the frog hidden in this"
+  ],
+  [
+   1337.0,
+   "photo. I'm going to set it to max and"
+  ],
+  [
+   1339.1,
+   "deep think. All right, now it doesn't"
+  ],
+  [
+   1340.8,
+   "have vision capabilities, so it's"
+  ],
+  [
+   1342.8,
+   "actually using an external vision"
+  ],
+  [
+   1344.9,
+   "language model to analyze this image and"
+  ],
+  [
+   1347.8,
+   "then attempt to find the frog. And after"
+  ],
+  [
+   1350.2,
+   "like 10 minutes or so, here is the"
+  ],
+  [
+   1352.2,
+   "answer I got, which unfortunately is"
+  ],
+  [
+   1354.6,
+   "wrong. So, the frog is not here. All"
+  ],
+  [
+   1357.5,
+   "right, next let's also test it on its"
+  ],
+  [
+   1360.2,
+   "deep research capabilities. So, here the"
+  ],
+  [
+   1362.1,
+   "prompt is describe the molecular drivers"
+  ],
+  [
+   1364.3,
+   "of this type of leukemia, discuss all"
+  ],
+  [
+   1366.8,
+   "these different things, include relevant"
+  ],
+  [
+   1368.6,
+   "tables and visualizations. I'm going to"
+  ],
+  [
+   1371.0,
+   "set it to deep think and max. And also,"
+  ],
+  [
+   1374.1,
+   "I'm going to enable advanced search for"
+  ],
+  [
+   1376.8,
+   "more in-depth research. Let's press"
+  ],
+  [
+   1379.2,
+   "generate. All All here is what I got."
+  ],
+  [
+   1381.7,
+   "So, here's the intro paragraph. Here are"
+  ],
+  [
+   1383.8,
+   "the different sections. It gives me a"
+  ],
+  [
+   1385.2,
+   "nice table. And then we have"
+  ],
+  [
+   1386.8,
+   "constitutive kinase activity and"
+  ],
+  [
+   1388.6,
+   "downstream oncogenic signaling. It even"
+  ],
+  [
+   1390.8,
+   "gives me a nice flowchart. And then"
+  ],
+  [
+   1392.4,
+   "here, number two, evolution of targeted"
+  ],
+  [
+   1394.7,
+   "therapy. It was able to code up this"
+  ],
+  [
+   1396.6,
+   "really nice timeline, plus a very"
+  ],
+  [
+   1398.8,
+   "thorough table of all these different"
+  ],
+  [
+   1400.6,
+   "drugs, including their features,"
+  ],
+  [
+   1402.6,
+   "toxicities, etc. The next section is key"
+  ],
+  [
+   1404.9,
+   "trial endpoints at long-term follow-up."
+  ],
+  [
+   1407.4,
+   "The thing I like about GLM is it's no"
+  ],
+  [
+   1409.2,
+   "BS. It's very short and to the point."
+  ],
+  [
+   1411.8,
+   "And then afterwards, here are some"
+  ],
+  [
+   1413.2,
+   "resistance mechanisms. It's even able to"
+  ],
+  [
+   1415.1,
+   "code up this really nice web chart. And"
+  ],
+  [
+   1417.0,
+   "then here is a table on comparative"
+  ],
+  [
+   1419.3,
+   "resistance profile by mechanism class."
+  ],
+  [
+   1421.8,
+   "It's able to go super in-depth while"
+  ],
+  [
+   1423.9,
+   "being very concise. And then next"
+  ],
+  [
+   1426.2,
+   "section, we have survival outcomes. It"
+  ],
+  [
+   1428.4,
+   "has no problem coding up very nice"
+  ],
+  [
+   1430.1,
+   "tables and charts. And finally, we have"
+  ],
+  [
+   1432.7,
+   "clinical implications. So, definitely a"
+  ],
+  [
+   1434.8,
+   "very performant model for deep research."
+  ],
+  [
+   1437.2,
+   "All right, so those are some of my"
+  ],
+  [
+   1438.3,
+   "personal demos and where and how to use"
+  ],
+  [
+   1441.2,
+   "it. Again, there are various places you"
+  ],
+  [
+   1443.0,
+   "can try for free on their online chat"
+  ],
+  [
+   1445.4,
+   "platform, or you can also use their"
+  ],
+  [
+   1447.3,
+   "harness called Zcode, so you can work on"
+  ],
+  [
+   1449.6,
+   "multiple projects and multiple files on"
+  ],
+  [
+   1451.7,
+   "your computer. Or you can also connect"
+  ],
+  [
+   1453.4,
+   "this to other frameworks like Cloud Code"
+  ],
+  [
+   1456.0,
+   "or Openclaw or Hermes. Next, let's go"
+  ],
+  [
+   1458.1,
+   "over the specs of this. First of all, I"
+  ],
+  [
+   1460.2,
+   "love that this new GLM 5.2 now supports"
+  ],
+  [
+   1463.3,
+   "a 1 million token context window. This"
+  ],
+  [
+   1465.8,
+   "is like how much stuff you can put into"
+  ],
+  [
+   1467.4,
+   "your prompt at once. And a million"
+  ],
+  [
+   1469.1,
+   "tokens is like over 700,000 words or a"
+  ],
+  [
+   1472.2,
+   "small to medium-sized codebase. So, this"
+  ],
+  [
+   1474.1,
+   "can jam-pack a ton of information. What"
+  ],
+  [
+   1476.4,
+   "I also love about this is this has an"
+  ],
+  [
+   1478.6,
+   "MIT open-source license, which is very"
+  ],
+  [
+   1481.0,
+   "permissive. If you look at these"
+  ],
+  [
+   1482.8,
+   "benchmarks, here is where its"
+  ],
+  [
+   1484.5,
+   "performance is pretty damn insane. So,"
+  ],
+  [
+   1487.1,
+   "across these long autonomous coding task"
+  ],
+  [
+   1489.7,
+   "benchmarks like Frontier Suite or"
+  ],
+  [
+   1491.5,
+   "Post-Train Bench, you can see that GLM"
+  ],
+  [
+   1493.9,
+   "5.2 not only beats OpenAI's best model"
+  ],
+  [
+   1497.2,
+   "GPT-5.5,"
+  ],
+  [
+   1498.8,
+   "as well as Google's best model, Gemini"
+  ],
+  [
+   1500.6,
+   "3.1 Pro, by a huge margin. And it's"
+  ],
+  [
+   1503.3,
+   "edging very close to Claude's best"
+  ],
+  [
+   1505.6,
+   "model, Opus 4.8. That's pretty crazy"
+  ],
+  [
+   1508.8,
+   "considering that this is an open model."
+  ],
+  [
+   1510.6,
+   "Here are some other benchmarks for your"
+  ],
+  [
+   1512.7,
+   "reference. So, SweBench Pro, again, this"
+  ],
+  [
+   1515.2,
+   "even beats the best version of GPT and"
+  ],
+  [
+   1517.5,
+   "Gemini and is edging very close to the"
+  ],
+  [
+   1520.0,
+   "best Claude. Same with Terminal Bench."
+  ],
+  [
+   1522.1,
+   "And then here's the new kid in town"
+  ],
+  [
+   1523.5,
+   "called Deep Swe. They claim this is a"
+  ],
+  [
+   1525.1,
+   "more accurate measure of software"
+  ],
+  [
+   1526.9,
+   "engineering capabilities and as you can"
+  ],
+  [
+   1528.6,
+   "see, GLM-5.2 scores incredibly high at"
+  ],
+  [
+   1532.0,
+   "46.2. In fact, if you look at this"
+  ],
+  [
+   1534.5,
+   "official leaderboard by Deep Swe, this"
+  ],
+  [
+   1536.6,
+   "is by far the highest scoring open model"
+  ],
+  [
+   1539.0,
+   "out there. It's not even close. This"
+  ],
+  [
+   1541.4,
+   "benchmark called Humanity's Last Exam is"
+  ],
+  [
+   1543.3,
+   "also pretty noteworthy. So, this tests"
+  ],
+  [
+   1545.4,
+   "an AI model's knowledge on some really"
+  ],
+  [
+   1546.8,
+   "obscure scientific knowledge and again,"
+  ],
+  [
+   1549.0,
+   "it's even more knowledgeable than the"
+  ],
+  [
+   1550.6,
+   "best GPT and the best Gemini. That's how"
+  ],
+  [
+   1553.6,
+   "crazy this model is. The awesome thing"
+  ],
+  [
+   1555.5,
+   "is they actually revealed how they built"
+  ],
+  [
+   1557.6,
+   "this. So, they implemented some insane"
+  ],
+  [
+   1559.8,
+   "architecture tweaks to make this work."
+  ],
+  [
+   1561.6,
+   "First of all, this includes a design"
+  ],
+  [
+   1563.2,
+   "called index share, which basically"
+  ],
+  [
+   1565.0,
+   "reuses the same indexer across its"
+  ],
+  [
+   1567.4,
+   "sparse attention layers. And this"
+  ],
+  [
+   1569.2,
+   "effectively reduces the compute by 2.9"
+  ],
+  [
+   1571.9,
+   "times. This is a bit technical, but they"
+  ],
+  [
+   1573.8,
+   "also have this improved MTP layer, which"
+  ],
+  [
+   1576.5,
+   "increases its decoding length by up to"
+  ],
+  [
+   1578.9,
+   "20%, which also helps with generation"
+  ],
+  [
+   1581.4,
+   "efficiency. Now, at the time of this"
+  ],
+  [
+   1583.1,
+   "recording, some of the main independent"
+  ],
+  [
+   1585.1,
+   "leaderboards and benchmarks have still"
+  ],
+  [
+   1586.4,
+   "not added GLM-5.2 yet, but here are some"
+  ],
+  [
+   1589.3,
+   "that have. If you look at this"
+  ],
+  [
+   1590.9,
+   "leaderboard called Frontier Swe, you can"
+  ],
+  [
+   1593.4,
+   "see that GPT-5.2 is even Opus 4.8 level."
+  ],
+  [
+   1597.4,
+   "Across most of their leaderboards, it"
+  ],
+  [
+   1599.0,
+   "even beats GPT-5.5, which is insanely"
+  ],
+  [
+   1602.2,
+   "impressive. It's also great at front end"
+  ],
+  [
+   1604.9,
+   "and design. Here you can see that"
+  ],
+  [
+   1606.6,
+   "GLM-5.2 even beats Opus 4.8 in front end"
+  ],
+  [
+   1610.8,
+   "coding. Isn't that crazy? Note that"
+  ],
+  [
+   1612.9,
+   "Claude Fable 5, which is number one, is"
+  ],
+  [
+   1615.0,
+   "currently banned, so no one can even use"
+  ],
+  [
+   1616.8,
+   "it. Here's another leaderboard from"
+  ],
+  [
+   1618.6,
+   "Design Arena, and get this, GLM 5.2 even"
+  ],
+  [
+   1622.1,
+   "beats Claude Fable 5, as well as the"
+  ],
+  [
+   1624.5,
+   "rest of the other closed models in terms"
+  ],
+  [
+   1626.7,
+   "of front end and design. Here's another"
+  ],
+  [
+   1628.6,
+   "fun benchmark called Runescape bench,"
+  ],
+  [
+   1630.6,
+   "which tests how good an AI model is at"
+  ],
+  [
+   1632.4,
+   "playing Runescape. And here you can see"
+  ],
+  [
+   1634.5,
+   "it's by far the best open model out"
+  ],
+  [
+   1637.0,
+   "there. The rest of the open models are"
+  ],
+  [
+   1638.8,
+   "all the way down here. The awesome thing"
+  ],
+  [
+   1640.7,
+   "is they've released the models already."
+  ],
+  [
+   1642.7,
+   "They are fully open weights under the"
+  ],
+  [
+   1644.3,
+   "MIT license. So, if you click on this"
+  ],
+  [
+   1646.3,
+   "Hugging Face link, note that it's"
+  ],
+  [
+   1648.0,
+   "actually relatively small compared to"
+  ],
+  [
+   1649.9,
+   "other frontier models, which are over a"
+  ],
+  [
+   1651.4,
+   "trillion parameters like DeepSeek V4."
+  ],
+  [
+   1653.7,
+   "So, this one is only 753"
+  ],
+  [
+   1656.1,
+   "billion parameters. That being said,"
+  ],
+  [
+   1658.1,
+   "this is still pretty damn huge at 1.51"
+  ],
+  [
+   1661.5,
+   "terabytes in size. So, I mean, good luck"
+  ],
+  [
+   1664.2,
+   "running this at home unless you have a"
+  ],
+  [
+   1665.6,
+   "freaking data center in your basement."
+  ],
+  [
+   1667.4,
+   "So, it's not really meant for consumer"
+  ],
+  [
+   1669.1,
+   "devices, but here's the value of"
+  ],
+  [
+   1671.2,
+   "open-source AI models. If you've been"
+  ],
+  [
+   1673.7,
+   "following my channel, you should know"
+  ],
+  [
+   1675.3,
+   "that the other closed labs like"
+  ],
+  [
+   1677.2,
+   "Anthropic constantly gatekeep their"
+  ],
+  [
+   1679.3,
+   "models. They intentionally make it"
+  ],
+  [
+   1681.0,
+   "dumber for certain use cases, plus also"
+  ],
+  [
+   1683.4,
+   "the US government just outright banned"
+  ],
+  [
+   1685.3,
+   "the latest Claude model, so people can't"
+  ],
+  [
+   1687.1,
+   "even use it. But with open models like"
+  ],
+  [
+   1689.2,
+   "GLM or DeepSeek or Qwen, you don't need"
+  ],
+  [
+   1691.9,
+   "to be dependent on these other"
+  ],
+  [
+   1693.8,
+   "closed-source labs. The importance of"
+  ],
+  [
+   1696.0,
+   "open-source is that it brings the power"
+  ],
+  [
+   1698.2,
+   "of intelligence back to the people. You"
+  ],
+  [
+   1700.7,
+   "could potentially host this yourself."
+  ],
+  [
+   1703.0,
+   "This gives you ultimate sovereignty."
+  ],
+  [
+   1705.2,
+   "Another value of open-source is privacy."
+  ],
+  [
+   1708.1,
+   "So, for closed-source models, you're"
+  ],
+  [
+   1709.8,
+   "essentially sending data to their"
+  ],
+  [
+   1711.8,
+   "servers. If your messages contain some"
+  ],
+  [
+   1714.2,
+   "sensitive or confidential information,"
+  ],
+  [
+   1716.1,
+   "they potentially have access to it."
+  ],
+  [
+   1718.2,
+   "Whereas, if you host an open-source"
+  ],
+  [
+   1720.1,
+   "model locally and on prem, your data can"
+  ],
+  [
+   1722.7,
+   "stay where you control it. This is very"
+  ],
+  [
+   1725.3,
+   "important for things like legal"
+  ],
+  [
+   1727.0,
+   "documents, medical data, or government"
+  ],
+  [
+   1729.3,
+   "records, financial records, et cetera."
+  ],
+  [
+   1731.3,
+   "And of course, because the model is"
+  ],
+  [
+   1732.8,
+   "completely open weights, people can"
+  ],
+  [
+   1734.8,
+   "fine-tune it or make it better. You"
+  ],
+  [
+   1736.2,
+   "know, the community builds on top of"
+  ],
+  [
+   1738.0,
+   "this. That's why I'm such a big fan of"
+  ],
+  [
+   1739.6,
+   "open source. That's what makes open"
+  ],
+  [
+   1741.6,
+   "source so much more attractive and"
+  ],
+  [
+   1743.6,
+   "valuable compared to these other closed"
+  ],
+  [
+   1746.0,
+   "AI labs, which never share anything."
+  ],
+  [
+   1747.9,
+   "Anyway, that sums up my review of GLM"
+  ],
+  [
+   1751.0,
+   "5.2. Z AI has always been my favorite AI"
+  ],
+  [
+   1754.4,
+   "lab, and once again, they released an"
+  ],
+  [
+   1756.5,
+   "incredibly performant model that even"
+  ],
+  [
+   1758.8,
+   "beats the best GPT and the best Gemini"
+  ],
+  [
+   1761.0,
+   "on some benchmarks, and it's completely"
+  ],
+  [
+   1763.0,
+   "open. Let me know in the comments what"
+  ],
+  [
+   1764.6,
+   "you think of this. As always, I will be"
+  ],
+  [
+   1766.9,
+   "on the lookout for the top AI news and"
+  ],
+  [
+   1769.6,
+   "tools to share with you. So, if you"
+  ],
+  [
+   1771.5,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1773.4,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1775.6,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1778.2,
+   "happening in the world of AI every week."
+  ],
+  [
+   1780.0,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1782.4,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1784.7,
+   "up-to- date with all that's going on in"
+  ],
+  [
+   1787.0,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1789.7,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1791.6,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1793.6,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1795.6,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Get 10% off GLM coding plan",
    "links": [
     "https://z.ai/subscribe?im_ref=08823wwcsxyZRplUtW2z3Wn7UkuTChQrhyqt1M0&sharedid=&irpid=4934152&irgwc=1&afsrc=1&ic=JQJSQOIM0W"
    ],
-   "start": null,
-   "end": null,
+   "start": 605,
+   "end": 680,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Use the API key and then install this coding helper. So, I'm just going to copy this line and then on my computer I'm going to open command prompt and then paste this in. And then afterwards it gives you a ton of options. For example, for API key you'll need to input an API key if this is your first time using it. So, let me paste this in here and then press enter. Then afterwards you would select the agentic platform you want to configure. So, yes, let's go with Claude Code and then you just need to select the first option to update Claude Code to use GLM instead. So, let's press enter and that's pretty much it. So, you can either start Claude Code or I would recommend exiting the terminal and starting from scratch. Now, there's one more step you need to do which is if you click on how to switch models down here you also need to explicitly state like which GLM model to use to replace Haiku, Sonnet, or Opus. And you would enter this in your Claude settings.json file which is usually located in your user folder. So, for example, for me it's located over here. So, let me open this in VS Code or you can also open this in Notepad or whatever. And then we just need to copy and paste in these four lines into this environment field. So, let me just paste it over here and fix the formatting and then press control S to save this. That's pretty much it. So, afterwards if"
   },
   {
    "name": "Z Code",
    "links": [
     "https://zcode.z.ai/en"
    ],
-   "start": null,
-   "end": null,
+   "start": 66,
+   "end": 141,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Agentic frameworks or harnesses like Open Claw or Hermes or Claude Code. Or ZAI also has their own agentic framework called Z Code which you can download for free. It supports Mac, Windows, and Linux. And after you download that, it should look something like this. It's pretty much a Codex clone, actually. So, very similar to Codex and what I like about it is then you can set up multiple projects with each project being in a folder and it can work on multiple files within a project like this. All right, for the first task, let's make it super hard already. I'm going to get it to build a fully interactive 3D digital twin of Earth that has the following features. Allow users to zoom seamlessly from outer space down to individual city streets. When I hover over a city, the country's outline should be highlighted and there should be a pop-up displaying stats like area, population, GDP. Show a realistic Planet Earth with toggles for atmospheric cloud cover, flight traffic, day and night, and then night mode to show city streets. Make sure it loads efficiently on a regular web browser. I'm going to use GLM 5.2 and then set the thinking mode to max. Let's press run. All right, so it gave me an initial prototype, but there were some minor things that were not working. For example, the cloud cover and the country borders didn't work, so I just prompted"
   },
   {
    "name": "Online chat",
    "links": [
     "https://chat.z.ai/"
    ],
-   "start": null,
-   "end": null,
+   "start": 33,
+   "end": 108,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "You can try it for free using their online chat interface which I'll link to in the description below. It's just chat.z.ai and then at the top here is where you should be able to select the latest GLM 5.2. However, for all these top frontier models, they can already do simple stuff like drafting emails, summarizing things, even helping you write an essay. This is way too easy. In fact, if you use GLM 5.2 in the chat interface, it's not really doing it justice. To really unleash its full potential, you should try to use these frontier models with agentic frameworks or harnesses like Open Claw or Hermes or Claude Code. Or ZAI also has their own agentic framework called Z Code which you can download for free. It supports Mac, Windows, and Linux. And after you download that, it should look something like this. It's pretty much a Codex clone, actually. So, very similar to Codex and what I like about it is then you can set up multiple projects with each project being in a folder and it can work on multiple files within a project like this. All right, for the first task, let's make it super hard already. I'm going to get it to build a fully interactive 3D digital twin of Earth that has the following features. Allow users to zoom seamlessly from outer space down to individual city streets. When I hover over a city, the"
   },
   {
    "name": "How to add in Claude code",
    "links": [
     "https://docs.z.ai/devpack/quick-start"
    ],
-   "start": null,
-   "end": null,
+   "start": 66,
+   "end": 141,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Agentic frameworks or harnesses like Open Claw or Hermes or Claude Code. Or ZAI also has their own agentic framework called Z Code which you can download for free. It supports Mac, Windows, and Linux. And after you download that, it should look something like this. It's pretty much a Codex clone, actually. So, very similar to Codex and what I like about it is then you can set up multiple projects with each project being in a folder and it can work on multiple files within a project like this. All right, for the first task, let's make it super hard already. I'm going to get it to build a fully interactive 3D digital twin of Earth that has the following features. Allow users to zoom seamlessly from outer space down to individual city streets. When I hover over a city, the country's outline should be highlighted and there should be a pop-up displaying stats like area, population, GDP. Show a realistic Planet Earth with toggles for atmospheric cloud cover, flight traffic, day and night, and then night mode to show city streets. Make sure it loads efficiently on a regular web browser. I'm going to use GLM 5.2 and then set the thinking mode to max. Let's press run. All right, so it gave me an initial prototype, but there were some minor things that were not working. For example, the cloud cover and the country borders didn't work, so I just prompted"
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797693533,
+  "results": [
+   {
+    "does": "Subscription plan giving access to GLM models (GLM-5.4, GLM-5.3-Flash, GLM-5.2, and more) for AI coding in agentic platforms and IDEs like Claude Code, Cline, and OpenCode, from $18/month.",
+    "said": "Shows installing the GLM coding helper via command prompt: pastes the install line, inputs the API key, and selects Claude Code to update it to use GLM. Says you must then edit settings.json to explicitly state which GLM model replaces Haiku, Sonnet, or Opus.",
+    "category": "Coding",
+    "tags": [
+     "ai coding",
+     "subscription",
+     "glm",
+     "ide",
+     "agents",
+     "code generation"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Z.ai's official agent harness combining GLM-5.4 with leading AI coding agents to plan, code, review, and deploy; supports 20+ agent tools and lightweight iteration on small repos.",
+    "said": "Says Z Code is ZAI's free agentic framework for Mac, Windows, and Linux — a Codex clone where each project is a folder working on multiple files. Shows it building an interactive 3D digital twin of Earth with city pop-ups and cloud/flight/day-night toggles.",
+    "category": "Coding",
+    "tags": [
+     "agent harness",
+     "coding",
+     "glm-5.4",
+     "free",
+     "codex",
+     "projects"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Z.ai's AI chatbot and agent powered by GLM-5.3-Flash for building websites, writing code, handling long-horizon tasks, and instant answers.",
+    "said": "Says you can try GLM 5.2 free at chat.z.ai by selecting it at the top, but simple tasks like emails and summaries are too easy — chat doesn't do the model justice. Says to use agentic harnesses like Open Claw, Hermes, or Claude Code instead.",
+    "category": "LLM & Chat",
+    "tags": [
+     "chatbot",
+     "glm-5.2",
+     "free",
+     "ai assistant",
+     "chat",
+     "glm-5.3-flash"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Z.AI developer documentation quick-start for adding GLM models to Claude Code, including Coding Plan-exclusive Vision and Web Search MCP servers for mockups, screenshots, and docs.",
+    "said": "Says to unleash GLM 5.2's full potential, use agentic harnesses like Open Claw, Hermes, or Claude Code. Shows ZAI's free Z Code (Mac/Windows/Linux), a Codex clone with per-project folders, tasked to build an interactive 3D digital twin of Earth.",
+    "category": "Coding",
+    "tags": [
+     "documentation",
+     "claude code",
+     "glm",
+     "quick-start",
+     "mcp server",
+     "coding plan"
+    ],
+    "access": "freemium"
+   }
+  ]
+ }
 }

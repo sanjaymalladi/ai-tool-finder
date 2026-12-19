@@ -69,8 +69,2853 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/GUEE9OA4keo/hqdefault.jpg",
  "view_count": 105653,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "Anthropic just released their latest and"
+  ],
+  [
+   2.5,
+   "best model, Claude Fable 5. And get"
+  ],
+  [
+   5.4,
+   "this, it's even more powerful than their"
+  ],
+  [
+   7.7,
+   "mythos preview model, which they"
+  ],
+  [
+   9.3,
+   "previously said was too dangerous to"
+  ],
+  [
+   11.4,
+   "release. So, in this video, I'm going to"
+  ],
+  [
+   13.2,
+   "go over all the impressive things that"
+  ],
+  [
+   15.2,
+   "Fable 5 can do, plus its limitations,"
+  ],
+  [
+   18.1,
+   "and also go over its specs and pricing"
+  ],
+  [
+   20.3,
+   "and benchmarks and how it compares to"
+  ],
+  [
+   22.0,
+   "the other leading models. Let's jump"
+  ],
+  [
+   24.2,
+   "right in. Thanks to HubSpot for"
+  ],
+  [
+   25.9,
+   "sponsoring this video. Instead of just"
+  ],
+  [
+   27.8,
+   "talking about benchmarks, let's start"
+  ],
+  [
+   29.2,
+   "with a really challenging test that no"
+  ],
+  [
+   31.0,
+   "AI model has gotten correct so far. I'm"
+  ],
+  [
+   33.3,
+   "going to feed Claude this image. There's"
+  ],
+  [
+   35.6,
+   "a frog hidden somewhere in this image."
+  ],
+  [
+   38.0,
+   "If you don't want me to spoil the"
+  ],
+  [
+   39.0,
+   "answer, feel free to pause it right now"
+  ],
+  [
+   41.4,
+   "and look for the frog first. All right,"
+  ],
+  [
+   43.2,
+   "so I'm going to drop it in here and then"
+  ],
+  [
+   45.5,
+   "ask it to find and circle the frog"
+  ],
+  [
+   47.6,
+   "that's hidden in this photo. I'm going"
+  ],
+  [
+   49.3,
+   "to set the effort to Fable 5 Max and"
+  ],
+  [
+   52.5,
+   "then press run. You know, wouldn't it be"
+  ],
+  [
+   54.3,
+   "funny if I was just trolling and there's"
+  ],
+  [
+   55.7,
+   "actually no frog in this image, but"
+  ],
+  [
+   57.6,
+   "y'all are just staring at this trying to"
+  ],
+  [
+   59.4,
+   "find the frog? But no, there's actually"
+  ],
+  [
+   61.8,
+   "a frog in this image. All right, let me"
+  ],
+  [
+   63.7,
+   "expand its thinking process so you can"
+  ],
+  [
+   65.4,
+   "see how it did this. So, it's actually"
+  ],
+  [
+   68.0,
+   "zooming into different quadrants to"
+  ],
+  [
+   70.3,
+   "locate the frog. So, it first splits the"
+  ],
+  [
+   72.6,
+   "image into different sections and then"
+  ],
+  [
+   74.7,
+   "it's inspecting each region and then it"
+  ],
+  [
+   77.3,
+   "spotted a brown frog at exactly these"
+  ],
+  [
+   79.8,
+   "coordinates and it drew a red circle"
+  ],
+  [
+   81.8,
+   "around the frog. That's pretty much it."
+  ],
+  [
+   83.7,
+   "So, if we expand this, you can see that"
+  ],
+  [
+   86.4,
+   "indeed it has circled the frog"
+  ],
+  [
+   89.0,
+   "correctly. Oh my goodness. Let me expand"
+  ],
+  [
+   92.0,
+   "this image for you so you can see that"
+  ],
+  [
+   94.1,
+   "the frog is indeed over here. Here is"
+  ],
+  [
+   97.4,
+   "its head and here are its hind legs."
+  ],
+  [
+   100.2,
+   "This is the first model ever to actually"
+  ],
+  [
+   102.8,
+   "get this prompt correct. So, it looks"
+  ],
+  [
+   104.7,
+   "like I need to make an even harder photo"
+  ],
+  [
+   106.6,
+   "for the next model. Now, the strength of"
+  ],
+  [
+   110.2,
+   "Claude Fable and even the top Opus"
+  ],
+  [
+   112.4,
+   "models isn't just getting it to answer"
+  ],
+  [
+   114.8,
+   "simple questions in the Claude"
+  ],
+  [
+   116.6,
+   "interface, but they're actually designed"
+  ],
+  [
+   119.0,
+   "to do really well at agentic coding. So,"
+  ],
+  [
+   121.5,
+   "what I'm going to do instead of just"
+  ],
+  [
+   123.0,
+   "using the regular Claude chat is to use"
+  ],
+  [
+   125.3,
+   "Claude code. So, this is just the Claude"
+  ],
+  [
+   127.7,
+   "code desktop app, which you can download"
+  ],
+  [
+   129.8,
+   "for free, and let's try this prompt."
+  ],
+  [
+   133.0,
+   "\"Develop a ray tracing simulation"
+  ],
+  [
+   135.0,
+   "featuring one sphere, one cube, and one"
+  ],
+  [
+   137.1,
+   "pyramid. The environment is a blue sky"
+  ],
+  [
+   138.9,
+   "with a checkered ground. Add adjustable"
+  ],
+  [
+   141.0,
+   "parameters such as position,"
+  ],
+  [
+   142.3,
+   "reflectivity, roughness, transparency,"
+  ],
+  [
+   144.2,
+   "and other material properties for each"
+  ],
+  [
+   146.2,
+   "shape. Put everything in a standalone"
+  ],
+  [
+   147.8,
+   "HTML file, but the most important part"
+  ],
+  [
+   150.9,
+   "is this. Do not use 3.js or other"
+  ],
+  [
+   154.1,
+   "external libraries.\" It needs to code up"
+  ],
+  [
+   157.2,
+   "this entire ray tracing simulation from"
+  ],
+  [
+   159.8,
+   "scratch itself. This tests its"
+  ],
+  [
+   162.0,
+   "underlying understanding of physics and"
+  ],
+  [
+   164.5,
+   "lighting. I'm just going to set this to"
+  ],
+  [
+   166.2,
+   "fable high, and then press enter and see"
+  ],
+  [
+   168.8,
+   "what that gives us. All right, so in one"
+  ],
+  [
+   170.6,
+   "shot it already gave me a pretty"
+  ],
+  [
+   172.4,
+   "decent-looking simulation, but it was"
+  ],
+  [
+   175.0,
+   "kind of laggy, so I prompted it further."
+  ],
+  [
+   177.3,
+   "\"It works well, but there's some"
+  ],
+  [
+   178.7,
+   "latency. Can you make this even more"
+  ],
+  [
+   180.7,
+   "efficient on a web browser?\" And then it"
+  ],
+  [
+   182.7,
+   "continued to add some more latency"
+  ],
+  [
+   185.6,
+   "optimizations, and that's it. In just"
+  ],
+  [
+   188.2,
+   "two prompts, here's what we got. Let me"
+  ],
+  [
+   190.2,
+   "open this in a new browser, and let's"
+  ],
+  [
+   192.6,
+   "test this out. So, I can indeed drag"
+  ],
+  [
+   195.1,
+   "around the simulation, and there is like"
+  ],
+  [
+   197.4,
+   "a few milliseconds of latency before it"
+  ],
+  [
+   199.7,
+   "renders the full simulation. Let's play"
+  ],
+  [
+   202.4,
+   "with the sphere first. Let's drag these"
+  ],
+  [
+   204.6,
+   "position sliders. All right, so these"
+  ],
+  [
+   207.6,
+   "position sliders work. Let's also change"
+  ],
+  [
+   210.7,
+   "the color to white. Radius also works,"
+  ],
+  [
+   214.4,
+   "very nice. And let's change the"
+  ],
+  [
+   216.3,
+   "reflectivity to full reflectiveness, and"
+  ],
+  [
+   218.9,
+   "as you can see, now it's super"
+  ],
+  [
+   220.6,
+   "reflective, so that works. Let's change"
+  ],
+  [
+   223.1,
+   "the roughness. That also works, very"
+  ],
+  [
+   225.6,
+   "nice. Let's decrease the roughness back"
+  ],
+  [
+   227.8,
+   "to zero, and let's increase the"
+  ],
+  [
+   230.1,
+   "transparency all the way to one and"
+  ],
+  [
+   233.6,
+   "reflectivity to zero. So, now this is"
+  ],
+  [
+   235.9,
+   "fully transparent. Very nice. And then,"
+  ],
+  [
+   238.6,
+   "let's also change the IOR, which does"
+  ],
+  [
+   241.4,
+   "this. So, all these settings work. Very"
+  ],
+  [
+   244.2,
+   "nice. Next, let's move on to the cube."
+  ],
+  [
+   246.1,
+   "So, let me also adjust the position of"
+  ],
+  [
+   248.7,
+   "the cube. So, these settings work. And"
+  ],
+  [
+   250.8,
+   "actually, what I'm going to do is for"
+  ],
+  [
+   252.8,
+   "the sphere, I'm going to set this to"
+  ],
+  [
+   255.6,
+   "incredibly reflective, so we can see the"
+  ],
+  [
+   258.1,
+   "reflection of the cube within the sphere"
+  ],
+  [
+   260.6,
+   "to make sure that the reflections are"
+  ],
+  [
+   262.4,
+   "also correct. All right. So, let's set"
+  ],
+  [
+   264.8,
+   "the color of the cube to like red, for"
+  ],
+  [
+   266.9,
+   "example. And as you can see, the"
+  ],
+  [
+   268.6,
+   "reflection of the cube on the sphere is"
+  ],
+  [
+   271.0,
+   "also changed to red. Let's also increase"
+  ],
+  [
+   273.8,
+   "the reflectivity. So, reflectivity"
+  ],
+  [
+   276.0,
+   "works. Let's increase the roughness."
+  ],
+  [
+   278.2,
+   "Roughness also works. And let's set this"
+  ],
+  [
+   281.1,
+   "cube to white, actually. And then, let's"
+  ],
+  [
+   283.3,
+   "also play with the transparency and the"
+  ],
+  [
+   286.3,
+   "IOR settings. So, that also works. Very"
+  ],
+  [
+   289.5,
+   "nice. And as you can see, the changes"
+  ],
+  [
+   291.8,
+   "are also applied to the reflection on"
+  ],
+  [
+   294.4,
+   "the sphere. So, everything works. Final"
+  ],
+  [
+   296.3,
+   "test, let's also make sure that the"
+  ],
+  [
+   297.9,
+   "pyramid works. So, we can change like"
+  ],
+  [
+   300.2,
+   "the base width. Very nice, as well as"
+  ],
+  [
+   302.7,
+   "the height and the rotation. And all the"
+  ],
+  [
+   306.0,
+   "reflections within the shapes also work."
+  ],
+  [
+   308.8,
+   "Very nice. And then finally, for"
+  ],
+  [
+   310.6,
+   "environment, let's see what this does."
+  ],
+  [
+   312.5,
+   "There's also all these different"
+  ],
+  [
+   313.8,
+   "settings, for example, changing the"
+  ],
+  [
+   315.7,
+   "sun's position. Very cool. Also, the"
+  ],
+  [
+   318.7,
+   "checker size. Wow. And then also, the"
+  ],
+  [
+   321.6,
+   "ground reflect. So, I mean, it pretty"
+  ],
+  [
+   323.9,
+   "much aced this simulation. And it only"
+  ],
+  [
+   325.8,
+   "took it like one or two prompts. Notice"
+  ],
+  [
+   327.7,
+   "that here, after each round, it's also"
+  ],
+  [
+   329.8,
+   "automatically verifying its fixes and"
+  ],
+  [
+   332.2,
+   "testing it in the browser to make sure"
+  ],
+  [
+   334.0,
+   "everything works. And if it catches"
+  ],
+  [
+   335.9,
+   "anything, it's going to fix those"
+  ],
+  [
+   336.9,
+   "errors, as well. So, this is incredibly"
+  ],
+  [
+   339.0,
+   "robust. However, it does tend to take up"
+  ],
+  [
+   341.3,
+   "way more tokens because it's auto"
+  ],
+  [
+   343.2,
+   "verifying everything. All right, that"
+  ],
+  [
+   345.0,
+   "was too easy. So, next, let's try this."
+  ],
+  [
+   348.4,
+   "Build a fully interactive 3D digital"
+  ],
+  [
+   351.0,
+   "twin of Earth with the following"
+  ],
+  [
+   352.4,
+   "features. Allow users to zoom seamlessly"
+  ],
+  [
+   354.8,
+   "from outer space down into individual"
+  ],
+  [
+   357.0,
+   "city streets. Now, GPT-5.5 can already"
+  ],
+  [
+   360.2,
+   "do this, so that's not too impressive."
+  ],
+  [
+   362.1,
+   "Here are some even more challenging"
+  ],
+  [
+   364.0,
+   "features. When I hover over a country,"
+  ],
+  [
+   366.6,
+   "the country's outline should be"
+  ],
+  [
+   368.2,
+   "highlighted, and there should be a"
+  ],
+  [
+   369.6,
+   "pop-up displaying stats like area,"
+  ],
+  [
+   371.5,
+   "population, and GDP. All right. Plus, we"
+  ],
+  [
+   374.4,
+   "got to add more features to really test"
+  ],
+  [
+   376.2,
+   "the hell out of it, so let's also"
+  ],
+  [
+   378.1,
+   "include toggles for atmospheric cloud"
+  ],
+  [
+   380.5,
+   "cover, flight traffic, and day and night"
+  ],
+  [
+   383.5,
+   "toggles. Night mode should show city"
+  ],
+  [
+   386.5,
+   "lights. Use publicly available assets"
+  ],
+  [
+   389.4,
+   "and layers if needed. Make sure it loads"
+  ],
+  [
+   391.5,
+   "efficiently on a regular web browser."
+  ],
+  [
+   393.7,
+   "Let's press run. All right, that's"
+  ],
+  [
+   395.7,
+   "pretty much it. In just one prompt, I"
+  ],
+  [
+   397.8,
+   "didn't really need to prompt it further."
+  ],
+  [
+   399.6,
+   "Here's what we got. Now, let me open"
+  ],
+  [
+   401.2,
+   "this up in full screen. Perfect. Now, if"
+  ],
+  [
+   403.2,
+   "we hover over any country, you can see"
+  ],
+  [
+   405.9,
+   "the country's outline is highlighted,"
+  ],
+  [
+   408.1,
+   "plus it gives us the various stats like"
+  ],
+  [
+   410.3,
+   "population, area, GDP, et cetera. And"
+  ],
+  [
+   412.8,
+   "then, here's another example. All of"
+  ],
+  [
+   415.1,
+   "these just work right out of the box."
+  ],
+  [
+   417.0,
+   "Very nice. Now, let me toggle off the"
+  ],
+  [
+   419.4,
+   "country borders, and next, let's toggle"
+  ],
+  [
+   422.0,
+   "on cloud cover and see what that does."
+  ],
+  [
+   424.1,
+   "As you can see, it has added some cloud"
+  ],
+  [
+   426.5,
+   "cover to our planet Earth. Next, let's"
+  ],
+  [
+   429.3,
+   "also add flight traffic and see what"
+  ],
+  [
+   431.3,
+   "that does. Wow, this is super cool. So,"
+  ],
+  [
+   433.5,
+   "notice that it's like adding these"
+  ],
+  [
+   435.8,
+   "flight trails across the planet. And"
+  ],
+  [
+   438.1,
+   "then, let's also turn on place labels,"
+  ],
+  [
+   440.3,
+   "so you can see the names of all these"
+  ],
+  [
+   442.4,
+   "different countries and where the"
+  ],
+  [
+   443.8,
+   "flights are coming from. So, it's able"
+  ],
+  [
+   445.3,
+   "to accurately label all the countries."
+  ],
+  [
+   447.8,
+   "All right, next, let me turn off flight"
+  ],
+  [
+   449.4,
+   "traffic and place labels, and then, for"
+  ],
+  [
+   451.3,
+   "this day-night terminator, if I turn"
+  ],
+  [
+   453.9,
+   "this on, then it basically divides the"
+  ],
+  [
+   456.0,
+   "Earth into day and night. Or, if I turn"
+  ],
+  [
+   458.7,
+   "this off, and I turn on night mode, then"
+  ],
+  [
+   460.7,
+   "it just turns the entire Earth into"
+  ],
+  [
+   462.9,
+   "night mode. And you can like zoom in and"
+  ],
+  [
+   464.8,
+   "even see the city lights. All right,"
+  ],
+  [
+   467.1,
+   "next let's zoom way in to somewhere like"
+  ],
+  [
+   470.4,
+   "Tokyo, I think. And indeed, it allows me"
+  ],
+  [
+   473.0,
+   "to zoom way in to like this city street"
+  ],
+  [
+   476.2,
+   "view. Really cool. So, in just one"
+  ],
+  [
+   478.2,
+   "prompt, it's able to generate this super"
+  ],
+  [
+   481.2,
+   "realistic digital twin of Earth with"
+  ],
+  [
+   483.5,
+   "cloud cover, flight traffic, day and"
+  ],
+  [
+   485.8,
+   "night toggles, even country stats and"
+  ],
+  [
+   488.2,
+   "labels. This is incredibly complicated"
+  ],
+  [
+   490.7,
+   "to build in just one prompt, but Fable"
+  ],
+  [
+   493.1,
+   "was able to ace this. Very impressive."
+  ],
+  [
+   495.9,
+   "You've probably heard of how AI tools"
+  ],
+  [
+   497.7,
+   "are transforming marketing, but if"
+  ],
+  [
+   499.3,
+   "you're not sure how to actually use them"
+  ],
+  [
+   501.1,
+   "to build real campaigns without hiring"
+  ],
+  [
+   503.3,
+   "developers, this is the ebook for you."
+  ],
+  [
+   505.8,
+   "Check out Master Claude Code for"
+  ],
+  [
+   507.9,
+   "Marketing: Four Workflows Plus 12"
+  ],
+  [
+   510.0,
+   "Prompts to Ship Campaigns Fast by"
+  ],
+  [
+   512.0,
+   "HubSpot. This bundle includes four"
+  ],
+  [
+   514.3,
+   "workflows that are like a cheat code for"
+  ],
+  [
+   516.7,
+   "building and deploying entire marketing"
+  ],
+  [
+   518.9,
+   "campaigns from your terminal. You'll"
+  ],
+  [
+   520.8,
+   "learn how to conduct research, craft"
+  ],
+  [
+   523.3,
+   "differentiated positioning, build"
+  ],
+  [
+   525.2,
+   "interactive lead magnets, and deploy"
+  ],
+  [
+   527.5,
+   "landing pages, all without writing a"
+  ],
+  [
+   529.5,
+   "single line of code yourself. You get 12"
+  ],
+  [
+   532.3,
+   "ready-to-use prompts to help you unlock"
+  ],
+  [
+   535.1,
+   "Claude Code's full potential for"
+  ],
+  [
+   537.0,
+   "marketing tasks, from researching"
+  ],
+  [
+   538.8,
+   "competitors to writing email sequences"
+  ],
+  [
+   541.0,
+   "that actually convert. Use them to"
+  ],
+  [
+   542.7,
+   "eliminate the guesswork and get"
+  ],
+  [
+   544.3,
+   "high-quality outputs faster. My favorite"
+  ],
+  [
+   546.6,
+   "one is this one-shot landing page"
+  ],
+  [
+   548.7,
+   "builder workflow. It shows you how to go"
+  ],
+  [
+   550.9,
+   "from positioning to a fully deployed"
+  ],
+  [
+   553.6,
+   "landing page in a single session,"
+  ],
+  [
+   555.6,
+   "complete with distinctive design, mobile"
+  ],
+  [
+   557.7,
+   "responsiveness, and clear conversion"
+  ],
+  [
+   559.6,
+   "paths. You can access all of this for"
+  ],
+  [
+   562.2,
+   "free using the link in the description"
+  ],
+  [
+   564.2,
+   "below. This resource was made by"
+  ],
+  [
+   566.2,
+   "HubSpot, the sponsor of this video. All"
+  ],
+  [
+   568.9,
+   "right, next let's see how good it is at"
+  ],
+  [
+   570.8,
+   "reconstructing a 3D scene from just"
+  ],
+  [
+   573.9,
+   "reference image. So, I'm going to input"
+  ],
+  [
+   575.9,
+   "this image, which is really complicated"
+  ],
+  [
+   577.7,
+   "with a ton of office desks and items and"
+  ],
+  [
+   580.3,
+   "people. None of the other top models out"
+  ],
+  [
+   582.5,
+   "there could really code this up well."
+  ],
+  [
+   584.5,
+   "I'm going to feed this into Claude Code"
+  ],
+  [
+   587.0,
+   "and then get it to create a beautiful 3D"
+  ],
+  [
+   589.6,
+   "animated scene from this image. Use a"
+  ],
+  [
+   592.2,
+   "single HTML file. All right, here's what"
+  ],
+  [
+   594.9,
+   "I got. It did code up something pretty"
+  ],
+  [
+   597.3,
+   "nice, but the tables and the desks"
+  ],
+  [
+   599.8,
+   "weren't really aligned with the input"
+  ],
+  [
+   601.9,
+   "image, so I wrote, \"Make sure the desks,"
+  ],
+  [
+   604.2,
+   "items, and people are aligned exactly"
+  ],
+  [
+   606.5,
+   "like the reference image.\" And then it"
+  ],
+  [
+   608.4,
+   "proceeded to code this up further, and"
+  ],
+  [
+   610.6,
+   "then it tried to verify everything"
+  ],
+  [
+   612.6,
+   "itself, and it also fixed some bugs,"
+  ],
+  [
+   615.4,
+   "apparently. And that was it. So, I only"
+  ],
+  [
+   618.0,
+   "used two prompts on this, and here's the"
+  ],
+  [
+   620.0,
+   "result. Now, if you compare this with"
+  ],
+  [
+   621.8,
+   "the original image, then there's still"
+  ],
+  [
+   624.0,
+   "some discrepancies. So, the center table"
+  ],
+  [
+   626.6,
+   "with the rows of three chairs, that's"
+  ],
+  [
+   629.1,
+   "correct, but the rest of the desks"
+  ],
+  [
+   631.6,
+   "aren't really aligned properly with the"
+  ],
+  [
+   633.6,
+   "original image. So, you know, this human"
+  ],
+  [
+   636.2,
+   "should not really be here. There should"
+  ],
+  [
+   638.0,
+   "be more desks. And then it decided to"
+  ],
+  [
+   640.2,
+   "add this random space here, which is not"
+  ],
+  [
+   642.6,
+   "correct. So, it's not perfectly aligned"
+  ],
+  [
+   645.1,
+   "with what I have in the original image."
+  ],
+  [
+   647.6,
+   "So, I would say this generation is a"
+  ],
+  [
+   649.7,
+   "fail. However, if you compare this to"
+  ],
+  [
+   652.8,
+   "the generation from GPT-5.5, then it"
+  ],
+  [
+   655.8,
+   "does look a lot better and more"
+  ],
+  [
+   658.0,
+   "coherent. For GPT-5.5, there's just a"
+  ],
+  [
+   660.7,
+   "lot of disconnected pieces, whereas this"
+  ],
+  [
+   663.5,
+   "one from Fable has overall fewer errors."
+  ],
+  [
+   666.7,
+   "Next, here's one of my classic tests to"
+  ],
+  [
+   668.9,
+   "see how good it is at music composition."
+  ],
+  [
+   671.7,
+   "First, I'm going to get it to make a DAW"
+  ],
+  [
+   673.9,
+   "interface with these instruments: a"
+  ],
+  [
+   675.7,
+   "piano, synth pluck, strings, drums, and"
+  ],
+  [
+   677.9,
+   "bass. For each instrument, there should"
+  ],
+  [
+   679.7,
+   "be a piano roll interface where I can"
+  ],
+  [
+   681.4,
+   "drag and drop notes on the timeline."
+  ],
+  [
+   683.1,
+   "Each track should have pan, volume, and"
+  ],
+  [
+   685.4,
+   "other standard settings. Add play,"
+  ],
+  [
+   687.3,
+   "pause, and other settings. So, let's"
+  ],
+  [
+   689.2,
+   "click run first, and with just one"
+  ],
+  [
+   691.0,
+   "prompt, it did give me a fully working"
+  ],
+  [
+   693.0,
+   "DAW with five tracks and all these"
+  ],
+  [
+   695.3,
+   "different settings. And then I got it to"
+  ],
+  [
+   697.6,
+   "actually compose a song. So I wrote by"
+  ],
+  [
+   699.9,
+   "default show a powerful expressive 32"
+  ],
+  [
+   703.0,
+   "bar song using all the instruments rich"
+  ],
+  [
+   705.4,
+   "in complexity that would win a Grammy."
+  ],
+  [
+   708.1,
+   "Include effects automation, panning, and"
+  ],
+  [
+   710.6,
+   "make sure everything is mastered well."
+  ],
+  [
+   712.5,
+   "So let's open this up in a browser and"
+  ],
+  [
+   714.4,
+   "play it. All right, here's our Grammy"
+  ],
+  [
+   716.7,
+   "award-winning track."
+  ],
+  [
+   719.2,
+   ">> [music]"
+  ],
+  [
+   724.4,
+   "[music]"
+  ],
+  [
+   734.9,
+   "[music]"
+  ],
+  [
+   757.8,
+   "[music]"
+  ],
+  [
+   766.4,
+   "[music]"
+  ],
+  [
+   773.6,
+   "[music]"
+  ],
+  [
+   783.4,
+   "[music]"
+  ],
+  [
+   790.6,
+   "[music]"
+  ],
+  [
+   792.0,
+   ">> It didn't sound too impressive. I mean,"
+  ],
+  [
+   794.3,
+   "it's just playing the same chords over"
+  ],
+  [
+   795.9,
+   "and over again with some slightly"
+  ],
+  [
+   797.4,
+   "different variation in the notes."
+  ],
+  [
+   798.9,
+   "Definitely not enough to win a Grammy."
+  ],
+  [
+   801.1,
+   "And you know, interestingly, it sounds"
+  ],
+  [
+   802.9,
+   "very similar to the composition from GPT"
+  ],
+  [
+   805.2,
+   "5.5 when I tested it on the same prompt."
+  ],
+  [
+   809.6,
+   ">> [music]"
+  ],
+  [
+   815.5,
+   "[music]"
+  ],
+  [
+   824.7,
+   "[music]"
+  ],
+  [
+   825.4,
+   ">> Also, it did not really include"
+  ],
+  [
+   828.1,
+   "automation and panning, although it did"
+  ],
+  [
+   830.2,
+   "include some effects like delay and"
+  ],
+  [
+   832.8,
+   "reverb. Everything doesn't really seem"
+  ],
+  [
+   834.9,
+   "to be mastered well. So, in terms of"
+  ],
+  [
+   836.9,
+   "music composition, I would say Claude"
+  ],
+  [
+   838.6,
+   "Fable isn't really like pro level yet."
+  ],
+  [
+   841.0,
+   "All right, here's a fun one. Let's see"
+  ],
+  [
+   842.7,
+   "how good Fable is at creating video"
+  ],
+  [
+   845.0,
+   "games. So, let's write create a 3D game"
+  ],
+  [
+   847.1,
+   "using 3.js. It should be a futuristic"
+  ],
+  [
+   849.4,
+   "battlefield where I control a Mecca"
+  ],
+  [
+   851.0,
+   "warrior and shoot down waves of alien"
+  ],
+  [
+   853.5,
+   "creatures attacking from the sky and"
+  ],
+  [
+   855.8,
+   "ground. Third-person shooter"
+  ],
+  [
+   857.4,
+   "perspective. Use publicly available 3D"
+  ],
+  [
+   859.7,
+   "assets. Make it look amazing like a pro"
+  ],
+  [
+   861.9,
+   "triple-A video game. And in just one"
+  ],
+  [
+   864.6,
+   "prompt, here's what I got. I can move"
+  ],
+  [
+   866.8,
+   "and do stuff with all these different"
+  ],
+  [
+   868.6,
+   "keys. So, I can also shift to sprint and"
+  ],
+  [
+   871.2,
+   "space to jump or use jet thrusters."
+  ],
+  [
+   874.2,
+   "Pretty cool. Let's deploy this and start"
+  ],
+  [
+   877.0,
+   "playing. All right, you can see that"
+  ],
+  [
+   878.6,
+   "everything works. Oh my goodness,"
+  ],
+  [
+   880.3,
+   "there's like this beetle thing attacking"
+  ],
+  [
+   882.8,
+   "me. And then there are these birds in"
+  ],
+  [
+   884.3,
+   "the sky that are also trying to attack"
+  ],
+  [
+   886.0,
+   "me. Oh my goodness. But everything"
+  ],
+  [
+   888.4,
+   "works. This is very nicely designed."
+  ],
+  [
+   890.9,
+   "This is a 3D third-person shooter game."
+  ],
+  [
+   894.1,
+   "And let's try pressing space and indeed,"
+  ],
+  [
+   896.7,
+   "I can kind of fly up. Really cool. And"
+  ],
+  [
+   899.6,
+   "eventually, my HP goes to zero and it's"
+  ],
+  [
+   902.5,
+   "game over. So, everything works. Notice"
+  ],
+  [
+   904.8,
+   "that it even includes like multiple"
+  ],
+  [
+   907.4,
+   "levels or waves where it gets harder and"
+  ],
+  [
+   909.9,
+   "harder. There are more enemies. So, for"
+  ],
+  [
+   911.5,
+   "example, I made it up to wave three. So,"
+  ],
+  [
+   914.2,
+   "in just one prompt, this works really"
+  ],
+  [
+   916.0,
+   "well already. I didn't even need to"
+  ],
+  [
+   917.4,
+   "prompt it further. All right, now that's"
+  ],
+  [
+   918.9,
+   "the first iteration, but remember in the"
+  ],
+  [
+   920.9,
+   "prompt, I said I told it to use publicly"
+  ],
+  [
+   923.3,
+   "available 3D assets. Well, down here"
+  ],
+  [
+   925.7,
+   "it's basically being extra cautious. So,"
+  ],
+  [
+   928.5,
+   "here it says it avoided any external"
+  ],
+  [
+   931.0,
+   "third-party models for now, but if you'd"
+  ],
+  [
+   933.8,
+   "like I can swap in some Creative Common"
+  ],
+  [
+   936.8,
+   "models for you to use. So, I wrote okay,"
+  ],
+  [
+   940.0,
+   "let's proceed with this and make the"
+  ],
+  [
+   941.3,
+   "game design even better. So, afterwards"
+  ],
+  [
+   943.8,
+   "let's look at the revised game. Notice"
+  ],
+  [
+   946.1,
+   "that it even added more stuff like"
+  ],
+  [
+   947.9,
+   "thruster dash with the Q key as well as"
+  ],
+  [
+   951.5,
+   "1 2 3 4 field upgrade, whatever that is."
+  ],
+  [
+   954.8,
+   "Let's click deploy and run this. And"
+  ],
+  [
+   957.4,
+   "instantly notice how everything just"
+  ],
+  [
+   959.2,
+   "looks a lot better. Oh my god, there's"
+  ],
+  [
+   961.3,
+   "like this spider attacking me now. This"
+  ],
+  [
+   963.6,
+   "is pretty intense just for a round one."
+  ],
+  [
+   965.4,
+   "There's like wasps everywhere. Let me"
+  ],
+  [
+   967.0,
+   "just fly away. So, there you go. With"
+  ],
+  [
+   969.2,
+   "just one additional prompt it's able to"
+  ],
+  [
+   971.8,
+   "make this game design look even better"
+  ],
+  [
+   974.6,
+   "with more actions like thrusters and"
+  ],
+  [
+   976.4,
+   "other different settings. Really cool."
+  ],
+  [
+   978.5,
+   "So, I mean if you want to vibe code a"
+  ],
+  [
+   980.1,
+   "video game, then definitely Fable is one"
+  ],
+  [
+   982.5,
+   "of the most performant models you can"
+  ],
+  [
+   984.1,
+   "use. It has the least amount of errors"
+  ],
+  [
+   986.0,
+   "and it's just so good at understanding"
+  ],
+  [
+   987.6,
+   "my instructions. I'm sure with a few"
+  ],
+  [
+   989.8,
+   "additional prompts you could potentially"
+  ],
+  [
+   991.4,
+   "make this into a production-ready game."
+  ],
+  [
+   993.3,
+   "Now, one of the most powerful features"
+  ],
+  [
+   995.2,
+   "of using Fable or pretty much any other"
+  ],
+  [
+   998.0,
+   "state-of-the-art model is getting it to"
+  ],
+  [
+   999.9,
+   "create educational content for your kids"
+  ],
+  [
+   1001.9,
+   "or for yourself. For example, let's get"
+  ],
+  [
+   1003.8,
+   "it to make a fun educational course on"
+  ],
+  [
+   1005.8,
+   "high school chemistry consisting of"
+  ],
+  [
+   1007.6,
+   "three lessons. Include interactive"
+  ],
+  [
+   1009.7,
+   "visual exercises. Make it look fun and"
+  ],
+  [
+   1012.5,
+   "appealing. So, let's press run. Right,"
+  ],
+  [
+   1014.9,
+   "so in just one prompt here's what we"
+  ],
+  [
+   1016.8,
+   "got. Let me open this up in a new tab."
+  ],
+  [
+   1019.2,
+   "So, here is the landing page. It has"
+  ],
+  [
+   1021.6,
+   "three lessons. Everything is responsive"
+  ],
+  [
+   1023.7,
+   "and nicely designed. Let's start with"
+  ],
+  [
+   1026.2,
+   "lesson one. So, here's what it looks"
+  ],
+  [
+   1027.9,
+   "like. It teaches us about protons,"
+  ],
+  [
+   1029.8,
+   "neutrons, electrons. Plus here is an"
+  ],
+  [
+   1032.3,
+   "interactive exercise to build an atom."
+  ],
+  [
+   1034.6,
+   "So, we can like increase the number of"
+  ],
+  [
+   1037.0,
+   "stuff here, and you know, everything is"
+  ],
+  [
+   1039.0,
+   "actually very accurately coded. So, for"
+  ],
+  [
+   1041.9,
+   "example, the protons and neutrons should"
+  ],
+  [
+   1044.0,
+   "be at the center here, plus indeed,"
+  ],
+  [
+   1046.3,
+   "there should be two electrons in the"
+  ],
+  [
+   1048.9,
+   "first orbit, and then I believe eight"
+  ],
+  [
+   1051.0,
+   "electrons in the second orbit. So, let's"
+  ],
+  [
+   1053.3,
+   "actually increase this further, and"
+  ],
+  [
+   1055.4,
+   "indeed, once we get to electron 11, then"
+  ],
+  [
+   1057.8,
+   "it adds another orbit outside of it. So,"
+  ],
+  [
+   1060.3,
+   "everything is actually scientifically"
+  ],
+  [
+   1062.5,
+   "correct. Next, it also gives us a mini"
+  ],
+  [
+   1064.7,
+   "quiz. So, let's like just randomly"
+  ],
+  [
+   1066.8,
+   "select some answers, and as you can see,"
+  ],
+  [
+   1068.9,
+   "everything is programmed and animated"
+  ],
+  [
+   1070.5,
+   "very well. It gives us the final score"
+  ],
+  [
+   1072.9,
+   "at the bottom. Next, let's hop on to"
+  ],
+  [
+   1075.0,
+   "lesson two. Here, it even gives us an"
+  ],
+  [
+   1077.2,
+   "interactive element explorer with a part"
+  ],
+  [
+   1079.7,
+   "of the periodic table, and if we click"
+  ],
+  [
+   1081.6,
+   "on each one, then indeed, it does give"
+  ],
+  [
+   1084.0,
+   "us very accurate information about each"
+  ],
+  [
+   1086.4,
+   "element that I select. This is very"
+  ],
+  [
+   1089.2,
+   "comprehensive. And then next, let's"
+  ],
+  [
+   1091.2,
+   "start this game. I'm a noble gas hiding"
+  ],
+  [
+   1093.6,
+   "in period two. People bend me into"
+  ],
+  [
+   1095.8,
+   "glowing signs. Who am I? Let's just"
+  ],
+  [
+   1098.3,
+   "randomly select something and see if it"
+  ],
+  [
+   1100.2,
+   "is correct. It's not nitrogen. Let's"
+  ],
+  [
+   1102.5,
+   "actually try to solve this. Noble gas,"
+  ],
+  [
+   1104.2,
+   "so I think it's one of these. Maybe it's"
+  ],
+  [
+   1106.1,
+   "neon, and indeed, it's neon. And then it"
+  ],
+  [
+   1108.5,
+   "also gives us a mini quiz at the end."
+  ],
+  [
+   1110.8,
+   "And then next, let's move on to the last"
+  ],
+  [
+   1113.0,
+   "lesson. Here is where we can balance"
+  ],
+  [
+   1115.7,
+   "different molecules to create compounds,"
+  ],
+  [
+   1117.6,
+   "I guess. Everything just works. And then"
+  ],
+  [
+   1119.5,
+   "here's a quick game, so let me just"
+  ],
+  [
+   1121.0,
+   "randomly select an answer. And then here"
+  ],
+  [
+   1123.3,
+   "is where we learn about pH. It's"
+  ],
+  [
+   1125.6,
+   "designed and animated very nicely. And"
+  ],
+  [
+   1127.8,
+   "then finally, here is a mini quiz. So,"
+  ],
+  [
+   1130.6,
+   "everything just works. You can get Fable"
+  ],
+  [
+   1132.9,
+   "to create lessons for any topic you or"
+  ],
+  [
+   1136.2,
+   "your kid wants to learn. This is"
+  ],
+  [
+   1138.0,
+   "incredibly useful for creating"
+  ],
+  [
+   1139.9,
+   "educational content. All right, now"
+  ],
+  [
+   1141.6,
+   "moving back to Cloud Code, next, let's"
+  ],
+  [
+   1143.8,
+   "see if it can classify different types"
+  ],
+  [
+   1145.9,
+   "of cancer tumors. So, I'm going to input"
+  ],
+  [
+   1148.3,
+   "this image of six different slides. Each"
+  ],
+  [
+   1151.0,
+   "slide corresponds to a different type of"
+  ],
+  [
+   1153.1,
+   "tumor. I'm going to plug it in here and"
+  ],
+  [
+   1154.8,
+   "then write identify the types of tumors"
+  ],
+  [
+   1156.9,
+   "in each of these six images if any."
+  ],
+  [
+   1159.4,
+   "However, note that it immediately"
+  ],
+  [
+   1161.4,
+   "switched to Opus 4.8 instead of Fable."
+  ],
+  [
+   1164.8,
+   "All right, I tried this several times"
+  ],
+  [
+   1166.2,
+   "and it still just switched to Opus 4.8."
+  ],
+  [
+   1168.7,
+   "And if I click on Y here it says that"
+  ],
+  [
+   1171.1,
+   "Fable actually has safety measures that"
+  ],
+  [
+   1173.2,
+   "flag messages on most cybersecurity or"
+  ],
+  [
+   1175.3,
+   "biology topics, which is kind of lame."
+  ],
+  [
+   1177.6,
+   "So, if I have any like medical condition"
+  ],
+  [
+   1179.6,
+   "or something that I wanted to diagnose,"
+  ],
+  [
+   1181.7,
+   "I most likely will not be able to use"
+  ],
+  [
+   1183.9,
+   "Fable. Instead, it's just going to"
+  ],
+  [
+   1185.9,
+   "switch to Opus 4.8. I also tried to get"
+  ],
+  [
+   1189.2,
+   "it to do some deep scientific research."
+  ],
+  [
+   1191.1,
+   "So, here the prompt is describe the"
+  ],
+  [
+   1193.2,
+   "molecular drivers of this type of"
+  ],
+  [
+   1195.3,
+   "leukemia, discuss targeted therapy"
+  ],
+  [
+   1198.0,
+   "evolution from etc. etc. include"
+  ],
+  [
+   1200.3,
+   "relevant tables and visualizations. And"
+  ],
+  [
+   1202.6,
+   "again, at the bottom here it says"
+  ],
+  [
+   1204.6,
+   "switched to Opus 4.8 again because this"
+  ],
+  [
+   1207.8,
+   "is a biology topic. So, unfortunately,"
+  ],
+  [
+   1210.0,
+   "as you can see here, if you want to get"
+  ],
+  [
+   1211.8,
+   "Fable 5 to answer some biology-related"
+  ],
+  [
+   1214.4,
+   "questions, it's most likely not going to"
+  ],
+  [
+   1216.6,
+   "answer you and then just switch to Opus."
+  ],
+  [
+   1218.9,
+   "All right, so that sums up my quick"
+  ],
+  [
+   1220.4,
+   "tests on Fable 5. It's definitely"
+  ],
+  [
+   1223.3,
+   "state-of-the-art and noticeably better"
+  ],
+  [
+   1225.8,
+   "than GPT 5.5 in terms of vibe coding"
+  ],
+  [
+   1228.6,
+   "different things. It tends to verify its"
+  ],
+  [
+   1231.0,
+   "edits automatically, so it's a lot less"
+  ],
+  [
+   1233.3,
+   "error-prone and it just works most of"
+  ],
+  [
+   1235.3,
+   "the time. However, that being said, it"
+  ],
+  [
+   1237.3,
+   "also wastes a ton of tokens. We're going"
+  ],
+  [
+   1239.4,
+   "to go over the costs in a second. And"
+  ],
+  [
+   1241.8,
+   "for most instances, it's kind of"
+  ],
+  [
+   1243.6,
+   "overkill. You don't really need to use"
+  ],
+  [
+   1245.3,
+   "Fable 5 to do most stuff. Next, let's"
+  ],
+  [
+   1248.1,
+   "look at its specs, performance, and"
+  ],
+  [
+   1249.8,
+   "benchmarks. So, across pretty much all"
+  ],
+  [
+   1252.0,
+   "categories, you can see that Fable 5 not"
+  ],
+  [
+   1254.8,
+   "only beats the previous Claude Mythos"
+  ],
+  [
+   1257.1,
+   "preview, which they said was too"
+  ],
+  [
+   1258.9,
+   "dangerous to release, but also Claude's"
+  ],
+  [
+   1261.1,
+   "previous leading model Opus 4.8 as well"
+  ],
+  [
+   1263.9,
+   "as 5.5 and Gemini 3.1 Pro. And I mean,"
+  ],
+  [
+   1266.9,
+   "for most of these benchmarks, it's not"
+  ],
+  [
+   1268.6,
+   "just a marginal improvement, but a huge"
+  ],
+  [
+   1271.4,
+   "leap. For example, for SweepBench, this"
+  ],
+  [
+   1273.6,
+   "is like an over 20% leap over GPT-5."
+  ],
+  [
+   1277.4,
+   "Same with this agentic coding benchmark,"
+  ],
+  [
+   1280.0,
+   "as well as computer use, agentic coding,"
+  ],
+  [
+   1282.3,
+   "and cybersecurity. This is a huge leap"
+  ],
+  [
+   1284.9,
+   "compared to GPT-5.5. Now, if you look at"
+  ],
+  [
+   1287.7,
+   "this benchmark from Artificial Analysis,"
+  ],
+  [
+   1290.1,
+   "Fable 5 is ranked number one. It has a"
+  ],
+  [
+   1292.8,
+   "million token context window, similar to"
+  ],
+  [
+   1295.0,
+   "the other top models like GPT-5.5 or"
+  ],
+  [
+   1298.1,
+   "Gemini 3.1 Pro. So, this 1 million token"
+  ],
+  [
+   1300.4,
+   "window has become the standard now. This"
+  ],
+  [
+   1302.4,
+   "is basically how much information you"
+  ],
+  [
+   1304.0,
+   "can fit into your prompt at once, and a"
+  ],
+  [
+   1305.6,
+   "million tokens is roughly like 700,000"
+  ],
+  [
+   1307.8,
+   "words, or a small and medium-sized"
+  ],
+  [
+   1309.9,
+   "codebase. If you check out their"
+  ],
+  [
+   1311.7,
+   "intelligence index, then you can see"
+  ],
+  [
+   1313.4,
+   "that Fable 5 is indeed ranked number one"
+  ],
+  [
+   1316.8,
+   "at 65. And then, GPT-5.5 Extra High is"
+  ],
+  [
+   1320.6,
+   "only 60, and then Gemini 3.1 Pro is even"
+  ],
+  [
+   1323.8,
+   "lower. Now, if you look at the speed of"
+  ],
+  [
+   1325.6,
+   "this, Fable 5 is extremely slow. I often"
+  ],
+  [
+   1328.7,
+   "have to wait minutes for it to even"
+  ],
+  [
+   1330.9,
+   "complete just a simple prompt. And here"
+  ],
+  [
+   1333.2,
+   "is the most important thing, which is"
+  ],
+  [
+   1335.0,
+   "the price. Fable 5 is by far the most"
+  ],
+  [
+   1338.3,
+   "expensive model out there. If we break"
+  ],
+  [
+   1340.4,
+   "this down further, then it's 50 bucks"
+  ],
+  [
+   1342.7,
+   "per million output tokens, which is"
+  ],
+  [
+   1344.9,
+   "crazy. Notice that GPT-5.5 is only 30"
+  ],
+  [
+   1348.4,
+   "bucks, and then the Claude Opus models"
+  ],
+  [
+   1350.1,
+   "is only 25 bucks per output tokens. This"
+  ],
+  [
+   1352.7,
+   "is two times more expensive than Opus."
+  ],
+  [
+   1355.1,
+   "And if you look at the hallucination"
+  ],
+  [
+   1356.8,
+   "rate of Fable, it's actually very high."
+  ],
+  [
+   1359.2,
+   "This is even worse than Llama 3.1, which"
+  ],
+  [
+   1361.6,
+   "is pretty shocking. So, it has higher"
+  ],
+  [
+   1363.8,
+   "hallucination than Opus 4.8, as well as"
+  ],
+  [
+   1366.6,
+   "even some open models like MiniMax,"
+  ],
+  [
+   1368.7,
+   "Mimo, and JLM. Here's another benchmark"
+  ],
+  [
+   1371.3,
+   "called LiveBench by Abacus AI, and"
+  ],
+  [
+   1373.8,
+   "interestingly, here Fable 5 is not"
+  ],
+  [
+   1376.5,
+   "ranked number one, but actually number"
+  ],
+  [
+   1378.2,
+   "four, even below GPT-5.5, 5.4, and"
+  ],
+  [
+   1382.5,
+   "Gemini 3.1 Pro, which is kind of"
+  ],
+  [
+   1384.5,
+   "shocking. Here, it doesn't seem to do"
+  ],
+  [
+   1386.4,
+   "very well in coding and instruction"
+  ],
+  [
+   1389.0,
+   "following. Here's another benchmark"
+  ],
+  [
+   1390.8,
+   "called Deep Squeeze, which seems to be a"
+  ],
+  [
+   1392.9,
+   "more accurate measure of how good these"
+  ],
+  [
+   1395.0,
+   "models are in terms of handling coding"
+  ],
+  [
+   1397.3,
+   "tasks. However, at the time of this"
+  ],
+  [
+   1399.0,
+   "recording, they have not added Fable 5"
+  ],
+  [
+   1401.7,
+   "yet. Here's another benchmark called"
+  ],
+  [
+   1403.9,
+   "Vending Bench, which measures a model's"
+  ],
+  [
+   1405.7,
+   "performance on running a business over a"
+  ],
+  [
+   1407.8,
+   "long time. So, it's tasked with running"
+  ],
+  [
+   1409.8,
+   "a simulated vending business over a"
+  ],
+  [
+   1412.3,
+   "year, and the score is basically their"
+  ],
+  [
+   1414.6,
+   "bank account balance at the end. Did"
+  ],
+  [
+   1416.7,
+   "they make money, and how much did they"
+  ],
+  [
+   1418.3,
+   "make? Now, interestingly, Fable 5 High"
+  ],
+  [
+   1421.1,
+   "was not ranked number one. It's like"
+  ],
+  [
+   1423.0,
+   "ranked all the way down at number nine."
+  ],
+  [
+   1425.2,
+   "It did not make the most money, whereas"
+  ],
+  [
+   1427.3,
+   "the older Opus models plus GPT 5.5 and"
+  ],
+  [
+   1430.4,
+   "Kimiko 2.6 made significantly more"
+  ],
+  [
+   1432.6,
+   "money. So, maybe Fable 5 had too much"
+  ],
+  [
+   1435.5,
+   "guardrails, it's too nerfed, or it's"
+  ],
+  [
+   1437.3,
+   "just too honest, and therefore, in terms"
+  ],
+  [
+   1439.6,
+   "of running a business, it's not as"
+  ],
+  [
+   1441.2,
+   "profitable as the other models. Now, in"
+  ],
+  [
+   1443.5,
+   "terms of debating, Claude Fable 5 High"
+  ],
+  [
+   1446.7,
+   "is the current leader, much better than"
+  ],
+  [
+   1448.7,
+   "GPT 5.5, Gemini, or the other open"
+  ],
+  [
+   1451.5,
+   "models. Here's another leaderboard"
+  ],
+  [
+   1453.2,
+   "called Simple Bench, which tests an AI"
+  ],
+  [
+   1454.9,
+   "model on common sense stuff, and as you"
+  ],
+  [
+   1457.2,
+   "can see, Fable is indeed ranked number"
+  ],
+  [
+   1459.8,
+   "one, but not by a lot, just like less"
+  ],
+  [
+   1461.9,
+   "than two percentage points above Gemini"
+  ],
+  [
+   1464.1,
+   "3.1 Pro. Apparently, still below the"
+  ],
+  [
+   1466.7,
+   "human baseline of 83.7."
+  ],
+  [
+   1469.9,
+   "Next, let's also discuss the specs of"
+  ],
+  [
+   1472.0,
+   "this, because there are a ton of really"
+  ],
+  [
+   1473.4,
+   "fascinating insights from this release"
+  ],
+  [
+   1475.3,
+   "page. So, first of all, they describe"
+  ],
+  [
+   1477.4,
+   "Fable 5 as their most capable model"
+  ],
+  [
+   1479.8,
+   "that's generally available, with"
+  ],
+  [
+   1481.7,
+   "state-of-the-art performance across"
+  ],
+  [
+   1483.2,
+   "nearly all tested benchmarks, especially"
+  ],
+  [
+   1485.8,
+   "for long and complex tasks. So, it's"
+  ],
+  [
+   1488.4,
+   "really good for like agentic coding and"
+  ],
+  [
+   1490.6,
+   "software engineering tasks. For example,"
+  ],
+  [
+   1492.9,
+   "Stripe was able to get Fable 5 to"
+  ],
+  [
+   1495.1,
+   "perform a codebase-wide migration in a"
+  ],
+  [
+   1497.6,
+   "50 million line code base in just one"
+  ],
+  [
+   1500.6,
+   "day. This task would have taken a team"
+  ],
+  [
+   1502.8,
+   "over two months to complete manually."
+  ],
+  [
+   1505.3,
+   "It's also highly capable of serious"
+  ],
+  [
+   1507.9,
+   "knowledge work tasks, especially for"
+  ],
+  [
+   1510.0,
+   "finance, document analysis, interpreting"
+  ],
+  [
+   1512.9,
+   "charts and tables, and factual lookup."
+  ],
+  [
+   1515.3,
+   "Its vision capabilities are also super"
+  ],
+  [
+   1517.6,
+   "strong, so it's able to easily extract"
+  ],
+  [
+   1520.0,
+   "stuff from scientific figures or rebuild"
+  ],
+  [
+   1522.7,
+   "an app just from screenshots. Or here,"
+  ],
+  [
+   1524.6,
+   "it even beats Pokémon Fire Red with a"
+  ],
+  [
+   1527.3,
+   "minimal vision-only harness. And as you"
+  ],
+  [
+   1529.6,
+   "can see from my frog test, this is"
+  ],
+  [
+   1531.4,
+   "indeed very performant. This is the only"
+  ],
+  [
+   1533.6,
+   "model that could successfully find the"
+  ],
+  [
+   1535.4,
+   "frog in this image. This is also much"
+  ],
+  [
+   1537.9,
+   "better at long horizon tasks. This can"
+  ],
+  [
+   1540.6,
+   "stay focused across millions of tokens"
+  ],
+  [
+   1543.2,
+   "as long as, well, you don't run out of"
+  ],
+  [
+   1544.5,
+   "credits. It's also really good at"
+  ],
+  [
+   1546.4,
+   "biology. It was able to come up with"
+  ],
+  [
+   1548.3,
+   "these really strong candidates for drug"
+  ],
+  [
+   1550.4,
+   "design. However, that is using Fable's"
+  ],
+  [
+   1552.5,
+   "raw model. The Fable that you and I have"
+  ],
+  [
+   1554.4,
+   "access to is severely nerfed, and it's"
+  ],
+  [
+   1556.8,
+   "not going to respond to any"
+  ],
+  [
+   1558.4,
+   "biology-related questions. Now, it's"
+  ],
+  [
+   1560.6,
+   "time to talk about the most important"
+  ],
+  [
+   1562.4,
+   "part of this, which is the nerfing and"
+  ],
+  [
+   1565.0,
+   "the guardrails of this model. So, Fable"
+  ],
+  [
+   1567.3,
+   "5 is basically the same underlying model"
+  ],
+  [
+   1569.9,
+   "as Mythos 5, but with extra safeguards"
+  ],
+  [
+   1573.1,
+   "or basically more nerfing. As you can"
+  ],
+  [
+   1575.5,
+   "see from my medical example, Fable 5"
+  ],
+  [
+   1578.2,
+   "will refuse to answer this, and it'll"
+  ],
+  [
+   1579.9,
+   "simply fall back to Opus or a dumber"
+  ],
+  [
+   1582.3,
+   "model, especially if you ask it about"
+  ],
+  [
+   1585.1,
+   "something related to cybersecurity,"
+  ],
+  [
+   1587.4,
+   "biology, chemistry, or distillation. So,"
+  ],
+  [
+   1590.2,
+   "if you need an AI to help with these"
+  ],
+  [
+   1592.4,
+   "topics, don't get Fable 5. It's simply"
+  ],
+  [
+   1594.8,
+   "not going to answer you. That being"
+  ],
+  [
+   1596.3,
+   "said, for regular vibe coding stuff, as"
+  ],
+  [
+   1598.5,
+   "I showed you in some of my examples,"
+  ],
+  [
+   1600.8,
+   "this is indeed incredibly performant and"
+  ],
+  [
+   1603.4,
+   "noticeably better and less error-prone"
+  ],
+  [
+   1605.4,
+   "than the other top models. All right, so"
+  ],
+  [
+   1607.2,
+   "that sums up my review of Claude Fable"
+  ],
+  [
+   1610.1,
+   "5. If you ask me, would I personally use"
+  ],
+  [
+   1613.0,
+   "this? Honestly, the answer is not really"
+  ],
+  [
+   1615.4,
+   "because it's so damn expensive and slow."
+  ],
+  [
+   1617.8,
+   "It just burns away my credits and tokens"
+  ],
+  [
+   1620.0,
+   "and for most of the time I don't really"
+  ],
+  [
+   1622.1,
+   "need Fable 5. I think the only time I"
+  ],
+  [
+   1625.0,
+   "would potentially use this is if there's"
+  ],
+  [
+   1627.0,
+   "some really annoying bug that's hidden"
+  ],
+  [
+   1628.9,
+   "in my code base which none of the other"
+  ],
+  [
+   1631.0,
+   "top models could successfully find, then"
+  ],
+  [
+   1633.5,
+   "maybe I would use Fable 5 as the last"
+  ],
+  [
+   1635.8,
+   "resort. But honestly, for most of my"
+  ],
+  [
+   1638.0,
+   "other daily tasks, GPT 5.5 and Codex"
+  ],
+  [
+   1641.0,
+   "just handles it beautifully already. But"
+  ],
+  [
+   1642.9,
+   "let me know in the comments what you"
+  ],
+  [
+   1644.2,
+   "think. As always, I will be on the"
+  ],
+  [
+   1646.4,
+   "lookout for the top AI news and tools to"
+  ],
+  [
+   1649.4,
+   "share with you. So, if you enjoyed this"
+  ],
+  [
+   1651.2,
+   "video, remember to like, share,"
+  ],
+  [
+   1652.9,
+   "subscribe, and stay tuned for more"
+  ],
+  [
+   1655.0,
+   "content. Also, there's just so much"
+  ],
+  [
+   1657.4,
+   "happening in the world of AI every week."
+  ],
+  [
+   1659.2,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1661.6,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1663.8,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   1666.2,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1668.8,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1670.8,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1672.8,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1674.8,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Claude Fable 5 is here!",
@@ -78,7 +2923,26 @@
    "start": 0,
    "end": 1676,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Anthropic just released their latest and best model, Claude Fable 5. And get this, it's even more powerful than their mythos preview model, which they previously said was too dangerous to release. So, in this video, I'm going to go over all the impressive things that Fable 5 can do, plus its limitations, and also go over its specs and pricing and benchmarks and how it compares to the other leading models. Let's jump right in. Thanks to HubSpot for sponsoring this video. Instead of just talking about benchmarks, let's start with a really challenging test that no AI model has gotten correct so far. I'm going to feed Claude this image. There's a frog hidden somewhere in this image. If you don't want me to spoil the answer, feel free to pause it right now and look for the frog first. All right, so I'm going to drop it in here and then ask it to find and circle the frog that's hidden in this photo. I'm going to set the effort to Fable 5 Max and then press run. You know, wouldn't it be funny if I was just trolling and there's actually no frog in this image, but y'all are just staring at this trying to find the frog? But no, there's actually a frog in this image. All right, let me expand its thinking process so you can see how it did this. So, it's actually zooming into different quadrants to locate the frog. So, it first splits the image into different sections and then it's inspecting each region and then it spotted a brown frog at exactly these coordinates and it drew a red circle around the frog. That's pretty much it. So, if we expand this, you can see that indeed it has circled the frog correctly. Oh my goodness. Let me expand this image for you so you can see that the frog is indeed over here. Here is its head and here are its hind legs. This is the first model ever to actually get this prompt correct. So, it looks like I need to make an even harder photo for the next model. Now, the strength of Claude Fable and even the top Opus models isn't just getting it to answer simple questions in the Claude interface, but they're actually designed to do really well at agentic coding. So, what I'm going to do instead of just using the regular Claude chat is to use Claude code. So, this is just the Claude code desktop app, which you can download for free, and let's try this prompt. \"Develop a ray tracing simulation featuring one sphere, one cube, and one pyramid. The environment is a blue sky"
   }
- ]
+ ],
+ "llm": {
+  "model": "~recursive/flint-latest:free",
+  "at": 1797693801,
+  "results": [
+   {
+    "does": "Claude Fable 5 is an AI language model released by Anthropic, presented as more powerful than their Mythos preview model.",
+    "said": "Shows a hidden frog in an image and asks Claude to find and circle it, with effort set to Fable 5 Max. Says Anthropic's latest model is more powerful than the Mythos preview, previously deemed too dangerous to release.",
+    "category": "LLM & Chat",
+    "tags": [
+     "claude",
+     "anthropic",
+     "llm",
+     "chat",
+     "model"
+    ],
+    "access": "paid"
+   }
+  ]
+ }
 }

@@ -134,8 +134,4309 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/RdqYvdT74i0/hqdefault.jpg",
  "view_count": 126166,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.5,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.9,
+   "absolutely insane. Anthropic releases"
+  ],
+  [
+   7.8,
+   "their best and latest model, Opus 4.8."
+  ],
+  [
+   11.0,
+   "This AI can reconstruct an entire scene"
+  ],
+  [
+   13.4,
+   "from just a casual phone video. Nvidia"
+  ],
+  [
+   15.9,
+   "dropped some open- source bangers this"
+  ],
+  [
+   17.9,
+   "week, including a super fast and"
+  ],
+  [
+   19.9,
+   "accurate object detector, as well as an"
+  ],
+  [
+   22.2,
+   "incredible image upscaler. Plus, they"
+  ],
+  [
+   24.5,
+   "also released a world simulator of up to"
+  ],
+  [
+   26.9,
+   "four different players at once. We have"
+  ],
+  [
+   29.1,
+   "another AI that can create 3D models"
+  ],
+  [
+   31.3,
+   "that are simulation ready. So, these can"
+  ],
+  [
+   33.4,
+   "be animated or moved around with"
+  ],
+  [
+   35.2,
+   "accurate articulation. This AI can"
+  ],
+  [
+   37.6,
+   "generate images on just your phone."
+  ],
+  [
+   39.8,
+   "Roblox releases an open-source 3D model"
+  ],
+  [
+   42.6,
+   "generator that can create game ready"
+  ],
+  [
+   44.4,
+   "assets with just a text prompt. We have"
+  ],
+  [
+   47.0,
+   "an open-source agentic system for"
+  ],
+  [
+   49.3,
+   "automating scientific research. This AI"
+  ],
+  [
+   51.6,
+   "can relight an image at any angle, plus"
+  ],
+  [
+   54.2,
+   "change the harshness of the light. We"
+  ],
+  [
+   56.5,
+   "have some ridiculous humanoid robot"
+  ],
+  [
+   58.5,
+   "demos and a lot more. So, let's jump"
+  ],
+  [
+   61.1,
+   "right in. Thanks to HubSpot for"
+  ],
+  [
+   63.2,
+   "sponsoring this video. First up, Nvidia"
+  ],
+  [
+   65.5,
+   "releases a really powerful vision"
+  ],
+  [
+   67.6,
+   "language grounding model called locate"
+  ],
+  [
+   70.0,
+   "anything. In simple terms, you can give"
+  ],
+  [
+   71.7,
+   "it an image or a video, and it can tell"
+  ],
+  [
+   74.0,
+   "you exactly where anything is in the"
+  ],
+  [
+   76.6,
+   "video. So, if you ask it to detect and"
+  ],
+  [
+   78.8,
+   "segment a certain animal or a certain"
+  ],
+  [
+   80.6,
+   "object in an image or video, even if"
+  ],
+  [
+   82.6,
+   "it's a really crowded scene or even if"
+  ],
+  [
+   84.5,
+   "there are multiple instances of that"
+  ],
+  [
+   86.5,
+   "specific object, it's able to accurately"
+  ],
+  [
+   89.0,
+   "output bounding boxes around all of"
+  ],
+  [
+   91.3,
+   "them. The clever part is how it predicts"
+  ],
+  [
+   93.4,
+   "those boxes. A lot of vision language"
+  ],
+  [
+   95.5,
+   "models generate coordinates token by"
+  ],
+  [
+   97.4,
+   "token, almost like spelling out a"
+  ],
+  [
+   99.0,
+   "location one number at a time. This can"
+  ],
+  [
+   101.4,
+   "be slow and it can also make the box"
+  ],
+  [
+   103.9,
+   "geometry less reliable. But what locate"
+  ],
+  [
+   106.4,
+   "anything does is it uses something"
+  ],
+  [
+   107.9,
+   "called parallel box decoding which means"
+  ],
+  [
+   110.0,
+   "it predicts the whole bounding box"
+  ],
+  [
+   111.7,
+   "together in just one step. This makes it"
+  ],
+  [
+   114.0,
+   "way faster and more geometrically"
+  ],
+  [
+   116.1,
+   "consistent. The data set they used to"
+  ],
+  [
+   118.1,
+   "train this is also huge. So this"
+  ],
+  [
+   120.2,
+   "includes 103 million language queries,"
+  ],
+  [
+   123.5,
+   "785"
+  ],
+  [
+   125.0,
+   "million bounding boxes across object"
+  ],
+  [
+   127.5,
+   "detection, detecting things in"
+  ],
+  [
+   129.4,
+   "interfaces, OCR, layout understanding,"
+  ],
+  [
+   132.1,
+   "and a ton of other different tasks. The"
+  ],
+  [
+   133.8,
+   "awesome thing is they've released this"
+  ],
+  [
+   135.4,
+   "already. So at the top, if you click on"
+  ],
+  [
+   137.3,
+   "this GitHub button, it takes you to this"
+  ],
+  [
+   139.7,
+   "page and if you scroll down a bit here,"
+  ],
+  [
+   141.7,
+   "it contains all the instructions on how"
+  ],
+  [
+   143.8,
+   "to download and run this locally on your"
+  ],
+  [
+   146.2,
+   "computer. They also give you the code on"
+  ],
+  [
+   148.2,
+   "how to train this and fine-tune it. Note"
+  ],
+  [
+   150.5,
+   "that this is fairly tiny at only 3"
+  ],
+  [
+   152.7,
+   "billion parameters and 7.8 GB in size,"
+  ],
+  [
+   156.1,
+   "so this should be able to fit on most"
+  ],
+  [
+   157.6,
+   "consumer GPUs. If you're interested in"
+  ],
+  [
+   159.8,
+   "reading further, I'll link to this main"
+  ],
+  [
+   161.8,
+   "page in the description below. Also,"
+  ],
+  [
+   163.8,
+   "this week we have a really useful AI for"
+  ],
+  [
+   166.0,
+   "image editing. So, this is called"
+  ],
+  [
+   167.8,
+   "control light, and this is a tool for"
+  ],
+  [
+   169.7,
+   "fixing dark images or editing the"
+  ],
+  [
+   171.9,
+   "lighting of an image. It gives you exact"
+  ],
+  [
+   174.4,
+   "control over how the image gets"
+  ],
+  [
+   176.3,
+   "brightened. So, here are some examples."
+  ],
+  [
+   178.3,
+   "I can drag the slider to adjust the"
+  ],
+  [
+   180.2,
+   "brightness of the light of this room"
+  ],
+  [
+   182.0,
+   "like this. Or here's another example"
+  ],
+  [
+   184.2,
+   "where I can drag this to adjust the"
+  ],
+  [
+   186.1,
+   "brightness. Now, traditional tools like"
+  ],
+  [
+   188.0,
+   "Photoshop also have a brightness slider,"
+  ],
+  [
+   190.1,
+   "of course. But if you drag the"
+  ],
+  [
+   191.6,
+   "brightness too much, then it introduces"
+  ],
+  [
+   193.4,
+   "a lot of artifacts and noise. But by"
+  ],
+  [
+   195.4,
+   "using the AI to generatively add"
+  ],
+  [
+   197.6,
+   "brightness to the scene, it's able to"
+  ],
+  [
+   199.3,
+   "preserve all the details of the original"
+  ],
+  [
+   201.2,
+   "image without introducing a lot of"
+  ],
+  [
+   203.2,
+   "errors. So here, the model understands"
+  ],
+  [
+   205.2,
+   "how real photos should look. So instead"
+  ],
+  [
+   207.2,
+   "of just cranking up exposure or making"
+  ],
+  [
+   209.3,
+   "everything washed out, this is designed"
+  ],
+  [
+   211.3,
+   "to be way more flexible. The model"
+  ],
+  [
+   213.2,
+   "learns different degrees of brightness"
+  ],
+  [
+   214.8,
+   "instead of just one before and after"
+  ],
+  [
+   216.6,
+   "pair. It also focuses on keeping the"
+  ],
+  [
+   219.1,
+   "structure of the image stable as the"
+  ],
+  [
+   220.9,
+   "light changes, so it doesn't introduce"
+  ],
+  [
+   222.6,
+   "any errors. So, this could be useful for"
+  ],
+  [
+   225.0,
+   "like surveillance or restoring photos or"
+  ],
+  [
+   227.6,
+   "night scenes where using a traditional"
+  ],
+  [
+   229.9,
+   "brightness slider is not enough. The"
+  ],
+  [
+   232.1,
+   "awesome thing is they've released"
+  ],
+  [
+   233.4,
+   "everything already. So, if you click on"
+  ],
+  [
+   235.1,
+   "this code button and you scroll down a"
+  ],
+  [
+   237.3,
+   "bit here, it contains all the"
+  ],
+  [
+   238.7,
+   "instructions on how to download and run"
+  ],
+  [
+   240.7,
+   "this locally on your computer. Notice"
+  ],
+  [
+   242.9,
+   "that this is based off of Flux 2 client,"
+  ],
+  [
+   245.4,
+   "which should be able to run on most"
+  ],
+  [
+   247.1,
+   "consumer devices. And then here are the"
+  ],
+  [
+   249.2,
+   "instructions on how you can run this."
+  ],
+  [
+   251.1,
+   "But in addition, they also released the"
+  ],
+  [
+   253.1,
+   "code on how to train this as well as the"
+  ],
+  [
+   255.5,
+   "data set that was used to train this."
+  ],
+  [
+   257.1,
+   "So, this is fully open source. If you're"
+  ],
+  [
+   259.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   260.9,
+   "to this main page in the description"
+  ],
+  [
+   262.7,
+   "below. Next up, this AI is really"
+  ],
+  [
+   265.1,
+   "interesting. It's called Triclat, and"
+  ],
+  [
+   267.3,
+   "this is a 3D reconstruction model that"
+  ],
+  [
+   269.6,
+   "can turn a set of images into a 3D"
+  ],
+  [
+   272.0,
+   "scene. And this is simulation ready. So,"
+  ],
+  [
+   274.1,
+   "after creating the 3D scene, for"
+  ],
+  [
+   275.6,
+   "example, you can also input a robot to"
+  ],
+  [
+   278.1,
+   "navigate across the scene. Now, how this"
+  ],
+  [
+   280.3,
+   "works is really interesting. You see, a"
+  ],
+  [
+   282.2,
+   "lot of 3D reconstruction models use"
+  ],
+  [
+   284.6,
+   "Gausian splats. These are kind of like"
+  ],
+  [
+   286.4,
+   "dots that are scattered across the 3D"
+  ],
+  [
+   288.5,
+   "space, but they're usually not usable"
+  ],
+  [
+   291.0,
+   "for clean surfaces in like robotic"
+  ],
+  [
+   293.4,
+   "simulations. If you want physics,"
+  ],
+  [
+   295.2,
+   "collisions, or game engine interaction,"
+  ],
+  [
+   297.5,
+   "you need extra conversion steps to"
+  ],
+  [
+   299.2,
+   "extract a mesh. Well, tripplat"
+  ],
+  [
+   301.6,
+   "completely skips that step by"
+  ],
+  [
+   303.4,
+   "representing the entire splat as these"
+  ],
+  [
+   306.5,
+   "triangle primitives from the start. In"
+  ],
+  [
+   308.8,
+   "other words, you can think of this"
+  ],
+  [
+   309.9,
+   "entire scene as just made of triangles"
+  ],
+  [
+   312.1,
+   "instead of dots. And the result here is"
+  ],
+  [
+   314.2,
+   "that it's not just something that looks"
+  ],
+  [
+   316.0,
+   "3D, but it's actually much closer to a"
+  ],
+  [
+   318.1,
+   "usable 3D scene. You can see here that"
+  ],
+  [
+   320.2,
+   "this new triplat, which is in red, is"
+  ],
+  [
+   322.6,
+   "able to reconstruct these 3D scenes way"
+  ],
+  [
+   325.2,
+   "faster. Whereas for other methods that"
+  ],
+  [
+   327.4,
+   "use gausian splattings, you also need to"
+  ],
+  [
+   329.4,
+   "convert those splats into meshes first."
+  ],
+  [
+   331.8,
+   "So it takes much longer. Now, if you"
+  ],
+  [
+   333.8,
+   "scroll up to the top of the page, they"
+  ],
+  [
+   335.2,
+   "have released the code to this. So if"
+  ],
+  [
+   337.0,
+   "you click on this code button, it takes"
+  ],
+  [
+   339.0,
+   "you to this page. And if you scroll down"
+  ],
+  [
+   340.6,
+   "a bit here, it contains all the"
+  ],
+  [
+   342.0,
+   "instructions on how to install and run"
+  ],
+  [
+   344.2,
+   "this locally on your computer. Note that"
+  ],
+  [
+   346.6,
+   "the size of each model is only like 4.4"
+  ],
+  [
+   349.5,
+   "GB in size, so it's pretty tiny. It"
+  ],
+  [
+   351.7,
+   "should be able to fit on most consumer"
+  ],
+  [
+   353.6,
+   "devices. If you're interested in reading"
+  ],
+  [
+   355.6,
+   "further, I'll link to this main page in"
+  ],
+  [
+   357.8,
+   "the description below. Also, this week,"
+  ],
+  [
+   359.8,
+   "Nvidia continues to cook some really"
+  ],
+  [
+   362.1,
+   "cool open- source stuff. So they also"
+  ],
+  [
+   364.0,
+   "released PID and this is a really"
+  ],
+  [
+   366.6,
+   "powerful way to upscale images and turn"
+  ],
+  [
+   369.7,
+   "them into higher resolution with much"
+  ],
+  [
+   371.9,
+   "better detail. So here are some examples"
+  ],
+  [
+   373.8,
+   "for your reference. You can upscale this"
+  ],
+  [
+   375.5,
+   "to like 2K or beyond. And the details"
+  ],
+  [
+   377.8,
+   "are really good. Here are some"
+  ],
+  [
+   379.7,
+   "additional examples for your reference."
+  ],
+  [
+   381.7,
+   "Notice the insane increase in quality"
+  ],
+  [
+   384.2,
+   "after you plug it through this P step."
+  ],
+  [
+   386.6,
+   "And then here's another example."
+  ],
+  [
+   388.4,
+   "Everything is super clean and detailed"
+  ],
+  [
+   390.5,
+   "and consistent. Now, here's the issue"
+  ],
+  [
+   392.5,
+   "it's trying to solve. For most"
+  ],
+  [
+   394.3,
+   "traditional image generation models, if"
+  ],
+  [
+   396.8,
+   "you want to generate highresolution"
+  ],
+  [
+   398.3,
+   "images, then the final decoding step can"
+  ],
+  [
+   400.9,
+   "be a bottleneck. Usually, the system"
+  ],
+  [
+   403.1,
+   "decodes the image first from latent"
+  ],
+  [
+   405.2,
+   "space into pixel space and then it might"
+  ],
+  [
+   407.2,
+   "use a separate upscaler to make the"
+  ],
+  [
+   408.9,
+   "image larger. Well, P completely"
+  ],
+  [
+   411.3,
+   "replaces the step with just one pixel"
+  ],
+  [
+   413.5,
+   "diffusion decoder. In other words, it"
+  ],
+  [
+   415.6,
+   "directly outputs a high resolution in"
+  ],
+  [
+   417.8,
+   "pixel space. This is also incredibly"
+  ],
+  [
+   420.4,
+   "fast. So you can see here that P is able"
+  ],
+  [
+   423.5,
+   "to upscale a 512 x 512 image into 2K in"
+  ],
+  [
+   427.8,
+   "under 1 second which is crazy. This is"
+  ],
+  [
+   430.6,
+   "almost six times faster than seed VR2"
+  ],
+  [
+   433.1,
+   "which is currently one of the best"
+  ],
+  [
+   434.8,
+   "upscalers out there. And on this chart"
+  ],
+  [
+   437.0,
+   "this is the win rate of P compared to"
+  ],
+  [
+   439.7,
+   "the other models. And as you can see P"
+  ],
+  [
+   441.8,
+   "is able to win the majority of"
+  ],
+  [
+   443.6,
+   "instances. The awesome thing is they've"
+  ],
+  [
+   445.6,
+   "released this already. So at the top if"
+  ],
+  [
+   447.8,
+   "you click on this code button and you"
+  ],
+  [
+   449.4,
+   "scroll down a bit here it contains all"
+  ],
+  [
+   451.1,
+   "the instructions on how to download and"
+  ],
+  [
+   453.1,
+   "run this locally on your computer. Note"
+  ],
+  [
+   455.4,
+   "that this already works in comi plus the"
+  ],
+  [
+   457.8,
+   "current released model supports flux 2"
+  ],
+  [
+   460.0,
+   "and z image and also sd3 and these other"
+  ],
+  [
+   462.4,
+   "models. They also plans to release"
+  ],
+  [
+   464.3,
+   "support for quen image and sdxl in the"
+  ],
+  [
+   467.0,
+   "future. If you're interested in reading"
+  ],
+  [
+   468.6,
+   "further I'll link to this main page in"
+  ],
+  [
+   470.7,
+   "the description below. Also this week"
+  ],
+  [
+   472.7,
+   "this AI is pretty interesting. It's"
+  ],
+  [
+   474.7,
+   "called instruct AV toAVV. And this is a"
+  ],
+  [
+   477.5,
+   "system for editing video and audio"
+  ],
+  [
+   479.6,
+   "together just from a simple prompt. So"
+  ],
+  [
+   481.8,
+   "for example, we can input a video and"
+  ],
+  [
+   483.8,
+   "then get that person to say something"
+  ],
+  [
+   486.0,
+   "completely different. And it's able to"
+  ],
+  [
+   488.2,
+   "edit not only the audio but her lip"
+  ],
+  [
+   490.4,
+   "sync. Here's the example."
+  ],
+  [
+   491.8,
+   ">> Yeah, I see what you mean. But I really"
+  ],
+  [
+   493.4,
+   "think we should give it another shot."
+  ],
+  [
+   495.0,
+   "This is more than just art. It's a"
+  ],
+  [
+   497.4,
+   "statement."
+  ],
+  [
+   498.2,
+   ">> Or here's another example. I understand"
+  ],
+  [
+   500.0,
+   "the situation and I believe that you can"
+  ],
+  [
+   501.8,
+   "do it. I really think we should try our"
+  ],
+  [
+   503.6,
+   "best to do it."
+  ],
+  [
+   504.2,
+   ">> Or here's another example where we can"
+  ],
+  [
+   506.2,
+   "change the person's voice to sound more"
+  ],
+  [
+   508.6,
+   "like a man and also change the words."
+  ],
+  [
+   511.3,
+   ">> I did find an address for a mother up in"
+  ],
+  [
+   513.0,
+   "Hartwell."
+  ],
+  [
+   514.0,
+   ">> I understand, but I think we need to"
+  ],
+  [
+   515.8,
+   "consider."
+  ],
+  [
+   516.3,
+   ">> Now, we don't have to change what they"
+  ],
+  [
+   518.2,
+   "say. We can keep the speech, but change"
+  ],
+  [
+   520.5,
+   "the man into a woman. And here's what we"
+  ],
+  [
+   522.8,
+   "get."
+  ],
+  [
+   523.5,
+   ">> We must act now before it's too late."
+  ],
+  [
+   527.0,
+   ">> We must act now before it's too late."
+  ],
+  [
+   530.2,
+   ">> So, a pretty interesting tool. Now, if"
+  ],
+  [
+   531.9,
+   "you scroll up to the top of the page,"
+  ],
+  [
+   533.3,
+   "they have released a code button plus"
+  ],
+  [
+   535.1,
+   "the model weights button, but currently"
+  ],
+  [
+   536.8,
+   "there's nothing on this GitHub page yet."
+  ],
+  [
+   538.9,
+   "Anyway, if you're interested in reading"
+  ],
+  [
+   540.4,
+   "further, I'll link to this page in the"
+  ],
+  [
+   542.6,
+   "description below. Next up, this AI is"
+  ],
+  [
+   545.0,
+   "great for real estate VR. So, it's"
+  ],
+  [
+   547.4,
+   "called Gen Recon. And as you can see"
+  ],
+  [
+   550.2,
+   "from this video, this is basically a"
+  ],
+  [
+   552.6,
+   "system that can turn casual smartphone"
+  ],
+  [
+   555.0,
+   "videos or even just a set of images of a"
+  ],
+  [
+   557.8,
+   "room into a complete 3D scene which you"
+  ],
+  [
+   560.3,
+   "can edit further. So the input is a set"
+  ],
+  [
+   562.4,
+   "of images or a video of a room and the"
+  ],
+  [
+   564.2,
+   "output is a PBR ready mesh, meaning a 3D"
+  ],
+  [
+   567.4,
+   "model with materials that can be used"
+  ],
+  [
+   569.6,
+   "for post-processing or rendering. For"
+  ],
+  [
+   571.8,
+   "example, you can also relight it at"
+  ],
+  [
+   573.6,
+   "different angles or change the surfaces"
+  ],
+  [
+   575.8,
+   "or colors of stuff in the scene if you"
+  ],
+  [
+   578.3,
+   "want. So, here's how it works. Gen Recon"
+  ],
+  [
+   580.9,
+   "takes a set of images or frames in a"
+  ],
+  [
+   583.5,
+   "video and then it generates chunks of"
+  ],
+  [
+   585.7,
+   "the 3D scene together so that the full"
+  ],
+  [
+   587.8,
+   "scene stays consistent. It also uses"
+  ],
+  [
+   590.5,
+   "Trellis 2 as what they call a generative"
+  ],
+  [
+   593.0,
+   "shape prior. So, think of this as like"
+  ],
+  [
+   595.4,
+   "giving the system a strong sense of what"
+  ],
+  [
+   597.4,
+   "real 3D shapes should look like instead"
+  ],
+  [
+   599.7,
+   "of just forcing it to only use what's"
+  ],
+  [
+   601.7,
+   "directly visible in the images. And this"
+  ],
+  [
+   604.2,
+   "allows it to reconstruct the scene a lot"
+  ],
+  [
+   606.7,
+   "better and more realistically. And so"
+  ],
+  [
+   608.6,
+   "afterwards, you get a 3D scene where you"
+  ],
+  [
+   610.6,
+   "can relight it from different angles or"
+  ],
+  [
+   612.6,
+   "even move stuff around or edit the"
+  ],
+  [
+   614.4,
+   "objects. Now, at the top, it does have a"
+  ],
+  [
+   616.4,
+   "coming soon button, so hopefully they"
+  ],
+  [
+   618.3,
+   "will open source this. For now, they've"
+  ],
+  [
+   620.1,
+   "only released a technical paper, but if"
+  ],
+  [
+   622.1,
+   "you're interested in reading further,"
+  ],
+  [
+   623.5,
+   "I'll link to this main page in the"
+  ],
+  [
+   625.4,
+   "description below. Also this week, we"
+  ],
+  [
+   627.5,
+   "have an AI called scope, and this is"
+  ],
+  [
+   629.8,
+   "designed to make first-person shooter"
+  ],
+  [
+   631.8,
+   "game worlds that are actually playable."
+  ],
+  [
+   634.2,
+   "So, the input is a starting frame plus"
+  ],
+  [
+   636.3,
+   "controller actions, and the output is"
+  ],
+  [
+   638.6,
+   "basically a video, but it can respond to"
+  ],
+  [
+   640.9,
+   "these actions in real time. So, for"
+  ],
+  [
+   642.7,
+   "example, you can move or aim and fire,"
+  ],
+  [
+   645.1,
+   "reload, switch weapons, interact with"
+  ],
+  [
+   647.2,
+   "the environment, all while the camera is"
+  ],
+  [
+   649.1,
+   "changing. So, the AI model has to be"
+  ],
+  [
+   650.9,
+   "trained to adapt to all these different"
+  ],
+  [
+   653.0,
+   "key presses and respond to different"
+  ],
+  [
+   655.0,
+   "actions. Now, the quality is not"
+  ],
+  [
+   657.0,
+   "perfect. You can see that the gun and"
+  ],
+  [
+   659.0,
+   "the details of the scene do kind of warp"
+  ],
+  [
+   661.4,
+   "over time, but this is one of the first"
+  ],
+  [
+   663.4,
+   "instances of a generative world model"
+  ],
+  [
+   665.5,
+   "that can respond to so many different"
+  ],
+  [
+   667.4,
+   "actions, including firing and reloading"
+  ],
+  [
+   669.9,
+   "and shooting enemies. So, they trained"
+  ],
+  [
+   671.8,
+   "it on a huge data set with almost 70,000"
+  ],
+  [
+   674.8,
+   "clips from seven firstperson shooter"
+  ],
+  [
+   677.3,
+   "games, including 10 different types of"
+  ],
+  [
+   679.1,
+   "controller signals. So, this lets the"
+  ],
+  [
+   680.9,
+   "model learn the action patterns across"
+  ],
+  [
+   683.0,
+   "games instead of just memorizing one"
+  ],
+  [
+   684.8,
+   "title. and the benchmark results are"
+  ],
+  [
+   686.6,
+   "pretty good. So, in terms of visual"
+  ],
+  [
+   688.6,
+   "quality, motion quality, and"
+  ],
+  [
+   690.2,
+   "consistency, then on average, Scope even"
+  ],
+  [
+   692.2,
+   "outperforms some recent game generators"
+  ],
+  [
+   694.7,
+   "like Matrix Game 3 or Hunyan World 5. If"
+  ],
+  [
+   697.8,
+   "you scroll up to the top of the page,"
+  ],
+  [
+   699.2,
+   "they have released the code to this"
+  ],
+  [
+   701.0,
+   "already. So, if you click on this code"
+  ],
+  [
+   702.9,
+   "button over here, it contains all the"
+  ],
+  [
+   704.8,
+   "instructions on how to download and run"
+  ],
+  [
+   706.7,
+   "this locally on your computer. Note that"
+  ],
+  [
+   709.0,
+   "this is based off of 1 2.2 2. And the"
+  ],
+  [
+   711.1,
+   "total size of this is around 30 GB. So,"
+  ],
+  [
+   713.9,
+   "you'll need a high-end GPU to run this."
+  ],
+  [
+   715.8,
+   "The awesome thing is they've also"
+  ],
+  [
+   717.4,
+   "released the data set to this. So, this"
+  ],
+  [
+   719.4,
+   "contains like almost 70,000 clips from"
+  ],
+  [
+   722.1,
+   "different games with 10 different"
+  ],
+  [
+   723.8,
+   "controller signals. A super valuable"
+  ],
+  [
+   725.7,
+   "data set if you want to generate your"
+  ],
+  [
+   727.3,
+   "own video game model. If you're"
+  ],
+  [
+   729.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   730.9,
+   "to this main page in the description"
+  ],
+  [
+   732.7,
+   "below. AI agents are everywhere right"
+  ],
+  [
+   735.3,
+   "now, but honestly, most people still"
+  ],
+  [
+   737.2,
+   "don't really understand what they"
+  ],
+  [
+   738.8,
+   "actually are or which tools are even"
+  ],
+  [
+   740.7,
+   "worth using. Well, this guide called"
+  ],
+  [
+   743.1,
+   "your AI agents cheat sheet by HubSpot is"
+  ],
+  [
+   745.8,
+   "a great way for you to understand the"
+  ],
+  [
+   747.6,
+   "entire AI agent landscape. It breaks"
+  ],
+  [
+   750.2,
+   "down the biggest AI agent tools right"
+  ],
+  [
+   752.2,
+   "now, who each one is for, what they're"
+  ],
+  [
+   754.2,
+   "actually good at, and the best use cases"
+  ],
+  [
+   756.3,
+   "to start with. What I really like is it"
+  ],
+  [
+   758.8,
+   "doesn't just explain the tool in"
+  ],
+  [
+   760.2,
+   "abstract terms. It gives you practical"
+  ],
+  [
+   762.2,
+   "workflows and prompts you can literally"
+  ],
+  [
+   764.2,
+   "copy and paste immediately. For example,"
+  ],
+  [
+   766.6,
+   "it explains the difference between"
+  ],
+  [
+   768.3,
+   "normal AI and actual AI agents. Plus,"
+  ],
+  [
+   770.9,
+   "the guide breaks down the four core"
+  ],
+  [
+   772.7,
+   "things that make something a true AI"
+  ],
+  [
+   774.5,
+   "agent: planning, tool use, autonomy, and"
+  ],
+  [
+   776.9,
+   "selfcorrection. Then, it walks through"
+  ],
+  [
+   778.7,
+   "seven of the biggest AI agent platforms"
+  ],
+  [
+   781.2,
+   "right now. And here's the useful part."
+  ],
+  [
+   783.3,
+   "For every single tool, it explains who"
+  ],
+  [
+   785.1,
+   "it's best for. It gives you some"
+  ],
+  [
+   786.8,
+   "real-time use cases and starter prompts"
+  ],
+  [
+   789.0,
+   "you can use immediately. It also"
+  ],
+  [
+   790.6,
+   "includes a full comparison section"
+  ],
+  [
+   792.3,
+   "showing the setup time, skill level, and"
+  ],
+  [
+   794.6,
+   "pricing for all seven tools side by"
+  ],
+  [
+   796.7,
+   "side, which makes the whole AI agent"
+  ],
+  [
+   798.4,
+   "space way less confusing. So, if you've"
+  ],
+  [
+   800.6,
+   "been hearing everyone talk about AI"
+  ],
+  [
+   802.3,
+   "agents, but you're not really sure where"
+  ],
+  [
+   804.1,
+   "to begin, this is one of the best"
+  ],
+  [
+   805.9,
+   "beginnerfriendly overviews I've seen."
+  ],
+  [
+   808.1,
+   "You can access it for free using the"
+  ],
+  [
+   809.9,
+   "link in the description below. This"
+  ],
+  [
+   811.9,
+   "resource was made by HubSpot, the"
+  ],
+  [
+   813.9,
+   "sponsor of this video. Also, this week,"
+  ],
+  [
+   816.2,
+   "we have a really useful AI called Fizz X"
+  ],
+  [
+   818.7,
+   "Omni. This is solving a really important"
+  ],
+  [
+   821.1,
+   "problem in 3D generation. So, this AI"
+  ],
+  [
+   823.7,
+   "can make objects that not only look"
+  ],
+  [
+   826.0,
+   "good, but actually work inside physics"
+  ],
+  [
+   828.6,
+   "simulations. Instead of just generating"
+  ],
+  [
+   831.1,
+   "a car as just one unified 3D model that"
+  ],
+  [
+   833.9,
+   "can't move, this can actually create"
+  ],
+  [
+   836.2,
+   "simulation ready assets. That means the"
+  ],
+  [
+   838.3,
+   "object has geometry, scale, material"
+  ],
+  [
+   840.7,
+   "properties, and even motion"
+  ],
+  [
+   842.4,
+   "understanding. So, in this example, you"
+  ],
+  [
+   844.6,
+   "can see the wheels can move as you drag"
+  ],
+  [
+   846.7,
+   "the car around. Or here's another"
+  ],
+  [
+   848.5,
+   "example where you can see this object"
+  ],
+  [
+   850.3,
+   "has accurate joints at the right place."
+  ],
+  [
+   852.6,
+   "This can be moved around very"
+  ],
+  [
+   854.2,
+   "realistically. Or here's yet another"
+  ],
+  [
+   856.3,
+   "example. What's interesting is that most"
+  ],
+  [
+   858.7,
+   "3D generators are either focused on"
+  ],
+  [
+   861.0,
+   "appearance or they only work well with"
+  ],
+  [
+   862.8,
+   "one type of object like rigid objects."
+  ],
+  [
+   865.4,
+   "But Physex Omni tries to unify all of"
+  ],
+  [
+   867.8,
+   "this into just one framework. And if you"
+  ],
+  [
+   870.2,
+   "compare this new PhysX Omni, which is in"
+  ],
+  [
+   872.8,
+   "red, against other competitor models"
+  ],
+  [
+   875.1,
+   "like Articulate Anything or PhysX Gen,"
+  ],
+  [
+   877.7,
+   "PhysX Anything, which I've gone over on"
+  ],
+  [
+   879.4,
+   "my channel before, you can see that"
+  ],
+  [
+   880.9,
+   "Physex Omni on average performs better"
+  ],
+  [
+   883.4,
+   "across all these different benchmarks."
+  ],
+  [
+   885.2,
+   "It has the highest surface area in this"
+  ],
+  [
+   887.0,
+   "chart. The awesome thing is they've"
+  ],
+  [
+   888.6,
+   "released everything already. If you"
+  ],
+  [
+   890.5,
+   "scroll up to the top of the page and"
+  ],
+  [
+   891.9,
+   "click on this code button here, it"
+  ],
+  [
+   893.7,
+   "contains all the instructions on how to"
+  ],
+  [
+   895.9,
+   "download and run this locally on your"
+  ],
+  [
+   897.9,
+   "computer. Plus, they also released the"
+  ],
+  [
+   899.8,
+   "training script and the data set for"
+  ],
+  [
+   901.6,
+   "this as well. So, this is completely"
+  ],
+  [
+   903.4,
+   "open source. If you're interested in"
+  ],
+  [
+   905.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   907.4,
+   "page in the description below. Also,"
+  ],
+  [
+   909.4,
+   "this week, we have a new benchmark for"
+  ],
+  [
+   911.6,
+   "coding agents called Deepswe. And the"
+  ],
+  [
+   915.2,
+   "core idea is very simple. Current coding"
+  ],
+  [
+   917.7,
+   "benchmarks are getting too easy to game."
+  ],
+  [
+   920.2,
+   "It's too saturated and too contaminated."
+  ],
+  [
+   922.7,
+   "But Deep Suite tries to measure whether"
+  ],
+  [
+   924.7,
+   "AI agents can handle actual real"
+  ],
+  [
+   927.4,
+   "software engineering work, not just"
+  ],
+  [
+   929.4,
+   "solve public GitHub issues that the AI"
+  ],
+  [
+   931.8,
+   "might have already seen during training."
+  ],
+  [
+   933.9,
+   "So these tasks are written from scratch,"
+  ],
+  [
+   936.6,
+   "spread across 91 active open-source"
+  ],
+  [
+   939.8,
+   "repositories and cover different"
+  ],
+  [
+   941.8,
+   "languages from Typescript, Go, Python,"
+  ],
+  [
+   944.2,
+   "JavaScript, and Rust. The prompts are"
+  ],
+  [
+   946.4,
+   "intentionally short and realistic, just"
+  ],
+  [
+   949.0,
+   "like how a developer would actually"
+  ],
+  [
+   950.9,
+   "prompt an agent. So instead of giving"
+  ],
+  [
+   952.7,
+   "the model a giant checklist, it might"
+  ],
+  [
+   954.5,
+   "get a compact request. Then it has to"
+  ],
+  [
+   957.1,
+   "autonomously do the work itself. Explore"
+  ],
+  [
+   959.7,
+   "the repo, figure out where the change"
+  ],
+  [
+   961.5,
+   "belongs, implement it, and make sure it"
+  ],
+  [
+   963.5,
+   "doesn't break anything. What makes this"
+  ],
+  [
+   965.2,
+   "benchmark stand out is the task size. So"
+  ],
+  [
+   967.5,
+   "here you can see that deep sweep prompts"
+  ],
+  [
+   969.3,
+   "are actually shorter than Sweepbench,"
+  ],
+  [
+   971.2,
+   "which are the current standard coding"
+  ],
+  [
+   973.4,
+   "benchmarks. But the reference solutions"
+  ],
+  [
+   975.5,
+   "require much more work. it needs to"
+  ],
+  [
+   978.0,
+   "write way more lines of code and also"
+  ],
+  [
+   980.4,
+   "edit a lot more files. This benchmark"
+  ],
+  [
+   982.7,
+   "also uses handwritten behavioral"
+  ],
+  [
+   984.6,
+   "verifiers, meaning it checks whether the"
+  ],
+  [
+   986.8,
+   "final software behaves correctly, not"
+  ],
+  [
+   989.1,
+   "whether the model just copied one"
+  ],
+  [
+   991.1,
+   "specific implementation. And the results"
+  ],
+  [
+   993.2,
+   "were pretty interesting. GPT 5.5 scores"
+  ],
+  [
+   996.2,
+   "the highest, followed by the Claude"
+  ],
+  [
+   998.0,
+   "models, and then followed by Gemini 3.5"
+  ],
+  [
+   1000.5,
+   "Flash, and then the open- source models"
+  ],
+  [
+   1002.5,
+   "like Kimmy K 2.6 6 and GLM actually"
+  ],
+  [
+   1005.4,
+   "score way worse which is quite"
+  ],
+  [
+   1007.3,
+   "interesting. So in summary, Deep Suite"
+  ],
+  [
+   1009.1,
+   "is trying to answer the question"
+  ],
+  [
+   1010.5,
+   "developers actually care about. Can this"
+  ],
+  [
+   1012.4,
+   "agent survive a messy realistic coding"
+  ],
+  [
+   1015.2,
+   "task that requires multiple steps or"
+  ],
+  [
+   1017.3,
+   "working with multiple files? Can it"
+  ],
+  [
+   1019.3,
+   "actually explore the codebase, make the"
+  ],
+  [
+   1021.5,
+   "right decisions, reliably edit the code"
+  ],
+  [
+   1023.9,
+   "and not break the rest of the codebase?"
+  ],
+  [
+   1025.9,
+   "If you're interested in reading further,"
+  ],
+  [
+   1027.6,
+   "I'll link to this main page in the"
+  ],
+  [
+   1029.5,
+   "description below. Also this week,"
+  ],
+  [
+   1031.4,
+   "Anthropic releases their latest model,"
+  ],
+  [
+   1033.9,
+   "Opus 4.8. And you can see across the"
+  ],
+  [
+   1036.6,
+   "board, at least according to their"
+  ],
+  [
+   1038.5,
+   "self-reported benchmarks, it's not only"
+  ],
+  [
+   1040.5,
+   "better than Opus 4.7, but also better"
+  ],
+  [
+   1043.1,
+   "than OpenAI's flagship model GPT 5.5 in"
+  ],
+  [
+   1046.5,
+   "terms of agentic coding, reasoning,"
+  ],
+  [
+   1048.8,
+   "computer use, knowledge, and financial"
+  ],
+  [
+   1051.0,
+   "analysis. Although in terms of agentic"
+  ],
+  [
+   1053.0,
+   "terminal coding, GPT 5.5 is still the"
+  ],
+  [
+   1055.8,
+   "leader. Here it says that one of the"
+  ],
+  [
+   1057.3,
+   "most prominent improvements in Opus 4.8"
+  ],
+  [
+   1059.9,
+   "8 is its honesty. This model is more"
+  ],
+  [
+   1062.3,
+   "likely to flag uncertainties about its"
+  ],
+  [
+   1064.6,
+   "work and less likely to make unsupported"
+  ],
+  [
+   1067.0,
+   "claims. So instead of just hallucinating"
+  ],
+  [
+   1069.1,
+   "and sounding confident in something it"
+  ],
+  [
+   1070.9,
+   "doesn't know, it's more likely to say"
+  ],
+  [
+   1072.4,
+   "that it just doesn't know. Opus 4.8 is"
+  ],
+  [
+   1075.0,
+   "four times less likely to allow flaws in"
+  ],
+  [
+   1077.9,
+   "its code without noticing them. And it"
+  ],
+  [
+   1079.8,
+   "will also push back on bad or weak plans"
+  ],
+  [
+   1082.6,
+   "and stay reliable during agentic"
+  ],
+  [
+   1084.8,
+   "workflows. Now, if you look at this"
+  ],
+  [
+   1086.6,
+   "independent leaderboard by artificial"
+  ],
+  [
+   1088.4,
+   "analysis, you can see that Opus 4.8 Max"
+  ],
+  [
+   1092.0,
+   "is ranked number one, but just one point"
+  ],
+  [
+   1095.0,
+   "above OpenAI's GPT 5.5. So, not like an"
+  ],
+  [
+   1098.8,
+   "insane lead. And also note that the"
+  ],
+  [
+   1101.0,
+   "current top open source model, Kimik"
+  ],
+  [
+   1103.1,
+   "2.6, is not far behind either. Now, if"
+  ],
+  [
+   1105.7,
+   "you look at the price of this, then"
+  ],
+  [
+   1107.4,
+   "surprisingly, Opus 4.8 is a bit cheaper"
+  ],
+  [
+   1110.5,
+   "than GPT 5.5. Now, contrary to their"
+  ],
+  [
+   1113.8,
+   "claims of being honest and more"
+  ],
+  [
+   1115.9,
+   "reliable, if you look at this"
+  ],
+  [
+   1117.6,
+   "omniscience accuracy index, which"
+  ],
+  [
+   1119.9,
+   "measures the proportion of correctly"
+  ],
+  [
+   1121.9,
+   "answered questions out of all questions,"
+  ],
+  [
+   1124.3,
+   "you can see that Opus 4.8 Max isn't"
+  ],
+  [
+   1127.0,
+   "actually the most accurate. GPT 5.5 and"
+  ],
+  [
+   1130.0,
+   "surprisingly Gemini 3.1 Pro as well as"
+  ],
+  [
+   1132.3,
+   "Gemini Flash perform even better. Now,"
+  ],
+  [
+   1134.6,
+   "in terms of hallucination rate, then"
+  ],
+  [
+   1136.6,
+   "Opus 4.8 8 hallucinates the same as the"
+  ],
+  [
+   1139.5,
+   "predecessor 4.7, but still not as low as"
+  ],
+  [
+   1142.9,
+   "some open models like GLM miniax as well"
+  ],
+  [
+   1146.0,
+   "as Xiaomi's Mimo. And if you look at"
+  ],
+  [
+   1148.2,
+   "this leaderboard called LiveBench by"
+  ],
+  [
+   1149.9,
+   "Abacus AI, here you can see that Opus"
+  ],
+  [
+   1152.6,
+   "4.8 isn't the top. GPT 5.5 is still"
+  ],
+  [
+   1156.1,
+   "number one, followed by Gemini 3.1 Pro."
+  ],
+  [
+   1158.9,
+   "So you can see that Opus 4.8 8 is"
+  ],
+  [
+   1161.1,
+   "slightly better in terms of reasoning,"
+  ],
+  [
+   1162.8,
+   "but it's not really that good in terms"
+  ],
+  [
+   1164.2,
+   "of coding or math, data analysis,"
+  ],
+  [
+   1166.8,
+   "language, or instruction following. So,"
+  ],
+  [
+   1168.8,
+   "depending on which leaderboard you refer"
+  ],
+  [
+   1170.9,
+   "to, it's mixed results. Opus 4.8 isn't"
+  ],
+  [
+   1173.4,
+   "like way better than GPT 5.5. Anyways,"
+  ],
+  [
+   1176.6,
+   "I'll continue testing this some more,"
+  ],
+  [
+   1178.2,
+   "and if it's worth it, I'll make a full"
+  ],
+  [
+   1179.9,
+   "review video on it. If you're interested"
+  ],
+  [
+   1181.8,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1183.7,
+   "main page in the description below. In"
+  ],
+  [
+   1186.1,
+   "humanoid robot news, Astrobot unveils"
+  ],
+  [
+   1188.9,
+   "their T1 robot for home use, which is"
+  ],
+  [
+   1191.8,
+   "actually really cheap. Here you can see"
+  ],
+  [
+   1193.7,
+   "it helping in the kitchen. It can also"
+  ],
+  [
+   1196.0,
+   "help you place clothes in a washing"
+  ],
+  [
+   1197.8,
+   "machine and operate the washing machine"
+  ],
+  [
+   1200.2,
+   "and then later take the clothing out and"
+  ],
+  [
+   1202.3,
+   "even iron it on an ironing board. It can"
+  ],
+  [
+   1204.8,
+   "also act as a bartender if you ever need"
+  ],
+  [
+   1207.1,
+   "one or help play with your kids and do"
+  ],
+  [
+   1209.5,
+   "stuff in a lab setting. This can also"
+  ],
+  [
+   1211.8,
+   "help you work in industrial and"
+  ],
+  [
+   1214.3,
+   "warehouse settings as well as you can"
+  ],
+  [
+   1216.5,
+   "see here. So, it can use a variety of"
+  ],
+  [
+   1218.6,
+   "different tools and manipulate a variety"
+  ],
+  [
+   1220.7,
+   "of different objects. What I think is"
+  ],
+  [
+   1223.0,
+   "the most impressive is the price. So,"
+  ],
+  [
+   1225.5,
+   "this is rumored to cost around only"
+  ],
+  [
+   1227.6,
+   "$13,000,"
+  ],
+  [
+   1229.2,
+   "which is a pretty low entry point for a"
+  ],
+  [
+   1231.1,
+   "humanoid robot that could potentially"
+  ],
+  [
+   1232.9,
+   "help you with a ton of chores at home."
+  ],
+  [
+   1235.0,
+   "Although, one thing to note is that this"
+  ],
+  [
+   1236.7,
+   "has a wheeled base, so it doesn't walk"
+  ],
+  [
+   1239.0,
+   "on two legs, and it'll likely have"
+  ],
+  [
+   1241.2,
+   "trouble walking up and down stairs. So,"
+  ],
+  [
+   1243.8,
+   "this is limited to only rolling along"
+  ],
+  [
+   1246.2,
+   "flat surfaces. But still, it's a pretty"
+  ],
+  [
+   1248.4,
+   "cute and capable model to put on your"
+  ],
+  [
+   1250.6,
+   "radar. In other humanoid robot news, we"
+  ],
+  [
+   1253.3,
+   "also have this demo from Rye Institute"
+  ],
+  [
+   1256.6,
+   "of their Athena Zero robot. Here you can"
+  ],
+  [
+   1259.0,
+   "see that it has learned to juggle"
+  ],
+  [
+   1260.9,
+   "complex patterns and they claim that it"
+  ],
+  [
+   1263.1,
+   "learned all of this in less than 10"
+  ],
+  [
+   1264.8,
+   "minutes of realworld interaction. As you"
+  ],
+  [
+   1267.4,
+   "can see from the label in the bottom"
+  ],
+  [
+   1269.1,
+   "left, it's actually switching between"
+  ],
+  [
+   1271.1,
+   "five different juggling styles. This"
+  ],
+  [
+   1273.4,
+   "requires the AI to completely rewire its"
+  ],
+  [
+   1276.1,
+   "patterns on the fly. Moving directly"
+  ],
+  [
+   1278.4,
+   "from one pattern to the next proves that"
+  ],
+  [
+   1280.5,
+   "the robot is highly adaptive and"
+  ],
+  [
+   1282.9,
+   "flexible rather than just memorizing a"
+  ],
+  [
+   1285.1,
+   "single rigid script on how to juggle."
+  ],
+  [
+   1287.4,
+   "Now, this is actually quite difficult"
+  ],
+  [
+   1289.5,
+   "for humanoid robots to pull off."
+  ],
+  [
+   1291.8,
+   "Juggling is a classic benchmark because"
+  ],
+  [
+   1293.8,
+   "it requires a perfect combo of"
+  ],
+  [
+   1296.0,
+   "high-speed software and hardware as well"
+  ],
+  [
+   1298.2,
+   "as real-time spatial computing and"
+  ],
+  [
+   1300.5,
+   "coordination. All these need to work"
+  ],
+  [
+   1302.6,
+   "together in sync in order to well juggle"
+  ],
+  [
+   1305.7,
+   "three balls at once. The robot needs to"
+  ],
+  [
+   1307.8,
+   "track all three moving targets. And the"
+  ],
+  [
+   1310.2,
+   "software needs to predict the parabolic"
+  ],
+  [
+   1312.2,
+   "path of each ball in real time,"
+  ],
+  [
+   1314.3,
+   "instantly adjusting for minor"
+  ],
+  [
+   1316.1,
+   "variations, for example, from imperfect"
+  ],
+  [
+   1318.5,
+   "throws. And the fact that it doesn't"
+  ],
+  [
+   1320.2,
+   "just do one variation of juggling, but"
+  ],
+  [
+   1322.2,
+   "five different styles makes it even more"
+  ],
+  [
+   1324.6,
+   "impressive. Also, this week, Stefun"
+  ],
+  [
+   1327.0,
+   "releases their latest model, Step 3.7"
+  ],
+  [
+   1330.3,
+   "Flash. This is a highly efficient model"
+  ],
+  [
+   1332.7,
+   "built for realworld agents. In other"
+  ],
+  [
+   1335.0,
+   "words, the model isn't just trying to"
+  ],
+  [
+   1336.8,
+   "answer questions. It's designed to look"
+  ],
+  [
+   1338.7,
+   "at images, read interfaces, search the"
+  ],
+  [
+   1341.1,
+   "web, work with office style tools, and"
+  ],
+  [
+   1343.5,
+   "stay coherent across very long runs."
+  ],
+  [
+   1346.3,
+   "This is multimodal, so the input can be"
+  ],
+  [
+   1348.5,
+   "text, images, documents, charts, product"
+  ],
+  [
+   1351.5,
+   "interfaces, and other stuff. So, you can"
+  ],
+  [
+   1354.0,
+   "get it to analyze images or automate"
+  ],
+  [
+   1356.6,
+   "some workflows on your browser. And it's"
+  ],
+  [
+   1358.6,
+   "able to handle this very well. What"
+  ],
+  [
+   1360.7,
+   "makes it interesting is that this is a"
+  ],
+  [
+   1362.6,
+   "flash model. It's supposed to be"
+  ],
+  [
+   1364.1,
+   "efficient but strong enough for agentic"
+  ],
+  [
+   1366.1,
+   "work. Here are some benchmarks for your"
+  ],
+  [
+   1368.1,
+   "reference. And as you can see, this even"
+  ],
+  [
+   1369.8,
+   "beats other open and closed flash"
+  ],
+  [
+   1372.3,
+   "models, and it's edging very close to"
+  ],
+  [
+   1374.4,
+   "even the performance of GPT 5.5 and Opus"
+  ],
+  [
+   1377.6,
+   "4.7 in terms of SweetBench Pro. And then"
+  ],
+  [
+   1380.3,
+   "in terms of multimodal handling as well"
+  ],
+  [
+   1382.4,
+   "as general agentic tasks, it's also very"
+  ],
+  [
+   1385.0,
+   "performant and knowledgeable. The"
+  ],
+  [
+   1386.6,
+   "awesome thing is they've open sourced"
+  ],
+  [
+   1388.2,
+   "this. So, at the top, if you click on"
+  ],
+  [
+   1389.8,
+   "this GitHub repo and you scroll down a"
+  ],
+  [
+   1391.9,
+   "bit here, it contains all the"
+  ],
+  [
+   1393.4,
+   "instructions on how to download and run"
+  ],
+  [
+   1395.4,
+   "this locally on your computer. Now, even"
+  ],
+  [
+   1397.8,
+   "though it's just a flash model, it's"
+  ],
+  [
+   1399.4,
+   "still pretty huge being a multimodal"
+  ],
+  [
+   1401.5,
+   "unified model. So, the total size is"
+  ],
+  [
+   1403.9,
+   "around 400 GB. You'll need a DJX Spark"
+  ],
+  [
+   1406.9,
+   "or like multiple GPUs to run this. If"
+  ],
+  [
+   1409.6,
+   "you're interested in reading further,"
+  ],
+  [
+   1411.1,
+   "I'll link to this main page in the"
+  ],
+  [
+   1413.0,
+   "description below. We also have another"
+  ],
+  [
+   1415.0,
+   "3D model generator this week called cube"
+  ],
+  [
+   1417.3,
+   "part. And this is also really powerful."
+  ],
+  [
+   1419.8,
+   "This can generate an object from a text"
+  ],
+  [
+   1421.7,
+   "prompt, but decompose it into multiple"
+  ],
+  [
+   1424.2,
+   "parts based on what you specify. For"
+  ],
+  [
+   1426.3,
+   "example, a car needs wheels, a body,"
+  ],
+  [
+   1428.6,
+   "doors, and maybe a steering wheel. A"
+  ],
+  [
+   1430.5,
+   "robot needs arms and legs and a torso."
+  ],
+  [
+   1433.0,
+   "The nice part about QART is it's able to"
+  ],
+  [
+   1435.8,
+   "segment everything for you. So the"
+  ],
+  [
+   1437.7,
+   "output is a set of separate 3D meshes,"
+  ],
+  [
+   1440.3,
+   "one for each part, which can assemble"
+  ],
+  [
+   1442.5,
+   "into one coherent object. And this"
+  ],
+  [
+   1444.6,
+   "allows you to immediately plug this"
+  ],
+  [
+   1447.0,
+   "object into a game or virtual"
+  ],
+  [
+   1448.9,
+   "simulation, and everything just works"
+  ],
+  [
+   1450.6,
+   "right out of the box. This can move"
+  ],
+  [
+   1452.2,
+   "around and be animated realistically."
+  ],
+  [
+   1454.2,
+   "Here's another example. Under the hood,"
+  ],
+  [
+   1456.3,
+   "Cube Part uses a two-stage process."
+  ],
+  [
+   1458.9,
+   "First, it generates the overall shape."
+  ],
+  [
+   1460.7,
+   "Then it decomposes that shape into part"
+  ],
+  [
+   1463.2,
+   "level meshes using a diffusion"
+  ],
+  [
+   1465.0,
+   "transformer with cross part attention"
+  ],
+  [
+   1467.4,
+   "which basically lets all the parts"
+  ],
+  [
+   1469.0,
+   "communicate so that the final object"
+  ],
+  [
+   1470.8,
+   "still fits together well. The nice thing"
+  ],
+  [
+   1472.8,
+   "about this is it's super flexible. You"
+  ],
+  [
+   1475.2,
+   "can decide the number of parts yourself."
+  ],
+  [
+   1477.3,
+   "For example, you can get it to generate"
+  ],
+  [
+   1479.4,
+   "this object with two parts or four parts"
+  ],
+  [
+   1481.8,
+   "or eight parts depending on what you"
+  ],
+  [
+   1483.6,
+   "want to segment. And if you compare this"
+  ],
+  [
+   1485.5,
+   "to other 3D model generators with"
+  ],
+  [
+   1487.9,
+   "separate parts, then this new cube part"
+  ],
+  [
+   1490.2,
+   "performs a lot better. It produces"
+  ],
+  [
+   1492.2,
+   "cleaner boundaries and also stronger"
+  ],
+  [
+   1494.2,
+   "geometric fidelity. The awesome thing is"
+  ],
+  [
+   1496.3,
+   "they've released this already. So at the"
+  ],
+  [
+   1498.6,
+   "top, if you click on this code button"
+  ],
+  [
+   1500.2,
+   "and you scroll down a bit here, it"
+  ],
+  [
+   1501.9,
+   "contains all the instructions on how to"
+  ],
+  [
+   1504.1,
+   "download and run this locally on your"
+  ],
+  [
+   1506.2,
+   "computer. Note that it's quite tiny. The"
+  ],
+  [
+   1508.3,
+   "total size of everything is less than 10"
+  ],
+  [
+   1510.1,
+   "GB in size. So, this should be able to"
+  ],
+  [
+   1512.2,
+   "fit on most consumer GPUs. If you're"
+  ],
+  [
+   1514.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1516.3,
+   "to this main page in the description"
+  ],
+  [
+   1518.2,
+   "below. Also, this week, Google unveiled"
+  ],
+  [
+   1520.9,
+   "something called relightable"
+  ],
+  [
+   1522.2,
+   "hollowported characters. This is a"
+  ],
+  [
+   1524.4,
+   "method for capturing a moving human and"
+  ],
+  [
+   1526.7,
+   "then placing that entire person into a"
+  ],
+  [
+   1529.2,
+   "new scene with realistic lighting. So"
+  ],
+  [
+   1531.5,
+   "for example, you can capture this woman"
+  ],
+  [
+   1534.1,
+   "moving around with multiple cameras and"
+  ],
+  [
+   1536.6,
+   "then it would create a full body avatar"
+  ],
+  [
+   1538.6,
+   "of her and then you can place her in"
+  ],
+  [
+   1540.5,
+   "different environments. You can change"
+  ],
+  [
+   1542.0,
+   "the lighting warmth, the brightness and"
+  ],
+  [
+   1544.0,
+   "also the lighting angle and the avatar"
+  ],
+  [
+   1546.4,
+   "should be able to blend in very"
+  ],
+  [
+   1548.0,
+   "realistically with any environment."
+  ],
+  [
+   1550.2,
+   "Here's another example where this is the"
+  ],
+  [
+   1552.4,
+   "input. You need four cameras capturing"
+  ],
+  [
+   1554.5,
+   "this person moving and then afterwards"
+  ],
+  [
+   1556.6,
+   "you can plug this person into any"
+  ],
+  [
+   1558.6,
+   "environment with different lighting"
+  ],
+  [
+   1560.0,
+   "conditions. Currently, it says the code"
+  ],
+  [
+   1561.9,
+   "is coming soon. They haven't released"
+  ],
+  [
+   1563.8,
+   "anything yet, so I'm not going to spend"
+  ],
+  [
+   1565.3,
+   "too much time on it. If you're"
+  ],
+  [
+   1566.8,
+   "interested in learning more, I'll link"
+  ],
+  [
+   1568.3,
+   "to this main page in the description"
+  ],
+  [
+   1570.2,
+   "below. Also, this week, we have this"
+  ],
+  [
+   1572.9,
+   "project called self-improving language"
+  ],
+  [
+   1575.0,
+   "models with birectional evolutionary"
+  ],
+  [
+   1577.0,
+   "search or bees for short. Now, this"
+  ],
+  [
+   1579.6,
+   "self-improving part is a bit misleading,"
+  ],
+  [
+   1582.2,
+   "but this evolutionary search mechanism"
+  ],
+  [
+   1584.4,
+   "is pretty interesting. So, here's how it"
+  ],
+  [
+   1586.3,
+   "works. Instead of asking a model to just"
+  ],
+  [
+   1588.7,
+   "keep sampling answers until one works,"
+  ],
+  [
+   1591.5,
+   "bees helps it search smarter in both"
+  ],
+  [
+   1594.0,
+   "directions. On one side, it does forward"
+  ],
+  [
+   1596.5,
+   "search where the model tries to build"
+  ],
+  [
+   1598.4,
+   "possible solutions step by step. But"
+  ],
+  [
+   1601.3,
+   "instead of only following the most"
+  ],
+  [
+   1602.8,
+   "likely path, it can also mix and"
+  ],
+  [
+   1605.2,
+   "recombine partial attempts almost like"
+  ],
+  [
+   1607.6,
+   "evolution. So it can discover solutions"
+  ],
+  [
+   1609.7,
+   "that a normal single rollout would"
+  ],
+  [
+   1611.8,
+   "probably miss. Then on the other side,"
+  ],
+  [
+   1613.8,
+   "it does backward search as well, where"
+  ],
+  [
+   1616.0,
+   "the original goal gets broken down into"
+  ],
+  [
+   1618.2,
+   "smaller subgoals. Think of it like"
+  ],
+  [
+   1620.5,
+   "solving a hard puzzle by both building"
+  ],
+  [
+   1622.9,
+   "possible answers from the bottom up and"
+  ],
+  [
+   1625.3,
+   "breaking the final answer into smaller"
+  ],
+  [
+   1627.4,
+   "clues from the top down. This matters"
+  ],
+  [
+   1629.8,
+   "because a lot of current model"
+  ],
+  [
+   1631.4,
+   "improvement methods depend on sparse"
+  ],
+  [
+   1633.7,
+   "feedback. In other words, the model only"
+  ],
+  [
+   1635.5,
+   "finds out whether it got the final"
+  ],
+  [
+   1637.4,
+   "answer right or wrong. But this"
+  ],
+  [
+   1639.4,
+   "evolutionary mechanism gives the model"
+  ],
+  [
+   1641.3,
+   "more useful guidance along the way. And"
+  ],
+  [
+   1643.9,
+   "in experiments, it shows real gains on"
+  ],
+  [
+   1646.2,
+   "challenging post-training tasks where"
+  ],
+  [
+   1648.4,
+   "other methods failed to improve. It also"
+  ],
+  [
+   1650.9,
+   "showed better performance on open"
+  ],
+  [
+   1652.6,
+   "problem-solving benchmarks. In the top"
+  ],
+  [
+   1654.5,
+   "right corner, they have released the"
+  ],
+  [
+   1656.1,
+   "code to this. And here it contains"
+  ],
+  [
+   1658.0,
+   "instructions on how you can run this"
+  ],
+  [
+   1659.9,
+   "yourself. If you're interested in"
+  ],
+  [
+   1661.7,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1663.6,
+   "page in the description below. Also,"
+  ],
+  [
+   1665.7,
+   "this week we have a new agentic"
+  ],
+  [
+   1667.7,
+   "framework for automating scientific"
+  ],
+  [
+   1669.8,
+   "research. The funny thing is this week I"
+  ],
+  [
+   1672.6,
+   "already published a full video on two"
+  ],
+  [
+   1674.6,
+   "other AI agents that have automated"
+  ],
+  [
+   1677.3,
+   "scientific discoveries. Both papers were"
+  ],
+  [
+   1679.6,
+   "published in nature and both of these"
+  ],
+  [
+   1681.8,
+   "came up with some genuine medical"
+  ],
+  [
+   1683.6,
+   "breakthroughs such as new treatments for"
+  ],
+  [
+   1685.5,
+   "cancer, vision loss, liver fibrosis, and"
+  ],
+  [
+   1688.4,
+   "more. In fact, see this video if you"
+  ],
+  [
+   1690.6,
+   "want to learn more. But coincidentally,"
+  ],
+  [
+   1692.7,
+   "one day after my video was published,"
+  ],
+  [
+   1695.1,
+   "another agentic framework came out. So"
+  ],
+  [
+   1697.4,
+   "this is a new research system where AI"
+  ],
+  [
+   1699.4,
+   "agents don't just run one experiment at"
+  ],
+  [
+   1701.9,
+   "a time. They organize themselves into"
+  ],
+  [
+   1704.2,
+   "research teams. They explore different"
+  ],
+  [
+   1706.7,
+   "scientific ideas in parallel and keep"
+  ],
+  [
+   1709.2,
+   "improving over long runs. So this system"
+  ],
+  [
+   1711.8,
+   "kind of works like a small decentralized"
+  ],
+  [
+   1714.0,
+   "research lab. Every agent can read the"
+  ],
+  [
+   1716.3,
+   "current state of the project, see what"
+  ],
+  [
+   1718.1,
+   "experiments have already worked or"
+  ],
+  [
+   1719.8,
+   "failed, and help test new ideas. And"
+  ],
+  [
+   1722.4,
+   "this is actually one of the biggest"
+  ],
+  [
+   1723.7,
+   "problems with automating research is"
+  ],
+  [
+   1725.8,
+   "that real science is messy. You usually"
+  ],
+  [
+   1728.3,
+   "don't know the right direction in"
+  ],
+  [
+   1729.8,
+   "advance. Some ideas start strong and"
+  ],
+  [
+   1732.2,
+   "then they hit a wall. Other ideas look"
+  ],
+  [
+   1734.2,
+   "boring at first, but suddenly become"
+  ],
+  [
+   1735.9,
+   "useful. So, the important part is not"
+  ],
+  [
+   1737.8,
+   "just generating hypotheses. It's being"
+  ],
+  [
+   1740.0,
+   "able to organize all this chaos and keep"
+  ],
+  [
+   1742.2,
+   "track of your progress. So,"
+  ],
+  [
+   1743.6,
+   "Autoscientist has a shared state that"
+  ],
+  [
+   1746.2,
+   "all agents can see, including the"
+  ],
+  [
+   1748.3,
+   "current best solution, the experiment"
+  ],
+  [
+   1750.2,
+   "log, a discussion forum, and also"
+  ],
+  [
+   1752.6,
+   "deadend registries, which are basically"
+  ],
+  [
+   1754.6,
+   "records of ideas that did not work. So,"
+  ],
+  [
+   1757.0,
+   "the system doesn't keep wasting time on"
+  ],
+  [
+   1759.0,
+   "these. Each agent repeatedly does the"
+  ],
+  [
+   1761.1,
+   "same simple loop. It reads the shared"
+  ],
+  [
+   1763.3,
+   "state, decide on what to do next, and"
+  ],
+  [
+   1765.6,
+   "then takes action and writes the results"
+  ],
+  [
+   1767.5,
+   "back. Some agents act like analysts, so"
+  ],
+  [
+   1770.3,
+   "they would read past experiments and"
+  ],
+  [
+   1772.0,
+   "forum discussions, write hypothesis"
+  ],
+  [
+   1774.4,
+   "notes, and keep track of all the dead"
+  ],
+  [
+   1776.3,
+   "ends. Other agents act like"
+  ],
+  [
+   1778.2,
+   "experimenters, so they would actually"
+  ],
+  [
+   1780.6,
+   "propose an experiment and then apply the"
+  ],
+  [
+   1782.7,
+   "code change or train and evaluate it and"
+  ],
+  [
+   1785.1,
+   "then report the results back to the"
+  ],
+  [
+   1786.9,
+   "shared state. So think of this as like a"
+  ],
+  [
+   1788.8,
+   "group of researchers working together."
+  ],
+  [
+   1791.0,
+   "And the results are pretty strong. So on"
+  ],
+  [
+   1792.7,
+   "this bioml bench which includes 24"
+  ],
+  [
+   1795.4,
+   "biomedical machine learning tasks across"
+  ],
+  [
+   1797.9,
+   "imaging, drug discovery, protein"
+  ],
+  [
+   1799.9,
+   "engineering and more, autoscientist was"
+  ],
+  [
+   1802.5,
+   "able to beat other agentic frameworks."
+  ],
+  [
+   1804.7,
+   "If you scroll up to the top, they've"
+  ],
+  [
+   1806.3,
+   "already released the code to this. So if"
+  ],
+  [
+   1808.1,
+   "you click on this code button and you"
+  ],
+  [
+   1810.1,
+   "scroll down a bit here, it contains the"
+  ],
+  [
+   1812.2,
+   "instructions on how to set this up and"
+  ],
+  [
+   1814.2,
+   "run it on your computer. If you're"
+  ],
+  [
+   1816.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1817.8,
+   "to this main page in the description"
+  ],
+  [
+   1819.7,
+   "below. Now, Nvidia is not done cooking"
+  ],
+  [
+   1822.4,
+   "yet. They also unveiled another project"
+  ],
+  [
+   1825.3,
+   "this week called Gamma World. This can"
+  ],
+  [
+   1828.0,
+   "essentially generate simulations of"
+  ],
+  [
+   1830.2,
+   "multiple agents playing the same game at"
+  ],
+  [
+   1832.9,
+   "once. And this is a big step because"
+  ],
+  [
+   1834.9,
+   "most interactive world models are"
+  ],
+  [
+   1836.9,
+   "designed around one player or one"
+  ],
+  [
+   1839.2,
+   "controllable viewpoint. But Gamma World"
+  ],
+  [
+   1841.7,
+   "is built for scenes where multiple"
+  ],
+  [
+   1843.5,
+   "players or robots are moving at the same"
+  ],
+  [
+   1845.8,
+   "time, all affecting the same shared"
+  ],
+  [
+   1848.1,
+   "environment. The hard part is keeping"
+  ],
+  [
+   1850.2,
+   "each agent independent while still"
+  ],
+  [
+   1852.4,
+   "making everything consistent. Each agent"
+  ],
+  [
+   1854.6,
+   "needs its own identity and control and"
+  ],
+  [
+   1857.2,
+   "the model can't fall apart when the"
+  ],
+  [
+   1859.1,
+   "number of agents changes. So, Gamma"
+  ],
+  [
+   1861.3,
+   "World handles this with something called"
+  ],
+  [
+   1863.0,
+   "a simplex rotary agent encoding, which"
+  ],
+  [
+   1865.7,
+   "is basically a way to give each agent a"
+  ],
+  [
+   1867.7,
+   "distinct signal without locking the"
+  ],
+  [
+   1869.8,
+   "system into a fixed number of players."
+  ],
+  [
+   1872.6,
+   "And specifically in terms of specs, this"
+  ],
+  [
+   1874.9,
+   "can generate real-time videos at 24"
+  ],
+  [
+   1877.2,
+   "frames per second and it can generalize"
+  ],
+  [
+   1879.4,
+   "from two to four players. So here are"
+  ],
+  [
+   1882.0,
+   "some examples of two player simulations."
+  ],
+  [
+   1884.6,
+   "And here are some examples of the same"
+  ],
+  [
+   1886.7,
+   "environment but with four players. Now"
+  ],
+  [
+   1888.8,
+   "at the top they have released a GitHub"
+  ],
+  [
+   1891.0,
+   "repo and here it says the code to this"
+  ],
+  [
+   1893.4,
+   "is coming soon as well as the training"
+  ],
+  [
+   1895.4,
+   "scripts and the data set preparation"
+  ],
+  [
+   1897.1,
+   "tool. So it looks like they're planning"
+  ],
+  [
+   1898.6,
+   "to fully open source this. If you're"
+  ],
+  [
+   1900.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1902.3,
+   "to this main page in the description"
+  ],
+  [
+   1904.2,
+   "below. Also, this week, we have a really"
+  ],
+  [
+   1906.2,
+   "cool AI called Pantheon 360. This is a"
+  ],
+  [
+   1909.5,
+   "360° video generation model for building"
+  ],
+  [
+   1912.4,
+   "digital twins. So, this takes several"
+  ],
+  [
+   1915.3,
+   "360° images plus a camera path, and it's"
+  ],
+  [
+   1918.9,
+   "able to output a highquality panoramic"
+  ],
+  [
+   1921.0,
+   "video that stays consistent as the"
+  ],
+  [
+   1923.0,
+   "camera moves through the scene. The"
+  ],
+  [
+   1925.0,
+   "reason this matters is because normal"
+  ],
+  [
+   1926.5,
+   "video generators only see a narrow field"
+  ],
+  [
+   1928.8,
+   "of view. So, you can't really generate a"
+  ],
+  [
+   1931.1,
+   "full 3D panoramic video just from a"
+  ],
+  [
+   1933.6,
+   "regular video model. The AI also needs"
+  ],
+  [
+   1935.8,
+   "to stitch together lots of partial views"
+  ],
+  [
+   1937.9,
+   "and things can drift or become"
+  ],
+  [
+   1939.4,
+   "inconsistent. But what Pantheon 360 does"
+  ],
+  [
+   1942.4,
+   "is it takes these 360° images and then"
+  ],
+  [
+   1945.8,
+   "it reconstructs a 3D point cloud model."
+  ],
+  [
+   1948.2,
+   "So, think of this as like a rough"
+  ],
+  [
+   1949.8,
+   "geometric reconstruction of the scene"
+  ],
+  [
+   1952.3,
+   "and it uses this to keep the video"
+  ],
+  [
+   1954.2,
+   "stable and grounded as the camera moves"
+  ],
+  [
+   1956.5,
+   "through the path. So, this is especially"
+  ],
+  [
+   1958.9,
+   "important for creating digital twins or"
+  ],
+  [
+   1961.3,
+   "training robots or autonomous driving."
+  ],
+  [
+   1963.4,
+   "Basically, any situation where you want"
+  ],
+  [
+   1965.2,
+   "the scene to stay consistent the whole"
+  ],
+  [
+   1967.3,
+   "time. Now, if you scroll up to the top"
+  ],
+  [
+   1969.0,
+   "of the page, it does say the code is"
+  ],
+  [
+   1971.0,
+   "coming soon. So, it looks like they are"
+  ],
+  [
+   1972.9,
+   "planning to open source this, which is"
+  ],
+  [
+   1974.6,
+   "fantastic. For now, if you're interested"
+  ],
+  [
+   1976.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1978.4,
+   "main page in the description below."
+  ],
+  [
+   1980.3,
+   "Also, this week, we have a new image"
+  ],
+  [
+   1982.3,
+   "generator that can run locally and"
+  ],
+  [
+   1984.3,
+   "offline on just your phone. So this is"
+  ],
+  [
+   1986.8,
+   "called Bonsai image and here are some"
+  ],
+  [
+   1989.4,
+   "example generations for your reference."
+  ],
+  [
+   1991.4,
+   "Now they released two different"
+  ],
+  [
+   1993.0,
+   "variants. There's a one-bit variant and"
+  ],
+  [
+   1995.0,
+   "a turnary variant. The one bit model"
+  ],
+  [
+   1997.9,
+   "uses two possible values for transformer"
+  ],
+  [
+   2000.7,
+   "weights whereas the turnary model uses"
+  ],
+  [
+   2003.1,
+   "three possible values which gives it a"
+  ],
+  [
+   2005.1,
+   "bit more flexibility and better image"
+  ],
+  [
+   2007.0,
+   "quality. Both of these are designed to"
+  ],
+  [
+   2009.1,
+   "run locally on just an iPhone or similar"
+  ],
+  [
+   2012.2,
+   "consumer devices. Now, it's important to"
+  ],
+  [
+   2014.5,
+   "mention that this is actually just Flux"
+  ],
+  [
+   2017.1,
+   "2 Klein. So, it's not like they've"
+  ],
+  [
+   2019.0,
+   "created a new image model from scratch."
+  ],
+  [
+   2021.4,
+   "However, they did take Flux 2 Klein,"
+  ],
+  [
+   2023.6,
+   "which is originally almost 8 GB in size,"
+  ],
+  [
+   2026.6,
+   "and they compressed it down to just"
+  ],
+  [
+   2028.3,
+   "around 1 GB. So, they significantly"
+  ],
+  [
+   2031.4,
+   "shrunk the memory and compute required"
+  ],
+  [
+   2034.1,
+   "to run one of the best open-source image"
+  ],
+  [
+   2036.4,
+   "models out there. So, here's an example"
+  ],
+  [
+   2038.6,
+   "of Bonsai image in action on an iPhone"
+  ],
+  [
+   2042.1,
+   "17 Pro Max. And here they say that it"
+  ],
+  [
+   2044.4,
+   "can generate a 512 x 512 image in just"
+  ],
+  [
+   2047.4,
+   "9.4 seconds. So, if you are interested"
+  ],
+  [
+   2050.5,
+   "on running an image generator offline on"
+  ],
+  [
+   2053.4,
+   "just your iPhone, this might be a good"
+  ],
+  [
+   2055.4,
+   "option for you. On the right sidebar,"
+  ],
+  [
+   2057.3,
+   "they've released a GitHub link which"
+  ],
+  [
+   2059.2,
+   "contains all the instructions on how to"
+  ],
+  [
+   2061.4,
+   "run this. If you're interested in"
+  ],
+  [
+   2063.0,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2064.9,
+   "page in the description below. Next up,"
+  ],
+  [
+   2067.2,
+   "we have a tiny but surprisingly capable"
+  ],
+  [
+   2069.9,
+   "model built for local deployment,"
+  ],
+  [
+   2072.4,
+   "especially for smaller devices. So, this"
+  ],
+  [
+   2075.0,
+   "is called mini CPM51B by OpenBM. And"
+  ],
+  [
+   2079.0,
+   "this is just a tiny 1 billion parameter"
+  ],
+  [
+   2081.7,
+   "dense model. But if you compare this to"
+  ],
+  [
+   2083.9,
+   "similarsized models, note how performant"
+  ],
+  [
+   2086.5,
+   "this is. So, across benchmarks on"
+  ],
+  [
+   2089.2,
+   "general knowledge, coding, math, logical"
+  ],
+  [
+   2091.9,
+   "reasoning, and agentic use, it"
+  ],
+  [
+   2093.7,
+   "outperforms other competitors. The"
+  ],
+  [
+   2095.8,
+   "ridiculous thing is this is only 2"
+  ],
+  [
+   2098.0,
+   "gigabytes in size. So you can run this"
+  ],
+  [
+   2100.2,
+   "on like most laptops or even potentially"
+  ],
+  [
+   2102.5,
+   "a mobile phone. Now on this page, it"
+  ],
+  [
+   2104.6,
+   "contains all the instructions on how to"
+  ],
+  [
+   2106.7,
+   "set this up locally via all these"
+  ],
+  [
+   2108.6,
+   "different platforms. If you're"
+  ],
+  [
+   2110.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2111.7,
+   "to this main page in the description"
+  ],
+  [
+   2113.6,
+   "below. Also, this week we have a new"
+  ],
+  [
+   2115.6,
+   "method to create highresolution images."
+  ],
+  [
+   2118.6,
+   "This is called Sega, and here are some"
+  ],
+  [
+   2120.8,
+   "of its sample generations. You can"
+  ],
+  [
+   2122.5,
+   "create really high resolution images."
+  ],
+  [
+   2124.5,
+   "So, for example, this one is like over"
+  ],
+  [
+   2126.4,
+   "4K and then this one is a 4K image."
+  ],
+  [
+   2129.3,
+   "Everything is super detailed and sharp."
+  ],
+  [
+   2131.5,
+   "Here are some other examples for your"
+  ],
+  [
+   2133.0,
+   "reference. Notice the water droplets and"
+  ],
+  [
+   2135.3,
+   "the sharpness of the whiskers. This is"
+  ],
+  [
+   2137.4,
+   "really good. And here's another result"
+  ],
+  [
+   2139.4,
+   "for your reference. Again, a very"
+  ],
+  [
+   2141.2,
+   "detailed image, even if you zoom way in."
+  ],
+  [
+   2143.8,
+   "And it's hard to spot any errors or"
+  ],
+  [
+   2146.1,
+   "flaws with this. Very impressive. Now,"
+  ],
+  [
+   2148.6,
+   "this doesn't just have to use Flux as"
+  ],
+  [
+   2150.3,
+   "the base model. This also supports Quen."
+  ],
+  [
+   2152.9,
+   "So, here's an example using Quen image."
+  ],
+  [
+   2155.6,
+   "And again, if you zoom in on the details"
+  ],
+  [
+   2157.4,
+   "of the buildings and everything else in"
+  ],
+  [
+   2159.4,
+   "the scene, it's just really sharp and"
+  ],
+  [
+   2161.4,
+   "accurate. And check out the resolution"
+  ],
+  [
+   2163.1,
+   "of this. This is like 6,144"
+  ],
+  [
+   2166.2,
+   "pixels on each side. A massive image."
+  ],
+  [
+   2169.0,
+   "And if you compare this to other"
+  ],
+  [
+   2170.6,
+   "upscalers like DYP, which I've gone over"
+  ],
+  [
+   2173.3,
+   "on my channel before, notice that Sega"
+  ],
+  [
+   2175.9,
+   "is a lot more consistent and less"
+  ],
+  [
+   2178.2,
+   "errorprone. This is currently one of the"
+  ],
+  [
+   2180.2,
+   "best methods to use to generate high"
+  ],
+  [
+   2182.2,
+   "quality images. If you scroll up to the"
+  ],
+  [
+   2184.2,
+   "top, they have released the code to"
+  ],
+  [
+   2185.9,
+   "this. So, if you click on this code"
+  ],
+  [
+   2187.7,
+   "button and you scroll down a bit here,"
+  ],
+  [
+   2189.4,
+   "it contains all the instructions on how"
+  ],
+  [
+   2191.6,
+   "to run this either for Flux one or Quinn"
+  ],
+  [
+   2194.6,
+   "image. Note that there's no indication"
+  ],
+  [
+   2196.7,
+   "whether they will also roll this out to"
+  ],
+  [
+   2199.1,
+   "Flux 2 or Z image. If you're interested"
+  ],
+  [
+   2202.1,
+   "in reading further, I'll link to this"
+  ],
+  [
+   2203.9,
+   "main page in the description below. Also"
+  ],
+  [
+   2206.2,
+   "this week we have Pixel Relights. And as"
+  ],
+  [
+   2208.8,
+   "the name implies, this is a new image"
+  ],
+  [
+   2211.0,
+   "relighting system that lets you take a"
+  ],
+  [
+   2213.0,
+   "single photo and control the lighting in"
+  ],
+  [
+   2215.4,
+   "whatever way you want. For example, if"
+  ],
+  [
+   2217.6,
+   "this is my original photo, I can just"
+  ],
+  [
+   2219.4,
+   "drag my cursor around to change the"
+  ],
+  [
+   2221.8,
+   "light from any angle. It's able to"
+  ],
+  [
+   2224.2,
+   "detect everything in the scene,"
+  ],
+  [
+   2226.2,
+   "including the tables and the chairs, and"
+  ],
+  [
+   2228.4,
+   "relight everything realistically. Now,"
+  ],
+  [
+   2230.6,
+   "instead of just a flashlight, I can also"
+  ],
+  [
+   2233.1,
+   "turn this into a spotlight to make the"
+  ],
+  [
+   2235.8,
+   "light harder and more narrow. And here's"
+  ],
+  [
+   2238.6,
+   "my result. Or here's another example."
+  ],
+  [
+   2240.8,
+   "Again, a very messy scene with a ton of"
+  ],
+  [
+   2242.6,
+   "different objects, but it's able to"
+  ],
+  [
+   2244.7,
+   "understand the location of everything,"
+  ],
+  [
+   2246.6,
+   "even though this is just a 2D image, and"
+  ],
+  [
+   2248.6,
+   "relight everything according to where I"
+  ],
+  [
+   2250.7,
+   "place my cursor. Here's another example."
+  ],
+  [
+   2253.3,
+   "So, a very performant tool that is able"
+  ],
+  [
+   2255.7,
+   "to understand where things are in the"
+  ],
+  [
+   2257.5,
+   "scene and relight everything"
+  ],
+  [
+   2258.8,
+   "accordingly. Here's how it works."
+  ],
+  [
+   2260.6,
+   "Basically, it takes your image as input"
+  ],
+  [
+   2263.0,
+   "and then it estimates a rough 3D"
+  ],
+  [
+   2265.1,
+   "understanding of the scene and then that"
+  ],
+  [
+   2267.0,
+   "3D scene is actually plugged into"
+  ],
+  [
+   2269.4,
+   "Blender where the user can relight the"
+  ],
+  [
+   2271.5,
+   "scene and then it uses that as reference"
+  ],
+  [
+   2273.8,
+   "to create the final reit prediction."
+  ],
+  [
+   2276.2,
+   "Now, at the top of the page, they have"
+  ],
+  [
+   2278.0,
+   "released the code to this. So, if you"
+  ],
+  [
+   2280.2,
+   "click on this code button and you scroll"
+  ],
+  [
+   2282.2,
+   "down a bit here, it contains all the"
+  ],
+  [
+   2283.8,
+   "instructions on how to download and run"
+  ],
+  [
+   2285.8,
+   "this. If you're interested in reading"
+  ],
+  [
+   2287.7,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2289.8,
+   "the description below. And that sums up"
+  ],
+  [
+   2291.8,
+   "all the highlights in AI this week. Let"
+  ],
+  [
+   2295.0,
+   "me know in the comments what you think"
+  ],
+  [
+   2296.3,
+   "of all of this. Which piece of news was"
+  ],
+  [
+   2298.5,
+   "your favorite? And which tool are you"
+  ],
+  [
+   2300.6,
+   "most looking forward to trying out? As"
+  ],
+  [
+   2303.3,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2305.2,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2307.6,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2309.2,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2311.0,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2312.9,
+   "just so much happening in the world of"
+  ],
+  [
+   2314.3,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   2316.3,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2318.4,
+   "really stay uptod date with all that's"
+  ],
+  [
+   2320.4,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2322.6,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2324.5,
+   "that will be in the description below."
+  ],
+  [
+   2326.1,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   2327.8,
+   "the next"
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "LocateAnything",
@@ -145,7 +4446,7 @@
    "start": 63,
    "end": 162,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "First up, Nvidia releases a really powerful vision language grounding model called locate anything. In simple terms, you can give it an image or a video, and it can tell you exactly where anything is in the video. So, if you ask it to detect and segment a certain animal or a certain object in an image or video, even if it's a really crowded scene or even if there are multiple instances of that specific object, it's able to accurately output bounding boxes around all of them. The clever part is how it predicts those boxes. A lot of vision language models generate coordinates token by token, almost like spelling out a location one number at a time. This can be slow and it can also make the box geometry less reliable. But what locate anything does is it uses something called parallel box decoding which means it predicts the whole bounding box together in just one step. This makes it way faster and more geometrically consistent. The data set they used to train this is also huge. So this includes 103 million language queries, 785 million bounding boxes across object detection, detecting things in interfaces, OCR, layout understanding, and a ton of other different tasks. The awesome thing is they've released this already. So at the top, if you click on this GitHub button, it takes you to this page and if you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. They also give you the code on how to train this and fine-tune it. Note that this is fairly tiny at only 3 billion parameters and 7.8 GB in size, so this should be able to fit on most consumer GPUs. If you're interested in reading further, I'll link to this main page in the description below. Also,"
   },
   {
    "name": "ControlLight",
@@ -155,7 +4456,7 @@
    "start": 162,
    "end": 262,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This week we have a really useful AI for image editing. So, this is called control light, and this is a tool for fixing dark images or editing the lighting of an image. It gives you exact control over how the image gets brightened. So, here are some examples. I can drag the slider to adjust the brightness of the light of this room like this. Or here's another example where I can drag this to adjust the brightness. Now, traditional tools like Photoshop also have a brightness slider, of course. But if you drag the brightness too much, then it introduces a lot of artifacts and noise. But by using the AI to generatively add brightness to the scene, it's able to preserve all the details of the original image without introducing a lot of errors. So here, the model understands how real photos should look. So instead of just cranking up exposure or making everything washed out, this is designed to be way more flexible. The model learns different degrees of brightness instead of just one before and after pair. It also focuses on keeping the structure of the image stable as the light changes, so it doesn't introduce any errors. So, this could be useful for like surveillance or restoring photos or night scenes where using a traditional brightness slider is not enough. The awesome thing is they've released everything already. So, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Notice that this is based off of Flux 2 client, which should be able to run on most consumer devices. And then here are the instructions on how you can run this. But in addition, they also released the code on how to train this as well as the data set that was used to train this. So, this is fully open source. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "TriSplat",
@@ -165,7 +4466,7 @@
    "start": 262,
    "end": 358,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Next up, this AI is really interesting. It's called Triclat, and this is a 3D reconstruction model that can turn a set of images into a 3D scene. And this is simulation ready. So, after creating the 3D scene, for example, you can also input a robot to navigate across the scene. Now, how this works is really interesting. You see, a lot of 3D reconstruction models use Gausian splats. These are kind of like dots that are scattered across the 3D space, but they're usually not usable for clean surfaces in like robotic simulations. If you want physics, collisions, or game engine interaction, you need extra conversion steps to extract a mesh. Well, tripplat completely skips that step by representing the entire splat as these triangle primitives from the start. In other words, you can think of this entire scene as just made of triangles instead of dots. And the result here is that it's not just something that looks 3D, but it's actually much closer to a usable 3D scene. You can see here that this new triplat, which is in red, is able to reconstruct these 3D scenes way faster. Whereas for other methods that use gausian splattings, you also need to convert those splats into meshes first. So it takes much longer. Now, if you scroll up to the top of the page, they have released the code to this. So if you click on this code button, it takes you to this page. And if you scroll down a bit here, it contains all the instructions on how to install and run this locally on your computer. Note that the size of each model is only like 4.4 GB in size, so it's pretty tiny. It should be able to fit on most consumer devices. If you're interested in reading further, I'll link to this main page in the description below. Also, this week,"
   },
   {
    "name": "PiD",
@@ -175,7 +4476,7 @@
    "start": 358,
    "end": 471,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Nvidia continues to cook some really cool open- source stuff. So they also released PID and this is a really powerful way to upscale images and turn them into higher resolution with much better detail. So here are some examples for your reference. You can upscale this to like 2K or beyond. And the details are really good. Here are some additional examples for your reference. Notice the insane increase in quality after you plug it through this P step. And then here's another example. Everything is super clean and detailed and consistent. Now, here's the issue it's trying to solve. For most traditional image generation models, if you want to generate highresolution images, then the final decoding step can be a bottleneck. Usually, the system decodes the image first from latent space into pixel space and then it might use a separate upscaler to make the image larger. Well, P completely replaces the step with just one pixel diffusion decoder. In other words, it directly outputs a high resolution in pixel space. This is also incredibly fast. So you can see here that P is able to upscale a 512 x 512 image into 2K in under 1 second which is crazy. This is almost six times faster than seed VR2 which is currently one of the best upscalers out there. And on this chart this is the win rate of P compared to the other models. And as you can see P is able to win the majority of instances. The awesome thing is they've released this already. So at the top if you click on this code button and you scroll down a bit here it contains all the instructions on how to download and run this locally on your computer. Note that this already works in comi plus the current released model supports flux 2 and z image and also sd3 and these other models. They also plans to release support for quen image and sdxl in the future. If you're interested in reading further I'll link to this main page in the description below. Also this week"
   },
   {
    "name": "InstructAV2AV",
@@ -185,7 +4486,7 @@
    "start": 471,
    "end": 545,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called instruct AV toAVV. And this is a system for editing video and audio together just from a simple prompt. So for example, we can input a video and then get that person to say something completely different. And it's able to edit not only the audio but her lip sync. Here's the example. >> Yeah, I see what you mean. But I really think we should give it another shot. This is more than just art. It's a statement. >> Or here's another example. I understand the situation and I believe that you can do it. I really think we should try our best to do it. >> Or here's another example where we can change the person's voice to sound more like a man and also change the words. >> I did find an address for a mother up in Hartwell. >> I understand, but I think we need to consider. >> Now, we don't have to change what they say. We can keep the speech, but change the man into a woman. And here's what we get. >> We must act now before it's too late. >> We must act now before it's too late. >> So, a pretty interesting tool. Now, if you scroll up to the top of the page, they have released a code button plus the model weights button, but currently there's nothing on this GitHub page yet. Anyway, if you're interested in reading further, I'll link to this page in the description below. Next up, this AI is"
   },
   {
    "name": "GenRecon",
@@ -195,7 +4496,7 @@
    "start": 545,
    "end": 625,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, it's called Gen Recon. And as you can see from this video, this is basically a system that can turn casual smartphone videos or even just a set of images of a room into a complete 3D scene which you can edit further. So the input is a set of images or a video of a room and the output is a PBR ready mesh, meaning a 3D model with materials that can be used for post-processing or rendering. For example, you can also relight it at different angles or change the surfaces or colors of stuff in the scene if you want. So, here's how it works. Gen Recon takes a set of images or frames in a video and then it generates chunks of the 3D scene together so that the full scene stays consistent. It also uses Trellis 2 as what they call a generative shape prior. So, think of this as like giving the system a strong sense of what real 3D shapes should look like instead of just forcing it to only use what's directly visible in the images. And this allows it to reconstruct the scene a lot better and more realistically. And so afterwards, you get a 3D scene where you can relight it from different angles or even move stuff around or edit the objects. Now, at the top, it does have a coming soon button, so hopefully they will open source this. For now, they've only released a technical paper, but if you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "Scope",
@@ -205,7 +4506,7 @@
    "start": 625,
    "end": 732,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have an AI called scope, and this is designed to make first-person shooter game worlds that are actually playable. So, the input is a starting frame plus controller actions, and the output is basically a video, but it can respond to these actions in real time. So, for example, you can move or aim and fire, reload, switch weapons, interact with the environment, all while the camera is changing. So, the AI model has to be trained to adapt to all these different key presses and respond to different actions. Now, the quality is not perfect. You can see that the gun and the details of the scene do kind of warp over time, but this is one of the first instances of a generative world model that can respond to so many different actions, including firing and reloading and shooting enemies. So, they trained it on a huge data set with almost 70,000 clips from seven firstperson shooter games, including 10 different types of controller signals. So, this lets the model learn the action patterns across games instead of just memorizing one title. and the benchmark results are pretty good. So, in terms of visual quality, motion quality, and consistency, then on average, Scope even outperforms some recent game generators like Matrix Game 3 or Hunyan World 5. If you scroll up to the top of the page, they have released the code to this already. So, if you click on this code button over here, it contains all the instructions on how to download and run this locally on your computer. Note that this is based off of 1 2.2 2. And the total size of this is around 30 GB. So, you'll need a high-end GPU to run this. The awesome thing is they've also released the data set to this. So, this contains like almost 70,000 clips from different games with 10 different controller signals. A super valuable data set if you want to generate your own video game model. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "PhysX Omni",
@@ -215,7 +4516,7 @@
    "start": 815,
    "end": 908,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a really useful AI called Fizz X Omni. This is solving a really important problem in 3D generation. So, this AI can make objects that not only look good, but actually work inside physics simulations. Instead of just generating a car as just one unified 3D model that can't move, this can actually create simulation ready assets. That means the object has geometry, scale, material properties, and even motion understanding. So, in this example, you can see the wheels can move as you drag the car around. Or here's another example where you can see this object has accurate joints at the right place. This can be moved around very realistically. Or here's yet another example. What's interesting is that most 3D generators are either focused on appearance or they only work well with one type of object like rigid objects. But Physex Omni tries to unify all of this into just one framework. And if you compare this new PhysX Omni, which is in red, against other competitor models like Articulate Anything or PhysX Gen, PhysX Anything, which I've gone over on my channel before, you can see that Physex Omni on average performs better across all these different benchmarks. It has the highest surface area in this chart. The awesome thing is they've released everything already. If you scroll up to the top of the page and click on this code button here, it contains all the instructions on how to download and run this locally on your computer. Plus, they also released the training script and the data set for this as well. So, this is completely open source. If you're interested in reading further, I'll link to this main page in the description below. Also,"
   },
   {
    "name": "DeepSWE",
@@ -225,7 +4526,7 @@
    "start": 908,
    "end": 1030,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This week, we have a new benchmark for coding agents called Deepswe. And the core idea is very simple. Current coding benchmarks are getting too easy to game. It's too saturated and too contaminated. But Deep Suite tries to measure whether AI agents can handle actual real software engineering work, not just solve public GitHub issues that the AI might have already seen during training. So these tasks are written from scratch, spread across 91 active open-source repositories and cover different languages from Typescript, Go, Python, JavaScript, and Rust. The prompts are intentionally short and realistic, just like how a developer would actually prompt an agent. So instead of giving the model a giant checklist, it might get a compact request. Then it has to autonomously do the work itself. Explore the repo, figure out where the change belongs, implement it, and make sure it doesn't break anything. What makes this benchmark stand out is the task size. So here you can see that deep sweep prompts are actually shorter than Sweepbench, which are the current standard coding benchmarks. But the reference solutions require much more work. it needs to write way more lines of code and also edit a lot more files. This benchmark also uses handwritten behavioral verifiers, meaning it checks whether the final software behaves correctly, not whether the model just copied one specific implementation. And the results were pretty interesting. GPT 5.5 scores the highest, followed by the Claude models, and then followed by Gemini 3.5 Flash, and then the open- source models like Kimmy K 2.6 6 and GLM actually score way worse which is quite interesting. So in summary, Deep Suite is trying to answer the question developers actually care about. Can this agent survive a messy realistic coding task that requires multiple steps or working with multiple files? Can it actually explore the codebase, make the right decisions, reliably edit the code and not break the rest of the codebase? If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "Opus 4.8",
@@ -235,7 +4536,7 @@
    "start": 1030,
    "end": 1185,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Anthropic releases their latest model, Opus 4.8. And you can see across the board, at least according to their self-reported benchmarks, it's not only better than Opus 4.7, but also better than OpenAI's flagship model GPT 5.5 in terms of agentic coding, reasoning, computer use, knowledge, and financial analysis. Although in terms of agentic terminal coding, GPT 5.5 is still the leader. Here it says that one of the most prominent improvements in Opus 4.8 8 is its honesty. This model is more likely to flag uncertainties about its work and less likely to make unsupported claims. So instead of just hallucinating and sounding confident in something it doesn't know, it's more likely to say that it just doesn't know. Opus 4.8 is four times less likely to allow flaws in its code without noticing them. And it will also push back on bad or weak plans and stay reliable during agentic workflows. Now, if you look at this independent leaderboard by artificial analysis, you can see that Opus 4.8 Max is ranked number one, but just one point above OpenAI's GPT 5.5. So, not like an insane lead. And also note that the current top open source model, Kimik 2.6, is not far behind either. Now, if you look at the price of this, then surprisingly, Opus 4.8 is a bit cheaper than GPT 5.5. Now, contrary to their claims of being honest and more reliable, if you look at this omniscience accuracy index, which measures the proportion of correctly answered questions out of all questions, you can see that Opus 4.8 Max isn't actually the most accurate. GPT 5.5 and surprisingly Gemini 3.1 Pro as well as Gemini Flash perform even better. Now, in terms of hallucination rate, then Opus 4.8 8 hallucinates the same as the predecessor 4.7, but still not as low as some open models like GLM miniax as well as Xiaomi's Mimo. And if you look at this leaderboard called LiveBench by Abacus AI, here you can see that Opus 4.8 isn't the top. GPT 5.5 is still number one, followed by Gemini 3.1 Pro. So you can see that Opus 4.8 8 is slightly better in terms of reasoning, but it's not really that good in terms of coding or math, data analysis, language, or instruction following. So, depending on which leaderboard you refer to, it's mixed results. Opus 4.8 isn't like way better than GPT 5.5. Anyways, I'll continue testing this some more, and if it's worth it, I'll make a full review video on it. If you're interested"
   },
   {
    "name": "Step 3.7 Flash",
@@ -245,7 +4546,7 @@
    "start": 1326,
    "end": 1413,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases their latest model, Step 3.7 Flash. This is a highly efficient model built for realworld agents. In other words, the model isn't just trying to answer questions. It's designed to look at images, read interfaces, search the web, work with office style tools, and stay coherent across very long runs. This is multimodal, so the input can be text, images, documents, charts, product interfaces, and other stuff. So, you can get it to analyze images or automate some workflows on your browser. And it's able to handle this very well. What makes it interesting is that this is a flash model. It's supposed to be efficient but strong enough for agentic work. Here are some benchmarks for your reference. And as you can see, this even beats other open and closed flash models, and it's edging very close to even the performance of GPT 5.5 and Opus 4.7 in terms of SweetBench Pro. And then in terms of multimodal handling as well as general agentic tasks, it's also very performant and knowledgeable. The awesome thing is they've open sourced this. So, at the top, if you click on this GitHub repo and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Now, even though it's just a flash model, it's still pretty huge being a multimodal unified model. So, the total size is around 400 GB. You'll need a DJX Spark or like multiple GPUs to run this. If you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "CubePart",
@@ -255,7 +4556,7 @@
    "start": 1413,
    "end": 1518,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We also have another 3D model generator this week called cube part. And this is also really powerful. This can generate an object from a text prompt, but decompose it into multiple parts based on what you specify. For example, a car needs wheels, a body, doors, and maybe a steering wheel. A robot needs arms and legs and a torso. The nice part about QART is it's able to segment everything for you. So the output is a set of separate 3D meshes, one for each part, which can assemble into one coherent object. And this allows you to immediately plug this object into a game or virtual simulation, and everything just works right out of the box. This can move around and be animated realistically. Here's another example. Under the hood, Cube Part uses a two-stage process. First, it generates the overall shape. Then it decomposes that shape into part level meshes using a diffusion transformer with cross part attention which basically lets all the parts communicate so that the final object still fits together well. The nice thing about this is it's super flexible. You can decide the number of parts yourself. For example, you can get it to generate this object with two parts or four parts or eight parts depending on what you want to segment. And if you compare this to other 3D model generators with separate parts, then this new cube part performs a lot better. It produces cleaner boundaries and also stronger geometric fidelity. The awesome thing is they've released this already. So at the top, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Note that it's quite tiny. The total size of everything is less than 10 GB in size. So, this should be able to fit on most consumer GPUs. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Relightable chars",
@@ -265,7 +4566,7 @@
    "start": 1518,
    "end": 1571,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Google unveiled something called relightable hollowported characters. This is a method for capturing a moving human and then placing that entire person into a new scene with realistic lighting. So for example, you can capture this woman moving around with multiple cameras and then it would create a full body avatar of her and then you can place her in different environments. You can change the lighting warmth, the brightness and also the lighting angle and the avatar should be able to blend in very realistically with any environment. Here's another example where this is the input. You need four cameras capturing this person moving and then afterwards you can plug this person into any environment with different lighting conditions. Currently, it says the code is coming soon. They haven't released anything yet, so I'm not going to spend too much time on it. If you're interested in learning more, I'll link to this main page in the description below. Also, this week, we have this"
   },
   {
    "name": "Self Improving AI",
@@ -275,7 +4576,7 @@
    "start": 1571,
    "end": 1663,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Project called self-improving language models with birectional evolutionary search or bees for short. Now, this self-improving part is a bit misleading, but this evolutionary search mechanism is pretty interesting. So, here's how it works. Instead of asking a model to just keep sampling answers until one works, bees helps it search smarter in both directions. On one side, it does forward search where the model tries to build possible solutions step by step. But instead of only following the most likely path, it can also mix and recombine partial attempts almost like evolution. So it can discover solutions that a normal single rollout would probably miss. Then on the other side, it does backward search as well, where the original goal gets broken down into smaller subgoals. Think of it like solving a hard puzzle by both building possible answers from the bottom up and breaking the final answer into smaller clues from the top down. This matters because a lot of current model improvement methods depend on sparse feedback. In other words, the model only finds out whether it got the final answer right or wrong. But this evolutionary mechanism gives the model more useful guidance along the way. And in experiments, it shows real gains on challenging post-training tasks where other methods failed to improve. It also showed better performance on open problem-solving benchmarks. In the top right corner, they have released the code to this. And here it contains instructions on how you can run this yourself. If you're interested in reading further, I'll link to this main"
   },
   {
    "name": "AI coscientist",
@@ -295,7 +4596,7 @@
    "start": 1663,
    "end": 1819,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week we have a new agentic framework for automating scientific research. The funny thing is this week I already published a full video on two other AI agents that have automated scientific discoveries. Both papers were published in nature and both of these came up with some genuine medical breakthroughs such as new treatments for cancer, vision loss, liver fibrosis, and more. In fact, see this video if you want to learn more. But coincidentally, one day after my video was published, another agentic framework came out. So this is a new research system where AI agents don't just run one experiment at a time. They organize themselves into research teams. They explore different scientific ideas in parallel and keep improving over long runs. So this system kind of works like a small decentralized research lab. Every agent can read the current state of the project, see what experiments have already worked or failed, and help test new ideas. And this is actually one of the biggest problems with automating research is that real science is messy. You usually don't know the right direction in advance. Some ideas start strong and then they hit a wall. Other ideas look boring at first, but suddenly become useful. So, the important part is not just generating hypotheses. It's being able to organize all this chaos and keep track of your progress. So, Autoscientist has a shared state that all agents can see, including the current best solution, the experiment log, a discussion forum, and also deadend registries, which are basically records of ideas that did not work. So, the system doesn't keep wasting time on these. Each agent repeatedly does the same simple loop. It reads the shared state, decide on what to do next, and then takes action and writes the results back. Some agents act like analysts, so they would read past experiments and forum discussions, write hypothesis notes, and keep track of all the dead ends. Other agents act like experimenters, so they would actually propose an experiment and then apply the code change or train and evaluate it and then report the results back to the shared state. So think of this as like a group of researchers working together. And the results are pretty strong. So on this bioml bench which includes 24 biomedical machine learning tasks across imaging, drug discovery, protein engineering and more, autoscientist was"
   },
   {
    "name": "Gamma World",
@@ -305,7 +4606,7 @@
    "start": 1819,
    "end": 1904,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now, Nvidia is not done cooking yet. They also unveiled another project this week called Gamma World. This can essentially generate simulations of multiple agents playing the same game at once. And this is a big step because most interactive world models are designed around one player or one controllable viewpoint. But Gamma World is built for scenes where multiple players or robots are moving at the same time, all affecting the same shared environment. The hard part is keeping each agent independent while still making everything consistent. Each agent needs its own identity and control and the model can't fall apart when the number of agents changes. So, Gamma World handles this with something called a simplex rotary agent encoding, which is basically a way to give each agent a distinct signal without locking the system into a fixed number of players. And specifically in terms of specs, this can generate real-time videos at 24 frames per second and it can generalize from two to four players. So here are some examples of two player simulations. And here are some examples of the same environment but with four players. Now at the top they have released a GitHub repo and here it says the code to this is coming soon as well as the training scripts and the data set preparation tool. So it looks like they're planning to fully open source this. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Pantheon 360",
@@ -315,7 +4616,7 @@
    "start": 1904,
    "end": 1980,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, we have a really cool AI called Pantheon 360. This is a 360° video generation model for building digital twins. So, this takes several 360° images plus a camera path, and it's able to output a highquality panoramic video that stays consistent as the camera moves through the scene. The reason this matters is because normal video generators only see a narrow field of view. So, you can't really generate a full 3D panoramic video just from a regular video model. The AI also needs to stitch together lots of partial views and things can drift or become inconsistent. But what Pantheon 360 does is it takes these 360° images and then it reconstructs a 3D point cloud model. So, think of this as like a rough geometric reconstruction of the scene and it uses this to keep the video stable and grounded as the camera moves through the path. So, this is especially important for creating digital twins or training robots or autonomous driving. Basically, any situation where you want the scene to stay consistent the whole time. Now, if you scroll up to the top of the page, it does say the code is coming soon. So, it looks like they are planning to open source this, which is fantastic. For now, if you're interested in reading further, I'll link to this main page in the description below."
   },
   {
    "name": "Bonsai Image",
@@ -325,7 +4626,7 @@
    "start": 1980,
    "end": 2066,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, we have a new image generator that can run locally and offline on just your phone. So this is called Bonsai image and here are some example generations for your reference. Now they released two different variants. There's a one-bit variant and a turnary variant. The one bit model uses two possible values for transformer weights whereas the turnary model uses three possible values which gives it a bit more flexibility and better image quality. Both of these are designed to run locally on just an iPhone or similar consumer devices. Now, it's important to mention that this is actually just Flux 2 Klein. So, it's not like they've created a new image model from scratch. However, they did take Flux 2 Klein, which is originally almost 8 GB in size, and they compressed it down to just around 1 GB. So, they significantly shrunk the memory and compute required to run one of the best open-source image models out there. So, here's an example of Bonsai image in action on an iPhone 17 Pro Max. And here they say that it can generate a 512 x 512 image in just 9.4 seconds. So, if you are interested on running an image generator offline on just your iPhone, this might be a good option for you. On the right sidebar, they've released a GitHub link which contains all the instructions on how to run this. If you're interested in reading further, I'll link to this main page in the description below. Next up,"
   },
   {
    "name": "MiniCPM5 1B",
@@ -335,7 +4636,7 @@
    "start": 2066,
    "end": 2114,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a tiny but surprisingly capable model built for local deployment, especially for smaller devices. So, this is called mini CPM51B by OpenBM. And this is just a tiny 1 billion parameter dense model. But if you compare this to similarsized models, note how performant this is. So, across benchmarks on general knowledge, coding, math, logical reasoning, and agentic use, it outperforms other competitors. The ridiculous thing is this is only 2 gigabytes in size. So you can run this on like most laptops or even potentially a mobile phone. Now on this page, it contains all the instructions on how to set this up locally via all these different platforms. If you're interested in reading further, I'll link to this main page in the description below. Also, this week we have a new"
   },
   {
    "name": "Sega",
@@ -345,7 +4646,7 @@
    "start": 2114,
    "end": 2206,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is called Sega, and here are some of its sample generations. You can create really high resolution images. So, for example, this one is like over 4K and then this one is a 4K image. Everything is super detailed and sharp. Here are some other examples for your reference. Notice the water droplets and the sharpness of the whiskers. This is really good. And here's another result for your reference. Again, a very detailed image, even if you zoom way in. And it's hard to spot any errors or flaws with this. Very impressive. Now, this doesn't just have to use Flux as the base model. This also supports Quen. So, here's an example using Quen image. And again, if you zoom in on the details of the buildings and everything else in the scene, it's just really sharp and accurate. And check out the resolution of this. This is like 6,144 pixels on each side. A massive image. And if you compare this to other upscalers like DYP, which I've gone over on my channel before, notice that Sega is a lot more consistent and less errorprone. This is currently one of the best methods to use to generate high quality images. If you scroll up to the top, they have released the code to this. So, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to run this either for Flux one or Quinn image. Note that there's no indication whether they will also roll this out to Flux 2 or Z image. If you're interested in reading further, I'll link to this main page in the description below. Also"
   },
   {
    "name": "PixlRelight",
@@ -355,7 +4656,316 @@
    "start": 2206,
    "end": 2329,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And as the name implies, this is a new image relighting system that lets you take a single photo and control the lighting in whatever way you want. For example, if this is my original photo, I can just drag my cursor around to change the light from any angle. It's able to detect everything in the scene, including the tables and the chairs, and relight everything realistically. Now, instead of just a flashlight, I can also turn this into a spotlight to make the light harder and more narrow. And here's my result. Or here's another example. Again, a very messy scene with a ton of different objects, but it's able to understand the location of everything, even though this is just a 2D image, and relight everything according to where I place my cursor. Here's another example. So, a very performant tool that is able to understand where things are in the scene and relight everything accordingly. Here's how it works. Basically, it takes your image as input and then it estimates a rough 3D understanding of the scene and then that 3D scene is actually plugged into Blender where the user can relight the scene and then it uses that as reference to create the final reit prediction. Now, at the top of the page, they have released the code to this. So, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to download and run this. If you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite? And which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay uptod date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next"
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797694650,
+  "results": [
+   {
+    "does": "Vision-language grounding model that detects and segments any object in images or videos, outputting bounding boxes via parallel box decoding.",
+    "said": "Shows it accurately outputs bounding boxes around every instance of an object even in crowded scenes; parallel box decoding predicts the whole box in one step, making it faster and more geometrically consistent. Trained on 103 million language queries and 785 million bounding boxes.",
+    "category": "Image",
+    "tags": [
+     "visual grounding",
+     "object detection",
+     "segmentation",
+     "bounding boxes",
+     "vision-language model",
+     "parallel decoding"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "AI tool for fixing dark images or editing lighting with controllable brightness, preserving original details without artifacts or noise.",
+    "said": "Shows dragging a slider to brighten a room's lighting; unlike Photoshop's slider, generative brightening preserves original details without artifacts or noise, and the model learns different brightness degrees while keeping image structure stable as light changes.",
+    "category": "Image",
+    "tags": [
+     "low-light enhancement",
+     "image editing",
+     "lighting control",
+     "brightness adjustment",
+     "generative image"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Feed-forward 3D scene reconstruction turning images into simulation-ready triangle-based scenes usable directly in robotics and game simulations.",
+    "said": "Shows TriSplat (red) reconstructing 3D scenes way faster than rivals; representing splats as triangle primitives from the start skips mesh extraction, making scenes usable for physics, collisions, and game-engine interaction instead of just looking 3D.",
+    "category": "3D",
+    "tags": [
+     "3d reconstruction",
+     "triangle primitives",
+     "simulation-ready",
+     "gaussian splat alternative",
+     "feed-forward",
+     "robotics simulation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Fast high-resolution latent decoding with pixel diffusion, directly decoding latents into high-resolution images and replacing decode-then-super-resolve cascades.",
+    "said": "Shows upscaling examples to 2K and beyond with clean, detailed, consistent results; says PiD replaces the decode-then-upscale bottleneck with one pixel diffusion decoder that directly outputs high resolution in pixel space, and it is incredibly fast.",
+    "category": "Image",
+    "tags": [
+     "image upscaling",
+     "latent decoding",
+     "pixel diffusion",
+     "high-resolution",
+     "super-resolution"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Instruction-guided audio-video joint editing: from a simple prompt, change what a person says, their lip sync, or their voice in a video.",
+    "said": "Shows changing a person's dialogue with matching lip sync, swapping voice to sound male, and keeping speech while changing a man into a woman; notes code released at the top of the page.",
+    "category": "Video",
+    "tags": [
+     "video editing",
+     "audio editing",
+     "lip sync",
+     "voice conversion",
+     "instruction-guided",
+     "joint editing"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Multi-view 3D scene reconstruction turning casual smartphone videos or room images into complete PBR-ready meshes with materials for editing and relighting.",
+    "said": "Shows relighting the reconstructed room at different angles and changing surfaces or colors; says it generates consistent scene chunks using Trellis 2 as a generative shape prior, reconstructing scenes more realistically than using only visible pixels.",
+    "category": "3D",
+    "tags": [
+     "3d reconstruction",
+     "pbr mesh",
+     "scene reconstruction",
+     "generative prior",
+     "relighting",
+     "smartphone video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Interactive world model for first-person shooter games generating playable video worlds that respond in real time to controller actions like moving, aiming, firing, reloading.",
+    "said": "Shows real-time response to moving, aiming, firing, reloading, switching weapons; says quality isn't perfect—gun and scene details warp over time—but it's one of the first generative world models responding to so many actions, trained on ~70,000 clips from seven FPS games.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "fps games",
+     "interactive video",
+     "game simulation",
+     "controller actions",
+     "real-time"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Unified framework generating simulation-ready physical 3D assets—rigid, deformable, and articulated objects—with geometry, scale, material properties, and motion understanding.",
+    "said": "Shows wheels moving as you drag a car and accurate joints at the right place moving realistically; says most 3D generators focus on appearance or one object type, but PhysX-Omni unifies rigid, deformable, and articulated objects in one framework and beats competitors.",
+    "category": "3D",
+    "tags": [
+     "3d generation",
+     "simulation-ready assets",
+     "physics simulation",
+     "articulated objects",
+     "deformable objects",
+     "rigid bodies"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Benchmark measuring frontier coding agents on original, long-horizon software engineering tasks across 91 active open-source repositories in five languages.",
+    "said": "Says current coding benchmarks are too saturated and contaminated; DeepSWE tasks are written from scratch with short realistic prompts where agents must autonomously explore repos, implement changes, and not break anything.",
+    "category": "Coding",
+    "tags": [
+     "coding benchmark",
+     "software engineering",
+     "long-horizon tasks",
+     "agent evaluation",
+     "swe-bench"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Anthropic's Claude Opus 4.8 LLM with stronger coding, agentic tasks, and professional work, plus effort control on claude.ai and dynamic workflows in Claude Code.",
+    "said": "Says self-reported benchmarks beat Opus 4.7 and GPT 5.5 across the board, though GPT 5.5 leads agentic terminal coding; highlights improved honesty—four times less likely to let code flaws slip unnoticed. Artificial Analysis ranks Opus 4.8 Max number one, one point above GPT 5.5.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "claude",
+     "agentic coding",
+     "reasoning",
+     "computer use",
+     "honesty"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "High-efficiency multimodal flash model for real-world agents: understands images, UIs, documents, charts; writes code or calls tools; web and visual search; long coherent runs.",
+    "said": "Says benchmarks beat other open and closed flash models, edging close to GPT 5.5 and Opus 4.7 on SWE-bench Pro with strong multimodal and agentic performance; it's open-sourced with a GitHub repo linked at the top.",
+    "category": "LLM & Chat",
+    "tags": [
+     "multimodal llm",
+     "agentic model",
+     "flash model",
+     "tool use",
+     "web search",
+     "open source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Open-vocabulary part-controllable 3D generator producing game-ready multi-part assets from text prompts, decomposed into separate meshes per part.",
+    "said": "Shows cars and robots decomposed into separate part meshes (wheels, body, doors; arms, legs, torso) assembling into one coherent object, pluggable into games or simulations out of the box; two-stage process generates overall shape then part-level meshes via diffusion transformer with cross-part attention.",
+    "category": "3D",
+    "tags": [
+     "3d generation",
+     "game-ready assets",
+     "part decomposition",
+     "text-to-3d",
+     "multi-part meshes",
+     "diffusion transformer"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Person-specific method for free-view rendering and relighting of full-body dynamic humans from sparse-view RGB videos using a transformer-based RelightNet.",
+    "said": "Shows capturing a moving woman with four cameras, then placing her full-body avatar into new environments with adjustable lighting warmth, brightness, and angle so she blends in realistically; says code is coming soon—nothing released yet.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "human relighting",
+     "avatar capture",
+     "sparse-view video",
+     "free-view rendering",
+     "holoportation",
+     "dynamic human"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Search framework coupling forward candidate evolution with backward goal decomposition to self-improve language models and agentic systems.",
+    "said": "Says instead of sampling answers until one works, BEES searches both directions—forward search mixes and recombines partial attempts evolution-style, backward search breaks the goal into subgoals—helping when feedback is sparse and models only learn whether the final answer worked.",
+    "category": "LLM & Chat",
+    "tags": [
+     "self-improving llm",
+     "evolutionary search",
+     "bidirectional search",
+     "goal decomposition",
+     "agentic systems",
+     "inference search"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An AI system that autonomously conducts scientific research—generating hypotheses, designing experiments, and driving discoveries as an AI co-scientist.",
+    "said": "Says it was covered in a previous full video on two AI agents whose Nature-published papers produced genuine medical breakthroughs—new treatments for cancer, vision loss, and liver fibrosis; see the linked video to learn more.",
+    "category": "Research & Science",
+    "tags": [
+     "ai scientist",
+     "scientific discovery",
+     "hypothesis generation",
+     "research automation",
+     "nature paper"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Self-organizing agent teams for long-running scientific experimentation: decentralized AI agents form research teams, run experiments in parallel, and reorganize when directions stagnate.",
+    "said": "Says agents organize into research teams exploring ideas in parallel and improving over long runs like a small decentralized research lab, reading project state to test new ideas; reports +8.33% on BioML-Bench, 1.9× faster GPT optimization, +12.5% Spearman on ACE2–Spike.",
+    "category": "Research & Science",
+    "tags": [
+     "ai agents",
+     "scientific research",
+     "experimentation",
+     "self-organizing teams",
+     "parallel experiments",
+     "bioinformatics"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generative multi-agent world model supporting independently controllable, permutation-symmetric agents via Simplex Rotary Agent Encoding and Sparse Hub Attention at real-time 24 FPS.",
+    "said": "Shows two-player simulations generalizing to four players; says most interactive world models handle one player or viewpoint, but Gamma World keeps multiple agents independent yet consistent in a shared environment, generating real-time video at 24 fps and generalizing from two to four players.",
+    "category": "World Models & Games",
+    "tags": [
+     "world model",
+     "multi-agent simulation",
+     "game simulation",
+     "real-time video",
+     "interactive environment",
+     "permutation-symmetric"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "3D-aware 360° video diffusion model generating controllable, geometrically consistent panoramic videos along user-defined camera trajectories from sparse inputs for digital twins.",
+    "said": "Shows several 360° images plus a camera path outputting consistent panoramic video; says normal video generators' narrow field of view causes drift, but Pantheon360 reconstructs a 3D point cloud to keep video stable—useful for digital twins, robot training, autonomous driving.",
+    "category": "Video",
+    "tags": [
+     "360 video generation",
+     "digital twin",
+     "video diffusion",
+     "panoramic video",
+     "camera trajectory",
+     "3d point cloud"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Compact 1-bit and ternary diffusion models built on FLUX.2 Klein 4B that run high-quality image generation locally on laptops and phones.",
+    "said": "Shows it generating a 512×512 image in 9.4 seconds on an iPhone 17 Pro Max; says the 1-bit and ternary variants compress FLUX.2 Klein from ~8 GB to ~1 GB so one of the best open-source image models runs locally on phones and laptops.",
+    "category": "Image",
+    "tags": [
+     "image generation",
+     "on-device",
+     "quantization",
+     "1-bit",
+     "ternary",
+     "local inference"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Tiny 1-billion-parameter dense model (~2 GB) for local deployment on laptops or phones, strong on knowledge, coding, math, reasoning, and agentic use.",
+    "said": "Says despite being only 2 GB it outperforms similar-sized competitors across general knowledge, coding, math, logical reasoning, and agentic benchmarks, running on most laptops or potentially a mobile phone; page includes local setup instructions across platforms.",
+    "category": "LLM & Chat",
+    "tags": [
+     "small language model",
+     "on-device llm",
+     "local deployment",
+     "1b model",
+     "edge ai"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Training-free resolution extrapolation for diffusion transformers using spectral-energy guided attention, enabling stable high-resolution generation up to 36 megapixels without retraining.",
+    "said": "Shows 4K-plus images with sharp details like water droplets and whiskers, plus a 6,144-pixel image; supports Flux and Qwen image base models, and versus upscalers like DYP it is more consistent and less error-prone—currently one of the best methods for high-resolution generation.",
+    "category": "Image",
+    "tags": [
+     "high-resolution",
+     "resolution extrapolation",
+     "diffusion transformer",
+     "training-free",
+     "upscaling",
+     "rope attention"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Feed-forward physically controllable single-image relighting via intrinsic conditioning, letting users reposition light interactively and switch between flash and spotlight.",
+    "said": "Shows dragging a cursor to reposition light on photos, relighting messy scenes with tables and chairs realistically, and switching flashlight to spotlight; says it estimates rough 3D scene understanding then plugs into Blender where users relight.",
+    "category": "Image",
+    "tags": [
+     "image relighting",
+     "lighting control",
+     "intrinsic conditioning",
+     "single-image editing",
+     "3d scene estimation",
+     "blender"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

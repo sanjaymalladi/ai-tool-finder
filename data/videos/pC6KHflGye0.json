@@ -124,8 +124,4785 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/pC6KHflGye0/hqdefault.jpg",
  "view_count": 94743,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane. We have an"
+  ],
+  [
+   6.8,
+   "open-source unified model that can"
+  ],
+  [
+   8.8,
+   "generate and edit images and video. This"
+  ],
+  [
+   11.6,
+   "AI can generate interactive games with"
+  ],
+  [
+   13.8,
+   "NPCs. In other words, you can prompt it"
+  ],
+  [
+   16.1,
+   "on how other non-player characters"
+  ],
+  [
+   18.1,
+   "behave. We have a new open-source image"
+  ],
+  [
+   20.6,
+   "generator that works directly in pixel"
+  ],
+  [
+   22.8,
+   "space. This can even generate 8K"
+  ],
+  [
+   24.8,
+   "resolution images. Alibaba drops their"
+  ],
+  [
+   27.6,
+   "latest Qwen model, and it's a beast."
+  ],
+  [
+   30.4,
+   "This AI allows you to control videos"
+  ],
+  [
+   32.3,
+   "precisely with references. We have a"
+  ],
+  [
+   34.6,
+   "tiny open-source model for generating"
+  ],
+  [
+   37.0,
+   "and editing DNA. This AI can take a"
+  ],
+  [
+   39.6,
+   "floor plan and generate a full"
+  ],
+  [
+   41.1,
+   "consistent 3D environment of all the"
+  ],
+  [
+   43.9,
+   "rooms. Chinese food delivery company"
+  ],
+  [
+   46.0,
+   "releases their latest and very realistic"
+  ],
+  [
+   48.4,
+   "avatar generator. We have a new top"
+  ],
+  [
+   50.6,
+   "transcription tool, which works"
+  ],
+  [
+   52.3,
+   "extremely well for real-life messy"
+  ],
+  [
+   54.8,
+   "audio. We have a new open-source"
+  ],
+  [
+   56.9,
+   "humanoid robot, which you can just build"
+  ],
+  [
+   58.9,
+   "at home, and a lot more. So, let's jump"
+  ],
+  [
+   61.7,
+   "right in. First up, ByteDance releases a"
+  ],
+  [
+   64.6,
+   "really powerful multimodal model. It's"
+  ],
+  [
+   66.9,
+   "called Lance, and this is just a 3"
+  ],
+  [
+   69.1,
+   "billion parameter unified multimodal"
+  ],
+  [
+   71.7,
+   "model for both images and videos. This"
+  ],
+  [
+   74.6,
+   "can do text to video. In other words, it"
+  ],
+  [
+   76.3,
+   "can take your prompt and turn it into a"
+  ],
+  [
+   78.3,
+   "video. Now, the video quality isn't"
+  ],
+  [
+   80.2,
+   "great, but this isn't meant to be state"
+  ],
+  [
+   82.2,
+   "of the art for just video generation."
+  ],
+  [
+   84.3,
+   "This can also edit existing videos. So,"
+  ],
+  [
+   86.9,
+   "for example, we can replace the"
+  ],
+  [
+   88.6,
+   "background with fire like this, or we"
+  ],
+  [
+   91.1,
+   "can add a row of colorful balloons, or"
+  ],
+  [
+   93.4,
+   "change the car into red, or change the"
+  ],
+  [
+   96.0,
+   "art style. This is basically like Nano"
+  ],
+  [
+   98.3,
+   "Banana, but for video. So, with this"
+  ],
+  [
+   100.4,
+   "feature, you can then edit videos"
+  ],
+  [
+   102.1,
+   "sequentially using multiple turns. For"
+  ],
+  [
+   104.3,
+   "example, we can first make her hair"
+  ],
+  [
+   106.3,
+   "longer and curly, and then we can add a"
+  ],
+  [
+   108.4,
+   "floral headband to her head, and then we"
+  ],
+  [
+   110.7,
+   "can change the background, and then also"
+  ],
+  [
+   112.8,
+   "get her to raise one hand slowly. Now,"
+  ],
+  [
+   115.8,
+   "because this is just a unified"
+  ],
+  [
+   117.4,
+   "multimodal model, it's really good at"
+  ],
+  [
+   119.9,
+   "also visual understanding. For example,"
+  ],
+  [
+   122.6,
+   "we can plug in these images of mazes and"
+  ],
+  [
+   125.3,
+   "it can easily generate a video of it"
+  ],
+  [
+   127.4,
+   "solving the maze. Pretty impressive. And"
+  ],
+  [
+   129.8,
+   "again, because this is a unified model,"
+  ],
+  [
+   132.3,
+   "it also has like world and text"
+  ],
+  [
+   134.0,
+   "understanding built in. So, you can"
+  ],
+  [
+   135.8,
+   "input a video and ask it things about"
+  ],
+  [
+   137.7,
+   "the video and it can answer it"
+  ],
+  [
+   139.1,
+   "correctly. So, here are some examples of"
+  ],
+  [
+   141.2,
+   "this in action. And in addition to just"
+  ],
+  [
+   144.4,
+   "generating videos and understanding"
+  ],
+  [
+   146.0,
+   "videos, this can also just do text to"
+  ],
+  [
+   148.2,
+   "image. Here are some example"
+  ],
+  [
+   149.7,
+   "generations. This can handle various art"
+  ],
+  [
+   151.9,
+   "styles like anime, watercolor,"
+  ],
+  [
+   154.1,
+   "cyberpunk, and of course realistic"
+  ],
+  [
+   156.2,
+   "photos as well. And of course, it can"
+  ],
+  [
+   158.2,
+   "also edit images just like Nano Banana."
+  ],
+  [
+   161.1,
+   "So, here are some examples for your"
+  ],
+  [
+   162.8,
+   "reference. You can just take an input"
+  ],
+  [
+   164.4,
+   "image and prompt it semantically to edit"
+  ],
+  [
+   166.6,
+   "it however you want. Or you can also"
+  ],
+  [
+   168.8,
+   "combine an image with a different art"
+  ],
+  [
+   171.0,
+   "style and here's what you get. Or you"
+  ],
+  [
+   173.2,
+   "can also combine two objects images"
+  ],
+  [
+   175.7,
+   "together like this. Or here are some"
+  ],
+  [
+   177.7,
+   "other examples of combining multiple"
+  ],
+  [
+   179.7,
+   "reference objects into the same photo."
+  ],
+  [
+   181.8,
+   "It's able to keep the overall"
+  ],
+  [
+   183.3,
+   "consistency of the reference photos"
+  ],
+  [
+   185.3,
+   "quite well. And as you may expect, this"
+  ],
+  [
+   187.6,
+   "can also analyze and understand images."
+  ],
+  [
+   190.2,
+   "For example, you can feed it images with"
+  ],
+  [
+   192.5,
+   "texts and charts and graphs and ask it"
+  ],
+  [
+   194.4,
+   "questions and it's able to answer all"
+  ],
+  [
+   196.5,
+   "this very well. So, overall a very"
+  ],
+  [
+   198.9,
+   "impressive and capable model. The"
+  ],
+  [
+   201.1,
+   "awesome thing is they've already"
+  ],
+  [
+   202.4,
+   "released the code to this. So, if you"
+  ],
+  [
+   204.4,
+   "click on this code button and you scroll"
+  ],
+  [
+   206.2,
+   "down a bit, here it contains all the"
+  ],
+  [
+   208.1,
+   "instructions on how to download and run"
+  ],
+  [
+   210.2,
+   "this locally on your computer. However,"
+  ],
+  [
+   212.6,
+   "note that here it says you do need a GPU"
+  ],
+  [
+   214.9,
+   "with at least 40 GB of VRAM to run this."
+  ],
+  [
+   218.1,
+   "If you're interested in reading further,"
+  ],
+  [
+   219.8,
+   "I'll link to this page in the"
+  ],
+  [
+   221.3,
+   "description below. Also this week, Apple"
+  ],
+  [
+   223.8,
+   "releases a new 3D model generator called"
+  ],
+  [
+   226.8,
+   "Lito, which stands for surface light"
+  ],
+  [
+   229.1,
+   "field tokenization. So, this can take an"
+  ],
+  [
+   231.3,
+   "input image and render a complete 3D"
+  ],
+  [
+   234.0,
+   "model from it. And here's the key idea."
+  ],
+  [
+   236.4,
+   "Instead of only reconstructing the shape"
+  ],
+  [
+   238.8,
+   "of the 3D object, Lito tries to capture"
+  ],
+  [
+   241.3,
+   "how the object actually looks from"
+  ],
+  [
+   243.1,
+   "different viewpoints. This matters"
+  ],
+  [
+   244.7,
+   "because real objects don't all look the"
+  ],
+  [
+   246.7,
+   "same from every angle, especially for"
+  ],
+  [
+   248.8,
+   "shiny objects or reflections, surface"
+  ],
+  [
+   251.5,
+   "details, and lighting all change as you"
+  ],
+  [
+   253.6,
+   "move around. So, Lito is designed for 3D"
+  ],
+  [
+   256.1,
+   "reconstruction where the output is not"
+  ],
+  [
+   258.5,
+   "just a rough object, but a more faithful"
+  ],
+  [
+   260.7,
+   "3D representation that's view-dependent."
+  ],
+  [
+   263.4,
+   "Now, if you compare Lito against"
+  ],
+  [
+   265.3,
+   "Trellis, which is another leading 3D"
+  ],
+  [
+   267.5,
+   "model generator, then you can see that"
+  ],
+  [
+   269.8,
+   "on average, Lito is more accurate and"
+  ],
+  [
+   272.1,
+   "faithful. So, think of Lito as a 3D"
+  ],
+  [
+   274.1,
+   "model generator that can also preserve"
+  ],
+  [
+   275.9,
+   "the way it visually behaves when you"
+  ],
+  [
+   278.1,
+   "inspect it from different angles. If you"
+  ],
+  [
+   280.5,
+   "scroll up to the top of the page, they"
+  ],
+  [
+   281.9,
+   "have released the code to this, and if"
+  ],
+  [
+   283.8,
+   "you scroll down a bit here, it contains"
+  ],
+  [
+   285.5,
+   "all the instructions on how to download"
+  ],
+  [
+   287.6,
+   "and run this locally on your computer."
+  ],
+  [
+   289.9,
+   "They also include the script on how to"
+  ],
+  [
+   291.9,
+   "train this yourself. If you're"
+  ],
+  [
+   293.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   295.1,
+   "to this main page in the description"
+  ],
+  [
+   296.8,
+   "below. Also this week, we have a really"
+  ],
+  [
+   298.8,
+   "cool system called Flash GRPO. So, this"
+  ],
+  [
+   301.8,
+   "is about aligning video models so that"
+  ],
+  [
+   304.2,
+   "the quality looks a lot better according"
+  ],
+  [
+   306.5,
+   "to human preferences. The problem is"
+  ],
+  [
+   308.5,
+   "doing this on a large video model that"
+  ],
+  [
+   310.9,
+   "consists of billions of parameters can"
+  ],
+  [
+   312.9,
+   "take hundreds of GPU days of training"
+  ],
+  [
+   315.7,
+   "per experiment, which is pretty brutal."
+  ],
+  [
+   318.1,
+   "I'll go over the technical details in a"
+  ],
+  [
+   320.0,
+   "second, but first of all, here are some"
+  ],
+  [
+   321.8,
+   "results. So, after plugging this through"
+  ],
+  [
+   323.9,
+   "Flash GRPO, you can see how a video with"
+  ],
+  [
+   326.6,
+   "the same prompt looks way better than"
+  ],
+  [
+   328.8,
+   "just the baseline. Or here's another"
+  ],
+  [
+   330.8,
+   "example with the same prompt, and you"
+  ],
+  [
+   332.8,
+   "can see the generation after Flash GRPO"
+  ],
+  [
+   335.6,
+   "just looks way better. Here are some"
+  ],
+  [
+   337.4,
+   "additional comparisons for your"
+  ],
+  [
+   338.7,
+   "reference, comparing the baseline model"
+  ],
+  [
+   340.6,
+   "with this new Flash GRPO, and as you can"
+  ],
+  [
+   343.1,
+   "see for all instances, Flash GRPO just"
+  ],
+  [
+   346.0,
+   "looks way better. It has a lot more"
+  ],
+  [
+   347.8,
+   "detail, it looks a lot more realistic,"
+  ],
+  [
+   349.8,
+   "and the physics and motion are more"
+  ],
+  [
+   351.6,
+   "accurate. All right, so here's how it"
+  ],
+  [
+   353.3,
+   "works. Basically, instead of optimizing"
+  ],
+  [
+   355.6,
+   "across the full diffusion trajectory"
+  ],
+  [
+   358.1,
+   "every time, it samples only a single"
+  ],
+  [
+   360.6,
+   "time step in a much smarter way while"
+  ],
+  [
+   363.0,
+   "keeping the reward signal meaningful. It"
+  ],
+  [
+   365.0,
+   "has two main tricks. So, the first one"
+  ],
+  [
+   367.2,
+   "is called isotemporal grouping, which"
+  ],
+  [
+   369.5,
+   "makes sure comparisons are fairer by"
+  ],
+  [
+   371.7,
+   "grouping rollouts at same sampled time"
+  ],
+  [
+   374.1,
+   "step. The second method is called"
+  ],
+  [
+   376.0,
+   "temporal gradient rectification, which"
+  ],
+  [
+   378.4,
+   "basically helps stop training from being"
+  ],
+  [
+   380.4,
+   "distorted. Now, if you compare this to"
+  ],
+  [
+   382.9,
+   "another alignment method called Flow"
+  ],
+  [
+   384.8,
+   "GRPO fast, you can see that Flash GRPO,"
+  ],
+  [
+   388.0,
+   "which is the blue line, is able to learn"
+  ],
+  [
+   390.0,
+   "and improve way faster. Now, if you"
+  ],
+  [
+   392.2,
+   "scroll up to the top of the page, they"
+  ],
+  [
+   393.6,
+   "have released a GitHub repo, and here it"
+  ],
+  [
+   395.9,
+   "contains the code on how you can run and"
+  ],
+  [
+   398.0,
+   "train this yourself locally. If you're"
+  ],
+  [
+   399.9,
+   "interested in reading further, I'll link"
+  ],
+  [
+   401.5,
+   "to this main page in the description"
+  ],
+  [
+   403.2,
+   "below. Next up, this project is really"
+  ],
+  [
+   406.0,
+   "interesting. It's called Reactive GWM,"
+  ],
+  [
+   408.9,
+   "and this is what they call a reactive"
+  ],
+  [
+   411.0,
+   "game world model, where NPCs are not"
+  ],
+  [
+   413.4,
+   "just background pixels anymore. They can"
+  ],
+  [
+   415.7,
+   "actually be steered via high-level"
+  ],
+  [
+   417.8,
+   "strategies. So, imagine a Street Fighter"
+  ],
+  [
+   420.8,
+   "style world model where the player is"
+  ],
+  [
+   423.0,
+   "controlled with normal button inputs,"
+  ],
+  [
+   425.4,
+   "but the opponent can be told to play"
+  ],
+  [
+   427.5,
+   "offense or defense or any other"
+  ],
+  [
+   429.6,
+   "strategy. That's the key idea. The model"
+  ],
+  [
+   432.3,
+   "separates the player actions from NPC"
+  ],
+  [
+   435.2,
+   "strategies, which are injected through"
+  ],
+  [
+   437.5,
+   "cross attention. Note that this entire"
+  ],
+  [
+   439.9,
+   "thing is just a video that's generated"
+  ],
+  [
+   442.7,
+   "from an AI model. This is not any"
+  ],
+  [
+   445.0,
+   "predesigned game, but the cool thing is"
+  ],
+  [
+   446.8,
+   "not only can you like press the arrow"
+  ],
+  [
+   448.8,
+   "keys and attack buttons for the user,"
+  ],
+  [
+   450.5,
+   "but you can also prompt how the NPC, in"
+  ],
+  [
+   453.2,
+   "other words, the opponent responds and"
+  ],
+  [
+   455.0,
+   "how it attacks as well. In simple terms,"
+  ],
+  [
+   457.6,
+   "one pathway handles what buttons did the"
+  ],
+  [
+   459.8,
+   "player press, and another pathway"
+  ],
+  [
+   461.8,
+   "handles what kind of behavior the NPC"
+  ],
+  [
+   464.1,
+   "should follow. And then it merges both"
+  ],
+  [
+   466.1,
+   "of these together when generating the"
+  ],
+  [
+   468.0,
+   "video. So, this points towards more"
+  ],
+  [
+   469.9,
+   "controllable game simulation where you"
+  ],
+  [
+   472.2,
+   "can actually direct other characters and"
+  ],
+  [
+   474.3,
+   "elements in the world. Super fascinating"
+  ],
+  [
+   476.6,
+   "concept. The awesome thing is at the top"
+  ],
+  [
+   479.0,
+   "of the page they have released the"
+  ],
+  [
+   480.6,
+   "GitHub to this. And if you scroll down a"
+  ],
+  [
+   482.6,
+   "bit here, it contains all the"
+  ],
+  [
+   483.9,
+   "instructions on how to download and run"
+  ],
+  [
+   486.0,
+   "this locally on your computer. Note that"
+  ],
+  [
+   488.5,
+   "this does use 1 2. 2 as the base video"
+  ],
+  [
+   491.4,
+   "model, but this is pretty lightweight."
+  ],
+  [
+   493.1,
+   "You should be able to run this on most"
+  ],
+  [
+   494.7,
+   "mid to high-end GPUs. If you're"
+  ],
+  [
+   496.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   498.6,
+   "to this main page in the description"
+  ],
+  [
+   500.6,
+   "below. Also this week, we have a very"
+  ],
+  [
+   503.1,
+   "interesting image model called L2P. They"
+  ],
+  [
+   506.1,
+   "took one of the leading image models out"
+  ],
+  [
+   508.2,
+   "there Z image and spiced it up by"
+  ],
+  [
+   510.5,
+   "removing the VAE and latent space. Now,"
+  ],
+  [
+   513.4,
+   "if you're not familiar with these terms,"
+  ],
+  [
+   515.2,
+   "basically how traditional diffusion"
+  ],
+  [
+   517.4,
+   "image models work is they generate"
+  ],
+  [
+   519.5,
+   "images in a compressed dimension called"
+  ],
+  [
+   522.0,
+   "latent space. This enables them to"
+  ],
+  [
+   523.9,
+   "compute and create the image a lot more"
+  ],
+  [
+   526.4,
+   "efficiently. Then it converts the latent"
+  ],
+  [
+   528.7,
+   "image back into pixel space, which you"
+  ],
+  [
+   530.6,
+   "and I can see using something called a"
+  ],
+  [
+   532.6,
+   "VAE. The advantage of this is it's more"
+  ],
+  [
+   535.6,
+   "efficient and uses less compute."
+  ],
+  [
+   537.9,
+   "However, because it's not working"
+  ],
+  [
+   539.8,
+   "directly in pixel space, you might get"
+  ],
+  [
+   542.4,
+   "some loss in quality and detail and"
+  ],
+  [
+   544.8,
+   "accuracy. Now, what the team did here is"
+  ],
+  [
+   547.0,
+   "they completely got rid of this VAE and"
+  ],
+  [
+   549.2,
+   "latent space step. This L2P model can"
+  ],
+  [
+   552.3,
+   "generate images directly in pixel space."
+  ],
+  [
+   555.2,
+   "So, here are some examples for your"
+  ],
+  [
+   556.8,
+   "reference. You can see that this is a"
+  ],
+  [
+   558.6,
+   "super performant model that can handle a"
+  ],
+  [
+   561.1,
+   "variety of different art styles"
+  ],
+  [
+   562.7,
+   "including realistic images and different"
+  ],
+  [
+   565.3,
+   "text and elements in images. Plus this"
+  ],
+  [
+   568.2,
+   "can handle up to 4K resolution or even"
+  ],
+  [
+   571.5,
+   "8K extrapolation. This can generate very"
+  ],
+  [
+   574.3,
+   "high-quality images because it's in"
+  ],
+  [
+   576.4,
+   "pixel space. Now, according to these"
+  ],
+  [
+   578.6,
+   "benchmarks, you can see that this is the"
+  ],
+  [
+   580.2,
+   "most performant pixel-based diffusion"
+  ],
+  [
+   582.8,
+   "model so far. And the quality of"
+  ],
+  [
+   588.1,
+   "latent models out there like Kwin and Z"
+  ],
+  [
+   590.8,
+   "image turbo. The awesome thing is this"
+  ],
+  [
+   593.0,
+   "is out already. So, if you click on this"
+  ],
+  [
+   595.2,
+   "code button, it takes you to this page"
+  ],
+  [
+   597.9,
+   "and if you scroll down a bit here, it"
+  ],
+  [
+   599.8,
+   "contains all the instructions on how to"
+  ],
+  [
+   601.9,
+   "download and run this locally on your"
+  ],
+  [
+   604.0,
+   "computer. Plus, they also released the"
+  ],
+  [
+   606.0,
+   "training script to this so you can"
+  ],
+  [
+   608.0,
+   "fine-tune it. Note that currently"
+  ],
+  [
+   609.8,
+   "they've only released the model that can"
+  ],
+  [
+   611.8,
+   "generate 1K resolution images. The model"
+  ],
+  [
+   614.2,
+   "that can generate higher resolution"
+  ],
+  [
+   615.8,
+   "images is still pending. Note that this"
+  ],
+  [
+   618.0,
+   "1K model is currently around 20 GB in"
+  ],
+  [
+   621.0,
+   "size so you'll need a mid to high-end"
+  ],
+  [
+   623.3,
+   "GPU to run this. If you're interested in"
+  ],
+  [
+   625.6,
+   "reading further, I'll link to this main"
+  ],
+  [
+   627.4,
+   "page in the description below. Also this"
+  ],
+  [
+   630.0,
+   "week, we have a new open-source"
+  ],
+  [
+   631.9,
+   "foundation AI model for DNA called"
+  ],
+  [
+   634.6,
+   "Carbon. So, here's how it works. Instead"
+  ],
+  [
+   636.8,
+   "of reading normal language like ChatGPT,"
+  ],
+  [
+   639.5,
+   "this model reads the language of life"
+  ],
+  [
+   641.9,
+   "itself. You see, DNA is just made of"
+  ],
+  [
+   644.2,
+   "these four letters, G C A T. So, you can"
+  ],
+  [
+   646.8,
+   "also train a language model to"
+  ],
+  [
+   648.8,
+   "understand the grammar of DNA just like"
+  ],
+  [
+   651.3,
+   "how it would understand the grammar of"
+  ],
+  [
+   653.2,
+   "natural language. The crazy part is that"
+  ],
+  [
+   655.6,
+   "this one can process almost 400,000 DNA"
+  ],
+  [
+   658.9,
+   "base pairs at once, which is an enormous"
+  ],
+  [
+   661.6,
+   "amount of biological context for a model"
+  ],
+  [
+   664.0,
+   "like this. The model sees massive"
+  ],
+  [
+   666.3,
+   "strings of DNA letters and it has to"
+  ],
+  [
+   668.4,
+   "figure out the patterns on its own."
+  ],
+  [
+   670.5,
+   "Basically, it learns the rules of"
+  ],
+  [
+   672.0,
+   "genetics by predicting what DNA comes"
+  ],
+  [
+   674.3,
+   "next, the same way that language models"
+  ],
+  [
+   676.4,
+   "predict the next word in a sentence. You"
+  ],
+  [
+   678.6,
+   "can enter a DNA string and Carbon can"
+  ],
+  [
+   681.1,
+   "continue the sequence or score genetic"
+  ],
+  [
+   683.9,
+   "variants or even predict a protein's 3D"
+  ],
+  [
+   686.9,
+   "structure. So, instead of treating DNA"
+  ],
+  [
+   689.0,
+   "as just letters in in"
+  ],
+  [
+   691.0,
+   "this turns it into something a model can"
+  ],
+  [
+   692.9,
+   "reason over and generate from. The most"
+  ],
+  [
+   695.1,
+   "interesting claim around Carbon is"
+  ],
+  [
+   697.1,
+   "speed. Here, they claim this is the"
+  ],
+  [
+   699.1,
+   "fastest open-source foundation model for"
+  ],
+  [
+   701.4,
+   "DNA. And on this chart, they say it's"
+  ],
+  [
+   703.8,
+   "like 275 times faster than the medium"
+  ],
+  [
+   707.2,
+   "version of Evo 2. This is fast enough to"
+  ],
+  [
+   709.8,
+   "process the entire human genome on a"
+  ],
+  [
+   712.3,
+   "single GPU in under 2 days, which is"
+  ],
+  [
+   715.4,
+   "pretty crazy. Now, the larger version of"
+  ],
+  [
+   717.7,
+   "Evo 2 still has the highest win rate."
+  ],
+  [
+   720.0,
+   "This is the most performant. In fact, I"
+  ],
+  [
+   722.1,
+   "already did a full explainer video on"
+  ],
+  [
+   724.4,
+   "Evo 2. So, see this video if you want to"
+  ],
+  [
+   727.0,
+   "learn more. Anyways, this is a super"
+  ],
+  [
+   728.8,
+   "fast and lightweight model for"
+  ],
+  [
+   730.9,
+   "processing DNA. This could make DNA"
+  ],
+  [
+   733.1,
+   "modeling workflows way more accessible,"
+  ],
+  [
+   735.3,
+   "especially for tasks like sequence"
+  ],
+  [
+   737.8,
+   "completion or connecting genetic"
+  ],
+  [
+   740.0,
+   "sequences to protein structures. And"
+  ],
+  [
+   742.0,
+   "awesome thing is this is small enough to"
+  ],
+  [
+   743.6,
+   "run on just a single GPU. Now, if you"
+  ],
+  [
+   745.8,
+   "click on this code button, it takes you"
+  ],
+  [
+   747.6,
+   "to this GitHub, which contains all the"
+  ],
+  [
+   749.6,
+   "instructions on how to download and run"
+  ],
+  [
+   751.8,
+   "this locally on your computer. Note that"
+  ],
+  [
+   754.5,
+   "the largest 8 billion parameter model is"
+  ],
+  [
+   757.0,
+   "only 16.5 GB in size, whereas the"
+  ],
+  [
+   760.0,
+   "smallest one, which is 500 million"
+  ],
+  [
+   762.1,
+   "parameters, this is quite tiny at only 1"
+  ],
+  [
+   764.8,
+   "GB in size. Plus, they also released"
+  ],
+  [
+   767.3,
+   "GGUF versions of this. If you're"
+  ],
+  [
+   769.5,
+   "interested in reading further, I'll link"
+  ],
+  [
+   771.3,
+   "to this main page in the description"
+  ],
+  [
+   773.3,
+   "below. Also this week, Chinese food"
+  ],
+  [
+   775.6,
+   "delivery company Meituan continues to"
+  ],
+  [
+   778.2,
+   "cook. So, they just released their"
+  ],
+  [
+   780.5,
+   "latest avatar generator called LongCat"
+  ],
+  [
+   782.8,
+   "Video Avatar 1.5. Now, they released"
+  ],
+  [
+   785.8,
+   "version 1 a few weeks ago, but this new"
+  ],
+  [
+   788.3,
+   "version is built to be more stable and"
+  ],
+  [
+   790.7,
+   "expressive for talking avatars. So, it's"
+  ],
+  [
+   793.4,
+   "really simple. You just need to input a"
+  ],
+  [
+   795.2,
+   "reference image of the person plus some"
+  ],
+  [
+   797.1,
+   "audio, and it'll get that person to"
+  ],
+  [
+   798.8,
+   "speak out that audio in a really natural"
+  ],
+  [
+   801.0,
+   "way. Here are some examples."
+  ],
+  [
+   802.7,
+   ">> Got it."
+  ],
+  [
+   803.5,
+   "So, the next day I picked her up early"
+  ],
+  [
+   805.0,
+   "from school, and I took her to Sally's"
+  ],
+  [
+   807.8,
+   "Sour Cream,"
+  ],
+  [
+   809.6,
+   "and we had lunch together. And it was"
+  ],
+  [
+   812.0,
+   "special because we could never go there"
+  ],
+  [
+   815.0,
+   "as a family because Sam hates"
+  ],
+  [
+   817.4,
+   ">> Um"
+  ],
+  [
+   819.0,
+   "with his dad being in the prison, that's"
+  ],
+  [
+   820.9,
+   "kind of uh"
+  ],
+  [
+   822.2,
+   "it could go either way. I"
+  ],
+  [
+   823.7,
+   "I I worries me that there is a potential"
+  ],
+  [
+   826.6,
+   "kind of power base there between the two"
+  ],
+  [
+   828.6,
+   "of them, which um"
+  ],
+  [
+   830.7,
+   "I don't think Haynes likes."
+  ],
+  [
+   833.1,
+   "He's very happy with the power base."
+  ],
+  [
+   835.7,
+   ">> qualified. I was in contention. What is"
+  ],
+  [
+   837.8,
+   "he now? He's"
+  ],
+  [
+   840.2,
+   "He's a stupid little know-nothing"
+  ],
+  [
+   841.7,
+   "not-knower."
+  ],
+  [
+   844.0,
+   ">> And um"
+  ],
+  [
+   845.4,
+   "he was sent back here to do some"
+  ],
+  [
+   847.3,
+   "research on film stock, and um"
+  ],
+  [
+   850.6,
+   "then he got the call and said,"
+  ],
+  [
+   852.7,
+   "\"It's over."
+  ],
+  [
+   854.2,
+   "No money.\""
+  ],
+  [
+   854.9,
+   ">> Get a bell. And sometimes I'd be out in"
+  ],
+  [
+   857.2,
+   "the alley in the winter, and uh she'd"
+  ],
+  [
+   860.0,
+   "see me without a hat, and she'd yell,"
+  ],
+  [
+   861.7,
+   "\"Get a hat! Get a hat!\""
+  ],
+  [
+   863.3,
+   ">> Now, this doesn't have to be realistic"
+  ],
+  [
+   865.0,
+   "people. This can also do different art"
+  ],
+  [
+   867.4,
+   "styles and animations like this."
+  ],
+  [
+   869.3,
+   ">> Probably because I've been on my own my"
+  ],
+  [
+   870.8,
+   "whole life. It's not an excuse. It's"
+  ],
+  [
+   872.6,
+   "just it's why [music]"
+  ],
+  [
+   874.2,
+   "instead of telling you that you're the"
+  ],
+  [
+   876.2,
+   "best thing that ever happened to me, I"
+  ],
+  [
+   878.7,
+   "make jokes about your ears. And and I"
+  ],
+  [
+   881.0,
+   "tell you that you try too hard when you"
+  ],
+  [
+   883.0,
+   "know the truth is I just don't want you"
+  ],
+  [
+   886.6,
+   "to get hurt because"
+  ],
+  [
+   889.7,
+   "because no one [music] else in the world"
+  ],
+  [
+   892.2,
+   "matters more"
+  ],
+  [
+   894.3,
+   "than you do."
+  ],
+  [
+   895.6,
+   ">> And this can also do multi-person"
+  ],
+  [
+   897.5,
+   "interaction. So, you can have multiple"
+  ],
+  [
+   899.5,
+   "voices in your audio clip."
+  ],
+  [
+   901.4,
+   ">> dislodge a juror who is violating the"
+  ],
+  [
+   904.7,
+   "judge's rules or the judge's orders."
+  ],
+  [
+   907.3,
+   ">> then then you run the risk of looking"
+  ],
+  [
+   909.0,
+   "like you're taking out your your"
+  ],
+  [
+   910.6,
+   "cherry-picking jurors that you can get"
+  ],
+  [
+   912.7,
+   "the uh the ruling that you want."
+  ],
+  [
+   914.4,
+   ">> the actual bonds company may not be"
+  ],
+  [
+   916.4,
+   "qualified to give him that bond. So,"
+  ],
+  [
+   918.4,
+   "what happened here?"
+  ],
+  [
+   919.9,
+   ">> Yeah, not so fast, Donald. It looks like"
+  ],
+  [
+   922.3,
+   "AG Tish"
+  ],
+  [
+   923.2,
+   ">> If you're interested in trying this out,"
+  ],
+  [
+   924.5,
+   "the awesome thing is they've released"
+  ],
+  [
+   926.0,
+   "the models to this already. So, if you"
+  ],
+  [
+   928.1,
+   "click on this code button and you scroll"
+  ],
+  [
+   930.1,
+   "down a bit, here it contains all the"
+  ],
+  [
+   931.7,
+   "instructions on how to download and run"
+  ],
+  [
+   933.8,
+   "this locally on your computer. The total"
+  ],
+  [
+   936.2,
+   "size of the int8 version is 16 GB, so"
+  ],
+  [
+   939.4,
+   "you should be able to fit this with a"
+  ],
+  [
+   941.0,
+   "mid to high-end GPU. If you're"
+  ],
+  [
+   943.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   944.8,
+   "to this main page in the description"
+  ],
+  [
+   946.8,
+   "below. Also this week, we have a very"
+  ],
+  [
+   949.2,
+   "powerful transcription tool called Mega"
+  ],
+  [
+   951.9,
+   "ASR. This is a speech recognition model"
+  ],
+  [
+   954.5,
+   "built for messy real-world audio, not"
+  ],
+  [
+   957.0,
+   "just clean clips. So, this can take"
+  ],
+  [
+   959.0,
+   "speech that may be buried under noise,"
+  ],
+  [
+   961.1,
+   "echo, reverb, clipping, bad microphones,"
+  ],
+  [
+   963.7,
+   "and other stuff and tries to transcribe"
+  ],
+  [
+   966.2,
+   "the audio correctly. Here are some"
+  ],
+  [
+   968.2,
+   "examples. On the left is the ground"
+  ],
+  [
+   970.0,
+   "truth and this blue column is the"
+  ],
+  [
+   972.4,
+   "transcription from Mega ASR."
+  ],
+  [
+   991.4,
+   "All right, so a super noisy environment,"
+  ],
+  [
+   993.4,
+   "you can barely hear what the woman says"
+  ],
+  [
+   996.3,
+   "and that's the challenge of these audio"
+  ],
+  [
+   998.7,
+   "clips. It's really hard to get"
+  ],
+  [
+   1000.1,
+   "traditional transcription models like"
+  ],
+  [
+   1001.9,
+   "Gemini 3 Pro or Twin 3 ASR to transcribe"
+  ],
+  [
+   1004.6,
+   "this. The error rate of both of these"
+  ],
+  [
+   1006.4,
+   "are huge. But for Mega ASR, it's"
+  ],
+  [
+   1008.4,
+   "actually able to get most of this"
+  ],
+  [
+   1010.8,
+   "correct. Here's another example."
+  ],
+  [
+   1029.2,
+   "And again, you can hear that Mega ASR"
+  ],
+  [
+   1030.9,
+   "has the lowest error rate and it got"
+  ],
+  [
+   1032.9,
+   "most of the text correct, whereas for"
+  ],
+  [
+   1034.9,
+   "both the other competitors, it was"
+  ],
+  [
+   1036.8,
+   "pretty bad. Here are some additional"
+  ],
+  [
+   1038.8,
+   "extremely challenging examples."
+  ],
+  [
+   1055.1,
+   "So, if you need to transcribe some"
+  ],
+  [
+   1057.4,
+   "really messy real-world audio, this new"
+  ],
+  [
+   1060.3,
+   "Mega ASR is by far the best model to"
+  ],
+  [
+   1063.1,
+   "use. Now, the team trained it on 2.6"
+  ],
+  [
+   1065.6,
+   "million samples across seven core"
+  ],
+  [
+   1068.0,
+   "acoustic problems, including noise,"
+  ],
+  [
+   1070.4,
+   "far-field, obstructed, echo and reverb,"
+  ],
+  [
+   1073.4,
+   "electronic distortion, dropout, etc."
+  ],
+  [
+   1076.4,
+   "Now, after training the model on all"
+  ],
+  [
+   1078.0,
+   "this data, you can see that it's a lot"
+  ],
+  [
+   1080.3,
+   "more performant compared to other"
+  ],
+  [
+   1082.2,
+   "transcription models. They claim gains"
+  ],
+  [
+   1084.2,
+   "of nearly 30% over leading open and"
+  ],
+  [
+   1087.4,
+   "closed models in difficult acoustic"
+  ],
+  [
+   1089.6,
+   "environments. This is useful because"
+  ],
+  [
+   1091.5,
+   "speech recognition is usually pretty"
+  ],
+  [
+   1093.8,
+   "good in clean demos, but they kind of"
+  ],
+  [
+   1095.9,
+   "suck when you give it real messy audio."
+  ],
+  [
+   1098.6,
+   "And Mega ASR is focused on exactly that"
+  ],
+  [
+   1101.4,
+   "part. If you scroll up to the top of the"
+  ],
+  [
+   1103.1,
+   "page, the awesome thing is they've"
+  ],
+  [
+   1104.5,
+   "released this already. So, if you click"
+  ],
+  [
+   1106.4,
+   "on this code button, and you scroll down"
+  ],
+  [
+   1108.5,
+   "a bit, here it contains all the"
+  ],
+  [
+   1109.8,
+   "instructions on how to download and run"
+  ],
+  [
+   1111.9,
+   "this locally on your computer. Plus,"
+  ],
+  [
+   1114.1,
+   "they also released the script on how you"
+  ],
+  [
+   1116.0,
+   "can find tune this yourself. Note that"
+  ],
+  [
+   1118.1,
+   "the total size of everything is quite"
+  ],
+  [
+   1119.6,
+   "tiny at less than 5 GB, so you should be"
+  ],
+  [
+   1122.2,
+   "able to run this on like most consumer"
+  ],
+  [
+   1124.0,
+   "GPUs. If you're interested in reading"
+  ],
+  [
+   1126.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1128.6,
+   "the description below. Also this week,"
+  ],
+  [
+   1130.9,
+   "Tencent open-sourced a family of"
+  ],
+  [
+   1133.3,
+   "multilingual translation models called"
+  ],
+  [
+   1136.0,
+   "HYMT2."
+  ],
+  [
+   1137.5,
+   "So, the biggest model is 30 billion"
+  ],
+  [
+   1139.4,
+   "parameters, and this is a mixture of"
+  ],
+  [
+   1141.2,
+   "experts models, so when you use it, only"
+  ],
+  [
+   1143.4,
+   "3 billion parameters are active, making"
+  ],
+  [
+   1145.3,
+   "it very efficient. They also have a"
+  ],
+  [
+   1147.2,
+   "smaller 1.8 billion variant and a 7"
+  ],
+  [
+   1150.0,
+   "billion parameter variant. This is able"
+  ],
+  [
+   1152.2,
+   "to take text in one language and output"
+  ],
+  [
+   1154.4,
+   "it in another language. But the"
+  ],
+  [
+   1156.4,
+   "important part is it's designed to"
+  ],
+  [
+   1158.2,
+   "follow detailed translation"
+  ],
+  [
+   1160.2,
+   "instructions. So instead of just saying"
+  ],
+  [
+   1162.5,
+   "translate this to English, you can get"
+  ],
+  [
+   1164.4,
+   "it to preserve the formatting or follow"
+  ],
+  [
+   1166.9,
+   "a specific style or use the right"
+  ],
+  [
+   1168.8,
+   "terminology or keep delimiters in the"
+  ],
+  [
+   1171.1,
+   "right place or translate only visible"
+  ],
+  [
+   1173.6,
+   "user-facing text inside structured data."
+  ],
+  [
+   1176.5,
+   "This matters because real translation"
+  ],
+  [
+   1178.5,
+   "work is messy. Companies are not"
+  ],
+  [
+   1180.5,
+   "translating just simple sentences."
+  ],
+  [
+   1182.5,
+   "They're usually translating product"
+  ],
+  [
+   1183.9,
+   "pages or subtitles, app strings,"
+  ],
+  [
+   1186.4,
+   "documents, JSON files, and business"
+  ],
+  [
+   1188.7,
+   "terms where one wrong placeholder or"
+  ],
+  [
+   1191.3,
+   "formatting mistake can break the output."
+  ],
+  [
+   1193.8,
+   "So this is trained to do really well at"
+  ],
+  [
+   1196.0,
+   "preserving the original output and"
+  ],
+  [
+   1198.1,
+   "listening to your desired format. Now"
+  ],
+  [
+   1200.5,
+   "this family of models supports"
+  ],
+  [
+   1202.2,
+   "translation across 33 languages"
+  ],
+  [
+   1204.8,
+   "including all these different languages."
+  ],
+  [
+   1207.6,
+   "If you look at these benchmark scores,"
+  ],
+  [
+   1209.2,
+   "then you can see that this new HYMT2"
+  ],
+  [
+   1211.4,
+   "family is very impressive. In terms of"
+  ],
+  [
+   1213.7,
+   "instruction following, it even beats"
+  ],
+  [
+   1215.8,
+   "other open-source models like DeepSeek"
+  ],
+  [
+   1217.9,
+   "V4, which is way larger. Same with this"
+  ],
+  [
+   1220.3,
+   "benchmark which evaluates translation"
+  ],
+  [
+   1222.5,
+   "across different specialized domains"
+  ],
+  [
+   1224.8,
+   "like finance, law, medical, tech, and"
+  ],
+  [
+   1227.2,
+   "politics, you can see that on average,"
+  ],
+  [
+   1229.5,
+   "again this new HYMT2 family outperforms"
+  ],
+  [
+   1232.4,
+   "the other open models, some of which are"
+  ],
+  [
+   1234.2,
+   "like dozens of times larger. So very"
+  ],
+  [
+   1237.0,
+   "impressive. Now they released this"
+  ],
+  [
+   1238.5,
+   "already, so on this page it contains all"
+  ],
+  [
+   1240.8,
+   "the instructions on how to download and"
+  ],
+  [
+   1242.6,
+   "run this locally on your computer. The"
+  ],
+  [
+   1244.7,
+   "full 30 billion parameter version is"
+  ],
+  [
+   1246.9,
+   "quite large at 60 GB in size, whereas"
+  ],
+  [
+   1250.4,
+   "the smallest 1.8 billion parameter"
+  ],
+  [
+   1252.5,
+   "version is only 4 GB in size, so this"
+  ],
+  [
+   1255.3,
+   "can fit in most consumer GPUs. They also"
+  ],
+  [
+   1257.9,
+   "released the FB8 and GGUF versions of"
+  ],
+  [
+   1260.4,
+   "this. So if you need a lightweight"
+  ],
+  [
+   1261.9,
+   "translation model, especially for"
+  ],
+  [
+   1264.0,
+   "specialized domains, or if you need some"
+  ],
+  [
+   1266.3,
+   "very specific formatting, this is"
+  ],
+  [
+   1268.4,
+   "currently one of the best models to use."
+  ],
+  [
+   1270.6,
+   "If you're interested in reading further,"
+  ],
+  [
+   1272.4,
+   "I'll link to this main page in the"
+  ],
+  [
+   1274.2,
+   "description below. If you want to"
+  ],
+  [
+   1276.0,
+   "supercharge your content and marketing"
+  ],
+  [
+   1277.8,
+   "pipeline, definitely check out"
+  ],
+  [
+   1279.4,
+   "Higgsfield, the sponsor of this video."
+  ],
+  [
+   1281.6,
+   "They just launched Higgsfield"
+  ],
+  [
+   1283.2,
+   "Supercomputer, which you can think of as"
+  ],
+  [
+   1285.6,
+   "Claude, but for content creation. You"
+  ],
+  [
+   1288.0,
+   "know how Claude can research, write, and"
+  ],
+  [
+   1290.2,
+   "code across complex tasks in one"
+  ],
+  [
+   1292.1,
+   "conversation? Supercomputer does that"
+  ],
+  [
+   1294.6,
+   "for your entire creative and marketing"
+  ],
+  [
+   1297.0,
+   "pipeline. It can find a market gap, help"
+  ],
+  [
+   1299.2,
+   "build or source the product, create the"
+  ],
+  [
+   1301.3,
+   "brand book, generate the website, cut"
+  ],
+  [
+   1303.4,
+   "the launch video, create AI influencers,"
+  ],
+  [
+   1305.8,
+   "run ad creatives, read customer reviews,"
+  ],
+  [
+   1308.4,
+   "reposition the product, and then repeat"
+  ],
+  [
+   1310.2,
+   "the whole process again. Most AI agents"
+  ],
+  [
+   1312.7,
+   "can only handle one slice of the"
+  ],
+  [
+   1314.4,
+   "workflow. Some agents are good at"
+  ],
+  [
+   1315.8,
+   "coding, some are good at research, but"
+  ],
+  [
+   1317.5,
+   "Higgsfield Supercomputer is built around"
+  ],
+  [
+   1319.8,
+   "visual production and go-to-market. For"
+  ],
+  [
+   1322.0,
+   "example, you can drop in a TikTok,"
+  ],
+  [
+   1323.7,
+   "Instagram Reel, or YouTube video, and"
+  ],
+  [
+   1325.8,
+   "Supercomputer doesn't just summarize it."
+  ],
+  [
+   1327.8,
+   "It analyzes the frames, the audio, the"
+  ],
+  [
+   1329.9,
+   "hook, the pacing, composition. Then it"
+  ],
+  [
+   1332.2,
+   "can rebuild that same format with your"
+  ],
+  [
+   1334.7,
+   "product, your face, your brand, or your"
+  ],
+  [
+   1337.2,
+   "AI influencer scene by scene."
+  ],
+  [
+   1339.0,
+   "Supercomputer uses tools like Soul ID,"
+  ],
+  [
+   1341.4,
+   "element binding, and persistent"
+  ],
+  [
+   1343.1,
+   "storyboard sheets to keep everything"
+  ],
+  [
+   1344.9,
+   "consistent. So you can create longer"
+  ],
+  [
+   1346.8,
+   "videos, podcasts, cinematic scenes, ads,"
+  ],
+  [
+   1349.3,
+   "or even whole roster of AI influencers"
+  ],
+  [
+   1351.4,
+   "without everything falling apart"
+  ],
+  [
+   1353.0,
+   "halfway. Higgsfield Supercomputer comes"
+  ],
+  [
+   1355.4,
+   "with a whole content engine. There's a"
+  ],
+  [
+   1357.5,
+   "TV ad workflow for premium"
+  ],
+  [
+   1359.3,
+   "commercial-style spots, a cinematic"
+  ],
+  [
+   1361.8,
+   "workflow for narrative videos, a motion"
+  ],
+  [
+   1364.0,
+   "design workflow for kinetic typography"
+  ],
+  [
+   1366.5,
+   "and brand Reels, UGC workflows for"
+  ],
+  [
+   1368.9,
+   "product reviews, try-ons, and unboxings,"
+  ],
+  [
+   1371.2,
+   "and even an Amazon listing workflow that"
+  ],
+  [
+   1373.8,
+   "generates product images and"
+  ],
+  [
+   1375.5,
+   "compliance-ready assets. Supercomputer"
+  ],
+  [
+   1378.0,
+   "connects models like Seed Dance, VEO,"
+  ],
+  [
+   1380.1,
+   "Kling, Soul, and others inside one"
+  ],
+  [
+   1382.6,
+   "creator first workspace. So whether"
+  ],
+  [
+   1384.6,
+   "you're a sole founder trying to launch"
+  ],
+  [
+   1386.8,
+   "an e-commerce brand or a creator making"
+  ],
+  [
+   1388.9,
+   "content at scale or a marketing agency,"
+  ],
+  [
+   1391.6,
+   "Higgs Field supercomputer is designed to"
+  ],
+  [
+   1393.9,
+   "handle the entire creative flywheel. Try"
+  ],
+  [
+   1396.2,
+   "Higgs Field supercomputer using the link"
+  ],
+  [
+   1398.2,
+   "in the description below. Also this week"
+  ],
+  [
+   1400.4,
+   "Google held their biggest annual event"
+  ],
+  [
+   1402.7,
+   "Google I/O with some big announcements."
+  ],
+  [
+   1405.5,
+   "Now I already covered it in this video"
+  ],
+  [
+   1407.5,
+   "so see this if you want to learn more."
+  ],
+  [
+   1409.6,
+   "But in addition what I think is even"
+  ],
+  [
+   1411.4,
+   "more impactful is this. So Google"
+  ],
+  [
+   1413.9,
+   "DeepMind just revealed something called"
+  ],
+  [
+   1415.8,
+   "the AI co-scientist. This is one of the"
+  ],
+  [
+   1418.0,
+   "nice examples of AI moving beyond just"
+  ],
+  [
+   1420.1,
+   "simple chatbots to actual research"
+  ],
+  [
+   1422.4,
+   "collaboration. In fact, they even"
+  ],
+  [
+   1424.0,
+   "published a paper in nature about this."
+  ],
+  [
+   1426.8,
+   "So it's pretty legit. Basically this is"
+  ],
+  [
+   1429.0,
+   "a multi-agent AI system designed to help"
+  ],
+  [
+   1431.5,
+   "scientists generate ideas, review"
+  ],
+  [
+   1433.6,
+   "evidence, propose experiments and speed"
+  ],
+  [
+   1436.0,
+   "up scientific discovery. So instead of"
+  ],
+  [
+   1438.2,
+   "just asking a model a question and"
+  ],
+  [
+   1440.1,
+   "getting one answer back, this uses a"
+  ],
+  [
+   1442.8,
+   "team of agents that debate with each"
+  ],
+  [
+   1445.3,
+   "other, critique ideas, refine hypotheses"
+  ],
+  [
+   1448.2,
+   "and work more like an actual research"
+  ],
+  [
+   1449.9,
+   "group. Think of it like giving"
+  ],
+  [
+   1451.7,
+   "researchers a room full of specialized"
+  ],
+  [
+   1453.9,
+   "AI scientists that constantly brainstorm"
+  ],
+  [
+   1456.5,
+   "and challenge each other. The really"
+  ],
+  [
+   1458.1,
+   "important part is it's not meant to"
+  ],
+  [
+   1460.1,
+   "replace scientists. It's designed to act"
+  ],
+  [
+   1463.0,
+   "more like a research partner that helps"
+  ],
+  [
+   1464.8,
+   "people move faster and explore more"
+  ],
+  [
+   1467.4,
+   "possibilities. Researchers can give it a"
+  ],
+  [
+   1469.6,
+   "goal or a scientific problem and then"
+  ],
+  [
+   1471.7,
+   "the system starts generating hypotheses,"
+  ],
+  [
+   1474.3,
+   "searching through literature,"
+  ],
+  [
+   1475.7,
+   "identifying gaps and proposing"
+  ],
+  [
+   1477.5,
+   "experiments. In other words, it helps"
+  ],
+  [
+   1479.6,
+   "narrow down which ideas are worth"
+  ],
+  [
+   1481.5,
+   "testing in the real world. DeepMind"
+  ],
+  [
+   1483.6,
+   "showed examples in areas like drug"
+  ],
+  [
+   1485.5,
+   "discovery and biomedical research. For"
+  ],
+  [
+   1487.7,
+   "example, finding new medicines for liver"
+  ],
+  [
+   1490.2,
+   "fibrosis. So this ain't just summarizing"
+  ],
+  [
+   1492.5,
+   "papers or answering simple questions,"
+  ],
+  [
+   1494.8,
+   "it's actively helping generate new"
+  ],
+  [
+   1496.8,
+   "scientific directions. It uses multiple"
+  ],
+  [
+   1499.6,
+   "specialized agents instead of one"
+  ],
+  [
+   1501.8,
+   "monolithic model. And the system kind of"
+  ],
+  [
+   1503.8,
+   "self-improves its reasoning through"
+  ],
+  [
+   1505.8,
+   "internal debate. Systems like this could"
+  ],
+  [
+   1508.2,
+   "help scientists filter through huge"
+  ],
+  [
+   1510.3,
+   "amounts of information and focus on the"
+  ],
+  [
+   1512.3,
+   "most promising ideas, as well as come up"
+  ],
+  [
+   1515.0,
+   "with new directions they haven't thought"
+  ],
+  [
+   1516.6,
+   "of before. If this works well in"
+  ],
+  [
+   1518.7,
+   "practice, it could seriously change how"
+  ],
+  [
+   1520.8,
+   "research gets done across medicine,"
+  ],
+  [
+   1522.7,
+   "biology, chemistry, and beyond. If"
+  ],
+  [
+   1525.2,
+   "you're interested in reading further,"
+  ],
+  [
+   1526.8,
+   "I'll link to this main page in the"
+  ],
+  [
+   1528.6,
+   "description below. Next up, we have a"
+  ],
+  [
+   1530.9,
+   "really tiny video language model called"
+  ],
+  [
+   1533.8,
+   "Marlin 2B. This is built for a very"
+  ],
+  [
+   1536.8,
+   "practical job, which is extracting"
+  ],
+  [
+   1538.8,
+   "structured information from videos. It"
+  ],
+  [
+   1541.1,
+   "answers two questions most people care"
+  ],
+  [
+   1543.2,
+   "about in videos. What happened and when"
+  ],
+  [
+   1546.0,
+   "did it happen? So, for example, you can"
+  ],
+  [
+   1548.2,
+   "give it a video and it can produce a"
+  ],
+  [
+   1550.1,
+   "scene description plus timestamped"
+  ],
+  [
+   1552.5,
+   "events. Or you can also feed it a video"
+  ],
+  [
+   1554.9,
+   "and ask it when a certain event occurs."
+  ],
+  [
+   1557.6,
+   "For example, here, if we search for a"
+  ],
+  [
+   1559.6,
+   "gunfight event, it's able to predict"
+  ],
+  [
+   1561.8,
+   "exactly where that event happened in the"
+  ],
+  [
+   1564.4,
+   "video. And this includes start and end"
+  ],
+  [
+   1566.8,
+   "times. This is extremely useful for"
+  ],
+  [
+   1569.1,
+   "video search or moderation, editing,"
+  ],
+  [
+   1571.7,
+   "surveillance review, data set labeling,"
+  ],
+  [
+   1574.2,
+   "or any other workflow where you need to"
+  ],
+  [
+   1576.0,
+   "turn video into structured data. So,"
+  ],
+  [
+   1578.5,
+   "this model is only 2 billion parameters"
+  ],
+  [
+   1580.8,
+   "and this is based off of Gwen 3.5 2B. I"
+  ],
+  [
+   1584.2,
+   "really love the medium-sized family of"
+  ],
+  [
+   1586.3,
+   "Gwen. It's just so versatile and you can"
+  ],
+  [
+   1588.4,
+   "do so many different things with it."
+  ],
+  [
+   1590.0,
+   "Here they say that Marlin is the"
+  ],
+  [
+   1591.5,
+   "strongest open video VLM in its weight"
+  ],
+  [
+   1594.3,
+   "class. In terms of like captioning"
+  ],
+  [
+   1596.3,
+   "benchmarks, for example, you can see"
+  ],
+  [
+   1597.9,
+   "that Marlin is all the way up here, even"
+  ],
+  [
+   1600.5,
+   "though it's only 2 billion parameters."
+  ],
+  [
+   1602.5,
+   "This performs as well as the closed"
+  ],
+  [
+   1604.6,
+   "Gemini 2.5 flash, which is way larger."
+  ],
+  [
+   1607.2,
+   "So, if you need a small open model for"
+  ],
+  [
+   1609.7,
+   "analyzing events in videos that can run"
+  ],
+  [
+   1611.9,
+   "locally on your computer, this is"
+  ],
+  [
+   1613.5,
+   "currently the best option you can use."
+  ],
+  [
+   1615.6,
+   "Now, on the same page, if you scroll"
+  ],
+  [
+   1617.5,
+   "down a bit, here it contains all the"
+  ],
+  [
+   1619.0,
+   "instructions on how to download and run"
+  ],
+  [
+   1621.2,
+   "this locally on your computer. Note that"
+  ],
+  [
+   1623.5,
+   "the total size of everything is less"
+  ],
+  [
+   1625.5,
+   "than 6 GB, so you should be able to fit"
+  ],
+  [
+   1627.8,
+   "this on even low-end GPUs. If you're"
+  ],
+  [
+   1630.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1632.2,
+   "to this main page in the description"
+  ],
+  [
+   1634.2,
+   "below. Also this week, Alibaba continues"
+  ],
+  [
+   1637.5,
+   "to cook. So, they just released Qwen 3"
+  ],
+  [
+   1640.1,
+   ".7, which is their latest variant of"
+  ],
+  [
+   1642.8,
+   "Qwen. Specifically, they released Qwen"
+  ],
+  [
+   1645.2,
+   "3.7 Max, and this is aimed to be much"
+  ],
+  [
+   1649.0,
+   "better at agentic capabilities. The main"
+  ],
+  [
+   1651.9,
+   "idea is that the model isn't just"
+  ],
+  [
+   1654.0,
+   "designed to answer simple questions, but"
+  ],
+  [
+   1655.9,
+   "to actually help with multi-step work,"
+  ],
+  [
+   1658.3,
+   "especially for coding or agentic tasks."
+  ],
+  [
+   1661.2,
+   "The kind of tasks where the model needs"
+  ],
+  [
+   1662.8,
+   "to plan, check results, and keep"
+  ],
+  [
+   1664.8,
+   "iterating. This can be plugged into the"
+  ],
+  [
+   1666.6,
+   "most popular agentic agent platforms"
+  ],
+  [
+   1669.3,
+   "like Cloud Code or Open Claw or Hermes."
+  ],
+  [
+   1672.3,
+   "And here's an example where we can get"
+  ],
+  [
+   1674.0,
+   "it to analyze a ton of financial news"
+  ],
+  [
+   1677.0,
+   "and documents and provide investment"
+  ],
+  [
+   1679.1,
+   "strategies, and as you can see, it's"
+  ],
+  [
+   1680.8,
+   "able to go through and digest a ton of"
+  ],
+  [
+   1682.8,
+   "different documents and assets, and then"
+  ],
+  [
+   1684.6,
+   "synthesize and analyze everything, and"
+  ],
+  [
+   1686.9,
+   "then output some very thorough,"
+  ],
+  [
+   1688.7,
+   "high-quality deliverables. The awesome"
+  ],
+  [
+   1691.2,
+   "thing is this also has vision"
+  ],
+  [
+   1693.6,
+   "capabilities. So, this can analyze"
+  ],
+  [
+   1695.7,
+   "images and video. For example, you can"
+  ],
+  [
+   1698.4,
+   "plug Qwen 3.7 into this robot dog and"
+  ],
+  [
+   1702.0,
+   "get it to analyze the camera in real"
+  ],
+  [
+   1704.2,
+   "time to decide how to navigate across"
+  ],
+  [
+   1706.7,
+   "this environment. So, you can also embed"
+  ],
+  [
+   1709.3,
+   "Qwen 3.7 into the brain of robots. And"
+  ],
+  [
+   1712.0,
+   "if you look at these performance"
+  ],
+  [
+   1713.6,
+   "benchmarks, especially in terms of"
+  ],
+  [
+   1715.2,
+   "agentic coding and reasoning, you can"
+  ],
+  [
+   1717.2,
+   "see that Qwen 3.7 is on par with some of"
+  ],
+  [
+   1720.6,
+   "the top open models out there, including"
+  ],
+  [
+   1723.0,
+   "DeepSeek V4 plus GLM 5.1 and Kimi K 2.6."
+  ],
+  [
+   1727.4,
+   "Now, currently this is available via"
+  ],
+  [
+   1729.8,
+   "Alibaba's Cloud Model Studio and via"
+  ],
+  [
+   1732.7,
+   "API. So, it's not open sourced, at least"
+  ],
+  [
+   1735.3,
+   "not yet. But, Alibaba does have a"
+  ],
+  [
+   1737.4,
+   "history of open-sourcing their Qwen"
+  ],
+  [
+   1739.2,
+   "models, so I'm hopeful that they will"
+  ],
+  [
+   1741.1,
+   "open-source this in the future as well."
+  ],
+  [
+   1743.4,
+   "If you're interested in reading further,"
+  ],
+  [
+   1745.1,
+   "I'll link to this main page in the"
+  ],
+  [
+   1747.0,
+   "description below. And they're not done"
+  ],
+  [
+   1749.1,
+   "cooking, so they also released Qwen 3.5"
+  ],
+  [
+   1751.7,
+   "live translate this week. As the name"
+  ],
+  [
+   1754.0,
+   "implies, this is"
+  ],
+  [
+   1756.0,
+   "translation model, but what makes it"
+  ],
+  [
+   1757.7,
+   "different is it doesn't just take in and"
+  ],
+  [
+   1759.9,
+   "listen to speech. This also uses visual"
+  ],
+  [
+   1763.3,
+   "context. So, instead of only hearing"
+  ],
+  [
+   1765.5,
+   "words and translating them, it can see"
+  ],
+  [
+   1767.8,
+   "what's happening and use that extra"
+  ],
+  [
+   1769.7,
+   "context to produce a better translation."
+  ],
+  [
+   1772.1,
+   "Here are some examples of it in action."
+  ],
+  [
+   1782.2,
+   ">> The speech-to-text translation actually"
+  ],
+  [
+   1785.8,
+   "supports 60 languages."
+  ],
+  [
+   1802.8,
+   ">> Yeah."
+  ],
+  [
+   1804.1,
+   "I noticed that, too."
+  ],
+  [
+   1807.0,
+   "The translation"
+  ],
+  [
+   1810.6,
+   "The translation is too quick. The model"
+  ],
+  [
+   1813.5,
+   "knows exactly"
+  ],
+  [
+   1815.9,
+   "what I'm saying in the real time."
+  ],
+  [
+   1828.7,
+   "Its readable unit translation strategy"
+  ],
+  [
+   1832.6,
+   "is impressive."
+  ],
+  [
+   1835.2,
+   "Even before I finished my sentence, it"
+  ],
+  [
+   1838.9,
+   "had already started translating."
+  ],
+  [
+   1842.1,
+   ">> And here's another example where we can"
+  ],
+  [
+   1843.8,
+   "get it to analyze this e-commerce live"
+  ],
+  [
+   1846.2,
+   "stream. And because it has visual"
+  ],
+  [
+   1848.0,
+   "context, it's also able to accurately"
+  ],
+  [
+   1850.7,
+   "translate the product specifications."
+  ],
+  [
+   1853.0,
+   "Here's another example where having the"
+  ],
+  [
+   1855.3,
+   "visual context could be useful. For"
+  ],
+  [
+   1857.3,
+   "example, if someone is referring to"
+  ],
+  [
+   1859.0,
+   "muscle, maybe you don't know if they're"
+  ],
+  [
+   1861.0,
+   "referring to the shell muscle or a human"
+  ],
+  [
+   1863.2,
+   "muscle, right? But with this added"
+  ],
+  [
+   1865.1,
+   "visual context, then it's able to"
+  ],
+  [
+   1867.3,
+   "understand and translate everything a"
+  ],
+  [
+   1869.3,
+   "lot more correctly. If you scroll up to"
+  ],
+  [
+   1871.2,
+   "the top of the page, they have released"
+  ],
+  [
+   1872.9,
+   "a free demo for you to try this out. So,"
+  ],
+  [
+   1875.1,
+   "this is via their online platform, and"
+  ],
+  [
+   1877.2,
+   "you can try this out for free. If you're"
+  ],
+  [
+   1878.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1880.6,
+   "to this main page in the description"
+  ],
+  [
+   1882.6,
+   "below. In Humanoid Robot News, we have"
+  ],
+  [
+   1885.0,
+   "this new demo from Robot Plus Plus. So,"
+  ],
+  [
+   1887.9,
+   "they unveiled a magnetic wall climbing"
+  ],
+  [
+   1890.4,
+   "industrial robot with humanoid dual"
+  ],
+  [
+   1892.9,
+   "arms. The video explicitly states that"
+  ],
+  [
+   1895.5,
+   "this robot uses a specialized wheeled"
+  ],
+  [
+   1898.0,
+   "magnetic suction that allows it to"
+  ],
+  [
+   1900.4,
+   "securely grip and drive smoothly across"
+  ],
+  [
+   1902.8,
+   "vertical or curved steel surfaces"
+  ],
+  [
+   1905.3,
+   "without slipping. The robot is shown to"
+  ],
+  [
+   1907.4,
+   "navigate the exterior of massive"
+  ],
+  [
+   1909.4,
+   "chemical storage tanks and driving along"
+  ],
+  [
+   1911.9,
+   "the hulls of cargo ships. It's able to"
+  ],
+  [
+   1914.5,
+   "switch between different industrial"
+  ],
+  [
+   1916.2,
+   "tools, such as welding or also grinding"
+  ],
+  [
+   1919.2,
+   "and surface prep. So, here you can see"
+  ],
+  [
+   1920.9,
+   "it using rotating grinding discs to"
+  ],
+  [
+   1923.2,
+   "strip away rust and old paint and"
+  ],
+  [
+   1925.6,
+   "imperfections from metal surfaces. You"
+  ],
+  [
+   1927.7,
+   "can also equip it with a high-tech"
+  ],
+  [
+   1929.7,
+   "scanning laser or sensor for inspection."
+  ],
+  [
+   1932.6,
+   "For example, you can use it to analyze"
+  ],
+  [
+   1934.5,
+   "the integrity of steel and weld points."
+  ],
+  [
+   1937.2,
+   "And you can also get it to coat or spray"
+  ],
+  [
+   1939.8,
+   "paint evenly on large vertical ship"
+  ],
+  [
+   1942.2,
+   "hulls and tanks. Now, here we do see a"
+  ],
+  [
+   1944.7,
+   "human operator standing on the ground"
+  ],
+  [
+   1947.0,
+   "wearing this VR headset. So, it looks"
+  ],
+  [
+   1948.9,
+   "like this thing is teleoperated. Now,"
+  ],
+  [
+   1951.1,
+   "this technology is impressive for"
+  ],
+  [
+   1953.0,
+   "several reasons. First of all,"
+  ],
+  [
+   1954.9,
+   "industrial maintenance on these"
+  ],
+  [
+   1956.6,
+   "high-risk environments, like chemical"
+  ],
+  [
+   1958.6,
+   "tanks or ship hulls or oil refineries"
+  ],
+  [
+   1961.3,
+   "usually requires human workers to"
+  ],
+  [
+   1963.1,
+   "operate at extreme heights or very"
+  ],
+  [
+   1965.3,
+   "hazardous conditions, but this robot"
+  ],
+  [
+   1967.6,
+   "removes the human from the loop. The"
+  ],
+  [
+   1969.6,
+   "human can just operate the robot from"
+  ],
+  [
+   1971.5,
+   "the ground using teleoperation. Now,"
+  ],
+  [
+   1973.7,
+   "while climbing robots aren't entirely"
+  ],
+  [
+   1976.0,
+   "new, but they're typically very"
+  ],
+  [
+   1977.8,
+   "lightweight inspection drones. This"
+  ],
+  [
+   1980.2,
+   "robot is a heavy-duty powerhouse. It can"
+  ],
+  [
+   1982.9,
+   "do so many things from like spray"
+  ],
+  [
+   1984.4,
+   "painting to"
+  ],
+  [
+   1986.2,
+   "welding, grinding, and high-pressure"
+  ],
+  [
+   1988.0,
+   "spraying all while maintaining a"
+  ],
+  [
+   1990.0,
+   "flawless magnetic grip on the wall. It"
+  ],
+  [
+   1992.7,
+   "has already serviced over 10,000 ships,"
+  ],
+  [
+   1995.5,
+   "so it's a robust field-tested solution,"
+  ],
+  [
+   1998.1,
+   "not just a prototype concept. In other"
+  ],
+  [
+   2000.8,
+   "humanoid robot news, Hugging Face just"
+  ],
+  [
+   2003.0,
+   "released their open-source robot called"
+  ],
+  [
+   2005.7,
+   "Le Robot Humanoid. This is an"
+  ],
+  [
+   2007.6,
+   "open-source 3D printed humanoid robot"
+  ],
+  [
+   2010.2,
+   "platform designed to make robotics"
+  ],
+  [
+   2012.2,
+   "cheaper and easier to experiment. They"
+  ],
+  [
+   2014.6,
+   "gave builders the full stack, the robot"
+  ],
+  [
+   2016.8,
+   "design, the parts list, assembly guide,"
+  ],
+  [
+   2019.3,
+   "wiring docs, simulation tools, training"
+  ],
+  [
+   2021.5,
+   "environments, and runtime software. So,"
+  ],
+  [
+   2023.9,
+   "this takes affordable hardware and turns"
+  ],
+  [
+   2026.4,
+   "it into a complete robot learning"
+  ],
+  [
+   2028.6,
+   "playground. You can build the robot,"
+  ],
+  [
+   2030.5,
+   "simulate it, collect real-world data,"
+  ],
+  [
+   2032.6,
+   "and also train movement policies. The"
+  ],
+  [
+   2034.7,
+   "current version costs around 2,500 in"
+  ],
+  [
+   2037.9,
+   "parts depending on sourcing and"
+  ],
+  [
+   2039.8,
+   "shipping, and it uses 3D printed parts,"
+  ],
+  [
+   2042.6,
+   "off-the-shelf components, and affordable"
+  ],
+  [
+   2044.5,
+   "electronics. Now, this is not meant to"
+  ],
+  [
+   2046.6,
+   "be a polished consumer robot. It's"
+  ],
+  [
+   2049.1,
+   "experimental hardware for researchers"
+  ],
+  [
+   2051.4,
+   "and builders who want to test humanoids"
+  ],
+  [
+   2053.8,
+   "and sim-to-real learning in a more"
+  ],
+  [
+   2055.6,
+   "accessible way. Hugging Face is making"
+  ],
+  [
+   2057.8,
+   "the entire learning loop open and"
+  ],
+  [
+   2059.9,
+   "reproducible, so you can modify the"
+  ],
+  [
+   2062.0,
+   "design, repair broken parts, improve the"
+  ],
+  [
+   2064.6,
+   "simulator, train new behaviors, and keep"
+  ],
+  [
+   2067.1,
+   "iterating. All the docs can be found on"
+  ],
+  [
+   2069.1,
+   "this page, so if If interested in"
+  ],
+  [
+   2070.8,
+   "learning more, I'll link to this main"
+  ],
+  [
+   2072.6,
+   "page in the description below. Also this"
+  ],
+  [
+   2075.0,
+   "week we have a new demo from Unitree"
+  ],
+  [
+   2077.2,
+   "Robotics. Now the Unitree is known to do"
+  ],
+  [
+   2079.5,
+   "some incredibly acrobatic stuff like"
+  ],
+  [
+   2081.9,
+   "flips and kung fu and dancing, but this"
+  ],
+  [
+   2084.6,
+   "demo is a bit different. Here they're"
+  ],
+  [
+   2086.4,
+   "showing how you can actually use voice"
+  ],
+  [
+   2088.7,
+   "commands to directly control the G1 to"
+  ],
+  [
+   2091.4,
+   "do a wide range of actions autonomously"
+  ],
+  [
+   2094.0,
+   "in real time. For example, first the"
+  ],
+  [
+   2096.3,
+   "woman gets the robot to jump and plank"
+  ],
+  [
+   2099.0,
+   "and it's able to handle this very well."
+  ],
+  [
+   2101.2,
+   "And then she asks the robot to turn and"
+  ],
+  [
+   2103.8,
+   "do a hip wiggle and then do a variety of"
+  ],
+  [
+   2106.4,
+   "different exercises like squatting. And"
+  ],
+  [
+   2108.7,
+   "finally, the demo ends with the woman"
+  ],
+  [
+   2111.1,
+   "instructing the robot to do a Gangnam"
+  ],
+  [
+   2113.0,
+   "Style dance and bow at the end. Now this"
+  ],
+  [
+   2115.8,
+   "is impressive for several reasons. First"
+  ],
+  [
+   2118.0,
+   "of all, this video is just one"
+  ],
+  [
+   2120.2,
+   "continuous shot so there are no cuts."
+  ],
+  [
+   2122.6,
+   "The robot is able to process everything"
+  ],
+  [
+   2124.6,
+   "in real time with very low latency. And"
+  ],
+  [
+   2127.2,
+   "you know, the voice commanding might not"
+  ],
+  [
+   2129.1,
+   "seem like much but this is definitely"
+  ],
+  [
+   2131.0,
+   "the future of robotics where we don't"
+  ],
+  [
+   2133.0,
+   "need to pre-program any actions inside"
+  ],
+  [
+   2135.8,
+   "it or teleoperate a robot. We can just"
+  ],
+  [
+   2138.7,
+   "instruct it on what to do via a voice"
+  ],
+  [
+   2140.5,
+   "command and it should be able to go off"
+  ],
+  [
+   2142.4,
+   "and do it autonomously. Next up, this AI"
+  ],
+  [
+   2144.9,
+   "is pretty cool. It's called Cog Omni"
+  ],
+  [
+   2147.2,
+   "Control and this is a system that allows"
+  ],
+  [
+   2149.6,
+   "you to control your video generation"
+  ],
+  [
+   2151.6,
+   "with multiple inputs. In fact, you can"
+  ],
+  [
+   2154.1,
+   "think of it as like a ControlNet for"
+  ],
+  [
+   2156.1,
+   "video. For example, you can input a"
+  ],
+  [
+   2158.6,
+   "really rough sketch animation like this"
+  ],
+  [
+   2161.4,
+   "which consists of just like three moving"
+  ],
+  [
+   2163.4,
+   "frames plus a reference image plus a"
+  ],
+  [
+   2166.1,
+   "text prompt and it can generate a full"
+  ],
+  [
+   2168.3,
+   "video that follows exactly what was"
+  ],
+  [
+   2171.0,
+   "specified in the control sketch. Or"
+  ],
+  [
+   2173.4,
+   "here's another example where we can"
+  ],
+  [
+   2175.2,
+   "input this sketch animation plus a"
+  ],
+  [
+   2178.2,
+   "reference input and here's our result."
+  ],
+  [
+   2180.6,
+   "Or here's another example where we can"
+  ],
+  [
+   2182.4,
+   "input a rough sketch animation like this"
+  ],
+  [
+   2184.9,
+   "plus a reference image and it can"
+  ],
+  [
+   2186.9,
+   "generate a video that follows exactly"
+  ],
+  [
+   2189.4,
+   "what we specified. Now, in addition to"
+  ],
+  [
+   2191.9,
+   "just a rough sketch, you can also input"
+  ],
+  [
+   2194.2,
+   "a pose skeleton animation like this,"
+  ],
+  [
+   2197.0,
+   "plus a reference image of the character,"
+  ],
+  [
+   2198.9,
+   "and then for the prompt, let's get her"
+  ],
+  [
+   2200.4,
+   "to stand in front of a building"
+  ],
+  [
+   2202.5,
+   "surrounded by lush green plants and"
+  ],
+  [
+   2204.4,
+   "trees, and here's our final result. Note"
+  ],
+  [
+   2207.0,
+   "that it's able to follow both the"
+  ],
+  [
+   2209.4,
+   "control animation plus the reference"
+  ],
+  [
+   2211.2,
+   "character plus the background that was"
+  ],
+  [
+   2213.2,
+   "specified in the prompt. Or instead of a"
+  ],
+  [
+   2216.5,
+   "pose skeleton, we can also just input a"
+  ],
+  [
+   2219.3,
+   "line art animation like this, plus a"
+  ],
+  [
+   2221.4,
+   "reference character and a text prompt,"
+  ],
+  [
+   2223.4,
+   "and here is what we get. So, a super"
+  ],
+  [
+   2225.7,
+   "flexible tool that allows for multiple"
+  ],
+  [
+   2228.4,
+   "reference inputs to control your video."
+  ],
+  [
+   2231.1,
+   "This is aimed at production workflows"
+  ],
+  [
+   2232.9,
+   "where creators can start with rough"
+  ],
+  [
+   2234.9,
+   "abstract inputs, but they need the video"
+  ],
+  [
+   2237.2,
+   "to stay faithful to the original"
+  ],
+  [
+   2239.1,
+   "creative direction. Now, if you scroll"
+  ],
+  [
+   2241.1,
+   "up here, it doesn't look like they've"
+  ],
+  [
+   2242.6,
+   "released the code or the models to this"
+  ],
+  [
+   2244.5,
+   "yet. They've only released a technical"
+  ],
+  [
+   2246.4,
+   "paper, but if you are interested in"
+  ],
+  [
+   2248.3,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2250.2,
+   "page in the description below. Also this"
+  ],
+  [
+   2252.4,
+   "week, Meta releases a new model called"
+  ],
+  [
+   2255.5,
+   "WaveFlow. It's able to take a silent"
+  ],
+  [
+   2258.1,
+   "video and add appropriate audio and"
+  ],
+  [
+   2260.3,
+   "sound effects to it. So, here are some"
+  ],
+  [
+   2262.0,
+   "examples. Note that the original video"
+  ],
+  [
+   2264.2,
+   "is silent, but after plugging it through"
+  ],
+  [
+   2266.2,
+   "this AI, here's what it sounds like."
+  ],
+  [
+   2289.9,
+   ">> [music]"
+  ],
+  [
+   2299.1,
+   "[music]"
+  ],
+  [
+   2306.9,
+   "[music]"
+  ],
+  [
+   2307.4,
+   ">> NOTE THAT IT WAS KIND OF ABLE TO"
+  ],
+  [
+   2309.1,
+   "generate audio that's in sync with when"
+  ],
+  [
+   2311.6,
+   "he hits the drums or when this dude"
+  ],
+  [
+   2314.2,
+   "plays different notes on the guitar."
+  ],
+  [
+   2316.0,
+   "However, for this piano example, it was"
+  ],
+  [
+   2318.0,
+   "pretty bad. So, it doesn't actually"
+  ],
+  [
+   2319.3,
+   "understand how each note on the piano"
+  ],
+  [
+   2321.7,
+   "should be played."
+  ],
+  [
+   2342.7,
+   "That is a good"
+  ],
+  [
+   2356.0,
+   "Now, how this works is quite"
+  ],
+  [
+   2357.4,
+   "interesting. It creates sound directly"
+  ],
+  [
+   2359.6,
+   "in raw waveform space. Other modern"
+  ],
+  [
+   2362.6,
+   "audio models first compress audio into"
+  ],
+  [
+   2364.9,
+   "this latent space and generate"
+  ],
+  [
+   2367.2,
+   "everything inside this compressed space."
+  ],
+  [
+   2369.8,
+   "And then it decodes it back into sound."
+  ],
+  [
+   2372.4,
+   "This is to make compute more efficient."
+  ],
+  [
+   2374.6,
+   "But, WaveFlow completely skips this"
+  ],
+  [
+   2376.8,
+   "middle step. It just takes the input for"
+  ],
+  [
+   2379.2,
+   "the audio generation and outputs the"
+  ],
+  [
+   2381.0,
+   "actual waveform directly without using"
+  ],
+  [
+   2383.4,
+   "any VAE or latent compression. And in"
+  ],
+  [
+   2386.3,
+   "theory, this should make the sound a lot"
+  ],
+  [
+   2389.0,
+   "cleaner and more realistic. Now, if you"
+  ],
+  [
+   2391.3,
+   "look at these benchmarks, it performs"
+  ],
+  [
+   2393.3,
+   "quite competitively against leading"
+  ],
+  [
+   2395.5,
+   "competitors like MM Audio. Now, if you"
+  ],
+  [
+   2398.2,
+   "scroll up to the top of the page, while"
+  ],
+  [
+   2399.6,
+   "they have released a GitHub repo, they"
+  ],
+  [
+   2401.8,
+   "have released some instructions on how"
+  ],
+  [
+   2403.9,
+   "to install this and run it as well as a"
+  ],
+  [
+   2406.6,
+   "training script for this. However, here"
+  ],
+  [
+   2408.8,
+   "it says due to organizational policy"
+  ],
+  [
+   2411.1,
+   "constraints, we're unable to release the"
+  ],
+  [
+   2413.4,
+   "full production trained checkpoints. So,"
+  ],
+  [
+   2415.4,
+   "it seems like they're just giving you a"
+  ],
+  [
+   2416.7,
+   "nerfed version, which is pretty lame."
+  ],
+  [
+   2418.9,
+   "But, I'm not surprised at all since this"
+  ],
+  [
+   2421.0,
+   "is coming from Meta, which haven't"
+  ],
+  [
+   2422.5,
+   "really released anything since Llama. If"
+  ],
+  [
+   2424.6,
+   "you're interested in reading further,"
+  ],
+  [
+   2426.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   2428.1,
+   "description below. Next up, this AI is"
+  ],
+  [
+   2430.6,
+   "super useful for architecture, interior"
+  ],
+  [
+   2432.9,
+   "design, or real estate VR. So, it's"
+  ],
+  [
+   2435.6,
+   "called Pano World, and this is a"
+  ],
+  [
+   2437.6,
+   "generative world model for creating full"
+  ],
+  [
+   2440.1,
+   "house 3D panorama tours. Instead of"
+  ],
+  [
+   2443.0,
+   "generating one nice room image at a"
+  ],
+  [
+   2445.2,
+   "time, it tries to generate an entire"
+  ],
+  [
+   2447.8,
+   "virtual home where the views stay"
+  ],
+  [
+   2449.9,
+   "consistent as you move around from one"
+  ],
+  [
+   2452.6,
+   "viewpoint to another. So, here's how it"
+  ],
+  [
+   2454.8,
+   "works. You first input a floor plan plus"
+  ],
+  [
+   2457.8,
+   "a style reference, and the output is a"
+  ],
+  [
+   2460.5,
+   "connected set of furnished panoramic"
+  ],
+  [
+   2463.1,
+   "views of all the rooms in this house."
+  ],
+  [
+   2465.9,
+   "Plus, you can jump to different"
+  ],
+  [
+   2467.6,
+   "viewpoints to view it at a different"
+  ],
+  [
+   2469.3,
+   "location, just like how some VR apps for"
+  ],
+  [
+   2471.9,
+   "real estate works. So, right now, we set"
+  ],
+  [
+   2474.5,
+   "the style to French luxury style, but we"
+  ],
+  [
+   2476.9,
+   "can also change it to modern minimalist"
+  ],
+  [
+   2478.9,
+   "style. So, if I click on this, here's"
+  ],
+  [
+   2481.2,
+   "what it looks like. You can see it's"
+  ],
+  [
+   2482.6,
+   "able to preserve the same floor plan and"
+  ],
+  [
+   2485.3,
+   "composition, but just change the look"
+  ],
+  [
+   2487.6,
+   "and style of the building to something"
+  ],
+  [
+   2489.4,
+   "else. So, you can iterate on different"
+  ],
+  [
+   2491.4,
+   "designs in 3D for a house really"
+  ],
+  [
+   2494.2,
+   "quickly. Now, you could get normal image"
+  ],
+  [
+   2496.5,
+   "generators like Nano Banana or Sea Dream"
+  ],
+  [
+   2498.9,
+   "to also create similar panorama images,"
+  ],
+  [
+   2501.9,
+   "but when you move to another viewpoint,"
+  ],
+  [
+   2504.1,
+   "the room layout, the furniture, and the"
+  ],
+  [
+   2505.8,
+   "materials can suddenly change. So, the"
+  ],
+  [
+   2507.9,
+   "generations from these traditional image"
+  ],
+  [
+   2509.8,
+   "models are not consistent. So, what Pano"
+  ],
+  [
+   2512.3,
+   "World does is it uses a 3D shell derived"
+  ],
+  [
+   2516.0,
+   "from the floor plan to guide the"
+  ],
+  [
+   2518.1,
+   "panorama generation. Think of it as like"
+  ],
+  [
+   2520.3,
+   "a visual memory. And as it generates"
+  ],
+  [
+   2522.2,
+   "each node of the house tour, it updates"
+  ],
+  [
+   2524.3,
+   "that memory instead of rebuilding the"
+  ],
+  [
+   2526.3,
+   "scene from scratch. So, the result is a"
+  ],
+  [
+   2528.6,
+   "system that can preserve consistency"
+  ],
+  [
+   2530.8,
+   "across the entire house. Now, at the top"
+  ],
+  [
+   2533.3,
+   "of the page, they haven't released any"
+  ],
+  [
+   2535.1,
+   "code or models to this yet, but it does"
+  ],
+  [
+   2537.1,
+   "say it's coming soon. So, hopefully they"
+  ],
+  [
+   2539.3,
+   "will open source this in the near"
+  ],
+  [
+   2540.9,
+   "future. If you're interested in reading"
+  ],
+  [
+   2542.9,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2545.1,
+   "the description below. Also this week,"
+  ],
+  [
+   2547.2,
+   "Stability AI, which is the company"
+  ],
+  [
+   2549.2,
+   "behind Stable Diffusion, just released"
+  ],
+  [
+   2551.7,
+   "Stable Audio 3. This is an open-source"
+  ],
+  [
+   2554.4,
+   "model designed for making music. So, you"
+  ],
+  [
+   2556.6,
+   "can create all types of different"
+  ],
+  [
+   2558.6,
+   "soundscapes, textures, effects, and"
+  ],
+  [
+   2560.6,
+   "other audio outputs just from a text"
+  ],
+  [
+   2562.7,
+   "prompt. Here are some examples."
+  ],
+  [
+   2566.3,
+   ">> [music]"
+  ],
+  [
+   2570.9,
+   "[music]"
+  ],
+  [
+   2576.1,
+   "[music]"
+  ],
+  [
+   2581.4,
+   "[music]"
+  ],
+  [
+   2588.6,
+   "[music]"
+  ],
+  [
+   2596.4,
+   "[music]"
+  ],
+  [
+   2606.3,
+   "[music]"
+  ],
+  [
+   2612.2,
+   "[music]"
+  ],
+  [
+   2619.4,
+   "[music]"
+  ],
+  [
+   2622.5,
+   ">> All right, so those were some examples."
+  ],
+  [
+   2624.4,
+   "This is a family of audio models, so"
+  ],
+  [
+   2626.6,
+   "there's a small and medium variant,"
+  ],
+  [
+   2628.4,
+   "which are open source. You can download"
+  ],
+  [
+   2630.0,
+   "the weights here. They also have a large"
+  ],
+  [
+   2631.8,
+   "variant, which is currently not open"
+  ],
+  [
+   2634.1,
+   "sourced. You can only access it through"
+  ],
+  [
+   2635.9,
+   "their API. So, here's a breakdown on the"
+  ],
+  [
+   2638.5,
+   "specs of each model. Even the medium one"
+  ],
+  [
+   2640.5,
+   "is quite small at only 1.4 billion"
+  ],
+  [
+   2642.6,
+   "parameters, and this can generate audio"
+  ],
+  [
+   2644.7,
+   "of up to 6 minutes and 20 seconds in"
+  ],
+  [
+   2647.4,
+   "length. Whereas for the small model, it"
+  ],
+  [
+   2649.4,
+   "can only generate a track of up to 2"
+  ],
+  [
+   2651.6,
+   "minutes. There's also a small SFX"
+  ],
+  [
+   2654.1,
+   "version, which is great for creating"
+  ],
+  [
+   2655.5,
+   "sound effects. The awesome thing about"
+  ],
+  [
+   2657.1,
+   "this is they've also released"
+  ],
+  [
+   2658.8,
+   "documentation for Laura training, so you"
+  ],
+  [
+   2660.9,
+   "can potentially find soon your own audio"
+  ],
+  [
+   2663.2,
+   "model based on a specific sound format."
+  ],
+  [
+   2666.0,
+   "And it's also really good for audio in"
+  ],
+  [
+   2668.4,
+   "painting, so you can take a section of a"
+  ],
+  [
+   2670.9,
+   "track and modify it, or maybe take a"
+  ],
+  [
+   2673.0,
+   "small snippet of audio and extend it"
+  ],
+  [
+   2675.2,
+   "further, or use that as a sound"
+  ],
+  [
+   2677.0,
+   "reference for a new track. If you're"
+  ],
+  [
+   2678.8,
+   "interested in downloading this, at the"
+  ],
+  [
+   2680.5,
+   "top here is the link to the Hugging Face"
+  ],
+  [
+   2682.9,
+   "repo, which contains all three open"
+  ],
+  [
+   2684.8,
+   "source models. The total size of the"
+  ],
+  [
+   2686.8,
+   "medium model is only 10 GB, so it should"
+  ],
+  [
+   2689.6,
+   "be able to fit on both consumer GPUs."
+  ],
+  [
+   2692.4,
+   "And here it contains all the"
+  ],
+  [
+   2693.6,
+   "instructions on how to download and run"
+  ],
+  [
+   2695.7,
+   "this locally on your computer. If you're"
+  ],
+  [
+   2698.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2699.8,
+   "to this main page in the description"
+  ],
+  [
+   2701.8,
+   "below. Also this week, if you're in"
+  ],
+  [
+   2704.0,
+   "e-com or fashion, this AI might be very"
+  ],
+  [
+   2707.0,
+   "helpful for you. So, it's called Fashion"
+  ],
+  [
+   2709.1,
+   "Chameleon by Alibaba, and this is"
+  ],
+  [
+   2711.5,
+   "basically a real-time virtual try-on,"
+  ],
+  [
+   2713.8,
+   "but for video. So, this can take an"
+  ],
+  [
+   2715.7,
+   "image of your model plus different"
+  ],
+  [
+   2717.9,
+   "pieces of clothing, and it can stream a"
+  ],
+  [
+   2719.9,
+   "video of this person wearing all these"
+  ],
+  [
+   2722.2,
+   "different items in real time. You can"
+  ],
+  [
+   2724.4,
+   "get the character to wear different"
+  ],
+  [
+   2725.9,
+   "items at different moments in the video"
+  ],
+  [
+   2728.2,
+   "while their movement stays coherent. So,"
+  ],
+  [
+   2730.7,
+   "this is super useful if you're like in"
+  ],
+  [
+   2732.5,
+   "fashion or live e-commerce. If you want"
+  ],
+  [
+   2734.9,
+   "to get your model to instantly switch"
+  ],
+  [
+   2736.8,
+   "between different outfits. The clever"
+  ],
+  [
+   2738.7,
+   "part is that Fashion Chameleon doesn't"
+  ],
+  [
+   2740.8,
+   "require a huge video data set to train."
+  ],
+  [
+   2743.8,
+   "It actually trains with just single"
+  ],
+  [
+   2745.6,
+   "garment video data, and then it uses"
+  ],
+  [
+   2747.9,
+   "in-context learning, and also"
+  ],
+  [
+   2749.8,
+   "distillation, and this training-free KB"
+  ],
+  [
+   2752.0,
+   "cache rescheduling trick to basically"
+  ],
+  [
+   2754.0,
+   "handle garment switching during"
+  ],
+  [
+   2755.9,
+   "generation. In simple terms, it"
+  ],
+  [
+   2757.3,
+   "basically learns how to keep the person"
+  ],
+  [
+   2759.4,
+   "and motion stable while swapping the"
+  ],
+  [
+   2761.6,
+   "clothing information at the right time."
+  ],
+  [
+   2763.8,
+   "And here it says this can achieve almost"
+  ],
+  [
+   2765.8,
+   "24 frames per second on just a single"
+  ],
+  [
+   2768.4,
+   "GPU. They claim that this is 32 to 180"
+  ],
+  [
+   2771.6,
+   "times faster than existing baselines."
+  ],
+  [
+   2774.0,
+   "Now, if you scroll up to the top of the"
+  ],
+  [
+   2775.3,
+   "page, they have released a GitHub button"
+  ],
+  [
+   2777.3,
+   "to this. And here it says they are"
+  ],
+  [
+   2779.1,
+   "planning to release the code and model"
+  ],
+  [
+   2781.3,
+   "to this. So, stay tuned for that. For"
+  ],
+  [
+   2783.4,
+   "now, if you're interested in reading"
+  ],
+  [
+   2784.9,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2787.0,
+   "the description below. And that sums up"
+  ],
+  [
+   2789.2,
+   "all the highlights in AI this week. Let"
+  ],
+  [
+   2792.3,
+   "me know in the comments what you think"
+  ],
+  [
+   2793.7,
+   "of all of this. Which piece of news was"
+  ],
+  [
+   2795.7,
+   "your favorite, and which tool are you"
+  ],
+  [
+   2797.8,
+   "most looking forward to trying out? As"
+  ],
+  [
+   2800.6,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2802.5,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2804.8,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2806.6,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2808.2,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2810.2,
+   "just so much happening in the world of"
+  ],
+  [
+   2811.6,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   2813.6,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2815.7,
+   "really stay up to date with all that's"
+  ],
+  [
+   2817.7,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2820.0,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2821.8,
+   "that will be in the description below."
+  ],
+  [
+   2823.4,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   2825.2,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Lance",
@@ -135,7 +4912,7 @@
    "start": 62,
    "end": 222,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Lance, and this is just a 3 billion parameter unified multimodal model for both images and videos. This can do text to video. In other words, it can take your prompt and turn it into a video. Now, the video quality isn't great, but this isn't meant to be state of the art for just video generation. This can also edit existing videos. So, for example, we can replace the background with fire like this, or we can add a row of colorful balloons, or change the car into red, or change the art style. This is basically like Nano Banana, but for video. So, with this feature, you can then edit videos sequentially using multiple turns. For example, we can first make her hair longer and curly, and then we can add a floral headband to her head, and then we can change the background, and then also get her to raise one hand slowly. Now, because this is just a unified multimodal model, it's really good at also visual understanding. For example, we can plug in these images of mazes and it can easily generate a video of it solving the maze. Pretty impressive. And again, because this is a unified model, it also has like world and text understanding built in. So, you can input a video and ask it things about the video and it can answer it correctly. So, here are some examples of this in action. And in addition to just generating videos and understanding videos, this can also just do text to image. Here are some example generations. This can handle various art styles like anime, watercolor, cyberpunk, and of course realistic photos as well. And of course, it can also edit images just like Nano Banana. So, here are some examples for your reference. You can just take an input image and prompt it semantically to edit it however you want. Or you can also combine an image with a different art style and here's what you get. Or you can also combine two objects images together like this. Or here are some other examples of combining multiple reference objects into the same photo. It's able to keep the overall consistency of the reference photos quite well. And as you may expect, this can also analyze and understand images. For example, you can feed it images with texts and charts and graphs and ask it questions and it's able to answer all this very well. So, overall a very impressive and capable model. The awesome thing is they've already released the code to this. So, if you"
   },
   {
    "name": "LiTo",
@@ -145,7 +4922,7 @@
    "start": 222,
    "end": 297,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases a new 3D model generator called Lito, which stands for surface light field tokenization. So, this can take an input image and render a complete 3D model from it. And here's the key idea. Instead of only reconstructing the shape of the 3D object, Lito tries to capture how the object actually looks from different viewpoints. This matters because real objects don't all look the same from every angle, especially for shiny objects or reflections, surface details, and lighting all change as you move around. So, Lito is designed for 3D reconstruction where the output is not just a rough object, but a more faithful 3D representation that's view-dependent. Now, if you compare Lito against Trellis, which is another leading 3D model generator, then you can see that on average, Lito is more accurate and faithful. So, think of Lito as a 3D model generator that can also preserve the way it visually behaves when you inspect it from different angles. If you scroll up to the top of the page, they have released the code to this, and if you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. They also include the script on how to train this yourself. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a really"
   },
   {
    "name": "Flash GRPO",
@@ -155,7 +4932,7 @@
    "start": 297,
    "end": 404,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, this is about aligning video models so that the quality looks a lot better according to human preferences. The problem is doing this on a large video model that consists of billions of parameters can take hundreds of GPU days of training per experiment, which is pretty brutal. I'll go over the technical details in a second, but first of all, here are some results. So, after plugging this through Flash GRPO, you can see how a video with the same prompt looks way better than just the baseline. Or here's another example with the same prompt, and you can see the generation after Flash GRPO just looks way better. Here are some additional comparisons for your reference, comparing the baseline model with this new Flash GRPO, and as you can see for all instances, Flash GRPO just looks way better. It has a lot more detail, it looks a lot more realistic, and the physics and motion are more accurate. All right, so here's how it works. Basically, instead of optimizing across the full diffusion trajectory every time, it samples only a single time step in a much smarter way while keeping the reward signal meaningful. It has two main tricks. So, the first one is called isotemporal grouping, which makes sure comparisons are fairer by grouping rollouts at same sampled time step. The second method is called temporal gradient rectification, which basically helps stop training from being distorted. Now, if you compare this to another alignment method called Flow GRPO fast, you can see that Flash GRPO, which is the blue line, is able to learn and improve way faster. Now, if you scroll up to the top of the page, they have released a GitHub repo, and here it contains the code on how you can run and train this yourself locally. If you're interested in reading further, I'll link to this main page in the description below. Next up, this project is really"
   },
   {
    "name": "ReactiveGWM",
@@ -165,7 +4942,7 @@
    "start": 404,
    "end": 500,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Reactive GWM, and this is what they call a reactive game world model, where NPCs are not just background pixels anymore. They can actually be steered via high-level strategies. So, imagine a Street Fighter style world model where the player is controlled with normal button inputs, but the opponent can be told to play offense or defense or any other strategy. That's the key idea. The model separates the player actions from NPC strategies, which are injected through cross attention. Note that this entire thing is just a video that's generated from an AI model. This is not any predesigned game, but the cool thing is not only can you like press the arrow keys and attack buttons for the user, but you can also prompt how the NPC, in other words, the opponent responds and how it attacks as well. In simple terms, one pathway handles what buttons did the player press, and another pathway handles what kind of behavior the NPC should follow. And then it merges both of these together when generating the video. So, this points towards more controllable game simulation where you can actually direct other characters and elements in the world. Super fascinating concept. The awesome thing is at the top of the page they have released the GitHub to this. And if you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Note that this does use 1 2. 2 as the base video model, but this is pretty lightweight. You should be able to run this on most mid to high-end GPUs. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "L2P",
@@ -175,7 +4952,7 @@
    "start": 500,
    "end": 629,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have a very interesting image model called L2P. They took one of the leading image models out there Z image and spiced it up by removing the VAE and latent space. Now, if you're not familiar with these terms, basically how traditional diffusion image models work is they generate images in a compressed dimension called latent space. This enables them to compute and create the image a lot more efficiently. Then it converts the latent image back into pixel space, which you and I can see using something called a VAE. The advantage of this is it's more efficient and uses less compute. However, because it's not working directly in pixel space, you might get some loss in quality and detail and accuracy. Now, what the team did here is they completely got rid of this VAE and latent space step. This L2P model can generate images directly in pixel space. So, here are some examples for your reference. You can see that this is a super performant model that can handle a variety of different art styles including realistic images and different text and elements in images. Plus this can handle up to 4K resolution or even 8K extrapolation. This can generate very high-quality images because it's in pixel space. Now, according to these benchmarks, you can see that this is the most performant pixel-based diffusion model so far. And the quality of latent models out there like Kwin and Z image turbo. The awesome thing is this is out already. So, if you click on this code button, it takes you to this page and if you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Plus, they also released the training script to this so you can fine-tune it. Note that currently they've only released the model that can generate 1K resolution images. The model that can generate higher resolution images is still pending. Note that this 1K model is currently around 20 GB in size so you'll need a mid to high-end GPU to run this. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "Carbon",
@@ -185,17 +4962,17 @@
    "start": 629,
    "end": 773,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new open-source foundation AI model for DNA called Carbon. So, here's how it works. Instead of reading normal language like ChatGPT, this model reads the language of life itself. You see, DNA is just made of these four letters, G C A T. So, you can also train a language model to understand the grammar of DNA just like how it would understand the grammar of natural language. The crazy part is that this one can process almost 400,000 DNA base pairs at once, which is an enormous amount of biological context for a model like this. The model sees massive strings of DNA letters and it has to figure out the patterns on its own. Basically, it learns the rules of genetics by predicting what DNA comes next, the same way that language models predict the next word in a sentence. You can enter a DNA string and Carbon can continue the sequence or score genetic variants or even predict a protein's 3D structure. So, instead of treating DNA as just letters in in this turns it into something a model can reason over and generate from. The most interesting claim around Carbon is speed. Here, they claim this is the fastest open-source foundation model for DNA. And on this chart, they say it's like 275 times faster than the medium version of Evo 2. This is fast enough to process the entire human genome on a single GPU in under 2 days, which is pretty crazy. Now, the larger version of Evo 2 still has the highest win rate. This is the most performant. In fact, I already did a full explainer video on Evo 2. So, see this video if you want to learn more. Anyways, this is a super fast and lightweight model for processing DNA. This could make DNA modeling workflows way more accessible, especially for tasks like sequence completion or connecting genetic sequences to protein structures. And awesome thing is this is small enough to run on just a single GPU. Now, if you click on this code button, it takes you to this GitHub, which contains all the instructions on how to download and run this locally on your computer. Note that the largest 8 billion parameter model is only 16.5 GB in size, whereas the smallest one, which is 500 million parameters, this is quite tiny at only 1 GB in size. Plus, they also released GGUF versions of this. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Evo2 video",
    "links": [
     "https://youtu.be/NAq1O-tEVsE"
    ],
-   "start": null,
-   "end": null,
+   "start": 5,
+   "end": 80,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Open-source unified model that can generate and edit images and video. This AI can generate interactive games with NPCs. In other words, you can prompt it on how other non-player characters behave. We have a new open-source image generator that works directly in pixel space. This can even generate 8K resolution images. Alibaba drops their latest Qwen model, and it's a beast. This AI allows you to control videos precisely with references. We have a tiny open-source model for generating and editing DNA. This AI can take a floor plan and generate a full consistent 3D environment of all the rooms. Chinese food delivery company releases their latest and very realistic avatar generator. We have a new top transcription tool, which works extremely well for real-life messy audio. We have a new open-source humanoid robot, which you can just build at home, and a lot more. So, let's jump right in. First up, ByteDance releases a really powerful multimodal model. It's called Lance, and this is just a 3 billion parameter unified multimodal model for both images and videos. This can do text to video. In other words, it can take your prompt and turn it into a video. Now, the video quality isn't great, but this isn't meant to be state"
   },
   {
    "name": "LongCat avatar 1.5",
@@ -205,7 +4982,7 @@
    "start": 773,
    "end": 947,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Chinese food delivery company Meituan continues to cook. So, they just released their latest avatar generator called LongCat Video Avatar 1.5. Now, they released version 1 a few weeks ago, but this new version is built to be more stable and expressive for talking avatars. So, it's really simple. You just need to input a reference image of the person plus some audio, and it'll get that person to speak out that audio in a really natural way. Here are some examples. >> Got it. So, the next day I picked her up early from school, and I took her to Sally's Sour Cream, and we had lunch together. And it was special because we could never go there as a family because Sam hates >> Um with his dad being in the prison, that's kind of uh it could go either way. I I I worries me that there is a potential kind of power base there between the two of them, which um I don't think Haynes likes. He's very happy with the power base. >> qualified. I was in contention. What is he now? He's He's a stupid little know-nothing not-knower. >> And um he was sent back here to do some research on film stock, and um then he got the call and said, \"It's over. No money.\" >> Get a bell. And sometimes I'd be out in the alley in the winter, and uh she'd see me without a hat, and she'd yell, \"Get a hat! Get a hat!\" >> Now, this doesn't have to be realistic people. This can also do different art styles and animations like this. >> Probably because I've been on my own my whole life. It's not an excuse. It's just it's why instead of telling you that you're the best thing that ever happened to me, I make jokes about your ears. And and I tell you that you try too hard when you know the truth is I just don't want you to get hurt because because no one else in the world matters more than you do. >> And this can also do multi-person interaction. So, you can have multiple voices in your audio clip. >> dislodge a juror who is violating the judge's rules or the judge's orders. >> then then you run the risk of looking like you're taking out your your cherry-picking jurors that you can get the uh the ruling that you want. >> the actual bonds company may not be qualified to give him that bond. So, what happened here? >> Yeah, not so fast, Donald. It looks like AG Tish >> If you're interested in trying this out, the awesome thing is they've released the models to this already. So, if you"
   },
   {
    "name": "MegaASR",
@@ -215,7 +4992,7 @@
    "start": 947,
    "end": 1129,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is a speech recognition model built for messy real-world audio, not just clean clips. So, this can take speech that may be buried under noise, echo, reverb, clipping, bad microphones, and other stuff and tries to transcribe the audio correctly. Here are some examples. On the left is the ground truth and this blue column is the transcription from Mega ASR. All right, so a super noisy environment, you can barely hear what the woman says and that's the challenge of these audio clips. It's really hard to get traditional transcription models like Gemini 3 Pro or Twin 3 ASR to transcribe this. The error rate of both of these are huge. But for Mega ASR, it's actually able to get most of this correct. Here's another example. And again, you can hear that Mega ASR has the lowest error rate and it got most of the text correct, whereas for both the other competitors, it was pretty bad. Here are some additional extremely challenging examples. So, if you need to transcribe some really messy real-world audio, this new Mega ASR is by far the best model to use. Now, the team trained it on 2.6 million samples across seven core acoustic problems, including noise, far-field, obstructed, echo and reverb, electronic distortion, dropout, etc. Now, after training the model on all this data, you can see that it's a lot more performant compared to other transcription models. They claim gains of nearly 30% over leading open and closed models in difficult acoustic environments. This is useful because speech recognition is usually pretty good in clean demos, but they kind of suck when you give it real messy audio. And Mega ASR is focused on exactly that part. If you scroll up to the top of the page, the awesome thing is they've released this already. So, if you click on this code button, and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Plus, they also released the script on how you can find tune this yourself. Note that the total size of everything is quite tiny at less than 5 GB, so you should be able to run this on like most consumer GPUs. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "HY-MT2",
@@ -225,17 +5002,17 @@
    "start": 1129,
    "end": 1275,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Tencent open-sourced a family of multilingual translation models called HYMT2. So, the biggest model is 30 billion parameters, and this is a mixture of experts models, so when you use it, only 3 billion parameters are active, making it very efficient. They also have a smaller 1.8 billion variant and a 7 billion parameter variant. This is able to take text in one language and output it in another language. But the important part is it's designed to follow detailed translation instructions. So instead of just saying translate this to English, you can get it to preserve the formatting or follow a specific style or use the right terminology or keep delimiters in the right place or translate only visible user-facing text inside structured data. This matters because real translation work is messy. Companies are not translating just simple sentences. They're usually translating product pages or subtitles, app strings, documents, JSON files, and business terms where one wrong placeholder or formatting mistake can break the output. So this is trained to do really well at preserving the original output and listening to your desired format. Now this family of models supports translation across 33 languages including all these different languages. If you look at these benchmark scores, then you can see that this new HYMT2 family is very impressive. In terms of instruction following, it even beats other open-source models like DeepSeek V4, which is way larger. Same with this benchmark which evaluates translation across different specialized domains like finance, law, medical, tech, and politics, you can see that on average, again this new HYMT2 family outperforms the other open models, some of which are like dozens of times larger. So very impressive. Now they released this already, so on this page it contains all the instructions on how to download and run this locally on your computer. The full 30 billion parameter version is quite large at 60 GB in size, whereas the smallest 1.8 billion parameter version is only 4 GB in size, so this can fit in most consumer GPUs. They also released the FB8 and GGUF versions of this. So if you need a lightweight translation model, especially for specialized domains, or if you need some very specific formatting, this is currently one of the best models to use. If you're interested in reading further, I'll link to this main page in the description below. If you want to"
   },
   {
    "name": "Google IO highlights",
    "links": [
     "https://youtu.be/J02-39xtlt4"
    ],
-   "start": null,
-   "end": null,
+   "start": 2786,
+   "end": 2826,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   },
   {
    "name": "Co-scientist",
@@ -245,7 +5022,7 @@
    "start": 1400,
    "end": 1531,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google held their biggest annual event Google I/O with some big announcements. Now I already covered it in this video so see this if you want to learn more. But in addition what I think is even more impactful is this. So Google DeepMind just revealed something called the AI co-scientist. This is one of the nice examples of AI moving beyond just simple chatbots to actual research collaboration. In fact, they even published a paper in nature about this. So it's pretty legit. Basically this is a multi-agent AI system designed to help scientists generate ideas, review evidence, propose experiments and speed up scientific discovery. So instead of just asking a model a question and getting one answer back, this uses a team of agents that debate with each other, critique ideas, refine hypotheses and work more like an actual research group. Think of it like giving researchers a room full of specialized AI scientists that constantly brainstorm and challenge each other. The really important part is it's not meant to replace scientists. It's designed to act more like a research partner that helps people move faster and explore more possibilities. Researchers can give it a goal or a scientific problem and then the system starts generating hypotheses, searching through literature, identifying gaps and proposing experiments. In other words, it helps narrow down which ideas are worth testing in the real world. DeepMind showed examples in areas like drug discovery and biomedical research. For example, finding new medicines for liver fibrosis. So this ain't just summarizing papers or answering simple questions, it's actively helping generate new scientific directions. It uses multiple specialized agents instead of one monolithic model. And the system kind of self-improves its reasoning through internal debate. Systems like this could help scientists filter through huge amounts of information and focus on the most promising ideas, as well as come up with new directions they haven't thought of before. If this works well in practice, it could seriously change how research gets done across medicine, biology, chemistry, and beyond. If you're interested in reading further, I'll link to this main page in the description below. Next up, we have a really tiny video language model called"
   },
   {
    "name": "Marlin 2B",
@@ -255,7 +5032,7 @@
    "start": 1531,
    "end": 1634,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is built for a very practical job, which is extracting structured information from videos. It answers two questions most people care about in videos. What happened and when did it happen? So, for example, you can give it a video and it can produce a scene description plus timestamped events. Or you can also feed it a video and ask it when a certain event occurs. For example, here, if we search for a gunfight event, it's able to predict exactly where that event happened in the video. And this includes start and end times. This is extremely useful for video search or moderation, editing, surveillance review, data set labeling, or any other workflow where you need to turn video into structured data. So, this model is only 2 billion parameters and this is based off of Gwen 3.5 2B. I really love the medium-sized family of Gwen. It's just so versatile and you can do so many different things with it. Here they say that Marlin is the strongest open video VLM in its weight class. In terms of like captioning benchmarks, for example, you can see that Marlin is all the way up here, even though it's only 2 billion parameters. This performs as well as the closed Gemini 2.5 flash, which is way larger. So, if you need a small open model for analyzing events in videos that can run locally on your computer, this is currently the best option you can use. Now, on the same page, if you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Note that the total size of everything is less than 6 GB, so you should be able to fit this on even low-end GPUs. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Qwen 3.7",
@@ -265,7 +5042,7 @@
    "start": 1634,
    "end": 1748,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Alibaba continues to cook. So, they just released Qwen 3 .7, which is their latest variant of Qwen. Specifically, they released Qwen 3.7 Max, and this is aimed to be much better at agentic capabilities. The main idea is that the model isn't just designed to answer simple questions, but to actually help with multi-step work, especially for coding or agentic tasks. The kind of tasks where the model needs to plan, check results, and keep iterating. This can be plugged into the most popular agentic agent platforms like Cloud Code or Open Claw or Hermes. And here's an example where we can get it to analyze a ton of financial news and documents and provide investment strategies, and as you can see, it's able to go through and digest a ton of different documents and assets, and then synthesize and analyze everything, and then output some very thorough, high-quality deliverables. The awesome thing is this also has vision capabilities. So, this can analyze images and video. For example, you can plug Qwen 3.7 into this robot dog and get it to analyze the camera in real time to decide how to navigate across this environment. So, you can also embed Qwen 3.7 into the brain of robots. And if you look at these performance benchmarks, especially in terms of agentic coding and reasoning, you can see that Qwen 3.7 is on par with some of the top open models out there, including DeepSeek V4 plus GLM 5.1 and Kimi K 2.6. Now, currently this is available via Alibaba's Cloud Model Studio and via API. So, it's not open sourced, at least not yet. But, Alibaba does have a history of open-sourcing their Qwen models, so I'm hopeful that they will open-source this in the future as well. If you're interested in reading further, I'll link to this main page in the description below. And they're not done"
   },
   {
    "name": "Qwen live translate",
@@ -275,7 +5052,7 @@
    "start": 1748,
    "end": 1882,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Cooking, so they also released Qwen 3.5 live translate this week. As the name implies, this is translation model, but what makes it different is it doesn't just take in and listen to speech. This also uses visual context. So, instead of only hearing words and translating them, it can see what's happening and use that extra context to produce a better translation. Here are some examples of it in action. >> The speech-to-text translation actually supports 60 languages. >> Yeah. I noticed that, too. The translation The translation is too quick. The model knows exactly what I'm saying in the real time. Its readable unit translation strategy is impressive. Even before I finished my sentence, it had already started translating. >> And here's another example where we can get it to analyze this e-commerce live stream. And because it has visual context, it's also able to accurately translate the product specifications. Here's another example where having the visual context could be useful. For example, if someone is referring to muscle, maybe you don't know if they're referring to the shell muscle or a human muscle, right? But with this added visual context, then it's able to understand and translate everything a lot more correctly. If you scroll up to the top of the page, they have released a free demo for you to try this out. So, this is via their online platform, and you can try this out for free. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "LeRobot",
@@ -285,7 +5062,7 @@
    "start": 2001,
    "end": 2074,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Released their open-source robot called Le Robot Humanoid. This is an open-source 3D printed humanoid robot platform designed to make robotics cheaper and easier to experiment. They gave builders the full stack, the robot design, the parts list, assembly guide, wiring docs, simulation tools, training environments, and runtime software. So, this takes affordable hardware and turns it into a complete robot learning playground. You can build the robot, simulate it, collect real-world data, and also train movement policies. The current version costs around 2,500 in parts depending on sourcing and shipping, and it uses 3D printed parts, off-the-shelf components, and affordable electronics. Now, this is not meant to be a polished consumer robot. It's experimental hardware for researchers and builders who want to test humanoids and sim-to-real learning in a more accessible way. Hugging Face is making the entire learning loop open and reproducible, so you can modify the design, repair broken parts, improve the simulator, train new behaviors, and keep iterating. All the docs can be found on this page, so if If interested in learning more, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "CogOmniControl",
@@ -295,7 +5072,7 @@
    "start": 2147,
    "end": 2252,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Control and this is a system that allows you to control your video generation with multiple inputs. In fact, you can think of it as like a ControlNet for video. For example, you can input a really rough sketch animation like this which consists of just like three moving frames plus a reference image plus a text prompt and it can generate a full video that follows exactly what was specified in the control sketch. Or here's another example where we can input this sketch animation plus a reference input and here's our result. Or here's another example where we can input a rough sketch animation like this plus a reference image and it can generate a video that follows exactly what we specified. Now, in addition to just a rough sketch, you can also input a pose skeleton animation like this, plus a reference image of the character, and then for the prompt, let's get her to stand in front of a building surrounded by lush green plants and trees, and here's our final result. Note that it's able to follow both the control animation plus the reference character plus the background that was specified in the prompt. Or instead of a pose skeleton, we can also just input a line art animation like this, plus a reference character and a text prompt, and here is what we get. So, a super flexible tool that allows for multiple reference inputs to control your video. This is aimed at production workflows where creators can start with rough abstract inputs, but they need the video to stay faithful to the original creative direction. Now, if you scroll up here, it doesn't look like they've released the code or the models to this yet. They've only released a technical paper, but if you are interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "WavFlow",
@@ -305,7 +5082,7 @@
    "start": 2252,
    "end": 2428,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Meta releases a new model called WaveFlow. It's able to take a silent video and add appropriate audio and sound effects to it. So, here are some examples. Note that the original video is silent, but after plugging it through this AI, here's what it sounds like. >> >> NOTE THAT IT WAS KIND OF ABLE TO generate audio that's in sync with when he hits the drums or when this dude plays different notes on the guitar. However, for this piano example, it was pretty bad. So, it doesn't actually understand how each note on the piano should be played. That is a good Now, how this works is quite interesting. It creates sound directly in raw waveform space. Other modern audio models first compress audio into this latent space and generate everything inside this compressed space. And then it decodes it back into sound. This is to make compute more efficient. But, WaveFlow completely skips this middle step. It just takes the input for the audio generation and outputs the actual waveform directly without using any VAE or latent compression. And in theory, this should make the sound a lot cleaner and more realistic. Now, if you look at these benchmarks, it performs quite competitively against leading competitors like MM Audio. Now, if you scroll up to the top of the page, while they have released a GitHub repo, they have released some instructions on how to install this and run it as well as a training script for this. However, here it says due to organizational policy constraints, we're unable to release the full production trained checkpoints. So, it seems like they're just giving you a nerfed version, which is pretty lame. But, I'm not surprised at all since this is coming from Meta, which haven't really released anything since Llama. If you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "PanoWorld",
@@ -315,7 +5092,7 @@
    "start": 2428,
    "end": 2545,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Next up, this AI is super useful for architecture, interior design, or real estate VR. So, it's called Pano World, and this is a generative world model for creating full house 3D panorama tours. Instead of generating one nice room image at a time, it tries to generate an entire virtual home where the views stay consistent as you move around from one viewpoint to another. So, here's how it works. You first input a floor plan plus a style reference, and the output is a connected set of furnished panoramic views of all the rooms in this house. Plus, you can jump to different viewpoints to view it at a different location, just like how some VR apps for real estate works. So, right now, we set the style to French luxury style, but we can also change it to modern minimalist style. So, if I click on this, here's what it looks like. You can see it's able to preserve the same floor plan and composition, but just change the look and style of the building to something else. So, you can iterate on different designs in 3D for a house really quickly. Now, you could get normal image generators like Nano Banana or Sea Dream to also create similar panorama images, but when you move to another viewpoint, the room layout, the furniture, and the materials can suddenly change. So, the generations from these traditional image models are not consistent. So, what Pano World does is it uses a 3D shell derived from the floor plan to guide the panorama generation. Think of it as like a visual memory. And as it generates each node of the house tour, it updates that memory instead of rebuilding the scene from scratch. So, the result is a system that can preserve consistency across the entire house. Now, at the top of the page, they haven't released any code or models to this yet, but it does say it's coming soon. So, hopefully they will open source this in the near future. If you're interested in reading further, I'll link to this main page in"
   },
   {
    "name": "Stable Audio 3",
@@ -325,7 +5102,7 @@
    "start": 2545,
    "end": 2703,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Stability AI, which is the company behind Stable Diffusion, just released Stable Audio 3. This is an open-source model designed for making music. So, you can create all types of different soundscapes, textures, effects, and other audio outputs just from a text prompt. Here are some examples. >> >> All right, so those were some examples. This is a family of audio models, so there's a small and medium variant, which are open source. You can download the weights here. They also have a large variant, which is currently not open sourced. You can only access it through their API. So, here's a breakdown on the specs of each model. Even the medium one is quite small at only 1.4 billion parameters, and this can generate audio of up to 6 minutes and 20 seconds in length. Whereas for the small model, it can only generate a track of up to 2 minutes. There's also a small SFX version, which is great for creating sound effects. The awesome thing about this is they've also released documentation for Laura training, so you can potentially find soon your own audio model based on a specific sound format. And it's also really good for audio in painting, so you can take a section of a track and modify it, or maybe take a small snippet of audio and extend it further, or use that as a sound reference for a new track. If you're interested in downloading this, at the top here is the link to the Hugging Face repo, which contains all three open source models. The total size of the medium model is only 10 GB, so it should be able to fit on both consumer GPUs. And here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also this week, if you're in"
   },
   {
    "name": "FashionChameleon",
@@ -335,7 +5112,298 @@
    "start": 2703,
    "end": 2826,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "E-com or fashion, this AI might be very helpful for you. So, it's called Fashion Chameleon by Alibaba, and this is basically a real-time virtual try-on, but for video. So, this can take an image of your model plus different pieces of clothing, and it can stream a video of this person wearing all these different items in real time. You can get the character to wear different items at different moments in the video while their movement stays coherent. So, this is super useful if you're like in fashion or live e-commerce. If you want to get your model to instantly switch between different outfits. The clever part is that Fashion Chameleon doesn't require a huge video data set to train. It actually trains with just single garment video data, and then it uses in-context learning, and also distillation, and this training-free KB cache rescheduling trick to basically handle garment switching during generation. In simple terms, it basically learns how to keep the person and motion stable while swapping the clothing information at the right time. And here it says this can achieve almost 24 frames per second on just a single GPU. They claim that this is 32 to 180 times faster than existing baselines. Now, if you scroll up to the top of the page, they have released a GitHub button to this. And here it says they are planning to release the code and model to this. So, stay tuned for that. For now, if you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797694866,
+  "results": [
+   {
+    "does": "ByteDance's 3B-parameter unified multimodal model for image and video understanding, generation, and editing, including text-to-video and multi-turn video editing.",
+    "said": "Says video quality isn't great, but it edits existing videos like 'Nano Banana for video' — replacing backgrounds with fire, adding balloons, recoloring cars, changing art styles across sequential turns. Shows it solving mazes from image inputs.",
+    "category": "Video",
+    "tags": [
+     "unified multimodal",
+     "text-to-video",
+     "video editing",
+     "image understanding",
+     "bytedance",
+     "multi-turn editing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Apple's 3D model generator that renders a complete 3D model from an input image while preserving view-dependent appearance like reflections, surface detail, and lighting.",
+    "said": "Says instead of only reconstructing shape, it captures view-dependent looks — shiny objects, reflections, surface details, lighting change per angle — and beats Trellis on accuracy and faithfulness on average. Shows code released at the top of the page with instructions.",
+    "category": "3D",
+    "tags": [
+     "image-to-3d",
+     "3d reconstruction",
+     "surface light field",
+     "view-dependent",
+     "apple"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Single-step policy-optimization training framework that aligns video diffusion models with human preferences, outperforming full-trajectory training under low compute budgets.",
+    "said": "Shows same-prompt videos looking way better after Flash GRPO — more detail, realism, accurate physics and motion across all comparisons. Says training large video models normally takes hundreds of GPU days per experiment; it samples a single time step smartly instead of the full diffusion trajectory.",
+    "category": "Video",
+    "tags": [
+     "video diffusion",
+     "alignment",
+     "grpo",
+     "reinforcement learning",
+     "training efficiency",
+     "human preference"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Reactive game world model where NPCs follow high-level strategies injected via cross-attention while players control characters with normal inputs, generating gameplay video.",
+    "said": "Shows a Street Fighter III-style world model where the player uses button inputs while the opponent is told to play offense or defense — all AI-generated video, not a predesigned game. Says player actions and NPC strategies are separated, merged via cross-attention.",
+    "category": "World Models & Games",
+    "tags": [
+     "game world model",
+     "npc",
+     "street fighter",
+     "video generation",
+     "cross-attention",
+     "controllable simulation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Latent-to-Pixel transfer paradigm enabling high-quality end-to-end pixel-space diffusion image generation with minimal compute (even consumer GPUs) and data requirements, removing VAE/latent compression.",
+    "said": "Says it removed the VAE and latent space so images generate directly in pixel space, avoiding quality loss from compressed latents. Shows examples across art styles, realistic images and text; the intro adds it's open-source, runs on consumer GPUs and reaches 8K.",
+    "category": "Image",
+    "tags": [
+     "pixel diffusion",
+     "image generation",
+     "latent-to-pixel",
+     "vae-free",
+     "8k",
+     "consumer gpu"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Open-source DNA foundation model that reads up to ~400,000 base pairs at once, continuing sequences, scoring genetic variants, and predicting protein 3D structure.",
+    "said": "Says it reads DNA's four letters G-C-A-T like language, learning genetics rules by predicting what comes next, processing almost 400,000 base pairs at once. Shows entering a DNA string to continue sequences, score variants, or predict protein 3D structure; speed is its most interesting claim.",
+    "category": "Research & Science",
+    "tags": [
+     "dna",
+     "genomics",
+     "language model",
+     "base pairs",
+     "variant scoring",
+     "protein structure"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "YouTube video recapping the week's AI news tools, from unified image/video models and NPC game worlds to DNA models, avatars, transcription, and humanoid robots.",
+    "said": "Says the episode covers an open-source unified image/video model, NPC game worlds, an 8K pixel-space image generator, new Qwen, reference-controlled video, a DNA model, floor-plan 3D tours, an avatar generator, messy-audio transcription, and a build-at-home humanoid robot.",
+    "category": "Other",
+    "tags": [
+     "ai news",
+     "weekly recap",
+     "youtube"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Meituan's open-source audio-driven human video generation framework for stable, commercial-grade talking avatars, supporting Audio-Text-to-Video, Audio-Text-Image-to-Video, and video continuation.",
+    "said": "Shows reference image plus audio making the person speak naturally, with v1.5 more stable and expressive than version 1 for talking avatars. Says it's from Meituan, the Chinese food delivery company, built for commercial-grade avatar video.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "talking avatar",
+     "audio-driven",
+     "avatar video",
+     "meituan",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Speech recognition model trained on seven acoustic effects and 54 compound noisy scenarios, using reinforcement learning to transcribe messy real-world audio correctly.",
+    "said": "Shows noisy clips where Gemini 3 Pro and Twin 3 ASR error rates are huge while MegaASR gets most text correct, lowest error throughout. Says it's by far the best model for transcribing messy real-world audio buried under noise, echo, reverb, clipping and bad mics.",
+    "category": "Voice & Speech",
+    "tags": [
+     "asr",
+     "speech recognition",
+     "noise robustness",
+     "transcription",
+     "real-world audio"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Tencent's open-source family of multilingual translation models (up to 30B MoE with 3B active) that follow detailed translation instructions like formatting, style, and terminology.",
+    "said": "Says Tencent open-sourced the family; the 30B MoE activates only 3B parameters, with 1.8B and 7B variants. Shows it following detailed translation instructions — preserving formatting, style, terminology, delimiters, translating only visible user-facing text in structured data.",
+    "category": "LLM & Chat",
+    "tags": [
+     "translation",
+     "multilingual",
+     "mixture of experts",
+     "tencent",
+     "open-source",
+     "formatting preservation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "YouTube video covering Google I/O's biggest AI announcements, which the host says he already covered in a separate video.",
+    "said": "Says Google I/O brought big announcements but was already covered in this linked video; the outro wraps up the week's highlights, asks viewers their favorite news and tool, and plugs a free weekly newsletter in the description.",
+    "category": "Other",
+    "tags": [
+     "google io",
+     "ai announcements",
+     "highlights",
+     "youtube"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Google DeepMind's multi-agent AI system built with Gemini that helps scientists generate and evolve hypotheses, review evidence, and propose experiments to accelerate research.",
+    "said": "Says it's a multi-agent system where agents debate, critique ideas and refine hypotheses like a research group, published in Nature, meant as a research partner, not a scientist replacement. Website notes it surfaced a liver-fibrosis drug candidate blocking 91% of a scarring-linked response.",
+    "category": "Research & Science",
+    "tags": [
+     "multi-agent",
+     "research",
+     "hypotheses",
+     "gemini",
+     "scientific discovery",
+     "drug repurposing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "2B-parameter open video VLM that extracts structured information from videos — scene descriptions plus timestamped events — answering what happened and when.",
+    "said": "Shows searching for a gunfight event predicting exact start and end times, plus scene descriptions with timestamped events. Says it's the strongest open video VLM in its weight class on captioning benchmarks, based on Qwen 3.5 2B, useful for video search, moderation and labeling.",
+    "category": "Video",
+    "tags": [
+     "video understanding",
+     "vlm",
+     "timestamped events",
+     "video captioning",
+     "open-source",
+     "qwen"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Alibaba's flagship agentic model Qwen3.7-Max for coding, office automation, and long-horizon autonomous tasks, served via API with vision capabilities.",
+    "said": "Says it targets agentic multi-step work — coding, planning, checking results, iterating — plugging into platforms like Cloud Code, Open Claw or Hermes. Shows it digesting financial news and documents into thorough investment strategies, and vision letting a robot dog analyze its camera in real time.",
+    "category": "LLM & Chat",
+    "tags": [
+     "qwen",
+     "agentic",
+     "coding",
+     "vision",
+     "alibaba",
+     "api"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Qwen3.5-LiveTranslate-Flash, a real-time multimodal simultaneous translation model that listens to speech and uses visual context for more accurate translations.",
+    "said": "Shows real-time speech translation starting before sentences finish via readable-unit strategy across 60 languages, and e-commerce live streams where visual context accurately translates product specs. Says upgrades over Qwen3-LiveTranslate cover language coverage, latency, voice cloning and terminology.",
+    "category": "Voice & Speech",
+    "tags": [
+     "simultaneous translation",
+     "speech translation",
+     "multimodal",
+     "real-time",
+     "qwen",
+     "live translate"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Open, low-cost (~$2,500 parts) 3D-printed bipedal humanoid robot platform for robot learning, with full build stack, simulation, and training environments.",
+    "said": "Says builders get the full stack — design, parts list, assembly guide, wiring docs, simulation tools, training environments, runtime software — around $2,500 in parts. Says it's experimental hardware for researchers, not a polished consumer robot, with the whole learning loop open and reproducible.",
+    "category": "Robotics",
+    "tags": [
+     "humanoid robot",
+     "open-source",
+     "3d-printed",
+     "robot learning",
+     "sim-to-real",
+     "low-cost"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Reasoning-driven controllable video generation system accepting multiple inputs — rough sketch animations, pose skeletons, reference images, text prompts — like a ControlNet for video.",
+    "said": "Shows rough three-frame sketch animations plus reference image and prompt generating videos that follow the control exactly, and pose skeletons with reference characters matching specified backgrounds. Says it's like a ControlNet for video with multiple control inputs.",
+    "category": "Video",
+    "tags": [
+     "controllable video generation",
+     "sketch-to-video",
+     "pose control",
+     "reference image",
+     "controlnet"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Meta's audio generation model that creates high-fidelity sound directly in raw waveform space, including adding synced audio and effects to silent video.",
+    "said": "Shows silent videos gaining synced audio for drum hits and guitar notes, but the piano example was pretty bad — it doesn't understand how each note should be played. Says it generates directly in raw waveform space, skipping latent compression and VAEs for theoretically cleaner sound.",
+    "category": "Audio & Music",
+    "tags": [
+     "audio generation",
+     "waveform space",
+     "video-to-audio",
+     "sound effects",
+     "flow matching",
+     "meta"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generative spatial world model that synthesizes consistent whole-house 3D panorama VR tours from a floor plan plus style reference.",
+    "said": "Shows floor plan plus style reference producing connected furnished panoramas of all rooms with consistent views across viewpoints, style switchable from French luxury to modern minimalist. Says you can iterate on house designs in 3D quickly, unlike normal image generators.",
+    "category": "3D",
+    "tags": [
+     "panorama synthesis",
+     "floorplan-to-3d",
+     "vr tour",
+     "spatial world model",
+     "interior design",
+     "real estate"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Stability AI's family of open-weight music and audio generation models trained on licensed data, creating soundscapes, textures, and effects from text prompts.",
+    "said": "Shows text-prompt soundscapes, textures and effects; small and medium variants are open source with downloadable weights while large is API-only. Says medium is 1.4B parameters generating up to 6:20 audio, small up to 2 minutes, plus a small SFX version and LoRA training docs.",
+    "category": "Audio & Music",
+    "tags": [
+     "music generation",
+     "text-to-audio",
+     "open-weights",
+     "sound effects",
+     "stability ai",
+     "lora"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Alibaba's real-time virtual try-on for video: streams a person wearing different garments with coherent movement, switching outfits at chosen moments.",
+    "said": "Shows a model streaming video wearing different garments in real time with coherent movement, switching outfits at different moments. Says it trains on single garment video data using in-context learning, distillation and a training-free cache trick, achieving almost 24 fps.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "virtual try-on",
+     "video",
+     "garment",
+     "real-time",
+     "e-commerce",
+     "alibaba"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

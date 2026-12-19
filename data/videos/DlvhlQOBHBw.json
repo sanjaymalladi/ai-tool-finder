@@ -64,8 +64,2485 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/DlvhlQOBHBw/hqdefault.jpg",
  "view_count": 104137,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "We have a new state-of-the-art open"
+  ],
+  [
+   1.8,
+   "source model that can create 4K"
+  ],
+  [
+   4.1,
+   "resolution images. Not only is this"
+  ],
+  [
+   6.3,
+   "really detailed, but it's also"
+  ],
+  [
+   7.7,
+   "incredibly fast and lightweight. I can"
+  ],
+  [
+   10.1,
+   "generate an image in less than 5"
+  ],
+  [
+   12.0,
+   "seconds. This is called Pixel Diffusion"
+  ],
+  [
+   14.5,
+   "or PID for short, and this is by Nvidia."
+  ],
+  [
+   17.4,
+   "First of all, here are some of my"
+  ],
+  [
+   18.6,
+   "personal examples. Here's what the"
+  ],
+  [
+   20.6,
+   "workflow looks like, and don't worry, in"
+  ],
+  [
+   22.2,
+   "the latter half of this video, I'm going"
+  ],
+  [
+   23.6,
+   "to show you exactly how to install and"
+  ],
+  [
+   26.0,
+   "run this on your computer for free and"
+  ],
+  [
+   28.2,
+   "unlimited times. But first, here are"
+  ],
+  [
+   30.2,
+   "some quick examples. I'm going to upload"
+  ],
+  [
+   32.4,
+   "this photo of a tiger and then plug it"
+  ],
+  [
+   34.5,
+   "through this upscaler, and just like 3"
+  ],
+  [
+   36.8,
+   "seconds, it's able to generate an"
+  ],
+  [
+   38.6,
+   "upscaled version of this. First of all,"
+  ],
+  [
+   40.6,
+   "here's the before. You can see the"
+  ],
+  [
+   42.3,
+   "details of the fur is quite blurry, but"
+  ],
+  [
+   45.4,
+   "after plugging it through this upscaler,"
+  ],
+  [
+   47.5,
+   "notice how much more detailed it is. Let"
+  ],
+  [
+   50.2,
+   "me zoom in even more so you can clearly"
+  ],
+  [
+   52.7,
+   "see the difference. So, here's the"
+  ],
+  [
+   54.7,
+   "before, and here is the after."
+  ],
+  [
+   57.6,
+   "Incredible details and accuracy. Well,"
+  ],
+  [
+   60.2,
+   "next, I'm going to upload an image of a"
+  ],
+  [
+   61.9,
+   "city, and again, plug it through this"
+  ],
+  [
+   63.7,
+   "upscaler, and here's our result. Here's"
+  ],
+  [
+   66.0,
+   "a before and after slider. So, here's"
+  ],
+  [
+   67.6,
+   "the before. Notice that it's quite low"
+  ],
+  [
+   69.9,
+   "resolution. The outlines of the windows"
+  ],
+  [
+   71.9,
+   "are kind of blurry, but after plugging"
+  ],
+  [
+   73.8,
+   "it through this AI, look how sharp and"
+  ],
+  [
+   76.9,
+   "crisp everything is. Absolutely"
+  ],
+  [
+   79.2,
+   "stunning. In fact, let me zoom in even"
+  ],
+  [
+   81.4,
+   "further so you can see the clear"
+  ],
+  [
+   83.6,
+   "difference in details from this model."
+  ],
+  [
+   86.8,
+   "Or here's an example of a portrait."
+  ],
+  [
+   88.4,
+   "Here's the before. Notice that the faces"
+  ],
+  [
+   90.2,
+   "are quite blurry, but after plugging it"
+  ],
+  [
+   92.5,
+   "through this AI, look how much details"
+  ],
+  [
+   95.0,
+   "it adds to the hair and the face. This"
+  ],
+  [
+   97.4,
+   "is really good for sharpening or"
+  ],
+  [
+   99.4,
+   "upscaling images. Let me zoom in a bit"
+  ],
+  [
+   101.9,
+   "more so you can see the clear difference"
+  ],
+  [
+   105.1,
+   "in definition and detail."
+  ],
+  [
+   107.6,
+   "And then finally, here's a night sky"
+  ],
+  [
+   109.2,
+   "comparison. So, here's the before, and"
+  ],
+  [
+   111.9,
+   "here's the after. Again, just much"
+  ],
+  [
+   113.9,
+   "sharper in detail. And then here are"
+  ],
+  [
+   115.8,
+   "some of their official examples for your"
+  ],
+  [
+   118.0,
+   "reference as well. In fact, how this"
+  ],
+  [
+   120.1,
+   "works is very interesting. It's called"
+  ],
+  [
+   122.1,
+   "pixel diffusion because it works in what"
+  ],
+  [
+   124.4,
+   "is called pixel space. You see how"
+  ],
+  [
+   126.7,
+   "normal image generators work is they use"
+  ],
+  [
+   129.2,
+   "a decoder that turns the image data from"
+  ],
+  [
+   132.1,
+   "a compressed latent space back into"
+  ],
+  [
+   134.7,
+   "pixels that you and I can see. But how"
+  ],
+  [
+   136.9,
+   "this PID works is that it does the"
+  ],
+  [
+   139.4,
+   "decoding in pixel space instead. So, if"
+  ],
+  [
+   142.5,
+   "you're generating an image with one of"
+  ],
+  [
+   144.3,
+   "the top models out there like Flux or Z"
+  ],
+  [
+   146.7,
+   "Image or even Stable Diffusion, that"
+  ],
+  [
+   149.1,
+   "model will first generate the image in"
+  ],
+  [
+   151.0,
+   "pixel space and then PID can take this"
+  ],
+  [
+   153.8,
+   "latent as a guidance, but it directly"
+  ],
+  [
+   156.3,
+   "denoises that image in high resolution"
+  ],
+  [
+   159.2,
+   "pixel space. And this can produce"
+  ],
+  [
+   161.2,
+   "sharper 4K results with fewer artifacts"
+  ],
+  [
+   164.0,
+   "that you often find with traditional"
+  ],
+  [
+   165.9,
+   "upscaler methods. Now, if you compare"
+  ],
+  [
+   168.2,
+   "PID to other upscaling methods,"
+  ],
+  [
+   171.0,
+   "especially to one of the leading ones"
+  ],
+  [
+   173.0,
+   "called SeedVR2, you can see that PID is"
+  ],
+  [
+   176.6,
+   "just a lot more consistent and detailed."
+  ],
+  [
+   179.2,
+   "So, notice that as I zoom in to various"
+  ],
+  [
+   181.8,
+   "parts of the image, the quality and"
+  ],
+  [
+   184.2,
+   "consistency and coherence of PID is just"
+  ],
+  [
+   187.2,
+   "a lot better than SeedVR2. Here's"
+  ],
+  [
+   190.3,
+   "another example for your reference."
+  ],
+  [
+   192.2,
+   "Notice that PID is just a lot sharper"
+  ],
+  [
+   195.1,
+   "and more detailed compared to SeedVR2."
+  ],
+  [
+   197.8,
+   "And it's also more faithful. Like the"
+  ],
+  [
+   199.8,
+   "texture of the plushies look a lot more"
+  ],
+  [
+   202.0,
+   "realistic than what we got from SeedVR2,"
+  ],
+  [
+   204.4,
+   "which looks like it's kind of just"
+  ],
+  [
+   205.9,
+   "making stuff up. Then here's another"
+  ],
+  [
+   207.7,
+   "example. If we look at SeedVR2, notice"
+  ],
+  [
+   210.1,
+   "that if you zoom way in, the edges are"
+  ],
+  [
+   212.4,
+   "super blurry, they're not really defined"
+  ],
+  [
+   214.3,
+   "well, and there's kind of some"
+  ],
+  [
+   215.6,
+   "artifacts. But if you look at PID, it"
+  ],
+  [
+   218.0,
+   "just looks really sharp and good. Now,"
+  ],
+  [
+   220.2,
+   "not only is the quality great, but it's"
+  ],
+  [
+   222.4,
+   "also really lightweight and incredibly"
+  ],
+  [
+   224.7,
+   "fast. So, here's the latency and as you"
+  ],
+  [
+   226.6,
+   "can see, PID can upscale an image in"
+  ],
+  [
+   229.2,
+   "less than a second, up to 5.9 times"
+  ],
+  [
+   231.9,
+   "faster than Seed VR 2, which has indeed"
+  ],
+  [
+   235.2,
+   "been very slow for me. And then on the"
+  ],
+  [
+   237.1,
+   "right is the win rate of PID versus the"
+  ],
+  [
+   240.2,
+   "other image upscaling methods. And as"
+  ],
+  [
+   242.1,
+   "you can see, for the huge majority of"
+  ],
+  [
+   243.9,
+   "the time, PID wins. So, this is"
+  ],
+  [
+   246.5,
+   "definitely one of the best and fastest"
+  ],
+  [
+   248.4,
+   "methods for you to generate 2K or 4K"
+  ],
+  [
+   250.8,
+   "resolution images. All right, well,"
+  ],
+  [
+   252.8,
+   "enough demos. Next, let's go over how to"
+  ],
+  [
+   255.7,
+   "actually install this locally on your"
+  ],
+  [
+   257.6,
+   "computer so you can run it for free and"
+  ],
+  [
+   259.4,
+   "offline for unlimited times. So, I will"
+  ],
+  [
+   261.5,
+   "link to this page in the description"
+  ],
+  [
+   263.6,
+   "below, which contains all the workflows"
+  ],
+  [
+   265.6,
+   "you need to get started. And by the way,"
+  ],
+  [
+   267.8,
+   "we are going to use ComfyUI to run this."
+  ],
+  [
+   270.9,
+   "If you haven't heard of ComfyUI, this is"
+  ],
+  [
+   272.5,
+   "like the most popular platform for"
+  ],
+  [
+   274.4,
+   "running open-source image and video"
+  ],
+  [
+   276.4,
+   "generators offline. In fact, if you"
+  ],
+  [
+   278.5,
+   "don't have ComfyUI, you should see this"
+  ],
+  [
+   280.6,
+   "video for a full installation tutorial."
+  ],
+  [
+   283.4,
+   "It's definitely worth your time to learn"
+  ],
+  [
+   285.3,
+   "it because most of the open-source"
+  ],
+  [
+   287.4,
+   "options can be run using ComfyUI. This"
+  ],
+  [
+   289.7,
+   "is most flexible platform out there. So,"
+  ],
+  [
+   291.9,
+   "anyways, back to here, I'm going to"
+  ],
+  [
+   293.0,
+   "assume you already have ComfyUI"
+  ],
+  [
+   294.6,
+   "installed. Now, I'm going to link to"
+  ],
+  [
+   296.4,
+   "this page in the description below,"
+  ],
+  [
+   298.0,
+   "which contains all the workflows and the"
+  ],
+  [
+   299.9,
+   "models. But before we go over this, it's"
+  ],
+  [
+   302.0,
+   "important to update ComfyUI to the"
+  ],
+  [
+   304.1,
+   "latest version first. Otherwise, the"
+  ],
+  [
+   305.9,
+   "workflow will not work. So, simply go to"
+  ],
+  [
+   308.7,
+   "your ComfyUI folder. Notice that I'm"
+  ],
+  [
+   310.8,
+   "using the portable version. And in this"
+  ],
+  [
+   312.9,
+   "update folder, if you click on update"
+  ],
+  [
+   314.7,
+   "comfyui.bat, this is going to open this"
+  ],
+  [
+   317.7,
+   "window, which automatically updates your"
+  ],
+  [
+   319.7,
+   "Comfy to the latest version. So, let's"
+  ],
+  [
+   321.5,
+   "give it a few seconds for this to"
+  ],
+  [
+   323.4,
+   "complete. All right, afterwards, you"
+  ],
+  [
+   325.2,
+   "should see press any key to continue,"
+  ],
+  [
+   327.5,
+   "which means it has successfully updated."
+  ],
+  [
+   329.6,
+   "So, let's just press any key for it to"
+  ],
+  [
+   331.8,
+   "exit this window. And next, we can start"
+  ],
+  [
+   334.3,
+   "up ComfyUI. So, let me click on run"
+  ],
+  [
+   336.5,
+   "ComfyUI. And while that is loading up,"
+  ],
+  [
+   338.9,
+   "we can proceed to also download the"
+  ],
+  [
+   340.9,
+   "workflow. There are three different"
+  ],
+  [
+   342.6,
+   "workflows. The first 01 workflow is a"
+  ],
+  [
+   345.4,
+   "simple text-to-image, so it actually"
+  ],
+  [
+   347.0,
+   "uses this pixel diffusion model to"
+  ],
+  [
+   348.8,
+   "generate a 1K resolution image. It's not"
+  ],
+  [
+   351.7,
+   "that impressive compared to the"
+  ],
+  [
+   353.1,
+   "state-of-the-art image generators, so"
+  ],
+  [
+   355.4,
+   "I'm going to leave this to last. And"
+  ],
+  [
+   357.0,
+   "then we have this workflow named O2, and"
+  ],
+  [
+   360.1,
+   "this allows you to upload an existing"
+  ],
+  [
+   362.4,
+   "image and upscale it to 2K or 4K. And"
+  ],
+  [
+   365.5,
+   "then finally, we also have this O3"
+  ],
+  [
+   368.8,
+   "workflow, which allows you to use one of"
+  ],
+  [
+   371.3,
+   "the top image models out there like Flux"
+  ],
+  [
+   373.7,
+   "or Z image to generate an image first"
+  ],
+  [
+   376.8,
+   "and then directly plug that into PID to"
+  ],
+  [
+   379.5,
+   "upscale it further into a higher"
+  ],
+  [
+   381.3,
+   "resolution. I'll go over all three of"
+  ],
+  [
+   383.5,
+   "these workflows in this video, but let's"
+  ],
+  [
+   385.4,
+   "first start with this O2 workflow, which"
+  ],
+  [
+   388.4,
+   "allows you to take an existing image and"
+  ],
+  [
+   390.6,
+   "use PID to upscale it because I think"
+  ],
+  [
+   392.6,
+   "this is the most important of the three."
+  ],
+  [
+   394.8,
+   "So, what we're going to do is click on"
+  ],
+  [
+   396.6,
+   "this to download the workflow, and you"
+  ],
+  [
+   398.4,
+   "can download this wherever you want. I'm"
+  ],
+  [
+   400.0,
+   "just going to save it in my root ComfyUI"
+  ],
+  [
+   401.8,
+   "folder. After you've downloaded it,"
+  ],
+  [
+   403.7,
+   "simply drag and drop that JSON file onto"
+  ],
+  [
+   407.0,
+   "your ComfyUI interface. Now, the first"
+  ],
+  [
+   408.8,
+   "time you run this, you'll likely see a"
+  ],
+  [
+   411.3,
+   "few nodes outlined in red because you're"
+  ],
+  [
+   413.6,
+   "missing some models. So, let's go over"
+  ],
+  [
+   416.0,
+   "how to install each of these models"
+  ],
+  [
+   417.5,
+   "first. This first node here requires a"
+  ],
+  [
+   420.6,
+   "text encoder called Gemma 2 2B. So, I"
+  ],
+  [
+   423.7,
+   "will link to this page in the"
+  ],
+  [
+   425.3,
+   "description below where you can download"
+  ],
+  [
+   427.4,
+   "either the full FP16 version or the"
+  ],
+  [
+   430.4,
+   "compressed FP8 version. The full one is"
+  ],
+  [
+   433.1,
+   "5.2 GB. This one is a bit smaller at 2.6"
+  ],
+  [
+   436.4,
+   "GB, so it runs a bit faster at the"
+  ],
+  [
+   438.4,
+   "sacrifice of some quality. For me, I'm"
+  ],
+  [
+   440.6,
+   "going to go with this smaller FP8 one,"
+  ],
+  [
+   443.3,
+   "so let's click download. And this goes"
+  ],
+  [
+   446.0,
+   "in ComfyUI in models and then in text"
+  ],
+  [
+   449.0,
+   "encoders. Let's click save. Now, after"
+  ],
+  [
+   451.5,
+   "you've downloaded this, simply press R"
+  ],
+  [
+   453.4,
+   "to refresh your model list, and then in"
+  ],
+  [
+   455.7,
+   "the drop-down here, you should be able"
+  ],
+  [
+   457.4,
+   "to see your Gemma 2 LM model. So, let's"
+  ],
+  [
+   460.4,
+   "select this. Next, we need to download"
+  ],
+  [
+   462.9,
+   "the PID upscaler model. So, I will link"
+  ],
+  [
+   465.8,
+   "to this page in the description below,"
+  ],
+  [
+   467.5,
+   "which contains all the PID models. Now,"
+  ],
+  [
+   469.8,
+   "this is super confusing. There's a ton"
+  ],
+  [
+   471.7,
+   "of models to choose from. Let's go over"
+  ],
+  [
+   474.0,
+   "what they all mean. So, first of all,"
+  ],
+  [
+   476.1,
+   "the PID upscaler models are broken down"
+  ],
+  [
+   478.6,
+   "into different latent types based on a"
+  ],
+  [
+   481.6,
+   "base model generator. It's not too"
+  ],
+  [
+   484.1,
+   "important for our current step, but as"
+  ],
+  [
+   486.1,
+   "I'll show you in a second, if you want"
+  ],
+  [
+   487.5,
+   "to use Z image, for example, to generate"
+  ],
+  [
+   490.0,
+   "an image first, and then plug it through"
+  ],
+  [
+   492.5,
+   "this PID upscaler, well, Z image uses"
+  ],
+  [
+   495.4,
+   "Flux 1 as the latent. So, I would go for"
+  ],
+  [
+   498.3,
+   "the Flux 1 1. Or alternatively, if you"
+  ],
+  [
+   501.0,
+   "want to generate an image with Flux 2"
+  ],
+  [
+   503.1,
+   "first, and then plug it through PID,"
+  ],
+  [
+   504.8,
+   "then I would use one of these four. Or"
+  ],
+  [
+   507.1,
+   "if for whatever reason you want to"
+  ],
+  [
+   508.3,
+   "generate an image using Stable Diffusion"
+  ],
+  [
+   510.6,
+   "3 first, then I would use one of these"
+  ],
+  [
+   512.6,
+   "two. Anyways, for me, let's choose Flux"
+  ],
+  [
+   515.5,
+   "1, because that is what Z image uses."
+  ],
+  [
+   518.2,
+   "Again, it's not too important right now"
+  ],
+  [
+   520.1,
+   "for this step, where we're just"
+  ],
+  [
+   521.3,
+   "uploading an image to upscale. But"
+  ],
+  [
+   523.3,
+   "anyways, within these four, there are"
+  ],
+  [
+   526.3,
+   "two different options. One is to upscale"
+  ],
+  [
+   528.6,
+   "a 1K image to 4K, and another one is to"
+  ],
+  [
+   531.3,
+   "upscale a 512 image into 2K. For me, I'm"
+  ],
+  [
+   534.9,
+   "going to go with the 1K to 4K version."
+  ],
+  [
+   537.2,
+   "And then within that, there are also two"
+  ],
+  [
+   539.0,
+   "different variants. One is BF16, which"
+  ],
+  [
+   541.6,
+   "is the full model, and this is actually"
+  ],
+  [
+   543.7,
+   "quite tiny at only 2.7 GB, and that's"
+  ],
+  [
+   547.1,
+   "why it runs so fast. And then we have"
+  ],
+  [
+   549.4,
+   "this MXFP8 version, which is a lot"
+  ],
+  [
+   552.0,
+   "tinier at 1.5 GB. So, this is a lot more"
+  ],
+  [
+   555.2,
+   "compressed, but note that this MXFP8, I"
+  ],
+  [
+   558.6,
+   "think only works with more recent Nvidia"
+  ],
+  [
+   561.8,
+   "50 series GPUs, or GPUs with like the"
+  ],
+  [
+   564.4,
+   "Blackwell architecture. So, if you have"
+  ],
+  [
+   566.5,
+   "an older 3090, then this might not work."
+  ],
+  [
+   569.3,
+   "So, for me, I'm going to go with this"
+  ],
+  [
+   571.1,
+   "one, Flux 1 1K to 2K FP16. So, let's"
+  ],
+  [
+   575.2,
+   "click download, and this goes in comfyui"
+  ],
+  [
+   578.1,
+   "in models and then in diffusion models."
+  ],
+  [
+   581.1,
+   "Let's click save. All right, afterwards"
+  ],
+  [
+   583.4,
+   "back to our workflow simply press R"
+  ],
+  [
+   585.2,
+   "again to refresh our model list and then"
+  ],
+  [
+   587.6,
+   "in the drop down you should be able to"
+  ],
+  [
+   589.3,
+   "see your newly downloaded PID model. All"
+  ],
+  [
+   592.0,
+   "right, and then here is where we would"
+  ],
+  [
+   593.7,
+   "upload an image. So let me upload this"
+  ],
+  [
+   596.5,
+   "landscape photo. Now because here I'm"
+  ],
+  [
+   599.2,
+   "using this model which converts a 1024"
+  ],
+  [
+   601.5,
+   "image into 4K, ideally I would need to"
+  ],
+  [
+   604.4,
+   "upload an image that's 1024 at the"
+  ],
+  [
+   607.0,
+   "longest side. So here are the dimensions"
+  ],
+  [
+   609.2,
+   "of my original image. And then we also"
+  ],
+  [
+   611.3,
+   "need to load a VAE for this. Now I'm"
+  ],
+  [
+   613.8,
+   "going to use this AE.safetensors file"
+  ],
+  [
+   616.5,
+   "which is the VAE that is used by Z"
+  ],
+  [
+   618.9,
+   "image. And this is 335 megabytes in"
+  ],
+  [
+   621.8,
+   "size. I'll link to this page in the"
+  ],
+  [
+   623.7,
+   "description below. Simply click on"
+  ],
+  [
+   625.6,
+   "download and this goes in comfyui in"
+  ],
+  [
+   628.4,
+   "models and then in VAE. Let's click"
+  ],
+  [
+   631.3,
+   "save. All right, afterwards press R to"
+  ],
+  [
+   633.7,
+   "refresh your model list again and then"
+  ],
+  [
+   635.5,
+   "in the drop down simply select"
+  ],
+  [
+   637.4,
+   "AE.safetensors."
+  ],
+  [
+   638.9,
+   "And that's pretty much it. After those"
+  ],
+  [
+   640.7,
+   "steps you should have no red outlines"
+  ],
+  [
+   643.6,
+   "around any nodes. If you do, chances are"
+  ],
+  [
+   646.2,
+   "you haven't updated to the latest"
+  ],
+  [
+   647.8,
+   "version of comfyui yet. So make sure you"
+  ],
+  [
+   649.8,
+   "do that first. Now here because we have"
+  ],
+  [
+   652.0,
+   "selected 1K to 4K, let's make sure the"
+  ],
+  [
+   655.2,
+   "dimensions here are also reflected. So"
+  ],
+  [
+   658.1,
+   "the width 4K it should be 4096 and then"
+  ],
+  [
+   661.2,
+   "for the height let's preserve the same"
+  ],
+  [
+   663.2,
+   "aspect ratio here. So we also need to"
+  ],
+  [
+   666.0,
+   "times this number by four which would be"
+  ],
+  [
+   668.5,
+   "2732. And those are all the settings"
+  ],
+  [
+   671.0,
+   "that you need to change. And then"
+  ],
+  [
+   672.4,
+   "finally for here, we should also change"
+  ],
+  [
+   675.7,
+   "the text prompt to match our image. So"
+  ],
+  [
+   678.4,
+   "let me put something like a scenic"
+  ],
+  [
+   680.4,
+   "lakeside town etc. And that's pretty"
+  ],
+  [
+   682.8,
+   "much it. Let's press run. Now when I run"
+  ],
+  [
+   685.6,
+   "this it looks like it's missing a model."
+  ],
+  [
+   687.8,
+   "I think it's just an error from the"
+  ],
+  [
+   689.5,
+   "original workflow. So let's also connect"
+  ],
+  [
+   691.7,
+   "this diffusion model over to here and"
+  ],
+  [
+   694.4,
+   "then press run. This should be super"
+  ],
+  [
+   696.5,
+   "quick. It should be able to upscale this"
+  ],
+  [
+   698.9,
+   "image in less than 10 seconds. And"
+  ],
+  [
+   701.5,
+   "here's what I got. You can see how"
+  ],
+  [
+   703.0,
+   "detailed everything is. If you want to"
+  ],
+  [
+   705.4,
+   "supercharge your content, definitely"
+  ],
+  [
+   707.4,
+   "check out Higgsfield, the sponsor of"
+  ],
+  [
+   709.2,
+   "this video. Think of it as an all-in-one"
+  ],
+  [
+   711.4,
+   "AI creation platform built specifically"
+  ],
+  [
+   713.9,
+   "for creators. Instead of using one tool"
+  ],
+  [
+   716.6,
+   "for images, another for videos, another"
+  ],
+  [
+   719.0,
+   "for editing, Higgsfield brings"
+  ],
+  [
+   720.9,
+   "everything together in one workflow."
+  ],
+  [
+   723.1,
+   "Higgsfield has the best video model,"
+  ],
+  [
+   725.4,
+   "Seedance 2.0, which can create 1080p AI"
+  ],
+  [
+   728.6,
+   "videos with native audio that syncs to"
+  ],
+  [
+   730.8,
+   "visuals. For images, it has GPT image 2,"
+  ],
+  [
+   733.7,
+   "which has incredible accuracy and prompt"
+  ],
+  [
+   736.2,
+   "fidelity. But the real advantage is the"
+  ],
+  [
+   738.4,
+   "full workflows from Higgsfield. For"
+  ],
+  [
+   740.4,
+   "example, there's Higgsfield"
+  ],
+  [
+   741.6,
+   "supercomputer, which is like an AI agent"
+  ],
+  [
+   743.6,
+   "for content creation. You can give it a"
+  ],
+  [
+   745.5,
+   "prompt and it can help generate the"
+  ],
+  [
+   747.2,
+   "idea, shape the product concept, write"
+  ],
+  [
+   749.6,
+   "the brand direction, create the visuals,"
+  ],
+  [
+   751.4,
+   "cut the launch video, and even help with"
+  ],
+  [
+   753.5,
+   "distribution. They also have Marketing"
+  ],
+  [
+   755.8,
+   "Studio, which is great for turning one"
+  ],
+  [
+   757.7,
+   "product into a full campaign. Just paste"
+  ],
+  [
+   760.0,
+   "a product link or upload an image, and"
+  ],
+  [
+   762.2,
+   "it can generate UGC videos, tutorials,"
+  ],
+  [
+   764.5,
+   "unboxings, product reviews, and other ad"
+  ],
+  [
+   766.7,
+   "formats in one workflow. And for more"
+  ],
+  [
+   768.9,
+   "cinematic projects, Cinema Studio 3.5 is"
+  ],
+  [
+   771.9,
+   "built around shot-level filmmaking. You"
+  ],
+  [
+   774.2,
+   "can plan scenes, control cameras, set"
+  ],
+  [
+   776.8,
+   "the mood, add characters, reuse props"
+  ],
+  [
+   779.4,
+   "and locations, and keep everything"
+  ],
+  [
+   781.2,
+   "consistent across the project. Whether"
+  ],
+  [
+   783.4,
+   "you're making ads, social videos,"
+  ],
+  [
+   785.3,
+   "product launches, cinematic clips, or"
+  ],
+  [
+   787.2,
+   "full marketing campaigns, this is one of"
+  ],
+  [
+   789.0,
+   "the easiest platforms to start creating"
+  ],
+  [
+   791.5,
+   "with AI. Try Higgsfield today using the"
+  ],
+  [
+   794.0,
+   "link in the description below. Now, the"
+  ],
+  [
+   795.9,
+   "next step is optional, but just to show"
+  ],
+  [
+   797.6,
+   "you a nice before and after comparison,"
+  ],
+  [
+   799.7,
+   "what I'm going to do is double-click"
+  ],
+  [
+   801.0,
+   "anywhere on the canvas and then type in"
+  ],
+  [
+   803.2,
+   "compare, and I'm going to use this image"
+  ],
+  [
+   805.2,
+   "comparer node by RJ3. So, let me drag"
+  ],
+  [
+   808.0,
+   "this anywhere here and I'm going to"
+  ],
+  [
+   810.2,
+   "connect both the input image and the"
+  ],
+  [
+   812.3,
+   "output image into here for you to"
+  ],
+  [
+   814.2,
+   "preview side by side. So, let me do that"
+  ],
+  [
+   816.2,
+   "really quickly. Right, so here's the"
+  ],
+  [
+   818.0,
+   "before. You can see it's quite blurry if"
+  ],
+  [
+   820.4,
+   "you zoom in, but after plugging it"
+  ],
+  [
+   822.0,
+   "through this upscaler, look at the"
+  ],
+  [
+   824.0,
+   "details of this. Absolutely incredible"
+  ],
+  [
+   827.5,
+   "details. If I zoom like way in, you can"
+  ],
+  [
+   830.0,
+   "even see the details of the buildings,"
+  ],
+  [
+   832.4,
+   "the trees, and even everything in the"
+  ],
+  [
+   834.3,
+   "background. This is very, very"
+  ],
+  [
+   836.2,
+   "impressive. All right, so this is the"
+  ],
+  [
+   838.0,
+   "workflow to use if you have an existing"
+  ],
+  [
+   840.2,
+   "image and you just want to plug it"
+  ],
+  [
+   841.7,
+   "through this PID model to upscale it to"
+  ],
+  [
+   844.6,
+   "a higher resolution. Now, if you don't"
+  ],
+  [
+   846.8,
+   "have an existing image, next let me show"
+  ],
+  [
+   848.6,
+   "you this workflow where you can create"
+  ],
+  [
+   850.6,
+   "an existing image first with a"
+  ],
+  [
+   852.0,
+   "state-of-the-art image model like Z"
+  ],
+  [
+   854.3,
+   "image or Flux 2 and then plug it"
+  ],
+  [
+   856.6,
+   "directly into PID to upscale it further."
+  ],
+  [
+   859.4,
+   "So, simply click on this link to"
+  ],
+  [
+   861.5,
+   "download this workflow and again, you"
+  ],
+  [
+   863.7,
+   "can save this wherever you want. I'm"
+  ],
+  [
+   865.1,
+   "just going to save it in my root ComfyUI"
+  ],
+  [
+   866.7,
+   "folder. Afterwards, back to ComfyUI,"
+  ],
+  [
+   869.3,
+   "simply drag and drop the workflow file"
+  ],
+  [
+   872.0,
+   "onto your interface and you should see"
+  ],
+  [
+   873.8,
+   "this. And here's how it works. First of"
+  ],
+  [
+   876.0,
+   "all, this is broken down into two"
+  ],
+  [
+   877.5,
+   "sections. The upper section is just the"
+  ],
+  [
+   879.8,
+   "standard Z image workflow and then the"
+  ],
+  [
+   882.2,
+   "bottom section is going to take that"
+  ],
+  [
+   884.2,
+   "output image and upscale it to your"
+  ],
+  [
+   886.0,
+   "desired resolution. So, at the top here,"
+  ],
+  [
+   888.5,
+   "we first need to load the models for Z"
+  ],
+  [
+   890.7,
+   "image turbo as well as the clip. Now, if"
+  ],
+  [
+   893.0,
+   "you've been watching my tutorials"
+  ],
+  [
+   894.5,
+   "before, especially if you've watched my"
+  ],
+  [
+   896.6,
+   "tutorial on Z image a few months ago,"
+  ],
+  [
+   898.6,
+   "you should already have this Z image"
+  ],
+  [
+   901.0,
+   "turbo model on your computer. But, if"
+  ],
+  [
+   903.1,
+   "you don't, here's how to install it. So,"
+  ],
+  [
+   905.2,
+   "I'll link to this page in the"
+  ],
+  [
+   906.6,
+   "description below which contains the Z"
+  ],
+  [
+   908.6,
+   "image turbo models for ComfyUI. Now,"
+  ],
+  [
+   911.0,
+   "there are two different variants. One is"
+  ],
+  [
+   912.8,
+   "the BF16 one which is 12 GB in size and"
+  ],
+  [
+   916.6,
+   "then there's also an FP4 one which is a"
+  ],
+  [
+   918.4,
+   "lot more efficient and compressed and"
+  ],
+  [
+   920.4,
+   "this runs for newer versions of CUDA"
+  ],
+  [
+   923.1,
+   "GPUs. So, let's say you want to download"
+  ],
+  [
+   925.4,
+   "this one. Let's click on download and"
+  ],
+  [
+   927.6,
+   "this goes in ComfyUI in models and then"
+  ],
+  [
+   930.6,
+   "in diffusion models. Let's click save."
+  ],
+  [
+   933.2,
+   "All right, afterwards, simply press R to"
+  ],
+  [
+   935.4,
+   "refresh your model list and then if you"
+  ],
+  [
+   937.7,
+   "click on this drop down, you should be"
+  ],
+  [
+   939.4,
+   "able to see Z image Turbo over here. So,"
+  ],
+  [
+   942.1,
+   "let's select this and then for the clip,"
+  ],
+  [
+   944.2,
+   "you can see it has already auto detected"
+  ],
+  [
+   946.4,
+   "that I have Qwen 3 4B, but in case you"
+  ],
+  [
+   949.0,
+   "don't have this installed yet, again, I"
+  ],
+  [
+   950.7,
+   "will link to this page in the"
+  ],
+  [
+   952.3,
+   "description below and here's where you"
+  ],
+  [
+   954.4,
+   "can choose to either download the full"
+  ],
+  [
+   956.6,
+   "Qwen 3 4B or an FP4 version, which is"
+  ],
+  [
+   959.5,
+   "the most compressed, or an FP8 version,"
+  ],
+  [
+   961.8,
+   "which is moderately compressed. So, for"
+  ],
+  [
+   963.8,
+   "example, let's go with the full one. I'm"
+  ],
+  [
+   966.0,
+   "going to click download and this goes in"
+  ],
+  [
+   967.9,
+   "ComfyUI in models and then in text"
+  ],
+  [
+   970.7,
+   "encoders. Let's click save. All right,"
+  ],
+  [
+   973.0,
+   "so afterwards, press R again to refresh"
+  ],
+  [
+   975.2,
+   "your model list and then if you click on"
+  ],
+  [
+   977.1,
+   "this drop down, you should be able to"
+  ],
+  [
+   978.6,
+   "see Qwen 3 4B over here in the drop"
+  ],
+  [
+   981.3,
+   "down. So, those are all the models that"
+  ],
+  [
+   983.0,
+   "are required for this first step. All"
+  ],
+  [
+   985.1,
+   "right, now moving on to this section,"
+  ],
+  [
+   988.0,
+   "you should already have both the Gemma"
+  ],
+  [
+   990.4,
+   "text encoder and the diffuser model"
+  ],
+  [
+   992.6,
+   "downloaded from the previous workflow."
+  ],
+  [
+   994.4,
+   "So, simply select Gemma 2 for the text"
+  ],
+  [
+   997.9,
+   "encoder and then if you're using Z"
+  ],
+  [
+   999.8,
+   "image, then you'll need to use this PID"
+  ],
+  [
+   1001.8,
+   "flux one version. Again, if you're not"
+  ],
+  [
+   1004.3,
+   "sure where to download these, see the"
+  ],
+  [
+   1005.9,
+   "previous section of this tutorial. And"
+  ],
+  [
+   1008.2,
+   "that's pretty much it. These are all the"
+  ],
+  [
+   1009.6,
+   "models that you need to download to get"
+  ],
+  [
+   1011.2,
+   "this to work. Next, let's go over the"
+  ],
+  [
+   1013.2,
+   "settings really quickly. First of all,"
+  ],
+  [
+   1015.1,
+   "this green box is where you enter your"
+  ],
+  [
+   1017.4,
+   "prompt. So, let's just go with the"
+  ],
+  [
+   1018.9,
+   "default, a red panda stands on its hind"
+  ],
+  [
+   1021.0,
+   "legs in a misty forest surrounded by"
+  ],
+  [
+   1022.9,
+   "tall trees, etc., etc. There's a"
+  ],
+  [
+   1025.2,
+   "waterfall behind it and a black bird on"
+  ],
+  [
+   1027.4,
+   "its head. Here is where you can choose"
+  ],
+  [
+   1030.0,
+   "the resolution of your original image"
+  ],
+  [
+   1032.5,
+   "before it gets plugged into the upscaler"
+  ],
+  [
+   1034.7,
+   "because we are using this PID model,"
+  ],
+  [
+   1037.6,
+   "which turns 1024 images to 4K. Ideally,"
+  ],
+  [
+   1041.1,
+   "the longest side should be kept at 1024."
+  ],
+  [
+   1044.2,
+   "And then the batch size is just how many"
+  ],
+  [
+   1045.6,
+   "images you want to generate at once. And"
+  ],
+  [
+   1047.6,
+   "then moving on, this is your standard K"
+  ],
+  [
+   1049.6,
+   "sampler. If you're new to this, here's"
+  ],
+  [
+   1051.5,
+   "what these settings mean. So, seed is"
+  ],
+  [
+   1054.0,
+   "like the starting point of your"
+  ],
+  [
+   1055.7,
+   "generation. If you use all the same"
+  ],
+  [
+   1057.5,
+   "settings and the same prompt, but you"
+  ],
+  [
+   1059.0,
+   "use a different seed, you're going to"
+  ],
+  [
+   1060.4,
+   "get a slightly different image. And then"
+  ],
+  [
+   1062.5,
+   "the number of steps is how many well,"
+  ],
+  [
+   1063.8,
+   "steps it takes for it to generate the"
+  ],
+  [
+   1065.7,
+   "image. For Z image turbo, 7 to 9 steps"
+  ],
+  [
+   1068.6,
+   "is like the sweet spot. For CFG, this is"
+  ],
+  [
+   1071.0,
+   "like how literally you want the AI to"
+  ],
+  [
+   1073.0,
+   "follow your prompt. For Z image, I just"
+  ],
+  [
+   1075.2,
+   "tend to keep it at one. And then the"
+  ],
+  [
+   1076.8,
+   "sampler and the scheduler is like the"
+  ],
+  [
+   1078.4,
+   "algorithm used to generate the image."
+  ],
+  [
+   1081.0,
+   "So, after generating the image, you're"
+  ],
+  [
+   1082.8,
+   "going to see a preview of the image over"
+  ],
+  [
+   1084.6,
+   "here, but then that is also going to get"
+  ],
+  [
+   1086.8,
+   "plugged into this upscaler step, which"
+  ],
+  [
+   1089.5,
+   "is going to use our new PID model. So,"
+  ],
+  [
+   1091.8,
+   "here you can see that it's going to"
+  ],
+  [
+   1093.6,
+   "convert this into 4K. Now, there are"
+  ],
+  [
+   1095.7,
+   "some additional micro settings here,"
+  ],
+  [
+   1097.4,
+   "which I just tend to leave at the"
+  ],
+  [
+   1098.7,
+   "default. Next, let's proceed to generate"
+  ],
+  [
+   1101.8,
+   "an image. So, let's press run and see"
+  ],
+  [
+   1104.3,
+   "what happens. All right, here is our"
+  ],
+  [
+   1106.5,
+   "final upscaled image. And if I zoom in,"
+  ],
+  [
+   1109.0,
+   "notice how detailed the fur of this red"
+  ],
+  [
+   1112.2,
+   "panda is. This is very sharp and high"
+  ],
+  [
+   1114.2,
+   "resolution. Now, what I forgot to do is"
+  ],
+  [
+   1116.8,
+   "also enable these nodes, so you can see"
+  ],
+  [
+   1119.6,
+   "the original image first before it got"
+  ],
+  [
+   1121.9,
+   "upscaled. So, what I'm going to do is"
+  ],
+  [
+   1124.0,
+   "hold down control and select these ones,"
+  ],
+  [
+   1126.2,
+   "and then press this button to un-bypass"
+  ],
+  [
+   1129.2,
+   "or reactivate these nodes. Now, here it"
+  ],
+  [
+   1131.7,
+   "says I'm missing a VAE. In this model"
+  ],
+  [
+   1133.6,
+   "drop down, simply select AE.safetensors."
+  ],
+  [
+   1136.8,
+   "Now, what I'm showing you here is an"
+  ],
+  [
+   1138.3,
+   "optional step, but this is if you want"
+  ],
+  [
+   1140.1,
+   "to preview the image first. So, let's"
+  ],
+  [
+   1142.0,
+   "press run, and as you can see, here is"
+  ],
+  [
+   1144.5,
+   "the original image. It's only at 1K"
+  ],
+  [
+   1146.6,
+   "resolution image. In fact, I'm going to"
+  ],
+  [
+   1149.3,
+   "take both of these images and put it"
+  ],
+  [
+   1151.8,
+   "through a comparer, so you can see the"
+  ],
+  [
+   1153.4,
+   "before and after. Here's the original 1K"
+  ],
+  [
+   1155.9,
+   "image. You can see it's pretty blurry if"
+  ],
+  [
+   1158.2,
+   "you zoom in, but after plugging it"
+  ],
+  [
+   1160.3,
+   "through PID, look at how sharp and"
+  ],
+  [
+   1163.1,
+   "detailed it is. Very impressive. So,"
+  ],
+  [
+   1165.5,
+   "that's how you can run this standard"
+  ],
+  [
+   1167.7,
+   "workflow using Z image first to generate"
+  ],
+  [
+   1170.3,
+   "an image and then plugging it through"
+  ],
+  [
+   1171.8,
+   "PID to upscale the image. And by the"
+  ],
+  [
+   1174.3,
+   "way, this is super fast. It only took"
+  ],
+  [
+   1175.9,
+   "less than 10 seconds to generate an"
+  ],
+  [
+   1177.6,
+   "image using Z image and then for the"
+  ],
+  [
+   1179.8,
+   "upscaler, it's even faster. This only"
+  ],
+  [
+   1181.7,
+   "took like 3 seconds. Now, this doesn't"
+  ],
+  [
+   1183.5,
+   "have to be Z image. You can also replace"
+  ],
+  [
+   1185.4,
+   "this with like Flux 2 or Flux Klein,"
+  ],
+  [
+   1187.8,
+   "which is based off of Flux 2, or also"
+  ],
+  [
+   1189.9,
+   "Stable Diffusion 3. Now, going back,"
+  ],
+  [
+   1192.4,
+   "there's one more workflow that we"
+  ],
+  [
+   1194.0,
+   "haven't covered, which is just using"
+  ],
+  [
+   1195.8,
+   "this DIT model to generate an image from"
+  ],
+  [
+   1198.6,
+   "scratch. It's not too impressive. This"
+  ],
+  [
+   1200.8,
+   "can only generate 1K resolution images,"
+  ],
+  [
+   1203.3,
+   "but if you are interested, here's a"
+  ],
+  [
+   1205.5,
+   "really quick demo on how this works. So,"
+  ],
+  [
+   1207.4,
+   "I'm going to click on this link to"
+  ],
+  [
+   1209.0,
+   "download the workflow. And again, you"
+  ],
+  [
+   1210.8,
+   "can download this wherever you want. I'm"
+  ],
+  [
+   1212.2,
+   "just going to download it in my root"
+  ],
+  [
+   1214.6,
+   "ComfyUI folder, and then I'm going to"
+  ],
+  [
+   1216.4,
+   "drag and drop the file onto my"
+  ],
+  [
+   1218.5,
+   "interface, and here's what we get. Now,"
+  ],
+  [
+   1221.1,
+   "the first time you run this, it's going"
+  ],
+  [
+   1222.7,
+   "to say that you're missing this model."
+  ],
+  [
+   1224.4,
+   "So, what you need to do is click on this"
+  ],
+  [
+   1226.6,
+   "link, and then in files and versions and"
+  ],
+  [
+   1229.1,
+   "diffusion models, if you scroll way"
+  ],
+  [
+   1231.0,
+   "down, here's the text-to-image model."
+  ],
+  [
+   1232.9,
+   "Note that this is super tiny at only 2.6"
+  ],
+  [
+   1236.1,
+   "GB,"
+  ],
+  [
+   1236.9,
+   "so a lot more efficient than Z image or"
+  ],
+  [
+   1240.0,
+   "Flux 2. Now, again, there's two"
+  ],
+  [
+   1241.6,
+   "different variants of this. There's a"
+  ],
+  [
+   1242.8,
+   "BF16 one and a smaller, more efficient"
+  ],
+  [
+   1246.0,
+   "MXFPH1 if you have a Blackwell"
+  ],
+  [
+   1249.0,
+   "architecture or a 50 series Nvidia GPU."
+  ],
+  [
+   1252.1,
+   "So, for me, I'm going to download this"
+  ],
+  [
+   1253.4,
+   "BF16 one, and this goes in ComfyUI in"
+  ],
+  [
+   1256.5,
+   "models and then in diffusion models."
+  ],
+  [
+   1258.8,
+   "Let's press save. All right, afterwards,"
+  ],
+  [
+   1260.6,
+   "press R to refresh your model list, and"
+  ],
+  [
+   1263.0,
+   "then in this drop down, you should be"
+  ],
+  [
+   1264.5,
+   "able to see your model over here. And"
+  ],
+  [
+   1267.2,
+   "then for the clip encoder, we should"
+  ],
+  [
+   1269.4,
+   "already have downloaded this from the"
+  ],
+  [
+   1271.0,
+   "previous workflow, so simply select the"
+  ],
+  [
+   1273.6,
+   "Gemma 2 2B model over here. And that's"
+  ],
+  [
+   1276.0,
+   "pretty much it. So, this is just a"
+  ],
+  [
+   1277.3,
+   "simple text to image. Let's try the"
+  ],
+  [
+   1279.7,
+   "default prompt of a leopard hiding in"
+  ],
+  [
+   1281.6,
+   "the jungle. And here is where we can set"
+  ],
+  [
+   1283.6,
+   "the width and height. And batch size is"
+  ],
+  [
+   1285.7,
+   "how many images you want to generate at"
+  ],
+  [
+   1287.3,
+   "once. So, let's press run and notice"
+  ],
+  [
+   1290.3,
+   "that this is blazing fast. So, it should"
+  ],
+  [
+   1292.5,
+   "be able to generate an image in like"
+  ],
+  [
+   1295.0,
+   "less than 10 seconds as I talk. I'm not"
+  ],
+  [
+   1297.4,
+   "even going to fast forward this so you"
+  ],
+  [
+   1299.0,
+   "can see how fast this is. And here's our"
+  ],
+  [
+   1301.8,
+   "result. Now, again, this is not a very"
+  ],
+  [
+   1303.9,
+   "impressive image generator. I still"
+  ],
+  [
+   1306.2,
+   "prefer Z Image or Ernie Image or Flux"
+  ],
+  [
+   1309.1,
+   "Klein. It does tend to output some"
+  ],
+  [
+   1311.4,
+   "plasticky details and it can only do up"
+  ],
+  [
+   1314.6,
+   "to 1K. So, at least for me, I don't"
+  ],
+  [
+   1316.9,
+   "really find this text to image workflow"
+  ],
+  [
+   1319.1,
+   "to be particularly useful. What I tend"
+  ],
+  [
+   1321.3,
+   "to do is use this workflow to upload an"
+  ],
+  [
+   1324.2,
+   "existing image to upscale it to 4K or I"
+  ],
+  [
+   1327.2,
+   "would use this workflow to generate an"
+  ],
+  [
+   1329.2,
+   "image using Z Image first while I bypass"
+  ],
+  [
+   1332.7,
+   "these nodes. And once I generate an"
+  ],
+  [
+   1334.8,
+   "image I like, then I can un-bypass this"
+  ],
+  [
+   1337.9,
+   "upscaler component to upscale the image."
+  ],
+  [
+   1340.6,
+   "Now, that sums up my tutorial on PID"
+  ],
+  [
+   1344.0,
+   "from Nvidia. This is probably the best"
+  ],
+  [
+   1346.8,
+   "and fastest and most efficient upscaler"
+  ],
+  [
+   1349.5,
+   "you can use right now. It's way faster"
+  ],
+  [
+   1351.8,
+   "and way lighter, but just as performing"
+  ],
+  [
+   1354.4,
+   "or even better than the previous leader,"
+  ],
+  [
+   1356.7,
+   "Seed VR2. So, if you want to create"
+  ],
+  [
+   1359.0,
+   "high-resolution images, definitely give"
+  ],
+  [
+   1361.3,
+   "this a shot. As always, I will be on the"
+  ],
+  [
+   1363.7,
+   "lookout for the top AI news and tools to"
+  ],
+  [
+   1366.2,
+   "share with you. So, if you enjoyed this"
+  ],
+  [
+   1367.8,
+   "video, remember to like, share,"
+  ],
+  [
+   1369.2,
+   "subscribe, and stay tuned for more"
+  ],
+  [
+   1371.0,
+   "content. Also, there's just so much"
+  ],
+  [
+   1372.9,
+   "happening in the world of AI every week."
+  ],
+  [
+   1374.4,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1376.4,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1378.3,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   1380.2,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1382.5,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1384.1,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1385.8,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1387.5,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Workflows",
@@ -75,27 +2552,27 @@
    "start": 349,
    "end": 384,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "That impressive compared to the state-of-the-art image generators, so I'm going to leave this to last. And then we have this workflow named O2, and this allows you to upload an existing image and upscale it to 2K or 4K. And then finally, we also have this O3 workflow, which allows you to use one of the top image models out there like Flux or Z image to generate an image first and then directly plug that into PID to upscale it further into a higher resolution. I'll go over all three of these workflows in this video, but let's"
   },
   {
    "name": "Gemma 2b",
    "links": [
     "https://huggingface.co/Comfy-Org/PixelDiT/tree/main/text_encoders"
    ],
-   "start": null,
-   "end": null,
+   "start": 417,
+   "end": 492,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "So, I will link to this page in the description below where you can download either the full FP16 version or the compressed FP8 version. The full one is 5.2 GB. This one is a bit smaller at 2.6 GB, so it runs a bit faster at the sacrifice of some quality. For me, I'm going to go with this smaller FP8 one, so let's click download. And this goes in ComfyUI in models and then in text encoders. Let's click save. Now, after you've downloaded this, simply press R to refresh your model list, and then in the drop-down here, you should be able to see your Gemma 2 LM model. So, let's select this. Next, we need to download the PID upscaler model. So, I will link to this page in the description below, which contains all the PID models. Now, this is super confusing. There's a ton of models to choose from. Let's go over what they all mean. So, first of all, the PID upscaler models are broken down into different latent types based on a base model generator. It's not too important for our current step, but as I'll show you in a second, if you want to use Z image, for example, to generate an image first, and then plug it through this PID upscaler, well, Z image uses"
   },
   {
    "name": "PiD models",
    "links": [
     "https://huggingface.co/Comfy-Org/PixelDiT/tree/main/diffusion_models"
    ],
-   "start": null,
-   "end": null,
+   "start": 141,
+   "end": 216,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "You're generating an image with one of the top models out there like Flux or Z Image or even Stable Diffusion, that model will first generate the image in pixel space and then PID can take this latent as a guidance, but it directly denoises that image in high resolution pixel space. And this can produce sharper 4K results with fewer artifacts that you often find with traditional upscaler methods. Now, if you compare PID to other upscaling methods, especially to one of the leading ones called SeedVR2, you can see that PID is just a lot more consistent and detailed. So, notice that as I zoom in to various parts of the image, the quality and consistency and coherence of PID is just a lot better than SeedVR2. Here's another example for your reference. Notice that PID is just a lot sharper and more detailed compared to SeedVR2. And it's also more faithful. Like the texture of the plushies look a lot more realistic than what we got from SeedVR2, which looks like it's kind of just making stuff up. Then here's another example. If we look at SeedVR2, notice that if you zoom way in, the edges are super blurry, they're not really defined well, and there's kind of some artifacts. But if you look at PID, it"
   },
   {
    "name": "Z-image",
@@ -105,7 +2582,7 @@
    "start": 846,
    "end": 1195,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have an existing image, next let me show you this workflow where you can create an existing image first with a state-of-the-art image model like Z image or Flux 2 and then plug it directly into PID to upscale it further. So, simply click on this link to download this workflow and again, you can save this wherever you want. I'm just going to save it in my root ComfyUI folder. Afterwards, back to ComfyUI, simply drag and drop the workflow file onto your interface and you should see this. And here's how it works. First of all, this is broken down into two sections. The upper section is just the standard Z image workflow and then the bottom section is going to take that output image and upscale it to your desired resolution. So, at the top here, we first need to load the models for Z image turbo as well as the clip. Now, if you've been watching my tutorials before, especially if you've watched my tutorial on Z image a few months ago, you should already have this Z image turbo model on your computer. But, if you don't, here's how to install it. So, I'll link to this page in the description below which contains the Z image turbo models for ComfyUI. Now, there are two different variants. One is the BF16 one which is 12 GB in size and then there's also an FP4 one which is a lot more efficient and compressed and this runs for newer versions of CUDA GPUs. So, let's say you want to download this one. Let's click on download and this goes in ComfyUI in models and then in diffusion models. Let's click save. All right, afterwards, simply press R to refresh your model list and then if you click on this drop down, you should be able to see Z image Turbo over here. So, let's select this and then for the clip, you can see it has already auto detected that I have Qwen 3 4B, but in case you don't have this installed yet, again, I will link to this page in the description below and here's where you can choose to either download the full Qwen 3 4B or an FP4 version, which is the most compressed, or an FP8 version, which is moderately compressed. So, for example, let's go with the full one. I'm going to click download and this goes in ComfyUI in models and then in text encoders. Let's click save. All right, so afterwards, press R again to refresh your model list and then if you click on this drop down, you should be able to see Qwen 3 4B over here in the drop down. So, those are all the models that"
   },
   {
    "name": "Qwen3 4b",
@@ -132,20 +2609,130 @@
    "links": [
     "https://youtu.be/iNM5z8cCH8w"
    ],
-   "start": null,
-   "end": null,
+   "start": 277,
+   "end": 352,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Don't have ComfyUI, you should see this video for a full installation tutorial. It's definitely worth your time to learn it because most of the open-source options can be run using ComfyUI. This is most flexible platform out there. So, anyways, back to here, I'm going to assume you already have ComfyUI installed. Now, I'm going to link to this page in the description below, which contains all the workflows and the models. But before we go over this, it's important to update ComfyUI to the latest version first. Otherwise, the workflow will not work. So, simply go to your ComfyUI folder. Notice that I'm using the portable version. And in this update folder, if you click on update comfyui.bat, this is going to open this window, which automatically updates your Comfy to the latest version. So, let's give it a few seconds for this to complete. All right, afterwards, you should see press any key to continue, which means it has successfully updated. So, let's just press any key for it to exit this window. And next, we can start up ComfyUI. So, let me click on run ComfyUI. And while that is loading up, we can proceed to also download the workflow. There are three different workflows. The first 01 workflow is a simple text-to-image, so it actually uses this pixel diffusion model to generate a 1K resolution image. It's not that impressive compared to the"
   },
   {
    "name": "ComfyUI tutorial",
    "links": [
     "https://youtu.be/g74Cq9Ip2ik"
    ],
-   "start": null,
-   "end": null,
+   "start": 277,
+   "end": 352,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Don't have ComfyUI, you should see this video for a full installation tutorial. It's definitely worth your time to learn it because most of the open-source options can be run using ComfyUI. This is most flexible platform out there. So, anyways, back to here, I'm going to assume you already have ComfyUI installed. Now, I'm going to link to this page in the description below, which contains all the workflows and the models. But before we go over this, it's important to update ComfyUI to the latest version first. Otherwise, the workflow will not work. So, simply go to your ComfyUI folder. Notice that I'm using the portable version. And in this update folder, if you click on update comfyui.bat, this is going to open this window, which automatically updates your Comfy to the latest version. So, let's give it a few seconds for this to complete. All right, afterwards, you should see press any key to continue, which means it has successfully updated. So, let's just press any key for it to exit this window. And next, we can start up ComfyUI. So, let me click on run ComfyUI. And while that is loading up, we can proceed to also download the workflow. There are three different workflows. The first 01 workflow is a simple text-to-image, so it actually uses this pixel diffusion model to generate a 1K resolution image. It's not that impressive compared to the"
   }
- ]
+ ],
+ "llm": {
+  "model": "~recursive/flint-latest:free",
+  "at": 1797694522,
+  "results": [
+   {
+    "does": "Adds support for NVIDIA PixelDiT and PiD models in ComfyUI, enabling workflows that upscale images to 2K/4K or combine image generation with PID upscaling.",
+    "said": "Shows O2 workflow upscales an existing image to 2K or 4K, and O3 workflow generates an image with Flux or Z image then upscales it via PID further. Says it is impressive compared to state-of-the-art image generators.",
+    "category": "Image",
+    "tags": [
+     "workflow",
+     "pixeldit",
+     "pid",
+     "upscaling",
+     "4k"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Gemma 2b is a small language model used as a text encoder in ComfyUI for image generation pipelines.",
+    "said": "Shows downloading Gemma 2b in FP16 or smaller FP8, installing it in ComfyUI text encoders, and selecting the Gemma 2 LM model; notes FP8 runs faster but sacrifices some quality.",
+    "category": "LLM & Chat",
+    "tags": [
+     "gemma",
+     "text-encoder",
+     "comfyui",
+     "fp8",
+     "llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "PiD models upscale images by denoising in high-resolution pixel space, producing sharper 4K results with fewer artifacts.",
+    "said": "Shows PID takes a latent from models like Flux or Z Image, denoises in high-resolution pixel space, and produces sharper 4K with fewer artifacts; compared to SeedVR2, it is more consistent, detailed, and faithful in textures.",
+    "category": "Image",
+    "tags": [
+     "pid",
+     "upscaler",
+     "4k",
+     "seedvr2",
+     "diffusion"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Z-image is an image generation model (Turbo) that generates images from prompts, used with CLIP and other models in ComfyUI workflows.",
+    "said": "Shows a workflow that first generates an image with Z image or Flux 2, then plugs it into PID to upscale further; uses Z image turbo with CLIP models, and instructs to download, save in ComfyUI root, and drag the workflow file.",
+    "category": "Image",
+    "tags": [
+     "z-image",
+     "text-to-image",
+     "turbo",
+     "clip",
+     "upscale"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Qwen3 4b is a small language model used as a text encoder for image generation models like Z-Image-Turbo.",
+    "said": "Says nothing about Qwen3 4b in the transcript.",
+    "category": "LLM & Chat",
+    "tags": [
+     "qwen3",
+     "text-encoder",
+     "4b",
+     "comfyui",
+     "llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "VAE is a variational autoencoder that decodes latent representations into images.",
+    "said": "Says nothing about VAE in the transcript.",
+    "category": "Image",
+    "tags": [
+     "vae",
+     "latent",
+     "decode",
+     "comfyui",
+     "image"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A tutorial video for using Z-image and related workflows in ComfyUI.",
+    "said": "Shows how to update ComfyUI to the latest version using update comfyui.bat, then run ComfyUI; says it is worth it because most open-source options can be run using ComfyUI.",
+    "category": "Productivity",
+    "tags": [
+     "z-image",
+     "comfyui",
+     "tutorial",
+     "update",
+     "4k"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "A tutorial video for installing and updating ComfyUI, the platform for open-source AI options.",
+    "said": "Shows how to update ComfyUI to the latest version using update comfyui.bat, then run ComfyUI; says it is worth it because most open-source options can be run using ComfyUI.",
+    "category": "Productivity",
+    "tags": [
+     "comfyui",
+     "tutorial",
+     "update",
+     "installation",
+     "4k"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }
