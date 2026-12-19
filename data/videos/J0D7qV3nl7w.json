@@ -74,58 +74,2875 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/J0D7qV3nl7w/hqdefault.jpg",
  "view_count": 526921,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "If you've been working with AI models,"
+  ],
+  [
+   2.0,
+   "especially with agents that are doing"
+  ],
+  [
+   3.7,
+   "some really challenging or long tasks,"
+  ],
+  [
+   6.1,
+   "they take quite a while to process and"
+  ],
+  [
+   8.2,
+   "generate your answer. It sometimes takes"
+  ],
+  [
+   10.0,
+   "a painfully long time to wait for it to"
+  ],
+  [
+   12.0,
+   "generate a response or finish a task."
+  ],
+  [
+   14.4,
+   "But what if that wait basically"
+  ],
+  [
+   16.1,
+   "disappeared? What if instead of watching"
+  ],
+  [
+   18.3,
+   "a loading spinner, you got your answer"
+  ],
+  [
+   20.2,
+   "back almost instantly? And what if this"
+  ],
+  [
+   22.4,
+   "speed boost didn't cost you anything in"
+  ],
+  [
+   24.5,
+   "quality? No shortcuts or dumbed-down"
+  ],
+  [
+   26.9,
+   "answers. This seems way too good to be"
+  ],
+  [
+   29.0,
+   "true, right? But the genius team at"
+  ],
+  [
+   31.1,
+   "DeepSeek did it again. They found a way"
+  ],
+  [
+   33.8,
+   "to push AI systems to more than six"
+  ],
+  [
+   36.1,
+   "times the output capacity and speed"
+  ],
+  [
+   38.6,
+   "things up by over 80% without any loss"
+  ],
+  [
+   41.9,
+   "in quality. This seems impossible"
+  ],
+  [
+   44.3,
+   "because usually there's a trade-off"
+  ],
+  [
+   45.9,
+   "between speed and quality. You can't"
+  ],
+  [
+   48.0,
+   "really have both at the same time, but"
+  ],
+  [
+   50.1,
+   "surprisingly DeepSeek was able to pull"
+  ],
+  [
+   52.4,
+   "this off. In this video, we're going to"
+  ],
+  [
+   54.2,
+   "go over this breakthrough and the clever"
+  ],
+  [
+   56.4,
+   "engineering behind it. Now, this is"
+  ],
+  [
+   58.5,
+   "quite a technical paper, but as always,"
+  ],
+  [
+   61.0,
+   "I'll break it down and make it easy to"
+  ],
+  [
+   62.6,
+   "understand for everyone. Let's jump"
+  ],
+  [
+   65.1,
+   "right in. First of all, if you haven't"
+  ],
+  [
+   67.4,
+   "heard of DeepSeek, this is a small"
+  ],
+  [
+   69.5,
+   "Chinese lab that's incredibly"
+  ],
+  [
+   71.6,
+   "resource-constrained. They have like 20"
+  ],
+  [
+   73.9,
+   "times fewer employees than OpenAI. Heck,"
+  ],
+  [
+   76.8,
+   "they don't even have access to the top"
+  ],
+  [
+   78.5,
+   "Nvidia GPUs out there. So, they're"
+  ],
+  [
+   80.7,
+   "incredibly limited in terms of compute."
+  ],
+  [
+   83.4,
+   "But the team is simply brilliant and"
+  ],
+  [
+   85.6,
+   "relentless. In fact, they've already"
+  ],
+  [
+   87.2,
+   "built one of the most intelligent and"
+  ],
+  [
+   88.9,
+   "efficient open-source models out there,"
+  ],
+  [
+   91.1,
+   "DeepSeek V4. Not only did they release"
+  ],
+  [
+   93.8,
+   "the model, but they were also generous"
+  ],
+  [
+   95.6,
+   "enough to reveal all the details on how"
+  ],
+  [
+   98.0,
+   "this works. In fact, if you want to"
+  ],
+  [
+   99.7,
+   "learn more about this, I highly"
+  ],
+  [
+   101.2,
+   "recommend this video where I do a deep"
+  ],
+  [
+   103.3,
+   "dive on DeepSeek V4. Anyway, because of"
+  ],
+  [
+   106.3,
+   "their situation, because they are"
+  ],
+  [
+   107.9,
+   "severely limited by resources, they"
+  ],
+  [
+   110.4,
+   "can't just keep building bigger and"
+  ],
+  [
+   111.8,
+   "bigger models. They have to be"
+  ],
+  [
+   113.2,
+   "laser-focused on making them as"
+  ],
+  [
+   115.3,
+   "efficient as possible. And that's why"
+  ],
+  [
+   117.7,
+   "the publications from DeepSeek are so"
+  ],
+  [
+   119.8,
+   "interesting. It's not just about brute"
+  ],
+  [
+   121.7,
+   "force, but about smarter design. And a"
+  ],
+  [
+   124.3,
+   "few days ago, they released a new system"
+  ],
+  [
+   126.6,
+   "called DeepSpark. This claims to speed"
+  ],
+  [
+   129.1,
+   "up AI models and increase their output"
+  ],
+  [
+   131.4,
+   "capacity by over 600% without any cost"
+  ],
+  [
+   134.9,
+   "in quality. That's a pretty crazy"
+  ],
+  [
+   136.8,
+   "result. Now, before we go over this,"
+  ],
+  [
+   138.8,
+   "it's probably helpful to first"
+  ],
+  [
+   140.4,
+   "understand how current AI models work"
+  ],
+  [
+   143.2,
+   "and what the bottleneck is. You see,"
+  ],
+  [
+   145.2,
+   "when you prompt ChatGPT or Gemini or"
+  ],
+  [
+   147.8,
+   "DeepSeek, you probably need to wait at"
+  ],
+  [
+   149.8,
+   "least a few seconds before you get a"
+  ],
+  [
+   151.5,
+   "response. You'll see a loading spinner"
+  ],
+  [
+   153.7,
+   "as you wait. Well, this is because"
+  ],
+  [
+   155.6,
+   "modern AI models generate text through a"
+  ],
+  [
+   157.8,
+   "process called autoregressive"
+  ],
+  [
+   159.6,
+   "generation. Basically, AI writes one"
+  ],
+  [
+   162.4,
+   "word at a time. And to generate each"
+  ],
+  [
+   164.4,
+   "word, it has to look at everything"
+  ],
+  [
+   166.1,
+   "written so far. More technically"
+  ],
+  [
+   168.3,
+   "speaking, each word has to look at how"
+  ],
+  [
+   170.4,
+   "every previous word relates to it. Now,"
+  ],
+  [
+   173.8,
+   "for a short sentence, that's fine. But"
+  ],
+  [
+   176.0,
+   "imagine writing a really long report"
+  ],
+  [
+   177.8,
+   "that's thousands of words or even"
+  ],
+  [
+   179.6,
+   "hundreds of thousands of words. Every"
+  ],
+  [
+   181.5,
+   "word has to look back at every previous"
+  ],
+  [
+   183.8,
+   "word to see how it relates to itself and"
+  ],
+  [
+   186.3,
+   "then run this through the billions of"
+  ],
+  [
+   187.9,
+   "parameters of the AI model to process"
+  ],
+  [
+   190.6,
+   "and generate the next word. The number"
+  ],
+  [
+   192.4,
+   "of computations required is"
+  ],
+  [
+   194.2,
+   "astronomical. Now, modern GPUs are"
+  ],
+  [
+   196.7,
+   "already incredibly powerful. They're"
+  ],
+  [
+   198.9,
+   "designed to do a ton of calculations at"
+  ],
+  [
+   201.0,
+   "once in parallel. So, they can easily"
+  ],
+  [
+   202.9,
+   "handle all this data flowing through"
+  ],
+  [
+   205.2,
+   "billions of parameters of an AI model to"
+  ],
+  [
+   207.7,
+   "generate the next word. This step is"
+  ],
+  [
+   209.9,
+   "actually a piece of cake for the GPU."
+  ],
+  [
+   212.2,
+   "The real slowdown isn't these"
+  ],
+  [
+   214.3,
+   "calculations through a neural network."
+  ],
+  [
+   216.6,
+   "It's that the chip needs to fetch all"
+  ],
+  [
+   218.5,
+   "the saved values for the relationships"
+  ],
+  [
+   220.6,
+   "of every single word and how it relates"
+  ],
+  [
+   223.0,
+   "to every other word. Again, for a short"
+  ],
+  [
+   225.0,
+   "sentence, it's fine. But if you're"
+  ],
+  [
+   226.6,
+   "handling a ton of text and each word has"
+  ],
+  [
+   228.7,
+   "to look back at all the other words"
+  ],
+  [
+   230.2,
+   "before it to figure out the context of"
+  ],
+  [
+   232.0,
+   "everything, well, that's the slow part."
+  ],
+  [
+   234.2,
+   "It's fetching all these values from"
+  ],
+  [
+   236.4,
+   "memory for each word. And after all"
+  ],
+  [
+   238.7,
+   "these values are fetched, then this data"
+  ],
+  [
+   240.5,
+   "can be passed through the neural network"
+  ],
+  [
+   242.8,
+   "to process. And here the GPU can process"
+  ],
+  [
+   244.9,
+   "everything very quickly. It's just like"
+  ],
+  [
+   246.7,
+   "a tiny burst of work to spit out the"
+  ],
+  [
+   248.2,
+   "next word. But then it sits idle again"
+  ],
+  [
+   250.8,
+   "waiting for the next batch of values to"
+  ],
+  [
+   252.5,
+   "be fetched from memory. And because AI"
+  ],
+  [
+   254.5,
+   "models are designed to generate only one"
+  ],
+  [
+   256.9,
+   "word at a time, you can't begin"
+  ],
+  [
+   259.1,
+   "calculating things for the next word"
+  ],
+  [
+   261.0,
+   "until previous word has been generated"
+  ],
+  [
+   264.0,
+   "and confirmed. And this actually creates"
+  ],
+  [
+   266.2,
+   "a direct relationship between the length"
+  ],
+  [
+   268.2,
+   "of the response and the time it takes to"
+  ],
+  [
+   269.8,
+   "generate it. In other words, the longer"
+  ],
+  [
+   272.0,
+   "the answer, the longer it'll take to"
+  ],
+  [
+   273.8,
+   "generate because it needs to generate"
+  ],
+  [
+   275.4,
+   "everything one word at a time and for"
+  ],
+  [
+   277.2,
+   "each word it has to look at all the"
+  ],
+  [
+   278.6,
+   "relationships of every other word before"
+  ],
+  [
+   280.6,
+   "it. Now, of course, the industry is"
+  ],
+  [
+   283.2,
+   "aware of this massive inefficiency and"
+  ],
+  [
+   285.8,
+   "there are workarounds for this. In fact,"
+  ],
+  [
+   288.0,
+   "the current gold standard for speeding"
+  ],
+  [
+   290.1,
+   "up generation is something called"
+  ],
+  [
+   291.7,
+   "speculative decoding. And the idea here"
+  ],
+  [
+   294.1,
+   "is surprisingly simple. Instead of"
+  ],
+  [
+   296.1,
+   "having a large model slowly generate"
+  ],
+  [
+   298.3,
+   "every word one at a time, you use a"
+  ],
+  [
+   300.8,
+   "faster, smaller model to guess several"
+  ],
+  [
+   303.4,
+   "words ahead. Then the big model just"
+  ],
+  [
+   305.8,
+   "checks those guesses. If the guesses are"
+  ],
+  [
+   307.8,
+   "good, the large model can accept"
+  ],
+  [
+   309.8,
+   "multiple words at once instead of"
+  ],
+  [
+   311.8,
+   "producing them one at a time. Here's an"
+  ],
+  [
+   313.9,
+   "easy analogy to understand this. Imagine"
+  ],
+  [
+   316.3,
+   "at work there's a brilliant senior boss."
+  ],
+  [
+   318.8,
+   "This dude's pretty smart and every final"
+  ],
+  [
+   320.8,
+   "decision has to go through him, but"
+  ],
+  [
+   322.9,
+   "there's just one problem. His time is"
+  ],
+  [
+   325.2,
+   "very expensive. He's also really slow."
+  ],
+  [
+   327.8,
+   "He insists on writing every single word"
+  ],
+  [
+   330.3,
+   "one at a time. Well, this senior boss is"
+  ],
+  [
+   332.4,
+   "like the full AI model. It's intelligent"
+  ],
+  [
+   334.7,
+   "and we trust it to produce a good"
+  ],
+  [
+   336.8,
+   "answer, but it's just really slow and"
+  ],
+  [
+   338.8,
+   "expensive to use. So, to speed things"
+  ],
+  [
+   341.0,
+   "up, the company hires an intern. The"
+  ],
+  [
+   343.2,
+   "intern is like a tiny lightweight AI"
+  ],
+  [
+   345.4,
+   "model. He's not as smart as the boss, he"
+  ],
+  [
+   347.8,
+   "misses details and sometimes chooses the"
+  ],
+  [
+   349.9,
+   "wrong words, but he works extremely"
+  ],
+  [
+   352.3,
+   "fast. And here's how speculative"
+  ],
+  [
+   354.3,
+   "decoding works. Instead of asking the"
+  ],
+  [
+   356.3,
+   "boss to write everything, you actually"
+  ],
+  [
+   357.8,
+   "get the intern to quickly draft a chunk"
+  ],
+  [
+   360.1,
+   "of text in advance, maybe five to 10"
+  ],
+  [
+   362.6,
+   "words. The intern hands this draft to"
+  ],
+  [
+   364.8,
+   "the boss, and now the boss doesn't have"
+  ],
+  [
+   367.2,
+   "to check words one by one. He can just"
+  ],
+  [
+   369.1,
+   "verify all the words simultaneously in"
+  ],
+  [
+   371.5,
+   "parallel. In AI terms, the large model"
+  ],
+  [
+   374.3,
+   "can check several guessed words from the"
+  ],
+  [
+   376.7,
+   "smaller model at once because GPUs are"
+  ],
+  [
+   379.4,
+   "built for parallel work. So, instead of"
+  ],
+  [
+   381.6,
+   "using the big model to slowly write one"
+  ],
+  [
+   383.8,
+   "word at a time, we just use the small"
+  ],
+  [
+   385.6,
+   "model to guess several words. And then"
+  ],
+  [
+   388.0,
+   "we use the big model to check its"
+  ],
+  [
+   390.0,
+   "response all at once. But what happens"
+  ],
+  [
+   393.1,
+   "if the intern makes a mistake? Well, the"
+  ],
+  [
+   395.3,
+   "system uses a technique called rejection"
+  ],
+  [
+   398.0,
+   "sampling. The bigger model scans the"
+  ],
+  [
+   400.0,
+   "intern's draft left to right and accepts"
+  ],
+  [
+   402.6,
+   "all the words that align. But if the"
+  ],
+  [
+   404.6,
+   "intern messes up on a certain word, the"
+  ],
+  [
+   406.9,
+   "boss pulls out a red pen and rejects"
+  ],
+  [
+   408.7,
+   "that word and everything after it. Then"
+  ],
+  [
+   410.9,
+   "the intern starts again from there and"
+  ],
+  [
+   412.7,
+   "drafts the next chunk for the boss to"
+  ],
+  [
+   414.4,
+   "review again. This is basically how"
+  ],
+  [
+   416.6,
+   "speculative decoding works. The small"
+  ],
+  [
+   418.8,
+   "model guesses ahead, the large model"
+  ],
+  [
+   421.0,
+   "checks the draft and accepts the correct"
+  ],
+  [
+   422.9,
+   "words. If the word is wrong, everything"
+  ],
+  [
+   425.1,
+   "else after it is rejected and the"
+  ],
+  [
+   427.5,
+   "smaller model starts from there. And the"
+  ],
+  [
+   429.4,
+   "process repeats again and again. The"
+  ],
+  [
+   432.0,
+   "important part is that the big model"
+  ],
+  [
+   434.4,
+   "always has the final say. That's why"
+  ],
+  [
+   436.7,
+   "speculative decoding can be a lossless."
+  ],
+  [
+   439.2,
+   "Having a smaller model doesn't mean its"
+  ],
+  [
+   441.1,
+   "answer is dumber. It doesn't mean we're"
+  ],
+  [
+   443.0,
+   "lowering the quality of the output"
+  ],
+  [
+   444.9,
+   "because ultimately the final answer"
+  ],
+  [
+   447.0,
+   "still comes from the large model's"
+  ],
+  [
+   449.2,
+   "decision. We're just using a small model"
+  ],
+  [
+   451.6,
+   "to help it write faster. But the output"
+  ],
+  [
+   453.8,
+   "quality is the same as if the large"
+  ],
+  [
+   455.8,
+   "model had written everything itself. So,"
+  ],
+  [
+   458.2,
+   "in a nutshell, that is speculative"
+  ],
+  [
+   460.4,
+   "decoding. And while this is one of the"
+  ],
+  [
+   462.3,
+   "standard ways to speed up AI models,"
+  ],
+  [
+   464.4,
+   "there's currently a huge dilemma that"
+  ],
+  [
+   467.0,
+   "this idea faces. You see, the main"
+  ],
+  [
+   469.0,
+   "problem is that these interns, or the"
+  ],
+  [
+   471.2,
+   "smaller models, are deeply flawed, and"
+  ],
+  [
+   473.8,
+   "they fail in completely opposite ways."
+  ],
+  [
+   476.4,
+   "So, let's go over this problem. There"
+  ],
+  [
+   478.1,
+   "are basically two kinds of interns. One"
+  ],
+  [
+   480.6,
+   "is careful and slow, and other is fast,"
+  ],
+  [
+   483.2,
+   "but unreliable. You see, the first type"
+  ],
+  [
+   485.5,
+   "is called an auto-regressive drafter."
+  ],
+  [
+   488.2,
+   "This works almost the same way as the"
+  ],
+  [
+   490.0,
+   "big model. It predicts one word at a"
+  ],
+  [
+   492.2,
+   "time. It generates word one, then word"
+  ],
+  [
+   494.2,
+   "two, then word three, and it keeps going"
+  ],
+  [
+   496.5,
+   "step-by-step. The advantage here is that"
+  ],
+  [
+   499.1,
+   "each new word knows what came before it."
+  ],
+  [
+   501.9,
+   "So, it's less likely to get the draft"
+  ],
+  [
+   504.6,
+   "wrong. The output quality is higher, but"
+  ],
+  [
+   507.4,
+   "because it's generating this one word at"
+  ],
+  [
+   509.3,
+   "a time, it's also slow. The longer the"
+  ],
+  [
+   511.8,
+   "draft, the longer it takes for it to"
+  ],
+  [
+   513.7,
+   "generate. Well, the second type of"
+  ],
+  [
+   515.7,
+   "intern is called a parallel drafter."
+  ],
+  [
+   518.4,
+   "This is a lot more aggressive. Instead"
+  ],
+  [
+   520.8,
+   "of outputting words one at a time, it"
+  ],
+  [
+   522.7,
+   "predicts an entire block of words at"
+  ],
+  [
+   524.8,
+   "once. For example, you can get it to"
+  ],
+  [
+   526.9,
+   "output multiple words in just a single"
+  ],
+  [
+   529.2,
+   "pass, and this makes it way faster. It's"
+  ],
+  [
+   531.8,
+   "guessing the first word at the same time"
+  ],
+  [
+   534.0,
+   "that it guesses the last word. This also"
+  ],
+  [
+   536.2,
+   "works well because, well, GPUs are built"
+  ],
+  [
+   538.8,
+   "for parallel work. So, a parallel"
+  ],
+  [
+   541.1,
+   "drafter can use more of the hardware"
+  ],
+  [
+   543.0,
+   "efficiently. Now, this sounds great,"
+  ],
+  [
+   545.0,
+   "right? But, there's actually a hidden"
+  ],
+  [
+   547.0,
+   "weakness. Because it predicts all these"
+  ],
+  [
+   549.5,
+   "words at the same time, it doesn't get"
+  ],
+  [
+   551.5,
+   "to naturally build the sentence"
+  ],
+  [
+   553.6,
+   "step-by-step. It suffers from something"
+  ],
+  [
+   556.0,
+   "called suffix decay. Here's an example"
+  ],
+  [
+   558.4,
+   "of what this is. Imagine the model is"
+  ],
+  [
+   560.8,
+   "trying to agree with the user. Because"
+  ],
+  [
+   563.5,
+   "there are many ways to express the same"
+  ],
+  [
+   565.2,
+   "thing in natural language, it could"
+  ],
+  [
+   566.9,
+   "output, \"Of course.\" Or, it could also"
+  ],
+  [
+   569.1,
+   "say, \"No problem.\" Both are valid. But,"
+  ],
+  [
+   572.0,
+   "for a parallel model, because it's"
+  ],
+  [
+   574.1,
+   "generating both words at the same time,"
+  ],
+  [
+   576.6,
+   "instead of sequentially, there is a"
+  ],
+  [
+   578.7,
+   "chance that it could output a messed-up"
+  ],
+  [
+   580.7,
+   "answer like of problem or no course. And"
+  ],
+  [
+   584.1,
+   "here, it's just a very simple two-word"
+  ],
+  [
+   586.0,
+   "example, but as the draft gets longer"
+  ],
+  [
+   588.2,
+   "and longer, and there are more words in"
+  ],
+  [
+   590.2,
+   "it, this gets even worse. The first few"
+  ],
+  [
+   592.9,
+   "words might be fine, but later words are"
+  ],
+  [
+   595.0,
+   "often always messed up. So, this is the"
+  ],
+  [
+   598.0,
+   "suffix decay problem. To sum things up,"
+  ],
+  [
+   600.8,
+   "here's the dilemma we're facing. There's"
+  ],
+  [
+   602.8,
+   "currently no good solution for"
+  ],
+  [
+   604.5,
+   "speculative decoding, because one type"
+  ],
+  [
+   606.7,
+   "of drafter is very careful, but very"
+  ],
+  [
+   608.8,
+   "slow. Another type of drafter is very"
+  ],
+  [
+   611.0,
+   "fast, but it has a lot of errors. And we"
+  ],
+  [
+   613.9,
+   "currently don't really have any solution"
+  ],
+  [
+   615.5,
+   "to this. Well, that's exactly what"
+  ],
+  [
+   617.6,
+   "DeepSeek aimed to solve in this paper."
+  ],
+  [
+   620.0,
+   "So, they proposed a system called"
+  ],
+  [
+   621.9,
+   "DeepSpark, and the design is quite"
+  ],
+  [
+   624.2,
+   "genius. Here's how it works. So, they"
+  ],
+  [
+   626.4,
+   "took the parallel intern and built on"
+  ],
+  [
+   629.2,
+   "top of that. Remember, this parallel"
+  ],
+  [
+   631.1,
+   "intern can basically predict multiple"
+  ],
+  [
+   632.9,
+   "words at once, so this is really fast,"
+  ],
+  [
+   635.2,
+   "but it's also extremely prone to error."
+  ],
+  [
+   638.4,
+   "Well, DeepSeek added something on top of"
+  ],
+  [
+   640.4,
+   "that. They introduced a tiny, incredibly"
+  ],
+  [
+   643.0,
+   "lightweight loop that iterates one"
+  ],
+  [
+   645.4,
+   "position at a time. It's like having a"
+  ],
+  [
+   647.6,
+   "hyper-fast editor sitting next to the"
+  ],
+  [
+   650.0,
+   "intern, just lightly nudging them in the"
+  ],
+  [
+   652.3,
+   "right direction. For example, if it"
+  ],
+  [
+   654.2,
+   "typed the word of, then it's going to"
+  ],
+  [
+   656.3,
+   "bias the next word towards course. Or if"
+  ],
+  [
+   659.2,
+   "it typed no, then it's going to bias the"
+  ],
+  [
+   661.3,
+   "next generation towards problem. Claude"
+  ],
+  [
+   663.8,
+   "Fable is back this week. And if you want"
+  ],
+  [
+   666.2,
+   "to use it to turn your ideas into"
+  ],
+  [
+   668.1,
+   "production-ready content, definitely"
+  ],
+  [
+   670.0,
+   "check out Higgsfield, the sponsor of"
+  ],
+  [
+   672.0,
+   "this video. Claude Fable 5 is already"
+  ],
+  [
+   674.4,
+   "one of the smartest models out there. It"
+  ],
+  [
+   676.4,
+   "can understand your idea, reason through"
+  ],
+  [
+   678.4,
+   "it, and come up with really strong"
+  ],
+  [
+   680.1,
+   "creative direction. But normally, it's"
+  ],
+  [
+   682.0,
+   "still stuck inside a chat box. It can"
+  ],
+  [
+   684.3,
+   "tell you what to make, but it can't"
+  ],
+  [
+   685.8,
+   "actually make the content. Well, that's"
+  ],
+  [
+   687.8,
+   "where Higgsfield comes in. With"
+  ],
+  [
+   689.5,
+   "Higgsfield MCP, you can connect Claude"
+  ],
+  [
+   692.2,
+   "to some of the best image and video"
+  ],
+  [
+   694.1,
+   "tools in the world. So, instead of just"
+  ],
+  [
+   696.2,
+   "describing a concept, it can generate"
+  ],
+  [
+   698.1,
+   "the visuals, create the videos, edit the"
+  ],
+  [
+   700.4,
+   "assets, and help build the full"
+  ],
+  [
+   702.0,
+   "campaign. Instead of manually jumping"
+  ],
+  [
+   704.2,
+   "between tools and copying and pasting"
+  ],
+  [
+   706.3,
+   "stuff, you can work directly inside"
+  ],
+  [
+   708.3,
+   "Claude. Claude can plan the concept,"
+  ],
+  [
+   710.5,
+   "write the creative brief, generate the"
+  ],
+  [
+   712.4,
+   "videos or images through Higgs Field,"
+  ],
+  [
+   714.4,
+   "and even place the final assets into"
+  ],
+  [
+   716.6,
+   "your folder. No switching tabs, no"
+  ],
+  [
+   718.8,
+   "copying prompts back and forth, no"
+  ],
+  [
+   720.8,
+   "separate creative handoff. And because"
+  ],
+  [
+   722.8,
+   "Fable 5 remembers the context, your"
+  ],
+  [
+   724.8,
+   "characters,"
+  ],
+  [
+   728.6,
+   "across the whole project. And if you"
+  ],
+  [
+   730.6,
+   "want to go even bigger, there's also"
+  ],
+  [
+   732.6,
+   "Higgs Field's supercomputer. This is"
+  ],
+  [
+   734.6,
+   "basically Higgs Field's full AI creative"
+  ],
+  [
+   737.0,
+   "team in one chat. You can choose Fable 5"
+  ],
+  [
+   739.6,
+   "as the brain, then build everything from"
+  ],
+  [
+   741.9,
+   "the first idea to the final deliverable."
+  ],
+  [
+   744.6,
+   "Instead of micromanaging every tiny"
+  ],
+  [
+   746.2,
+   "step, you give it the goal and let it"
+  ],
+  [
+   748.3,
+   "act more like a creative director."
+  ],
+  [
+   750.2,
+   "Whether you're making ads, launch"
+  ],
+  [
+   751.8,
+   "videos, social media videos, or any"
+  ],
+  [
+   753.5,
+   "other content, Higgs Field is a game"
+  ],
+  [
+   755.6,
+   "changer that will supercharge your"
+  ],
+  [
+   757.2,
+   "production workflow. Try it today using"
+  ],
+  [
+   759.4,
+   "the link in the description below. Now,"
+  ],
+  [
+   761.6,
+   "if we dive deeper, here's how it works"
+  ],
+  [
+   763.6,
+   "in technical terms. They used something"
+  ],
+  [
+   766.2,
+   "called a Markov head. In probability"
+  ],
+  [
+   768.3,
+   "theory, a Markov process assumes that"
+  ],
+  [
+   770.6,
+   "the probability of the next state"
+  ],
+  [
+   772.8,
+   "depends exclusively on the current"
+  ],
+  [
+   774.7,
+   "state, completely ignoring any states"
+  ],
+  [
+   777.2,
+   "that occurred before. This phenomenon is"
+  ],
+  [
+   779.9,
+   "actually found everywhere in life. For"
+  ],
+  [
+   782.0,
+   "example, when you're walking, your"
+  ],
+  [
+   783.9,
+   "future position depends entirely on your"
+  ],
+  [
+   786.4,
+   "current position plus which direction"
+  ],
+  [
+   788.5,
+   "you step next. Everything else before"
+  ],
+  [
+   790.9,
+   "that point didn't really matter. So, the"
+  ],
+  [
+   793.2,
+   "Markov head in D-Spark only looks at the"
+  ],
+  [
+   796.4,
+   "immediately preceding word to adjust the"
+  ],
+  [
+   799.0,
+   "probabilities for the next word. In"
+  ],
+  [
+   801.0,
+   "other words, it looks at the previous"
+  ],
+  [
+   802.6,
+   "word to guide what the next word would"
+  ],
+  [
+   804.7,
+   "likely be. And it turns out that adding"
+  ],
+  [
+   807.0,
+   "this Markov mechanism fixes the suffix"
+  ],
+  [
+   809.5,
+   "decay problem we had before. All right,"
+  ],
+  [
+   812.0,
+   "so it seems like a good fix, but you"
+  ],
+  [
+   814.1,
+   "might be wondering if we add this extra"
+  ],
+  [
+   816.4,
+   "component and make it sequential,"
+  ],
+  [
+   818.4,
+   "wouldn't it slow things down by a lot?"
+  ],
+  [
+   821.0,
+   "Well, the cracked team at Deep Seek used"
+  ],
+  [
+   823.1,
+   "a technique called low-rank"
+  ],
+  [
+   824.7,
+   "factorization. It's too technical for"
+  ],
+  [
+   826.8,
+   "this video, but it basically compresses"
+  ],
+  [
+   828.8,
+   "the information down and makes the"
+  ],
+  [
+   830.7,
+   "computations extremely fast and"
+  ],
+  [
+   832.9,
+   "efficient. And it turns out that after"
+  ],
+  [
+   834.9,
+   "applying this Markov head with low-rank"
+  ],
+  [
+   837.0,
+   "factorization, then the compute cost is"
+  ],
+  [
+   839.4,
+   "actually quite negligible. In fact,"
+  ],
+  [
+   841.6,
+   "adding this tiny Markov editor only"
+  ],
+  [
+   844.1,
+   "added an additional latency of 0.2 to"
+  ],
+  [
+   847.3,
+   "1.3% of the total generation speed. But"
+  ],
+  [
+   850.7,
+   "the return on this tiny investment is"
+  ],
+  [
+   853.0,
+   "massive. With this, it's now much less"
+  ],
+  [
+   855.9,
+   "error-prone and you can boost the length"
+  ],
+  [
+   857.8,
+   "of a correct draft by up to 30%, which"
+  ],
+  [
+   861.0,
+   "is incredible. In fact, for this new"
+  ],
+  [
+   863.1,
+   "Deep Spark model, even if we make it a"
+  ],
+  [
+   865.4,
+   "shallow two layers, actually outperforms"
+  ],
+  [
+   867.7,
+   "a massive five-layer pure parallel"
+  ],
+  [
+   870.0,
+   "drafter across all benchmarks. It's"
+  ],
+  [
+   872.9,
+   "vastly superior and more efficient and"
+  ],
+  [
+   875.6,
+   "better quality, pretty much solving this"
+  ],
+  [
+   877.9,
+   "drafting intern dilemma. All right, so"
+  ],
+  [
+   880.2,
+   "up to now, we've kind of solved this at"
+  ],
+  [
+   882.5,
+   "least in theory, at least in code. But"
+  ],
+  [
+   884.8,
+   "once we deploy Deep Spark to a real data"
+  ],
+  [
+   887.6,
+   "server, well, that unleashes a ton of"
+  ],
+  [
+   890.1,
+   "new infrastructure problems. You see,"
+  ],
+  [
+   892.3,
+   "this works completely fine if we have"
+  ],
+  [
+   894.1,
+   "just one GP U serving exactly one user."
+  ],
+  [
+   897.4,
+   "This is fairly simple and"
+  ],
+  [
+   898.6,
+   "straightforward. But in a real"
+  ],
+  [
+   900.2,
+   "production setting, you have a data"
+  ],
+  [
+   901.9,
+   "center with multiple GPUs, plus you'll"
+  ],
+  [
+   904.6,
+   "have like thousands of concurrent users"
+  ],
+  [
+   907.1,
+   "all using the same model at the same"
+  ],
+  [
+   909.2,
+   "time. You see, the full AI model, in"
+  ],
+  [
+   911.7,
+   "other words, the boss model, has a"
+  ],
+  [
+   913.4,
+   "strict physical limitation known as the"
+  ],
+  [
+   915.6,
+   "batch capacity. It can only process a"
+  ],
+  [
+   918.4,
+   "set number of tokens at once across all"
+  ],
+  [
+   921.2,
+   "users simultaneously. So, if user A asks"
+  ],
+  [
+   924.2,
+   "a question, the system sends a draft"
+  ],
+  [
+   926.7,
+   "from the intern model to the boss model"
+  ],
+  [
+   928.6,
+   "to verify. And this draft consumes a"
+  ],
+  [
+   931.0,
+   "percentage of the total compute pie. If"
+  ],
+  [
+   933.6,
+   "the draft for user A was a bad guess and"
+  ],
+  [
+   936.2,
+   "the boss rejects it halfway, well, all"
+  ],
+  [
+   938.5,
+   "of this compute is essentially wasted."
+  ],
+  [
+   940.7,
+   "If the draft is long and contains a ton"
+  ],
+  [
+   942.6,
+   "of errors, not only does this waste the"
+  ],
+  [
+   944.7,
+   "boss model's batch capacity, but it also"
+  ],
+  [
+   947.2,
+   "wastes the intern's compute, plus it"
+  ],
+  [
+   949.4,
+   "also adds latency while the other users'"
+  ],
+  [
+   951.9,
+   "queries are held in queue. So, it goes"
+  ],
+  [
+   954.4,
+   "without saying, sending bad drafts to"
+  ],
+  [
+   956.4,
+   "the boss model wastes compute and hurts"
+  ],
+  [
+   958.7,
+   "everyone else on the server. You want to"
+  ],
+  [
+   960.8,
+   "avoid sending as many bad drafts as"
+  ],
+  [
+   963.3,
+   "possible. Now, to fix this, you might be"
+  ],
+  [
+   965.4,
+   "thinking, maybe we can just make the"
+  ],
+  [
+   967.1,
+   "drafts shorter so that we don't waste"
+  ],
+  [
+   968.8,
+   "capacity, right? And shorter drafts tend"
+  ],
+  [
+   971.0,
+   "to contain fewer errors, especially near"
+  ],
+  [
+   973.6,
+   "the ends. Well, actually, that would be"
+  ],
+  [
+   975.7,
+   "inefficient in the opposite direction."
+  ],
+  [
+   977.5,
+   "You see, the point of making drafts in"
+  ],
+  [
+   979.0,
+   "the first place is for the generation to"
+  ],
+  [
+   981.2,
+   "run faster. And the longer the draft,"
+  ],
+  [
+   983.3,
+   "the faster it can generate the output."
+  ],
+  [
+   985.6,
+   "So, here's the trick that DeepSeek"
+  ],
+  [
+   987.4,
+   "proposed. The length of the draft should"
+  ],
+  [
+   989.8,
+   "actually be based on context. If the"
+  ],
+  [
+   992.2,
+   "context is about content that's very"
+  ],
+  [
+   994.2,
+   "predictable, for example, answering a"
+  ],
+  [
+   996.2,
+   "math or coding problem, the draft length"
+  ],
+  [
+   998.6,
+   "can be longer because the answer is very"
+  ],
+  [
+   1001.0,
+   "deterministic. It's less likely for the"
+  ],
+  [
+   1003.2,
+   "intern model to get the draft wrong."
+  ],
+  [
+   1005.2,
+   "But, if the context is open-ended, for"
+  ],
+  [
+   1007.3,
+   "example, if it was prompted to write a"
+  ],
+  [
+   1009.5,
+   "creative story, then it's really easy"
+  ],
+  [
+   1011.9,
+   "for this draft to contain a ton of wrong"
+  ],
+  [
+   1014.1,
+   "words, or in other words, a ton of words"
+  ],
+  [
+   1015.8,
+   "that the boss model would reject because"
+  ],
+  [
+   1018.5,
+   "there could be so many possibilities of"
+  ],
+  [
+   1020.3,
+   "answering this. So, in this context, the"
+  ],
+  [
+   1022.7,
+   "draft length should be shorter or cut"
+  ],
+  [
+   1024.9,
+   "early. Now, how do we do this? The"
+  ],
+  [
+   1027.0,
+   "system needs a kind of dynamic traffic"
+  ],
+  [
+   1029.6,
+   "cop. It needs to look at the context and"
+  ],
+  [
+   1032.1,
+   "dynamically decide how long the draft"
+  ],
+  [
+   1034.2,
+   "should be or when to end it early. In"
+  ],
+  [
+   1036.8,
+   "fact, we need a mechanism that can cut"
+  ],
+  [
+   1038.8,
+   "the draft writing early if it detects"
+  ],
+  [
+   1041.0,
+   "that it's likely to make a mistake at"
+  ],
+  [
+   1043.2,
+   "that point. That way, it won't waste"
+  ],
+  [
+   1045.2,
+   "compute generating more stuff that the"
+  ],
+  [
+   1047.1,
+   "boss model would likely reject. So, the"
+  ],
+  [
+   1049.6,
+   "DeepSeek team also added a specialized"
+  ],
+  [
+   1052.2,
+   "lightweight module called the confidence"
+  ],
+  [
+   1054.5,
+   "head. This is attached directly to the"
+  ],
+  [
+   1057.2,
+   "drafter or the intern model. For every"
+  ],
+  [
+   1059.5,
+   "word that it generates, the head also"
+  ],
+  [
+   1061.6,
+   "outputs a confidence score ranging from"
+  ],
+  [
+   1063.5,
+   "zero to one. Zero would mean it's"
+  ],
+  [
+   1065.6,
+   "completely guessing and it's not sure if"
+  ],
+  [
+   1067.6,
+   "it's the right word, whereas one would"
+  ],
+  [
+   1070.2,
+   "means it's 100% certain that this is the"
+  ],
+  [
+   1072.5,
+   "right word. This is the word that the"
+  ],
+  [
+   1074.4,
+   "boss model would also write. And to make"
+  ],
+  [
+   1076.6,
+   "this work, they added a simple rule. If"
+  ],
+  [
+   1079.0,
+   "the word is above a threshold, let's say"
+  ],
+  [
+   1081.2,
+   "above a confidence score of 0.6, then"
+  ],
+  [
+   1084.2,
+   "keep going. If any word is below that"
+  ],
+  [
+   1086.7,
+   "threshold, then you end the draft"
+  ],
+  [
+   1088.2,
+   "writing immediately and you stop wasting"
+  ],
+  [
+   1090.3,
+   "compute. You only send that portion of"
+  ],
+  [
+   1092.7,
+   "the draft to the boss model for review."
+  ],
+  [
+   1095.2,
+   "And after implementing this and testing"
+  ],
+  [
+   1096.8,
+   "it out, the results were staggering."
+  ],
+  [
+   1099.1,
+   "After using this confidence threshold,"
+  ],
+  [
+   1101.1,
+   "the acceptance rate from the boss model"
+  ],
+  [
+   1103.5,
+   "jumped up from a dismal 45.7%"
+  ],
+  [
+   1106.8,
+   "to a crazy 96%."
+  ],
+  [
+   1109.6,
+   "In other words, now the drafts are much"
+  ],
+  [
+   1111.6,
+   "more likely to be accepted by the boss"
+  ],
+  [
+   1113.9,
+   "model. Therefore, we're wasting way less"
+  ],
+  [
+   1116.5,
+   "compute. Let's trace the logic of this"
+  ],
+  [
+   1118.9,
+   "improvement. Let's say the AI is"
+  ],
+  [
+   1120.6,
+   "attempting to write a creative story."
+  ],
+  [
+   1122.6,
+   "Because it's so open-ended, the draft it"
+  ],
+  [
+   1125.0,
+   "writes starts to have very low"
+  ],
+  [
+   1126.4,
+   "confidence early on. Let's say by the"
+  ],
+  [
+   1128.3,
+   "fourth or fifth word. At that point,"
+  ],
+  [
+   1130.4,
+   "based on the current mechanism, the"
+  ],
+  [
+   1132.5,
+   "system terminates the draft because its"
+  ],
+  [
+   1134.5,
+   "prediction is weak. The intern is not"
+  ],
+  [
+   1136.8,
+   "really confident if it continues writing"
+  ],
+  [
+   1138.4,
+   "the draft whether the boss model would"
+  ],
+  [
+   1140.4,
+   "actually accept it. And conversely,"
+  ],
+  [
+   1142.4,
+   "let's say the AI is trying to solve a"
+  ],
+  [
+   1144.2,
+   "math or coding problem. In this case,"
+  ],
+  [
+   1146.4,
+   "the answer is much more deterministic."
+  ],
+  [
+   1148.4,
+   "And when it's writing the draft, it's"
+  ],
+  [
+   1150.0,
+   "very confident throughout its"
+  ],
+  [
+   1151.6,
+   "prediction. Its confidence values are"
+  ],
+  [
+   1153.5,
+   "almost always above the threshold. So,"
+  ],
+  [
+   1156.0,
+   "the mechanism doesn't have to cut the"
+  ],
+  [
+   1157.6,
+   "draft early. The draft can be longer in"
+  ],
+  [
+   1160.0,
+   "this case, and therefore, the generation"
+  ],
+  [
+   1162.0,
+   "can be faster. So, this is a mechanism"
+  ],
+  [
+   1164.5,
+   "that can automatically decide how much"
+  ],
+  [
+   1166.6,
+   "to speed up the generation while"
+  ],
+  [
+   1168.2,
+   "maintaining good quality and avoiding"
+  ],
+  [
+   1170.8,
+   "wasting any compute. But, that's not"
+  ],
+  [
+   1173.2,
+   "all. You see, the genius of this design"
+  ],
+  [
+   1175.7,
+   "is that it's also hardware aware. It"
+  ],
+  [
+   1178.5,
+   "looks at all active requests, gathers"
+  ],
+  [
+   1180.9,
+   "the confidence of all these drafts, and"
+  ],
+  [
+   1182.9,
+   "then compares them against something"
+  ],
+  [
+   1184.3,
+   "called an SBS curve. This is basically a"
+  ],
+  [
+   1187.1,
+   "chart showing how GPU speed changes"
+  ],
+  [
+   1189.8,
+   "depending on the batch size. You see,"
+  ],
+  [
+   1192.0,
+   "smaller drafts process quickly and are"
+  ],
+  [
+   1194.0,
+   "easier on the GPU, but larger drafts"
+  ],
+  [
+   1196.6,
+   "slow down the GPU, which could affect"
+  ],
+  [
+   1199.1,
+   "other concurrent users. Well, the"
+  ],
+  [
+   1201.1,
+   "mechanism also monitors current GPU load"
+  ],
+  [
+   1204.4,
+   "and decides in real time the length of"
+  ],
+  [
+   1206.7,
+   "the drafts it accepts. This ensures the"
+  ],
+  [
+   1209.4,
+   "best possible trade-off between speed"
+  ],
+  [
+   1211.6,
+   "and hardware performance. During"
+  ],
+  [
+   1213.5,
+   "off-peak hours, for example, when there"
+  ],
+  [
+   1215.5,
+   "are relatively few users, the system"
+  ],
+  [
+   1217.9,
+   "notices that it has spare GPU capacity,"
+  ],
+  [
+   1220.8,
+   "so it loosens up, letting the draft"
+  ],
+  [
+   1222.7,
+   "model guess more words at once. This"
+  ],
+  [
+   1225.3,
+   "uses the extra available power to make"
+  ],
+  [
+   1227.7,
+   "each response faster for users. But,"
+  ],
+  [
+   1230.2,
+   "during busy hours, it senses the added"
+  ],
+  [
+   1232.7,
+   "strain. GPU capacity becomes low, so it"
+  ],
+  [
+   1236.0,
+   "shortens how many words the draft model"
+  ],
+  [
+   1237.8,
+   "is allowed to guess. Individual"
+  ],
+  [
+   1240.1,
+   "responses do get a bit slower, but this"
+  ],
+  [
+   1241.8,
+   "protects the system as a whole from"
+  ],
+  [
+   1243.9,
+   "slowing down or crashing under load. So,"
+  ],
+  [
+   1246.7,
+   "we have assembled the pieces. We have a"
+  ],
+  [
+   1249.0,
+   "fast hybrid intern generating drafts. We"
+  ],
+  [
+   1252.0,
+   "have a confidence head evaluating the"
+  ],
+  [
+   1254.7,
+   "output of the draft and deciding when it"
+  ],
+  [
+   1257.0,
+   "should be cut off. We also have an"
+  ],
+  [
+   1258.8,
+   "algorithm that looks at the GPU load in"
+  ],
+  [
+   1261.0,
+   "real time to automatically adjust the"
+  ],
+  [
+   1263.3,
+   "drafts that it receives. This is a"
+  ],
+  [
+   1265.7,
+   "completely organic and self-regulating"
+  ],
+  [
+   1268.5,
+   "engine. It's a beautifully designed"
+  ],
+  [
+   1270.6,
+   "optimization for the entire stack, from"
+  ],
+  [
+   1273.3,
+   "software to hardware, as expected from"
+  ],
+  [
+   1275.9,
+   "the Deep Seek team. And if we look at"
+  ],
+  [
+   1277.8,
+   "the results in production, it's"
+  ],
+  [
+   1279.7,
+   "extremely impressive. If you compare"
+  ],
+  [
+   1282.0,
+   "this new D Spark method against Deep"
+  ],
+  [
+   1284.3,
+   "Seek's previous MTP system, which only"
+  ],
+  [
+   1287.1,
+   "predicts one word or token at a time,"
+  ],
+  [
+   1289.8,
+   "you can see that this new D Spark"
+  ],
+  [
+   1291.6,
+   "delivers a 60 to 85% increase in"
+  ],
+  [
+   1294.7,
+   "generation speed without any loss in"
+  ],
+  [
+   1297.1,
+   "quality. That's the key here. We're"
+  ],
+  [
+   1299.4,
+   "essentially getting faster speeds"
+  ],
+  [
+   1301.0,
+   "without any sacrifice in quality. In"
+  ],
+  [
+   1303.6,
+   "fact, get this. If the researchers set a"
+  ],
+  [
+   1305.8,
+   "fixed rule saying that every user must"
+  ],
+  [
+   1308.6,
+   "get at least 120 tokens per second, then"
+  ],
+  [
+   1312.0,
+   "the old MTP system broke down fast. It"
+  ],
+  [
+   1314.8,
+   "could only serve a small number of users"
+  ],
+  [
+   1317.0,
+   "before it crashed because the software"
+  ],
+  [
+   1319.1,
+   "and hardware were just not optimized. On"
+  ],
+  [
+   1321.5,
+   "the other hand, D Spark avoided this"
+  ],
+  [
+   1323.8,
+   "because it's smarter about resource use."
+  ],
+  [
+   1326.4,
+   "It knows when to use longer drafts or"
+  ],
+  [
+   1328.8,
+   "when to end a draft early to save GPU"
+  ],
+  [
+   1331.6,
+   "power. As a result, it could achieve an"
+  ],
+  [
+   1334.4,
+   "almost 700%"
+  ],
+  [
+   1336.4,
+   "higher total system output, which is an"
+  ],
+  [
+   1339.0,
+   "insane improvement. And again, all of"
+  ],
+  [
+   1341.3,
+   "this did not affect output quality. In"
+  ],
+  [
+   1343.8,
+   "fact, because of this dynamic traffic"
+  ],
+  [
+   1345.9,
+   "cop system, remember this is the"
+  ],
+  [
+   1347.5,
+   "mechanism that allows D Spark to adjust"
+  ],
+  [
+   1349.8,
+   "itself automatically, it can now handle"
+  ],
+  [
+   1352.1,
+   "combinations of speed and user capacity"
+  ],
+  [
+   1355.2,
+   "that weren't possible on the same"
+  ],
+  [
+   1357.0,
+   "hardware before. You can see this new D"
+  ],
+  [
+   1359.7,
+   "Spark method is able to process way more"
+  ],
+  [
+   1362.3,
+   "data even as the number of concurrent"
+  ],
+  [
+   1364.9,
+   "requests from users increases. So, in a"
+  ],
+  [
+   1367.8,
+   "nutshell, that is the D Spark system by"
+  ],
+  [
+   1370.4,
+   "Deep Seek. When you don't have unlimited"
+  ],
+  [
+   1372.9,
+   "GPUs, unlimited money, or unlimited"
+  ],
+  [
+   1375.1,
+   "people, you're forced to be clever. And"
+  ],
+  [
+   1377.5,
+   "D Spark is a perfect example of this"
+  ],
+  [
+   1379.8,
+   "clever engineering. They solved a"
+  ],
+  [
+   1381.7,
+   "problem that the industry assumed was"
+  ],
+  [
+   1383.6,
+   "not solvable. And from that, they were"
+  ],
+  [
+   1385.4,
+   "able to significantly increase the speed"
+  ],
+  [
+   1388.2,
+   "and output of AI models without"
+  ],
+  [
+   1390.6,
+   "affecting quality. And that's what makes"
+  ],
+  [
+   1392.7,
+   "these publications from DeepSeek so"
+  ],
+  [
+   1394.8,
+   "fascinating to read. Their ingenuity is"
+  ],
+  [
+   1397.4,
+   "just out of this world. And as always,"
+  ],
+  [
+   1399.7,
+   "they've released the code to this"
+  ],
+  [
+   1401.4,
+   "already. So, I'll link to this GitHub"
+  ],
+  [
+   1403.8,
+   "repo in the description below, which"
+  ],
+  [
+   1405.5,
+   "contains instructions and the code to"
+  ],
+  [
+   1408.0,
+   "run DeepSpark. Plus, this is released"
+  ],
+  [
+   1410.7,
+   "under a very permissive MIT license."
+  ],
+  [
+   1413.4,
+   "It's awesome that the DeepSeek team is"
+  ],
+  [
+   1415.6,
+   "willing to reveal the details to this,"
+  ],
+  [
+   1417.9,
+   "especially all this infrastructure stuff"
+  ],
+  [
+   1419.9,
+   "on how to actually deploy this to a data"
+  ],
+  [
+   1422.7,
+   "center and run it efficiently. This is"
+  ],
+  [
+   1425.2,
+   "incredibly valuable information, and"
+  ],
+  [
+   1427.5,
+   "it's often top secret for the closed"
+  ],
+  [
+   1429.6,
+   "labs out there. These are like industry"
+  ],
+  [
+   1431.5,
+   "secrets, which the closed labs"
+  ],
+  [
+   1433.3,
+   "definitely don't want you or any"
+  ],
+  [
+   1434.9,
+   "competitor to know about. But here,"
+  ],
+  [
+   1436.9,
+   "DeepSeek is revealing all these details."
+  ],
+  [
+   1439.0,
+   "Plus, the awesome thing is this"
+  ],
+  [
+   1440.9,
+   "DeepSpark mechanism has already been"
+  ],
+  [
+   1443.2,
+   "implemented into their latest DeepSeek"
+  ],
+  [
+   1445.7,
+   "V4 model. So, I'll link to this Hugging"
+  ],
+  [
+   1447.9,
+   "Face page in the description below,"
+  ],
+  [
+   1449.8,
+   "where you can download the latest"
+  ],
+  [
+   1451.9,
+   "DeepSeek model with DeepSpark"
+  ],
+  [
+   1454.2,
+   "implemented. And in theory, this should"
+  ],
+  [
+   1456.2,
+   "run even faster and more efficiently"
+  ],
+  [
+   1458.4,
+   "compared to the previous version, which"
+  ],
+  [
+   1460.3,
+   "by the way, is already insanely fast and"
+  ],
+  [
+   1462.7,
+   "cheap. This is the fastest and most"
+  ],
+  [
+   1465.0,
+   "efficient frontier model out there. But"
+  ],
+  [
+   1467.6,
+   "they just made it even faster. Anyway,"
+  ],
+  [
+   1469.5,
+   "this is one of the more technical papers"
+  ],
+  [
+   1471.4,
+   "I reviewed so far on my channel. So,"
+  ],
+  [
+   1473.6,
+   "hopefully I made it easy for you to"
+  ],
+  [
+   1475.5,
+   "digest. In fact, the paper is jam-packed"
+  ],
+  [
+   1477.9,
+   "with a ton of additional technical"
+  ],
+  [
+   1479.6,
+   "details, which I didn't have time to"
+  ],
+  [
+   1481.4,
+   "cover. So, if you're interested in"
+  ],
+  [
+   1483.1,
+   "digging deeper, I'll link to this"
+  ],
+  [
+   1485.1,
+   "original paper in the description below"
+  ],
+  [
+   1487.1,
+   "as well. Let me know in the comments"
+  ],
+  [
+   1488.9,
+   "what you think of this. As always, I"
+  ],
+  [
+   1491.0,
+   "will be on the lookout for the top AI"
+  ],
+  [
+   1493.3,
+   "news and tools to share with you. So, if"
+  ],
+  [
+   1495.9,
+   "you enjoyed this video, remember to"
+  ],
+  [
+   1497.7,
+   "like, share, subscribe, and stay tuned"
+  ],
+  [
+   1499.9,
+   "for more content. Also, there's just so"
+  ],
+  [
+   1502.4,
+   "much happening in the world of AI every"
+  ],
+  [
+   1504.2,
+   "week. I can't possibly cover everything"
+  ],
+  [
+   1506.6,
+   "on my YouTube channel. So, to really"
+  ],
+  [
+   1508.9,
+   "stay up-to-date with all that's going on"
+  ],
+  [
+   1511.3,
+   "in AI, be sure to subscribe to my free"
+  ],
+  [
+   1514.2,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1516.1,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1518.1,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1520.1,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "dSpark paper",
    "links": [
     "https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf"
    ],
-   "start": null,
-   "end": null,
+   "start": 55,
+   "end": 130,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Now, this is quite a technical paper, but as always, I'll break it down and make it easy to understand for everyone. Let's jump right in. First of all, if you haven't heard of DeepSeek, this is a small Chinese lab that's incredibly resource-constrained. They have like 20 times fewer employees than OpenAI. Heck, they don't even have access to the top Nvidia GPUs out there. So, they're incredibly limited in terms of compute. But the team is simply brilliant and relentless. In fact, they've already built one of the most intelligent and efficient open-source models out there, DeepSeek V4. Not only did they release the model, but they were also generous enough to reveal all the details on how this works. In fact, if you want to learn more about this, I highly recommend this video where I do a deep dive on DeepSeek V4. Anyway, because of their situation, because they are severely limited by resources, they can't just keep building bigger and bigger models. They have to be laser-focused on making them as efficient as possible. And that's why the publications from DeepSeek are so interesting. It's not just about brute force, but about smarter design. And a few days ago, they released a new system called DeepSpark. This claims to speed up AI models and increase their output"
   },
   {
    "name": "dSpark code",
    "links": [
     "https://github.com/deepseek-ai/DeepSpec/"
    ],
-   "start": null,
-   "end": null,
+   "start": 879,
+   "end": 954,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Up to now, we've kind of solved this at least in theory, at least in code. But once we deploy Deep Spark to a real data server, well, that unleashes a ton of new infrastructure problems. You see, this works completely fine if we have just one GP U serving exactly one user. This is fairly simple and straightforward. But in a real production setting, you have a data center with multiple GPUs, plus you'll have like thousands of concurrent users all using the same model at the same time. You see, the full AI model, in other words, the boss model, has a strict physical limitation known as the batch capacity. It can only process a set number of tokens at once across all users simultaneously. So, if user A asks a question, the system sends a draft from the intern model to the boss model to verify. And this draft consumes a percentage of the total compute pie. If the draft for user A was a bad guess and the boss rejects it halfway, well, all of this compute is essentially wasted. If the draft is long and contains a ton of errors, not only does this waste the boss model's batch capacity, but it also wastes the intern's compute, plus it also adds latency while the other users' queries are held in queue. So, it goes without saying, sending bad drafts to"
   },
   {
    "name": "Deepseek with dSpark",
    "links": [
     "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-DSpark"
    ],
-   "start": null,
-   "end": null,
+   "start": 28,
+   "end": 103,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "But the genius team at DeepSeek did it again. They found a way to push AI systems to more than six times the output capacity and speed things up by over 80% without any loss in quality. This seems impossible because usually there's a trade-off between speed and quality. You can't really have both at the same time, but surprisingly DeepSeek was able to pull this off. In this video, we're going to go over this breakthrough and the clever engineering behind it. Now, this is quite a technical paper, but as always, I'll break it down and make it easy to understand for everyone. Let's jump right in. First of all, if you haven't heard of DeepSeek, this is a small Chinese lab that's incredibly resource-constrained. They have like 20 times fewer employees than OpenAI. Heck, they don't even have access to the top Nvidia GPUs out there. So, they're incredibly limited in terms of compute. But the team is simply brilliant and relentless. In fact, they've already built one of the most intelligent and efficient open-source models out there, DeepSeek V4. Not only did they release the model, but they were also generous enough to reveal all the details on how this works. In fact, if you want to learn more about this, I highly recommend this video where I do a deep"
   },
   {
    "name": "Deepseek v4 explainer",
    "links": [
     "https://youtu.be/XJUpuOBpT-4"
    ],
-   "start": null,
-   "end": null,
+   "start": 28,
+   "end": 103,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "But the genius team at DeepSeek did it again. They found a way to push AI systems to more than six times the output capacity and speed things up by over 80% without any loss in quality. This seems impossible because usually there's a trade-off between speed and quality. You can't really have both at the same time, but surprisingly DeepSeek was able to pull this off. In this video, we're going to go over this breakthrough and the clever engineering behind it. Now, this is quite a technical paper, but as always, I'll break it down and make it easy to understand for everyone. Let's jump right in. First of all, if you haven't heard of DeepSeek, this is a small Chinese lab that's incredibly resource-constrained. They have like 20 times fewer employees than OpenAI. Heck, they don't even have access to the top Nvidia GPUs out there. So, they're incredibly limited in terms of compute. But the team is simply brilliant and relentless. In fact, they've already built one of the most intelligent and efficient open-source models out there, DeepSeek V4. Not only did they release the model, but they were also generous enough to reveal all the details on how this works. In fact, if you want to learn more about this, I highly recommend this video where I do a deep"
   },
   {
    "name": "How AI models work",
    "links": [
     "https://youtu.be/U2hZFMVNSE0"
    ],
-   "start": null,
-   "end": null,
+   "start": 0,
+   "end": 75,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "If you've been working with AI models, especially with agents that are doing some really challenging or long tasks, they take quite a while to process and generate your answer. It sometimes takes a painfully long time to wait for it to generate a response or finish a task. But what if that wait basically disappeared? What if instead of watching a loading spinner, you got your answer back almost instantly? And what if this speed boost didn't cost you anything in quality? No shortcuts or dumbed-down answers. This seems way too good to be true, right? But the genius team at DeepSeek did it again. They found a way to push AI systems to more than six times the output capacity and speed things up by over 80% without any loss in quality. This seems impossible because usually there's a trade-off between speed and quality. You can't really have both at the same time, but surprisingly DeepSeek was able to pull this off. In this video, we're going to go over this breakthrough and the clever engineering behind it. Now, this is quite a technical paper, but as always, I'll break it down and make it easy to understand for everyone. Let's jump right in. First of all, if you haven't heard of DeepSeek, this is a small Chinese lab that's incredibly resource-constrained. They have like 20 times fewer employees than OpenAI. Heck,"
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797676382,
+  "results": [
+   {
+    "does": "Research paper introducing dSpark, DeepSeek's speculative decoding method that boosts AI output capacity over six times and speeds inference by over 80% without quality loss.",
+    "said": "Says it's quite a technical paper but he'll break it down; DeepSeek is a resource-constrained Chinese lab with ~20x fewer employees than OpenAI and no top Nvidia GPUs, so its publications focus on efficiency.",
+    "category": "Research & Science",
+    "tags": [
+     "speculative decoding",
+     "llm inference",
+     "speedup",
+     "deepseek",
+     "research paper",
+     "efficiency"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Full-stack codebase for training and evaluating draft models for speculative decoding, including data prep utilities, draft model implementations, training code, and evaluation scripts.",
+    "said": "Says deploying dSpark to a real data server unleashes infrastructure problems: one GPU serving one user works fine, but production data centers with multiple GPUs and thousands of concurrent users hit the boss model's batch capacity, and rejected or error-filled drafts waste compute.",
+    "category": "Research & Science",
+    "tags": [
+     "speculative decoding",
+     "draft models",
+     "training",
+     "evaluation",
+     "deepseek",
+     "codebase"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "DeepSeek V4 Pro with dSpark: a 1.7-trillion-parameter text generation model that uses dSpark speculative decoding to speed up output.",
+    "said": "Says DeepSeek pushed AI systems to more than six times the output capacity and over 80% faster without any loss in quality, defying the usual speed-quality trade-off; the video covers this breakthrough and its clever engineering.",
+    "category": "LLM & Chat",
+    "tags": [
+     "text generation",
+     "llm",
+     "1.7t parameters",
+     "speculative decoding",
+     "deepseek",
+     "open weights"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "YouTube deep-dive video explaining DeepSeek V4, DeepSeek's open-source LLM, covering how the model works and all released details.",
+    "said": "Says he highly recommends this video where he does a deep dive on DeepSeek V4, one of the most intelligent and efficient open-source models, which revealed all details on how it works.",
+    "category": "LLM & Chat",
+    "tags": [
+     "deepseek v4",
+     "llm",
+     "explainer",
+     "deep dive",
+     "open source",
+     "tutorial"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Educational YouTube video explaining how AI models generate answers, why agents on long tasks take painfully long, and how instant speed boosts without quality loss work.",
+    "said": "Says AI models, especially agents on challenging long tasks, take painfully long to generate responses or finish tasks; asks what if the wait disappeared with instant answers and no quality cost, which DeepSeek pulled off with six times output capacity and over 80% speedup.",
+    "category": "Other",
+    "tags": [
+     "ai models",
+     "explainer",
+     "agents",
+     "latency",
+     "speed",
+     "tutorial"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

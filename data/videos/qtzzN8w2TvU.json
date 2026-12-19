@@ -114,8 +114,4401 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/qtzzN8w2TvU/hqdefault.jpg",
  "view_count": 158856,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane."
+  ],
+  [
+   6.6,
+   "Your full-body waifu is finally here."
+  ],
+  [
+   9.5,
+   "This Chinese food delivery company just"
+  ],
+  [
+   11.4,
+   "trained a frontier model without any"
+  ],
+  [
+   13.6,
+   "Nvidia GPUs, which is a huge deal."
+  ],
+  [
+   16.1,
+   "Claude Fable 5 is back. It's now"
+  ],
+  [
+   18.6,
+   "available globally, but it does have"
+  ],
+  [
+   20.7,
+   "some additional nerfing, which you need"
+  ],
+  [
+   22.6,
+   "to be aware of. Google released some"
+  ],
+  [
+   24.6,
+   "super efficient image and video models."
+  ],
+  [
+   27.2,
+   "We have a new AI that can understand"
+  ],
+  [
+   28.8,
+   "sheet music. This AI can edit videos in"
+  ],
+  [
+   31.5,
+   "real time. Meta released an AI that can"
+  ],
+  [
+   33.8,
+   "turn your thoughts into text, so now you"
+  ],
+  [
+   36.0,
+   "can just type by thinking. We have some"
+  ],
+  [
+   37.8,
+   "new ways to speed up image models by"
+  ],
+  [
+   39.8,
+   "over 20 times. This AI can turn a photo"
+  ],
+  [
+   42.6,
+   "into a full physically accurate 3D"
+  ],
+  [
+   44.8,
+   "simulation. We have some really useful"
+  ],
+  [
+   47.0,
+   "AI systems for robotics and a lot more."
+  ],
+  [
+   50.0,
+   "So, let's jump right in. First up, we"
+  ],
+  [
+   52.5,
+   "have a really interesting AI called"
+  ],
+  [
+   54.6,
+   "MuseViT."
+  ],
+  [
+   56.2,
+   "This is basically an AI model for"
+  ],
+  [
+   58.2,
+   "reading sheet music. Now, this might"
+  ],
+  [
+   60.2,
+   "sound very at first, but it's actually a"
+  ],
+  [
+   62.8,
+   "really important missing piece. You see,"
+  ],
+  [
+   65.0,
+   "we already have AI models for images,"
+  ],
+  [
+   67.5,
+   "text, speech, and video, but a page of"
+  ],
+  [
+   69.9,
+   "sheet music isn't just image. It also"
+  ],
+  [
+   72.3,
+   "has info about symbols, timing, pitch,"
+  ],
+  [
+   75.1,
+   "staff lines, spacing, and structure. And"
+  ],
+  [
+   77.5,
+   "a normal vision model doesn't really"
+  ],
+  [
+   79.2,
+   "understand all these relationships"
+  ],
+  [
+   81.2,
+   "properly. So, this is actually a really"
+  ],
+  [
+   83.1,
+   "hard task for an AI model, but MuseViT"
+  ],
+  [
+   86.1,
+   "is able to take sheet music like this"
+  ],
+  [
+   88.4,
+   "and understand everything. In fact, if"
+  ],
+  [
+   90.5,
+   "you compare MuseViT against other vision"
+  ],
+  [
+   93.4,
+   "models, you can see that MuseViT is"
+  ],
+  [
+   95.4,
+   "definitely way better in terms of"
+  ],
+  [
+   97.2,
+   "recognizing and classifying sheet music."
+  ],
+  [
+   99.8,
+   "And the way they trained this is very"
+  ],
+  [
+   101.2,
+   "interesting. They trained it on 9.7"
+  ],
+  [
+   104.0,
+   "million pages of sheet music covering"
+  ],
+  [
+   106.8,
+   "around 400,000 musical works. And what"
+  ],
+  [
+   109.9,
+   "they did was they actually masked out"
+  ],
+  [
+   112.3,
+   "parts of the original sheet music, so"
+  ],
+  [
+   114.3,
+   "you get something like this, and the AI"
+  ],
+  [
+   116.6,
+   "model during training basically needs to"
+  ],
+  [
+   118.4,
+   "learn how to reconstruct this sheet"
+  ],
+  [
+   120.0,
+   "music from this back into this. And over"
+  ],
+  [
+   123.4,
+   "time, from learning how to fill in the"
+  ],
+  [
+   125.9,
+   "missing blanks, it also understands the"
+  ],
+  [
+   127.9,
+   "structure of sheet music and notation"
+  ],
+  [
+   130.4,
+   "and the symbols and how everything"
+  ],
+  [
+   131.8,
+   "works. At the top here, they have"
+  ],
+  [
+   133.4,
+   "released the model to this. So, if you"
+  ],
+  [
+   135.4,
+   "click on this link and you scroll down,"
+  ],
+  [
+   137.4,
+   "here it contains all the instructions on"
+  ],
+  [
+   139.4,
+   "how to run this on your computer. Note"
+  ],
+  [
+   141.6,
+   "that this vision model is fairly tiny at"
+  ],
+  [
+   144.2,
+   "less than 5 100 MB in size. So, you"
+  ],
+  [
+   146.5,
+   "should be able to run this on most"
+  ],
+  [
+   147.9,
+   "consumer devices. If you're interested"
+  ],
+  [
+   150.2,
+   "in reading further, I'll link to this"
+  ],
+  [
+   151.9,
+   "main page in the description below. Also"
+  ],
+  [
+   154.4,
+   "this week, Chinese food delivery company"
+  ],
+  [
+   156.8,
+   "Meituan continues to cook. They just"
+  ],
+  [
+   159.6,
+   "released their latest open-source model"
+  ],
+  [
+   162.1,
+   "Long Cat 2.0. And this is a huge deal."
+  ],
+  [
+   165.4,
+   "What's impressive isn't that they've"
+  ],
+  [
+   167.3,
+   "built a frontier model that performs"
+  ],
+  [
+   169.4,
+   "very close to the leading closed models"
+  ],
+  [
+   171.1,
+   "out there, but it's that they trained"
+  ],
+  [
+   172.9,
+   "this entire model without any Nvidia"
+  ],
+  [
+   175.5,
+   "GPUs. It's important to know that for"
+  ],
+  [
+   177.7,
+   "training AI models, Nvidia GPUs are the"
+  ],
+  [
+   180.8,
+   "gold standard. In fact, it's pretty much"
+  ],
+  [
+   182.6,
+   "impossible or undocumented to train a"
+  ],
+  [
+   185.5,
+   "huge model with any other hardware type."
+  ],
+  [
+   188.3,
+   "But here it says the full training run"
+  ],
+  [
+   190.6,
+   "and large-scale deployment were built"
+  ],
+  [
+   193.0,
+   "entirely on AI ASICs super pods. Now, an"
+  ],
+  [
+   196.0,
+   "ASIC is just a specialized chip, in this"
+  ],
+  [
+   198.6,
+   "case for AI. They didn't reveal the"
+  ],
+  [
+   201.2,
+   "brand or the name of these super pods,"
+  ],
+  [
+   203.8,
+   "but there are rumors that these could be"
+  ],
+  [
+   205.7,
+   "Huawei chips. And it's no surprise. I"
+  ],
+  [
+   208.1,
+   "think it's inevitable that China is"
+  ],
+  [
+   210.1,
+   "going to be less reliant on Nvidia chips"
+  ],
+  [
+   212.6,
+   "from the US and instead use their own"
+  ],
+  [
+   215.3,
+   "chips developed domestically for AI"
+  ],
+  [
+   217.3,
+   "training. And Huawei could be a major"
+  ],
+  [
+   219.8,
+   "provider of this. What's even more"
+  ],
+  [
+   222.0,
+   "impressive is that here it says their"
+  ],
+  [
+   223.9,
+   "pre-training had no rollbacks or"
+  ],
+  [
+   226.3,
+   "irrecoverable loss spikes, demonstrating"
+  ],
+  [
+   228.7,
+   "that we have capacity to conduct"
+  ],
+  [
+   230.6,
+   "frontier scale training on alternative"
+  ],
+  [
+   233.0,
+   "hardware platforms. Training huge AI"
+  ],
+  [
+   235.4,
+   "models is actually very unstable. It's"
+  ],
+  [
+   237.7,
+   "not uncommon for the training run to"
+  ],
+  [
+   239.9,
+   "just crash or die due to a loss spike,"
+  ],
+  [
+   242.8,
+   "in which case they would have to roll"
+  ],
+  [
+   244.1,
+   "back to a previous stable version and"
+  ],
+  [
+   246.2,
+   "then keep training again. But here it"
+  ],
+  [
+   247.8,
+   "says that they did not encounter any"
+  ],
+  [
+   249.6,
+   "roll backs or irreversible loss spikes,"
+  ],
+  [
+   252.1,
+   "which is crazy. This signifies that"
+  ],
+  [
+   253.9,
+   "these new specialized AI chips actually"
+  ],
+  [
+   256.6,
+   "run very smoothly for AI training."
+  ],
+  [
+   259.0,
+   "Anyway, back to the specs of this model."
+  ],
+  [
+   261.0,
+   "This is a 1.6 trillion parameter model"
+  ],
+  [
+   264.0,
+   "and this is a mixture of experts models,"
+  ],
+  [
+   265.8,
+   "so think of it as like a team of AI"
+  ],
+  [
+   267.4,
+   "agents working together to help you"
+  ],
+  [
+   269.4,
+   "solve the problem. And when you use it,"
+  ],
+  [
+   271.2,
+   "only 48 billion of these 1.6 trillion"
+  ],
+  [
+   274.1,
+   "parameters are activated. So this makes"
+  ],
+  [
+   276.3,
+   "it quite efficient. And like most"
+  ],
+  [
+   278.5,
+   "frontier models out there, this model is"
+  ],
+  [
+   280.5,
+   "also designed for coding agents and long"
+  ],
+  [
+   283.2,
+   "context work. In fact, if you look at"
+  ],
+  [
+   285.2,
+   "these benchmarks, it's extremely"
+  ],
+  [
+   287.1,
+   "impressive, especially for food delivery"
+  ],
+  [
+   289.2,
+   "company. So in terms of these agentic"
+  ],
+  [
+   291.3,
+   "coding and reasoning benchmarks like"
+  ],
+  [
+   292.9,
+   "Terminal Bench or Gemini"
+  ],
+  [
+   296.7,
+   "3.1 Pro and it's edging pretty close to"
+  ],
+  [
+   299.4,
+   "the top closed models out there"
+  ],
+  [
+   300.9,
+   "including GPT 5.5 and the Claude Opus"
+  ],
+  [
+   304.1,
+   "models. Now this is completely open"
+  ],
+  [
+   305.9,
+   "source and you can link it with any"
+  ],
+  [
+   308.0,
+   "harness or tool out there like Claude"
+  ],
+  [
+   309.9,
+   "Code or Open Claw, Open Code, Hermes,"
+  ],
+  [
+   312.5,
+   "etc. And you can get it to do a ton of"
+  ],
+  [
+   314.5,
+   "things. For example, here we are linking"
+  ],
+  [
+   316.7,
+   "it to Claude Code and getting it to"
+  ],
+  [
+   318.7,
+   "create a PowerPoint presentation. And as"
+  ],
+  [
+   320.8,
+   "you can see, it's able to complete this"
+  ],
+  [
+   322.8,
+   "very well. Or here's an example where we"
+  ],
+  [
+   325.0,
+   "can get it to analyze data. And here we"
+  ],
+  [
+   327.6,
+   "are getting it to code up an entire maze"
+  ],
+  [
+   329.6,
+   "web app. Now at the top of the page,"
+  ],
+  [
+   331.4,
+   "they've released everything already. So"
+  ],
+  [
+   333.2,
+   "if you click on this GitHub repo and you"
+  ],
+  [
+   335.4,
+   "scroll down a bit, here it contains all"
+  ],
+  [
+   337.4,
+   "the instructions on how to download and"
+  ],
+  [
+   339.5,
+   "run this locally on your computer. It"
+  ],
+  [
+   341.7,
+   "even works for MPUs and not just GPUs."
+  ],
+  [
+   344.6,
+   "Everything is released under the MIT"
+  ],
+  [
+   346.4,
+   "license, which is very permissive. Now,"
+  ],
+  [
+   348.5,
+   "if you go on Hugging Face, note that"
+  ],
+  [
+   350.2,
+   "even the FP8 version of Long Chat 2 is"
+  ],
+  [
+   352.6,
+   "over 2 terabytes in size, and that's"
+  ],
+  [
+   354.7,
+   "because this is a huge 1.6 trillion"
+  ],
+  [
+   357.2,
+   "parameter model. So, don't expect this"
+  ],
+  [
+   359.2,
+   "to be able to fit on any consumer GPU."
+  ],
+  [
+   362.0,
+   "You'll need to stack like a ton of"
+  ],
+  [
+   363.8,
+   "enterprise GPUs to run this. However,"
+  ],
+  [
+   366.2,
+   "because this is open weights, I'm sure"
+  ],
+  [
+   368.3,
+   "the community is going to release more"
+  ],
+  [
+   370.0,
+   "quantized versions and unfiltered"
+  ],
+  [
+   371.8,
+   "versions of this in the future, which"
+  ],
+  [
+   373.2,
+   "could potentially fit on consumer"
+  ],
+  [
+   375.2,
+   "devices. For now, if you are interested"
+  ],
+  [
+   377.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   379.0,
+   "main page in the description below. Also"
+  ],
+  [
+   381.2,
+   "this week, we have Live Edit. As the"
+  ],
+  [
+   383.8,
+   "name implies, this can edit videos in"
+  ],
+  [
+   385.8,
+   "real time, allowing users to make"
+  ],
+  [
+   388.0,
+   "changes to the video as it's playing."
+  ],
+  [
+   390.4,
+   "So, here are some examples for your"
+  ],
+  [
+   392.1,
+   "reference. This just takes any reference"
+  ],
+  [
+   394.3,
+   "video plus a prompt with instructions on"
+  ],
+  [
+   397.0,
+   "how you want to edit the video, and"
+  ],
+  [
+   399.0,
+   "it'll pull this off in real time. Here"
+  ],
+  [
+   401.0,
+   "it says it can edit videos at a speed of"
+  ],
+  [
+   403.2,
+   "almost 13 frames per second. And as you"
+  ],
+  [
+   405.8,
+   "can see from these examples, it's very"
+  ],
+  [
+   407.6,
+   "versatile. You can do a ton of things"
+  ],
+  [
+   409.5,
+   "from replacing clothing to changing the"
+  ],
+  [
+   411.6,
+   "weather, removing objects, or changing"
+  ],
+  [
+   413.6,
+   "the style and composition of certain"
+  ],
+  [
+   415.6,
+   "objects. The key here is that it adapts"
+  ],
+  [
+   418.3,
+   "a regular video model into a causal"
+  ],
+  [
+   420.4,
+   "chunk-wise streaming setup, which means"
+  ],
+  [
+   422.6,
+   "it can process frames in small chunks"
+  ],
+  [
+   425.0,
+   "instead of needing the whole video at"
+  ],
+  [
+   426.8,
+   "once. And that's how you can essentially"
+  ],
+  [
+   428.6,
+   "just stream a video into it and get it"
+  ],
+  [
+   430.6,
+   "to edit it in real time. Now, at the top"
+  ],
+  [
+   433.1,
+   "of the page, they have released a code"
+  ],
+  [
+   435.0,
+   "button to this, and if you scroll down a"
+  ],
+  [
+   436.7,
+   "bit here, it contains all the"
+  ],
+  [
+   437.9,
+   "instructions on how to download and run"
+  ],
+  [
+   440.0,
+   "this locally on your computer. Plus,"
+  ],
+  [
+   442.4,
+   "they also released the training script"
+  ],
+  [
+   444.5,
+   "as well. Note that the total size of"
+  ],
+  [
+   446.5,
+   "everything is only 17 GB, so it's fairly"
+  ],
+  [
+   449.5,
+   "small. This can fit on mid-to-high-end"
+  ],
+  [
+   451.8,
+   "GPUs. If you're interested in reading"
+  ],
+  [
+   454.1,
+   "further, I'll link to this main page in"
+  ],
+  [
+   456.2,
+   "the description below. Also this week,"
+  ],
+  [
+   458.2,
+   "we have VidiHand. This is a program that"
+  ],
+  [
+   461.0,
+   "can reconstruct 3D hand movements from"
+  ],
+  [
+   463.5,
+   "videos. So, here are some examples. It"
+  ],
+  [
+   465.8,
+   "can figure out the exact position and"
+  ],
+  [
+   467.7,
+   "shape of a person's hand in 3D space"
+  ],
+  [
+   470.6,
+   "just by looking at a video of the hand."
+  ],
+  [
+   473.2,
+   "Now, this is actually really hard to do"
+  ],
+  [
+   475.2,
+   "for existing AI models. And that's"
+  ],
+  [
+   477.6,
+   "because hands move really quickly. They"
+  ],
+  [
+   479.6,
+   "often occlude each other or they're"
+  ],
+  [
+   481.5,
+   "occluded by objects, so you can't really"
+  ],
+  [
+   483.3,
+   "see parts of the hand, and small errors"
+  ],
+  [
+   485.4,
+   "are very noticeable. A lot of hand"
+  ],
+  [
+   487.2,
+   "tracking systems can get the overall"
+  ],
+  [
+   489.1,
+   "shape, but not very precise. It's not"
+  ],
+  [
+   491.8,
+   "able to accurately capture the exact"
+  ],
+  [
+   493.9,
+   "positions of the fingers. But, here"
+  ],
+  [
+   496.2,
+   "VidiHand is able to generate this a lot"
+  ],
+  [
+   498.5,
+   "more accurately, even if parts of the"
+  ],
+  [
+   500.4,
+   "hand are not in view. And if you look at"
+  ],
+  [
+   502.7,
+   "all these hand detection benchmarks,"
+  ],
+  [
+   504.4,
+   "then you can see that VidiHand"
+  ],
+  [
+   506.0,
+   "outcompetes other competitors across all"
+  ],
+  [
+   508.1,
+   "these metrics. Here are some qualitative"
+  ],
+  [
+   510.6,
+   "comparisons for your reference between"
+  ],
+  [
+   512.4,
+   "VidiHand and the other competitors, and"
+  ],
+  [
+   514.2,
+   "as you can see, VidiHand is a lot more"
+  ],
+  [
+   515.7,
+   "accurate and coherent. And this tool"
+  ],
+  [
+   517.7,
+   "actually matters a lot, especially for"
+  ],
+  [
+   520.0,
+   "training humanoid robots. You see, hands"
+  ],
+  [
+   522.2,
+   "are one of the most important parts of"
+  ],
+  [
+   524.1,
+   "human interaction, and if we can"
+  ],
+  [
+   525.7,
+   "reconstruct this data accurately, then"
+  ],
+  [
+   527.7,
+   "we can create better training data for"
+  ],
+  [
+   529.9,
+   "robotics as well as for augmented or"
+  ],
+  [
+   532.2,
+   "virtual reality. Now, at the top of the"
+  ],
+  [
+   534.1,
+   "page, they have released a code button,"
+  ],
+  [
+   536.1,
+   "and here it says the code will be"
+  ],
+  [
+   537.4,
+   "released soon. So, stay tuned for that."
+  ],
+  [
+   539.8,
+   "If you're interested in reading further,"
+  ],
+  [
+   541.5,
+   "I'll link to this main page in the"
+  ],
+  [
+   543.2,
+   "description below. Also this week, this"
+  ],
+  [
+   545.6,
+   "new model is pretty crazy. It's called"
+  ],
+  [
+   547.9,
+   "AgentsA1, and this is just a"
+  ],
+  [
+   549.9,
+   "medium-sized 35 billion parameter model,"
+  ],
+  [
+   553.4,
+   "and this is a mixture of experts models,"
+  ],
+  [
+   555.3,
+   "so think of it as like a team of"
+  ],
+  [
+   556.8,
+   "specialized AIs working together to help"
+  ],
+  [
+   559.2,
+   "you solve your prompt. And this is built"
+  ],
+  [
+   561.5,
+   "specifically for agentic workflows, so"
+  ],
+  [
+   563.8,
+   "tasks that require multiple steps or"
+  ],
+  [
+   566.0,
+   "using different tools or different"
+  ],
+  [
+   567.5,
+   "platforms, and it can keep working"
+  ],
+  [
+   569.3,
+   "autonomously until the goal is complete."
+  ],
+  [
+   571.6,
+   "Now, here's the most impressive thing"
+  ],
+  [
+   573.1,
+   "about this. Given its size of only 35"
+  ],
+  [
+   576.1,
+   "billion parameters, it even beats Kimmy"
+  ],
+  [
+   578.6,
+   "K 2.6 as well as Deep Seek V4 Pro, which"
+  ],
+  [
+   581.8,
+   "is over a trillion parameters on various"
+  ],
+  [
+   584.3,
+   "benchmarks. And it's especially strong"
+  ],
+  [
+   587.4,
+   "in some science benchmarks like"
+  ],
+  [
+   589.1,
+   "Humanity's Last Exam or Frontier"
+  ],
+  [
+   591.2,
+   "Science, as well as Seal and Gaia. This"
+  ],
+  [
+   593.5,
+   "even beats GPT 5.5, which is crazy. It's"
+  ],
+  [
+   597.0,
+   "also great at instruction following. The"
+  ],
+  [
+   599.3,
+   "best part about this is, like most"
+  ],
+  [
+   601.1,
+   "releases from Chinese labs, this is open"
+  ],
+  [
+   603.6,
+   "source. So, if you click on this GitHub"
+  ],
+  [
+   605.7,
+   "repo, it contains all the instructions"
+  ],
+  [
+   607.8,
+   "on how to download and run this locally"
+  ],
+  [
+   609.8,
+   "on your computer. And then if you click"
+  ],
+  [
+   611.6,
+   "on the Hugging Face model, note that"
+  ],
+  [
+   613.6,
+   "this is fairly tiny at only 70 GB in"
+  ],
+  [
+   616.2,
+   "size. So, you should be able to fit this"
+  ],
+  [
+   618.0,
+   "on like high-end consumer hardware. And"
+  ],
+  [
+   620.1,
+   "if it doesn't fit, there's also an FP8"
+  ],
+  [
+   622.3,
+   "version, which is only 37.7 GB. And then"
+  ],
+  [
+   625.5,
+   "here, there's also a Q4 version, which"
+  ],
+  [
+   627.8,
+   "is only 21 GB. So, I mean, just from"
+  ],
+  [
+   630.3,
+   "their benchmarks, this might be the new"
+  ],
+  [
+   632.4,
+   "leading consumer model that you can run"
+  ],
+  [
+   634.5,
+   "offline. Currently, the leader is Qwen"
+  ],
+  [
+   637.0,
+   "35B, but here you can see across the"
+  ],
+  [
+   639.4,
+   "board it even beats that model. So, very"
+  ],
+  [
+   641.5,
+   "impressive. If you're interested in"
+  ],
+  [
+   643.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   645.2,
+   "page in the description below. Also this"
+  ],
+  [
+   647.7,
+   "week, we have an AI system called Omni"
+  ],
+  [
+   649.7,
+   "Contact. Basically, this teaches"
+  ],
+  [
+   651.7,
+   "humanoid robots how to do long complex"
+  ],
+  [
+   654.2,
+   "jobs that involve moving around and"
+  ],
+  [
+   656.2,
+   "touching stuff. For example, things like"
+  ],
+  [
+   658.5,
+   "moving or carrying a box, pushing a"
+  ],
+  [
+   660.5,
+   "cart, kicking a ball, and then chaining"
+  ],
+  [
+   662.6,
+   "all these movements together smoothly."
+  ],
+  [
+   664.4,
+   "And this is important because real-world"
+  ],
+  [
+   666.2,
+   "tasks combine movement and manipulation."
+  ],
+  [
+   669.0,
+   "A robot might need to walk and bend"
+  ],
+  [
+   671.1,
+   "down, grab a box, carry it, push another"
+  ],
+  [
+   673.1,
+   "box, and recover if it loses balance,"
+  ],
+  [
+   675.3,
+   "and then keep going. This is hard"
+  ],
+  [
+   677.2,
+   "because each little skill has to connect"
+  ],
+  [
+   679.2,
+   "smoothly to the next one. In real life,"
+  ],
+  [
+   681.2,
+   "you got to chain multiple skills and"
+  ],
+  [
+   682.9,
+   "movements together instead of just doing"
+  ],
+  [
+   685.2,
+   "one skill and then stopping. So, Omni"
+  ],
+  [
+   687.2,
+   "Contact introduces a framework built"
+  ],
+  [
+   689.0,
+   "around something called Contact Flow."
+  ],
+  [
+   691.1,
+   "Think of this as like a compact plan on"
+  ],
+  [
+   693.6,
+   "how the robot's body should move and"
+  ],
+  [
+   695.7,
+   "where it should make contact over time."
+  ],
+  [
+   697.8,
+   "And the results from this model are"
+  ],
+  [
+   699.2,
+   "super strong. So, you can see like"
+  ],
+  [
+   701.0,
+   "almost 100% success rate in terms of"
+  ],
+  [
+   703.4,
+   "carrying boxes, a pretty high success"
+  ],
+  [
+   705.4,
+   "rate in terms of pushing suitcases, and"
+  ],
+  [
+   707.8,
+   "this can do like long horizon multi-step"
+  ],
+  [
+   710.4,
+   "tasks for around 40 minutes. It's not"
+  ],
+  [
+   713.0,
+   "just doing a single motion, but it can"
+  ],
+  [
+   714.9,
+   "combine skills, recover from mistakes,"
+  ],
+  [
+   717.4,
+   "and here's the cool part. You can even"
+  ],
+  [
+   718.8,
+   "integrate this with vision models for"
+  ],
+  [
+   721.1,
+   "semantic tasks like arranging scattered"
+  ],
+  [
+   723.6,
+   "boxes into a heart shape or into"
+  ],
+  [
+   725.7,
+   "letters. So, with this system, it makes"
+  ],
+  [
+   727.8,
+   "humanoid robots feel less like isolated"
+  ],
+  [
+   730.2,
+   "demos and more like systems that can"
+  ],
+  [
+   731.6,
+   "actually handle real-world multi-step"
+  ],
+  [
+   733.6,
+   "tasks. At the top of the page, they have"
+  ],
+  [
+   735.6,
+   "released the code to this. So, if you"
+  ],
+  [
+   737.6,
+   "click on this code button, and you"
+  ],
+  [
+   739.3,
+   "scroll down a bit, here it contains all"
+  ],
+  [
+   741.0,
+   "the instructions on how to download and"
+  ],
+  [
+   743.1,
+   "run this locally on your computer. Plus,"
+  ],
+  [
+   745.2,
+   "they've also released the data set to"
+  ],
+  [
+   747.1,
+   "this, which is fantastic. So, here's the"
+  ],
+  [
+   749.2,
+   "raw data for you to use in case you want"
+  ],
+  [
+   751.4,
+   "to, you know, train your own humanoid"
+  ],
+  [
+   753.0,
+   "model. If you're interested in reading"
+  ],
+  [
+   754.9,
+   "further, I'll link to this main page in"
+  ],
+  [
+   757.0,
+   "the description below. If you're into 3D"
+  ],
+  [
+   759.4,
+   "printing or turning cool ideas into 3D"
+  ],
+  [
+   761.4,
+   "models, check out High 3D, the sponsor"
+  ],
+  [
+   764.1,
+   "of this video. You don't need to know 3D"
+  ],
+  [
+   766.0,
+   "modeling to start 3D printing anymore."
+  ],
+  [
+   768.1,
+   "With High 3D, you can go from just one"
+  ],
+  [
+   770.2,
+   "image into printable 3D model, then"
+  ],
+  [
+   772.6,
+   "split it, add connectors, arrange it,"
+  ],
+  [
+   774.6,
+   "and send it to your slicer. Think of"
+  ],
+  [
+   776.4,
+   "this as an all-in-one 3D model"
+  ],
+  [
+   778.2,
+   "generation platform. High 3D is trying"
+  ],
+  [
+   780.1,
+   "to solve the full workflow from idea to"
+  ],
+  [
+   782.4,
+   "printable object. You can start with a"
+  ],
+  [
+   784.4,
+   "simple prompt, generate an image, turn"
+  ],
+  [
+   786.6,
+   "that image into a 3D model, then use"
+  ],
+  [
+   788.9,
+   "High 3D's smart splitting feature to"
+  ],
+  [
+   791.0,
+   "break the model into printable parts."
+  ],
+  [
+   793.2,
+   "This is the part that matters for"
+  ],
+  [
+   794.8,
+   "makers. Instead of getting one solid"
+  ],
+  [
+   797.0,
+   "object that's hard to print or"
+  ],
+  [
+   798.5,
+   "customize, you can turn the model into"
+  ],
+  [
+   800.2,
+   "separate printable parts and assemble"
+  ],
+  [
+   802.0,
+   "them later. It can automatically arrange"
+  ],
+  [
+   803.8,
+   "parts on the print bed, suggest optimal"
+  ],
+  [
+   806.0,
+   "orientation, and avoid connector and"
+  ],
+  [
+   808.1,
+   "joint positions that could affect"
+  ],
+  [
+   809.8,
+   "assembly. There are two print modes,"
+  ],
+  [
+   811.9,
+   "surface priority and less support,"
+  ],
+  [
+   813.9,
+   "depending on your printing needs. That's"
+  ],
+  [
+   815.6,
+   "the big difference here. This isn't just"
+  ],
+  [
+   817.4,
+   "AI image to 3D. It's more like image to"
+  ],
+  [
+   820.1,
+   "3D model to print-ready asset. For"
+  ],
+  [
+   822.7,
+   "example, I tested it with a few"
+  ],
+  [
+   824.2,
+   "different cases, and what impressed me"
+  ],
+  [
+   826.0,
+   "the most is how much of the pipeline is"
+  ],
+  [
+   828.6,
+   "already built into the platform. You're"
+  ],
+  [
+   830.3,
+   "not just getting a preview, you're"
+  ],
+  [
+   831.6,
+   "getting a clean mesh, usable geometry,"
+  ],
+  [
+   833.9,
+   "and even 1536 pro resolution for more"
+  ],
+  [
+   836.6,
+   "defined results. High 3D also gives you"
+  ],
+  [
+   839.3,
+   "different generation modes depending on"
+  ],
+  [
+   841.2,
+   "what you need. If you want quick"
+  ],
+  [
+   842.6,
+   "concepts or prototypes, the faster mode"
+  ],
+  [
+   844.5,
+   "can generate in around 2 to 3 minutes."
+  ],
+  [
+   846.6,
+   "If you care about texture quality, you"
+  ],
+  [
+   848.7,
+   "can use the version that focuses on"
+  ],
+  [
+   850.3,
+   "better textures. If you want more"
+  ],
+  [
+   851.6,
+   "stable, cleaner geometry, there are"
+  ],
+  [
+   853.2,
+   "options for that, too. Another big"
+  ],
+  [
+   854.9,
+   "advantage is the free trial. High 3D"
+  ],
+  [
+   857.0,
+   "lets users generate and download models"
+  ],
+  [
+   859.2,
+   "during the free trial, while other"
+  ],
+  [
+   860.6,
+   "platforms make you spend extra credits"
+  ],
+  [
+   862.6,
+   "just to download what you created. What"
+  ],
+  [
+   864.6,
+   "makes High 3D feel all-in-one is that"
+  ],
+  [
+   866.3,
+   "the workflow doesn't stop at generation."
+  ],
+  [
+   868.3,
+   "It keeps going through splitting,"
+  ],
+  [
+   869.9,
+   "connectors, print layouts, slicer"
+  ],
+  [
+   871.8,
+   "export, and printing. They're also"
+  ],
+  [
+   873.6,
+   "working on multi-color printing, which"
+  ],
+  [
+   875.4,
+   "should make it easier to prepare split"
+  ],
+  [
+   877.4,
+   "models with different colors or"
+  ],
+  [
+   878.9,
+   "materials, plus maker templates for"
+  ],
+  [
+   880.8,
+   "faster starting points. You can use this"
+  ],
+  [
+   882.8,
+   "for miniatures, figures, game assets,"
+  ],
+  [
+   885.0,
+   "character prototypes, or early product"
+  ],
+  [
+   887.0,
+   "concepts. And right now, it's High 3D's"
+  ],
+  [
+   889.3,
+   "anniversary, the biggest sale they've"
+  ],
+  [
+   891.0,
+   "ever run. You're looking at up to 80%"
+  ],
+  [
+   893.3,
+   "off plus buy one get one free on credit"
+  ],
+  [
+   895.7,
+   "packs. Try High 3D today using the link"
+  ],
+  [
+   898.5,
+   "in the description or pinned comment."
+  ],
+  [
+   900.3,
+   "Also this week, Claude Fable 5 is back."
+  ],
+  [
+   903.4,
+   "Now, if you aren't up to date with what"
+  ],
+  [
+   905.3,
+   "happened over the past few weeks, here's"
+  ],
+  [
+   907.0,
+   "a quick refresher. Anthropic initially"
+  ],
+  [
+   909.2,
+   "released Fable 5 a few weeks ago, and"
+  ],
+  [
+   911.8,
+   "according to various benchmarks, this is"
+  ],
+  [
+   914.5,
+   "indeed the most powerful model you could"
+  ],
+  [
+   916.5,
+   "use. They also said it's based off of"
+  ],
+  [
+   918.7,
+   "Mythos, which they claim is too"
+  ],
+  [
+   920.6,
+   "dangerous to release. Well, because of"
+  ],
+  [
+   922.6,
+   "this the US government was quick to act."
+  ],
+  [
+   924.9,
+   "They were quick to ban Fable a few days"
+  ],
+  [
+   926.8,
+   "after its release. And since then,"
+  ],
+  [
+   928.4,
+   "nobody was able to access it. Well, fast"
+  ],
+  [
+   930.7,
+   "forward this week after implementing"
+  ],
+  [
+   932.6,
+   "some new safety classifiers and"
+  ],
+  [
+   934.5,
+   "coordinating with the government, the"
+  ],
+  [
+   936.0,
+   "ban has been lifted. They've now"
+  ],
+  [
+   937.8,
+   "re-released Fable 5. Now, I already did"
+  ],
+  [
+   940.5,
+   "a full review video on Fable 5,"
+  ],
+  [
+   942.9,
+   "including all the impressive things it"
+  ],
+  [
+   944.3,
+   "can and cannot do, plus its specs and"
+  ],
+  [
+   946.8,
+   "pricing. So, see this video for more"
+  ],
+  [
+   949.0,
+   "details. I'll link to it in the"
+  ],
+  [
+   950.5,
+   "description below. I'm not going to"
+  ],
+  [
+   951.9,
+   "repeat too much from that video, but"
+  ],
+  [
+   954.0,
+   "here are some details from this new"
+  ],
+  [
+   956.3,
+   "version. First of all, note that you can"
+  ],
+  [
+   958.3,
+   "only use this via a subscription plan"
+  ],
+  [
+   961.3,
+   "until July 7th. After this date, you"
+  ],
+  [
+   964.4,
+   "will only be able to use Fable via usage"
+  ],
+  [
+   967.1,
+   "credits. Another detail that's kind of"
+  ],
+  [
+   969.2,
+   "hidden in the fine print is you can only"
+  ],
+  [
+   971.1,
+   "use Fable 5 for up to 50% of your weekly"
+  ],
+  [
+   974.5,
+   "usage limits. Because of this, many"
+  ],
+  [
+   976.3,
+   "users reported that they could barely"
+  ],
+  [
+   978.2,
+   "get anything done with Fable even on the"
+  ],
+  [
+   980.4,
+   "highest max plan, after just one or two"
+  ],
+  [
+   982.6,
+   "prompts, they already used up the 50%"
+  ],
+  [
+   984.9,
+   "weekly usage limit for Fable. So, it's"
+  ],
+  [
+   987.4,
+   "very limited. This kind of feels like a"
+  ],
+  [
+   989.1,
+   "slap in the face. Not only can you use"
+  ],
+  [
+   991.0,
+   "it for just a few more days on the"
+  ],
+  [
+   992.8,
+   "subscription, but you can only use it"
+  ],
+  [
+   994.7,
+   "for up to 50% of your weekly usage"
+  ],
+  [
+   997.0,
+   "limits. Now, the previous version of"
+  ],
+  [
+   999.2,
+   "Fable was already quite nerfed in terms"
+  ],
+  [
+   1001.3,
+   "of answering cybersecurity and"
+  ],
+  [
+   1003.0,
+   "biology-related questions. In fact, as I"
+  ],
+  [
+   1005.3,
+   "showed you in the previous video, it'll"
+  ],
+  [
+   1006.9,
+   "just outright refuse you and revert back"
+  ],
+  [
+   1009.4,
+   "to a dumber Opus model. Well, this new"
+  ],
+  [
+   1011.8,
+   "version of Fable 5 is even more"
+  ],
+  [
+   1014.1,
+   "castrated. So, here's another super"
+  ],
+  [
+   1016.4,
+   "important detail that's kind of hidden"
+  ],
+  [
+   1018.1,
+   "in the fine print. Here it says that"
+  ],
+  [
+   1020.0,
+   "some routine tasks like coding and"
+  ],
+  [
+   1022.2,
+   "debugging will fall back to Opus 4.8."
+  ],
+  [
+   1025.6,
+   "Like, seriously? I mean, the main use"
+  ],
+  [
+   1027.6,
+   "case of Fable 5 is for agentic coding"
+  ],
+  [
+   1030.0,
+   "and debugging. Like, Fable 5 is"
+  ],
+  [
+   1031.8,
+   "particularly performant in these tasks."
+  ],
+  [
+   1034.2,
+   "And I think that's what most people are"
+  ],
+  [
+   1035.8,
+   "going to use it for. If it's going to"
+  ],
+  [
+   1037.4,
+   "reject these coding tasks and revert"
+  ],
+  [
+   1039.4,
+   "back to a dumber model, then what a huge"
+  ],
+  [
+   1041.7,
+   "castration. And I think the main reason"
+  ],
+  [
+   1043.6,
+   "for this is because in order to"
+  ],
+  [
+   1045.4,
+   "re-release Fable, Anthropic had to train"
+  ],
+  [
+   1047.6,
+   "an improved safety classifier that"
+  ],
+  [
+   1050.0,
+   "allegedly blocks specific jailbreak"
+  ],
+  [
+   1052.2,
+   "attempts in over 99% of cases, though"
+  ],
+  [
+   1054.9,
+   "this might result in more false"
+  ],
+  [
+   1056.4,
+   "positives. And because of this, even"
+  ],
+  [
+   1058.2,
+   "fairly normal or benign requests like"
+  ],
+  [
+   1060.4,
+   "coding tasks might be flagged and"
+  ],
+  [
+   1062.4,
+   "rejected, which is quite disappointing."
+  ],
+  [
+   1064.7,
+   "And if you're wondering how exactly this"
+  ],
+  [
+   1067.0,
+   "new Fable differs from the old one in"
+  ],
+  [
+   1069.3,
+   "terms of performance, you do get some"
+  ],
+  [
+   1071.0,
+   "mixed results. But here are some metrics"
+  ],
+  [
+   1073.1,
+   "for your reference. So here are some"
+  ],
+  [
+   1075.1,
+   "benchmarks by BridgeMind. You can see"
+  ],
+  [
+   1077.3,
+   "that this new Fable 5 does hallucinate a"
+  ],
+  [
+   1079.7,
+   "bit less, but for debugging, you can see"
+  ],
+  [
+   1082.2,
+   "it is severely nerfed. Its performance"
+  ],
+  [
+   1084.8,
+   "is way lower than Fable 5. Same with"
+  ],
+  [
+   1087.4,
+   "refactoring. This is like half as"
+  ],
+  [
+   1089.0,
+   "performant as the previous Fable 5. Now"
+  ],
+  [
+   1091.6,
+   "that's just one reference point, but if"
+  ],
+  [
+   1093.2,
+   "you look at another leaderboard called"
+  ],
+  [
+   1095.0,
+   "Arena, here are some metrics that"
+  ],
+  [
+   1096.9,
+   "compare the new Fable 5, which is in"
+  ],
+  [
+   1099.2,
+   "orange, with the old one. And as you can"
+  ],
+  [
+   1101.3,
+   "see, for most of these benchmarks, it"
+  ],
+  [
+   1103.8,
+   "performs roughly the same. Like the"
+  ],
+  [
+   1105.4,
+   "confidence intervals overlap, so these"
+  ],
+  [
+   1107.5,
+   "are not significant differences. In"
+  ],
+  [
+   1109.3,
+   "terms of front-end coding, it does"
+  ],
+  [
+   1110.8,
+   "perform a bit worse. In terms of text"
+  ],
+  [
+   1113.0,
+   "overall, it does perform a bit worse."
+  ],
+  [
+   1114.7,
+   "Same with coding, but it does do a bit"
+  ],
+  [
+   1117.4,
+   "better in terms of document analysis, as"
+  ],
+  [
+   1119.9,
+   "well as creative writing. But again,"
+  ],
+  [
+   1121.4,
+   "these differences aren't really"
+  ],
+  [
+   1122.6,
+   "statistically significant. Anyway, that"
+  ],
+  [
+   1124.7,
+   "sums up the re-release of Claude Fable."
+  ],
+  [
+   1127.3,
+   "But this version seems to be even more"
+  ],
+  [
+   1129.2,
+   "nerfed than the previous version. This"
+  ],
+  [
+   1131.2,
+   "is one of the most powerful models out"
+  ],
+  [
+   1133.0,
+   "there if you can actually use it, if it"
+  ],
+  [
+   1134.9,
+   "doesn't reject your request, but it's"
+  ],
+  [
+   1136.6,
+   "also by far the most expensive. Let me"
+  ],
+  [
+   1139.0,
+   "know in the comments what you think of"
+  ],
+  [
+   1140.2,
+   "this. If you've had a chance to play"
+  ],
+  [
+   1142.0,
+   "around with this new Fable, I'm curious"
+  ],
+  [
+   1143.9,
+   "to hear your experience so far. Also"
+  ],
+  [
+   1146.4,
+   "this week, Anthropic releases Claude"
+  ],
+  [
+   1148.7,
+   "Sonnet 5. If If not familiar with the"
+  ],
+  [
+   1151.1,
+   "naming convention of Claude models,"
+  ],
+  [
+   1153.2,
+   "Sonnet is the smaller variant, whereas"
+  ],
+  [
+   1155.5,
+   "Opus is a larger, more performant"
+  ],
+  [
+   1157.9,
+   "variant. So, Sonnet 5 in this case is"
+  ],
+  [
+   1160.4,
+   "not expected to be better in terms of"
+  ],
+  [
+   1162.2,
+   "performance. In fact, if you look at"
+  ],
+  [
+   1164.3,
+   "this table, for some benchmarks, Opus"
+  ],
+  [
+   1166.4,
+   "4.8 actually does better, even though"
+  ],
+  [
+   1168.7,
+   "it's an older generation. And if you"
+  ],
+  [
+   1170.5,
+   "look at the performance versus cost,"
+  ],
+  [
+   1172.5,
+   "then this is not actually cheaper than"
+  ],
+  [
+   1174.3,
+   "Opus 4.8, especially if you look at like"
+  ],
+  [
+   1177.2,
+   "the extra high to max thinking levels."
+  ],
+  [
+   1179.7,
+   "In fact, if you look at this"
+  ],
+  [
+   1181.0,
+   "intelligence index by Artificial"
+  ],
+  [
+   1182.8,
+   "Analysis, you can see that Sonnet 5 is"
+  ],
+  [
+   1185.1,
+   "actually behind GPT 5.5 extra high, as"
+  ],
+  [
+   1188.6,
+   "well as behind Opus 4.8. And it's only"
+  ],
+  [
+   1191.5,
+   "slightly better than the open-source GLM"
+  ],
+  [
+   1194.0,
+   "5.2. In terms of speed, it's also way"
+  ],
+  [
+   1197.0,
+   "slower than GLM 5.2. The crazy thing is"
+  ],
+  [
+   1200.5,
+   "this new Sonnet 5 is incredibly"
+  ],
+  [
+   1202.8,
+   "expensive. It costs more than double the"
+  ],
+  [
+   1204.8,
+   "price of GPT 5.5, even though it's"
+  ],
+  [
+   1207.7,
+   "dumber than GPT. So, I mean, there's"
+  ],
+  [
+   1209.7,
+   "really no reason to use this over GPT"
+  ],
+  [
+   1212.2,
+   "5.5 or even the open-source GLM. In"
+  ],
+  [
+   1215.2,
+   "fact, if you look at this chart"
+  ],
+  [
+   1216.8,
+   "comparing intelligence versus cost,"
+  ],
+  [
+   1219.0,
+   "Sonnet 5 is over here. It's more"
+  ],
+  [
+   1220.8,
+   "expensive and it's less intelligent than"
+  ],
+  [
+   1223.8,
+   "GPT 5.5, which is over here. Isn't that"
+  ],
+  [
+   1226.4,
+   "crazy? And it's also more expensive and"
+  ],
+  [
+   1228.7,
+   "less intelligent than Opus 4.8. So, I"
+  ],
+  [
+   1231.6,
+   "mean, there's absolutely no reason to"
+  ],
+  [
+   1233.7,
+   "use this over existing models. It's not"
+  ],
+  [
+   1236.1,
+   "cost-effective or performant at all. I"
+  ],
+  [
+   1238.5,
+   "would expect a Sonnet model to be"
+  ],
+  [
+   1240.2,
+   "cheaper, but here it's even more"
+  ],
+  [
+   1241.6,
+   "expensive than the frontier models. So,"
+  ],
+  [
+   1243.3,
+   "I don't really see the point in using"
+  ],
+  [
+   1245.0,
+   "this model over existing options. But,"
+  ],
+  [
+   1247.1,
+   "if you are interested in reading"
+  ],
+  [
+   1248.8,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1251.0,
+   "the description below. Also this week,"
+  ],
+  [
+   1253.1,
+   "this AI is pretty cool. It's called"
+  ],
+  [
+   1255.3,
+   "Fizzy Former, and this predicts how 3D"
+  ],
+  [
+   1257.5,
+   "objects move and bend in the real world."
+  ],
+  [
+   1260.0,
+   "For example, dropping a ball or"
+  ],
+  [
+   1262.1,
+   "squishing a jelly or knocking over"
+  ],
+  [
+   1263.9,
+   "objects. You see, we already have a ton"
+  ],
+  [
+   1265.9,
+   "of AI 3D model generators, but usually"
+  ],
+  [
+   1268.2,
+   "they just generate models that are"
+  ],
+  [
+   1269.6,
+   "rigid. If you put them in a simulation"
+  ],
+  [
+   1272.0,
+   "or get them to interact with other"
+  ],
+  [
+   1273.8,
+   "objects, they don't really react"
+  ],
+  [
+   1275.5,
+   "realistically. Well, this AI understands"
+  ],
+  [
+   1278.0,
+   "actual 3D objects and forces. So, this"
+  ],
+  [
+   1280.8,
+   "takes a 3D object shape as input such as"
+  ],
+  [
+   1283.7,
+   "a starting mesh of an object along with"
+  ],
+  [
+   1285.6,
+   "the starting position and the speed of"
+  ],
+  [
+   1287.4,
+   "the object and the material type. For"
+  ],
+  [
+   1289.6,
+   "example, whether it's rigid like metal"
+  ],
+  [
+   1291.7,
+   "or elastic like rubber. And from that,"
+  ],
+  [
+   1294.1,
+   "it can make physically realistic"
+  ],
+  [
+   1295.9,
+   "animations of these objects moving over"
+  ],
+  [
+   1297.8,
+   "time. For example, here's what it"
+  ],
+  [
+   1299.6,
+   "predicts if these objects were rigid and"
+  ],
+  [
+   1302.1,
+   "dropped to the ground like this. And"
+  ],
+  [
+   1304.1,
+   "here's what would happen if instead you"
+  ],
+  [
+   1306.2,
+   "change the objects to elastic and then"
+  ],
+  [
+   1308.6,
+   "you drop them on the ground. You can see"
+  ],
+  [
+   1310.3,
+   "that it's able to change its prediction"
+  ],
+  [
+   1312.0,
+   "based on the position, the material, and"
+  ],
+  [
+   1314.3,
+   "the starting position of each object."
+  ],
+  [
+   1316.4,
+   "Now, this is trained on over 100,000"
+  ],
+  [
+   1319.1,
+   "simulated trajectories and it beats"
+  ],
+  [
+   1321.0,
+   "older methods in terms of accuracy, in"
+  ],
+  [
+   1323.3,
+   "terms of actually following real physics"
+  ],
+  [
+   1325.3,
+   "laws as these objects move and interact"
+  ],
+  [
+   1327.3,
+   "with each other. It even works on shapes"
+  ],
+  [
+   1329.3,
+   "it has never seen before and it can"
+  ],
+  [
+   1331.3,
+   "handle many objects at once. If you"
+  ],
+  [
+   1333.6,
+   "scroll up to the top of the page, they"
+  ],
+  [
+   1334.9,
+   "have released the code to this. So, if"
+  ],
+  [
+   1336.7,
+   "you click on this button and you scroll"
+  ],
+  [
+   1338.5,
+   "down a bit, here it contains all the"
+  ],
+  [
+   1340.0,
+   "instructions on how to run this locally"
+  ],
+  [
+   1342.2,
+   "on your computer. Plus, here it says the"
+  ],
+  [
+   1344.4,
+   "data set will also be released soon. So,"
+  ],
+  [
+   1346.6,
+   "it looks like this will be fully open"
+  ],
+  [
+   1348.2,
+   "source. If you're interested in reading"
+  ],
+  [
+   1350.2,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1352.4,
+   "the description below. Also this week"
+  ],
+  [
+   1354.5,
+   "Invideo releases a pretty interesting"
+  ],
+  [
+   1356.6,
+   "system called Aspire. If you've been"
+  ],
+  [
+   1358.9,
+   "using AI agents like Codex or Cloud"
+  ],
+  [
+   1361.3,
+   "Code, you should know that you can"
+  ],
+  [
+   1362.8,
+   "create custom skills which the agent can"
+  ],
+  [
+   1365.1,
+   "reuse in the future. For example, if you"
+  ],
+  [
+   1367.0,
+   "want it to carry out a specific"
+  ],
+  [
+   1368.3,
+   "workflow. Well, what happens if we"
+  ],
+  [
+   1370.6,
+   "applied these skills to robotics? Well,"
+  ],
+  [
+   1372.9,
+   "that's exactly what Aspire does. So,"
+  ],
+  [
+   1375.4,
+   "this is a self-improving system for"
+  ],
+  [
+   1377.2,
+   "robotics. It lets robots learn from"
+  ],
+  [
+   1379.4,
+   "their own failed attempts and then turn"
+  ],
+  [
+   1381.3,
+   "those lessons into reusable skills."
+  ],
+  [
+   1383.6,
+   "Normally, robot learning can be"
+  ],
+  [
+   1385.0,
+   "painfully repetitive. A robot tries"
+  ],
+  [
+   1387.2,
+   "something, fails, and unless the system"
+  ],
+  [
+   1389.5,
+   "is designed well, that failure does not"
+  ],
+  [
+   1391.7,
+   "automatically become useful knowledge"
+  ],
+  [
+   1393.6,
+   "for the future. But, Aspire changes that"
+  ],
+  [
+   1396.2,
+   "loop. It writes robot control programs"
+  ],
+  [
+   1398.8,
+   "as code, runs them, watches what"
+  ],
+  [
+   1401.1,
+   "happens, and if something goes wrong, it"
+  ],
+  [
+   1403.0,
+   "will repair the code and validate the"
+  ],
+  [
+   1404.9,
+   "corrected behavior, then save it into a"
+  ],
+  [
+   1407.6,
+   "skill library so that it remembers not"
+  ],
+  [
+   1410.1,
+   "to commit this mistake again the next"
+  ],
+  [
+   1412.2,
+   "time. Now, this system has three major"
+  ],
+  [
+   1414.7,
+   "pieces. It has a closed-loop execution"
+  ],
+  [
+   1417.0,
+   "engine, a growing skill library, and an"
+  ],
+  [
+   1420.0,
+   "evolutionary search procedure that helps"
+  ],
+  [
+   1422.4,
+   "it explore better and better code to"
+  ],
+  [
+   1424.7,
+   "use. And this is essentially a"
+  ],
+  [
+   1426.6,
+   "self-improving system. It's not just"
+  ],
+  [
+   1428.7,
+   "training one policy for one task, but"
+  ],
+  [
+   1431.1,
+   "building a system that can keep"
+  ],
+  [
+   1432.4,
+   "discovering, fixing, and reusing skills"
+  ],
+  [
+   1435.3,
+   "over time. Now, at the top here, it does"
+  ],
+  [
+   1437.6,
+   "say the code is coming soon, so"
+  ],
+  [
+   1439.3,
+   "hopefully they will open source this. If"
+  ],
+  [
+   1441.6,
+   "you're interested in reading further,"
+  ],
+  [
+   1443.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   1444.9,
+   "description below. Also this week, we"
+  ],
+  [
+   1447.0,
+   "have some new models from Google. While"
+  ],
+  [
+   1449.5,
+   "the other frontier labs are pumping out"
+  ],
+  [
+   1451.2,
+   "more powerful models, Google seems to be"
+  ],
+  [
+   1453.2,
+   "working on efficiency. So, this week"
+  ],
+  [
+   1455.3,
+   "they launched two new lightweight"
+  ],
+  [
+   1457.4,
+   "models, Nano Banana 2 Light and Gemini"
+  ],
+  [
+   1460.6,
+   "Omni Flash. Let's go over Nano Banana 2"
+  ],
+  [
+   1463.5,
+   "Light. They say that this is Google's"
+  ],
+  [
+   1465.6,
+   "fastest and most cost-efficient image"
+  ],
+  [
+   1468.0,
+   "model. It's designed for high throughput"
+  ],
+  [
+   1470.1,
+   "workflows. So, as you can see from this"
+  ],
+  [
+   1472.4,
+   "demo, you can generate way more images"
+  ],
+  [
+   1474.6,
+   "with Nano Banana 2 Light compared to"
+  ],
+  [
+   1476.6,
+   "Nano Banana 2. In fact, this can pump"
+  ],
+  [
+   1478.7,
+   "out an image in just 4 seconds, and it"
+  ],
+  [
+   1480.8,
+   "only costs a bit over 3 cents for each"
+  ],
+  [
+   1483.5,
+   "1K image. Now, from these benchmarks,"
+  ],
+  [
+   1485.9,
+   "you can see that while the quality is a"
+  ],
+  [
+   1488.0,
+   "bit lower than the full Nano Banana 2"
+  ],
+  [
+   1490.8,
+   "model in terms of both image generation"
+  ],
+  [
+   1493.0,
+   "and image editing, it is way faster and"
+  ],
+  [
+   1495.9,
+   "way cheaper, like almost half the price."
+  ],
+  [
+   1498.1,
+   "So, if speed and cost are your priority,"
+  ],
+  [
+   1500.7,
+   "then this is the best image model to use"
+  ],
+  [
+   1502.9,
+   "from Google. And then there's Gemini"
+  ],
+  [
+   1505.0,
+   "Omni Flash, which is for videos. This is"
+  ],
+  [
+   1508.0,
+   "a super flexible video generator and"
+  ],
+  [
+   1510.3,
+   "editor, so you can plug in any"
+  ],
+  [
+   1512.2,
+   "references, including existing videos,"
+  ],
+  [
+   1514.4,
+   "and just edit that video with a prompt"
+  ],
+  [
+   1516.6,
+   "using natural language. You can do a ton"
+  ],
+  [
+   1518.6,
+   "of stuff from adding or editing or"
+  ],
+  [
+   1520.5,
+   "replacing objects, as well as changing"
+  ],
+  [
+   1522.7,
+   "the style of something or adding VFX. I"
+  ],
+  [
+   1525.5,
+   "mean, it can do pretty much any edit you"
+  ],
+  [
+   1527.2,
+   "describe with natural language. Now, the"
+  ],
+  [
+   1529.4,
+   "Omni Flash model is, again, a bit lower"
+  ],
+  [
+   1531.9,
+   "in quality than the full Omni model, but"
+  ],
+  [
+   1534.0,
+   "at least from their self-reported"
+  ],
+  [
+   1535.6,
+   "benchmarks, apparently Gemini Omni Flash"
+  ],
+  [
+   1538.3,
+   "even performs better compared with other"
+  ],
+  [
+   1540.6,
+   "competitors like Alibaba's Happy Horse"
+  ],
+  [
+   1543.0,
+   "or Kling or Seedance. Now, I think these"
+  ],
+  [
+   1545.4,
+   "metrics are quite misleading. From my"
+  ],
+  [
+   1547.4,
+   "initial testing, Seedance is definitely"
+  ],
+  [
+   1549.6,
+   "way better than Kling or Happy Horse, so"
+  ],
+  [
+   1551.8,
+   "I'm not sure how on Earth Seedance could"
+  ],
+  [
+   1554.0,
+   "score so low according to Google's"
+  ],
+  [
+   1556.2,
+   "benchmarks. I think this is highly"
+  ],
+  [
+   1557.6,
+   "flawed. Something is really fishy about"
+  ],
+  [
+   1559.7,
+   "this. Now, the really nice thing about"
+  ],
+  [
+   1561.4,
+   "these Google models is you can try them"
+  ],
+  [
+   1563.3,
+   "for free on various platforms. For"
+  ],
+  [
+   1565.4,
+   "example, you can go to Google Flow,"
+  ],
+  [
+   1567.5,
+   "which I'll link to in the description"
+  ],
+  [
+   1568.9,
+   "below. It looks like this, and here's"
+  ],
+  [
+   1571.0,
+   "where you can generate multiple images"
+  ],
+  [
+   1573.1,
+   "using the latest Nano Banana 2 Light. Or"
+  ],
+  [
+   1576.0,
+   "you can also generate videos for free"
+  ],
+  [
+   1578.4,
+   "using the latest Omni Flash. And the"
+  ],
+  [
+   1580.8,
+   "limits are pretty generous. So, for"
+  ],
+  [
+   1582.4,
+   "images, you can generate like several"
+  ],
+  [
+   1584.0,
+   "dozen images a day, and then for videos,"
+  ],
+  [
+   1586.5,
+   "you can make like two to three videos a"
+  ],
+  [
+   1588.4,
+   "day. And these limits do reset daily."
+  ],
+  [
+   1590.9,
+   "So, if you're looking for a free way to"
+  ],
+  [
+   1592.7,
+   "create content, this is a great platform"
+  ],
+  [
+   1595.0,
+   "to use. So, I'll link to Google Flow, as"
+  ],
+  [
+   1597.6,
+   "well as this main announcement page, in"
+  ],
+  [
+   1599.6,
+   "the description below. In humanoid robot"
+  ],
+  [
+   1601.8,
+   "news, your realistic waifu is finally"
+  ],
+  [
+   1604.6,
+   "here. And oh my, I really like the"
+  ],
+  [
+   1606.9,
+   "proportions of this one. Anyway, UBTECH"
+  ],
+  [
+   1609.3,
+   "unveiled a new line of ultra-realistic"
+  ],
+  [
+   1611.7,
+   "humanoid companion robots, And some of"
+  ],
+  [
+   1613.8,
+   "these are even full body. This U1 series"
+  ],
+  [
+   1616.9,
+   "of robots includes male and female"
+  ],
+  [
+   1618.8,
+   "characters. And as you can see from all"
+  ],
+  [
+   1620.5,
+   "of these different variations, they look"
+  ],
+  [
+   1622.4,
+   "extremely lifelike. You can even see"
+  ],
+  [
+   1624.9,
+   "visible pores, blood vessels, and"
+  ],
+  [
+   1627.1,
+   "fingerprints. That's the amount of"
+  ],
+  [
+   1628.6,
+   "insane detail this robot has. The skin"
+  ],
+  [
+   1631.7,
+   "also feels very realistic, as you can"
+  ],
+  [
+   1634.3,
+   "see from some of these demos. So, you"
+  ],
+  [
+   1636.0,
+   "know, they do seem fairly pleasant to"
+  ],
+  [
+   1638.1,
+   "touch. It's also equipped with what they"
+  ],
+  [
+   1640.7,
+   "call emotional AI. So, these robots are"
+  ],
+  [
+   1643.4,
+   "designed for companionship and emotional"
+  ],
+  [
+   1645.6,
+   "support. UBTECH says the system can"
+  ],
+  [
+   1648.2,
+   "recognize over 20 human emotions with"
+  ],
+  [
+   1651.1,
+   "over 90% accuracy. Now, there are"
+  ],
+  [
+   1653.3,
+   "actually two types of robots. There's a"
+  ],
+  [
+   1655.0,
+   "version with just the head and the"
+  ],
+  [
+   1656.6,
+   "torso, and this goes for around like"
+  ],
+  [
+   1659.4,
+   "18,000 USD. Pretty affordable. And then"
+  ],
+  [
+   1662.2,
+   "a full body premium robot would go for"
+  ],
+  [
+   1665.2,
+   "990,000 yuan, which is around 150,000"
+  ],
+  [
+   1669.0,
+   "USD. Still more affordable than a real"
+  ],
+  [
+   1671.2,
+   "girlfriend, if you ask me. The crazy"
+  ],
+  [
+   1673.0,
+   "thing is this has already received over"
+  ],
+  [
+   1675.3,
+   "13,000 pre-orders, which is even more"
+  ],
+  [
+   1677.8,
+   "than what the Unitree G1 robot got. They"
+  ],
+  [
+   1680.6,
+   "plan to complete deliveries within this"
+  ],
+  [
+   1682.9,
+   "year. So, if you can't get a girl or guy"
+  ],
+  [
+   1685.4,
+   "in real life, or if you're in a toxic"
+  ],
+  [
+   1687.4,
+   "relationship, you might as well dump"
+  ],
+  [
+   1688.9,
+   "your partner and get one of these."
+  ],
+  [
+   1690.4,
+   "They're always there for emotional"
+  ],
+  [
+   1691.8,
+   "support. They never argue back. They're"
+  ],
+  [
+   1694.0,
+   "pretty hot. And you can do whatever you"
+  ],
+  [
+   1695.9,
+   "want with them. But all jokes aside, I"
+  ],
+  [
+   1697.8,
+   "think this will have some very"
+  ],
+  [
+   1699.4,
+   "interesting implications for society."
+  ],
+  [
+   1702.0,
+   "We'll definitely see more and more of"
+  ],
+  [
+   1703.5,
+   "these companion robots rolled out in the"
+  ],
+  [
+   1705.5,
+   "near future. And this is just the first"
+  ],
+  [
+   1707.6,
+   "iteration. They're going to get even"
+  ],
+  [
+   1709.0,
+   "more realistic and even more"
+  ],
+  [
+   1711.0,
+   "interactive. And this might even be a"
+  ],
+  [
+   1712.8,
+   "common and widespread thing in the"
+  ],
+  [
+   1714.8,
+   "future. How would this affect human to"
+  ],
+  [
+   1716.8,
+   "human relationships? Or even human to"
+  ],
+  [
+   1718.9,
+   "robot relationships? Let me know in the"
+  ],
+  [
+   1720.8,
+   "comments below what you think. Also this"
+  ],
+  [
+   1723.0,
+   "week, ComfyUI releases ComfyMCP. And"
+  ],
+  [
+   1726.2,
+   "this is a big deal. If you haven't heard"
+  ],
+  [
+   1728.2,
+   "of ComfyUI, this is basically the most"
+  ],
+  [
+   1730.0,
+   "popular platform for running open-source"
+  ],
+  [
+   1732.1,
+   "image, video, audio, and other"
+  ],
+  [
+   1734.1,
+   "generative AI models locally on your"
+  ],
+  [
+   1736.3,
+   "computer. However, this interface is"
+  ],
+  [
+   1738.7,
+   "quite complicated and annoying for a lot"
+  ],
+  [
+   1740.8,
+   "of people. You need to work with all"
+  ],
+  [
+   1742.2,
+   "these nodes and noodles. Wouldn't it be"
+  ],
+  [
+   1744.0,
+   "nice if we could just get an AI agent to"
+  ],
+  [
+   1745.9,
+   "deal with this mess? Well, that's"
+  ],
+  [
+   1747.4,
+   "exactly what Comfy MCP is for. It's"
+  ],
+  [
+   1750.2,
+   "basically a bridge between AI agents and"
+  ],
+  [
+   1752.7,
+   "ComfyUI. It lets your agent operate this"
+  ],
+  [
+   1755.6,
+   "mess. So, instead of manually building"
+  ],
+  [
+   1757.6,
+   "nodes, searching for models, downloading"
+  ],
+  [
+   1759.7,
+   "things, and figuring out workflows, you"
+  ],
+  [
+   1761.7,
+   "can just ask an agent in natural"
+  ],
+  [
+   1763.5,
+   "language to build, edit, and run"
+  ],
+  [
+   1765.6,
+   "workflows autonomously. You just need to"
+  ],
+  [
+   1767.7,
+   "prompt it in natural language, just like"
+  ],
+  [
+   1769.8,
+   "you would in a chatbot, and it's able to"
+  ],
+  [
+   1771.6,
+   "search models, nodes, and templates, and"
+  ],
+  [
+   1773.7,
+   "run entire workflows. The really useful"
+  ],
+  [
+   1775.9,
+   "part is that Comfy says they auto-update"
+  ],
+  [
+   1778.6,
+   "best-practice workflows, so your agent"
+  ],
+  [
+   1781.0,
+   "always knows what is up-to-date. It"
+  ],
+  [
+   1783.2,
+   "doesn't get stuck with any outdated"
+  ],
+  [
+   1784.8,
+   "stuff. For creators, this could remove a"
+  ],
+  [
+   1787.0,
+   "ton of friction, and for power users,"
+  ],
+  [
+   1788.9,
+   "this can make you way more productive."
+  ],
+  [
+   1791.0,
+   "Instead of manually running things"
+  ],
+  [
+   1792.6,
+   "yourself, you can just prompt an agent"
+  ],
+  [
+   1794.7,
+   "to do multiple steps and workflows"
+  ],
+  [
+   1796.8,
+   "autonomously while you step away from"
+  ],
+  [
+   1798.5,
+   "the computer. Now, currently, this is in"
+  ],
+  [
+   1800.6,
+   "public beta, and it's free to try out."
+  ],
+  [
+   1802.9,
+   "At the bottom here, if you click on this"
+  ],
+  [
+   1804.6,
+   "link, you'll see documentation on how to"
+  ],
+  [
+   1807.0,
+   "get started for whatever agentic"
+  ],
+  [
+   1808.8,
+   "platform you're using. If you're"
+  ],
+  [
+   1810.3,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1812.0,
+   "to this main page in the description"
+  ],
+  [
+   1814.0,
+   "below. Also, this week, Meta releases a"
+  ],
+  [
+   1816.8,
+   "really interesting project. It's called"
+  ],
+  [
+   1819.2,
+   "Brain Squirty, and here's the premise"
+  ],
+  [
+   1821.3,
+   "behind it. If you ever get tired of"
+  ],
+  [
+   1823.2,
+   "typing with your hands, wouldn't it be"
+  ],
+  [
+   1824.7,
+   "cool if you can just think and somehow"
+  ],
+  [
+   1826.6,
+   "your thoughts could be turned into text?"
+  ],
+  [
+   1828.8,
+   "Wouldn't it be even better if we didn't"
+  ],
+  [
+   1830.7,
+   "have to do any surgery or insert"
+  ],
+  [
+   1832.7,
+   "anything into our brains for this to"
+  ],
+  [
+   1834.2,
+   "work? Well, that's exactly what this"
+  ],
+  [
+   1836.4,
+   "Brain Squirty project is about. It turns"
+  ],
+  [
+   1839.1,
+   "brain signals into typed text without"
+  ],
+  [
+   1841.8,
+   "surgery, so you could potentially type"
+  ],
+  [
+   1843.9,
+   "just by thinking. So, this takes in"
+  ],
+  [
+   1846.0,
+   "brain activity recorded by MEG, and this"
+  ],
+  [
+   1849.2,
+   "model is trained to basically decode"
+  ],
+  [
+   1851.6,
+   "these brain waves into actual sentences."
+  ],
+  [
+   1854.1,
+   "Now, this is version two, and they"
+  ],
+  [
+   1855.6,
+   "trained it on like over 10 times more"
+  ],
+  [
+   1857.6,
+   "data compared to version one. Its"
+  ],
+  [
+   1859.8,
+   "performance and accuracy has improved by"
+  ],
+  [
+   1862.1,
+   "a lot. You can see, in terms of"
+  ],
+  [
+   1864.0,
+   "character accuracy, it's like 69%"
+  ],
+  [
+   1866.2,
+   "correct. In terms of word accuracy, like"
+  ],
+  [
+   1868.6,
+   "how accurate it is at predicting what"
+  ],
+  [
+   1870.8,
+   "words you're thinking, it has a 78%"
+  ],
+  [
+   1873.4,
+   "accuracy. It's not like extremely high,"
+  ],
+  [
+   1875.6,
+   "but still very impressive considering"
+  ],
+  [
+   1877.4,
+   "that it's just looking at your brain"
+  ],
+  [
+   1878.8,
+   "wave data and trying to figure out what"
+  ],
+  [
+   1880.6,
+   "words you're thinking. The awesome thing"
+  ],
+  [
+   1882.5,
+   "is the code for this is out already. So,"
+  ],
+  [
+   1884.9,
+   "if you click on this button at the"
+  ],
+  [
+   1886.2,
+   "bottom, and then you click on version"
+  ],
+  [
+   1888.0,
+   "two, here it contains all the"
+  ],
+  [
+   1889.6,
+   "instructions on how to install this and"
+  ],
+  [
+   1892.0,
+   "run it yourself. If you're interested in"
+  ],
+  [
+   1894.2,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1896.0,
+   "page in the description below. Also this"
+  ],
+  [
+   1898.4,
+   "week, we have a really powerful way to"
+  ],
+  [
+   1900.7,
+   "generate images extremely quickly, and"
+  ],
+  [
+   1903.1,
+   "this is called RDM, which stands for"
+  ],
+  [
+   1905.3,
+   "representation distribution matching."
+  ],
+  [
+   1907.8,
+   "You see, most modern image models are"
+  ],
+  [
+   1909.8,
+   "diffusion models. They generate images"
+  ],
+  [
+   1911.8,
+   "by first taking a canvas of random"
+  ],
+  [
+   1913.9,
+   "Gaussian noise, and then at each step it"
+  ],
+  [
+   1916.1,
+   "removes some of that noise until you get"
+  ],
+  [
+   1917.9,
+   "your final image. Now, usually full"
+  ],
+  [
+   1920.2,
+   "models require about 30 to 50 steps. We"
+  ],
+  [
+   1923.1,
+   "also have faster flash or turbo models,"
+  ],
+  [
+   1925.5,
+   "which require only like four to 10"
+  ],
+  [
+   1927.5,
+   "steps. But even four to 10 steps still"
+  ],
+  [
+   1930.0,
+   "requires some time to generate. What if"
+  ],
+  [
+   1932.1,
+   "you could generate an image in just one"
+  ],
+  [
+   1934.0,
+   "step? Well, that's exactly what this"
+  ],
+  [
+   1936.2,
+   "project is about. This can generate an"
+  ],
+  [
+   1938.3,
+   "image in just one step, and the quality"
+  ],
+  [
+   1940.7,
+   "is not bad. So, here are some example"
+  ],
+  [
+   1943.2,
+   "images for your reference. It is still a"
+  ],
+  [
+   1945.2,
+   "kind of lacking in detail, and there are"
+  ],
+  [
+   1947.0,
+   "some minor errors, and that's because"
+  ],
+  [
+   1949.3,
+   "it's only just one step. And the quality"
+  ],
+  [
+   1951.4,
+   "does seem to be better than other"
+  ],
+  [
+   1953.2,
+   "one-step models. They use something"
+  ],
+  [
+   1955.2,
+   "called representation distribution"
+  ],
+  [
+   1957.2,
+   "matching or RDM, which is quite"
+  ],
+  [
+   1959.1,
+   "technical, but it basically teaches the"
+  ],
+  [
+   1960.9,
+   "AI to match the overall distribution of"
+  ],
+  [
+   1963.2,
+   "high-level visual features. So, rather"
+  ],
+  [
+   1965.5,
+   "than memorizing one photo at a time,"
+  ],
+  [
+   1967.8,
+   "think of it as learning the general"
+  ],
+  [
+   1969.2,
+   "style and characteristics that real"
+  ],
+  [
+   1971.2,
+   "photos tend to have. The nice thing is"
+  ],
+  [
+   1973.4,
+   "at the top they released the code to"
+  ],
+  [
+   1974.9,
+   "this already. So, if you click on this"
+  ],
+  [
+   1977.0,
+   "code button and you scroll down a bit"
+  ],
+  [
+   1978.8,
+   "here, it contains all the instructions"
+  ],
+  [
+   1980.5,
+   "on how to run this locally on your"
+  ],
+  [
+   1982.5,
+   "computer. If you're interested in"
+  ],
+  [
+   1984.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1986.2,
+   "page in the description below. Also this"
+  ],
+  [
+   1988.6,
+   "week we have a super powerful method for"
+  ],
+  [
+   1990.9,
+   "speeding up AI image generation. So,"
+  ],
+  [
+   1993.1,
+   "this is called Mr. Flow and you see this"
+  ],
+  [
+   1995.8,
+   "is based on the fact that lower"
+  ],
+  [
+   1997.5,
+   "resolution images generate faster. So,"
+  ],
+  [
+   1999.7,
+   "here's how the system works. First, it"
+  ],
+  [
+   2001.7,
+   "generates the image at low resolution"
+  ],
+  [
+   2004.0,
+   "and then upscales that image and then it"
+  ],
+  [
+   2006.1,
+   "adds a tiny bit of noise and lets the"
+  ],
+  [
+   2008.4,
+   "original image model spend only one"
+  ],
+  [
+   2011.0,
+   "final high-resolution step cleaning up"
+  ],
+  [
+   2013.4,
+   "these details. Think of it like doing a"
+  ],
+  [
+   2015.8,
+   "rough sketch on a small piece of paper,"
+  ],
+  [
+   2018.1,
+   "then enlarging it, then spending just a"
+  ],
+  [
+   2020.4,
+   "minute sharpening the fine details"
+  ],
+  [
+   2022.5,
+   "instead of drawing the entire huge"
+  ],
+  [
+   2024.2,
+   "picture from scratch. So, here are some"
+  ],
+  [
+   2026.3,
+   "of its generations. You can see the"
+  ],
+  [
+   2028.2,
+   "detail and quality are still very good"
+  ],
+  [
+   2030.6,
+   "and the results are extremely"
+  ],
+  [
+   2032.3,
+   "impressive. So, get this. For Z image"
+  ],
+  [
+   2035.5,
+   "turbo, this can speed up generation by"
+  ],
+  [
+   2037.3,
+   "21 times. For flux client, this can"
+  ],
+  [
+   2040.3,
+   "speed it up by almost nine times and"
+  ],
+  [
+   2042.2,
+   "then for coin image by over 10 times."
+  ],
+  [
+   2045.6,
+   "That's a pretty insane speed up. I mean,"
+  ],
+  [
+   2047.7,
+   "for both flux client or Z image turbo,"
+  ],
+  [
+   2049.9,
+   "it only takes me like under 10 seconds"
+  ],
+  [
+   2051.8,
+   "to generate an image, but if we speed"
+  ],
+  [
+   2053.5,
+   "this up by like 10 to 20 times, then"
+  ],
+  [
+   2055.7,
+   "basically it only takes me a second to"
+  ],
+  [
+   2057.7,
+   "generate an image without much sacrifice"
+  ],
+  [
+   2059.9,
+   "in quality. And the clever part is it"
+  ],
+  [
+   2062.1,
+   "doesn't require retraining the model at"
+  ],
+  [
+   2064.1,
+   "all. It's completely training free and"
+  ],
+  [
+   2066.1,
+   "it's model agnostic. So, it can work"
+  ],
+  [
+   2068.1,
+   "with all these different image models."
+  ],
+  [
+   2070.4,
+   "It also doesn't rely on custom GPU"
+  ],
+  [
+   2072.6,
+   "kernels or any specialized hardware."
+  ],
+  [
+   2074.8,
+   "Now, they released the code and"
+  ],
+  [
+   2076.2,
+   "instructions on how to use this already,"
+  ],
+  [
+   2078.6,
+   "and in addition, they also already made"
+  ],
+  [
+   2081.1,
+   "a ComfyUI plugin. If you're interested"
+  ],
+  [
+   2083.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   2085.2,
+   "main page in the description below. Also"
+  ],
+  [
+   2087.7,
+   "this week we have an incredibly powerful"
+  ],
+  [
+   2089.9,
+   "AI called Sim Factory. This can turn one"
+  ],
+  [
+   2092.9,
+   "photo or video into a full 3D"
+  ],
+  [
+   2095.4,
+   "simulation, which robots can train in."
+  ],
+  [
+   2098.0,
+   "In other words, this 3D scene is"
+  ],
+  [
+   2100.0,
+   "simulation ready and physically"
+  ],
+  [
+   2101.6,
+   "accurate. This is a big deal for"
+  ],
+  [
+   2103.7,
+   "robotics because training robots in the"
+  ],
+  [
+   2105.8,
+   "real world is slow and expensive, and"
+  ],
+  [
+   2108.2,
+   "it's also hard to scale. You can't"
+  ],
+  [
+   2110.0,
+   "safely have a robot fail thousands of"
+  ],
+  [
+   2112.6,
+   "times in a real kitchen or factory,"
+  ],
+  [
+   2114.4,
+   "right? But you can turn a real scene"
+  ],
+  [
+   2116.7,
+   "into a simulation and then train that"
+  ],
+  [
+   2119.1,
+   "robot digitally for like thousands of"
+  ],
+  [
+   2121.1,
+   "simulations using reinforcement learning"
+  ],
+  [
+   2123.4,
+   "before you deploy it back into the"
+  ],
+  [
+   2125.4,
+   "physical world. So that's what this"
+  ],
+  [
+   2127.3,
+   "system is for. It can just take a photo"
+  ],
+  [
+   2129.7,
+   "of any scene and generate a physically"
+  ],
+  [
+   2132.1,
+   "accurate simulation for the robot to"
+  ],
+  [
+   2134.4,
+   "train in digitally. And the really"
+  ],
+  [
+   2136.1,
+   "powerful feature about the system is it"
+  ],
+  [
+   2138.5,
+   "also allows the user to generate"
+  ],
+  [
+   2140.6,
+   "variations of the scene. For example,"
+  ],
+  [
+   2142.9,
+   "slightly different objects or tables or"
+  ],
+  [
+   2145.6,
+   "doors or handles. That way the robot"
+  ],
+  [
+   2148.0,
+   "doesn't just learn to memorize how to"
+  ],
+  [
+   2149.8,
+   "use one specific object, but it can also"
+  ],
+  [
+   2152.1,
+   "learn to generalize across many"
+  ],
+  [
+   2153.7,
+   "different variations of such objects."
+  ],
+  [
+   2156.0,
+   "Now, at the top they've only released a"
+  ],
+  [
+   2157.7,
+   "technical paper for now. Hopefully they"
+  ],
+  [
+   2159.8,
+   "will also open source this in the"
+  ],
+  [
+   2161.4,
+   "future. If you're interested in reading"
+  ],
+  [
+   2163.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2165.6,
+   "the description below. Also this week we"
+  ],
+  [
+   2167.8,
+   "have another fascinating robotics"
+  ],
+  [
+   2170.0,
+   "framework called Cord. This teaches"
+  ],
+  [
+   2172.2,
+   "robots how to do dextrous hand skills by"
+  ],
+  [
+   2174.8,
+   "copying human demonstrations. So this"
+  ],
+  [
+   2177.1,
+   "takes in human demos of manipulating"
+  ],
+  [
+   2179.0,
+   "objects either from motion capture data"
+  ],
+  [
+   2181.3,
+   "or simply videos. Now if you just copy"
+  ],
+  [
+   2183.6,
+   "the pose, that's not really enough. You"
+  ],
+  [
+   2185.6,
+   "also need data on the physics and the"
+  ],
+  [
+   2187.5,
+   "forces that were applied during the"
+  ],
+  [
+   2189.2,
+   "demonstration. Another problem is that"
+  ],
+  [
+   2191.6,
+   "humans and robots have different types"
+  ],
+  [
+   2193.4,
+   "of hands. A human hand using an object"
+  ],
+  [
+   2195.7,
+   "might not map directly to a robot hand"
+  ],
+  [
+   2198.2,
+   "using the same thing. Plus, there are"
+  ],
+  [
+   2200.0,
+   "different types of robot models with"
+  ],
+  [
+   2201.9,
+   "different hands. So, the key idea from"
+  ],
+  [
+   2203.9,
+   "CORDIS to represent the demonstration in"
+  ],
+  [
+   2206.1,
+   "terms of forces and torques applied to"
+  ],
+  [
+   2208.4,
+   "the object. Then it trains the robot to"
+  ],
+  [
+   2210.5,
+   "create a similar effect, even if the"
+  ],
+  [
+   2212.3,
+   "robot is built differently. It uses this"
+  ],
+  [
+   2214.7,
+   "concept of guidance data and"
+  ],
+  [
+   2216.4,
+   "reinforcement learning to train robot"
+  ],
+  [
+   2218.4,
+   "policies on how to use objects. And this"
+  ],
+  [
+   2221.2,
+   "is very versatile. It works on different"
+  ],
+  [
+   2223.4,
+   "types of objects, especially articulated"
+  ],
+  [
+   2225.5,
+   "objects that can open, rotate, slide, or"
+  ],
+  [
+   2228.3,
+   "need multiple steps to manipulate. At"
+  ],
+  [
+   2230.5,
+   "the top of the page, it does say the"
+  ],
+  [
+   2232.2,
+   "code is coming soon. So, hopefully they"
+  ],
+  [
+   2234.4,
+   "will open source this. If you're"
+  ],
+  [
+   2236.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2237.9,
+   "to this main page in the description"
+  ],
+  [
+   2239.8,
+   "below. Also this week, we have a new AI"
+  ],
+  [
+   2242.2,
+   "called Luna. And this is a new approach"
+  ],
+  [
+   2244.8,
+   "for animating realistic 3D human"
+  ],
+  [
+   2247.3,
+   "avatars. Now, normally if you want to"
+  ],
+  [
+   2249.2,
+   "animate a 3D human, you would need the"
+  ],
+  [
+   2251.6,
+   "3D body model plus a moving skeleton."
+  ],
+  [
+   2254.3,
+   "That works, but it can break easily. For"
+  ],
+  [
+   2256.4,
+   "example, clothing can deform strangely,"
+  ],
+  [
+   2259.0,
+   "the body fitting can be imperfect, and"
+  ],
+  [
+   2261.4,
+   "the motion can look stiff with a ton of"
+  ],
+  [
+   2263.7,
+   "different artifacts. Well, Luna tries to"
+  ],
+  [
+   2265.8,
+   "skip this dependency entirely. This just"
+  ],
+  [
+   2268.6,
+   "takes a few images of the person that"
+  ],
+  [
+   2271.0,
+   "you want to animate plus any driving"
+  ],
+  [
+   2273.2,
+   "signal. It could be a video of another"
+  ],
+  [
+   2275.4,
+   "person moving or a video of a skeleton"
+  ],
+  [
+   2277.4,
+   "animation or even line art, as you can"
+  ],
+  [
+   2279.7,
+   "see here. And it's able to reconstruct a"
+  ],
+  [
+   2282.4,
+   "3D model of your target person with"
+  ],
+  [
+   2284.8,
+   "those movements. The key here is"
+  ],
+  [
+   2286.6,
+   "flexibility. You can use many different"
+  ],
+  [
+   2288.8,
+   "inputs to drive the motion. For example,"
+  ],
+  [
+   2291.0,
+   "a video of another person moving or also"
+  ],
+  [
+   2293.4,
+   "an animated skeleton like this or even a"
+  ],
+  [
+   2296.4,
+   "sketch animation like this. And how it"
+  ],
+  [
+   2299.0,
+   "works and the reason why it's so"
+  ],
+  [
+   2300.2,
+   "flexible is because it turns everything"
+  ],
+  [
+   2302.8,
+   "into Gaussian deformations like this"
+  ],
+  [
+   2305.4,
+   "instead of just a pose skeleton. So, it"
+  ],
+  [
+   2307.5,
+   "doesn't matter what driving signal you"
+  ],
+  [
+   2309.7,
+   "input. This makes it much more flexible."
+  ],
+  [
+   2312.0,
+   "Now, at the top, this is from Meta, so"
+  ],
+  [
+   2314.5,
+   "as expected, they haven't released any"
+  ],
+  [
+   2316.3,
+   "code or models to this right now. All we"
+  ],
+  [
+   2318.5,
+   "have is a technical paper, but if you"
+  ],
+  [
+   2320.5,
+   "are interested, I'll link to this main"
+  ],
+  [
+   2322.6,
+   "page in the description below. And that"
+  ],
+  [
+   2324.7,
+   "sums up all the highlights in AI this"
+  ],
+  [
+   2327.3,
+   "week. Let me know in the comments what"
+  ],
+  [
+   2329.3,
+   "you think of all of this. Which piece of"
+  ],
+  [
+   2331.2,
+   "news was your favorite and which tool"
+  ],
+  [
+   2333.5,
+   "are you most looking forward to trying"
+  ],
+  [
+   2335.6,
+   "out? As always, I will be on the lookout"
+  ],
+  [
+   2338.5,
+   "for the top AI news and tools to share"
+  ],
+  [
+   2341.2,
+   "with you. So, if you enjoyed this video,"
+  ],
+  [
+   2343.4,
+   "remember to like, share, subscribe, and"
+  ],
+  [
+   2345.4,
+   "stay tuned for more content. Also,"
+  ],
+  [
+   2347.8,
+   "there's just so much happening in the"
+  ],
+  [
+   2349.5,
+   "world of AI every week, I can't possibly"
+  ],
+  [
+   2351.8,
+   "cover everything on my YouTube channel."
+  ],
+  [
+   2354.0,
+   "So, to really stay up-to-date with all"
+  ],
+  [
+   2356.9,
+   "that's going on in AI, be sure to"
+  ],
+  [
+   2359.0,
+   "subscribe to my free weekly newsletter."
+  ],
+  [
+   2361.6,
+   "The link to that will be in the"
+  ],
+  [
+   2362.8,
+   "description below. Thanks for watching,"
+  ],
+  [
+   2364.9,
+   "and I'll see you in the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "MusViT",
@@ -125,7 +4518,7 @@
    "start": 51,
    "end": 153,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a really interesting AI called MuseViT. This is basically an AI model for reading sheet music. Now, this might sound very at first, but it's actually a really important missing piece. You see, we already have AI models for images, text, speech, and video, but a page of sheet music isn't just image. It also has info about symbols, timing, pitch, staff lines, spacing, and structure. And a normal vision model doesn't really understand all these relationships properly. So, this is actually a really hard task for an AI model, but MuseViT is able to take sheet music like this and understand everything. In fact, if you compare MuseViT against other vision models, you can see that MuseViT is definitely way better in terms of recognizing and classifying sheet music. And the way they trained this is very interesting. They trained it on 9.7 million pages of sheet music covering around 400,000 musical works. And what they did was they actually masked out parts of the original sheet music, so you get something like this, and the AI model during training basically needs to learn how to reconstruct this sheet music from this back into this. And over time, from learning how to fill in the missing blanks, it also understands the structure of sheet music and notation and the symbols and how everything works. At the top here, they have released the model to this. So, if you click on this link and you scroll down, here it contains all the instructions on how to run this on your computer. Note that this vision model is fairly tiny at less than 5 100 MB in size. So, you should be able to run this on most consumer devices. If you're interested in reading further, I'll link to this main page in the description below. Also"
   },
   {
    "name": "LongCat 2.0",
@@ -135,7 +4528,7 @@
    "start": 153,
    "end": 380,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Chinese food delivery company Meituan continues to cook. They just released their latest open-source model Long Cat 2.0. And this is a huge deal. What's impressive isn't that they've built a frontier model that performs very close to the leading closed models out there, but it's that they trained this entire model without any Nvidia GPUs. It's important to know that for training AI models, Nvidia GPUs are the gold standard. In fact, it's pretty much impossible or undocumented to train a huge model with any other hardware type. But here it says the full training run and large-scale deployment were built entirely on AI ASICs super pods. Now, an ASIC is just a specialized chip, in this case for AI. They didn't reveal the brand or the name of these super pods, but there are rumors that these could be Huawei chips. And it's no surprise. I think it's inevitable that China is going to be less reliant on Nvidia chips from the US and instead use their own chips developed domestically for AI training. And Huawei could be a major provider of this. What's even more impressive is that here it says their pre-training had no rollbacks or irrecoverable loss spikes, demonstrating that we have capacity to conduct frontier scale training on alternative hardware platforms. Training huge AI models is actually very unstable. It's not uncommon for the training run to just crash or die due to a loss spike, in which case they would have to roll back to a previous stable version and then keep training again. But here it says that they did not encounter any roll backs or irreversible loss spikes, which is crazy. This signifies that these new specialized AI chips actually run very smoothly for AI training. Anyway, back to the specs of this model. This is a 1.6 trillion parameter model and this is a mixture of experts models, so think of it as like a team of AI agents working together to help you solve the problem. And when you use it, only 48 billion of these 1.6 trillion parameters are activated. So this makes it quite efficient. And like most frontier models out there, this model is also designed for coding agents and long context work. In fact, if you look at these benchmarks, it's extremely impressive, especially for food delivery company. So in terms of these agentic coding and reasoning benchmarks like Terminal Bench or Gemini 3.1 Pro and it's edging pretty close to the top closed models out there"
   },
   {
    "name": "LiveEdit",
@@ -145,7 +4538,7 @@
    "start": 380,
    "end": 457,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "As the name implies, this can edit videos in real time, allowing users to make changes to the video as it's playing. So, here are some examples for your reference. This just takes any reference video plus a prompt with instructions on how you want to edit the video, and it'll pull this off in real time. Here it says it can edit videos at a speed of almost 13 frames per second. And as you can see from these examples, it's very versatile. You can do a ton of things from replacing clothing to changing the weather, removing objects, or changing the style and composition of certain objects. The key here is that it adapts a regular video model into a causal chunk-wise streaming setup, which means it can process frames in small chunks instead of needing the whole video at once. And that's how you can essentially just stream a video into it and get it to edit it in real time. Now, at the top of the page, they have released a code button to this, and if you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Plus, they also released the training script as well. Note that the total size of everything is only 17 GB, so it's fairly small. This can fit on mid-to-high-end GPUs. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "VidiHand",
@@ -155,7 +4548,7 @@
    "start": 457,
    "end": 543,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is a program that can reconstruct 3D hand movements from videos. So, here are some examples. It can figure out the exact position and shape of a person's hand in 3D space just by looking at a video of the hand. Now, this is actually really hard to do for existing AI models. And that's because hands move really quickly. They often occlude each other or they're occluded by objects, so you can't really see parts of the hand, and small errors are very noticeable. A lot of hand tracking systems can get the overall shape, but not very precise. It's not able to accurately capture the exact positions of the fingers. But, here VidiHand is able to generate this a lot more accurately, even if parts of the hand are not in view. And if you look at all these hand detection benchmarks, then you can see that VidiHand outcompetes other competitors across all these metrics. Here are some qualitative comparisons for your reference between VidiHand and the other competitors, and as you can see, VidiHand is a lot more accurate and coherent. And this tool actually matters a lot, especially for training humanoid robots. You see, hands are one of the most important parts of human interaction, and if we can reconstruct this data accurately, then we can create better training data for robotics as well as for augmented or virtual reality. Now, at the top of the page, they have released a code button, and here it says the code will be released soon. So, stay tuned for that. If you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "Agents A1",
@@ -165,7 +4558,7 @@
    "start": 543,
    "end": 646,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, this new model is pretty crazy. It's called AgentsA1, and this is just a medium-sized 35 billion parameter model, and this is a mixture of experts models, so think of it as like a team of specialized AIs working together to help you solve your prompt. And this is built specifically for agentic workflows, so tasks that require multiple steps or using different tools or different platforms, and it can keep working autonomously until the goal is complete. Now, here's the most impressive thing about this. Given its size of only 35 billion parameters, it even beats Kimmy K 2.6 as well as Deep Seek V4 Pro, which is over a trillion parameters on various benchmarks. And it's especially strong in some science benchmarks like Humanity's Last Exam or Frontier Science, as well as Seal and Gaia. This even beats GPT 5.5, which is crazy. It's also great at instruction following. The best part about this is, like most releases from Chinese labs, this is open source. So, if you click on this GitHub repo, it contains all the instructions on how to download and run this locally on your computer. And then if you click on the Hugging Face model, note that this is fairly tiny at only 70 GB in size. So, you should be able to fit this on like high-end consumer hardware. And if it doesn't fit, there's also an FP8 version, which is only 37.7 GB. And then here, there's also a Q4 version, which is only 21 GB. So, I mean, just from their benchmarks, this might be the new leading consumer model that you can run offline. Currently, the leader is Qwen 35B, but here you can see across the board it even beats that model. So, very impressive. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "OmniContact",
@@ -175,17 +4568,17 @@
    "start": 646,
    "end": 757,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have an AI system called Omni Contact. Basically, this teaches humanoid robots how to do long complex jobs that involve moving around and touching stuff. For example, things like moving or carrying a box, pushing a cart, kicking a ball, and then chaining all these movements together smoothly. And this is important because real-world tasks combine movement and manipulation. A robot might need to walk and bend down, grab a box, carry it, push another box, and recover if it loses balance, and then keep going. This is hard because each little skill has to connect smoothly to the next one. In real life, you got to chain multiple skills and movements together instead of just doing one skill and then stopping. So, Omni Contact introduces a framework built around something called Contact Flow. Think of this as like a compact plan on how the robot's body should move and where it should make contact over time. And the results from this model are super strong. So, you can see like almost 100% success rate in terms of carrying boxes, a pretty high success rate in terms of pushing suitcases, and this can do like long horizon multi-step tasks for around 40 minutes. It's not just doing a single motion, but it can combine skills, recover from mistakes, and here's the cool part. You can even integrate this with vision models for semantic tasks like arranging scattered boxes into a heart shape or into letters. So, with this system, it makes humanoid robots feel less like isolated demos and more like systems that can actually handle real-world multi-step tasks. At the top of the page, they have released the code to this. So, if you click on this code button, and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Plus, they've also released the data set to this, which is fantastic. So, here's the raw data for you to use in case you want to, you know, train your own humanoid model. If you're interested in reading further, I'll link to this main page in"
   },
   {
    "name": "Claude Fable review",
    "links": [
     "https://youtu.be/GUEE9OA4keo"
    ],
-   "start": null,
-   "end": null,
+   "start": 13,
+   "end": 88,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Nvidia GPUs, which is a huge deal. Claude Fable 5 is back. It's now available globally, but it does have some additional nerfing, which you need to be aware of. Google released some super efficient image and video models. We have a new AI that can understand sheet music. This AI can edit videos in real time. Meta released an AI that can turn your thoughts into text, so now you can just type by thinking. We have some new ways to speed up image models by over 20 times. This AI can turn a photo into a full physically accurate 3D simulation. We have some really useful AI systems for robotics and a lot more. So, let's jump right in. First up, we have a really interesting AI called MuseViT. This is basically an AI model for reading sheet music. Now, this might sound very at first, but it's actually a really important missing piece. You see, we already have AI models for images, text, speech, and video, but a page of sheet music isn't just image. It also has info about symbols, timing, pitch, staff lines, spacing, and structure. And a normal vision model doesn't really understand all these relationships properly. So, this is actually a really hard task for an AI model, but MuseViT is able to take sheet music like this"
   },
   {
    "name": "Claude Sonnet 5",
@@ -195,7 +4588,7 @@
    "start": 1146,
    "end": 1251,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Anthropic releases Claude Sonnet 5. If If not familiar with the naming convention of Claude models, Sonnet is the smaller variant, whereas Opus is a larger, more performant variant. So, Sonnet 5 in this case is not expected to be better in terms of performance. In fact, if you look at this table, for some benchmarks, Opus 4.8 actually does better, even though it's an older generation. And if you look at the performance versus cost, then this is not actually cheaper than Opus 4.8, especially if you look at like the extra high to max thinking levels. In fact, if you look at this intelligence index by Artificial Analysis, you can see that Sonnet 5 is actually behind GPT 5.5 extra high, as well as behind Opus 4.8. And it's only slightly better than the open-source GLM 5.2. In terms of speed, it's also way slower than GLM 5.2. The crazy thing is this new Sonnet 5 is incredibly expensive. It costs more than double the price of GPT 5.5, even though it's dumber than GPT. So, I mean, there's really no reason to use this over GPT 5.5 or even the open-source GLM. In fact, if you look at this chart comparing intelligence versus cost, Sonnet 5 is over here. It's more expensive and it's less intelligent than GPT 5.5, which is over here. Isn't that crazy? And it's also more expensive and less intelligent than Opus 4.8. So, I mean, there's absolutely no reason to use this over existing models. It's not cost-effective or performant at all. I would expect a Sonnet model to be cheaper, but here it's even more expensive than the frontier models. So, I don't really see the point in using this model over existing options. But, if you are interested in reading further, I'll link to this main page in"
   },
   {
    "name": "PhysiFormer",
@@ -205,7 +4598,7 @@
    "start": 1251,
    "end": 1353,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, this AI is pretty cool. It's called Fizzy Former, and this predicts how 3D objects move and bend in the real world. For example, dropping a ball or squishing a jelly or knocking over objects. You see, we already have a ton of AI 3D model generators, but usually they just generate models that are rigid. If you put them in a simulation or get them to interact with other objects, they don't really react realistically. Well, this AI understands actual 3D objects and forces. So, this takes a 3D object shape as input such as a starting mesh of an object along with the starting position and the speed of the object and the material type. For example, whether it's rigid like metal or elastic like rubber. And from that, it can make physically realistic animations of these objects moving over time. For example, here's what it predicts if these objects were rigid and dropped to the ground like this. And here's what would happen if instead you change the objects to elastic and then you drop them on the ground. You can see that it's able to change its prediction based on the position, the material, and the starting position of each object. Now, this is trained on over 100,000 simulated trajectories and it beats older methods in terms of accuracy, in terms of actually following real physics laws as these objects move and interact with each other. It even works on shapes it has never seen before and it can handle many objects at once. If you scroll up to the top of the page, they have released the code to this. So, if you click on this button and you scroll down a bit, here it contains all the instructions on how to run this locally on your computer. Plus, here it says the data set will also be released soon. So, it looks like this will be fully open source. If you're interested in reading further, I'll link to this main page in the description below. Also this week"
   },
   {
    "name": "Aspire",
@@ -215,7 +4608,7 @@
    "start": 1353,
    "end": 1446,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Invideo releases a pretty interesting system called Aspire. If you've been using AI agents like Codex or Cloud Code, you should know that you can create custom skills which the agent can reuse in the future. For example, if you want it to carry out a specific workflow. Well, what happens if we applied these skills to robotics? Well, that's exactly what Aspire does. So, this is a self-improving system for robotics. It lets robots learn from their own failed attempts and then turn those lessons into reusable skills. Normally, robot learning can be painfully repetitive. A robot tries something, fails, and unless the system is designed well, that failure does not automatically become useful knowledge for the future. But, Aspire changes that loop. It writes robot control programs as code, runs them, watches what happens, and if something goes wrong, it will repair the code and validate the corrected behavior, then save it into a skill library so that it remembers not to commit this mistake again the next time. Now, this system has three major pieces. It has a closed-loop execution engine, a growing skill library, and an evolutionary search procedure that helps it explore better and better code to use. And this is essentially a self-improving system. It's not just training one policy for one task, but building a system that can keep discovering, fixing, and reusing skills over time. Now, at the top here, it does say the code is coming soon, so hopefully they will open source this. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we"
   },
   {
    "name": "New Google models",
@@ -225,17 +4618,17 @@
    "start": 1446,
    "end": 1602,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "While the other frontier labs are pumping out more powerful models, Google seems to be working on efficiency. So, this week they launched two new lightweight models, Nano Banana 2 Light and Gemini Omni Flash. Let's go over Nano Banana 2 Light. They say that this is Google's fastest and most cost-efficient image model. It's designed for high throughput workflows. So, as you can see from this demo, you can generate way more images with Nano Banana 2 Light compared to Nano Banana 2. In fact, this can pump out an image in just 4 seconds, and it only costs a bit over 3 cents for each 1K image. Now, from these benchmarks, you can see that while the quality is a bit lower than the full Nano Banana 2 model in terms of both image generation and image editing, it is way faster and way cheaper, like almost half the price. So, if speed and cost are your priority, then this is the best image model to use from Google. And then there's Gemini Omni Flash, which is for videos. This is a super flexible video generator and editor, so you can plug in any references, including existing videos, and just edit that video with a prompt using natural language. You can do a ton of stuff from adding or editing or replacing objects, as well as changing the style of something or adding VFX. I mean, it can do pretty much any edit you describe with natural language. Now, the Omni Flash model is, again, a bit lower in quality than the full Omni model, but at least from their self-reported benchmarks, apparently Gemini Omni Flash even performs better compared with other competitors like Alibaba's Happy Horse or Kling or Seedance. Now, I think these metrics are quite misleading. From my initial testing, Seedance is definitely way better than Kling or Happy Horse, so I'm not sure how on Earth Seedance could score so low according to Google's benchmarks. I think this is highly flawed. Something is really fishy about this. Now, the really nice thing about these Google models is you can try them for free on various platforms. For example, you can go to Google Flow, which I'll link to in the description below. It looks like this, and here's where you can generate multiple images using the latest Nano Banana 2 Light. Or you can also generate videos for free using the latest Omni Flash. And the limits are pretty generous. So, for images, you can generate like several"
   },
   {
    "name": "Google Flow",
    "links": [
     "https://labs.google/fx/tools/flow"
    ],
-   "start": null,
-   "end": null,
+   "start": 19,
+   "end": 94,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Some additional nerfing, which you need to be aware of. Google released some super efficient image and video models. We have a new AI that can understand sheet music. This AI can edit videos in real time. Meta released an AI that can turn your thoughts into text, so now you can just type by thinking. We have some new ways to speed up image models by over 20 times. This AI can turn a photo into a full physically accurate 3D simulation. We have some really useful AI systems for robotics and a lot more. So, let's jump right in. First up, we have a really interesting AI called MuseViT. This is basically an AI model for reading sheet music. Now, this might sound very at first, but it's actually a really important missing piece. You see, we already have AI models for images, text, speech, and video, but a page of sheet music isn't just image. It also has info about symbols, timing, pitch, staff lines, spacing, and structure. And a normal vision model doesn't really understand all these relationships properly. So, this is actually a really hard task for an AI model, but MuseViT is able to take sheet music like this and understand everything. In fact, if you compare MuseViT against other vision models, you can see that MuseViT is"
   },
   {
    "name": "Comfy MCP",
@@ -245,7 +4638,7 @@
    "start": 1723,
    "end": 1815,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And this is a big deal. If you haven't heard of ComfyUI, this is basically the most popular platform for running open-source image, video, audio, and other generative AI models locally on your computer. However, this interface is quite complicated and annoying for a lot of people. You need to work with all these nodes and noodles. Wouldn't it be nice if we could just get an AI agent to deal with this mess? Well, that's exactly what Comfy MCP is for. It's basically a bridge between AI agents and ComfyUI. It lets your agent operate this mess. So, instead of manually building nodes, searching for models, downloading things, and figuring out workflows, you can just ask an agent in natural language to build, edit, and run workflows autonomously. You just need to prompt it in natural language, just like you would in a chatbot, and it's able to search models, nodes, and templates, and run entire workflows. The really useful part is that Comfy says they auto-update best-practice workflows, so your agent always knows what is up-to-date. It doesn't get stuck with any outdated stuff. For creators, this could remove a ton of friction, and for power users, this can make you way more productive. Instead of manually running things yourself, you can just prompt an agent to do multiple steps and workflows autonomously while you step away from the computer. Now, currently, this is in public beta, and it's free to try out. At the bottom here, if you click on this link, you'll see documentation on how to get started for whatever agentic platform you're using. If you're interested in reading further, I'll link to this main page in the description below. Also, this week, Meta releases a"
   },
   {
    "name": "Brain2qwerty",
@@ -255,7 +4648,7 @@
    "start": 1815,
    "end": 1898,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Brain Squirty, and here's the premise behind it. If you ever get tired of typing with your hands, wouldn't it be cool if you can just think and somehow your thoughts could be turned into text? Wouldn't it be even better if we didn't have to do any surgery or insert anything into our brains for this to work? Well, that's exactly what this Brain Squirty project is about. It turns brain signals into typed text without surgery, so you could potentially type just by thinking. So, this takes in brain activity recorded by MEG, and this model is trained to basically decode these brain waves into actual sentences. Now, this is version two, and they trained it on like over 10 times more data compared to version one. Its performance and accuracy has improved by a lot. You can see, in terms of character accuracy, it's like 69% correct. In terms of word accuracy, like how accurate it is at predicting what words you're thinking, it has a 78% accuracy. It's not like extremely high, but still very impressive considering that it's just looking at your brain wave data and trying to figure out what words you're thinking. The awesome thing is the code for this is out already. So, if you click on this button at the bottom, and then you click on version two, here it contains all the instructions on how to install this and run it yourself. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "RDM",
@@ -265,7 +4658,7 @@
    "start": 1898,
    "end": 1988,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a really powerful way to generate images extremely quickly, and this is called RDM, which stands for representation distribution matching. You see, most modern image models are diffusion models. They generate images by first taking a canvas of random Gaussian noise, and then at each step it removes some of that noise until you get your final image. Now, usually full models require about 30 to 50 steps. We also have faster flash or turbo models, which require only like four to 10 steps. But even four to 10 steps still requires some time to generate. What if you could generate an image in just one step? Well, that's exactly what this project is about. This can generate an image in just one step, and the quality is not bad. So, here are some example images for your reference. It is still a kind of lacking in detail, and there are some minor errors, and that's because it's only just one step. And the quality does seem to be better than other one-step models. They use something called representation distribution matching or RDM, which is quite technical, but it basically teaches the AI to match the overall distribution of high-level visual features. So, rather than memorizing one photo at a time, think of it as learning the general style and characteristics that real photos tend to have. The nice thing is at the top they released the code to this already. So, if you click on this code button and you scroll down a bit here, it contains all the instructions on how to run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "MrFlow",
@@ -275,7 +4668,7 @@
    "start": 1988,
    "end": 2087,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week we have a super powerful method for speeding up AI image generation. So, this is called Mr. Flow and you see this is based on the fact that lower resolution images generate faster. So, here's how the system works. First, it generates the image at low resolution and then upscales that image and then it adds a tiny bit of noise and lets the original image model spend only one final high-resolution step cleaning up these details. Think of it like doing a rough sketch on a small piece of paper, then enlarging it, then spending just a minute sharpening the fine details instead of drawing the entire huge picture from scratch. So, here are some of its generations. You can see the detail and quality are still very good and the results are extremely impressive. So, get this. For Z image turbo, this can speed up generation by 21 times. For flux client, this can speed it up by almost nine times and then for coin image by over 10 times. That's a pretty insane speed up. I mean, for both flux client or Z image turbo, it only takes me like under 10 seconds to generate an image, but if we speed this up by like 10 to 20 times, then basically it only takes me a second to generate an image without much sacrifice in quality. And the clever part is it doesn't require retraining the model at all. It's completely training free and it's model agnostic. So, it can work with all these different image models. It also doesn't rely on custom GPU kernels or any specialized hardware. Now, they released the code and instructions on how to use this already, and in addition, they also already made a ComfyUI plugin. If you're interested in reading further, I'll link to this main page in the description below. Also"
   },
   {
    "name": "SimFoundry",
@@ -285,7 +4678,7 @@
    "start": 2087,
    "end": 2166,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This week we have an incredibly powerful AI called Sim Factory. This can turn one photo or video into a full 3D simulation, which robots can train in. In other words, this 3D scene is simulation ready and physically accurate. This is a big deal for robotics because training robots in the real world is slow and expensive, and it's also hard to scale. You can't safely have a robot fail thousands of times in a real kitchen or factory, right? But you can turn a real scene into a simulation and then train that robot digitally for like thousands of simulations using reinforcement learning before you deploy it back into the physical world. So that's what this system is for. It can just take a photo of any scene and generate a physically accurate simulation for the robot to train in digitally. And the really powerful feature about the system is it also allows the user to generate variations of the scene. For example, slightly different objects or tables or doors or handles. That way the robot doesn't just learn to memorize how to use one specific object, but it can also learn to generalize across many different variations of such objects. Now, at the top they've only released a technical paper for now. Hopefully they will also open source this in the future. If you're interested in reading further, I'll link to this main page in the description below. Also this week we"
   },
   {
    "name": "CHORD",
@@ -295,7 +4688,7 @@
    "start": 2166,
    "end": 2240,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have another fascinating robotics framework called Cord. This teaches robots how to do dextrous hand skills by copying human demonstrations. So this takes in human demos of manipulating objects either from motion capture data or simply videos. Now if you just copy the pose, that's not really enough. You also need data on the physics and the forces that were applied during the demonstration. Another problem is that humans and robots have different types of hands. A human hand using an object might not map directly to a robot hand using the same thing. Plus, there are different types of robot models with different hands. So, the key idea from CORDIS to represent the demonstration in terms of forces and torques applied to the object. Then it trains the robot to create a similar effect, even if the robot is built differently. It uses this concept of guidance data and reinforcement learning to train robot policies on how to use objects. And this is very versatile. It works on different types of objects, especially articulated objects that can open, rotate, slide, or need multiple steps to manipulate. At the top of the page, it does say the code is coming soon. So, hopefully they will open source this. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a new AI"
   },
   {
    "name": "Luna",
@@ -305,7 +4698,261 @@
    "start": 2240,
    "end": 2367,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And this is a new approach for animating realistic 3D human avatars. Now, normally if you want to animate a 3D human, you would need the 3D body model plus a moving skeleton. That works, but it can break easily. For example, clothing can deform strangely, the body fitting can be imperfect, and the motion can look stiff with a ton of different artifacts. Well, Luna tries to skip this dependency entirely. This just takes a few images of the person that you want to animate plus any driving signal. It could be a video of another person moving or a video of a skeleton animation or even line art, as you can see here. And it's able to reconstruct a 3D model of your target person with those movements. The key here is flexibility. You can use many different inputs to drive the motion. For example, a video of another person moving or also an animated skeleton like this or even a sketch animation like this. And how it works and the reason why it's so flexible is because it turns everything into Gaussian deformations like this instead of just a pose skeleton. So, it doesn't matter what driving signal you input. This makes it much more flexible. Now, at the top, this is from Meta, so as expected, they haven't released any code or models to this right now. All we have is a technical paper, but if you are interested, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797676313,
+  "results": [
+   {
+    "does": "MuSViT is a foundation vision model for sheet music that understands symbols, timing, pitch, staff lines and structure, trained on 9.7 million pages covering around 400,000 musical works.",
+    "said": "Shows MuseViT beating other vision models at recognizing and classifying sheet music; says it was trained by masking parts of 9.7 million pages of sheet music covering around 400,000 musical works so the model learns to reconstruct them.",
+    "category": "Audio & Music",
+    "tags": [
+     "sheet music",
+     "vision transformer",
+     "music recognition",
+     "foundation model",
+     "masked pretraining"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "LongCat 2.0 is Meituan's open-source 1.6-trillion-parameter frontier LLM whose entire training run and large-scale deployment used domestic AI ASIC super pods instead of Nvidia GPUs.",
+    "said": "Says LongCat 2.0 performs very close to leading closed models despite being trained entirely without Nvidia GPUs on AI ASIC super pods rumored to be Huawei chips; sees China inevitably relying less on Nvidia.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "open-source",
+     "frontier model",
+     "asic training",
+     "domestic chips"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "LiveEdit is a real-time diffusion-based streaming video editing framework using causal editing, three-stage distillation and AR-oriented mask caching to edit videos as they play.",
+    "said": "Shows real-time editing at almost 13 fps from a reference video plus prompt, replacing clothing, changing weather, removing objects, restyling; says it processes frames in small causal chunks instead of the whole video, with code released to run locally.",
+    "category": "Video",
+    "tags": [
+     "video editing",
+     "real-time",
+     "streaming",
+     "diffusion",
+     "low latency"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "ViDiHand is a hand-aware video diffusion model for 4D hand recovery that extracts MANO pose, 2D joints and translation from video, robust to occlusion.",
+    "said": "Shows ViDiHand reconstructing exact 3D hand positions and finger shapes even when parts of the hand are occluded; says it outcompetes competitors across hand-detection benchmarks and is more accurate and coherent.",
+    "category": "3D",
+    "tags": [
+     "hand tracking",
+     "4d recovery",
+     "video diffusion",
+     "mesh reconstruction",
+     "occlusion robustness"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Agents A1 is a 35-billion-parameter mixture-of-experts model built for agentic workflows, working autonomously with tools until the goal is complete.",
+    "said": "Says despite its size it beats Kimi K2.6, DeepSeek V4 Pro and even GPT 5.5 on benchmarks, especially science ones like Humanity's Last Exam and Gaia; it is open source with instructions to run locally.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "mixture-of-experts",
+     "agentic",
+     "open-source",
+     "benchmarks"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "OmniContact is a contact-centric planning-control interface chaining meta-skills via Contact Flow for generalizable humanoid loco-manipulation like carrying, pushing and kicking.",
+    "said": "Shows humanoid robots chaining walk-bend-grab-carry-push-recover tasks smoothly; says results are super strong, with almost 100 percent success carrying boxes and high success pushing suitcases.",
+    "category": "Robotics",
+    "tags": [
+     "humanoid",
+     "loco-manipulation",
+     "contact flow",
+     "robot skills",
+     "planning-control"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Claude Fable 5 is an AI model that is back and now available globally, though with additional nerfing users should be aware of.",
+    "said": "Says Claude Fable 5 is back and now available globally, but it has some additional nerfing which you need to be aware of.",
+    "category": "LLM & Chat",
+    "tags": [
+     "claude fable",
+     "llm",
+     "review",
+     "nerfing",
+     "availability"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Claude Sonnet 5 is Anthropic's most agentic Sonnet model yet, making plans, using browsers and terminals, and running autonomously for coding and professional work.",
+    "said": "Says Sonnet 5 trails GPT 5.5 and Opus 4.8 on the intelligence index, is slower than open-source GLM 5.2, and costs more than double GPT 5.5's price, so there is no reason to use it over GPT 5.5 or GLM.",
+    "category": "LLM & Chat",
+    "tags": [
+     "claude sonnet",
+     "llm",
+     "agentic",
+     "coding",
+     "pricing",
+     "benchmarks"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "PhysiFormer is a diffusion transformer simulating physically plausible 4D mesh dynamics in world coordinates, predicting how 3D objects move and bend.",
+    "said": "Shows it predicting rigid versus elastic objects dropped to the ground, changing predictions with material type; says it takes a starting mesh, position, speed and material to make realistic animations.",
+    "category": "3D",
+    "tags": [
+     "physics simulation",
+     "4d mesh",
+     "diffusion transformer",
+     "object dynamics",
+     "world space"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "ASPIRE is a continual-learning robotics system that autonomously discovers reusable skills by writing, running, repairing and validating code-as-policy robot control programs.",
+    "said": "Says Aspire lets robots learn from failed attempts, turning them into reusable skills; it writes control programs as code, repairs failures, validates fixes and saves them to a skill library.",
+    "category": "Robotics",
+    "tags": [
+     "robotics",
+     "skill discovery",
+     "code-as-policy",
+     "self-improving",
+     "exploration"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Nano Banana 2 Lite is Google's fastest, most cost-efficient Gemini image model, and Gemini Omni Flash generates and conversationally edits high-quality video from any references.",
+    "said": "Shows Nano Banana 2 Lite generating an image in 4 seconds for about 3 cents per 1K images, nearly half Nano Banana 2's price with slightly lower quality; says Gemini Omni Flash is a flexible video generator and editor taking any references, including existing videos.",
+    "category": "Image",
+    "tags": [
+     "image generation",
+     "video generation",
+     "editing",
+     "efficiency",
+     "nano banana",
+     "gemini omni flash"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Google Flow is an AI creative studio for cinematic video, images and custom tools, transforming ideas into reality using Google's advanced generative models.",
+    "said": "Shows Google Flow as Google's AI creative studio for cinematic video, images and custom tools built on Google's advanced generative models.",
+    "category": "Video",
+    "tags": [
+     "video generation",
+     "image generation",
+     "creative studio",
+     "cinematic",
+     "custom tools"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Comfy MCP is a public-beta bridge connecting AI agents like Claude, Codex, Hermes and Cursor to the ComfyUI ecosystem for image, video, 3D and audio workflows.",
+    "said": "Says instead of manually building nodes and workflows, you prompt an agent in natural language to build, edit and run ComfyUI workflows autonomously; Comfy auto-updates best-practice workflows so the agent stays current.",
+    "category": "Agents & Automation",
+    "tags": [
+     "mcp",
+     "comfyui",
+     "agents",
+     "workflow automation",
+     "image generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Brain2Qwerty decodes brain signals recorded by MEG into typed sentences without surgery, letting people potentially type just by thinking.",
+    "said": "Says version two trained on over 10 times more data than version one; character accuracy is 69 percent and word accuracy 78 percent, not extremely high but impressive given it only reads brain-wave data.",
+    "category": "Research & Science",
+    "tags": [
+     "brain decoding",
+     "meg",
+     "bci",
+     "typing",
+     "brain-to-text"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "RDM, or Representation Distribution Matching, generates images in a single step by matching feature distributions with no online teacher, adversary or trajectory.",
+    "said": "Shows one-step image generation with decent quality but lacking detail and minor errors due to the single step; says quality beats other one-step models using representation distribution matching.",
+    "category": "Image",
+    "tags": [
+     "image generation",
+     "one-step",
+     "diffusion acceleration",
+     "distribution matching"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "MrFlow is a training-free staged sampling method accelerating pretrained flow-matching text-to-image diffusion models via multi-resolution generation and upscaling.",
+    "said": "Shows generations keeping good detail; says it speeds up Z-Image Turbo by 21 times, Flux by almost nine times and another model by over 10 times, with images in under 10 seconds.",
+    "category": "Image",
+    "tags": [
+     "diffusion acceleration",
+     "training-free",
+     "text-to-image",
+     "upscaling",
+     "staged sampling"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "SimFoundry turns a single video of a real-world scene into an interactive, physically accurate 3D simulation environment for scalable robot policy training and evaluation.",
+    "said": "Says robots can train digitally for thousands of simulations before real-world deployment since real training is slow, expensive and unsafe; it also generates scene variations so robots generalize instead of memorizing one object.",
+    "category": "Robotics",
+    "tags": [
+     "sim-to-real",
+     "robot learning",
+     "scene generation",
+     "3d reconstruction",
+     "video-to-sim"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "CHORD transfers human manipulation skills to dexterous robot policies using object-centric contact-wrench guidance from demonstrations, with a benchmark of 4,739 bimanual tasks.",
+    "said": "Says copying poses is not enough since human and robot hands differ; CHORD represents demos as forces and torques on the object and trains policies via reinforcement learning, working on articulated objects that open, rotate or slide.",
+    "category": "Robotics",
+    "tags": [
+     "dexterous manipulation",
+     "human demonstration",
+     "contact wrench",
+     "robot hands",
+     "reinforcement learning"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "LUNA animates realistic 3D human avatars from a few images plus any driving signal, another person's video, skeleton animation or line art, using Gaussian deformations instead of skinning.",
+    "said": "Shows avatars driven by videos, animated skeletons and sketch animations; says normal skeleton-based animation breaks with strange clothing deformation and stiff motion, while LUNA's Gaussian deformations make it flexible regardless of driving input.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "3d human animation",
+     "avatars",
+     "gaussian deformation",
+     "motion transfer",
+     "skinning-free"
+    ],
+    "access": "research-only"
+   }
+  ]
+ }
 }

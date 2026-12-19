@@ -74,8 +74,3405 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/RCsBJz4W4bA/hqdefault.jpg",
  "view_count": 693274,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "The orange sphincter is back. Anthropic"
+  ],
+  [
+   2.9,
+   "releases their latest and best model,"
+  ],
+  [
+   5.2,
+   "Claude Opus 5. And this is an incredibly"
+  ],
+  [
+   8.0,
+   "capable model. In this video, we're"
+  ],
+  [
+   9.8,
+   "going to go over all the impressive"
+  ],
+  [
+   11.3,
+   "things it can and cannot do. Plus, we're"
+  ],
+  [
+   13.6,
+   "going to go over its specs, cost, and"
+  ],
+  [
+   15.8,
+   "performance against other AI models, so"
+  ],
+  [
+   18.1,
+   "you can decide whether it's worth using"
+  ],
+  [
+   20.1,
+   "or not. Let's jump right in with some"
+  ],
+  [
+   22.2,
+   "demos. Now, you could use Opus 5 just on"
+  ],
+  [
+   25.1,
+   "their online chat platform, claude.ai,"
+  ],
+  [
+   27.3,
+   "but frontier models like Opus or GPT or"
+  ],
+  [
+   30.4,
+   "Kimiko 3 are actually designed for"
+  ],
+  [
+   32.7,
+   "agentic coding and autonomously using"
+  ],
+  [
+   34.7,
+   "different tools and doing long-horizon"
+  ],
+  [
+   36.4,
+   "tasks that require multiple steps. So,"
+  ],
+  [
+   38.8,
+   "to really test out its potential, it's"
+  ],
+  [
+   41.1,
+   "best to use Opus with an agentic harness"
+  ],
+  [
+   43.7,
+   "like Claude Code. So, that's mainly what"
+  ],
+  [
+   46.2,
+   "I'm going to use in this video. Like"
+  ],
+  [
+   48.1,
+   "other harnesses, this allows you to work"
+  ],
+  [
+   50.2,
+   "with multiple files and folders locally"
+  ],
+  [
+   52.6,
+   "on your computer, and so you can spin up"
+  ],
+  [
+   54.5,
+   "and work with multiple projects at once."
+  ],
+  [
+   57.0,
+   "For my first test, let's try this."
+  ],
+  [
+   59.1,
+   "Create a browser-friendly replicate of"
+  ],
+  [
+   61.3,
+   "Windows 11. Include common apps and"
+  ],
+  [
+   63.5,
+   "programs like Microsoft Office,"
+  ],
+  [
+   65.3,
+   "Microsoft Store. Make sure there are"
+  ],
+  [
+   66.8,
+   "apps that I can actually download,"
+  ],
+  [
+   68.3,
+   "photos, file explorer, media player,"
+  ],
+  [
+   70.3,
+   "Discord, Slack, Spotify. Make sure all"
+  ],
+  [
+   72.4,
+   "these programs actually work. Make sure"
+  ],
+  [
+   74.7,
+   "it runs efficiently on a regular web"
+  ],
+  [
+   76.8,
+   "browser. Let's drag this all the way to"
+  ],
+  [
+   79.4,
+   "Ultracode. All right, so here's what it"
+  ],
+  [
+   81.3,
+   "got. It first planned out everything."
+  ],
+  [
+   83.1,
+   "It's figuring out all these different"
+  ],
+  [
+   85.0,
+   "Windows mechanisms like drag, resize,"
+  ],
+  [
+   87.2,
+   "snap layouts, focus, etc. Now, it's"
+  ],
+  [
+   89.8,
+   "building all the main components like"
+  ],
+  [
+   91.5,
+   "taskbar, start menu, desktop. Then, it's"
+  ],
+  [
+   94.2,
+   "building the apps, file explorer, and"
+  ],
+  [
+   96.4,
+   "then Microsoft Office, Word, Excel with"
+  ],
+  [
+   98.8,
+   "a real formula engine, PowerPoint, and"
+  ],
+  [
+   100.9,
+   "then media player, Discord, Slack,"
+  ],
+  [
+   102.8,
+   "Microsoft Store, and then all these"
+  ],
+  [
+   104.7,
+   "utility apps, which we are going to test"
+  ],
+  [
+   107.0,
+   "out in a second. It even gave me some"
+  ],
+  [
+   108.8,
+   "games like Minesweeper, Snake, and then"
+  ],
+  [
+   111.1,
+   "finally the app stylesheet, etc. And"
+  ],
+  [
+   113.4,
+   "then, the really nice thing about Opus"
+  ],
+  [
+   115.2,
+   "is, especially if you run it in Claude"
+  ],
+  [
+   117.2,
+   "Code, is it can automatically spin the"
+  ],
+  [
+   119.5,
+   "page up in a browser and then check for"
+  ],
+  [
+   121.8,
+   "any errors. So, here it found a bug and"
+  ],
+  [
+   124.7,
+   "it's automatically fixing this. Then it"
+  ],
+  [
+   126.6,
+   "found some additional errors and then"
+  ],
+  [
+   128.2,
+   "it's testing actual behavior, etc., etc."
+  ],
+  [
+   131.2,
+   "And after some further testing and"
+  ],
+  [
+   133.3,
+   "verifying, it found another bug over"
+  ],
+  [
+   135.5,
+   "here, but after some further testing and"
+  ],
+  [
+   137.8,
+   "verifying, everything works. That's"
+  ],
+  [
+   140.1,
+   "pretty much it. Let's open this up and"
+  ],
+  [
+   141.9,
+   "see what we get. All right, so it even"
+  ],
+  [
+   143.8,
+   "starts with a nice login window. Let's"
+  ],
+  [
+   146.3,
+   "click anywhere and then press enter."
+  ],
+  [
+   148.7,
+   "First, let's play around with these"
+  ],
+  [
+   150.0,
+   "settings over here. So, for example,"
+  ],
+  [
+   152.1,
+   "let's turn on night light and it"
+  ],
+  [
+   154.0,
+   "actually turns on night light. You can"
+  ],
+  [
+   155.6,
+   "see the colors are a bit more yellow."
+  ],
+  [
+   157.5,
+   "Let's turn this off. Let's turn off dark"
+  ],
+  [
+   159.6,
+   "mode and as you can see, indeed, the bar"
+  ],
+  [
+   162.5,
+   "and these icons are now in light mode."
+  ],
+  [
+   164.7,
+   "Let me turn this back into dark mode."
+  ],
+  [
+   166.9,
+   "Let's also play around with brightness"
+  ],
+  [
+   169.0,
+   "and interestingly, brightness also"
+  ],
+  [
+   171.0,
+   "works. And this is just in a browser. If"
+  ],
+  [
+   173.1,
+   "I click on this, then it does pull up a"
+  ],
+  [
+   175.1,
+   "calendar just like the regular Windows"
+  ],
+  [
+   177.8,
+   "11. Let's click on this start menu and"
+  ],
+  [
+   180.1,
+   "play around with all these different"
+  ],
+  [
+   181.4,
+   "apps. Let's open this Word document and"
+  ],
+  [
+   184.7,
+   "indeed, it pulls up Microsoft Word and I"
+  ],
+  [
+   187.4,
+   "can edit stuff here. For example, let's"
+  ],
+  [
+   189.6,
+   "type in some additional text. I can"
+  ],
+  [
+   191.7,
+   "highlight this. Let's make this italics."
+  ],
+  [
+   195.4,
+   "Let's change the font color to red and"
+  ],
+  [
+   198.5,
+   "then for these two lines, let's right"
+  ],
+  [
+   201.2,
+   "align them and everything just works."
+  ],
+  [
+   203.4,
+   "And let's actually press Ctrl S to save"
+  ],
+  [
+   205.8,
+   "it. So, if I exit out of this and then I"
+  ],
+  [
+   208.1,
+   "pull up project proposal, it's actually"
+  ],
+  [
+   210.4,
+   "saved. Really cool. Let me exit out of"
+  ],
+  [
+   212.6,
+   "this and next, let's play around with"
+  ],
+  [
+   214.4,
+   "Excel. So, this works. Let's type in a"
+  ],
+  [
+   217.2,
+   "few numbers and then let's play around"
+  ],
+  [
+   219.3,
+   "with some equations. Like for example,"
+  ],
+  [
+   221.2,
+   "let's write equals average of A1 to A5"
+  ],
+  [
+   226.9,
+   "and it actually gives me the average."
+  ],
+  [
+   228.9,
+   "And next, let's try sum. So, I'm going"
+  ],
+  [
+   230.9,
+   "to write equals and then sum. Again, A1"
+  ],
+  [
+   233.9,
+   "to A5, and indeed it gives me a sum. So,"
+  ],
+  [
+   238.0,
+   "equations work, and then if I press"
+  ],
+  [
+   240.0,
+   "control S, I can save this as whatever I"
+  ],
+  [
+   242.5,
+   "want. Let's call this test, and then"
+  ],
+  [
+   244.6,
+   "press save. And let's exit out of this."
+  ],
+  [
+   246.8,
+   "Now, if I open up my start menu again, I"
+  ],
+  [
+   248.7,
+   "can see this test spreadsheet over here,"
+  ],
+  [
+   250.8,
+   "and indeed this is the saved"
+  ],
+  [
+   252.2,
+   "spreadsheet. Notice that this is just"
+  ],
+  [
+   253.7,
+   "running on my Chrome browser. Pretty"
+  ],
+  [
+   255.4,
+   "crazy. And actually, let me pull up this"
+  ],
+  [
+   257.4,
+   "dummy spreadsheet that it made up. And"
+  ],
+  [
+   259.4,
+   "as you can see, the numbers are actually"
+  ],
+  [
+   261.1,
+   "accurate with the formula up here. Very"
+  ],
+  [
+   263.4,
+   "cool. Next, let's open up PowerPoint. It"
+  ],
+  [
+   265.8,
+   "already made a deck, so let's open that"
+  ],
+  [
+   267.8,
+   "up. This one is not too impressive. I"
+  ],
+  [
+   269.7,
+   "can't really drag the text boxes around."
+  ],
+  [
+   273.0,
+   "It's lacking a ton of capabilities that"
+  ],
+  [
+   275.1,
+   "are found in PowerPoint, so this needs a"
+  ],
+  [
+   276.8,
+   "bit of work. Let's exit out of this, and"
+  ],
+  [
+   278.8,
+   "then next, let's open up Microsoft"
+  ],
+  [
+   281.0,
+   "Store. And let's actually download"
+  ],
+  [
+   283.1,
+   "Spotify. It's kind of simulating a"
+  ],
+  [
+   285.0,
+   "download. Let's also download Discord,"
+  ],
+  [
+   287.6,
+   "and Slack, and also Paint. Let's also"
+  ],
+  [
+   290.7,
+   "get some sticky notes, and code editor,"
+  ],
+  [
+   293.6,
+   "and let's also download Solitaire. All"
+  ],
+  [
+   296.0,
+   "right, let me first open up Spotify, and"
+  ],
+  [
+   298.6,
+   "it actually made a Spotify-looking"
+  ],
+  [
+   300.6,
+   "layout with some songs. Let's see if"
+  ],
+  [
+   302.8,
+   "these songs actually work. Let's try"
+  ],
+  [
+   304.8,
+   "Focus Flow."
+  ],
+  [
+   307.9,
+   ">> [music]"
+  ],
+  [
+   317.0,
+   "[music]"
+  ],
+  [
+   323.6,
+   "[music]"
+  ],
+  [
+   325.4,
+   ">> These tracks sound really similar, but"
+  ],
+  [
+   327.0,
+   "it did make a full album with different"
+  ],
+  [
+   329.1,
+   "tracks. Let's also try something like"
+  ],
+  [
+   331.4,
+   "garage rock."
+  ],
+  [
+   333.4,
+   ">> [music]"
+  ],
+  [
+   339.3,
+   "[music]"
+  ],
+  [
+   340.2,
+   ">> Very basic music, but still really"
+  ],
+  [
+   341.9,
+   "impressive how it was able to vibe code"
+  ],
+  [
+   344.2,
+   "all these songs and play them in just an"
+  ],
+  [
+   346.4,
+   "HTML file. This is pretty crazy. All"
+  ],
+  [
+   348.9,
+   "right, next let's exit out of Spotify"
+  ],
+  [
+   350.8,
+   "and then let's open up Discord and"
+  ],
+  [
+   352.6,
+   "indeed this kind of looks like Discord."
+  ],
+  [
+   355.0,
+   "In fact, let me type something here and"
+  ],
+  [
+   357.2,
+   "see if anyone replies. And it actually"
+  ],
+  [
+   359.2,
+   "simulates someone replying. Now, you can"
+  ],
+  [
+   361.3,
+   "see it doesn't really make sense. It's"
+  ],
+  [
+   362.8,
+   "not actually reading my messages. It's"
+  ],
+  [
+   365.3,
+   "just randomly replying. Everything seems"
+  ],
+  [
+   367.4,
+   "to be hardcoded. Let me exit out of this"
+  ],
+  [
+   369.4,
+   "and next let's open up Slack. Again,"
+  ],
+  [
+   371.3,
+   "this looks like Slack. Let me try"
+  ],
+  [
+   373.1,
+   "messaging here and again it can simulate"
+  ],
+  [
+   376.1,
+   "someone replying. Next, let's open up"
+  ],
+  [
+   378.2,
+   "Paint and indeed we can draw stuff here."
+  ],
+  [
+   381.1,
+   "Let's also draw some shapes. Let's draw"
+  ],
+  [
+   383.3,
+   "a circle next. Let's fill this pink and"
+  ],
+  [
+   386.1,
+   "everything just works. Next, let's exit"
+  ],
+  [
+   388.2,
+   "out of this and then for sticky notes it"
+  ],
+  [
+   390.6,
+   "looks like this. Let's add a new note."
+  ],
+  [
+   392.8,
+   "This app works. Let's exit out of this"
+  ],
+  [
+   394.8,
+   "and then let's try code editor. This"
+  ],
+  [
+   396.8,
+   "also looks pretty good and then finally"
+  ],
+  [
+   398.9,
+   "solitaire looks like this and it does"
+  ],
+  [
+   401.0,
+   "look like this works. Finally, let's"
+  ],
+  [
+   403.1,
+   "open up file explorer and indeed"
+  ],
+  [
+   405.3,
+   "everything works. So, it did all of this"
+  ],
+  [
+   407.4,
+   "in just one prompt. I didn't even need"
+  ],
+  [
+   409.0,
+   "to prompt it further. All right, let me"
+  ],
+  [
+   410.6,
+   "pull up the usage for this. So, this"
+  ],
+  [
+   412.5,
+   "took 366,000"
+  ],
+  [
+   414.6,
+   "tokens and note that I'm running several"
+  ],
+  [
+   417.0,
+   "concurrent projects at once. So, this"
+  ],
+  [
+   419.1,
+   "project itself didn't take the whole 36%"
+  ],
+  [
+   422.2,
+   "of my 5-hour limit. It probably took a"
+  ],
+  [
+   424.0,
+   "quarter and this did run for a really"
+  ],
+  [
+   426.2,
+   "long time like over an hour. Currently,"
+  ],
+  [
+   428.6,
+   "I'm using the max plan. I'm not using"
+  ],
+  [
+   430.1,
+   "any API credits. So, that's why down"
+  ],
+  [
+   431.8,
+   "here it says usage credits is zero. All"
+  ],
+  [
+   434.0,
+   "right, next let's see how good it is at"
+  ],
+  [
+   436.0,
+   "creating 3D assets from just a reference"
+  ],
+  [
+   438.5,
+   "image. So, I'm going to upload this"
+  ],
+  [
+   440.6,
+   "really tricky geometric office scene and"
+  ],
+  [
+   443.2,
+   "then ask it to create a beautiful 3D"
+  ],
+  [
+   445.0,
+   "animated scene from this image. Make"
+  ],
+  [
+   446.8,
+   "sure everything is faithful to the"
+  ],
+  [
+   448.3,
+   "attached image. Use a single HTML file."
+  ],
+  [
+   451.2,
+   "None of the other frontier models"
+  ],
+  [
+   453.2,
+   "including fable or GPT 5.6 were able to"
+  ],
+  [
+   456.4,
+   "accurately render this scene. And again,"
+  ],
+  [
+   458.7,
+   "I'm going to set this to ultra code and"
+  ],
+  [
+   460.6,
+   "then press run. All right, here's what I"
+  ],
+  [
+   462.4,
+   "got. It was first able to give me a"
+  ],
+  [
+   464.7,
+   "decent and very basic scene, but it"
+  ],
+  [
+   467.0,
+   "wasn't really faithful. It was missing a"
+  ],
+  [
+   468.6,
+   "lot of details, so I wrote, \"The desks"
+  ],
+  [
+   470.8,
+   "and the other objects aren't arranged"
+  ],
+  [
+   472.4,
+   "properly. Plus, there's too much glow."
+  ],
+  [
+   474.4,
+   "Make sure it looks exactly like this"
+  ],
+  [
+   476.3,
+   "attached image.\" And then afterwards,"
+  ],
+  [
+   478.6,
+   "that's all it took. In just two prompts,"
+  ],
+  [
+   481.0,
+   "here is our results. Would you look at"
+  ],
+  [
+   483.4,
+   "that? I'm just going to show you the"
+  ],
+  [
+   484.7,
+   "image in the lower left corner, and as"
+  ],
+  [
+   487.7,
+   "you can see, most of the desks and"
+  ],
+  [
+   489.4,
+   "chairs are arranged properly, although"
+  ],
+  [
+   491.1,
+   "there's an extra chair here. It was able"
+  ],
+  [
+   493.2,
+   "to detect that there's a person here,"
+  ],
+  [
+   495.4,
+   "but not on the other desks, and there's"
+  ],
+  [
+   496.8,
+   "another person over here. There still"
+  ],
+  [
+   498.8,
+   "are a ton of flaws with this render. For"
+  ],
+  [
+   501.0,
+   "example, this panel here should be"
+  ],
+  [
+   502.8,
+   "against the wall. The books on this"
+  ],
+  [
+   505.4,
+   "shelf are also not consistent with the"
+  ],
+  [
+   507.4,
+   "image. There should actually be two"
+  ],
+  [
+   509.2,
+   "desks here. Still a lot of"
+  ],
+  [
+   511.1,
+   "inconsistencies, but again, if you"
+  ],
+  [
+   513.0,
+   "compare this with the generation from"
+  ],
+  [
+   514.7,
+   "Fable, which looks like this, you can"
+  ],
+  [
+   516.6,
+   "see that this one from Opus 5 is just"
+  ],
+  [
+   519.4,
+   "way better. So, I got to say this is"
+  ],
+  [
+   521.5,
+   "currently by far the best model at"
+  ],
+  [
+   523.7,
+   "generating this 3D scene. Very"
+  ],
+  [
+   525.8,
+   "impressive. All right, next let me also"
+  ],
+  [
+   527.8,
+   "pull up my usage stats. So, here you can"
+  ],
+  [
+   530.1,
+   "see it used 343,000"
+  ],
+  [
+   532.7,
+   "tokens. This also ran for a ridiculously"
+  ],
+  [
+   535.4,
+   "long time, close to an hour. And again,"
+  ],
+  [
+   537.6,
+   "I'm running several projects"
+  ],
+  [
+   538.9,
+   "concurrently, so this didn't take the"
+  ],
+  [
+   541.0,
+   "whole 48% of my 5-hour limit. This"
+  ],
+  [
+   543.5,
+   "probably took like 15 or 20%. All right,"
+  ],
+  [
+   546.2,
+   "next, because all these Frontier models"
+  ],
+  [
+   548.4,
+   "are really good at tool use and working"
+  ],
+  [
+   550.2,
+   "with different types of files and"
+  ],
+  [
+   551.4,
+   "platforms, let's test this out with a"
+  ],
+  [
+   553.0,
+   "really tricky prompt. \"From last year's"
+  ],
+  [
+   554.8,
+   "Q4 reports of Nvidia, Google, Meta, and"
+  ],
+  [
+   557.0,
+   "Amazon, create a professional"
+  ],
+  [
+   558.8,
+   "presentation video comparing their"
+  ],
+  [
+   560.2,
+   "financials and future outlook. I didn't"
+  ],
+  [
+   562.4,
+   "even link or attach the reports. It"
+  ],
+  [
+   564.5,
+   "needs to go and find the Q4 reports"
+  ],
+  [
+   566.7,
+   "itself from all these companies, and"
+  ],
+  [
+   568.3,
+   "then it needs to, you know, figure out"
+  ],
+  [
+   569.8,
+   "the financials and compare them and give"
+  ],
+  [
+   571.7,
+   "me the future outlook. Include a"
+  ],
+  [
+   573.6,
+   "voiceover from Gemini TTS. Use"
+  ],
+  [
+   575.9,
+   "HyperFrames to create the animation. I"
+  ],
+  [
+   578.1,
+   "linked to the HyperFrames GitHub repo."
+  ],
+  [
+   580.2,
+   "This is basically an open-source tool"
+  ],
+  [
+   582.3,
+   "for you to create motion graphics"
+  ],
+  [
+   584.4,
+   "presentation videos. It should be 16:9,"
+  ],
+  [
+   586.9,
+   "around a minute long. Include charts,"
+  ],
+  [
+   588.7,
+   "graphs, other visuals. Use this as the"
+  ],
+  [
+   591.3,
+   "background audio. And then afterwards, I"
+  ],
+  [
+   593.3,
+   "also pasted in some documentation on how"
+  ],
+  [
+   595.6,
+   "to use Gemini TTS to generate the"
+  ],
+  [
+   597.7,
+   "voiceover. And then at the bottom, I"
+  ],
+  [
+   599.4,
+   "gave it my API key, which I will delete"
+  ],
+  [
+   601.7,
+   "before I record this video. That's"
+  ],
+  [
+   603.4,
+   "pretty much it. All right, so"
+  ],
+  [
+   604.5,
+   "afterwards, it proceeded to search for"
+  ],
+  [
+   607.0,
+   "the Q4 reports and then analyze the"
+  ],
+  [
+   608.9,
+   "data. Then it proceeded to install"
+  ],
+  [
+   611.5,
+   "HyperFrames and then also generate the"
+  ],
+  [
+   613.6,
+   "voiceover using Gemini TTS and then"
+  ],
+  [
+   615.6,
+   "finally generate the video. Again, the"
+  ],
+  [
+   617.2,
+   "awesome thing about Opus 5 is that it"
+  ],
+  [
+   619.2,
+   "can autonomously verify its generation"
+  ],
+  [
+   621.6,
+   "and then fix any errors that it sees."
+  ],
+  [
+   623.9,
+   "And so afterwards, it rendered the video"
+  ],
+  [
+   626.1,
+   "successfully and that's pretty much it."
+  ],
+  [
+   628.1,
+   "In just one prompt, I didn't even need"
+  ],
+  [
+   629.8,
+   "to prompt it further. Here's our final"
+  ],
+  [
+   631.6,
+   "result."
+  ],
+  [
+   632.2,
+   ">> Four companies, one quarter, and a"
+  ],
+  [
+   634.9,
+   "half-trillion-dollar bet on artificial"
+  ],
+  [
+   637.2,
+   "intelligence. Start with scale. Amazon"
+  ],
+  [
+   639.8,
+   "booked $213 [music]"
+  ],
+  [
+   641.3,
+   "billion,"
+  ],
+  [
+   642.2,
+   "nearly double Alphabet, and more than"
+  ],
+  [
+   644.2,
+   "Nvidia and Meta combined. But growth"
+  ],
+  [
+   647.2,
+   "flips the board. Nvidia grew 73% [music]"
+  ],
+  [
+   650.6,
+   "Amazon, the largest, grew the slowest."
+  ],
+  [
+   653.0,
+   "Profitability tells a third story."
+  ],
+  [
+   655.0,
+   "[music] Meta turns 41 cents of every"
+  ],
+  [
+   657.6,
+   "dollar into operating profit. Amazon,"
+  ],
+  [
+   660.2,
+   "under 12. Nvidia's gross margin, 75%."
+  ],
+  [
+   663.5,
+   "[music]"
+  ],
+  [
+   665.0,
+   "And underneath, it's one engine,"
+  ],
+  [
+   667.2,
+   "Nvidia's data center. Google Cloud, AWS."
+  ],
+  [
+   670.1,
+   "[music]"
+  ],
+  [
+   670.9,
+   "AI demand now drives all four, which"
+  ],
+  [
+   673.5,
+   "brings us to the bill."
+  ],
+  [
+   674.7,
+   ">> [music]"
+  ],
+  [
+   675.0,
+   ">> For 2026, Alphabet, Meta, and Amazon"
+  ],
+  [
+   678.2,
+   "guided to roughly half a trillion"
+  ],
+  [
+   680.2,
+   "dollars in capital spending. Nvidia"
+  ],
+  [
+   682.8,
+   "guided 78 billion in one quarter."
+  ],
+  [
+   686.5,
+   "Three are spending, one is collecting."
+  ],
+  [
+   688.4,
+   "[music]"
+  ],
+  [
+   689.1,
+   "So, the question isn't whether the money"
+  ],
+  [
+   691.1,
+   "gets spent, it's who earns a return on"
+  ],
+  [
+   693.5,
+   "it."
+  ],
+  [
+   693.9,
+   ">> Pretty good. It's important to note that"
+  ],
+  [
+   695.5,
+   "other frontier models like Kimik3 can"
+  ],
+  [
+   697.6,
+   "also do this, but this video from Opus 5"
+  ],
+  [
+   700.2,
+   "seems a lot cleaner and smoother with"
+  ],
+  [
+   702.8,
+   "fewer errors. Now, I forgot to pull up"
+  ],
+  [
+   704.9,
+   "the usage stats, so here they are. This"
+  ],
+  [
+   707.4,
+   "used 316,000"
+  ],
+  [
+   709.5,
+   "tokens. If you're constantly doing the"
+  ],
+  [
+   711.3,
+   "same creative workflows over and over"
+  ],
+  [
+   713.4,
+   "again, definitely check out Luma Agents"
+  ],
+  [
+   715.8,
+   "by Luma AI, the sponsor of this video."
+  ],
+  [
+   718.8,
+   "It's going to save you so much time and"
+  ],
+  [
+   720.5,
+   "make you way more productive. Think of"
+  ],
+  [
+   722.7,
+   "Luma Agents as a team of AIs working"
+  ],
+  [
+   724.8,
+   "together to autonomously carry out a"
+  ],
+  [
+   726.9,
+   "creative process. You can simply upload"
+  ],
+  [
+   729.2,
+   "references and prompt it with natural"
+  ],
+  [
+   731.0,
+   "language to do whatever you want. For"
+  ],
+  [
+   733.0,
+   "example, I can upload this image and get"
+  ],
+  [
+   735.1,
+   "it to create an entire brand kit and"
+  ],
+  [
+   737.0,
+   "color palette in a matter of minutes."
+  ],
+  [
+   739.4,
+   "The coolest part is their latest feature"
+  ],
+  [
+   741.1,
+   "called Luma Skills. Think of it as a way"
+  ],
+  [
+   743.2,
+   "to turn your best creative workflows"
+  ],
+  [
+   745.0,
+   "into reusable AI tools that you can run"
+  ],
+  [
+   747.6,
+   "repeatedly. I can simply prompt the"
+  ],
+  [
+   749.3,
+   "agent to turn this workflow into a"
+  ],
+  [
+   751.1,
+   "skill. For example, let's name this"
+  ],
+  [
+   753.0,
+   "brand kit, and in the future, I can"
+  ],
+  [
+   755.2,
+   "upload another image and use that skill"
+  ],
+  [
+   757.2,
+   "to apply the exact same workflow as"
+  ],
+  [
+   759.4,
+   "before to recreate the exact same"
+  ],
+  [
+   761.7,
+   "result. Or here's another example. I can"
+  ],
+  [
+   764.2,
+   "upload this photo of a woman in a dress"
+  ],
+  [
+   766.3,
+   "and get Luma Agent to create a video of"
+  ],
+  [
+   768.6,
+   "this person wearing this dress and"
+  ],
+  [
+   770.5,
+   "walking down a runway in a fashion show."
+  ],
+  [
+   772.8,
+   "And if I want to reuse this exact same"
+  ],
+  [
+   774.8,
+   "workflow as before, I can just prompt it"
+  ],
+  [
+   777.4,
+   "to save this as a skill. For example,"
+  ],
+  [
+   779.5,
+   "let's name this fashion show, and"
+  ],
+  [
+   781.7,
+   "afterwards, upload another model or"
+  ],
+  [
+   784.0,
+   "another piece of clothing and then use"
+  ],
+  [
+   786.0,
+   "that skill to generate another fashion"
+  ],
+  [
+   788.0,
+   "show video easily. What's really cool is"
+  ],
+  [
+   790.5,
+   "you don't even have to build these"
+  ],
+  [
+   791.8,
+   "skills yourself. You can just simply"
+  ],
+  [
+   793.8,
+   "tell the agent what you want, and it'll"
+  ],
+  [
+   796.0,
+   "generate the entire skill for you"
+  ],
+  [
+   797.8,
+   "automatically. I'm especially impressed"
+  ],
+  [
+   800.0,
+   "by the sharing capabilities. Once you've"
+  ],
+  [
+   802.4,
+   "created a workflow that works well, you"
+  ],
+  [
+   804.6,
+   "can instantly share it with teammates"
+  ],
+  [
+   806.6,
+   "using a simple link. Entire teams can"
+  ],
+  [
+   809.0,
+   "install the skill and get the exact same"
+  ],
+  [
+   811.1,
+   "results without having to recreate the"
+  ],
+  [
+   813.0,
+   "workflow themselves. You can even bundle"
+  ],
+  [
+   815.4,
+   "multiple skills together into a package"
+  ],
+  [
+   817.8,
+   "and distribute an entire creative"
+  ],
+  [
+   819.5,
+   "toolkit with a single click. Whether"
+  ],
+  [
+   821.6,
+   "you're creating marketing campaigns,"
+  ],
+  [
+   823.4,
+   "editing videos, generating images, or"
+  ],
+  [
+   825.8,
+   "building repeatable creative workflows,"
+  ],
+  [
+   828.3,
+   "Luma skills in Luma Agents is an"
+  ],
+  [
+   830.3,
+   "absolute game-changer. Try today using"
+  ],
+  [
+   832.8,
+   "this QR code or the link in the"
+  ],
+  [
+   834.6,
+   "description below. Now, because these"
+  ],
+  [
+   836.4,
+   "frontier models are so good at using"
+  ],
+  [
+   838.2,
+   "tools and different platforms, let's"
+  ],
+  [
+   839.8,
+   "also see how good it is at creating 3D"
+  ],
+  [
+   842.0,
+   "models in Blender. So, I'm going to"
+  ],
+  [
+   843.8,
+   "write \"Use Blender MCP at this local"
+  ],
+  [
+   846.0,
+   "address.\" So, in Blender, I already"
+  ],
+  [
+   848.2,
+   "installed and enabled the MCP at this"
+  ],
+  [
+   850.7,
+   "local URL, and let's get it to create an"
+  ],
+  [
+   853.3,
+   "X-Wing fighter spaceship with realistic"
+  ],
+  [
+   855.4,
+   "texture and motion. Again, I'm going to"
+  ],
+  [
+   857.2,
+   "set it to ultra code and then press"
+  ],
+  [
+   858.7,
+   "enter. All right, so it's planning this"
+  ],
+  [
+   860.6,
+   "out and generating this step-by-step"
+  ],
+  [
+   862.5,
+   "while connected to Blender. In fact, let"
+  ],
+  [
+   864.6,
+   "me just show you a time-lapse of this in"
+  ],
+  [
+   866.6,
+   "action. You can see it's building the"
+  ],
+  [
+   868.0,
+   "different components, first with the"
+  ],
+  [
+   869.4,
+   "body and now the wings, and then it's"
+  ],
+  [
+   870.8,
+   "also figuring out where the hinges"
+  ],
+  [
+   873.2,
+   "should be so the wings can open. Pretty"
+  ],
+  [
+   875.5,
+   "cool. And then afterwards, it's even"
+  ],
+  [
+   877.2,
+   "automatically generating the video. The"
+  ],
+  [
+   879.4,
+   "cool thing is it's able to take"
+  ],
+  [
+   881.3,
+   "screenshots and verify that the model"
+  ],
+  [
+   883.4,
+   "and the animation works. And if not,"
+  ],
+  [
+   885.1,
+   "then it'll proceed to fix any issues."
+  ],
+  [
+   887.4,
+   "And so afterwards, it finished"
+  ],
+  [
+   889.1,
+   "generating this X-Wing fighter, and"
+  ],
+  [
+   891.3,
+   "that's pretty much it. So, let's open"
+  ],
+  [
+   892.9,
+   "this up. Here is what the X-Wing fighter"
+  ],
+  [
+   895.5,
+   "looks like. In fact, let me keep playing"
+  ],
+  [
+   897.6,
+   "this. Very cool. You can see all the"
+  ],
+  [
+   899.4,
+   "different components that it has"
+  ],
+  [
+   900.8,
+   "generated. So, like here's the wing,"
+  ],
+  [
+   902.5,
+   "here's each part of the wing. Very"
+  ],
+  [
+   904.6,
+   "comprehensive. And then here's what the"
+  ],
+  [
+   906.2,
+   "solid view looks like. Here's what the"
+  ],
+  [
+   908.2,
+   "material looks like. The textures also"
+  ],
+  [
+   910.5,
+   "look pretty good. It's just creating"
+  ],
+  [
+   912.2,
+   "this from scratch. And you know, a cute"
+  ],
+  [
+   914.0,
+   "little detail is it even added a place"
+  ],
+  [
+   916.4,
+   "for R2-D2 over here. Exactly like the"
+  ],
+  [
+   919.9,
+   "actual X-Wing fighter. Really"
+  ],
+  [
+   921.5,
+   "impressive. And then let me show you the"
+  ],
+  [
+   923.9,
+   "rendered animation, which looks like"
+  ],
+  [
+   925.8,
+   "this. Really cool. All right, so let me"
+  ],
+  [
+   927.8,
+   "pull up the stats for this. This"
+  ],
+  [
+   929.5,
+   "actually took surprisingly very few"
+  ],
+  [
+   931.6,
+   "tokens. Only 173K tokens, but it did"
+  ],
+  [
+   934.6,
+   "take a long time. Again, this took close"
+  ],
+  [
+   936.8,
+   "to an hour. All right, next let's see"
+  ],
+  [
+   938.8,
+   "how good it is at making music. So"
+  ],
+  [
+   940.8,
+   "here's my prompt. Your job is to compose"
+  ],
+  [
+   943.0,
+   "an amazing award-winning song. Figure"
+  ],
+  [
+   944.8,
+   "out which instruments you need to"
+  ],
+  [
+   946.0,
+   "include in the song, then look for free"
+  ],
+  [
+   948.4,
+   "VST plugins. These are like virtual"
+  ],
+  [
+   950.7,
+   "instruments that are under 800 megabytes"
+  ],
+  [
+   952.8,
+   "in size, then compose the song using"
+  ],
+  [
+   955.1,
+   "these VST plugins in my Waveform DAW. So"
+  ],
+  [
+   958.4,
+   "this is an existing free DAW that you"
+  ],
+  [
+   960.6,
+   "can use to compose music. You can add"
+  ],
+  [
+   962.4,
+   "additional effects like reverb, delay,"
+  ],
+  [
+   964.1,
+   "risers, drops, include panning effects"
+  ],
+  [
+   966.2,
+   "automation and make it sound amazing."
+  ],
+  [
+   968.1,
+   "The thing is it needs to decide which"
+  ],
+  [
+   970.5,
+   "instruments to use and then search for"
+  ],
+  [
+   972.4,
+   "and download these plugins itself and"
+  ],
+  [
+   974.9,
+   "then load everything into my DAW and"
+  ],
+  [
+   977.3,
+   "then compose the notes for each track,"
+  ],
+  [
+   979.5,
+   "set up the automation, panning, etc. and"
+  ],
+  [
+   981.8,
+   "compile everything into a full song. All"
+  ],
+  [
+   983.7,
+   "right, so first it's figuring out where"
+  ],
+  [
+   985.7,
+   "exactly my Waveform DAW even is. After"
+  ],
+  [
+   988.8,
+   "it has confirmed that the app exists,"
+  ],
+  [
+   991.2,
+   "then it proceeds to figure out the"
+  ],
+  [
+   993.1,
+   "virtual instruments to download. So it"
+  ],
+  [
+   995.1,
+   "searched for a few instruments. This"
+  ],
+  [
+   997.0,
+   "Vital Synth plugin requires"
+  ],
+  [
+   998.6,
+   "registration. It can't create accounts,"
+  ],
+  [
+   1000.4,
+   "so it ruled that out. And then it"
+  ],
+  [
+   1002.7,
+   "finally landed on Surge XT, etc. etc."
+  ],
+  [
+   1005.9,
+   "And then it also asked me what type of"
+  ],
+  [
+   1008.0,
+   "song I want. It gave me a few options,"
+  ],
+  [
+   1010.3,
+   "so I just clicked on the recommended"
+  ],
+  [
+   1011.8,
+   "option, which is cinematic melodic"
+  ],
+  [
+   1013.6,
+   "techno. And then afterwards it also"
+  ],
+  [
+   1015.5,
+   "downloaded some drum kits, etc. etc. And"
+  ],
+  [
+   1018.6,
+   "then after a lot of downloading and"
+  ],
+  [
+   1020.2,
+   "planning, it's now arranging the notes"
+  ],
+  [
+   1021.6,
+   "for each individual track. Now this took"
+  ],
+  [
+   1024.2,
+   "really long. This took over an hour"
+  ],
+  [
+   1025.8,
+   "already. And then next it actually"
+  ],
+  [
+   1027.4,
+   "proceeded to render the song. And here's"
+  ],
+  [
+   1029.5,
+   "what we got. All right, so let me open"
+  ],
+  [
+   1031.3,
+   "this up in my DAW and holy smokes, look"
+  ],
+  [
+   1035.2,
+   "at how thorough and detailed this is."
+  ],
+  [
+   1037.7,
+   "So, it has tracks for the kick, clap,"
+  ],
+  [
+   1040.0,
+   "hats, percussion, symbols, sub bass,"
+  ],
+  [
+   1042.6,
+   "bass, pad, air pad, and then strings,"
+  ],
+  [
+   1045.2,
+   "keys, arpeggiator, pluck, lead, counter"
+  ],
+  [
+   1047.8,
+   "melody, and then riser, and also, I"
+  ],
+  [
+   1050.4,
+   "guess, automation for reverb and delay."
+  ],
+  [
+   1052.6,
+   "Pretty crazy. Let's play the song."
+  ],
+  [
+   1059.8,
+   ">> [music]"
+  ],
+  [
+   1064.4,
+   "[music]"
+  ],
+  [
+   1086.0,
+   "[music]"
+  ],
+  [
+   1095.2,
+   "[music]"
+  ],
+  [
+   1102.4,
+   "[music]"
+  ],
+  [
+   1108.9,
+   "[music]"
+  ],
+  [
+   1115.5,
+   "[music]"
+  ],
+  [
+   1121.4,
+   "[music]"
+  ],
+  [
+   1129.2,
+   "[music]"
+  ],
+  [
+   1137.1,
+   "[music]"
+  ],
+  [
+   1147.6,
+   "[music]"
+  ],
+  [
+   1154.1,
+   "[music]"
+  ],
+  [
+   1163.3,
+   "[music]"
+  ],
+  [
+   1171.8,
+   "[music]"
+  ],
+  [
+   1183.6,
+   "[music]"
+  ],
+  [
+   1206.5,
+   "[music]"
+  ],
+  [
+   1209.3,
+   ">> All thing is 5 minutes long. It's pretty"
+  ],
+  [
+   1211.9,
+   "much the same chords. I won't bore you"
+  ],
+  [
+   1213.8,
+   "with the full song, but if you are"
+  ],
+  [
+   1215.6,
+   "interested in hearing the entire song,"
+  ],
+  [
+   1217.9,
+   "I'll link to it in the description"
+  ],
+  [
+   1219.3,
+   "below. But as you can see, it's able to"
+  ],
+  [
+   1221.5,
+   "actually control my DAW, even"
+  ],
+  [
+   1224.2,
+   "automatically download [music] virtual"
+  ],
+  [
+   1225.6,
+   "instruments, plan out the notes for each"
+  ],
+  [
+   1227.7,
+   "track, including drums, sub bass, bass,"
+  ],
+  [
+   1230.8,
+   "synth pads, strings, plucks, etc., and"
+  ],
+  [
+   1233.5,
+   "generate a full legit song that actually"
+  ],
+  [
+   1235.6,
+   "sounds pretty decent. And it's all from"
+  ],
+  [
+   1237.6,
+   "just one prompt. Very impressive. For"
+  ],
+  [
+   1239.8,
+   "your reference, this also took a crazy"
+  ],
+  [
+   1242.1,
+   "long time. This also took over an hour,"
+  ],
+  [
+   1244.3,
+   "so Opus 5 is incredibly slow. Definitely"
+  ],
+  [
+   1247.0,
+   "the slowest of all the frontier models,"
+  ],
+  [
+   1249.2,
+   "and this took 350,000"
+  ],
+  [
+   1251.6,
+   "tokens. It probably took around like 20%"
+  ],
+  [
+   1254.2,
+   "of my 5-hour limit. All right, so those"
+  ],
+  [
+   1256.1,
+   "are some really complicated examples"
+  ],
+  [
+   1258.1,
+   "using Claude code, but of course you can"
+  ],
+  [
+   1259.8,
+   "also just use it on their online chat"
+  ],
+  [
+   1261.8,
+   "interface. So, let's test this out."
+  ],
+  [
+   1264.0,
+   "First, let's try your favorite test,"
+  ],
+  [
+   1266.0,
+   "finding the frog. So, I'm going to"
+  ],
+  [
+   1267.8,
+   "upload this image. There's a frog hidden"
+  ],
+  [
+   1270.1,
+   "somewhere in this image, but I'm not"
+  ],
+  [
+   1272.0,
+   "even going to tell it that. I'm going to"
+  ],
+  [
+   1273.2,
+   "write, \"Is there any animal or animals"
+  ],
+  [
+   1274.8,
+   "in this image? If so, identify and"
+  ],
+  [
+   1277.0,
+   "circle it.\" I'm going to set it to Opus"
+  ],
+  [
+   1278.5,
+   "5 Max and then press generate. All"
+  ],
+  [
+   1280.4,
+   "right, so first what it did was it split"
+  ],
+  [
+   1282.5,
+   "the image into a 3 by 3 grid, then it's"
+  ],
+  [
+   1285.0,
+   "inspecting each grid, but it couldn't"
+  ],
+  [
+   1287.4,
+   "find anything. It suspects it's a"
+  ],
+  [
+   1289.5,
+   "potential snake species, so it's trying"
+  ],
+  [
+   1291.7,
+   "super hard to pinpoint where the snake"
+  ],
+  [
+   1294.0,
+   "is. It's trying to trace the snake's"
+  ],
+  [
+   1296.1,
+   "sinuous path. It tries to enhance the"
+  ],
+  [
+   1298.2,
+   "saturation and contrast to find the"
+  ],
+  [
+   1300.2,
+   "edges of the snake. The poor thing is"
+  ],
+  [
+   1302.0,
+   "trying so hard, but still it could not"
+  ],
+  [
+   1304.5,
+   "find anything. It's now trying to rescan"
+  ],
+  [
+   1306.7,
+   "each separate tile for potential"
+  ],
+  [
+   1308.9,
+   "animals, but still it could not find"
+  ],
+  [
+   1310.7,
+   "anything. So, the frog remains safe."
+  ],
+  [
+   1312.8,
+   "Now, at least one good thing about this"
+  ],
+  [
+   1314.3,
+   "is if it can't find anything, it doesn't"
+  ],
+  [
+   1316.4,
+   "just hallucinate and make stuff up."
+  ],
+  [
+   1318.2,
+   "It'll actually say it cannot find"
+  ],
+  [
+   1319.8,
+   "anything. All right, next let's see if"
+  ],
+  [
+   1321.3,
+   "it can identify cancer. So, I'm going to"
+  ],
+  [
+   1323.7,
+   "upload this image of six different"
+  ],
+  [
+   1325.7,
+   "scans, and there's a type of tumor in"
+  ],
+  [
+   1328.0,
+   "each of these six scans. For the prompt,"
+  ],
+  [
+   1329.9,
+   "I'm going to write, \"Identify the types"
+  ],
+  [
+   1331.5,
+   "of tumors in each of the six images, if"
+  ],
+  [
+   1333.6,
+   "any.\" And then press run. All right,"
+  ],
+  [
+   1335.5,
+   "here is its answer. So, for the top"
+  ],
+  [
+   1337.9,
+   "left, it identified craniopharyngioma,"
+  ],
+  [
+   1341.1,
+   "which is not correct. And then for top"
+  ],
+  [
+   1343.4,
+   "middle, it did not identify a tumor,"
+  ],
+  [
+   1346.1,
+   "which is wrong. Top right, it was"
+  ],
+  [
+   1348.3,
+   "unsure, so it says it's likely to be"
+  ],
+  [
+   1351.2,
+   "this, which is not correct. It also said"
+  ],
+  [
+   1353.8,
+   "it could be this type of tumor, which is"
+  ],
+  [
+   1356.4,
+   "also not correct. So, next moving on to"
+  ],
+  [
+   1358.8,
+   "the bottom row, it says no discrete"
+  ],
+  [
+   1361.1,
+   "mass, which is wrong. Bottom middle, it"
+  ],
+  [
+   1363.8,
+   "identified acute intraparenchymal"
+  ],
+  [
+   1367.0,
+   "hematoma, which is also wrong. And then"
+  ],
+  [
+   1369.3,
+   "for bottom right, it said"
+  ],
+  [
+   1371.0,
+   "craniopharyngioma, which is also wrong."
+  ],
+  [
+   1373.8,
+   "So, it got six out of six of these scans"
+  ],
+  [
+   1376.0,
+   "wrong. Whereas, actually Chimera 3 got"
+  ],
+  [
+   1378.0,
+   "one of these correct. Not really good in"
+  ],
+  [
+   1379.9,
+   "terms of tumor identification, but note"
+  ],
+  [
+   1382.3,
+   "that Fable 5 completely rejected my"
+  ],
+  [
+   1384.7,
+   "request. So, at least Opus 5 is more"
+  ],
+  [
+   1387.4,
+   "open to some biomedical prompts. Next,"
+  ],
+  [
+   1389.9,
+   "let's test its ability to do deep"
+  ],
+  [
+   1391.8,
+   "biomedical research. It's important to"
+  ],
+  [
+   1393.6,
+   "note that Fable is severely nerfed. It"
+  ],
+  [
+   1396.0,
+   "won't even answer this. So, the prompt"
+  ],
+  [
+   1397.6,
+   "is analyze the pathophysiology of"
+  ],
+  [
+   1399.6,
+   "atherosclerosis, etc., etc., include"
+  ],
+  [
+   1402.6,
+   "relevant tables and visualizations. And"
+  ],
+  [
+   1404.8,
+   "surprisingly for Opus 5, it actually"
+  ],
+  [
+   1407.3,
+   "answered the question. So, here is its"
+  ],
+  [
+   1409.9,
+   "findings, initiation and progression. It"
+  ],
+  [
+   1412.2,
+   "created a nice flowchart. It also coded"
+  ],
+  [
+   1414.3,
+   "up some nice diagrams here. And then"
+  ],
+  [
+   1416.2,
+   "here is a table of the two strategies"
+  ],
+  [
+   1418.3,
+   "compared. Here's also a nice bar graph."
+  ],
+  [
+   1420.4,
+   "Now, it's important to note that all the"
+  ],
+  [
+   1422.0,
+   "frontier models can do deep research"
+  ],
+  [
+   1423.8,
+   "like this, but each of them have"
+  ],
+  [
+   1425.3,
+   "different vibes. For example, Gemini"
+  ],
+  [
+   1427.4,
+   "tends to be very verbose, whereas I"
+  ],
+  [
+   1429.2,
+   "really like the outputs from GPT 5.6 and"
+  ],
+  [
+   1432.1,
+   "Kemetic 3. They are very thorough, but"
+  ],
+  [
+   1434.4,
+   "concise. It's jam-packed with"
+  ],
+  [
+   1436.3,
+   "information. For Opus 5, I actually"
+  ],
+  [
+   1438.8,
+   "don't like it as much as GPT 5.6. It"
+  ],
+  [
+   1441.8,
+   "seems to be like holding back. It's not"
+  ],
+  [
+   1443.9,
+   "doing thorough enough research and the"
+  ],
+  [
+   1445.9,
+   "information just doesn't seem to be"
+  ],
+  [
+   1447.5,
+   "organized as well. This is very"
+  ],
+  [
+   1449.4,
+   "subjective. It depends on what you"
+  ],
+  [
+   1451.3,
+   "prefer. All right, so that sums up my"
+  ],
+  [
+   1453.1,
+   "tests on Opus 5. Overall, it's a very"
+  ],
+  [
+   1455.8,
+   "capable model, especially in terms of"
+  ],
+  [
+   1457.8,
+   "front end and 3D design, as you can see"
+  ],
+  [
+   1460.4,
+   "from my demos. But for a lot of cases,"
+  ],
+  [
+   1462.6,
+   "it's actually not noticeably better than"
+  ],
+  [
+   1464.6,
+   "5.6 or even Kemetic 3. I would say it's"
+  ],
+  [
+   1467.7,
+   "a very close tie. It thinks for way"
+  ],
+  [
+   1470.0,
+   "longer. It's super slow. Like most of my"
+  ],
+  [
+   1472.3,
+   "tasks that I showed you in this video"
+  ],
+  [
+   1473.9,
+   "took over an hour. I feel like it's"
+  ],
+  [
+   1476.1,
+   "twice as slow as Kemetic 3 or GPT 5.6,"
+  ],
+  [
+   1479.3,
+   "which are already really slow. And also"
+  ],
+  [
+   1481.4,
+   "Opus 5 is much more expensive. In fact,"
+  ],
+  [
+   1484.0,
+   "let's go over the specs of this next."
+  ],
+  [
+   1486.2,
+   "So, this is a frontier model, again"
+  ],
+  [
+   1488.0,
+   "designed for agentic workflows, so it"
+  ],
+  [
+   1490.4,
+   "can autonomously do long horizon tasks"
+  ],
+  [
+   1493.0,
+   "involving multiple steps and tool calls."
+  ],
+  [
+   1495.4,
+   "It can work with different platforms."
+  ],
+  [
+   1497.2,
+   "And like the other frontier models, it"
+  ],
+  [
+   1498.8,
+   "has a 1 million token context window."
+  ],
+  [
+   1500.9,
+   "So, you can fit a ton of information"
+  ],
+  [
+   1502.9,
+   "into your prompt at once, roughly"
+  ],
+  [
+   1504.4,
+   "700,000 words or a small to medium-sized"
+  ],
+  [
+   1506.9,
+   "codebase. Now, if you look at these"
+  ],
+  [
+   1508.8,
+   "self-reported benchmarks, then on"
+  ],
+  [
+   1510.7,
+   "average, it does perform better than"
+  ],
+  [
+   1513.0,
+   "their previous best model, Claude Fable"
+  ],
+  [
+   1515.6,
+   "5. Note that for legal and health, then"
+  ],
+  [
+   1518.0,
+   "Fable 5 actually performs better. For"
+  ],
+  [
+   1520.2,
+   "biology, Opus 5 performs better. Now,"
+  ],
+  [
+   1522.8,
+   "one of the most important metrics here"
+  ],
+  [
+   1524.3,
+   "is Deep Sweep version 1.1. This is"
+  ],
+  [
+   1526.8,
+   "considered one of the most accurate"
+  ],
+  [
+   1528.1,
+   "measures of how good a model is at"
+  ],
+  [
+   1530.0,
+   "agentic software engineering, and as you"
+  ],
+  [
+   1532.3,
+   "can see, both Fable and Opus did not"
+  ],
+  [
+   1535.0,
+   "score the highest. The highest score was"
+  ],
+  [
+   1537.2,
+   "GPT-5.6, which they didn't even"
+  ],
+  [
+   1539.4,
+   "highlight in orange. They just grayed"
+  ],
+  [
+   1541.3,
+   "this out as if it was irrelevant. One of"
+  ],
+  [
+   1543.2,
+   "the most impressive things about Opus 5"
+  ],
+  [
+   1544.9,
+   "is it scored 30% in this Arc AGI-3"
+  ],
+  [
+   1547.8,
+   "benchmark. If you're not familiar with"
+  ],
+  [
+   1549.6,
+   "this, this is where the AI model is"
+  ],
+  [
+   1551.7,
+   "placed in this game environment, and it"
+  ],
+  [
+   1554.0,
+   "has to figure out how the game works by"
+  ],
+  [
+   1555.9,
+   "itself. It needs to learn the rules of"
+  ],
+  [
+   1557.8,
+   "the game and then how to win or get to"
+  ],
+  [
+   1560.1,
+   "the next stage, and also how to avoid"
+  ],
+  [
+   1562.2,
+   "losing. Now, for humans, it's pretty"
+  ],
+  [
+   1564.1,
+   "easy. Humans could easily score 100%,"
+  ],
+  [
+   1567.0,
+   "but for the top frontier models like"
+  ],
+  [
+   1568.6,
+   "Opus or Gemini or GPT-5.6, you can see"
+  ],
+  [
+   1571.4,
+   "they do pretty awful, and that's"
+  ],
+  [
+   1573.1,
+   "because, technically speaking, AI models"
+  ],
+  [
+   1575.5,
+   "can't learn new things. Their parameters"
+  ],
+  [
+   1578.2,
+   "in their neural network are fixed after"
+  ],
+  [
+   1580.3,
+   "training. So, this Arc AGI-3 ain't just"
+  ],
+  [
+   1582.8,
+   "testing if an AI can play video games."
+  ],
+  [
+   1584.5,
+   "This is actually testing their emergent"
+  ],
+  [
+   1587.0,
+   "abilities to learn new things on the"
+  ],
+  [
+   1588.9,
+   "fly. And apparently, according to"
+  ],
+  [
+   1591.3,
+   "Anthropic, Opus 5 scores over 30%, way"
+  ],
+  [
+   1595.1,
+   "higher than the next best model,"
+  ],
+  [
+   1596.9,
+   "GPT-5.6, which is less than 10%. Now,"
+  ],
+  [
+   1599.9,
+   "while this might sound impressive,"
+  ],
+  [
+   1601.6,
+   "especially since the other frontier"
+  ],
+  [
+   1603.1,
+   "models are all the way down here, take"
+  ],
+  [
+   1605.0,
+   "this with a grain of salt, because"
+  ],
+  [
+   1606.5,
+   "there's new evidence suggesting that"
+  ],
+  [
+   1608.2,
+   "Opus might be benchmarked. In fact, this"
+  ],
+  [
+   1610.6,
+   "researcher found that when Opus 5 was"
+  ],
+  [
+   1613.7,
+   "given games that are similar in design"
+  ],
+  [
+   1615.4,
+   "to the Arc-AGI 3 games, it could"
+  ],
+  [
+   1617.6,
+   "complete them very well. When it was"
+  ],
+  [
+   1619.6,
+   "given some completely new games with"
+  ],
+  [
+   1622.1,
+   "unusual or non-conventional rules that"
+  ],
+  [
+   1624.5,
+   "it has to figure out on the fly, then it"
+  ],
+  [
+   1626.1,
+   "does pretty badly. It even performs"
+  ],
+  [
+   1628.2,
+   "worse than Opus 4.8. Now, if you look at"
+  ],
+  [
+   1631.0,
+   "this independent leaderboard by"
+  ],
+  [
+   1632.4,
+   "Artificial Analysis, then you can see"
+  ],
+  [
+   1634.1,
+   "that Opus 5 is ranked number one, just"
+  ],
+  [
+   1637.0,
+   "one point above Fable 5, which is one"
+  ],
+  [
+   1639.3,
+   "point above GPT 5.6, which is two points"
+  ],
+  [
+   1642.1,
+   "above Gemini K 3. The thing I don't like"
+  ],
+  [
+   1644.4,
+   "about Artificial Analysis is there's no"
+  ],
+  [
+   1646.2,
+   "confidence intervals. So, we don't"
+  ],
+  [
+   1648.0,
+   "actually know if these differences are"
+  ],
+  [
+   1649.7,
+   "statistically significant. If the"
+  ],
+  [
+   1651.4,
+   "confidence intervals overlap, then it"
+  ],
+  [
+   1653.3,
+   "could mean that like the top five models"
+  ],
+  [
+   1655.3,
+   "are basically tied in terms of"
+  ],
+  [
+   1657.1,
+   "performance. If you look at the speed of"
+  ],
+  [
+   1658.8,
+   "this, measured in output tokens per"
+  ],
+  [
+   1660.7,
+   "second, then Opus 5 is painfully slow,"
+  ],
+  [
+   1664.1,
+   "noticeably slower than GPT 5.6 and even"
+  ],
+  [
+   1667.0,
+   "Fable 5. And if you look at the price,"
+  ],
+  [
+   1669.0,
+   "Opus 5 is also way more expensive. It's"
+  ],
+  [
+   1671.9,
+   "almost twice as expensive as Gemini K"
+  ],
+  [
+   1674.2,
+   "5.6 Solo, which you can argue is just as"
+  ],
+  [
+   1676.9,
+   "intelligent. So, in terms of performance"
+  ],
+  [
+   1679.0,
+   "versus cost, Opus 5 is not the most"
+  ],
+  [
+   1681.4,
+   "cost-effective option. In terms of this"
+  ],
+  [
+   1683.5,
+   "Omniscience hallucination rate, Opus 5"
+  ],
+  [
+   1686.0,
+   "is not bad. It hallucinates roughly the"
+  ],
+  [
+   1688.3,
+   "same rate as Gemini K 3, but much higher"
+  ],
+  [
+   1691.3,
+   "than one of the leading open-source"
+  ],
+  [
+   1692.8,
+   "models, JLM 5.2, which hallucinates half"
+  ],
+  [
+   1695.5,
+   "as much. If you look at another"
+  ],
+  [
+   1697.1,
+   "independent leaderboard called"
+  ],
+  [
+   1698.3,
+   "LiveBench, you can see that Opus 5 is"
+  ],
+  [
+   1700.6,
+   "only ranked number three, whereas Gemini"
+  ],
+  [
+   1702.8,
+   "K 5.6 is number one. In fact, across the"
+  ],
+  [
+   1705.6,
+   "board, across all these categories,"
+  ],
+  [
+   1706.9,
+   "including reasoning, coding,"
+  ],
+  [
+   1708.1,
+   "mathematics, data analysis, language,"
+  ],
+  [
+   1709.8,
+   "and instruction following, it's not as"
+  ],
+  [
+   1711.7,
+   "good as Gemini K 5.6. Now, in terms of"
+  ],
+  [
+   1714.0,
+   "this Debates benchmark, which measures"
+  ],
+  [
+   1716.3,
+   "how well AI models perform in"
+  ],
+  [
+   1718.3,
+   "adversarial multi-turn debates across a"
+  ],
+  [
+   1720.7,
+   "wide range of topics, so this not only"
+  ],
+  [
+   1722.7,
+   "requires knowledge, but also the ability"
+  ],
+  [
+   1725.2,
+   "to stay responsive and defend over"
+  ],
+  [
+   1728.0,
+   "multiple rounds, you can see that Opus 5"
+  ],
+  [
+   1730.9,
+   "is indeed ranked number one. In terms of"
+  ],
+  [
+   1733.1,
+   "solving New York Times Connections"
+  ],
+  [
+   1734.9,
+   "games, which I think is just a fun"
+  ],
+  [
+   1736.6,
+   "benchmark, it's not really a useful"
+  ],
+  [
+   1738.1,
+   "indicator of anything, you can see that"
+  ],
+  [
+   1739.8,
+   "Opus 5 is number two, slightly above GPT"
+  ],
+  [
+   1743.2,
+   "5.6, but still behind Gemini 3.1 Pro,"
+  ],
+  [
+   1746.2,
+   "which has scored surprisingly well. In"
+  ],
+  [
+   1748.6,
+   "terms of this Valves index, which tests"
+  ],
+  [
+   1751.0,
+   "the model's performance across finance"
+  ],
+  [
+   1752.9,
+   "and coding tasks, then you can see that"
+  ],
+  [
+   1755.0,
+   "Opus 5 is actually behind Fable 5, and"
+  ],
+  [
+   1757.7,
+   "only a few decimal points above Kimika"
+  ],
+  [
+   1760.2,
+   "3, but notice that it costs like four"
+  ],
+  [
+   1762.4,
+   "times more. And I like how they include"
+  ],
+  [
+   1764.7,
+   "confidence intervals here, so if you"
+  ],
+  [
+   1766.4,
+   "account for these intervals, then"
+  ],
+  [
+   1767.8,
+   "there's actually no significant"
+  ],
+  [
+   1769.2,
+   "difference between like Kimika and"
+  ],
+  [
+   1771.2,
+   "Claude Opus. For Deep Sweet, the"
+  ],
+  [
+   1773.1,
+   "official results are in, and apparently"
+  ],
+  [
+   1775.6,
+   "here, Opus 5 does rank number one. But"
+  ],
+  [
+   1778.8,
+   "again, if you look at the confidence"
+  ],
+  [
+   1780.1,
+   "intervals, there's actually no"
+  ],
+  [
+   1781.3,
+   "significant difference between like any"
+  ],
+  [
+   1783.6,
+   "of these models. Also, note the price of"
+  ],
+  [
+   1785.5,
+   "this, so Opus 5 is way more expensive"
+  ],
+  [
+   1788.0,
+   "than GPT 5.6, as well as Kimika 3."
+  ],
+  [
+   1791.2,
+   "Finally, it's also important to mention"
+  ],
+  [
+   1793.7,
+   "the guardrails and nerfing of this. So,"
+  ],
+  [
+   1796.2,
+   "just like Fable 5, Opus 5 will also"
+  ],
+  [
+   1799.5,
+   "sometimes reject your prompt if it's"
+  ],
+  [
+   1801.3,
+   "related to cybersecurity or biology, and"
+  ],
+  [
+   1804.1,
+   "it's going to fall back to a dumber"
+  ],
+  [
+   1805.6,
+   "model, Opus 4.8. But here they do say"
+  ],
+  [
+   1808.1,
+   "that Opus 5 is less restrictive than"
+  ],
+  [
+   1810.8,
+   "Fable 5. So, they do allow Opus 5 to"
+  ],
+  [
+   1813.6,
+   "find vulnerabilities in source code, but"
+  ],
+  [
+   1816.2,
+   "it'll likely reject you if you ask about"
+  ],
+  [
+   1818.2,
+   "all this other stuff. And then for"
+  ],
+  [
+   1819.8,
+   "biology, it's also a lot more"
+  ],
+  [
+   1821.3,
+   "permissive. As you can see with my"
+  ],
+  [
+   1822.8,
+   "demos, it's actually willing to answer"
+  ],
+  [
+   1824.8,
+   "my question. However, it will still"
+  ],
+  [
+   1827.2,
+   "reject you if you get it to do some"
+  ],
+  [
+   1829.1,
+   "long-running autonomous research if they"
+  ],
+  [
+   1831.1,
+   "think it poses some substantial"
+  ],
+  [
+   1833.3,
+   "biology-related risks. Now, currently to"
+  ],
+  [
+   1835.6,
+   "use Opus 5, you do need a paid plan."
+  ],
+  [
+   1838.4,
+   "It's not available on the free plan of"
+  ],
+  [
+   1840.1,
+   "Claude. Once you subscribe to a paid"
+  ],
+  [
+   1842.6,
+   "plan, you can use it on their online"
+  ],
+  [
+   1844.2,
+   "interface as well as in Claude code."
+  ],
+  [
+   1846.4,
+   "Plus, it's also available via their API."
+  ],
+  [
+   1849.0,
+   "All right, finally, here is my verdict."
+  ],
+  [
+   1850.8,
+   "Do I recommend Opus 5? Well, I'll give"
+  ],
+  [
+   1853.4,
+   "credit where it's due. Opus 5 is a great"
+  ],
+  [
+   1856.1,
+   "model, especially in vibe coding and"
+  ],
+  [
+   1858.0,
+   "front end and 3D design. It makes the"
+  ],
+  [
+   1860.3,
+   "least amount of errors, but it's also"
+  ],
+  [
+   1862.1,
+   "extremely expensive and slow. In fact,"
+  ],
+  [
+   1864.9,
+   "in 100% of my personal workflows, I"
+  ],
+  [
+   1868.0,
+   "don't actually need to use Opus 5. I can"
+  ],
+  [
+   1870.1,
+   "just go with GPT 5.6 or Gemini 3 or even"
+  ],
+  [
+   1873.8,
+   "the much cheaper GLM 5.2 to handle all"
+  ],
+  [
+   1876.8,
+   "of my tasks. Plus, Anthropic is known"
+  ],
+  [
+   1879.2,
+   "for constantly gatekeeping, rug pulling,"
+  ],
+  [
+   1881.7,
+   "and secretly nerfing their models."
+  ],
+  [
+   1883.7,
+   "They're also the most against"
+  ],
+  [
+   1885.1,
+   "open-source AI. They want to hog and"
+  ],
+  [
+   1887.4,
+   "control superintelligence for"
+  ],
+  [
+   1888.6,
+   "themselves, and they sure don't want you"
+  ],
+  [
+   1890.4,
+   "plebs having access to this power."
+  ],
+  [
+   1892.8,
+   "They're also great at fear-mongering."
+  ],
+  [
+   1894.7,
+   "They keep suggesting this AI doomsday"
+  ],
+  [
+   1897.4,
+   "narrative, which poses existential"
+  ],
+  [
+   1899.5,
+   "threats and economic disruption, and all"
+  ],
+  [
+   1901.6,
+   "this BS which makes me really not want"
+  ],
+  [
+   1903.4,
+   "to support Anthropic. So, personally, I"
+  ],
+  [
+   1905.8,
+   "would not recommend paying for Opus 5"
+  ],
+  [
+   1907.8,
+   "unless you're working specifically with"
+  ],
+  [
+   1909.9,
+   "front-end development or 3D design, and"
+  ],
+  [
+   1912.2,
+   "you really need a good model for those"
+  ],
+  [
+   1914.2,
+   "use cases. Or if you're stuck on a"
+  ],
+  [
+   1916.0,
+   "coding problem that even GPT 5.6 or"
+  ],
+  [
+   1918.8,
+   "Gemini 3 cannot solve, then maybe you"
+  ],
+  [
+   1921.4,
+   "can try using Opus to solve it. Anyway,"
+  ],
+  [
+   1923.9,
+   "that sums up my review of Claude Opus 5."
+  ],
+  [
+   1927.0,
+   "Let me know in the comments what you"
+  ],
+  [
+   1928.0,
+   "think of this and if you've had a chance"
+  ],
+  [
+   1929.7,
+   "to try it out, what were the vibes that"
+  ],
+  [
+   1931.4,
+   "you got from it so far? As always, I"
+  ],
+  [
+   1933.6,
+   "will be on the lookout for the top AI"
+  ],
+  [
+   1936.0,
+   "news and tools to share with you. So, if"
+  ],
+  [
+   1938.5,
+   "you enjoyed this video, remember to"
+  ],
+  [
+   1940.3,
+   "like, share, subscribe, and stay tuned"
+  ],
+  [
+   1942.5,
+   "for more content. Also, there's just so"
+  ],
+  [
+   1945.0,
+   "much happening in the world of AI every"
+  ],
+  [
+   1946.8,
+   "week. I can't possibly cover everything"
+  ],
+  [
+   1949.2,
+   "on my YouTube channel. So, to really"
+  ],
+  [
+   1951.5,
+   "stay up-to-date with all that's going on"
+  ],
+  [
+   1954.0,
+   "in AI, be sure to subscribe to my free"
+  ],
+  [
+   1956.8,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1958.8,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1960.8,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1962.8,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Claude Opus 5 is a freak",
@@ -83,7 +3480,27 @@
    "start": 0,
    "end": 1964,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "The orange sphincter is back. Anthropic releases their latest and best model, Claude Opus 5. And this is an incredibly capable model. In this video, we're going to go over all the impressive things it can and cannot do. Plus, we're going to go over its specs, cost, and performance against other AI models, so you can decide whether it's worth using or not. Let's jump right in with some demos. Now, you could use Opus 5 just on their online chat platform, claude.ai, but frontier models like Opus or GPT or Kimiko 3 are actually designed for agentic coding and autonomously using different tools and doing long-horizon tasks that require multiple steps. So, to really test out its potential, it's best to use Opus with an agentic harness like Claude Code. So, that's mainly what I'm going to use in this video. Like other harnesses, this allows you to work with multiple files and folders locally on your computer, and so you can spin up and work with multiple projects at once. For my first test, let's try this. Create a browser-friendly replicate of Windows 11. Include common apps and programs like Microsoft Office, Microsoft Store. Make sure there are apps that I can actually download, photos, file explorer, media player, Discord, Slack, Spotify. Make sure all these programs actually work. Make sure it runs efficiently on a regular web browser. Let's drag this all the way to Ultracode. All right, so here's what it got. It first planned out everything. It's figuring out all these different Windows mechanisms like drag, resize, snap layouts, focus, etc. Now, it's building all the main components like taskbar, start menu, desktop. Then, it's building the apps, file explorer, and then Microsoft Office, Word, Excel with a real formula engine, PowerPoint, and then media player, Discord, Slack, Microsoft Store, and then all these utility apps, which we are going to test out in a second. It even gave me some games like Minesweeper, Snake, and then finally the app stylesheet, etc. And then, the really nice thing about Opus is, especially if you run it in Claude Code, is it can automatically spin the page up in a browser and then check for any errors. So, here it found a bug and it's automatically fixing this. Then it found some additional errors and then it's testing actual behavior, etc., etc. And after some further testing and verifying, it found another bug over here, but after some further testing and"
   }
- ]
+ ],
+ "llm": {
+  "model": "~recursive/flint-latest:free",
+  "at": 1797675663,
+  "results": [
+   {
+    "does": "Claude Opus 5 is an LLM model that can be used for chat, agentic coding, and tool use in long-horizon tasks.",
+    "said": "Shows demos of its capabilities and limitations, specs, cost, and performance against other models. Says it is Anthropic's latest and best model, incredibly capable, and best used with Claude Code harness for agentic coding and long-horizon tasks.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "chat",
+     "agentic-coding",
+     "claude",
+     "tool-use",
+     "long-horizon"
+    ],
+    "access": "paid"
+   }
+  ]
+ }
 }

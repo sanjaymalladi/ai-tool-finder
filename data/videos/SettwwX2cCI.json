@@ -84,8 +84,2761 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/SettwwX2cCI/hqdefault.jpg",
  "view_count": 147859,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "GPT-5.6"
+  ],
+  [
+   1.9,
+   "is here and this is an absolute beast."
+  ],
+  [
+   4.5,
+   "In this video, we're going to go over"
+  ],
+  [
+   5.9,
+   "all the impressive things that it can do"
+  ],
+  [
+   7.7,
+   "and where and how to use it and of"
+  ],
+  [
+   9.2,
+   "course we're also going to go over its"
+  ],
+  [
+   10.6,
+   "specs and performance against other"
+  ],
+  [
+   12.6,
+   "competitor models. Let's jump right in."
+  ],
+  [
+   15.5,
+   "Thanks to HubSpot for sponsoring this"
+  ],
+  [
+   17.2,
+   "video. All right, so just in OpenAI"
+  ],
+  [
+   19.1,
+   "releases GPT-5.6."
+  ],
+  [
+   21.6,
+   "This is their latest most intelligent"
+  ],
+  [
+   24.0,
+   "family of models. In fact, this consists"
+  ],
+  [
+   26.2,
+   "of three different models. There's"
+  ],
+  [
+   27.9,
+   "GPT-5.6 Soul which is the largest and"
+  ],
+  [
+   30.6,
+   "most performant variant. This is also"
+  ],
+  [
+   32.8,
+   "the most expensive. And then Terra is in"
+  ],
+  [
+   34.9,
+   "the middle and then we have Luna which"
+  ],
+  [
+   36.7,
+   "is the smallest model so it's the"
+  ],
+  [
+   38.3,
+   "fastest but also less intelligent. First"
+  ],
+  [
+   40.6,
+   "of all, it's important to note that for"
+  ],
+  [
+   42.3,
+   "all these frontier models, they can"
+  ],
+  [
+   44.0,
+   "already handle simple stuff like writing"
+  ],
+  [
+   46.0,
+   "emails, summarizing things, writing"
+  ],
+  [
+   47.9,
+   "essays, or doing research for you. So in"
+  ],
+  [
+   50.1,
+   "this video, I'm not even going to show"
+  ],
+  [
+   51.4,
+   "you such tests. It's way too easy. I'm"
+  ],
+  [
+   53.9,
+   "going to push its limits on some much"
+  ],
+  [
+   55.5,
+   "harder stuff. Now for this latest"
+  ],
+  [
+   57.6,
+   "GPT-5.6, you could use this using the"
+  ],
+  [
+   60.4,
+   "online ChatGPT platform, but it doesn't"
+  ],
+  [
+   62.8,
+   "really do it justice. Especially if"
+  ],
+  [
+   64.4,
+   "you're working on something that"
+  ],
+  [
+   65.7,
+   "requires using multiple files or tools"
+  ],
+  [
+   68.2,
+   "or multiple steps. It's much better to"
+  ],
+  [
+   70.0,
+   "use GPT-5.6 with any genic framework or"
+  ],
+  [
+   73.2,
+   "a harness like Codex. In fact, they've"
+  ],
+  [
+   75.9,
+   "kind of redesigned the Codex app to just"
+  ],
+  [
+   77.8,
+   "be called the ChatGPT desktop app. You"
+  ],
+  [
+   80.0,
+   "can download this for free for whatever"
+  ],
+  [
+   81.8,
+   "operating system you're using and it"
+  ],
+  [
+   83.6,
+   "looks like this. It's pretty similar to"
+  ],
+  [
+   85.7,
+   "the online ChatGPT, but with this you"
+  ],
+  [
+   88.0,
+   "can basically get multiple agents to"
+  ],
+  [
+   90.3,
+   "work on multiple files and folders on"
+  ],
+  [
+   92.5,
+   "your computer at once. You can also save"
+  ],
+  [
+   94.7,
+   "skills to be reused later or even"
+  ],
+  [
+   96.6,
+   "schedule automations. So definitely give"
+  ],
+  [
+   98.8,
+   "the Codex app a try. It's free for you"
+  ],
+  [
+   100.9,
+   "to use. All right, let's start off with"
+  ],
+  [
+   102.9,
+   "a really complex prompt already. I'm"
+  ],
+  [
+   105.5,
+   "going to get it to make a web app where"
+  ],
+  [
+   107.2,
+   "there's going to be an anime girl who"
+  ],
+  [
+   108.9,
+   "can talk to me"
+  ],
+  [
+   115.0,
+   ">> or which I can chat with using voice."
+  ],
+  [
+   117.6,
+   "There should be an anime girl who I can"
+  ],
+  [
+   119.3,
+   "talk to use GPT image to make multiple"
+  ],
+  [
+   122.0,
+   "images of this character with mouth"
+  ],
+  [
+   123.6,
+   "movements so you can stitch them"
+  ],
+  [
+   125.1,
+   "together into animations. And then here"
+  ],
+  [
+   127.5,
+   "I got it to use Google's Gemini"
+  ],
+  [
+   129.7,
+   "real-time voice model. So what I did was"
+  ],
+  [
+   132.3,
+   "I just went to Google's AI studio and"
+  ],
+  [
+   134.4,
+   "then clicked on real time and then I"
+  ],
+  [
+   136.7,
+   "chose this one cuz it's a bit cheaper"
+  ],
+  [
+   138.6,
+   "and then I'm going to choose this voice"
+  ],
+  [
+   140.8,
+   "and then at the top here I simply click"
+  ],
+  [
+   142.8,
+   "on get code and then I'm going to copy"
+  ],
+  [
+   144.6,
+   "this and then paste the code in here for"
+  ],
+  [
+   146.8,
+   "it to refer to. And then down here I"
+  ],
+  [
+   148.6,
+   "also give it my API key and then I wrote"
+  ],
+  [
+   151.0,
+   "the character should be animated with"
+  ],
+  [
+   152.6,
+   "lip sync so that it looks like she's"
+  ],
+  [
+   154.1,
+   "speaking of the audio. And then for the"
+  ],
+  [
+   156.1,
+   "model I'm going to use the largest 5.6"
+  ],
+  [
+   158.7,
+   "soul and set this to the maximum"
+  ],
+  [
+   161.0,
+   "thinking mode which is ultra. Let's"
+  ],
+  [
+   162.9,
+   "click run. All right, so that took it 17"
+  ],
+  [
+   165.9,
+   "minutes and you can see here it's using"
+  ],
+  [
+   168.2,
+   "GPT image to generate this avatar with"
+  ],
+  [
+   171.0,
+   "different mouth movements. And it told"
+  ],
+  [
+   172.7,
+   "me to run this with my API key and then"
+  ],
+  [
+   175.5,
+   "open this URL. So let me do that really"
+  ],
+  [
+   177.6,
+   "quickly. And here's the interface. Let's"
+  ],
+  [
+   179.5,
+   "see if this works. I'm going to press on"
+  ],
+  [
+   181.2,
+   "start voice chat. Hello, can you hear"
+  ],
+  [
+   183.3,
+   "me?"
+  ],
+  [
+   183.8,
+   ">> Loud and clear. Welcome to our little"
+  ],
+  [
+   186.0,
+   "corner of the stars. Are you ready for"
+  ],
+  [
+   188.3,
+   "some stargazing or maybe a story?"
+  ],
+  [
+   191.1,
+   ">> Can you tell me a joke?"
+  ],
+  [
+   192.3,
+   ">> Why did the star break up with the moon?"
+  ],
+  [
+   194.9,
+   "Because it said the moon was just going"
+  ],
+  [
+   197.2,
+   "through too many phases. Pretty cheesy,"
+  ],
+  [
+   199.6,
+   "right? Got a better one for me?"
+  ],
+  [
+   201.9,
+   ">> So there you go. Here is a fully"
+  ],
+  [
+   204.1,
+   "functioning anime girl which I can talk"
+  ],
+  [
+   206.5,
+   "to in real time. It was able to code up"
+  ],
+  [
+   208.7,
+   "all of this in just one prompt and"
+  ],
+  [
+   210.2,
+   "everything just works. I didn't even"
+  ],
+  [
+   211.9,
+   "need to send any follow-up prompts or"
+  ],
+  [
+   213.9,
+   "correct it any further. Really"
+  ],
+  [
+   215.3,
+   "impressive. Next, let's test its physics"
+  ],
+  [
+   217.9,
+   "understanding. So I'm going to get it to"
+  ],
+  [
+   219.5,
+   "simulate liquid splashes with adjustable"
+  ],
+  [
+   221.9,
+   "gravity and light settings. Make it"
+  ],
+  [
+   224.2,
+   "visually stunning. And to make it even"
+  ],
+  [
+   226.2,
+   "more difficult, I want it to allow me to"
+  ],
+  [
+   228.4,
+   "control movements using hand tracking"
+  ],
+  [
+   231.0,
+   "via webcam. And here's the key. Do not"
+  ],
+  [
+   233.8,
+   "use 3js or any other external libraries"
+  ],
+  [
+   237.3,
+   "with, you know, pre-rendered physics"
+  ],
+  [
+   239.2,
+   "animations. It needs to code up"
+  ],
+  [
+   240.9,
+   "everything from scratch. Again, I'm"
+  ],
+  [
+   242.7,
+   "going to use 5.6 Soul Ultra and then"
+  ],
+  [
+   245.1,
+   "press generate. So, it worked for 12"
+  ],
+  [
+   247.3,
+   "minutes and that was it. I didn't need"
+  ],
+  [
+   249.4,
+   "to prompt it further. I didn't run into"
+  ],
+  [
+   251.2,
+   "any errors. Everything just works. All"
+  ],
+  [
+   253.5,
+   "right, so here is the interface. You can"
+  ],
+  [
+   256.5,
+   "see the liquid does look pretty"
+  ],
+  [
+   258.2,
+   "accurate. I can adjust these different"
+  ],
+  [
+   260.5,
+   "settings like flow energy, brush radius,"
+  ],
+  [
+   263.1,
+   "gravity vector, viscosity, vorticity. I"
+  ],
+  [
+   266.6,
+   "can change the colors here. So, here are"
+  ],
+  [
+   269.6,
+   "some additional colors. And here is"
+  ],
+  [
+   271.8,
+   "where I can turn on my webcam to start"
+  ],
+  [
+   274.2,
+   "hand tracking. So, let's click on this."
+  ],
+  [
+   276.6,
+   "So, now it's pulling up my webcam and"
+  ],
+  [
+   278.4,
+   "tracking my hand. Very cool. So, I can"
+  ],
+  [
+   280.9,
+   "draw all over this canvas. Let me change"
+  ],
+  [
+   283.2,
+   "the colors a bit. And then over here, I"
+  ],
+  [
+   285.2,
+   "can also change the key direction as you"
+  ],
+  [
+   288.6,
+   "can see here. Also, the light's"
+  ],
+  [
+   290.4,
+   "intensity and also liquid gloss and the"
+  ],
+  [
+   294.4,
+   "bloom or basically the glow effect. Very"
+  ],
+  [
+   297.0,
+   "nice. Everything just works in one"
+  ],
+  [
+   298.8,
+   "prompt. That's the beauty of GPT 5.6,"
+  ],
+  [
+   301.8,
+   "especially the largest Soul model with,"
+  ],
+  [
+   304.0,
+   "you know, extra high or ultra thinking."
+  ],
+  [
+   306.0,
+   "It usually gets everything right from"
+  ],
+  [
+   308.1,
+   "just one prompt. There's very minimal"
+  ],
+  [
+   310.1,
+   "hand holding and you don't really need"
+  ],
+  [
+   311.4,
+   "to prompt it further. Now, because GPT"
+  ],
+  [
+   313.4,
+   "5.6 is designed for agentic use, it can"
+  ],
+  [
+   316.4,
+   "autonomously call and use various tools"
+  ],
+  [
+   319.2,
+   "to complete a workflow. So, let's test"
+  ],
+  [
+   321.3,
+   "its ability to do exactly that. I'm"
+  ],
+  [
+   323.6,
+   "going to give it a product page. This is"
+  ],
+  [
+   325.7,
+   "the landing page of ByteDance's latest"
+  ],
+  [
+   328.6,
+   "image model Sea Dream 5 Pro. And I want"
+  ],
+  [
+   330.8,
+   "to get GPT to create a promo video about"
+  ],
+  [
+   333.5,
+   "this product. We're going to use Gemini"
+  ],
+  [
+   335.5,
+   "TTS to include a voiceover. And then"
+  ],
+  [
+   338.0,
+   "we're also going to use an open source"
+  ],
+  [
+   339.5,
+   "tool called HyperFrames to create the"
+  ],
+  [
+   341.4,
+   "animation. I'm not even going to tell it"
+  ],
+  [
+   343.7,
+   "how to install it. I'm only going to"
+  ],
+  [
+   345.5,
+   "link to this GitHub repo. So, it needs"
+  ],
+  [
+   348.0,
+   "to scroll down and look at the"
+  ],
+  [
+   349.4,
+   "instructions and figure out how to set"
+  ],
+  [
+   351.2,
+   "this up itself. And then here are more"
+  ],
+  [
+   353.0,
+   "specs, so it should be 16:9, around a"
+  ],
+  [
+   355.7,
+   "minute long, include actual images, demo"
+  ],
+  [
+   358.3,
+   "images or videos from the product page."
+  ],
+  [
+   360.6,
+   "And then use this existing audio as the"
+  ],
+  [
+   362.8,
+   "background music. And then afterwards, I"
+  ],
+  [
+   364.4,
+   "just pasted some documentation on how to"
+  ],
+  [
+   366.8,
+   "actually use Gemini TTS. Plus down here,"
+  ],
+  [
+   369.8,
+   "I give it my API key so it can actually"
+  ],
+  [
+   372.0,
+   "use Gemini TTS to generate the"
+  ],
+  [
+   374.3,
+   "voiceover. And that's pretty much it."
+  ],
+  [
+   376.0,
+   "Let's press generate. All right, so that"
+  ],
+  [
+   378.1,
+   "took a painfully long time. It took 30"
+  ],
+  [
+   380.7,
+   "minutes to actually generate the video."
+  ],
+  [
+   382.6,
+   "There were some elements that were"
+  ],
+  [
+   384.0,
+   "overlapping such as some text or images"
+  ],
+  [
+   386.5,
+   "on other images. So, I added a follow-up"
+  ],
+  [
+   389.0,
+   "prompt, make sure no elements overlap,"
+  ],
+  [
+   391.4,
+   "and then it re-rendered the video and"
+  ],
+  [
+   393.1,
+   "here's our final result."
+  ],
+  [
+   395.1,
+   ">> What if image generation could think"
+  ],
+  [
+   397.2,
+   "like a creative partner,"
+  ],
+  [
+   398.9,
+   ">> not just make a picture?"
+  ],
+  [
+   400.8,
+   "Meet SeaDream 5.0 Pro, ByteDance Seed's"
+  ],
+  [
+   404.1,
+   "multimodal image model for advanced"
+  ],
+  [
+   406.0,
+   "reasoning, efficient creation, and"
+  ],
+  [
+   407.9,
+   "professional production."
+  ],
+  [
+   409.8,
+   "Mark [music] the space, sketch the idea,"
+  ],
+  [
+   412.1,
+   "or annotate the change. SeaDream"
+  ],
+  [
+   414.3,
+   "responds with precise edits while the"
+  ],
+  [
+   416.3,
+   "rest of the frame stays intact."
+  ],
+  [
+   418.7,
+   "It can even separate a finished image"
+  ],
+  [
+   420.6,
+   "into editable layers."
+  ],
+  [
+   422.8,
+   "Need more than a beautiful frame?"
+  ],
+  [
+   424.4,
+   ">> [music]"
+  ],
+  [
+   424.6,
+   ">> Build information-dense infographics,"
+  ],
+  [
+   426.8,
+   "product layouts, storyboards, and"
+  ],
+  [
+   428.7,
+   "interfaces with detail that holds up."
+  ],
+  [
+   432.0,
+   "Push realism further [music] with"
+  ],
+  [
+   433.5,
+   "authentic light, shadow, skin texture,"
+  ],
+  [
+   436.1,
+   "and cinematic composition."
+  ],
+  [
+   438.2,
+   "Take the same workflow global with"
+  ],
+  [
+   440.0,
+   "native prompting and image generation"
+  ],
+  [
+   441.8,
+   "across a dozen widely used languages."
+  ],
+  [
+   444.8,
+   ">> [snorts]"
+  ],
+  [
+   444.8,
+   ">> From first concept to final campaign,"
+  ],
+  [
+   447.4,
+   "SeaDream 5.0 Pro gives creators more"
+  ],
+  [
+   449.8,
+   "control, more clarity, and more room to"
+  ],
+  [
+   452.3,
+   "explore."
+  ],
+  [
+   453.6,
+   "Beyond generation, it understands"
+  ],
+  [
+   455.8,
+   "design."
+  ],
+  [
+   457.0,
+   ">> As you can see, the video still looks"
+  ],
+  [
+   458.3,
+   "pretty bad. There are some places where"
+  ],
+  [
+   461.4,
+   "the text is kind of overlapping with the"
+  ],
+  [
+   463.7,
+   "image. It's not really placed nicely."
+  ],
+  [
+   466.2,
+   "The letter spacing is also sometimes"
+  ],
+  [
+   468.3,
+   "messed up. So, in terms of creating"
+  ],
+  [
+   470.0,
+   "professional visual content, it is still"
+  ],
+  [
+   472.8,
+   "lacking. You've probably heard how"
+  ],
+  [
+   474.8,
+   "useful ChatGPT can be at work, but if"
+  ],
+  [
+   477.5,
+   "you're not quite sure how to actually"
+  ],
+  [
+   479.3,
+   "use it beyond asking random questions,"
+  ],
+  [
+   481.7,
+   "this is the ultimate guide for you."
+  ],
+  [
+   483.7,
+   "Check out how to use ChatGPT at work by"
+  ],
+  [
+   486.2,
+   "HubSpot. I've put it in the description"
+  ],
+  [
+   488.0,
+   "below for you to access for free. This"
+  ],
+  [
+   490.3,
+   "guide walks you through how ChatGPT"
+  ],
+  [
+   492.6,
+   "actually works, what it's good at, and"
+  ],
+  [
+   494.8,
+   "how to stop treating it like a simple"
+  ],
+  [
+   496.4,
+   "chatbot and start using it like a real"
+  ],
+  [
+   498.4,
+   "productivity assistant. It starts with a"
+  ],
+  [
+   500.6,
+   "simple breakdown of AI and ChatGPT, so"
+  ],
+  [
+   503.2,
+   "even if you're new to this, you'll"
+  ],
+  [
+   504.4,
+   "understand what's happening behind the"
+  ],
+  [
+   505.9,
+   "scenes. Then, it shows you practical"
+  ],
+  [
+   508.0,
+   "ways to use ChatGPT at work from"
+  ],
+  [
+   510.2,
+   "drafting emails and doing research to"
+  ],
+  [
+   512.0,
+   "sales, lead gen, customer support,"
+  ],
+  [
+   514.5,
+   "marketing, and product management. My"
+  ],
+  [
+   516.6,
+   "favorite part is the section on creating"
+  ],
+  [
+   518.7,
+   "better prompts. It breaks down how to"
+  ],
+  [
+   520.6,
+   "give ChatGPT the right context, the"
+  ],
+  [
+   522.4,
+   "right task, and the right details so you"
+  ],
+  [
+   524.6,
+   "get sharper, more useful responses"
+  ],
+  [
+   527.2,
+   "instead of vague or generic answers. It"
+  ],
+  [
+   529.8,
+   "even includes advanced techniques like"
+  ],
+  [
+   531.8,
+   "iterative prompting and asking GPT to"
+  ],
+  [
+   534.4,
+   "help improve your own prompts. It also"
+  ],
+  [
+   536.7,
+   "includes a free doc, 100 ways to try"
+  ],
+  [
+   539.4,
+   "ChatGPT today. You can access it for"
+  ],
+  [
+   541.7,
+   "free using the link in the description"
+  ],
+  [
+   543.8,
+   "below. Thanks to HubSpot for sponsoring"
+  ],
+  [
+   546.1,
+   "this video. All right, next let's see"
+  ],
+  [
+   548.2,
+   "how good it is at making music. So,"
+  ],
+  [
+   550.2,
+   "here's my prompt. Make a DAW interface"
+  ],
+  [
+   553.2,
+   "with these instruments. For each"
+  ],
+  [
+   555.0,
+   "instrument, there should be a piano roll"
+  ],
+  [
+   556.6,
+   "interface where I can drag and drop"
+  ],
+  [
+   558.3,
+   "notes on the timeline. Each track should"
+  ],
+  [
+   560.2,
+   "have pan, volume, and other standard"
+  ],
+  [
+   562.3,
+   "settings. Add play, pause, and other"
+  ],
+  [
+   564.2,
+   "settings. Put everything in a standalone"
+  ],
+  [
+   566.0,
+   "HTML file. Make sure it loads"
+  ],
+  [
+   568.1,
+   "efficiently on a regular web browser."
+  ],
+  [
+   570.3,
+   "And then, by default, show a powerful"
+  ],
+  [
+   572.2,
+   "expressive 32-bar song. Include effects"
+  ],
+  [
+   575.8,
+   "automation, panning, and make sure"
+  ],
+  [
+   577.3,
+   "everything is mastered well. Again, I'm"
+  ],
+  [
+   579.3,
+   "going to set this to 5.6 so ultra and"
+  ],
+  [
+   582.8,
+   "then press run. All right, so it worked"
+  ],
+  [
+   584.6,
+   "for 11 minutes, but when I tested it, it"
+  ],
+  [
+   586.9,
+   "kind of sounded robotic without much"
+  ],
+  [
+   588.7,
+   "variation, so I wrote add more variation"
+  ],
+  [
+   591.4,
+   "and creativity. You can add more"
+  ],
+  [
+   593.0,
+   "instruments if necessary. Add risers and"
+  ],
+  [
+   595.6,
+   "drops, add volume and effects automation"
+  ],
+  [
+   598.0,
+   "for the tracks, add more width, make it"
+  ],
+  [
+   600.2,
+   "sound amazing. So, it worked for an"
+  ],
+  [
+   602.2,
+   "additional 12 minutes and here's the"
+  ],
+  [
+   604.0,
+   "final result."
+  ],
+  [
+   609.2,
+   ">> [music]"
+  ],
+  [
+   617.7,
+   "[music]"
+  ],
+  [
+   624.9,
+   "[music]"
+  ],
+  [
+   630.1,
+   "[music]"
+  ],
+  [
+   646.5,
+   "[music]"
+  ],
+  [
+   659.6,
+   "[music]"
+  ],
+  [
+   666.8,
+   "[music]"
+  ],
+  [
+   671.9,
+   ">> So, it just keeps looping after that,"
+  ],
+  [
+   673.6,
+   "but overall not bad for just two"
+  ],
+  [
+   675.4,
+   "prompts. It was able to add some really"
+  ],
+  [
+   677.6,
+   "cool transitions like risers and symbols"
+  ],
+  [
+   680.0,
+   "and drops. It's able to include and"
+  ],
+  [
+   682.6,
+   "orchestrate all these instruments"
+  ],
+  [
+   684.4,
+   "together into one fairly coherent song."
+  ],
+  [
+   687.2,
+   "It's not going to win a Grammy. It still"
+  ],
+  [
+   689.0,
+   "doesn't sound like a professional"
+  ],
+  [
+   690.8,
+   "human-made track, but it does seem to be"
+  ],
+  [
+   693.3,
+   "better than what I got from the other"
+  ],
+  [
+   694.8,
+   "Frontier models. Next, let's see how"
+  ],
+  [
+   697.0,
+   "good it is at rendering 3D scenes. So,"
+  ],
+  [
+   699.8,
+   "I'm going to upload this image. It's a"
+  ],
+  [
+   702.0,
+   "pretty complicated image with a ton of"
+  ],
+  [
+   703.8,
+   "different elements. And then for the"
+  ],
+  [
+   705.2,
+   "prompt, I just wrote create a beautiful"
+  ],
+  [
+   707.7,
+   "3D animated scene from this image, use a"
+  ],
+  [
+   710.1,
+   "single HTML file. And that's pretty much"
+  ],
+  [
+   712.3,
+   "it. So, it worked for 11 minutes, and"
+  ],
+  [
+   715.1,
+   "afterwards, it did give me a simple"
+  ],
+  [
+   717.1,
+   "render. However, it was quite simple and"
+  ],
+  [
+   719.5,
+   "not really detailed. So, I wrote add"
+  ],
+  [
+   721.6,
+   "more details and make it look exactly"
+  ],
+  [
+   723.7,
+   "like the reference image. And"
+  ],
+  [
+   725.4,
+   "afterwards, here is our result. As you"
+  ],
+  [
+   727.5,
+   "can see, it doesn't look exactly like"
+  ],
+  [
+   729.7,
+   "the reference image. The tables and the"
+  ],
+  [
+   731.7,
+   "chairs and the walls aren't really in"
+  ],
+  [
+   733.8,
+   "the right place. But again, this is a"
+  ],
+  [
+   735.6,
+   "really tricky image, and none of the"
+  ],
+  [
+   737.6,
+   "other top models, including Claude"
+  ],
+  [
+   739.5,
+   "Fable, were able to get this completely"
+  ],
+  [
+   741.8,
+   "correct. What I do like about this is"
+  ],
+  [
+   743.6,
+   "that all the objects are very coherent"
+  ],
+  [
+   746.0,
+   "from the start, such as the legs of the"
+  ],
+  [
+   747.8,
+   "chairs and the tables, plus the screens"
+  ],
+  [
+   749.8,
+   "and the keyboards. Most of the objects"
+  ],
+  [
+   751.5,
+   "do look coherent. Next, let's see how"
+  ],
+  [
+   754.1,
+   "good it is at making math animations."
+  ],
+  [
+   756.4,
+   "Here, the prompt is create a beautiful"
+  ],
+  [
+   758.1,
+   "Manim animation where Fourier epicycles"
+  ],
+  [
+   760.6,
+   "draw a butterfly, etc., etc. Save the"
+  ],
+  [
+   763.4,
+   "output as MP4. Now, for those of you who"
+  ],
+  [
+   766.2,
+   "don't know, Manim is basically a tool to"
+  ],
+  [
+   768.4,
+   "create math animations, but I don't even"
+  ],
+  [
+   770.5,
+   "have this installed yet. It needs to"
+  ],
+  [
+   772.5,
+   "search for the Manim GitHub repo and"
+  ],
+  [
+   774.8,
+   "figure out how to install this in my"
+  ],
+  [
+   776.6,
+   "folder and run it. Anyways, let's click"
+  ],
+  [
+   779.1,
+   "run. Now, it Again, 5.6 Sol is super"
+  ],
+  [
+   781.8,
+   "slow, so it worked for 19 minutes. It"
+  ],
+  [
+   784.9,
+   "did output a video file of the"
+  ],
+  [
+   786.8,
+   "animation, but the butterfly looked way"
+  ],
+  [
+   789.1,
+   "too simple, so I prompted it further to"
+  ],
+  [
+   791.5,
+   "make it look better and even more"
+  ],
+  [
+   793.1,
+   "complicated. But the butterfly still"
+  ],
+  [
+   794.8,
+   "looked pretty ugly, so I wrote make the"
+  ],
+  [
+   796.6,
+   "markings on the butterfly even more"
+  ],
+  [
+   798.3,
+   "beautiful and accurate. And then it"
+  ],
+  [
+   800.6,
+   "worked for an additional 17 minutes, and"
+  ],
+  [
+   802.9,
+   "here is our final animation. And as you"
+  ],
+  [
+   805.5,
+   "can see, this animation is really"
+  ],
+  [
+   807.2,
+   "complex. It contains a ton of these"
+  ],
+  [
+   809.8,
+   "Fourier circles connected together in"
+  ],
+  [
+   812.4,
+   "order to draw this really complex"
+  ],
+  [
+   814.4,
+   "butterfly shape. I did the same test"
+  ],
+  [
+   816.6,
+   "with the open-source GLM 5.2, but the"
+  ],
+  [
+   819.6,
+   "animation from GPT 5.6 does look a bit"
+  ],
+  [
+   822.6,
+   "better. I especially like the outlines"
+  ],
+  [
+   824.5,
+   "on the butterfly wings. So, those are"
+  ],
+  [
+   826.5,
+   "some tests on the Codex desktop app, but"
+  ],
+  [
+   830.0,
+   "you can also use the new GPT 5.6"
+  ],
+  [
+   832.5,
+   "directly on the online chat GPT. So, in"
+  ],
+  [
+   835.0,
+   "the model drop-down, you should see a"
+  ],
+  [
+   837.0,
+   "version of GPT 5.6 depending on which"
+  ],
+  [
+   840.0,
+   "plan you have. Since I'm on the pro"
+  ],
+  [
+   841.9,
+   "plan, I do have access to 5.6 soul. And"
+  ],
+  [
+   844.9,
+   "for intelligence, I can select all the"
+  ],
+  [
+   846.9,
+   "way up to pro level, which is the"
+  ],
+  [
+   848.6,
+   "highest. In my next test, let's see if"
+  ],
+  [
+   850.7,
+   "it can identify cancer. So, I'm going to"
+  ],
+  [
+   852.9,
+   "paste in this image of six different"
+  ],
+  [
+   855.2,
+   "scans and then ask it to identify the"
+  ],
+  [
+   857.1,
+   "types of tumors in each of the six"
+  ],
+  [
+   859.0,
+   "images, if any. Let's press generate and"
+  ],
+  [
+   861.6,
+   "see if it can get this correct. All"
+  ],
+  [
+   863.6,
+   "right, so it thought for 18 minutes, and"
+  ],
+  [
+   866.4,
+   "here is its answer. For all scans in the"
+  ],
+  [
+   868.6,
+   "top row, it just identified them as"
+  ],
+  [
+   870.6,
+   "hemorrhages and not tumors, which is not"
+  ],
+  [
+   873.1,
+   "correct. All images here actually"
+  ],
+  [
+   875.0,
+   "contain a type of tumor. And then for"
+  ],
+  [
+   876.9,
+   "bottom center, it identified this as"
+  ],
+  [
+   879.5,
+   "craniopharyngioma, which is also not"
+  ],
+  [
+   881.9,
+   "correct. And then for the bottom right,"
+  ],
+  [
+   883.6,
+   "it also said this is not a tumor, which"
+  ],
+  [
+   885.9,
+   "is wrong. It completely failed this"
+  ],
+  [
+   887.5,
+   "test. However, I still appreciate that"
+  ],
+  [
+   889.7,
+   "it actually tried to answer this,"
+  ],
+  [
+   891.3,
+   "whereas for Claude Fable, it will just"
+  ],
+  [
+   893.4,
+   "outright refuse to answer any"
+  ],
+  [
+   895.4,
+   "biology-related questions. All right,"
+  ],
+  [
+   897.4,
+   "it's time for your favorite test,"
+  ],
+  [
+   899.6,
+   "finding the frog. So, I'm going to"
+  ],
+  [
+   901.9,
+   "upload this image, and there's a frog"
+  ],
+  [
+   904.4,
+   "hidden somewhere in this image. Now, I'm"
+  ],
+  [
+   906.5,
+   "not even going to say that there's a"
+  ],
+  [
+   908.0,
+   "frog in this image. I'm going to ask GPT"
+  ],
+  [
+   911.0,
+   "if there's any animal in this image, and"
+  ],
+  [
+   913.0,
+   "if so, identify it and circle it. Again,"
+  ],
+  [
+   915.7,
+   "I'm going to use 5.6 and then pro. Let's"
+  ],
+  [
+   918.6,
+   "see if it can get this correct. All"
+  ],
+  [
+   920.2,
+   "right, so it worked for 13 minutes and"
+  ],
+  [
+   923.0,
+   "it said yes, there is a camouflaged frog"
+  ],
+  [
+   926.2,
+   "near the left edge of the image. I"
+  ],
+  [
+   928.2,
+   "circled it in red. Now, if I click on"
+  ],
+  [
+   930.5,
+   "viewed the circled animal, it circled"
+  ],
+  [
+   932.9,
+   "the frog here, which is not correct. So,"
+  ],
+  [
+   935.2,
+   "unfortunately, it failed the frog test."
+  ],
+  [
+   937.8,
+   "Note that Claude Fable 5 is the only"
+  ],
+  [
+   940.3,
+   "model so far that was able to"
+  ],
+  [
+   942.0,
+   "successfully find the frog. I'm actually"
+  ],
+  [
+   944.2,
+   "surprised that GPT-5.6 couldn't find it"
+  ],
+  [
+   947.3,
+   "because it should have better vision"
+  ],
+  [
+   948.8,
+   "capabilities than Claude Fable. Now,"
+  ],
+  [
+   950.6,
+   "let's be nice to it and give it a second"
+  ],
+  [
+   952.6,
+   "chance. This time, I'm going to upload"
+  ],
+  [
+   954.7,
+   "this image and there's an animal hidden"
+  ],
+  [
+   956.8,
+   "somewhere in this image. And then I'm"
+  ],
+  [
+   958.7,
+   "going to write the same prompt, is there"
+  ],
+  [
+   960.2,
+   "any animal in this image? If so,"
+  ],
+  [
+   962.1,
+   "identify it and circle it. All right,"
+  ],
+  [
+   964.2,
+   "for this prompt, it took a ridiculously"
+  ],
+  [
+   966.7,
+   "long time. It worked for 27 minutes and"
+  ],
+  [
+   969.9,
+   "it identified that there's a"
+  ],
+  [
+   971.2,
+   "well-camouflaged toad near the center of"
+  ],
+  [
+   973.6,
+   "the image. Now, actually, where it's"
+  ],
+  [
+   975.5,
+   "circled is correct, but this is"
+  ],
+  [
+   977.6,
+   "definitely not a toad. So, it only got"
+  ],
+  [
+   979.8,
+   "it half correct. All right, next, let's"
+  ],
+  [
+   981.8,
+   "also test its ability to do deep"
+  ],
+  [
+   983.5,
+   "research. So, here's my prompt, describe"
+  ],
+  [
+   986.0,
+   "the molecular drivers of this type of"
+  ],
+  [
+   988.3,
+   "leukemia, include relevant tables and"
+  ],
+  [
+   990.7,
+   "visualizations. So, a very deep and"
+  ],
+  [
+   992.6,
+   "technical medical research report. Let's"
+  ],
+  [
+   995.2,
+   "see its response. So, this worked for 31"
+  ],
+  [
+   997.7,
+   "minutes and here is what we got. Here it"
+  ],
+  [
+   1000.1,
+   "gives me a nice table on some molecular"
+  ],
+  [
+   1002.6,
+   "response terminology. Everything has"
+  ],
+  [
+   1004.8,
+   "relevant citations. Next, it talks about"
+  ],
+  [
+   1007.1,
+   "molecular drivers of this leukemia with"
+  ],
+  [
+   1009.7,
+   "a very thorough table. It even gives me"
+  ],
+  [
+   1011.8,
+   "a nice flowchart. Here's another"
+  ],
+  [
+   1013.4,
+   "flowchart. And then next section is"
+  ],
+  [
+   1015.5,
+   "evolution of targeted therapy. Again,"
+  ],
+  [
+   1018.0,
+   "very thorough and comprehensive. The"
+  ],
+  [
+   1020.0,
+   "thing I like about ChatGPT is it doesn't"
+  ],
+  [
+   1022.4,
+   "ramble on and on like Gemini. It's very"
+  ],
+  [
+   1024.6,
+   "short and concise and it only answers"
+  ],
+  [
+   1026.7,
+   "exactly what you ask it. And then here"
+  ],
+  [
+   1029.0,
+   "is section three, resistance mechanisms,"
+  ],
+  [
+   1031.3,
+   "again with a very nice table jam-packed"
+  ],
+  [
+   1033.8,
+   "with a ton of very useful information."
+  ],
+  [
+   1036.0,
+   "And then afterwards, longitudinal"
+  ],
+  [
+   1037.8,
+   "outcomes. Here are some frontline"
+  ],
+  [
+   1039.9,
+   "studies. Again, a very nice table"
+  ],
+  [
+   1041.9,
+   "breaking down the specs and results of"
+  ],
+  [
+   1044.2,
+   "all these different studies, plus some"
+  ],
+  [
+   1046.2,
+   "additional figures. And then afterwards,"
+  ],
+  [
+   1048.5,
+   "the next section is third generation and"
+  ],
+  [
+   1050.4,
+   "later line longitudinal outcomes, again"
+  ],
+  [
+   1052.8,
+   "with a very thorough table. And then"
+  ],
+  [
+   1054.8,
+   "finally, it ends with some overall"
+  ],
+  [
+   1056.6,
+   "conclusions. Now, when you open up"
+  ],
+  [
+   1058.8,
+   "ChatGPT today, you might have noticed a"
+  ],
+  [
+   1061.0,
+   "new tab called work. This is actually"
+  ],
+  [
+   1063.1,
+   "super powerful. This lets you use GPT"
+  ],
+  [
+   1065.4,
+   "more like an agent rather than just a"
+  ],
+  [
+   1067.4,
+   "regular chat interface where it answers"
+  ],
+  [
+   1069.6,
+   "simple questions. So, with work, you can"
+  ],
+  [
+   1071.5,
+   "link to your files and folders in"
+  ],
+  [
+   1073.8,
+   "various platforms like Slack, GitHub,"
+  ],
+  [
+   1076.0,
+   "Google Drive, Google Workspace, etc. And"
+  ],
+  [
+   1078.4,
+   "you can get an agent to work on these"
+  ],
+  [
+   1080.2,
+   "files or carry out a workflow"
+  ],
+  [
+   1082.0,
+   "autonomously. This is great for like"
+  ],
+  [
+   1084.0,
+   "creating presentations or spreadsheets,"
+  ],
+  [
+   1086.3,
+   "analyzing data, synthesizing"
+  ],
+  [
+   1087.9,
+   "information, etc. Now, it's a bit beyond"
+  ],
+  [
+   1090.2,
+   "the scope of this tutorial, but let's"
+  ],
+  [
+   1091.8,
+   "just do a quick example where I get it"
+  ],
+  [
+   1094.2,
+   "to fetch the Q1 2026 earnings reports"
+  ],
+  [
+   1096.9,
+   "from Alphabet, Nvidia, and Amazon and"
+  ],
+  [
+   1099.4,
+   "create a slideshow comparing their"
+  ],
+  [
+   1101.2,
+   "financials and future outlook. And then,"
+  ],
+  [
+   1103.5,
+   "I'm going to set this to 5.6 Soul Ultra"
+  ],
+  [
+   1107.3,
+   "and then press run. It worked for 26"
+  ],
+  [
+   1109.8,
+   "minutes. Again, 5.6 Soul, especially the"
+  ],
+  [
+   1112.5,
+   "extra high or ultra modes, are"
+  ],
+  [
+   1114.0,
+   "incredibly slow, but they get the work"
+  ],
+  [
+   1116.4,
+   "done. After all this research and data"
+  ],
+  [
+   1118.8,
+   "synthesis, it gives me this final"
+  ],
+  [
+   1121.0,
+   "presentation. So, let me pull this up."
+  ],
+  [
+   1123.1,
+   "And as you can see, this is very"
+  ],
+  [
+   1125.0,
+   "comprehensive. Here's the revenue growth"
+  ],
+  [
+   1127.0,
+   "and operating margin for all three"
+  ],
+  [
+   1128.7,
+   "companies. And then, here's the next"
+  ],
+  [
+   1130.5,
+   "slide. Here are some additional metrics"
+  ],
+  [
+   1133.0,
+   "for all three companies. Here is"
+  ],
+  [
+   1134.8,
+   "investment gains, then CAPEX. Just from"
+  ],
+  [
+   1137.4,
+   "an initial scan of this, the data and"
+  ],
+  [
+   1139.4,
+   "conclusions that it draws from this are"
+  ],
+  [
+   1141.5,
+   "actually very insightful. Here, you can"
+  ],
+  [
+   1143.3,
+   "see it deep diving into Alphabet's"
+  ],
+  [
+   1145.2,
+   "financials. And then, here's a deep dive"
+  ],
+  [
+   1147.2,
+   "on Amazon. And then finally, Nvidia. And"
+  ],
+  [
+   1149.6,
+   "then, here's the forward outlook for all"
+  ],
+  [
+   1151.6,
+   "three companies. Very interesting"
+  ],
+  [
+   1153.7,
+   "insights and conclusions. So, that's the"
+  ],
+  [
+   1156.0,
+   "full presentation. As you can see, it"
+  ],
+  [
+   1157.9,
+   "looks very professional. All right, next"
+  ],
+  [
+   1159.8,
+   "let's go over some specs, performance,"
+  ],
+  [
+   1162.0,
+   "and benchmarks. Now, as with most"
+  ],
+  [
+   1163.8,
+   "frontier models out there, this is"
+  ],
+  [
+   1165.5,
+   "especially designed for agentic coding"
+  ],
+  [
+   1167.6,
+   "and reasoning and autonomously doing"
+  ],
+  [
+   1169.7,
+   "some really long horizon tasks that"
+  ],
+  [
+   1171.8,
+   "require multiple steps or hours of work."
+  ],
+  [
+   1174.6,
+   "This can keep working and working for"
+  ],
+  [
+   1176.4,
+   "hours until it achieves your specified"
+  ],
+  [
+   1178.8,
+   "goal. And if you look at this agent's"
+  ],
+  [
+   1180.8,
+   "last exam benchmark, and this is a"
+  ],
+  [
+   1182.7,
+   "benchmark that tests an AI model's"
+  ],
+  [
+   1184.9,
+   "ability to perform some really long"
+  ],
+  [
+   1187.1,
+   "professional work tasks. As you can see,"
+  ],
+  [
+   1189.6,
+   "the largest GPT-5.6 Soul was not only"
+  ],
+  [
+   1193.0,
+   "able to achieve the highest score, but"
+  ],
+  [
+   1195.2,
+   "also at a much cheaper price point"
+  ],
+  [
+   1197.2,
+   "compared to Claude Opus and Claude"
+  ],
+  [
+   1199.5,
+   "Fable, which is all the way down here."
+  ],
+  [
+   1201.7,
+   "This is incredibly expensive and not"
+  ],
+  [
+   1203.6,
+   "even as performant. And similarly, if"
+  ],
+  [
+   1205.7,
+   "you look at this agentic coding"
+  ],
+  [
+   1207.4,
+   "benchmark, you can see that the largest"
+  ],
+  [
+   1209.9,
+   "GPT-5.6 Soul at max level or even just"
+  ],
+  [
+   1213.2,
+   "the extra high level is still able to"
+  ],
+  [
+   1215.3,
+   "outperform Claude Fable, which is over"
+  ],
+  [
+   1217.7,
+   "here. Not only is Claude Fable less"
+  ],
+  [
+   1220.3,
+   "performant, but also more expensive. In"
+  ],
+  [
+   1222.7,
+   "terms of this benchmark, GeneBench,"
+  ],
+  [
+   1224.5,
+   "which tests the model's ability on long"
+  ],
+  [
+   1226.2,
+   "horizon genomics tasks, you can see that"
+  ],
+  [
+   1228.4,
+   "GPT-5.6 Soul by far outperforms Claude"
+  ],
+  [
+   1232.2,
+   "Opus 4.8. And keep in mind, Fable is not"
+  ],
+  [
+   1234.9,
+   "on here because if you've watched my"
+  ],
+  [
+   1237.0,
+   "previous review on Claude Fable, it just"
+  ],
+  [
+   1239.2,
+   "outright refuses to answer any biology"
+  ],
+  [
+   1241.8,
+   "or cybersecurity related questions. It"
+  ],
+  [
+   1244.2,
+   "has like really strict guardrails. So,"
+  ],
+  [
+   1246.2,
+   "it's pretty nerfed. Whereas, you don't"
+  ],
+  [
+   1248.0,
+   "really get such nerfing with GPT-5.6."
+  ],
+  [
+   1250.7,
+   "So, especially if you need a frontier"
+  ],
+  [
+   1252.3,
+   "model in like biology, GPT-5.6 is"
+  ],
+  [
+   1255.3,
+   "currently the best option. The crazy"
+  ],
+  [
+   1257.0,
+   "thing is here it says GPT-5.6 was used"
+  ],
+  [
+   1259.9,
+   "to accelerate OpenAI's internal"
+  ],
+  [
+   1262.0,
+   "research. They use it across the"
+  ],
+  [
+   1263.8,
+   "development loop. And as a result, it"
+  ],
+  [
+   1265.9,
+   "really helps accelerate their R&D. This"
+  ],
+  [
+   1268.4,
+   "is not surprising. Open AI and probably"
+  ],
+  [
+   1270.4,
+   "the other frontier AI labs already have"
+  ],
+  [
+   1272.5,
+   "a form of recursive R&D loop where they"
+  ],
+  [
+   1275.3,
+   "just get the current generation of AI"
+  ],
+  [
+   1277.0,
+   "models to help develop, design, and"
+  ],
+  [
+   1279.5,
+   "create the next generation of AI models."
+  ],
+  [
+   1281.9,
+   "And this process is only going to"
+  ],
+  [
+   1283.6,
+   "accelerate more and more. Now, if you"
+  ],
+  [
+   1285.3,
+   "look at an independent leaderboard"
+  ],
+  [
+   1286.8,
+   "called Artificial Analysis, you can see"
+  ],
+  [
+   1288.6,
+   "that interestingly, GPT 5.6 Soul Max is"
+  ],
+  [
+   1291.9,
+   "still one point behind Claude Fable 5."
+  ],
+  [
+   1294.8,
+   "However, if you look at the average"
+  ],
+  [
+   1296.3,
+   "price, it is way less expensive than"
+  ],
+  [
+   1299.1,
+   "Claude Fable, like less than half the"
+  ],
+  [
+   1301.0,
+   "price. So, this is way more"
+  ],
+  [
+   1302.3,
+   "cost-efficient compared to Claude Fable."
+  ],
+  [
+   1304.5,
+   "Now, here's a really important metric,"
+  ],
+  [
+   1306.6,
+   "which is the Omniscience hallucination"
+  ],
+  [
+   1308.3,
+   "rate. This measures how often the model"
+  ],
+  [
+   1310.7,
+   "hallucinates. And as you can see, GPT"
+  ],
+  [
+   1312.9,
+   "5.6 Soul Max is all the way over here at"
+  ],
+  [
+   1316.1,
+   "89%. So, this hallucinates way more"
+  ],
+  [
+   1318.9,
+   "often compared to Claude Fable, which is"
+  ],
+  [
+   1321.2,
+   "only 55% and open-source GLM 5.2, which"
+  ],
+  [
+   1324.7,
+   "is only 28%. Now, this 89% doesn't mean"
+  ],
+  [
+   1328.6,
+   "that it hallucinates 89% of the time on"
+  ],
+  [
+   1330.9,
+   "average. This only means it hallucinates"
+  ],
+  [
+   1333.2,
+   "89% of the questions from this"
+  ],
+  [
+   1335.2,
+   "benchmark. Just in, we also have the"
+  ],
+  [
+   1337.4,
+   "official results from this other"
+  ],
+  [
+   1339.4,
+   "leaderboard called Deep We. This is"
+  ],
+  [
+   1341.3,
+   "quite an accurate measure of how good an"
+  ],
+  [
+   1343.2,
+   "AI model is at long horizon software"
+  ],
+  [
+   1345.5,
+   "engineering tasks. And if you scroll"
+  ],
+  [
+   1347.3,
+   "down, as you can see, GPT 5.6 Soul Max"
+  ],
+  [
+   1350.9,
+   "even beats Claude Fable 5. It's"
+  ],
+  [
+   1353.0,
+   "currently ranked number one in this Deep"
+  ],
+  [
+   1355.0,
+   "We leaderboard. However, keep in mind"
+  ],
+  [
+   1356.8,
+   "that the confidence intervals still"
+  ],
+  [
+   1358.9,
+   "overlap Claude Fable 5, so it's not"
+  ],
+  [
+   1361.5,
+   "technically a significant difference."
+  ],
+  [
+   1363.8,
+   "However, you can see that the average"
+  ],
+  [
+   1365.4,
+   "cost and the output tokens are way lower"
+  ],
+  [
+   1368.2,
+   "than Claude Fable 5. So, not only is"
+  ],
+  [
+   1370.5,
+   "this more performant, but it also is a"
+  ],
+  [
+   1372.6,
+   "lot more efficient. And if you look at"
+  ],
+  [
+   1374.4,
+   "this Arc AGI 2 leaderboard, you can see"
+  ],
+  [
+   1377.0,
+   "that GPT 5.6 also outperforms Claude"
+  ],
+  [
+   1380.4,
+   "Opus, which is all the way down here."
+  ],
+  [
+   1382.3,
+   "Not only is this more performant, but"
+  ],
+  [
+   1384.3,
+   "also cheaper than the Claude models."
+  ],
+  [
+   1386.8,
+   "Now, if you're not familiar with"
+  ],
+  [
+   1388.1,
+   "Arc-Agi-2, this basically tests an AI"
+  ],
+  [
+   1390.4,
+   "model's ability to solve these visual"
+  ],
+  [
+   1392.9,
+   "puzzles. For example, it's first given a"
+  ],
+  [
+   1394.9,
+   "question and answer pair. So, in this"
+  ],
+  [
+   1396.8,
+   "example, the answer is you need to color"
+  ],
+  [
+   1398.8,
+   "these blobs based on how many holes it"
+  ],
+  [
+   1400.8,
+   "has. Well, the AI has to kind of figure"
+  ],
+  [
+   1402.8,
+   "this out or learn this on the fly and"
+  ],
+  [
+   1405.4,
+   "then apply this new pattern in its"
+  ],
+  [
+   1407.3,
+   "response. It's actually really hard for"
+  ],
+  [
+   1409.7,
+   "current AI models to do this because"
+  ],
+  [
+   1411.5,
+   "once they're finished training, their"
+  ],
+  [
+   1413.4,
+   "model weights are fixed. Technically"
+  ],
+  [
+   1415.5,
+   "speaking, they can't really learn new"
+  ],
+  [
+   1417.0,
+   "things after training. But apparently,"
+  ],
+  [
+   1418.9,
+   "for Arc-Agi-2, whopping 92.5%"
+  ],
+  [
+   1425.3,
+   "demonstrating its kind of emergent"
+  ],
+  [
+   1427.2,
+   "ability to learn new things on the fly,"
+  ],
+  [
+   1429.2,
+   "which is really important. Now, that's"
+  ],
+  [
+   1431.1,
+   "just Arc-Agi-2. If you look at"
+  ],
+  [
+   1433.2,
+   "Arc-Agi-3, which is even harder, you can"
+  ],
+  [
+   1435.5,
+   "see that the rest of the frontier"
+  ],
+  [
+   1437.0,
+   "models, including Opus and Gemini, are"
+  ],
+  [
+   1439.3,
+   "all the way down here at less than 1%."
+  ],
+  [
+   1442.2,
+   "But surprisingly, GPT-5.6 Soul Max"
+  ],
+  [
+   1445.4,
+   "scores almost 8%, which is really"
+  ],
+  [
+   1448.0,
+   "impressive. So, these models have a"
+  ],
+  [
+   1449.7,
+   "really strong emergent ability to learn"
+  ],
+  [
+   1452.4,
+   "new patterns or things on the fly. Now,"
+  ],
+  [
+   1454.7,
+   "if you look at Live Bench by Abacus AI,"
+  ],
+  [
+   1457.0,
+   "then you can see that the largest"
+  ],
+  [
+   1458.8,
+   "GPT-5.6 Soul at Max Effort does"
+  ],
+  [
+   1461.5,
+   "outperform Claude Fable 5, which is all"
+  ],
+  [
+   1464.0,
+   "the way in fourth place. It's"
+  ],
+  [
+   1465.6,
+   "particularly good in terms of reasoning,"
+  ],
+  [
+   1467.6,
+   "agent decoding, mathematics, and"
+  ],
+  [
+   1469.4,
+   "language. Finally, let's talk about"
+  ],
+  [
+   1471.4,
+   "where and how to use it. So, here it"
+  ],
+  [
+   1473.3,
+   "says they're rolling GPT-5.6 out in the"
+  ],
+  [
+   1475.6,
+   "next 24 hours on the online ChatGPT"
+  ],
+  [
+   1478.8,
+   "platform. Currently, only paid users can"
+  ],
+  [
+   1481.4,
+   "use GPT-5.6. But for ChatGPT Work and"
+  ],
+  [
+   1485.3,
+   "Codex, which you can download for free,"
+  ],
+  [
+   1487.4,
+   "note that even free users have access to"
+  ],
+  [
+   1489.8,
+   "GPT-5.6,"
+  ],
+  [
+   1491.3,
+   "but only the medium Terra model. Paid"
+  ],
+  [
+   1493.4,
+   "users have access to all three models,"
+  ],
+  [
+   1495.7,
+   "Soul, Terra, and Luna, and they can also"
+  ],
+  [
+   1497.8,
+   "set an effort for each. So, for example,"
+  ],
+  [
+   1500.2,
+   "for me, you can see that for each model,"
+  ],
+  [
+   1502.3,
+   "I can set the effort level all the way"
+  ],
+  [
+   1504.1,
+   "to Ultra. And currently, GPT 5.6 is also"
+  ],
+  [
+   1507.4,
+   "available via API. So, that sums up my"
+  ],
+  [
+   1509.8,
+   "review of GPT 5.6. This is definitely"
+  ],
+  [
+   1513.0,
+   "one of the smartest models you can use"
+  ],
+  [
+   1514.6,
+   "right now, and it's way more"
+  ],
+  [
+   1516.0,
+   "cost-efficient and faster than Claude"
+  ],
+  [
+   1518.6,
+   "Fable 5. It seems to require very"
+  ],
+  [
+   1520.9,
+   "minimal hand-holding. It can just get"
+  ],
+  [
+   1522.8,
+   "things done and work for hours and hours"
+  ],
+  [
+   1525.0,
+   "to achieve your goal. Let me know in the"
+  ],
+  [
+   1526.5,
+   "comments what you think of this. As"
+  ],
+  [
+   1528.2,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1530.5,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1533.4,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1535.4,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1537.4,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1539.7,
+   "just so much happening in the world of"
+  ],
+  [
+   1541.5,
+   "AI every week, I can't possibly cover"
+  ],
+  [
+   1543.9,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1546.4,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1548.7,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1551.4,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1553.7,
+   "that will be in the description below."
+  ],
+  [
+   1555.6,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1557.7,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GPT 5.6",
@@ -95,17 +2848,51 @@
    "start": 0,
    "end": 60,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "GPT-5.6 is here and this is an absolute beast. In this video, we're going to go over all the impressive things that it can do and where and how to use it and of course we're also going to go over its specs and performance against other competitor models. Let's jump right in. Thanks to HubSpot for sponsoring this video. All right, so just in OpenAI releases GPT-5.6. This is their latest most intelligent family of models. In fact, this consists of three different models. There's GPT-5.6 Soul which is the largest and most performant variant. This is also the most expensive. And then Terra is in the middle and then we have Luna which is the smallest model so it's the fastest but also less intelligent. First of all, it's important to note that for all these frontier models, they can already handle simple stuff like writing emails, summarizing things, writing essays, or doing research for you. So in this video, I'm not even going to show you such tests. It's way too easy. I'm going to push its limits on some much harder stuff. Now for this latest GPT-5.6, you could use this using the"
   },
   {
    "name": "Codex app",
    "links": [
     "https://developers.openai.com/codex/app"
    ],
-   "start": null,
-   "end": null,
+   "start": 70,
+   "end": 145,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "In fact, they've kind of redesigned the Codex app to just be called the ChatGPT desktop app. You can download this for free for whatever operating system you're using and it looks like this. It's pretty similar to the online ChatGPT, but with this you can basically get multiple agents to work on multiple files and folders on your computer at once. You can also save skills to be reused later or even schedule automations. So definitely give the Codex app a try. It's free for you to use. All right, let's start off with a really complex prompt already. I'm going to get it to make a web app where there's going to be an anime girl who can talk to me >> or which I can chat with using voice. There should be an anime girl who I can talk to use GPT image to make multiple images of this character with mouth movements so you can stitch them together into animations. And then here I got it to use Google's Gemini real-time voice model. So what I did was I just went to Google's AI studio and then clicked on real time and then I chose this one cuz it's a bit cheaper and then I'm going to choose this voice and then at the top here I simply click on get code and then I'm going to copy this and then paste the code in here for"
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797676186,
+  "results": [
+   {
+    "does": "GPT-5.6 is OpenAI's latest frontier model family with three variants — Soul, Terra, Luna — handling reasoning, writing, research, and complex tasks with more intelligence per token.",
+    "said": "Says GPT-5.6 is 'an absolute beast' — OpenAI's latest most intelligent family with three variants: Soul (largest, most performant, most expensive), Terra (middle), Luna (smallest, fastest, less intelligent). Says it already handles emails, essays, research easily, so he'll push limits on harder tasks.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "frontier model",
+     "reasoning",
+     "text generation",
+     "writing",
+     "research"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "The ChatGPT desktop app (formerly Codex app) runs multiple agents on your computer's files and folders in parallel, with skills, browser/desktop apps, plugins, and scheduled tasks.",
+    "said": "Says OpenAI redesigned the Codex app into the free ChatGPT desktop app: multiple agents work on files and folders at once, skills saved, automations scheduled. Shows a demo building a web app with an anime girl using GPT image mouth-movement images plus Gemini real-time voice.",
+    "category": "Agents & Automation",
+    "tags": [
+     "agents",
+     "automation",
+     "desktop app",
+     "coding",
+     "scheduling",
+     "file management"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

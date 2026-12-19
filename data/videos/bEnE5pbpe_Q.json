@@ -79,8 +79,3265 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/bEnE5pbpe_Q/hqdefault.jpg",
  "view_count": 334081,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "Guys, this is pretty crazy. Open-source"
+  ],
+  [
+   2.2,
+   "AI is no longer a few months behind the"
+  ],
+  [
+   4.2,
+   "closed frontier models. Today, we have a"
+  ],
+  [
+   6.2,
+   "new open-source model which is just as"
+  ],
+  [
+   8.5,
+   "good. So, Moonshot AI just released"
+  ],
+  [
+   10.9,
+   "their latest model, Kimmy K3. It's a"
+  ],
+  [
+   13.6,
+   "massive open-source model and get this,"
+  ],
+  [
+   16.5,
+   "it's right up there among the best"
+  ],
+  [
+   19.0,
+   "closed models out there including GPT"
+  ],
+  [
+   21.8,
+   "5.6 and Claude Fable. Like, this is"
+  ],
+  [
+   24.6,
+   "ridiculously intelligent and performant."
+  ],
+  [
+   27.7,
+   "In this video, we're going to go over"
+  ],
+  [
+   29.0,
+   "all the impressive things it can do and"
+  ],
+  [
+   30.9,
+   "of course I'm going to show you where"
+  ],
+  [
+   32.3,
+   "and how to use it. Plus, we're going to"
+  ],
+  [
+   33.8,
+   "go over its cost, specs, benchmarks, and"
+  ],
+  [
+   36.4,
+   "performance against other AI models."
+  ],
+  [
+   38.7,
+   "Let's jump right in. First of all, it's"
+  ],
+  [
+   40.9,
+   "important to note that all the top AI"
+  ],
+  [
+   42.5,
+   "models can already do simple stuff like"
+  ],
+  [
+   44.8,
+   "helping you summarize things, take"
+  ],
+  [
+   46.4,
+   "notes, reply to emails, writing essays,"
+  ],
+  [
+   48.7,
+   "etc. So, instead, what we're going to"
+  ],
+  [
+   50.2,
+   "test are some much harder prompts that"
+  ],
+  [
+   52.4,
+   "require like multiple skills, workflows,"
+  ],
+  [
+   54.7,
+   "tools. I'm going to test the hell out of"
+  ],
+  [
+   56.3,
+   "it on much trickier prompts. Now, there"
+  ],
+  [
+   58.6,
+   "are various places you can use Kimmy K3."
+  ],
+  [
+   61.3,
+   "For example, you can just use it"
+  ],
+  [
+   62.8,
+   "directly on their online chat interface."
+  ],
+  [
+   65.2,
+   "But, if you use it this way, you're not"
+  ],
+  [
+   66.8,
+   "really unlocking its full potential."
+  ],
+  [
+   68.6,
+   "That's because this is designed for"
+  ],
+  [
+   70.4,
+   "multi-step long horizon agentic"
+  ],
+  [
+   72.2,
+   "workflows. So, basically, tasks where it"
+  ],
+  [
+   74.6,
+   "can autonomously use tools and keep"
+  ],
+  [
+   76.5,
+   "doing stuff for multiple steps until it"
+  ],
+  [
+   78.6,
+   "achieves your goal. So, actually, a"
+  ],
+  [
+   80.2,
+   "better way to use Kimmy K3 and all the"
+  ],
+  [
+   82.4,
+   "frontier models is to use it through an"
+  ],
+  [
+   84.6,
+   "agentic harness. Now, you could link"
+  ],
+  [
+   86.5,
+   "this to Claude Code or Codex or what I"
+  ],
+  [
+   89.0,
+   "like to use is their native harness"
+  ],
+  [
+   90.9,
+   "called Kimmy Code. And with this, you"
+  ],
+  [
+   92.9,
+   "can basically use Kimmy as an agent to"
+  ],
+  [
+   95.0,
+   "work on multiple projects at once. And"
+  ],
+  [
+   97.3,
+   "each project can contain multiple files"
+  ],
+  [
+   99.7,
+   "and folders as you can see here, which"
+  ],
+  [
+   101.5,
+   "persist locally. And with this way, you"
+  ],
+  [
+   103.2,
+   "can basically have an army of agents"
+  ],
+  [
+   104.8,
+   "working on different projects at the"
+  ],
+  [
+   106.2,
+   "same time. Now, currently, you can use"
+  ],
+  [
+   108.0,
+   "Kimmy Code using the terminal, which"
+  ],
+  [
+   109.6,
+   "looks like this, which I don't really"
+  ],
+  [
+   111.1,
+   "like. So, what I like to do is use it"
+  ],
+  [
+   113.1,
+   "through an IDE like VS Code. So, it's"
+  ],
+  [
+   115.6,
+   "super easy to install. All you need to"
+  ],
+  [
+   117.6,
+   "do is go to VS Code and then click on"
+  ],
+  [
+   119.8,
+   "extensions and then at the top here type"
+  ],
+  [
+   121.9,
+   "in Kimiko and you should see Kimiko. So,"
+  ],
+  [
+   124.7,
+   "simply click on this and then click"
+  ],
+  [
+   126.7,
+   "install over here. So, afterwards you"
+  ],
+  [
+   129.0,
+   "should see this Kimiko button. So, once"
+  ],
+  [
+   131.3,
+   "you click on that you can open any"
+  ],
+  [
+   132.7,
+   "folder and then down here is where you"
+  ],
+  [
+   134.6,
+   "can chat with Kimiko. If this is too"
+  ],
+  [
+   136.6,
+   "squashed for you, you can also expand"
+  ],
+  [
+   138.6,
+   "the chat like this or click on this"
+  ],
+  [
+   140.5,
+   "button to expand it to full width. Now,"
+  ],
+  [
+   143.2,
+   "down here is where you can select K3"
+  ],
+  [
+   146.2,
+   "model and then here is where you can"
+  ],
+  [
+   148.1,
+   "select the thinking mode. And then you"
+  ],
+  [
+   149.8,
+   "can also click on this button to enter"
+  ],
+  [
+   151.5,
+   "plan mode. So, this will just plan out"
+  ],
+  [
+   153.6,
+   "its strategy and not execute anything."
+  ],
+  [
+   155.8,
+   "So, that's basically how Kimiko works."
+  ],
+  [
+   157.9,
+   "Let's start off with a really tricky"
+  ],
+  [
+   159.5,
+   "prompt already. Let's get it to simulate"
+  ],
+  [
+   161.4,
+   "liquid splashes with adjustable gravity"
+  ],
+  [
+   163.8,
+   "and light settings. And to make this"
+  ],
+  [
+   165.6,
+   "even more complicated, allow me to"
+  ],
+  [
+   167.6,
+   "control movements using hand tracking"
+  ],
+  [
+   169.8,
+   "via webcam. Put everything in a"
+  ],
+  [
+   171.6,
+   "standalone HTML file and the most"
+  ],
+  [
+   174.0,
+   "important part is do not use 3.js or any"
+  ],
+  [
+   177.5,
+   "external libraries. I want to test its"
+  ],
+  [
+   179.8,
+   "physics understanding. Can it code up"
+  ],
+  [
+   181.4,
+   "splash physics completely from scratch?"
+  ],
+  [
+   184.0,
+   "Let's press run. Now, as one of the"
+  ],
+  [
+   185.8,
+   "frontier models, this is quite slow. It"
+  ],
+  [
+   188.0,
+   "worked for 30 minutes. It first planned"
+  ],
+  [
+   190.2,
+   "out how to carry out this task, then"
+  ],
+  [
+   192.0,
+   "it's rendering this liquid splash"
+  ],
+  [
+   194.0,
+   "playground. It knows to check whether"
+  ],
+  [
+   196.1,
+   "that thing works, for example, by"
+  ],
+  [
+   198.1,
+   "pulling up my Chrome browser and taking"
+  ],
+  [
+   200.3,
+   "screenshots of the interface. And if it"
+  ],
+  [
+   202.3,
+   "doesn't work, then it proceeds to"
+  ],
+  [
+   204.2,
+   "troubleshoot and fix the issue until you"
+  ],
+  [
+   206.2,
+   "get a fully working app. So, it did"
+  ],
+  [
+   208.1,
+   "identify some issues and it proceeded to"
+  ],
+  [
+   210.1,
+   "fix it and then it found a dramatic"
+  ],
+  [
+   212.1,
+   "improvement. Then it's proceeding to"
+  ],
+  [
+   214.3,
+   "verify the app one more time with a full"
+  ],
+  [
+   216.8,
+   "test. And then afterwards, it gives me"
+  ],
+  [
+   219.0,
+   "this final splash.html file. So, that's"
+  ],
+  [
+   221.8,
+   "pretty much it. Let's see what it built"
+  ],
+  [
+   223.2,
+   "in just one prompt. All right, so first"
+  ],
+  [
+   225.2,
+   "you can see indeed we have this liquid"
+  ],
+  [
+   227.2,
+   "splash simulator built completely from"
+  ],
+  [
+   229.6,
+   "scratch. Let me decrease the gravity and"
+  ],
+  [
+   233.1,
+   "here's what we get if we decrease the"
+  ],
+  [
+   234.6,
+   "gravity. It's now floating upwards cuz"
+  ],
+  [
+   236.6,
+   "gravity is a negative value. Let's"
+  ],
+  [
+   238.9,
+   "increase this to like a bit closer to"
+  ],
+  [
+   240.9,
+   "zero and then we can also play with"
+  ],
+  [
+   242.9,
+   "viscosity. So here is really high"
+  ],
+  [
+   244.7,
+   "viscosity and then here is goo and"
+  ],
+  [
+   247.5,
+   "cohesion. So if I increase it, it looks"
+  ],
+  [
+   249.8,
+   "like this. Very nice. Here is surface"
+  ],
+  [
+   252.2,
+   "detail. So it looks like this. I can"
+  ],
+  [
+   254.4,
+   "even add rain here. So let's click on"
+  ],
+  [
+   256.3,
+   "rain and wow, that's pretty cool. Now I"
+  ],
+  [
+   259.1,
+   "should be able to control this with my"
+  ],
+  [
+   260.9,
+   "hand using webcam. So let's click on"
+  ],
+  [
+   264.2,
+   "this hand button to turn on my webcam."
+  ],
+  [
+   266.1,
+   "And indeed now I can use my hand to"
+  ],
+  [
+   268.9,
+   "create these liquid splashes. And while"
+  ],
+  [
+   270.9,
+   "I do that, let me also try to adjust the"
+  ],
+  [
+   273.5,
+   "light angle. So it looks like this if I"
+  ],
+  [
+   276.2,
+   "adjust the light angle. And then here is"
+  ],
+  [
+   278.8,
+   "light intensity, which looks like this."
+  ],
+  [
+   282.7,
+   "Very nice. And then also glow. It's very"
+  ],
+  [
+   285.6,
+   "subtle effect. And then tint hue. So we"
+  ],
+  [
+   288.4,
+   "can also change the color of the water."
+  ],
+  [
+   291.0,
+   "So anyways, there you go. Here is a"
+  ],
+  [
+   292.8,
+   "fully functional liquid splash simulator"
+  ],
+  [
+   295.8,
+   "with adjustable liquid settings like"
+  ],
+  [
+   298.0,
+   "viscosity and cohesion and also"
+  ],
+  [
+   300.3,
+   "adjustable light settings and everything"
+  ],
+  [
+   302.0,
+   "just works. I can even control this with"
+  ],
+  [
+   304.2,
+   "my hand movements and I coded this up"
+  ],
+  [
+   306.2,
+   "all from scratch without any external"
+  ],
+  [
+   308.2,
+   "libraries. This is pretty crazy for an"
+  ],
+  [
+   310.2,
+   "open source model. Now as a frontier"
+  ],
+  [
+   312.0,
+   "model, Kimi Cat 3 is really slow. It"
+  ],
+  [
+   314.5,
+   "seems to think for a long time and be"
+  ],
+  [
+   316.2,
+   "extra careful. And so here are the"
+  ],
+  [
+   317.9,
+   "details for this section. So it used"
+  ],
+  [
+   320.0,
+   "over 2 million input tokens and 46K"
+  ],
+  [
+   322.8,
+   "output tokens. All right, next let's see"
+  ],
+  [
+   324.6,
+   "if it can actually automatically help me"
+  ],
+  [
+   327.0,
+   "build stuff in Blender, which if you're"
+  ],
+  [
+   329.6,
+   "not familiar with this, it's like a 3D"
+  ],
+  [
+   331.2,
+   "modeling tool. So first of all, in"
+  ],
+  [
+   333.1,
+   "Blender I already installed and enabled"
+  ],
+  [
+   335.8,
+   "this Blender MCP. So first I'm just"
+  ],
+  [
+   338.1,
+   "going to click on connect to MCP server"
+  ],
+  [
+   340.9,
+   "so that it's running on a local URL,"
+  ],
+  [
+   343.3,
+   "which in my case is 9876."
+  ],
+  [
+   345.6,
+   "And then back in Kimi code, I'm going to"
+  ],
+  [
+   347.8,
+   "write this: Use Blender MCP at this"
+  ],
+  [
+   350.0,
+   "address, localhost:9876,"
+  ],
+  [
+   352.2,
+   "to make me a realistic animated V8"
+  ],
+  [
+   355.0,
+   "engine. Let's press run, and it should"
+  ],
+  [
+   357.9,
+   "automatically pull up Blender and start"
+  ],
+  [
+   360.0,
+   "creating this V8 engine in 3D. All"
+  ],
+  [
+   362.8,
+   "right, so this was a really hard task,"
+  ],
+  [
+   364.6,
+   "so it took it quite a long time, around"
+  ],
+  [
+   367.1,
+   "40 minutes, but it managed to get the"
+  ],
+  [
+   369.5,
+   "job done. So, it indeed pulled up"
+  ],
+  [
+   372.0,
+   "Blender, and it started just making"
+  ],
+  [
+   373.8,
+   "stuff in my Blender interface, building"
+  ],
+  [
+   375.7,
+   "the different components of the V8"
+  ],
+  [
+   377.0,
+   "engine, and then planning the cutaway,"
+  ],
+  [
+   378.8,
+   "lighting, camera, etc., etc. And then,"
+  ],
+  [
+   381.3,
+   "after a ton of thinking and building,"
+  ],
+  [
+   383.3,
+   "here's what we got. Indeed, it was able"
+  ],
+  [
+   385.4,
+   "to make a fully animated V8 engine in"
+  ],
+  [
+   388.5,
+   "Blender. In fact, let me play this, so"
+  ],
+  [
+   390.9,
+   "you can see this V8 engine in action."
+  ],
+  [
+   393.0,
+   "How crazy is that? Like, it was actually"
+  ],
+  [
+   395.6,
+   "able to animate everything, including"
+  ],
+  [
+   397.5,
+   "the pistons, and everything just looks"
+  ],
+  [
+   399.5,
+   "beautiful. And I mean, if you expand"
+  ],
+  [
+   402.0,
+   "what it did, it built a ton of different"
+  ],
+  [
+   404.3,
+   "components, as you can see from this"
+  ],
+  [
+   406.1,
+   "list. This was incredibly complicated,"
+  ],
+  [
+   408.5,
+   "but it was able to build all of this in"
+  ],
+  [
+   410.7,
+   "just one prompt. How ridiculous is that?"
+  ],
+  [
+   413.5,
+   "Like, if I click on each of these"
+  ],
+  [
+   414.7,
+   "things, these are all separate"
+  ],
+  [
+   415.9,
+   "components. The amount of details that"
+  ],
+  [
+   417.7,
+   "it coded up is just absolutely insane."
+  ],
+  [
+   420.6,
+   "And then, for your reference, here is"
+  ],
+  [
+   422.0,
+   "the final render. Now, this took a lot"
+  ],
+  [
+   423.9,
+   "of time and work, like I said, it took"
+  ],
+  [
+   425.3,
+   "around 40 minutes, and as you can see"
+  ],
+  [
+   427.4,
+   "here, it took around 17 million input"
+  ],
+  [
+   430.6,
+   "tokens and 152K output tokens. It's"
+  ],
+  [
+   433.6,
+   "definitely slow. and plans for a long"
+  ],
+  [
+   436.0,
+   "time, but it gets the job done. So, very"
+  ],
+  [
+   438.3,
+   "similar to the vibes that I got from"
+  ],
+  [
+   439.8,
+   "Claude Fable and GPT 5.6 Soul. All"
+  ],
+  [
+   442.6,
+   "right, now, Kimi K3 is incredibly good"
+  ],
+  [
+   445.4,
+   "at using multiple tools and platforms,"
+  ],
+  [
+   447.6,
+   "and doing really long agentic workflows."
+  ],
+  [
+   450.0,
+   "So, here's a really complicated prompt"
+  ],
+  [
+   451.8,
+   "to test this out. From the most recent"
+  ],
+  [
+   453.6,
+   "Nvidia quarter financial report, I"
+  ],
+  [
+   455.9,
+   "didn't even give it the link to"
+  ],
+  [
+   457.2,
+   "anything, it needs to search and find"
+  ],
+  [
+   458.9,
+   "the report itself. Create a video"
+  ],
+  [
+   460.8,
+   "summarizing its financials and future"
+  ],
+  [
+   462.7,
+   "outlook. Include a voiceover using"
+  ],
+  [
+   465.0,
+   "Gemini TTS. Use HyperFrames to create"
+  ],
+  [
+   467.7,
+   "the animation. I linked it to the GitHub"
+  ],
+  [
+   469.6,
+   "repo, and if you're not familiar,"
+  ],
+  [
+   471.0,
+   "HyperFrames is basically an open-source"
+  ],
+  [
+   472.8,
+   "tool for you to code and create"
+  ],
+  [
+   474.6,
+   "animations. It should be 16:9, around a"
+  ],
+  [
+   477.0,
+   "minute long. Include charts, graphs, and"
+  ],
+  [
+   479.0,
+   "other visuals. Use this MP3 as the"
+  ],
+  [
+   481.4,
+   "background audio, and then reduce the"
+  ],
+  [
+   483.0,
+   "volume so the voiceover can be heard"
+  ],
+  [
+   484.7,
+   "clearly. And then afterwards, I also"
+  ],
+  [
+   486.4,
+   "pasted in some documentation on how to"
+  ],
+  [
+   488.8,
+   "actually use Gemini TTS. And afterwards,"
+  ],
+  [
+   491.6,
+   "I also gave it my API key so it can"
+  ],
+  [
+   493.6,
+   "actually generate the voice. And that's"
+  ],
+  [
+   495.6,
+   "pretty much it. All right. So, it"
+  ],
+  [
+   497.4,
+   "thought for a really long time. It had"
+  ],
+  [
+   499.4,
+   "to download the latest NVIDIA earnings"
+  ],
+  [
+   501.9,
+   "release, plus also look at how to"
+  ],
+  [
+   503.6,
+   "download HyperFrames. It also had to"
+  ],
+  [
+   505.7,
+   "plan out everything and then generate"
+  ],
+  [
+   507.2,
+   "the voiceover using Gemini TTS. But"
+  ],
+  [
+   509.9,
+   "afterwards, in just one prompt, it"
+  ],
+  [
+   512.2,
+   "finished and gave me this result. So,"
+  ],
+  [
+   514.6,
+   "let's open this up."
+  ],
+  [
+   515.9,
+   ">> NVIDIA just posted a record quarter,"
+  ],
+  [
+   518.3,
+   "$81.6 billion in revenue, up 85% from a"
+  ],
+  [
+   522.2,
+   "year ago. Revenue has climbed eight"
+  ],
+  [
+   524.3,
+   "straight quarters from 44 billion to"
+  ],
+  [
+   526.3,
+   "nearly 82, and the growth rate is"
+  ],
+  [
+   528.4,
+   "re-accelerating, not slowing. The engine"
+  ],
+  [
+   531.0,
+   "is the data center, $75.2 billion,"
+  ],
+  [
+   534.5,
+   "up 92%."
+  ],
+  [
+   536.2,
+   "Within it, networking revenue"
+  ],
+  [
+   537.8,
+   ">> nearly tripled. Beyond the data center,"
+  ],
+  [
+   540.6,
+   "edge computing, gaming, robotics,"
+  ],
+  [
+   542.6,
+   "automotive added $6.4 billion, [music]"
+  ],
+  [
+   544.8,
+   "up 29%."
+  ],
+  [
+   546.6,
+   "Profitability is just as striking. Gross"
+  ],
+  [
+   549.0,
+   "margin recovered to 75% [music]"
+  ],
+  [
+   551.2,
+   "and adjusted earnings per share of $1.87"
+  ],
+  [
+   553.5,
+   "are up 140%. [music]"
+  ],
+  [
+   555.6,
+   "The cash machine is real, nearly 49"
+  ],
+  [
+   558.5,
+   "billion in free cash flow. 20 billion"
+  ],
+  [
+   561.0,
+   "went back to shareholders, with 80"
+  ],
+  [
+   562.7,
+   "billion more in buybacks authorized. And"
+  ],
+  [
+   565.2,
+   "the outlook?"
+  ],
+  [
+   565.9,
+   ">> [music]"
+  ],
+  [
+   566.0,
+   ">> Next quarter's guidance is 91 billion"
+  ],
+  [
+   568.6,
+   "dollars, above Wall Street expectations,"
+  ],
+  [
+   570.5,
+   "[music] and it assumes zero data center"
+  ],
+  [
+   572.9,
+   "compute sales to China. The takeaway? A"
+  ],
+  [
+   575.6,
+   "record quarter, demand still"
+  ],
+  [
+   577.6,
+   "accelerating, [music]"
+  ],
+  [
+   578.5,
+   "and Nvidia says the AI build-out is just"
+  ],
+  [
+   580.8,
+   "getting started."
+  ],
+  [
+   581.9,
+   ">> This is pretty much perfect. Absolutely"
+  ],
+  [
+   584.5,
+   "beautiful. So, you can plug in any"
+  ],
+  [
+   586.4,
+   "document and get Kimi K3 to not only"
+  ],
+  [
+   589.4,
+   "just generate some presentation slides,"
+  ],
+  [
+   591.4,
+   "but even a full presentation video with"
+  ],
+  [
+   594.4,
+   "voice-over and animated graphs and other"
+  ],
+  [
+   596.8,
+   "visuals. Very, very impressive. And if I"
+  ],
+  [
+   599.5,
+   "click on this section, note that this"
+  ],
+  [
+   602.0,
+   "took a really long time. It did burn a"
+  ],
+  [
+   604.3,
+   "ton of tokens. So, 16 million input"
+  ],
+  [
+   607.6,
+   "tokens and 256k output tokens. All"
+  ],
+  [
+   610.8,
+   "right, next let's test its ability to"
+  ],
+  [
+   612.8,
+   "generate 3D models and animations. So,"
+  ],
+  [
+   615.4,
+   "I'm going to write this. Create a"
+  ],
+  [
+   617.4,
+   "beautiful 3D animated model of a grand"
+  ],
+  [
+   619.8,
+   "piano, include a slider to show a smooth"
+  ],
+  [
+   622.5,
+   "transition from a fully assembled piano"
+  ],
+  [
+   624.9,
+   "into an exploded view, which shows the"
+  ],
+  [
+   627.3,
+   "inner workings such as the strings,"
+  ],
+  [
+   629.1,
+   "hammers, dampers, etc., etc. Allow"
+  ],
+  [
+   631.9,
+   "pressing keys on the piano to actually"
+  ],
+  [
+   634.0,
+   "play the correct notes. Use a single"
+  ],
+  [
+   636.5,
+   "HTML file. Let's press run. All right,"
+  ],
+  [
+   639.1,
+   "here's what we got. So, it again thought"
+  ],
+  [
+   641.6,
+   "for a long time, but eventually it did"
+  ],
+  [
+   644.0,
+   "give me a fully functional 3D render of"
+  ],
+  [
+   647.2,
+   "a grand piano with the full 88 keys. And"
+  ],
+  [
+   650.1,
+   "everything worked. The exploded view"
+  ],
+  [
+   652.1,
+   "works. I could also click the notes to"
+  ],
+  [
+   654.3,
+   "play it, and glissando also works. So,"
+  ],
+  [
+   656.6,
+   "like just clicking and dragging across"
+  ],
+  [
+   658.2,
+   "the keys as I'll show you in a second."
+  ],
+  [
+   660.2,
+   "And the really cool thing is it even"
+  ],
+  [
+   661.9,
+   "added a demo button that could play the"
+  ],
+  [
+   664.0,
+   "Für Elise. Now, it did give me one"
+  ],
+  [
+   666.0,
+   "error, which is that the lid was not in"
+  ],
+  [
+   667.9,
+   "the right place. It was just flopping on"
+  ],
+  [
+   669.5,
+   "the ground instead of being propped up"
+  ],
+  [
+   670.9,
+   "by the stick. So, that's what I put. And"
+  ],
+  [
+   673.3,
+   "after just one more follow-up prompt, it"
+  ],
+  [
+   675.4,
+   "fixed the issue. So, here's what the"
+  ],
+  [
+   677.5,
+   "final render looks like. Would you look"
+  ],
+  [
+   679.5,
+   "at that? This is absolutely beautiful,"
+  ],
+  [
+   681.7,
+   "and let me just slide across the keys."
+  ],
+  [
+   686.0,
+   "The keys work very well. And if I zoom"
+  ],
+  [
+   688.6,
+   "in on, you know, the inner workings of"
+  ],
+  [
+   690.8,
+   "this and then play the piano."
+  ],
+  [
+   695.9,
+   "Notice that everything is animated"
+  ],
+  [
+   697.4,
+   "properly, including the hammers, the"
+  ],
+  [
+   699.2,
+   "dampers, and the strings. Now, the"
+  ],
+  [
+   700.7,
+   "really cool thing is, like I said,"
+  ],
+  [
+   702.0,
+   "there's a demo button for me to play the"
+  ],
+  [
+   703.8,
+   "Für Elise. So, let's click on this demo"
+  ],
+  [
+   706.2,
+   "and hear what it sounds like."
+  ],
+  [
+   709.4,
+   ">> [music]"
+  ],
+  [
+   710.6,
+   ">> How cool is that? And then, finally,"
+  ],
+  [
+   713.3,
+   "let's also explode this. So, if I press"
+  ],
+  [
+   715.6,
+   "on explode, it does explode the piano"
+  ],
+  [
+   718.1,
+   "into these separate sections. In fact, I"
+  ],
+  [
+   720.2,
+   "can even drag the slider so you can see"
+  ],
+  [
+   722.7,
+   "what this looks like. Very cool. So, in"
+  ],
+  [
+   724.8,
+   "just two prompts, it was able to"
+  ],
+  [
+   726.6,
+   "generate a fully working grand piano"
+  ],
+  [
+   729.2,
+   "that can be played, and it even"
+  ],
+  [
+   730.8,
+   "generated a Für Elise demo."
+  ],
+  [
+   733.6,
+   ">> [music]"
+  ],
+  [
+   735.2,
+   ">> Really impressive. Now, let me open this"
+  ],
+  [
+   737.0,
+   "session for you. So, this was actually"
+  ],
+  [
+   739.1,
+   "pretty light. It only used around 400"
+  ],
+  [
+   741.7,
+   "input tokens and 5,000 output tokens. If"
+  ],
+  [
+   744.5,
+   "you're constantly doing the same"
+  ],
+  [
+   745.9,
+   "creative workflows over and over again,"
+  ],
+  [
+   748.2,
+   "definitely check out Luma Agents by Luma"
+  ],
+  [
+   750.8,
+   "AI, the sponsor of this video. It's"
+  ],
+  [
+   753.2,
+   "going to save you so much time and make"
+  ],
+  [
+   755.0,
+   "you way more productive. Think of Luma"
+  ],
+  [
+   757.2,
+   "Agents as a team of AIs working together"
+  ],
+  [
+   759.6,
+   "to autonomously carry out a creative"
+  ],
+  [
+   761.6,
+   "process. You can simply upload"
+  ],
+  [
+   763.4,
+   "references and prompt it with natural"
+  ],
+  [
+   765.3,
+   "language to do whatever you want. For"
+  ],
+  [
+   767.2,
+   "example, I can upload this image and get"
+  ],
+  [
+   769.4,
+   "it to create an entire brand kit and"
+  ],
+  [
+   771.3,
+   "color palette in a matter of minutes."
+  ],
+  [
+   773.6,
+   "The coolest part is their latest feature"
+  ],
+  [
+   775.4,
+   "called Luma Skills. Think of it as a way"
+  ],
+  [
+   777.5,
+   "to turn your best creative workflows"
+  ],
+  [
+   779.3,
+   "into reusable AI tools that you can run"
+  ],
+  [
+   781.8,
+   "repeatedly. I can simply prompt the"
+  ],
+  [
+   783.6,
+   "agent to turn this workflow into a"
+  ],
+  [
+   785.4,
+   "skill. For example, let's name this"
+  ],
+  [
+   787.2,
+   "brand kit, and in the future, I can"
+  ],
+  [
+   789.5,
+   "upload another image and use that skill"
+  ],
+  [
+   791.5,
+   "to apply the exact same workflow as"
+  ],
+  [
+   793.7,
+   "before to recreate the exact same"
+  ],
+  [
+   796.0,
+   "result. Or, here's another example. I"
+  ],
+  [
+   798.3,
+   "can upload this photo of a woman in a"
+  ],
+  [
+   800.1,
+   "dress and get Luma Agent to create a"
+  ],
+  [
+   802.5,
+   "video of this person wearing this dress"
+  ],
+  [
+   804.6,
+   "and walking down a runway in a fashion"
+  ],
+  [
+   806.4,
+   "show. And if I want to reuse this exact"
+  ],
+  [
+   808.9,
+   "same workflow as before, I can just"
+  ],
+  [
+   811.1,
+   "prompt it to save this as a skill. For"
+  ],
+  [
+   813.3,
+   "example, let's name this fashion show."
+  ],
+  [
+   815.8,
+   "And afterwards, I can upload another"
+  ],
+  [
+   817.7,
+   "model or another piece of clothing, and"
+  ],
+  [
+   819.7,
+   "then use that skill to generate another"
+  ],
+  [
+   821.9,
+   "fashion show video easily. What's really"
+  ],
+  [
+   824.2,
+   "cool is you don't even have to build"
+  ],
+  [
+   826.0,
+   "these skills yourself. You can just"
+  ],
+  [
+   827.7,
+   "simply tell the agent what you want, and"
+  ],
+  [
+   830.0,
+   "it'll generate the entire skill for you"
+  ],
+  [
+   832.0,
+   "automatically. I'm especially impressed"
+  ],
+  [
+   834.3,
+   "by the sharing capability."
+  ],
+  [
+   836.2,
+   "Once you've created a workflow that"
+  ],
+  [
+   837.8,
+   "works well, you can instantly share it"
+  ],
+  [
+   839.9,
+   "with teammates using a simple link."
+  ],
+  [
+   842.1,
+   "Entire teams can install the skill and"
+  ],
+  [
+   844.2,
+   "get the exact same results without"
+  ],
+  [
+   846.2,
+   "having to recreate the workflow"
+  ],
+  [
+   847.7,
+   "themselves. You can even bundle multiple"
+  ],
+  [
+   850.2,
+   "skills together into a package and"
+  ],
+  [
+   852.2,
+   "distribute an entire creative toolkit"
+  ],
+  [
+   854.2,
+   "with a single click. Whether you're"
+  ],
+  [
+   856.0,
+   "creating marketing campaigns, editing"
+  ],
+  [
+   858.0,
+   "videos, generating images, or building"
+  ],
+  [
+   860.5,
+   "repeatable creative workflows, Luma"
+  ],
+  [
+   862.5,
+   "skills and Luma agents is an absolute"
+  ],
+  [
+   865.0,
+   "game changer. Try today using this QR"
+  ],
+  [
+   867.3,
+   "code or the link in the description"
+  ],
+  [
+   869.0,
+   "below. All right, next let's see how"
+  ],
+  [
+   870.8,
+   "good it is at coding up a shooter game."
+  ],
+  [
+   873.2,
+   "Create a 3D game using 3.js. It should"
+  ],
+  [
+   875.5,
+   "be a futuristic battlefield where I"
+  ],
+  [
+   877.1,
+   "control a mecha warrior and shoot down"
+  ],
+  [
+   878.8,
+   "waves of alien creatures attacking from"
+  ],
+  [
+   881.2,
+   "the sky and ground. Third-person shooter"
+  ],
+  [
+   883.5,
+   "perspective, use publicly available 3D"
+  ],
+  [
+   886.0,
+   "assets. This is the part that trips up"
+  ],
+  [
+   888.6,
+   "most other frontier AI models. They're"
+  ],
+  [
+   890.5,
+   "not actually able to import 3D assets"
+  ],
+  [
+   892.6,
+   "into my game for some reason. Make it"
+  ],
+  [
+   894.5,
+   "look amazing like a pro AAA video game."
+  ],
+  [
+   897.8,
+   "All right, so it first enters plan mode,"
+  ],
+  [
+   899.8,
+   "and then it plans out how to code up"
+  ],
+  [
+   901.5,
+   "this game. And then afterwards, after a"
+  ],
+  [
+   903.3,
+   "ton of thinking and coding, it finishes"
+  ],
+  [
+   905.6,
+   "the game. And the nice thing is it also"
+  ],
+  [
+   907.4,
+   "pulls up the browser to take screenshots"
+  ],
+  [
+   909.3,
+   "to check that everything works. For"
+  ],
+  [
+   910.8,
+   "example, here it's actually inspecting"
+  ],
+  [
+   913.0,
+   "the frame and verifying that everything"
+  ],
+  [
+   915.1,
+   "works. And then here it's also verifying"
+  ],
+  [
+   917.2,
+   "that the mecha runs and the jet glows,"
+  ],
+  [
+   919.3,
+   "the muzzle flashes, combat looks right."
+  ],
+  [
+   922.3,
+   "And then finally, it is done. So, let me"
+  ],
+  [
+   924.5,
+   "spin up the game. All right, so it says"
+  ],
+  [
+   926.8,
+   "I use these keys to move, I use my mouse"
+  ],
+  [
+   928.8,
+   "to aim, I can use this for fire plasma"
+  ],
+  [
+   931.8,
+   "cannon, space for jump jets, shift for"
+  ],
+  [
+   934.4,
+   "dash. Let's press deploy. All right,"
+  ],
+  [
+   937.0,
+   "here we go and I already see some"
+  ],
+  [
+   939.8,
+   "enemies in the sky and you know, this"
+  ],
+  [
+   941.6,
+   "actually looks like a Mecha Warrior."
+  ],
+  [
+   943.4,
+   "This looks way better than what I got"
+  ],
+  [
+   945.4,
+   "from Claude Fable or the open-source JLM"
+  ],
+  [
+   948.2,
+   "5.2. And it was able to code all of this"
+  ],
+  [
+   950.7,
+   "in just one prompt. I could probably add"
+  ],
+  [
+   952.8,
+   "further follow-up prompts to make it"
+  ],
+  [
+   954.2,
+   "look even better or add more options or"
+  ],
+  [
+   956.4,
+   "features. Now again, this took quite a"
+  ],
+  [
+   958.1,
+   "long time to actually code up"
+  ],
+  [
+   959.4,
+   "everything. It needed to search for"
+  ],
+  [
+   961.6,
+   "existing 3D models to use. It needed to"
+  ],
+  [
+   963.8,
+   "plan out all the game dynamics and this"
+  ],
+  [
+   966.0,
+   "took roughly 12 million input tokens and"
+  ],
+  [
+   969.3,
+   "135k output tokens. All right, next"
+  ],
+  [
+   972.3,
+   "let's see how good Kimmy is at making"
+  ],
+  [
+   974.3,
+   "music. I have high expectations for this"
+  ],
+  [
+   976.3,
+   "because the team is quite musically"
+  ],
+  [
+   978.0,
+   "inclined. In fact, throughout their"
+  ],
+  [
+   980.0,
+   "designs and you know, even the names of"
+  ],
+  [
+   981.9,
+   "their paid plans, there's a lot of"
+  ],
+  [
+   983.4,
+   "musical influence. So, hopefully this"
+  ],
+  [
+   985.5,
+   "Kimmy K3 is also good at making music."
+  ],
+  [
+   987.5,
+   "So, for my prompt, I'm going to get it"
+  ],
+  [
+   988.9,
+   "to make a DAW interface with these"
+  ],
+  [
+   991.1,
+   "instruments: piano, synth pluck,"
+  ],
+  [
+   992.8,
+   "strings, drums, and bass. For each"
+  ],
+  [
+   994.8,
+   "instrument, there should be a piano roll"
+  ],
+  [
+   996.4,
+   "where I can drag and draw notes on the"
+  ],
+  [
+   997.7,
+   "timeline. By default, show a powerful"
+  ],
+  [
+   1000.2,
+   "expressive 32-bar song rich in"
+  ],
+  [
+   1002.5,
+   "complexity that would win a Grammy."
+  ],
+  [
+   1004.7,
+   "Include effects automation, panning, and"
+  ],
+  [
+   1006.9,
+   "make sure everything is mastered well."
+  ],
+  [
+   1009.3,
+   "All right, here's what I got and in just"
+  ],
+  [
+   1011.4,
+   "one prompt, it was able to code up a"
+  ],
+  [
+   1013.4,
+   "nice song already, but it's kind of"
+  ],
+  [
+   1015.4,
+   "lacking in detail and complexity. So, I"
+  ],
+  [
+   1018.3,
+   "wrote add more variation and creativity."
+  ],
+  [
+   1020.4,
+   "You can add more instruments if"
+  ],
+  [
+   1021.7,
+   "necessary. Add risers and drops. Add"
+  ],
+  [
+   1024.3,
+   "volume and effects automation for the"
+  ],
+  [
+   1025.9,
+   "tracks. Add more width. Make it sound"
+  ],
+  [
+   1028.2,
+   "amazing. So, afterwards, it worked for a"
+  ],
+  [
+   1030.9,
+   "few more minutes and here's our result."
+  ],
+  [
+   1039.9,
+   "Mhm."
+  ],
+  [
+   1057.8,
+   ">> [music]"
+  ],
+  [
+   1062.4,
+   "[music]"
+  ],
+  [
+   1069.0,
+   "[music]"
+  ],
+  [
+   1078.8,
+   "[music]"
+  ],
+  [
+   1092.6,
+   "[music]"
+  ],
+  [
+   1104.3,
+   "[music]"
+  ],
+  [
+   1113.6,
+   ">> It's not like a professional song. It"
+  ],
+  [
+   1115.6,
+   "wouldn't win a Grammy, but it's pretty"
+  ],
+  [
+   1117.3,
+   "good for an AI that just coded this up"
+  ],
+  [
+   1119.6,
+   "from scratch. It didn't even use any"
+  ],
+  [
+   1121.6,
+   "virtual instruments or anything like"
+  ],
+  [
+   1123.0,
+   "that. Notice that it includes all the"
+  ],
+  [
+   1125.0,
+   "settings that I specified, including"
+  ],
+  [
+   1126.7,
+   "reverb and delay. It even added track"
+  ],
+  [
+   1129.1,
+   "automation down here. It even added"
+  ],
+  [
+   1131.3,
+   "effects like risers and crashes. Pretty"
+  ],
+  [
+   1133.6,
+   "good for just two prompts. Now, let me"
+  ],
+  [
+   1135.8,
+   "also expand the session here, so you can"
+  ],
+  [
+   1138.1,
+   "see how many tokens it like 1.5"
+  ],
+  [
+   1143.0,
+   "million input tokens and 35K output"
+  ],
+  [
+   1145.8,
+   "tokens. All right. Now, those were some"
+  ],
+  [
+   1147.4,
+   "examples of using Kimiko."
+  ],
+  [
+   1150.7,
+   "So, you can take advantage of its"
+  ],
+  [
+   1152.3,
+   "agentic capabilities. But, of course,"
+  ],
+  [
+   1154.3,
+   "you can also just use it on their native"
+  ],
+  [
+   1156.2,
+   "online chat platform. So, I'm going to"
+  ],
+  [
+   1158.0,
+   "show you some examples of it here."
+  ],
+  [
+   1159.5,
+   "Simply go to kimmi.com, which I'll link"
+  ],
+  [
+   1161.4,
+   "to in the description below, and here's"
+  ],
+  [
+   1163.1,
+   "where you can chat with it. And it's a"
+  ],
+  [
+   1164.5,
+   "pretty simple chat interface, just like"
+  ],
+  [
+   1166.4,
+   "ChatGPT. So, next, let's see if we can"
+  ],
+  [
+   1168.4,
+   "get it to identify cancer. I'm going to"
+  ],
+  [
+   1170.5,
+   "upload this image of six different"
+  ],
+  [
+   1172.8,
+   "scans. Each scan actually contains a"
+  ],
+  [
+   1175.0,
+   "type of tumor. I'm going to paste this"
+  ],
+  [
+   1176.8,
+   "into Kimmi, and then ask it, \"Identify"
+  ],
+  [
+   1178.9,
+   "the types of tumors in each of the six"
+  ],
+  [
+   1180.7,
+   "images, if any.\" All right, so it"
+  ],
+  [
+   1182.8,
+   "thought for around 10 minutes. It"
+  ],
+  [
+   1184.7,
+   "autonomously ran some Python codes to"
+  ],
+  [
+   1187.0,
+   "zoom in on each panel individually, and"
+  ],
+  [
+   1189.4,
+   "even within each panel, it zoomed in"
+  ],
+  [
+   1191.1,
+   "even more to really figure out, you"
+  ],
+  [
+   1193.1,
+   "know, which specific areas contain"
+  ],
+  [
+   1194.7,
+   "tumors. And then afterwards, here is its"
+  ],
+  [
+   1197.0,
+   "answer. So, number one, it identified"
+  ],
+  [
+   1199.7,
+   "meningioma, which is actually correct."
+  ],
+  [
+   1202.4,
+   "And then number two, it said possibly"
+  ],
+  [
+   1204.6,
+   "leptomeningeal metastasis, which is"
+  ],
+  [
+   1207.3,
+   "wrong. Number three, it also said"
+  ],
+  [
+   1209.2,
+   "meningioma, which is wrong. Four, no"
+  ],
+  [
+   1211.3,
+   "tumor, which is wrong. Number five,"
+  ],
+  [
+   1213.5,
+   "craniopharyngioma, which is also wrong."
+  ],
+  [
+   1215.6,
+   "And then number six, it said no tumor,"
+  ],
+  [
+   1217.6,
+   "which is also wrong. So, it got one out"
+  ],
+  [
+   1219.2,
+   "of six correct. Still better than the"
+  ],
+  [
+   1221.4,
+   "leading model out there, GPT 5.6, which"
+  ],
+  [
+   1224.2,
+   "got none of it correct. It just said"
+  ],
+  [
+   1226.2,
+   "there were no tumors. And also still"
+  ],
+  [
+   1228.0,
+   "better than Claude Fable, which just"
+  ],
+  [
+   1229.6,
+   "simply refuses to answer any biology or"
+  ],
+  [
+   1232.5,
+   "medical questions. So, it's not perfect."
+  ],
+  [
+   1234.6,
+   "You can't really get it to identify"
+  ],
+  [
+   1236.4,
+   "cancer via scans yet. But, it did give"
+  ],
+  [
+   1238.8,
+   "me the best answer out of all the"
+  ],
+  [
+   1240.2,
+   "frontier models so far. All right, time"
+  ],
+  [
+   1242.4,
+   "for your favorite test, finding the"
+  ],
+  [
+   1244.5,
+   "frog. So, I'm going to upload this"
+  ],
+  [
+   1246.9,
+   "image. There's a frog hidden somewhere"
+  ],
+  [
+   1249.2,
+   "in this image. And I'm not even going to"
+  ],
+  [
+   1251.0,
+   "say there's a frog in this image. I'm"
+  ],
+  [
+   1252.4,
+   "going to ask it, \"Is there any animal or"
+  ],
+  [
+   1253.8,
+   "animals in this image? If so, identify"
+  ],
+  [
+   1256.3,
+   "and circle it.\" So, again, it"
+  ],
+  [
+   1258.0,
+   "autonomously pulled up some Python tools"
+  ],
+  [
+   1260.4,
+   "to zoom in on particular sections of the"
+  ],
+  [
+   1262.4,
+   "image, and then it's zooming in further"
+  ],
+  [
+   1264.6,
+   "and further. It's taking all these"
+  ],
+  [
+   1266.3,
+   "snapshots of different parts of the"
+  ],
+  [
+   1268.4,
+   "image, and then it's thinking really"
+  ],
+  [
+   1270.6,
+   "hard. It's looking through a ton of"
+  ],
+  [
+   1272.4,
+   "different places. It's even using some"
+  ],
+  [
+   1274.4,
+   "enhancement techniques. For example,"
+  ],
+  [
+   1276.4,
+   "it's using some sharpness and contrast"
+  ],
+  [
+   1278.8,
+   "to emphasize the edges a bit more, and"
+  ],
+  [
+   1280.5,
+   "then it keeps looking at different"
+  ],
+  [
+   1282.1,
+   "sections, and now it's even doing some"
+  ],
+  [
+   1284.3,
+   "really complex stuff like the spectral"
+  ],
+  [
+   1286.0,
+   "residual saliency, whatever that is. And"
+  ],
+  [
+   1288.4,
+   "finally, after all this analysis, it"
+  ],
+  [
+   1290.4,
+   "said, \"I can't find any animal in this"
+  ],
+  [
+   1292.3,
+   "image. As far as I can tell, it only"
+  ],
+  [
+   1294.0,
+   "contains dead leaves, etc., etc.\" Which"
+  ],
+  [
+   1296.5,
+   "is not correct. So, it could not pass"
+  ],
+  [
+   1298.9,
+   "the frog test. All right, next, let's"
+  ],
+  [
+   1300.7,
+   "test its ability to do deep research. In"
+  ],
+  [
+   1302.8,
+   "fact, on this online web interface, you"
+  ],
+  [
+   1305.3,
+   "can select this deep research option"
+  ],
+  [
+   1307.5,
+   "with Chemikaze 3 Max. So, let's try uh"
+  ],
+  [
+   1310.2,
+   "really complicated medical example."
+  ],
+  [
+   1312.3,
+   "Analyze the mechanisms of this"
+  ],
+  [
+   1314.3,
+   "propagation in Alzheimer's disease."
+  ],
+  [
+   1316.4,
+   "Contrast monoclonal antibody therapies"
+  ],
+  [
+   1318.5,
+   "targeting each protein, etc., etc."
+  ],
+  [
+   1320.8,
+   "Include relevant tables and"
+  ],
+  [
+   1322.4,
+   "visualizations. Let's press run. So, it"
+  ],
+  [
+   1324.8,
+   "needs to search really deeply in the"
+  ],
+  [
+   1326.5,
+   "scientific literature and pull and"
+  ],
+  [
+   1328.2,
+   "synthesize relevant information, and"
+  ],
+  [
+   1330.4,
+   "also use tools to, you know, plot out"
+  ],
+  [
+   1332.8,
+   "graphs and charts and tables and give me"
+  ],
+  [
+   1334.7,
+   "a really comprehensive report on this"
+  ],
+  [
+   1337.0,
+   "specific issue. Now, it's not like the"
+  ],
+  [
+   1338.9,
+   "other frontier models can do this. So,"
+  ],
+  [
+   1340.7,
+   "this is more of a test to show you its"
+  ],
+  [
+   1342.5,
+   "writing style, its deep research style,"
+  ],
+  [
+   1344.5,
+   "and, you know, its overall vibe. For"
+  ],
+  [
+   1346.2,
+   "example, GPT 5.6 tends to be very short"
+  ],
+  [
+   1348.9,
+   "and concise, whereas Gemini seems to be"
+  ],
+  [
+   1351.4,
+   "a lot more verbose. All right, so this"
+  ],
+  [
+   1353.1,
+   "took a long time because I did enable"
+  ],
+  [
+   1354.8,
+   "the deep research option. It took around"
+  ],
+  [
+   1356.8,
+   "20 minutes, but here is the full report."
+  ],
+  [
+   1359.5,
+   "So, it gives me first an executive"
+  ],
+  [
+   1361.4,
+   "summary, and then it talks about the"
+  ],
+  [
+   1363.6,
+   "mechanisms of amyloid beta propagation,"
+  ],
+  [
+   1365.9,
+   "which is what I specified in the prompt."
+  ],
+  [
+   1367.5,
+   "It's jam-packed with information. Each"
+  ],
+  [
+   1369.3,
+   "piece of data does have the correct"
+  ],
+  [
+   1371.2,
+   "citation. And then afterwards, it gives"
+  ],
+  [
+   1373.0,
+   "me a nice flowchart showing how"
+  ],
+  [
+   1374.6,
+   "everything works. Afterwards, here are"
+  ],
+  [
+   1376.5,
+   "the mechanisms of tau propagation."
+  ],
+  [
+   1378.5,
+   "Again, super thorough and jam-packed"
+  ],
+  [
+   1380.8,
+   "with information, all with the relevant"
+  ],
+  [
+   1383.1,
+   "citations. And then here is section"
+  ],
+  [
+   1384.9,
+   "three. It gives me a nice concise table"
+  ],
+  [
+   1387.0,
+   "of all these antibodies. And then"
+  ],
+  [
+   1388.9,
+   "afterwards, here's another nice figure"
+  ],
+  [
+   1390.8,
+   "showing the results of all these trials."
+  ],
+  [
+   1392.9,
+   "And then here's another table. I really"
+  ],
+  [
+   1394.8,
+   "like the thoroughness and the amount of"
+  ],
+  [
+   1397.2,
+   "detail that it outputs in this research"
+  ],
+  [
+   1399.4,
+   "report. It's really hard to like"
+  ],
+  [
+   1401.0,
+   "objectively, you know, quantify its"
+  ],
+  [
+   1403.2,
+   "performance, but at least for me, I do"
+  ],
+  [
+   1405.4,
+   "like its output a lot more than GPT-5.6"
+  ],
+  [
+   1408.2,
+   "Soul, and especially Claude Fable, which"
+  ],
+  [
+   1410.4,
+   "won't even allow me to do any biomedical"
+  ],
+  [
+   1412.7,
+   "research. And then here's the next"
+  ],
+  [
+   1414.4,
+   "section, critical appraisal of phase"
+  ],
+  [
+   1416.2,
+   "three evidence, etc., etc. It gives me"
+  ],
+  [
+   1418.8,
+   "some really nice figures plotting"
+  ],
+  [
+   1420.5,
+   "everything out. Finally, it ends with"
+  ],
+  [
+   1422.5,
+   "synthesis and outlook. A super thorough"
+  ],
+  [
+   1424.8,
+   "deep research report with a ton of"
+  ],
+  [
+   1426.8,
+   "information. This would take a human"
+  ],
+  [
+   1428.7,
+   "like several weeks to compile all this"
+  ],
+  [
+   1430.7,
+   "information and plot everything out, but"
+  ],
+  [
+   1432.9,
+   "Kimi Chat 3 was able to do this in a"
+  ],
+  [
+   1434.4,
+   "matter of minutes. All right, so those"
+  ],
+  [
+   1436.2,
+   "were some of my tests on Kimi Chat 3. It"
+  ],
+  [
+   1439.1,
+   "was an absolute pleasure to use, and I"
+  ],
+  [
+   1442.1,
+   "hope you can feel the intelligence and"
+  ],
+  [
+   1444.2,
+   "performance here. Just from the initial"
+  ],
+  [
+   1445.8,
+   "vibe I got, this is definitely as good"
+  ],
+  [
+   1448.2,
+   "as GPT-5.6 or even Claude Fable, and"
+  ],
+  [
+   1451.0,
+   "definitely better than the previous"
+  ],
+  [
+   1452.6,
+   "Claude Opus 4.8. It's just so good at"
+  ],
+  [
+   1455.6,
+   "creating stuff and handling these really"
+  ],
+  [
+   1457.4,
+   "long horizon tasks. It knows how to"
+  ],
+  [
+   1459.6,
+   "check everything and verify with very"
+  ],
+  [
+   1461.7,
+   "few errors. Next, let's go over the"
+  ],
+  [
+   1463.8,
+   "specs and cost and performance. So,"
+  ],
+  [
+   1465.8,
+   "first of all, this will be open source."
+  ],
+  [
+   1468.0,
+   "They're going to release the model"
+  ],
+  [
+   1469.3,
+   "weights later this month. And this is a"
+  ],
+  [
+   1471.4,
+   "massive 2.8 trillion parameter model."
+  ],
+  [
+   1474.7,
+   "It's built on their Kimi Delta Intention"
+  ],
+  [
+   1477.2,
+   "and Attention Residuals, which is"
+  ],
+  [
+   1479.3,
+   "actually a really fascinating concept. I"
+  ],
+  [
+   1481.2,
+   "already covered it in this video, so see"
+  ],
+  [
+   1483.2,
+   "this to learn more about attention"
+  ],
+  [
+   1484.6,
+   "residuals. Anyways, back to here, this"
+  ],
+  [
+   1486.5,
+   "also has native vision capabilities, and"
+  ],
+  [
+   1489.0,
+   "it has a 1 million token context window,"
+  ],
+  [
+   1491.2,
+   "which is similar to, you know, most of"
+  ],
+  [
+   1492.9,
+   "the other frontier models. They also"
+  ],
+  [
+   1494.6,
+   "have a million token context window."
+  ],
+  [
+   1496.6,
+   "This is basically how much information"
+  ],
+  [
+   1498.3,
+   "you can fit into your prompt at once,"
+  ],
+  [
+   1499.8,
+   "and a million tokens is roughly 700,000"
+  ],
+  [
+   1502.4,
+   "words or a small to medium-sized code"
+  ],
+  [
+   1504.2,
+   "base. So, especially if you're working"
+  ],
+  [
+   1505.8,
+   "with a ton of documents with a ton of"
+  ],
+  [
+   1507.6,
+   "text or if you're working with a code"
+  ],
+  [
+   1509.2,
+   "base with a ton of files, then this is"
+  ],
+  [
+   1510.8,
+   "basically able to store a lot of your"
+  ],
+  [
+   1513.0,
+   "information into its memory as context"
+  ],
+  [
+   1515.2,
+   "to process. Now, like all of the"
+  ],
+  [
+   1516.9,
+   "frontier models out there, this is"
+  ],
+  [
+   1518.3,
+   "designed for long horizon coding,"
+  ],
+  [
+   1520.1,
+   "knowledge work, and reasoning tasks. And"
+  ],
+  [
+   1522.1,
+   "check out these benchmarks. This is"
+  ],
+  [
+   1524.1,
+   "absolutely crazy. So, in terms of Deep"
+  ],
+  [
+   1526.2,
+   "Swee, which is like currently the most"
+  ],
+  [
+   1527.9,
+   "accurate measure of how good an AI model"
+  ],
+  [
+   1530.0,
+   "is at software engineering tasks, you"
+  ],
+  [
+   1532.6,
+   "can see that Kim i K 3 is edging really"
+  ],
+  [
+   1535.1,
+   "close to Fable 5 and GPT 5.6. And it's a"
+  ],
+  [
+   1538.9,
+   "massive lead compared with, you know,"
+  ],
+  [
+   1541.0,
+   "the previous Opus 4.8 as well as the"
+  ],
+  [
+   1544.0,
+   "next best open-source model GLM 4.2."
+  ],
+  [
+   1546.9,
+   "This is over a 20-point lead, which is"
+  ],
+  [
+   1548.9,
+   "crazy. And then in terms of Terminal"
+  ],
+  [
+   1550.7,
+   "Bench, Frontier Swee, Program Bench, and"
+  ],
+  [
+   1552.8,
+   "all these other agentic coding and"
+  ],
+  [
+   1554.7,
+   "software engineering benchmarks, again,"
+  ],
+  [
+   1556.5,
+   "you can see that Kim i K 3 in some cases"
+  ],
+  [
+   1559.2,
+   "is even better than the best model out"
+  ],
+  [
+   1561.4,
+   "there, GPT 5.6 Soul, as well as Claude's"
+  ],
+  [
+   1564.5,
+   "best model, Fable 5. Absolutely"
+  ],
+  [
+   1566.8,
+   "ridiculous, especially since this is"
+  ],
+  [
+   1569.1,
+   "from an open-source model. Same with"
+  ],
+  [
+   1570.9,
+   "like general agentic tasks, across the"
+  ],
+  [
+   1573.1,
+   "board, it's pretty much on par with"
+  ],
+  [
+   1574.7,
+   "Fable 5 and GPT 5.6 Soul. Like for some"
+  ],
+  [
+   1577.5,
+   "instances, like this AI briefcase score,"
+  ],
+  [
+   1579.8,
+   "it even beats GPT 5.6. Same with like"
+  ],
+  [
+   1582.7,
+   "Automation Bench, Spreadsheet Bench,"
+  ],
+  [
+   1584.7,
+   "Browse Comp, it even beats GPT 5.6 and"
+  ],
+  [
+   1587.8,
+   "Fable 5. Same with like visual agents,"
+  ],
+  [
+   1590.4,
+   "especially for Chart Archive, which is"
+  ],
+  [
+   1592.0,
+   "like analyzing scientific charts and"
+  ],
+  [
+   1594.0,
+   "figures, again, it's among the best of"
+  ],
+  [
+   1596.1,
+   "the best models out there. And get this,"
+  ],
+  [
+   1598.0,
+   "not only is it among the most"
+  ],
+  [
+   1599.7,
+   "intelligent, but it's also way cheaper."
+  ],
+  [
+   1602.4,
+   "So, here are some charts showing the"
+  ],
+  [
+   1604.4,
+   "cost versus performance. And the x-axis"
+  ],
+  [
+   1607.1,
+   "is the cost per task, the lower the"
+  ],
+  [
+   1609.1,
+   "better. Ideally, you want to be in the"
+  ],
+  [
+   1611.1,
+   "upper left corner, and as you can see,"
+  ],
+  [
+   1613.4,
+   "Kimiko 3 is indeed located in this"
+  ],
+  [
+   1615.8,
+   "corner, making it way more"
+  ],
+  [
+   1617.3,
+   "cost-efficient than even Claude Mythos"
+  ],
+  [
+   1619.7,
+   "or Opus. Kimiko 3 also has incredible 3D"
+  ],
+  [
+   1623.8,
+   "reasoning, as you can see from my piano"
+  ],
+  [
+   1626.2,
+   "and Blender demo. So, here are some"
+  ],
+  [
+   1628.3,
+   "additional examples of games or"
+  ],
+  [
+   1630.2,
+   "interactive experiences that it has"
+  ],
+  [
+   1632.3,
+   "coded up. I got to say, in terms of"
+  ],
+  [
+   1634.3,
+   "video game development, this is the best"
+  ],
+  [
+   1636.7,
+   "model out there, period. I find that its"
+  ],
+  [
+   1638.6,
+   "visual tastes are even better than"
+  ],
+  [
+   1640.2,
+   "Claude or GPT. If you look at this"
+  ],
+  [
+   1642.6,
+   "independent leaderboard by Artificial"
+  ],
+  [
+   1644.3,
+   "Analysis, you can see that Kimiko 3"
+  ],
+  [
+   1646.6,
+   "edges very close to the best GPT and the"
+  ],
+  [
+   1649.2,
+   "best Claude. It's only like two points"
+  ],
+  [
+   1651.2,
+   "behind the best GPT, and this is way"
+  ],
+  [
+   1653.4,
+   "more performant than the previous best"
+  ],
+  [
+   1655.5,
+   "open-source model GLM 5.2. And if you"
+  ],
+  [
+   1658.0,
+   "look at the cost per task, then again,"
+  ],
+  [
+   1660.0,
+   "Kimiko 3 is the most cost-efficient."
+  ],
+  [
+   1662.4,
+   "It's cheaper than GPT 5.6 and way"
+  ],
+  [
+   1665.2,
+   "cheaper than Claude Fable 5. Now, if you"
+  ],
+  [
+   1667.8,
+   "look at this hallucination rate"
+  ],
+  [
+   1669.4,
+   "leaderboard, then you can see that"
+  ],
+  [
+   1670.7,
+   "Kimiko 3 gets a score of 51%. So, it"
+  ],
+  [
+   1674.1,
+   "does hallucinate less than Claude Fable"
+  ],
+  [
+   1676.4,
+   "5, which is 55% and GPT 5.6 Soul, which"
+  ],
+  [
+   1680.1,
+   "is even worse. This hallucinates 89% of"
+  ],
+  [
+   1682.9,
+   "the time from that test. So, compared to"
+  ],
+  [
+   1685.6,
+   "Claude and GPT, Kimiko 3 is less likely"
+  ],
+  [
+   1688.0,
+   "to hallucinate. And if you look at this"
+  ],
+  [
+   1689.8,
+   "leaderboard by Arena, where people can"
+  ],
+  [
+   1691.6,
+   "blind test different AI models, in terms"
+  ],
+  [
+   1693.3,
+   "of this Code Arena, which tests AI"
+  ],
+  [
+   1695.6,
+   "models on front-end web dev, you can see"
+  ],
+  [
+   1697.6,
+   "that Kimiko 3 even beats Claude Fable"
+  ],
+  [
+   1699.9,
+   "and GPT 5.6, and it leads by a huge"
+  ],
+  [
+   1703.1,
+   "margin. Not only that, but again, if you"
+  ],
+  [
+   1705.0,
+   "look at the price, this is way cheaper"
+  ],
+  [
+   1706.8,
+   "than Claude or GPT. Finally, let's also"
+  ],
+  [
+   1709.8,
+   "go over where you can use it. So, you"
+  ],
+  [
+   1712.1,
+   "can use it on their online chat"
+  ],
+  [
+   1714.0,
+   "interface, which is just kemi.com, or"
+  ],
+  [
+   1716.4,
+   "you can also use it via their new"
+  ],
+  [
+   1718.2,
+   "desktop app called Kimiko Work. This"
+  ],
+  [
+   1720.2,
+   "basically lets you use Kimiko to work"
+  ],
+  [
+   1722.2,
+   "with your local files. It's very similar"
+  ],
+  [
+   1724.0,
+   "to the new ChatGPT Work, or you can also"
+  ],
+  [
+   1726.6,
+   "use it via Kimiko"
+  ],
+  [
+   1728.2,
+   "as I've shown you in this tutorial. You"
+  ],
+  [
+   1729.8,
+   "can easily add it as an extension in VS"
+  ],
+  [
+   1731.8,
+   "code. And if you're a developer, this is"
+  ],
+  [
+   1733.8,
+   "already out via their API. And like I"
+  ],
+  [
+   1736.4,
+   "said, this will be open source, so here"
+  ],
+  [
+   1738.3,
+   "it says the full model weights will be"
+  ],
+  [
+   1739.8,
+   "released by July 27th. So, that sums up"
+  ],
+  [
+   1742.6,
+   "my review of Kimi K3. Not only is this"
+  ],
+  [
+   1745.6,
+   "among the best of the best models out"
+  ],
+  [
+   1747.4,
+   "there, but it's also the most cost"
+  ],
+  [
+   1749.8,
+   "efficient, plus they're going to open"
+  ],
+  [
+   1751.2,
+   "source this, which is crazy. You know,"
+  ],
+  [
+   1752.9,
+   "it's kind of hilarious how over the past"
+  ],
+  [
+   1755.5,
+   "the US government kind of suspended"
+  ],
+  [
+   1757.7,
+   "access to the frontier models like GPT"
+  ],
+  [
+   1759.9,
+   "5.6 and Fable over fears that it'll be"
+  ],
+  [
+   1762.3,
+   "too dangerous, but Kimi K3 just"
+  ],
+  [
+   1764.4,
+   "completely undermined everything. They"
+  ],
+  [
+   1766.8,
+   "released a model with the same"
+  ],
+  [
+   1768.3,
+   "intelligence, plus it's going to be open"
+  ],
+  [
+   1770.2,
+   "weights, so everyone can use it. God"
+  ],
+  [
+   1772.2,
+   "bless the Kimi team and the other open"
+  ],
+  [
+   1774.0,
+   "source AI labs. Anyways, if you've had a"
+  ],
+  [
+   1776.0,
+   "chance to play around with Kimi 3, let"
+  ],
+  [
+   1778.2,
+   "me know in the comments what you think"
+  ],
+  [
+   1779.4,
+   "of this. As always, I will be on the"
+  ],
+  [
+   1781.7,
+   "lookout for the top AI news and tools to"
+  ],
+  [
+   1784.7,
+   "share with you. So, if you enjoyed this"
+  ],
+  [
+   1786.6,
+   "video, remember to like, share,"
+  ],
+  [
+   1788.3,
+   "subscribe, and stay tuned for more"
+  ],
+  [
+   1790.4,
+   "content. Also, there's just so much"
+  ],
+  [
+   1792.8,
+   "happening in the world of AI every week,"
+  ],
+  [
+   1794.6,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1797.0,
+   "YouTube channel. So, to really stay up"
+  ],
+  [
+   1799.4,
+   "to date with all that's going on in AI,"
+  ],
+  [
+   1802.1,
+   "be sure to subscribe to my free weekly"
+  ],
+  [
+   1804.7,
+   "newsletter. The link to that will be in"
+  ],
+  [
+   1806.5,
+   "the description below. Thanks for"
+  ],
+  [
+   1808.2,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1810.2,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Kimi K3",
@@ -90,47 +3347,119 @@
    "start": 0,
    "end": 40,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Guys, this is pretty crazy. Open-source AI is no longer a few months behind the closed frontier models. Today, we have a new open-source model which is just as good. So, Moonshot AI just released their latest model, Kimmy K3. It's a massive open-source model and get this, it's right up there among the best closed models out there including GPT 5.6 and Claude Fable. Like, this is ridiculously intelligent and performant. In this video, we're going to go over all the impressive things it can do and of course I'm going to show you where and how to use it. Plus, we're going to go over its cost, specs, benchmarks, and performance against other AI models. Let's jump right in. First of all, it's"
   },
   {
    "name": "Kimi attention residual explainer",
    "links": [
     "https://youtu.be/2IfAVV7ewO0"
    ],
-   "start": null,
-   "end": null,
+   "start": 1474,
+   "end": 1549,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "It's built on their Kimi Delta Intention and Attention Residuals, which is actually a really fascinating concept. I already covered it in this video, so see this to learn more about attention residuals. Anyways, back to here, this also has native vision capabilities, and it has a 1 million token context window, which is similar to, you know, most of the other frontier models. They also have a million token context window. This is basically how much information you can fit into your prompt at once, and a million tokens is roughly 700,000 words or a small to medium-sized code base. So, especially if you're working with a ton of documents with a ton of text or if you're working with a code base with a ton of files, then this is basically able to store a lot of your information into its memory as context to process. Now, like all of the frontier models out there, this is designed for long horizon coding, knowledge work, and reasoning tasks. And check out these benchmarks. This is absolutely crazy. So, in terms of Deep Swee, which is like currently the most accurate measure of how good an AI model is at software engineering tasks, you can see that Kim i K 3 is edging really close to Fable 5 and GPT 5.6. And it's a massive lead compared with, you know, the previous Opus 4.8 as well as the next best open-source model GLM 4.2. This is over a 20-point lead, which is crazy. And then in terms of Terminal"
   },
   {
    "name": "GLM 5.2 review",
    "links": [
     "https://youtu.be/6d__WOpZswY"
    ],
-   "start": null,
-   "end": null,
+   "start": 1739,
+   "end": 1811,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "So, that sums up my review of Kimi K3. Not only is this among the best of the best models out there, but it's also the most cost efficient, plus they're going to open source this, which is crazy. You know, it's kind of hilarious how over the past the US government kind of suspended access to the frontier models like GPT 5.6 and Fable over fears that it'll be too dangerous, but Kimi K3 just completely undermined everything. They released a model with the same intelligence, plus it's going to be open weights, so everyone can use it. God bless the Kimi team and the other open source AI labs. Anyways, if you've had a chance to play around with Kimi 3, let me know in the comments what you think of this. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   },
   {
    "name": "GPT 5.6 review",
    "links": [
     "https://youtu.be/SettwwX2cCI"
    ],
-   "start": null,
-   "end": null,
+   "start": 1739,
+   "end": 1811,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "So, that sums up my review of Kimi K3. Not only is this among the best of the best models out there, but it's also the most cost efficient, plus they're going to open source this, which is crazy. You know, it's kind of hilarious how over the past the US government kind of suspended access to the frontier models like GPT 5.6 and Fable over fears that it'll be too dangerous, but Kimi K3 just completely undermined everything. They released a model with the same intelligence, plus it's going to be open weights, so everyone can use it. God bless the Kimi team and the other open source AI labs. Anyways, if you've had a chance to play around with Kimi 3, let me know in the comments what you think of this. As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   },
   {
    "name": "Claude Fable review",
    "links": [
     "https://youtu.be/GUEE9OA4keo"
    ],
-   "start": null,
-   "end": null,
+   "start": 18,
+   "end": 93,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Closed models out there including GPT 5.6 and Claude Fable. Like, this is ridiculously intelligent and performant. In this video, we're going to go over all the impressive things it can do and of course I'm going to show you where and how to use it. Plus, we're going to go over its cost, specs, benchmarks, and performance against other AI models. Let's jump right in. First of all, it's important to note that all the top AI models can already do simple stuff like helping you summarize things, take notes, reply to emails, writing essays, etc. So, instead, what we're going to test are some much harder prompts that require like multiple skills, workflows, tools. I'm going to test the hell out of it on much trickier prompts. Now, there are various places you can use Kimmy K3. For example, you can just use it directly on their online chat interface. But, if you use it this way, you're not really unlocking its full potential. That's because this is designed for multi-step long horizon agentic workflows. So, basically, tasks where it can autonomously use tools and keep doing stuff for multiple steps until it achieves your goal. So, actually, a better way to use Kimmy K3 and all the frontier models is to use it through an agentic harness. Now, you could link this to Claude Code or Codex or what I like to use is their native harness called Kimmy Code. And with this, you can basically use Kimmy as an agent to"
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797676018,
+  "results": [
+   {
+    "does": "Open-source frontier LLM from Moonshot AI for long-horizon coding, agentic workflows, knowledge work and reasoning, with native vision and a 1M-token context window.",
+    "said": "Shows it rivals closed frontier models like GPT 5.6 and Claude Fable, with native vision and a 1M-token context window. Says the online chat doesn't unlock its full potential - it's built for multi-step agentic workflows - and calls it the most cost-efficient model with open weights.",
+    "category": "LLM & Chat",
+    "tags": [
+     "open-source",
+     "llm",
+     "coding",
+     "agentic",
+     "long-context",
+     "vision"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Explainer video on Kimi Delta Intention and Attention Residuals, the architecture concept behind Kimi K3.",
+    "said": "Says Kimi K3 is built on Kimi Delta Intention and Attention Residuals, 'a really fascinating concept' he already covered in this video, and points viewers there to learn more about attention residuals.",
+    "category": "Research & Science",
+    "tags": [
+     "attention-residuals",
+     "explainer",
+     "llm-architecture",
+     "research",
+     "kimi"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Review video of GLM 5.2, an AI model, covering its capabilities and performance.",
+    "said": "Says open-source labs deserve praise ('God bless the Kimi team and the other open source AI labs'), and that there's too much AI news weekly to cover on his channel - subscribe to stay up to date.",
+    "category": "LLM & Chat",
+    "tags": [
+     "glm-5.2",
+     "review",
+     "llm",
+     "open-source",
+     "benchmarks"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Video review of GPT 5.6, a closed frontier AI model whose access the US government suspended over safety fears.",
+    "said": "Says GPT 5.6 is among the best closed frontier models Kimi K3 rivals, and that the US government suspended access to frontier models like GPT 5.6 over safety fears - yet Kimi K3 delivers the same intelligence with open weights everyone can use.",
+    "category": "LLM & Chat",
+    "tags": [
+     "gpt-5.6",
+     "review",
+     "llm",
+     "frontier",
+     "closed-model"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Video review of Claude Fable, a closed frontier AI model whose access was suspended over safety fears.",
+    "said": "Says Claude Fable is one of the best closed models Kimi K3 sits alongside ('ridiculously intelligent and performant'), and that access to frontier models like Fable was suspended by the US government over safety fears while Kimi K3 released the same intelligence with open weights.",
+    "category": "LLM & Chat",
+    "tags": [
+     "claude-fable",
+     "review",
+     "llm",
+     "frontier",
+     "closed-model"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

@@ -114,8 +114,4481 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/uQ2Hqg5MZ-8/hqdefault.jpg",
  "view_count": 103458,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane. Open-source AI is no"
+  ],
+  [
+   8.1,
+   "longer a few months behind. It has"
+  ],
+  [
+   10.0,
+   "actually caught up to Frontier. We can"
+  ],
+  [
+   12.2,
+   "finally do AI video generation locally"
+  ],
+  [
+   14.6,
+   "on just a mobile phone. Speaking of"
+  ],
+  [
+   16.7,
+   "phones, we can also now use one of the"
+  ],
+  [
+   18.6,
+   "best consumer open-source models, Qwen"
+  ],
+  [
+   20.8,
+   "3.6, and Jack Packets run locally on"
+  ],
+  [
+   23.6,
+   "just a phone. Google releases an"
+  ],
+  [
+   25.3,
+   "open-source model that allows you to"
+  ],
+  [
+   26.8,
+   "precisely control heads and faces. We"
+  ],
+  [
+   29.5,
+   "have an open-source AI that can make any"
+  ],
+  [
+   31.8,
+   "character dance to any music you input."
+  ],
+  [
+   34.5,
+   "And speaking of music, this AI can turn"
+  ],
+  [
+   36.3,
+   "a full song into the notes for each"
+  ],
+  [
+   38.6,
+   "separate instrument. It's like you're"
+  ],
+  [
+   40.2,
+   "reverse engineering the entire song."
+  ],
+  [
+   42.3,
+   "OpenAI reveals a new model that's"
+  ],
+  [
+   44.1,
+   "designed to attack other AIs. We have a"
+  ],
+  [
+   46.7,
+   "new ultra-fast image upscaler and"
+  ],
+  [
+   48.8,
+   "another one that's really good at"
+  ],
+  [
+   50.2,
+   "background removal, even for tricky"
+  ],
+  [
+   52.3,
+   "situations. We have some ridiculous"
+  ],
+  [
+   54.5,
+   "humanoid robot demos, including a"
+  ],
+  [
+   56.4,
+   "humanoid cage fight and a lot more. So,"
+  ],
+  [
+   58.9,
+   "let's jump right in. First up, NVIDIA"
+  ],
+  [
+   61.4,
+   "releases a really useful AI called ARTI."
+  ],
+  [
+   64.5,
+   "This is an AI that can generate"
+  ],
+  [
+   66.1,
+   "realistic 3D human movements in real"
+  ],
+  [
+   68.6,
+   "time while letting you change the action"
+  ],
+  [
+   71.0,
+   "or control the character's path. So,"
+  ],
+  [
+   73.3,
+   "here's how it works. You can input a"
+  ],
+  [
+   75.5,
+   "text prompt or specify a movement or"
+  ],
+  [
+   78.1,
+   "even add optional controls like paths,"
+  ],
+  [
+   80.4,
+   "waypoints, key poses, or joint"
+  ],
+  [
+   82.4,
+   "positions, and from that the AI can"
+  ],
+  [
+   84.6,
+   "generate a continuous 3D human animation"
+  ],
+  [
+   87.8,
+   "from your exact inputs, as you can see"
+  ],
+  [
+   90.4,
+   "from these demos. And the cool thing is"
+  ],
+  [
+   92.4,
+   "this responds in real time. You can"
+  ],
+  [
+   94.5,
+   "include some pretty specific details in"
+  ],
+  [
+   96.9,
+   "your prompt and it's still able to"
+  ],
+  [
+   98.4,
+   "understand and handle all these"
+  ],
+  [
+   99.8,
+   "movements. Plus, you can keep streaming"
+  ],
+  [
+   102.0,
+   "this for a long time. In fact, they say"
+  ],
+  [
+   104.4,
+   "that you can stream this potentially"
+  ],
+  [
+   106.3,
+   "forever. So, this is like infinite"
+  ],
+  [
+   108.0,
+   "streaming. It can keep generating the"
+  ],
+  [
+   109.7,
+   "animation until you press stop. Now,"
+  ],
+  [
+   111.8,
+   "instead of just generating a human"
+  ],
+  [
+   113.6,
+   "animation like this, you can also use"
+  ],
+  [
+   115.9,
+   "this to control a humanoid robot,"
+  ],
+  [
+   118.2,
+   "specifically the Unitree G1 in this"
+  ],
+  [
+   120.6,
+   "simulation as well. So, this can be"
+  ],
+  [
+   122.8,
+   "useful for like games, animations,"
+  ],
+  [
+   125.0,
+   "virtual characters, and of course,"
+  ],
+  [
+   126.4,
+   "training robots. The interesting part is"
+  ],
+  [
+   129.0,
+   "that RD plans the motion in two stages."
+  ],
+  [
+   131.6,
+   "It first works out the character's"
+  ],
+  [
+   133.0,
+   "overall position and movement through"
+  ],
+  [
+   134.8,
+   "the scene, then fills in detailed body"
+  ],
+  [
+   137.4,
+   "motion. Think of it like planning the"
+  ],
+  [
+   139.1,
+   "path first, then animating the arms and"
+  ],
+  [
+   141.4,
+   "legs and body afterwards. The awesome"
+  ],
+  [
+   143.5,
+   "thing is they've released the code and"
+  ],
+  [
+   145.1,
+   "models to this already. So, if you click"
+  ],
+  [
+   147.0,
+   "on this code button and you scroll down"
+  ],
+  [
+   149.1,
+   "a bit, here it contains all the"
+  ],
+  [
+   150.5,
+   "instructions on how to download and run"
+  ],
+  [
+   152.6,
+   "this locally on your computer. And it's"
+  ],
+  [
+   154.9,
+   "actually fairly tiny, so each model is"
+  ],
+  [
+   157.0,
+   "only like 765 megabytes. If you're"
+  ],
+  [
+   159.9,
+   "interested in reading further, I'll link"
+  ],
+  [
+   161.6,
+   "to this main page in the description"
+  ],
+  [
+   163.5,
+   "below. Also this week, this is pretty"
+  ],
+  [
+   166.0,
+   "exciting. You can actually now generate"
+  ],
+  [
+   168.2,
+   "videos locally on just a phone. So, this"
+  ],
+  [
+   171.3,
+   "is called Mobile WAN, and this allows"
+  ],
+  [
+   173.8,
+   "you to run Alibaba's WAN directly on a"
+  ],
+  [
+   177.1,
+   "mobile device. In fact, here are some"
+  ],
+  [
+   178.9,
+   "examples of the original WAN 2.25"
+  ],
+  [
+   182.0,
+   "billion parameter model versus this"
+  ],
+  [
+   183.8,
+   "Mobile WAN, which is generated on just a"
+  ],
+  [
+   186.4,
+   "phone. So, this is able to take in a"
+  ],
+  [
+   188.7,
+   "text prompt and output a 5-second video"
+  ],
+  [
+   191.3,
+   "at 480p resolution and 16 frames per"
+  ],
+  [
+   194.5,
+   "second, which is already not bad"
+  ],
+  [
+   196.3,
+   "considering that, you know, phones are"
+  ],
+  [
+   198.0,
+   "not meant to run video generators,"
+  ],
+  [
+   200.0,
+   "right? You often need quite a powerful"
+  ],
+  [
+   201.9,
+   "Nvidia CUDA GPU in order to generate"
+  ],
+  [
+   204.2,
+   "videos. But here it's able to generate a"
+  ],
+  [
+   206.5,
+   "5-second video just on a phone in around"
+  ],
+  [
+   209.0,
+   "20 seconds. Now, as you would expect,"
+  ],
+  [
+   211.3,
+   "this requires some really heavy"
+  ],
+  [
+   213.2,
+   "optimization and compression in order to"
+  ],
+  [
+   215.6,
+   "make this work on a phone. So, here's"
+  ],
+  [
+   217.3,
+   "what they did. It basically generates"
+  ],
+  [
+   219.1,
+   "the video in small chunks instead of"
+  ],
+  [
+   221.1,
+   "processing every frame together. They"
+  ],
+  [
+   223.1,
+   "also had to do some really heavy"
+  ],
+  [
+   225.4,
+   "pruning, so for example, they removed"
+  ],
+  [
+   227.3,
+   "some less useful attention heads, they"
+  ],
+  [
+   229.8,
+   "reduced generation to just three steps"
+  ],
+  [
+   232.4,
+   "instead of the average 20 to 30 steps,"
+  ],
+  [
+   235.1,
+   "and they also used a very"
+  ],
+  [
+   236.2,
+   "memory-efficient video decoder. But"
+  ],
+  [
+   238.7,
+   "afterwards, what you get is something"
+  ],
+  [
+   240.1,
+   "that just works on your phone. The"
+  ],
+  [
+   242.1,
+   "awesome thing is they released this"
+  ],
+  [
+   243.6,
+   "already. So, if you click on this code"
+  ],
+  [
+   245.6,
+   "button and you scroll down a bit, here"
+  ],
+  [
+   247.5,
+   "it contains all the instructions on how"
+  ],
+  [
+   249.5,
+   "to download and run this on your phone."
+  ],
+  [
+   251.8,
+   "Also, if you click on their hugging face"
+  ],
+  [
+   253.9,
+   "folder, notice that the total size of"
+  ],
+  [
+   255.8,
+   "everything is only 9.9 GB, so it's"
+  ],
+  [
+   258.6,
+   "fairly tiny. If you're interested in"
+  ],
+  [
+   260.6,
+   "reading further, I'll link to this main"
+  ],
+  [
+   262.4,
+   "page in the description below. Also this"
+  ],
+  [
+   264.9,
+   "week, the fastest open-source upscaler"
+  ],
+  [
+   267.4,
+   "just gotten better. So, Nvidia just"
+  ],
+  [
+   269.5,
+   "released a new update to their PID"
+  ],
+  [
+   271.8,
+   "upscaler, and this is now version 1.5."
+  ],
+  [
+   274.6,
+   "Now, I already featured version 1 in a"
+  ],
+  [
+   276.6,
+   "previous video, so see this if you're"
+  ],
+  [
+   278.5,
+   "interested in learning more. But version"
+  ],
+  [
+   280.4,
+   "1.5 offers even better details and color"
+  ],
+  [
+   283.5,
+   "fidelity. For example, here is a"
+  ],
+  [
+   285.7,
+   "comparison between version 1, which is"
+  ],
+  [
+   287.8,
+   "what you see here, and then here is"
+  ],
+  [
+   289.8,
+   "version 1.5. You can see the details are"
+  ],
+  [
+   292.2,
+   "a lot clearer, and the colors are also"
+  ],
+  [
+   294.7,
+   "better. Or here's another example, here"
+  ],
+  [
+   296.6,
+   "is version 1, and then here is version"
+  ],
+  [
+   298.9,
+   "1.5. You can see everything is just a"
+  ],
+  [
+   301.4,
+   "lot sharper and more detailed, and the"
+  ],
+  [
+   303.7,
+   "colors are also slightly better. And"
+  ],
+  [
+   305.6,
+   "then here's another example. The best"
+  ],
+  [
+   307.3,
+   "part is you can use this with different"
+  ],
+  [
+   309.5,
+   "image models, including latent image,"
+  ],
+  [
+   311.2,
+   "flux, and Z image. And like I showed in"
+  ],
+  [
+   313.5,
+   "my previous video, this is incredibly"
+  ],
+  [
+   315.4,
+   "fast. This can turn a 512 by 512 latent"
+  ],
+  [
+   318.5,
+   "image into a 2K image in just a few"
+  ],
+  [
+   320.8,
+   "seconds on a consumer GPU. Now, if"
+  ],
+  [
+   323.1,
+   "you're interested in learning more, at"
+  ],
+  [
+   324.8,
+   "the top of the page they have released a"
+  ],
+  [
+   326.3,
+   "code button, and if you scroll down a"
+  ],
+  [
+   328.0,
+   "bit, here is how you can download and"
+  ],
+  [
+   330.4,
+   "run PID locally on your computer. If"
+  ],
+  [
+   333.0,
+   "you're interested in reading further,"
+  ],
+  [
+   334.5,
+   "I'll link to this main page in the"
+  ],
+  [
+   336.3,
+   "description below. Also this week, this"
+  ],
+  [
+   338.7,
+   "AI is potentially really useful for"
+  ],
+  [
+   341.2,
+   "making music. So, this is called Audio"
+  ],
+  [
+   343.7,
+   "to MIDI by Mirelo, and like the name"
+  ],
+  [
+   346.0,
+   "implies, you can upload a full song"
+  ],
+  [
+   348.2,
+   "including vocals and multiple"
+  ],
+  [
+   349.8,
+   "instruments, and it can generate"
+  ],
+  [
+   351.4,
+   "separate MIDI tracks for each"
+  ],
+  [
+   353.2,
+   "instrument. So, MIDI track basically"
+  ],
+  [
+   355.1,
+   "looks like this. These are basically the"
+  ],
+  [
+   357.2,
+   "notes that are played for each"
+  ],
+  [
+   358.7,
+   "instrument. So, it's like you're"
+  ],
+  [
+   360.2,
+   "dissecting or reverse engineering the"
+  ],
+  [
+   362.4,
+   "song. In fact, you can try this out for"
+  ],
+  [
+   364.2,
+   "free online. So, let me click on this"
+  ],
+  [
+   367.1,
+   "Meloddyne Studio, and then after you"
+  ],
+  [
+   369.2,
+   "sign up for free, let's click on audio"
+  ],
+  [
+   371.3,
+   "to MIDI, and here's where I can upload a"
+  ],
+  [
+   373.7,
+   "song. So, let me upload a short section"
+  ],
+  [
+   376.1,
+   "from this song."
+  ],
+  [
+   379.2,
+   ">> [music]"
+  ],
+  [
+   383.8,
+   "[music]"
+  ],
+  [
+   389.7,
+   "[music]"
+  ],
+  [
+   392.3,
+   ">> So, let me drag that over here, and then"
+  ],
+  [
+   394.8,
+   "afterwards, we need to click on agree"
+  ],
+  [
+   396.8,
+   "and continue, and then click on identify"
+  ],
+  [
+   399.1,
+   "automatically, and let's see what we"
+  ],
+  [
+   400.9,
+   "get. All right, so it has automatically"
+  ],
+  [
+   403.4,
+   "detected voice, drums, synth, strings,"
+  ],
+  [
+   405.5,
+   "synth pad. It detect bass, but we can"
+  ],
+  [
+   408.7,
+   "also manually add a bass if we wanted"
+  ],
+  [
+   410.8,
+   "to. Let's just leave it at the default,"
+  ],
+  [
+   413.3,
+   "and then click generate MIDI. So,"
+  ],
+  [
+   414.9,
+   "afterwards, it's proceeding to generate"
+  ],
+  [
+   416.9,
+   "the MIDI notes for all these"
+  ],
+  [
+   418.6,
+   "instruments. How cool is that? And"
+  ],
+  [
+   421.5,
+   "afterwards, let's press play."
+  ],
+  [
+   426.4,
+   ">> [music]"
+  ],
+  [
+   434.3,
+   "[music]"
+  ],
+  [
+   438.2,
+   ">> So, not too bad, as you can see. It was"
+  ],
+  [
+   440.3,
+   "first able to separate the voice plus"
+  ],
+  [
+   442.4,
+   "all these different instruments"
+  ],
+  [
+   443.5,
+   "including the synth pad and the drums,"
+  ],
+  [
+   446.0,
+   "and it's able to generate notes for each"
+  ],
+  [
+   448.4,
+   "instrument. This is already really"
+  ],
+  [
+   450.0,
+   "impressive. Now, it's not completely"
+  ],
+  [
+   451.8,
+   "accurate. I think it's like 80% there,"
+  ],
+  [
+   454.1,
+   "but then you can plug each track into a"
+  ],
+  [
+   455.9,
+   "DAW and then customize and fix certain"
+  ],
+  [
+   458.3,
+   "things yourself. So, if you want to take"
+  ],
+  [
+   459.8,
+   "inspiration from an existing song, or if"
+  ],
+  [
+   462.0,
+   "you want to easily extract the notes of"
+  ],
+  [
+   464.0,
+   "all the instruments in any song, this is"
+  ],
+  [
+   465.9,
+   "a very powerful AI tool to use. The"
+  ],
+  [
+   468.4,
+   "awesome thing is this is already open"
+  ],
+  [
+   470.0,
+   "source. So, if you click on this GitHub"
+  ],
+  [
+   471.7,
+   "repo, it contains all the instructions"
+  ],
+  [
+   473.8,
+   "on how to download and run this locally"
+  ],
+  [
+   475.9,
+   "on your computer. Note that they"
+  ],
+  [
+   478.0,
+   "released three different variants of the"
+  ],
+  [
+   480.5,
+   "model. There's a small, medium, and"
+  ],
+  [
+   482.0,
+   "large one, but even the large one is"
+  ],
+  [
+   483.5,
+   "fairly tiny at only 1.4 billion"
+  ],
+  [
+   486.1,
+   "parameters. And this large one is only"
+  ],
+  [
+   488.4,
+   "5.5 GB in size. So, all three models"
+  ],
+  [
+   491.4,
+   "should be able to fit on most consumer"
+  ],
+  [
+   493.4,
+   "GPUs. Here it says that if you don't"
+  ],
+  [
+   495.8,
+   "have a GPU, then the small one could"
+  ],
+  [
+   497.7,
+   "even potentially fit on CPU. One thing"
+  ],
+  [
+   500.5,
+   "to keep in mind is that the model"
+  ],
+  [
+   502.2,
+   "weights are released under the Creative"
+  ],
+  [
+   504.7,
+   "Commons non-commercial license, so you"
+  ],
+  [
+   507.4,
+   "won't be able to use this for commercial"
+  ],
+  [
+   509.0,
+   "purposes. If you're interested in"
+  ],
+  [
+   510.8,
+   "reading further, I'll link to this main"
+  ],
+  [
+   512.6,
+   "page in the description below. Also this"
+  ],
+  [
+   515.0,
+   "week, we have a new release from the"
+  ],
+  [
+   517.0,
+   "Alibaba One Team. So, they just released"
+  ],
+  [
+   520.0,
+   "One Dancer. Like the name implies, this"
+  ],
+  [
+   522.3,
+   "can basically generate videos of"
+  ],
+  [
+   524.2,
+   "characters dancing. And it can generate"
+  ],
+  [
+   526.1,
+   "really long and synchronized videos."
+  ],
+  [
+   528.3,
+   "Now, the interesting thing here is that"
+  ],
+  [
+   530.2,
+   "this doesn't take in the existing"
+  ],
+  [
+   532.7,
+   "movements from a reference video, like"
+  ],
+  [
+   534.6,
+   "other dance animation tools. Instead,"
+  ],
+  [
+   537.5,
+   "this actually takes in music, and it can"
+  ],
+  [
+   539.6,
+   "generate a video of any character"
+  ],
+  [
+   541.6,
+   "dancing to the music. So, here's just"
+  ],
+  [
+   544.0,
+   "one example, and it can dance to a"
+  ],
+  [
+   545.8,
+   "variety of different music genres. For"
+  ],
+  [
+   548.2,
+   "example, here is Chinese classical"
+  ],
+  [
+   550.2,
+   "dance."
+  ],
+  [
+   551.5,
+   ">> [music]"
+  ],
+  [
+   557.4,
+   "[music]"
+  ],
+  [
+   560.2,
+   ">> And then here's a Latin example."
+  ],
+  [
+   565.6,
+   "And the best part is this can generate"
+  ],
+  [
+   567.4,
+   "really long videos, and the character"
+  ],
+  [
+   569.3,
+   "remains consistent the whole time."
+  ],
+  [
+   570.9,
+   "Whereas for other AI dancing or"
+  ],
+  [
+   573.3,
+   "character animation tools, usually they"
+  ],
+  [
+   575.1,
+   "can only remain consistent for a few"
+  ],
+  [
+   577.4,
+   "seconds. So, I mean, with this tool, you"
+  ],
+  [
+   579.3,
+   "can easily create like virtual dancers,"
+  ],
+  [
+   581.8,
+   "music videos, or related content just"
+  ],
+  [
+   584.2,
+   "from an image of a character and a song."
+  ],
+  [
+   586.4,
+   "You don't even need to choreograph or"
+  ],
+  [
+   588.4,
+   "coordinate the dance yourself. Now,"
+  ],
+  [
+   589.9,
+   "instead of just getting this model to"
+  ],
+  [
+   591.7,
+   "generate a dance randomly, you can also"
+  ],
+  [
+   593.6,
+   "insert keyframes to control exactly how"
+  ],
+  [
+   596.3,
+   "the character dances, as you can see in"
+  ],
+  [
+   598.3,
+   "these examples. The awesome thing is, as"
+  ],
+  [
+   600.6,
+   "with the previous One releases, this is"
+  ],
+  [
+   602.8,
+   "also open source. So, if you click on"
+  ],
+  [
+   604.8,
+   "this GitHub button, and you scroll down"
+  ],
+  [
+   606.8,
+   "a bit, here it contains all the"
+  ],
+  [
+   608.0,
+   "instructions on how to download and run"
+  ],
+  [
+   610.1,
+   "this locally on your computer. However,"
+  ],
+  [
+   612.5,
+   "before you get too excited, note that"
+  ],
+  [
+   614.2,
+   "the total size of everything is 85 GB,"
+  ],
+  [
+   617.3,
+   "so you'll need a really high-end GPU to"
+  ],
+  [
+   619.4,
+   "run this. But, of course, because this"
+  ],
+  [
+   621.2,
+   "is open source, I'm sure there's going"
+  ],
+  [
+   622.6,
+   "to be more quantized versions or maybe"
+  ],
+  [
+   624.6,
+   "GGEOFs in the future that can fit on"
+  ],
+  [
+   626.7,
+   "more consumer hardware. If you're"
+  ],
+  [
+   628.7,
+   "interested in reading further, I'll link"
+  ],
+  [
+   630.4,
+   "to this main page in the description"
+  ],
+  [
+   632.3,
+   "below. Also, this week Google releases"
+  ],
+  [
+   635.0,
+   "something called GNM, which stands for"
+  ],
+  [
+   637.2,
+   "generative entropic, I mean,"
+  ],
+  [
+   639.0,
+   "anthropometric"
+  ],
+  [
+   640.5,
+   "model and ecosystem. And this is"
+  ],
+  [
+   642.6,
+   "[clears throat] basically an AI that"
+  ],
+  [
+   644.1,
+   "lets you design faces and heads with"
+  ],
+  [
+   646.7,
+   "extreme precision. So, this takes"
+  ],
+  [
+   649.3,
+   "adjustable parameters, such as a"
+  ],
+  [
+   651.2,
+   "person's identity, facial expression,"
+  ],
+  [
+   653.5,
+   "head rotation, eye direction, and"
+  ],
+  [
+   655.4,
+   "position, and you can drag all of these"
+  ],
+  [
+   657.3,
+   "settings with sliders, and it basically"
+  ],
+  [
+   659.3,
+   "outputs a dense 3D head mesh with these"
+  ],
+  [
+   662.2,
+   "exact facial and head details. If you've"
+  ],
+  [
+   664.7,
+   "been playing around with AI image"
+  ],
+  [
+   666.0,
+   "generation, you might find that most"
+  ],
+  [
+   668.2,
+   "characters generated with AI kind of"
+  ],
+  [
+   670.4,
+   "look the same. They kind of have the"
+  ],
+  [
+   672.0,
+   "same faces, especially with the older"
+  ],
+  [
+   673.7,
+   "models. So, if you really want to"
+  ],
+  [
+   675.6,
+   "generate a unique-looking character with"
+  ],
+  [
+   677.9,
+   "a very specific-looking face, then GNM"
+  ],
+  [
+   680.8,
+   "by Google might help you achieve your"
+  ],
+  [
+   683.3,
+   "desired results. So, this even includes"
+  ],
+  [
+   685.8,
+   "really precise settings for internal"
+  ],
+  [
+   687.9,
+   "structures like the eyeballs, teeth,"
+  ],
+  [
+   690.4,
+   "gums, and the tongue. And all these"
+  ],
+  [
+   692.3,
+   "controls are separate, so you can change"
+  ],
+  [
+   694.4,
+   "only that specific feature without"
+  ],
+  [
+   696.6,
+   "affecting anything else in their"
+  ],
+  [
+   698.4,
+   "expression or face. Now, currently this"
+  ],
+  [
+   700.7,
+   "G&M head model contains 253 identity"
+  ],
+  [
+   704.1,
+   "controls, including like 170 controls"
+  ],
+  [
+   707.3,
+   "for the head and even 80 controls for"
+  ],
+  [
+   709.9,
+   "teeth components. And then in terms of"
+  ],
+  [
+   711.8,
+   "expression, it has 383 controls,"
+  ],
+  [
+   714.9,
+   "including 100 settings for each eye plus"
+  ],
+  [
+   718.0,
+   "150 settings for the lower face and even"
+  ],
+  [
+   720.2,
+   "32 settings for the tongue, which is"
+  ],
+  [
+   722.3,
+   "pretty crazy. The awesome thing is"
+  ],
+  [
+   724.2,
+   "they've released this under the Apache 2"
+  ],
+  [
+   726.1,
+   "license, so you can pretty much do"
+  ],
+  [
+   727.8,
+   "whatever you want with it, including"
+  ],
+  [
+   729.2,
+   "commercial usage. And here it contains"
+  ],
+  [
+   731.5,
+   "all the instructions on how to download"
+  ],
+  [
+   733.5,
+   "and run this locally on your computer."
+  ],
+  [
+   736.2,
+   "If you're interested in reading further,"
+  ],
+  [
+   737.9,
+   "I'll link to this main page in the"
+  ],
+  [
+   739.6,
+   "description below. Also this week, we"
+  ],
+  [
+   741.7,
+   "have a super powerful open-source"
+  ],
+  [
+   743.9,
+   "background remover called Lucida. This"
+  ],
+  [
+   746.6,
+   "is able to remove backgrounds of images"
+  ],
+  [
+   749.3,
+   "while preserving really difficult"
+  ],
+  [
+   750.9,
+   "details like glass, camouflage, text,"
+  ],
+  [
+   754.0,
+   "shadows, glow, or other tricky stuff."
+  ],
+  [
+   756.6,
+   "Here are some examples. You can choose"
+  ],
+  [
+   758.3,
+   "to remove all the petals and only keep"
+  ],
+  [
+   760.2,
+   "the face, and Lucida is able to handle"
+  ],
+  [
+   762.8,
+   "this very well. Whereas for other"
+  ],
+  [
+   764.8,
+   "background removal models, you can see"
+  ],
+  [
+   766.6,
+   "it's unable to detect this because the"
+  ],
+  [
+   768.6,
+   "appearance of the face and the"
+  ],
+  [
+   769.6,
+   "background are very similar. And same"
+  ],
+  [
+   771.6,
+   "with transparency. If we remove this"
+  ],
+  [
+   773.5,
+   "background, note that this vase should"
+  ],
+  [
+   775.4,
+   "also be slightly transparent. So Lucida"
+  ],
+  [
+   777.9,
+   "is able to handle this, but Ideogram as"
+  ],
+  [
+   780.1,
+   "you can see, was not able to add this"
+  ],
+  [
+   782.4,
+   "extra transparency. And then same with"
+  ],
+  [
+   784.3,
+   "text. Let's say we only want to isolate"
+  ],
+  [
+   786.8,
+   "this text but not the shadow. Lucida is"
+  ],
+  [
+   789.1,
+   "able to handle this very well, whereas"
+  ],
+  [
+   791.0,
+   "for Ideogram, you can see that it still"
+  ],
+  [
+   793.8,
+   "seems to preserve the shadow of this"
+  ],
+  [
+   795.8,
+   "text. This also works very well for hair"
+  ],
+  [
+   798.7,
+   "and other tricky stuff. So let's say we"
+  ],
+  [
+   800.6,
+   "want to remove this background. Well, as"
+  ],
+  [
+   802.6,
+   "you can see, Lucida is able to remove"
+  ],
+  [
+   805.1,
+   "more of the details near the hair, where"
+  ],
+  [
+   807.2,
+   "as this other competitor is not able to"
+  ],
+  [
+   809.4,
+   "remove these details. The awesome thing"
+  ],
+  [
+   811.6,
+   "is they released the model already. So"
+  ],
+  [
+   813.7,
+   "on this page if you scroll down a bit it"
+  ],
+  [
+   815.4,
+   "contains all the instructions on how to"
+  ],
+  [
+   817.5,
+   "download and run this locally on your"
+  ],
+  [
+   819.7,
+   "computer. They also released the details"
+  ],
+  [
+   822.0,
+   "on how it was trained and also the data"
+  ],
+  [
+   824.2,
+   "set. So this is completely open source"
+  ],
+  [
+   826.2,
+   "and it's under the MIT license which has"
+  ],
+  [
+   828.5,
+   "very minimal restrictions. And if you"
+  ],
+  [
+   830.3,
+   "look at the size of this this is fairly"
+  ],
+  [
+   832.0,
+   "tiny at less than 900 megabytes so you"
+  ],
+  [
+   834.4,
+   "should be able to fit this on most"
+  ],
+  [
+   835.7,
+   "consumer GPUs. They also have a free"
+  ],
+  [
+   838.0,
+   "demo on hugging face so if you click on"
+  ],
+  [
+   839.8,
+   "this link you can try out Lucida over"
+  ],
+  [
+   842.0,
+   "here for free. For example, let's enter"
+  ],
+  [
+   844.2,
+   "this image and then click on submit and"
+  ],
+  [
+   847.2,
+   "it should proceed to remove the"
+  ],
+  [
+   848.8,
+   "background of this image. And you notice"
+  ],
+  [
+   851.0,
+   "that it's fairly fast this only took"
+  ],
+  [
+   852.9,
+   "like 6 seconds and as you can see it's"
+  ],
+  [
+   855.0,
+   "also able to make you know the water and"
+  ],
+  [
+   857.8,
+   "the glass a bit transparent which is"
+  ],
+  [
+   859.7,
+   "correct. If you're interested in reading"
+  ],
+  [
+   861.8,
+   "further I'll link to this main page in"
+  ],
+  [
+   863.8,
+   "the description below. Also this week we"
+  ],
+  [
+   866.0,
+   "have a really cool AI called Motion for"
+  ],
+  [
+   868.5,
+   "Motion. This is an AI that can transfer"
+  ],
+  [
+   871.0,
+   "the movement from one video over to a"
+  ],
+  [
+   873.5,
+   "completely different video without"
+  ],
+  [
+   875.6,
+   "requiring any matching skeletons or any"
+  ],
+  [
+   878.3,
+   "control net or anything like that. Each"
+  ],
+  [
+   880.5,
+   "video could have different characters"
+  ],
+  [
+   882.1,
+   "with different body proportions. So here"
+  ],
+  [
+   884.3,
+   "are some additional examples this works"
+  ],
+  [
+   886.3,
+   "for a ton of different environments."
+  ],
+  [
+   888.3,
+   "Here's a really tricky example where you"
+  ],
+  [
+   890.2,
+   "know we transfer the movements of this"
+  ],
+  [
+   891.6,
+   "fox to a giraffe which has completely"
+  ],
+  [
+   893.4,
+   "different proportions but it's still"
+  ],
+  [
+   895.0,
+   "able to handle this very well. And of"
+  ],
+  [
+   897.0,
+   "course this can also handle dancing as"
+  ],
+  [
+   899.6,
+   "you can see here. Now how this works is"
+  ],
+  [
+   902.1,
+   "instead of using skeletons or"
+  ],
+  [
+   904.0,
+   "segmentation or control net what this"
+  ],
+  [
+   906.2,
+   "does is it tracks points across the"
+  ],
+  [
+   908.4,
+   "source video to create a motion flow map"
+  ],
+  [
+   911.4,
+   "as you can see here. And it matches"
+  ],
+  [
+   913.2,
+   "those points to the target and injects"
+  ],
+  [
+   915.4,
+   "their new positions into a video model"
+  ],
+  [
+   917.9,
+   "in order to create the new movement. And"
+  ],
+  [
+   920.2,
+   "so that's how it's able to transfer the"
+  ],
+  [
+   922.0,
+   "movements of one video onto another"
+  ],
+  [
+   924.0,
+   "video, even if the character looks"
+  ],
+  [
+   925.6,
+   "completely different. Now, currently"
+  ],
+  [
+   927.6,
+   "they've only released a technical paper."
+  ],
+  [
+   929.6,
+   "They do have a code button, but it"
+  ],
+  [
+   931.0,
+   "doesn't really take you anywhere."
+  ],
+  [
+   932.4,
+   "Hopefully, they will open source this."
+  ],
+  [
+   934.4,
+   "But for now, if you're interested in"
+  ],
+  [
+   935.9,
+   "reading further, I'll link to this main"
+  ],
+  [
+   937.8,
+   "page in the description below. AI agents"
+  ],
+  [
+   940.3,
+   "can do a ridiculous amount of work, but"
+  ],
+  [
+   942.6,
+   "did you know you can also turn them into"
+  ],
+  [
+   944.4,
+   "a full content creation team? That's"
+  ],
+  [
+   946.4,
+   "exactly what Higgsfield, the sponsor of"
+  ],
+  [
+   948.5,
+   "this video, allows you to do. With"
+  ],
+  [
+   950.4,
+   "Higgsfield MCP, you can connect Claude,"
+  ],
+  [
+   952.9,
+   "ChatGPT, OpenClaude, or other agent"
+  ],
+  [
+   955.4,
+   "systems and turn them into a complete"
+  ],
+  [
+   957.6,
+   "creative production studio. Just"
+  ],
+  [
+   959.7,
+   "describe what you want and the agent can"
+  ],
+  [
+   961.5,
+   "help create images, videos, ads, landing"
+  ],
+  [
+   964.4,
+   "pages, campaign ideas, and entire"
+  ],
+  [
+   966.6,
+   "creative workflows. The reason this"
+  ],
+  [
+   968.6,
+   "works so well is that the quality of the"
+  ],
+  [
+   970.4,
+   "AI-generated content often depends on"
+  ],
+  [
+   972.6,
+   "the quality of the prompt. And the"
+  ],
+  [
+   974.5,
+   "frontier models are incredibly good at"
+  ],
+  [
+   976.5,
+   "understanding your intent, improving"
+  ],
+  [
+   978.5,
+   "rough ideas, and planning out the right"
+  ],
+  [
+   980.5,
+   "creative process. Instead of spending"
+  ],
+  [
+   982.5,
+   "hours experimenting with prompts"
+  ],
+  [
+   984.2,
+   "yourself, GPT or Claude can act as your"
+  ],
+  [
+   986.6,
+   "creative director while Higgsfield takes"
+  ],
+  [
+   988.9,
+   "care of generating the actual content."
+  ],
+  [
+   991.0,
+   "For example, Higgsfield MCP lets you"
+  ],
+  [
+   993.2,
+   "connect Higgsfield directly inside Codex"
+  ],
+  [
+   995.7,
+   "or Claude code. The LLM can come up with"
+  ],
+  [
+   998.1,
+   "the concept, write the creative brief,"
+  ],
+  [
+   1000.2,
+   "generate the images or videos, and even"
+  ],
+  [
+   1002.2,
+   "save the finished files directly in your"
+  ],
+  [
+   1004.6,
+   "project folder. You don't have to"
+  ],
+  [
+   1006.0,
+   "constantly switch tabs, rewrite prompts,"
+  ],
+  [
+   1008.4,
+   "download files, or move assets between"
+  ],
+  [
+   1010.4,
+   "different platforms. You could use it to"
+  ],
+  [
+   1012.3,
+   "produce launch videos, create UGC ads,"
+  ],
+  [
+   1015.0,
+   "recreate viral formats in your own brand"
+  ],
+  [
+   1017.0,
+   "style, run a faceless content channel,"
+  ],
+  [
+   1019.1,
+   "or build an entire marketing campaign"
+  ],
+  [
+   1020.9,
+   "from a single chat. And Higgsfield's"
+  ],
+  [
+   1023.0,
+   "supercomputer takes this even further by"
+  ],
+  [
+   1025.2,
+   "giving you a full creative team in one"
+  ],
+  [
+   1027.6,
+   "place. You can choose any agent to"
+  ],
+  [
+   1029.7,
+   "handle the thinking, then use tools like"
+  ],
+  [
+   1031.8,
+   "Seed Dance, Cinema Studio, and Marketing"
+  ],
+  [
+   1034.0,
+   "Studio to turn the idea into a finished"
+  ],
+  [
+   1036.2,
+   "result. Whether you're producing ads,"
+  ],
+  [
+   1038.4,
+   "social videos, or any other kind of"
+  ],
+  [
+   1040.1,
+   "content, Hicksfield can supercharge your"
+  ],
+  [
+   1042.3,
+   "creative workflow. Try today using the"
+  ],
+  [
+   1044.5,
+   "link in the description below. Also this"
+  ],
+  [
+   1046.9,
+   "week, we have a new family of models"
+  ],
+  [
+   1049.4,
+   "that can run locally on just your phone."
+  ],
+  [
+   1051.4,
+   "And this is called Bonsai 27B. This is"
+  ],
+  [
+   1054.1,
+   "based off of Qwen 3.6 27B, the"
+  ],
+  [
+   1056.9,
+   "medium-sized open-source model from"
+  ],
+  [
+   1058.8,
+   "Alibaba. And this is one of the most"
+  ],
+  [
+   1060.9,
+   "popular and capable models that can"
+  ],
+  [
+   1063.0,
+   "actually fit on consumer devices. So,"
+  ],
+  [
+   1064.8,
+   "this has gotten like over 5 million"
+  ],
+  [
+   1066.8,
+   "downloads just this month. The problem"
+  ],
+  [
+   1069.1,
+   "is, if you click on their main repo, and"
+  ],
+  [
+   1071.8,
+   "you look at the total size of this, this"
+  ],
+  [
+   1073.2,
+   "is 56 GB. So, you'll need like a"
+  ],
+  [
+   1075.6,
+   "high-end GPU to run this. But here, what"
+  ],
+  [
+   1078.4,
+   "Bonsai did is they basically took this"
+  ],
+  [
+   1081.0,
+   "massive Qwen 3.6 model and compressed it"
+  ],
+  [
+   1083.6,
+   "and made it efficient enough to run on"
+  ],
+  [
+   1085.5,
+   "just a mobile phone. Now, here's the"
+  ],
+  [
+   1087.5,
+   "problem they faced. Like I showed you,"
+  ],
+  [
+   1089.2,
+   "the full model is like over 50 GB in"
+  ],
+  [
+   1092.0,
+   "size, and even if you compress it down"
+  ],
+  [
+   1094.2,
+   "to 4-bit, it's 18 GB, and this will be"
+  ],
+  [
+   1097.5,
+   "still too large to run on a phone, or"
+  ],
+  [
+   1099.7,
+   "even for most laptops. But here, they"
+  ],
+  [
+   1102.0,
+   "compressed it even further, and they"
+  ],
+  [
+   1103.4,
+   "released two different variants of this."
+  ],
+  [
+   1105.0,
+   "The first one is called Ternary Bonsai"
+  ],
+  [
+   1107.0,
+   "27B, which is just 5.9 GB, while the"
+  ],
+  [
+   1111.2,
+   "more aggressively compressed 1-bit"
+  ],
+  [
+   1113.4,
+   "version is only 3.9 GB. This is small"
+  ],
+  [
+   1116.5,
+   "enough to fit within like an iPhone 17"
+  ],
+  [
+   1119.1,
+   "Pro, which is pretty insane to think"
+  ],
+  [
+   1121.2,
+   "about. I mean, who would have thought"
+  ],
+  [
+   1122.4,
+   "you could actually jam-pack a"
+  ],
+  [
+   1123.7,
+   "medium-sized 27 billion parameter model,"
+  ],
+  [
+   1126.2,
+   "which is like over 50 GB, to be able to"
+  ],
+  [
+   1128.8,
+   "run on just a phone? You see, here's the"
+  ],
+  [
+   1131.0,
+   "reason why this is able to compress the"
+  ],
+  [
+   1133.2,
+   "model so much. Normally, AI model"
+  ],
+  [
+   1135.6,
+   "weights, these are like the parameters"
+  ],
+  [
+   1137.5,
+   "of the neural network, they're stored as"
+  ],
+  [
+   1139.7,
+   "very precise numbers. So, something like"
+  ],
+  [
+   1141.9,
+   "0.7342,"
+  ],
+  [
+   1143.7,
+   "or some really long decimal. But ternary"
+  ],
+  [
+   1145.8,
+   "weights replace each of these detailed"
+  ],
+  [
+   1147.9,
+   "numbers with only -1, 0, or +1. You can"
+  ],
+  [
+   1151.5,
+   "think of it as like instead of"
+  ],
+  [
+   1152.9,
+   "remembering the exact strength or value"
+  ],
+  [
+   1155.4,
+   "of every connection, ternary weights"
+  ],
+  [
+   1157.3,
+   "only remembers whether that connection"
+  ],
+  [
+   1159.1,
+   "should push the signal down, do nothing,"
+  ],
+  [
+   1161.7,
+   "or push it up. And as you can imagine,"
+  ],
+  [
+   1163.7,
+   "if you don't need to save some really"
+  ],
+  [
+   1165.0,
+   "long decimal number for each value, then"
+  ],
+  [
+   1167.1,
+   "you can shrink the size down by a lot."
+  ],
+  [
+   1169.4,
+   "So, this actually becomes dramatically"
+  ],
+  [
+   1171.1,
+   "smaller and cheaper to run. But, of"
+  ],
+  [
+   1172.7,
+   "course, it can also reduce the accuracy"
+  ],
+  [
+   1174.5,
+   "and quality because a lot of this detail"
+  ],
+  [
+   1177.3,
+   "is discarded. But, the really impressive"
+  ],
+  [
+   1179.6,
+   "thing is that here it says, \"This"
+  ],
+  [
+   1181.2,
+   "ternary bonsai 27B retains 95% of the"
+  ],
+  [
+   1184.4,
+   "full precision baseline.\" Or, basically,"
+  ],
+  [
+   1186.4,
+   "the quality of the original model. And"
+  ],
+  [
+   1188.7,
+   "then, the smaller 1-bit variant retains"
+  ],
+  [
+   1190.6,
+   "90%. If you look at these benchmark"
+  ],
+  [
+   1193.4,
+   "scores, then as you can see, the full"
+  ],
+  [
+   1195.6,
+   "Qwen 3.6 model scores 85% on average"
+  ],
+  [
+   1199.6,
+   "across all these benchmarks. And then,"
+  ],
+  [
+   1201.4,
+   "ternary bonsai scores 80.5%, which is"
+  ],
+  [
+   1204.7,
+   "not too bad. It's not like a huge drop"
+  ],
+  [
+   1206.7,
+   "in quality, even though they were able"
+  ],
+  [
+   1208.5,
+   "to compress the size by a massive"
+  ],
+  [
+   1210.8,
+   "amount. And so now, with this ternary"
+  ],
+  [
+   1212.8,
+   "bonsai, you can have the intelligence of"
+  ],
+  [
+   1215.2,
+   "Qwen 3.6 completely offline on just your"
+  ],
+  [
+   1218.2,
+   "laptop or phone. The awesome thing is"
+  ],
+  [
+   1220.5,
+   "they released this already. So, in the"
+  ],
+  [
+   1222.6,
+   "right column, if you click on this"
+  ],
+  [
+   1224.6,
+   "GitHub button, it contains all the"
+  ],
+  [
+   1226.3,
+   "instructions on how to download and run"
+  ],
+  [
+   1228.2,
+   "this locally on your mobile device or"
+  ],
+  [
+   1230.7,
+   "laptop. And you know, this is the power"
+  ],
+  [
+   1232.5,
+   "of open source. Because Alibaba released"
+  ],
+  [
+   1234.8,
+   "the model weights to Qwen 3.6, the"
+  ],
+  [
+   1236.9,
+   "community can build on top of that, and"
+  ],
+  [
+   1238.8,
+   "now we are able to fit Qwen on just a"
+  ],
+  [
+   1241.4,
+   "mobile phone. Making this intelligence"
+  ],
+  [
+   1243.3,
+   "potentially accessible to, well, anyone"
+  ],
+  [
+   1245.4,
+   "with a strong enough smartphone. If"
+  ],
+  [
+   1247.2,
+   "you're interested in reading further,"
+  ],
+  [
+   1248.8,
+   "I'll link to this main page in the"
+  ],
+  [
+   1250.6,
+   "description below. Also this week, we"
+  ],
+  [
+   1252.8,
+   "have a new number one open-source AI"
+  ],
+  [
+   1254.8,
+   "model. And get this, it is caught up to"
+  ],
+  [
+   1257.3,
+   "the frontier. On various benchmarks,"
+  ],
+  [
+   1259.4,
+   "this performs just as good or even"
+  ],
+  [
+   1261.6,
+   "better than GPT and the best Claude."
+  ],
+  [
+   1264.5,
+   "Now, I already did a full review video"
+  ],
+  [
+   1266.9,
+   "right when it came out with a ton of"
+  ],
+  [
+   1268.7,
+   "really impressive tests. I also went"
+  ],
+  [
+   1270.5,
+   "over its specs and benchmarks and"
+  ],
+  [
+   1272.1,
+   "pricing and how and where to use it. So,"
+  ],
+  [
+   1274.2,
+   "I'm not going to repeat too much there."
+  ],
+  [
+   1276.0,
+   "See this video if you're interested in"
+  ],
+  [
+   1277.6,
+   "learning more. But, here are a few more"
+  ],
+  [
+   1279.4,
+   "updates since that video came out. So,"
+  ],
+  [
+   1281.9,
+   "Kimiko 3 was also added to some other"
+  ],
+  [
+   1284.4,
+   "leaderboards after my video was"
+  ],
+  [
+   1286.0,
+   "published. One of them is this debate"
+  ],
+  [
+   1288.0,
+   "leaderboard. This measures how well AI"
+  ],
+  [
+   1289.8,
+   "models perform in multi-turn debates"
+  ],
+  [
+   1292.2,
+   "across a wide range of topics. So, the"
+  ],
+  [
+   1294.3,
+   "model needs to be really knowledgeable"
+  ],
+  [
+   1296.2,
+   "across different domains, plus it needs"
+  ],
+  [
+   1298.3,
+   "to be factually accurate, and it also"
+  ],
+  [
+   1300.4,
+   "needs to stay responsive and defensible"
+  ],
+  [
+   1302.8,
+   "over several rounds. And as you can see,"
+  ],
+  [
+   1304.9,
+   "Kimiko 3 is second place, just slightly"
+  ],
+  [
+   1308.5,
+   "below Claude Fable 5, but it even beats"
+  ],
+  [
+   1311.2,
+   "GPT 5.6 and Opus 4.8. Really impressive"
+  ],
+  [
+   1315.1,
+   "performance for an open weights model."
+  ],
+  [
+   1317.0,
+   "And then here's another crazy benchmark"
+  ],
+  [
+   1318.9,
+   "called kernel bench. This measures how"
+  ],
+  [
+   1321.1,
+   "well an AI is at optimizing kernels or"
+  ],
+  [
+   1323.8,
+   "basically really low-level GPU code."
+  ],
+  [
+   1326.4,
+   "This is really complex and specialized"
+  ],
+  [
+   1328.7,
+   "code that determines how a GPU runs"
+  ],
+  [
+   1330.9,
+   "calculations that ultimately power AI"
+  ],
+  [
+   1333.2,
+   "models and other stuff. And as you can"
+  ],
+  [
+   1335.1,
+   "see for kernel bench CUDA, Kimiko 3 even"
+  ],
+  [
+   1337.9,
+   "beats Claude Opus 4.8. And then for"
+  ],
+  [
+   1340.5,
+   "kernel bench hard, it is slightly below"
+  ],
+  [
+   1343.2,
+   "Claude Fable 5, but it does beat Claude"
+  ],
+  [
+   1345.5,
+   "Opus 4.8. I'm not sure why GPT 5.6 isn't"
+  ],
+  [
+   1349.0,
+   "on this list. In fact, one really neat"
+  ],
+  [
+   1351.2,
+   "detail that I didn't mention in my"
+  ],
+  [
+   1353.0,
+   "previous video is that they also got"
+  ],
+  [
+   1355.1,
+   "Kimiko 3 to design a chip to serve a"
+  ],
+  [
+   1357.6,
+   "smaller model built on its own"
+  ],
+  [
+   1359.2,
+   "architecture. So, it ran for like 48"
+  ],
+  [
+   1362.0,
+   "hours autonomously, and it was able to"
+  ],
+  [
+   1364.0,
+   "actually design the chip and optimize it"
+  ],
+  [
+   1366.1,
+   "so that it met speed and size"
+  ],
+  [
+   1368.2,
+   "requirements. And the result was a very"
+  ],
+  [
+   1370.3,
+   "small chip that could run fast enough in"
+  ],
+  [
+   1372.5,
+   "simulation, and this chip includes"
+  ],
+  [
+   1374.3,
+   "special hardware for low precision math"
+  ],
+  [
+   1376.5,
+   "so it can handle the model's"
+  ],
+  [
+   1377.7,
+   "calculations effectively. Now, this is"
+  ],
+  [
+   1379.6,
+   "just a proof of concept, but I hope you"
+  ],
+  [
+   1381.2,
+   "can see how this ability can be super"
+  ],
+  [
+   1383.2,
+   "helpful, especially for Chinese labs"
+  ],
+  [
+   1385.7,
+   "that are tight on compute and they don't"
+  ],
+  [
+   1387.9,
+   "have access to the best Nvidia GPUs."
+  ],
+  [
+   1390.1,
+   "They need to take whatever existing"
+  ],
+  [
+   1391.7,
+   "hardware they have and squeeze every"
+  ],
+  [
+   1393.4,
+   "last drop of juice out of it. And with"
+  ],
+  [
+   1395.4,
+   "Kimiko 3, because it's so good at"
+  ],
+  [
+   1397.6,
+   "optimizing kernels or this low-level GPU"
+  ],
+  [
+   1400.2,
+   "code, it can serve a crucial role in"
+  ],
+  [
+   1402.8,
+   "designing and optimizing this step."
+  ],
+  [
+   1405.1,
+   "Here's another update. So, the official"
+  ],
+  [
+   1407.3,
+   "Deep Sweep leaderboard also added Kimiko"
+  ],
+  [
+   1410.0,
+   "3, and note that it scored 69%, which is"
+  ],
+  [
+   1414.1,
+   "actually 1.5% above what the Kimiko team"
+  ],
+  [
+   1417.2,
+   "originally reported. So, they actually"
+  ],
+  [
+   1419.0,
+   "under-reported this score. Now, again,"
+  ],
+  [
+   1421.1,
+   "Deep Sweep is one of the most accurate"
+  ],
+  [
+   1422.6,
+   "measures of long horizon software"
+  ],
+  [
+   1424.7,
+   "engineering tasks, and as you can see,"
+  ],
+  [
+   1426.6,
+   "Kimiko 3 is among the best models out"
+  ],
+  [
+   1429.0,
+   "there. Notice that all these confidence"
+  ],
+  [
+   1430.8,
+   "intervals overlap, so there's actually"
+  ],
+  [
+   1432.5,
+   "no significant difference between these"
+  ],
+  [
+   1434.8,
+   "models. It's as good as GPT 5.6 and"
+  ],
+  [
+   1437.9,
+   "Claude Fable. Now, this leaderboard"
+  ],
+  [
+   1440.0,
+   "looks at how good an AI is at solving"
+  ],
+  [
+   1441.8,
+   "New York Times Connections puzzles. It's"
+  ],
+  [
+   1444.0,
+   "just a fun leaderboard, but as you can"
+  ],
+  [
+   1445.4,
+   "see, Kimiko 3 scores number three. Just"
+  ],
+  [
+   1448.4,
+   "slightly below GPT 5.6, but it beats"
+  ],
+  [
+   1451.2,
+   "Claude Fable. And interestingly, for"
+  ],
+  [
+   1453.2,
+   "this benchmark, somehow Gemini 3.1 Pro"
+  ],
+  [
+   1455.8,
+   "is still number one. Also interestingly,"
+  ],
+  [
+   1457.9,
+   "if you look at this leaderboard called"
+  ],
+  [
+   1459.4,
+   "Live Bench, then you can see that Kimiko"
+  ],
+  [
+   1461.4,
+   "3 ranks all the way down here, slightly"
+  ],
+  [
+   1463.8,
+   "below Opus 4.8, and even below GPT 5.5."
+  ],
+  [
+   1468.4,
+   "It is extremely impressive in terms of"
+  ],
+  [
+   1470.7,
+   "reasoning, but for other categories like"
+  ],
+  [
+   1473.0,
+   "agent to coding or mathematics, data"
+  ],
+  [
+   1474.8,
+   "analysis, at least according to this"
+  ],
+  [
+   1476.4,
+   "leaderboard, it is relatively weaker"
+  ],
+  [
+   1478.4,
+   "compared to these other models. Anyway,"
+  ],
+  [
+   1480.8,
+   "those are just some additional reference"
+  ],
+  [
+   1482.8,
+   "points for Kimiko 3. Again, see this"
+  ],
+  [
+   1485.4,
+   "video for a full review. I'll link to it"
+  ],
+  [
+   1487.3,
+   "in the description below. Also this"
+  ],
+  [
+   1489.3,
+   "week, Real Steel is already here."
+  ],
+  [
+   1492.0,
+   "Apparently, we had the first ever"
+  ],
+  [
+   1493.8,
+   "humanoid robot MMA event held in"
+  ],
+  [
+   1496.4,
+   "Shenzhen, China. And this featured the"
+  ],
+  [
+   1498.5,
+   "full-sized T-800 humanoid robot from"
+  ],
+  [
+   1501.6,
+   "Engine AI. As you can see here, they're"
+  ],
+  [
+   1503.8,
+   "trading punches and flying kicks in this"
+  ],
+  [
+   1505.9,
+   "cage. In fact, the first flying kick"
+  ],
+  [
+   1508.1,
+   "from this robot here kind of looks like"
+  ],
+  [
+   1509.9,
+   "Conor McGregor, if you know what I'm"
+  ],
+  [
+   1511.4,
+   "talking about. Note that these are"
+  ],
+  [
+   1513.3,
+   "currently teleoperated by someone with a"
+  ],
+  [
+   1515.3,
+   "remote control in the background. And"
+  ],
+  [
+   1517.2,
+   "for most of the fight, they do kind of"
+  ],
+  [
+   1519.0,
+   "miss. You can see that they're just"
+  ],
+  [
+   1520.8,
+   "punching or kicking in the wrong"
+  ],
+  [
+   1522.1,
+   "direction, but eventually one of the"
+  ],
+  [
+   1523.9,
+   "robot's head gets knocked loose, and it"
+  ],
+  [
+   1526.6,
+   "could keep fighting for a while, but it"
+  ],
+  [
+   1529.1,
+   "eventually falls to the ground and loses"
+  ],
+  [
+   1531.2,
+   "balance. Now, while it looks pretty"
+  ],
+  [
+   1533.1,
+   "basic and comical right now with the"
+  ],
+  [
+   1535.0,
+   "robots missing and just randomly hitting"
+  ],
+  [
+   1536.9,
+   "in all directions, keep in mind this is"
+  ],
+  [
+   1539.0,
+   "the worst it's going to get. Robotic"
+  ],
+  [
+   1540.8,
+   "technology is accelerating like crazy,"
+  ],
+  [
+   1543.1,
+   "and these humanoid robots are only going"
+  ],
+  [
+   1545.1,
+   "to get more responsive, powerful, and"
+  ],
+  [
+   1547.5,
+   "accurate. In fact, we might not even"
+  ],
+  [
+   1549.3,
+   "need teleoperation anymore in the"
+  ],
+  [
+   1551.1,
+   "future. Eventually, we could just design"
+  ],
+  [
+   1553.2,
+   "robots that can autonomously fight each"
+  ],
+  [
+   1555.4,
+   "other. Let me know in the comments what"
+  ],
+  [
+   1556.9,
+   "you think of all of this. First of all,"
+  ],
+  [
+   1558.6,
+   "would you be interested in watching such"
+  ],
+  [
+   1560.5,
+   "events? And if we were to train robots"
+  ],
+  [
+   1562.8,
+   "that are able to, you know, pull off"
+  ],
+  [
+   1564.7,
+   "these attacks autonomously, are you"
+  ],
+  [
+   1566.7,
+   "concerned that this could get out of"
+  ],
+  [
+   1568.3,
+   "hand? What if these robots escaped or"
+  ],
+  [
+   1570.6,
+   "were let loose? Or what if they were"
+  ],
+  [
+   1572.4,
+   "programmed to attack humans instead of"
+  ],
+  [
+   1574.6,
+   "other robots? Let me know in the"
+  ],
+  [
+   1575.9,
+   "comments what you think of this. Oh, by"
+  ],
+  [
+   1577.6,
+   "the way, the fight isn't the only cool"
+  ],
+  [
+   1579.8,
+   "part about this event. So, apparently,"
+  ],
+  [
+   1582.2,
+   "these robots were actually flown to the"
+  ],
+  [
+   1584.3,
+   "arena using this hoverboard designed by"
+  ],
+  [
+   1586.7,
+   "a company called CoolFly. And this"
+  ],
+  [
+   1588.9,
+   "specific hoverboard is called the"
+  ],
+  [
+   1590.6,
+   "CoolFly Urban, which is designed to be"
+  ],
+  [
+   1592.7,
+   "like an EVTOL device. In other words, an"
+  ],
+  [
+   1595.2,
+   "electronic vertical takeoff and landing"
+  ],
+  [
+   1597.5,
+   "aircraft. And this one is designed to"
+  ],
+  [
+   1600.1,
+   "transport a robot, or of course, humans."
+  ],
+  [
+   1602.9,
+   "So, you know, in the future, maybe"
+  ],
+  [
+   1604.4,
+   "instead of driving a car to a certain"
+  ],
+  [
+   1606.3,
+   "place and getting stuck on the highway"
+  ],
+  [
+   1607.8,
+   "for hours, especially during rush hour,"
+  ],
+  [
+   1610.4,
+   "maybe you can just grab one of these"
+  ],
+  [
+   1612.0,
+   "hoverboards and fly to your destination"
+  ],
+  [
+   1614.2,
+   "way faster. In other humanoid robot"
+  ],
+  [
+   1616.6,
+   "news, forget about robots with two legs."
+  ],
+  [
+   1619.4,
+   "Now we have apparently the world's first"
+  ],
+  [
+   1621.6,
+   "centaur robot. So another Chinese"
+  ],
+  [
+   1624.0,
+   "company called Run Robotics just"
+  ],
+  [
+   1625.9,
+   "unveiled a hybrid robot with a humanoid"
+  ],
+  [
+   1628.5,
+   "upper body and a lower body with"
+  ],
+  [
+   1630.6,
+   "four-wheeled legs. There's not much info"
+  ],
+  [
+   1633.1,
+   "on it right now, but this is intended"
+  ],
+  [
+   1635.2,
+   "for intense industrial settings as you"
+  ],
+  [
+   1637.7,
+   "can see from this video. So things like"
+  ],
+  [
+   1640.0,
+   "nuclear plants or steel mills, oil"
+  ],
+  [
+   1642.4,
+   "fields, mining, and other intense"
+  ],
+  [
+   1644.7,
+   "settings. It can reportedly carry up to"
+  ],
+  [
+   1647.4,
+   "210 kg, which is a much higher load"
+  ],
+  [
+   1650.7,
+   "compared with other leading humanoid"
+  ],
+  [
+   1652.5,
+   "robots. And you know, this design is"
+  ],
+  [
+   1654.3,
+   "pretty interesting. Who says we need to"
+  ],
+  [
+   1656.2,
+   "design robots like humans with only two"
+  ],
+  [
+   1658.1,
+   "legs? With this design, not only can it"
+  ],
+  [
+   1660.7,
+   "roll around more efficiently, but with"
+  ],
+  [
+   1662.8,
+   "four legs, it's also able to maintain"
+  ],
+  [
+   1665.2,
+   "balance a lot more effortlessly, and it"
+  ],
+  [
+   1667.4,
+   "can also use these legs to climb steps"
+  ],
+  [
+   1669.8,
+   "or get through uneven terrain. Plus,"
+  ],
+  [
+   1672.0,
+   "with this platform on its back, you"
+  ],
+  [
+   1674.0,
+   "could kind of think of it like a pickup"
+  ],
+  [
+   1675.7,
+   "truck where it could potentially carry"
+  ],
+  [
+   1677.6,
+   "really heavy stuff on its back. Or maybe"
+  ],
+  [
+   1680.0,
+   "a human could even ride this like a"
+  ],
+  [
+   1681.6,
+   "horse. Anyway, a pretty interesting"
+  ],
+  [
+   1683.9,
+   "design from this lesser-known robotics"
+  ],
+  [
+   1686.2,
+   "company. Also this week, we have a demo"
+  ],
+  [
+   1688.4,
+   "from another lesser-known robotics"
+  ],
+  [
+   1690.7,
+   "company called Sunday Robotics. They"
+  ],
+  [
+   1693.1,
+   "just unveiled the demo of their Act-2"
+  ],
+  [
+   1695.2,
+   "preview robotics model. So this is like"
+  ],
+  [
+   1697.7,
+   "the brain controlling the robot."
+  ],
+  [
+   1700.2,
+   "Apparently this runs completely offline."
+  ],
+  [
+   1702.2,
+   "You don't need to connect it to the"
+  ],
+  [
+   1703.6,
+   "cloud or anything, and this is trained"
+  ],
+  [
+   1705.6,
+   "to do really well on household tasks."
+  ],
+  [
+   1708.3,
+   "It's able to do tasks in homes it has"
+  ],
+  [
+   1710.6,
+   "never seen before, zero-shot with a 99%"
+  ],
+  [
+   1714.0,
+   "success rate, which is really"
+  ],
+  [
+   1715.4,
+   "impressive. Specifically, it achieved a"
+  ],
+  [
+   1717.6,
+   "99.1 success rate in laundry folding."
+  ],
+  [
+   1721.0,
+   "Apparently for shorts, tops, and polos,"
+  ],
+  [
+   1723.6,
+   "it's able to achieve 100% success rate."
+  ],
+  [
+   1727.0,
+   "It's even able to autonomously handle"
+  ],
+  [
+   1728.8,
+   "situations it has never seen before in"
+  ],
+  [
+   1730.9,
+   "its training data. For example, picking"
+  ],
+  [
+   1733.2,
+   "up clothes off the ground and handling"
+  ],
+  [
+   1735.4,
+   "clothes of different sizes from baby"
+  ],
+  [
+   1738.0,
+   "sizes up to eight XL shirts. Now,"
+  ],
+  [
+   1740.9,
+   "folding clothes is just one of the many"
+  ],
+  [
+   1742.5,
+   "tasks it can do. Here they say that the"
+  ],
+  [
+   1744.7,
+   "same robotic model is now learning to"
+  ],
+  [
+   1747.2,
+   "vacuum, organize things, and even zip"
+  ],
+  [
+   1749.5,
+   "clothing, and turn clothes inside out."
+  ],
+  [
+   1752.1,
+   "So, this could potentially be a very"
+  ],
+  [
+   1754.0,
+   "capable household robot that can do a"
+  ],
+  [
+   1756.4,
+   "ton of chores with a high success rate."
+  ],
+  [
+   1758.9,
+   "Another robot company to put on your"
+  ],
+  [
+   1760.8,
+   "radar. Also this week, Google DeepMind"
+  ],
+  [
+   1763.2,
+   "introduces a new AI called Gen Seption."
+  ],
+  [
+   1765.9,
+   "This basically turns a standard video"
+  ],
+  [
+   1768.8,
+   "model into a general purpose system that"
+  ],
+  [
+   1771.1,
+   "can understand videos and perform many"
+  ],
+  [
+   1773.6,
+   "different vision tasks. For example,"
+  ],
+  [
+   1775.8,
+   "instead of just building one model for"
+  ],
+  [
+   1777.7,
+   "depth, another for object tracking,"
+  ],
+  [
+   1779.9,
+   "another for camera motion, this Gen"
+  ],
+  [
+   1782.2,
+   "Seption basically contains all these"
+  ],
+  [
+   1784.3,
+   "abilities in just one unified model. So,"
+  ],
+  [
+   1786.8,
+   "for example, you can take an input video"
+  ],
+  [
+   1788.8,
+   "and use it to predict the normal or the"
+  ],
+  [
+   1791.5,
+   "depth, the camera pose, segmentation,"
+  ],
+  [
+   1794.1,
+   "density pose, and even the 3D keypoints"
+  ],
+  [
+   1796.9,
+   "of any objects in the video. And as you"
+  ],
+  [
+   1798.9,
+   "can see, compared to other specialist"
+  ],
+  [
+   1801.0,
+   "models, this Gen Seption is even better"
+  ],
+  [
+   1803.6,
+   "at predicting all these different visual"
+  ],
+  [
+   1805.7,
+   "attributes. Here's another example where"
+  ],
+  [
+   1807.9,
+   "you can easily take one input video and"
+  ],
+  [
+   1810.7,
+   "use it to predict the depth, normal"
+  ],
+  [
+   1812.7,
+   "estimation, segmentation, etc. etc. And"
+  ],
+  [
+   1815.6,
+   "you know, the cool part is you can then"
+  ],
+  [
+   1817.2,
+   "merge all these predictions together to"
+  ],
+  [
+   1819.3,
+   "even reconstruct a 4D scene. And you can"
+  ],
+  [
+   1821.9,
+   "also ask it to identify things in the"
+  ],
+  [
+   1824.4,
+   "scene. Because again, it has a unified"
+  ],
+  [
+   1826.7,
+   "visual understanding of everything. So,"
+  ],
+  [
+   1828.7,
+   "this research suggests that video models"
+  ],
+  [
+   1831.1,
+   "might not be only useful for creating"
+  ],
+  [
+   1833.4,
+   "clips, but they can also be repurposed"
+  ],
+  [
+   1835.8,
+   "into really powerful visual"
+  ],
+  [
+   1837.3,
+   "understanding systems. Now, for now,"
+  ],
+  [
+   1839.2,
+   "they've only released a technical paper."
+  ],
+  [
+   1841.4,
+   "It says the code is to be announced, so"
+  ],
+  [
+   1843.9,
+   "it looks like they are planning to"
+  ],
+  [
+   1845.5,
+   "release this as well, which is great."
+  ],
+  [
+   1847.5,
+   "For now, if you're interested in reading"
+  ],
+  [
+   1849.3,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1851.2,
+   "the description below. Also this week,"
+  ],
+  [
+   1853.4,
+   "OpenAI unveils their internal model,"
+  ],
+  [
+   1855.8,
+   "which is called GPT Red. And this is"
+  ],
+  [
+   1858.3,
+   "essentially an automated safety red"
+  ],
+  [
+   1860.4,
+   "teamer. It's designed to find"
+  ],
+  [
+   1862.4,
+   "vulnerabilities and attack other models"
+  ],
+  [
+   1865.1,
+   "so that it can train them to be more"
+  ],
+  [
+   1866.5,
+   "robust. And here's why it's so"
+  ],
+  [
+   1868.0,
+   "important. You see, people are going to"
+  ],
+  [
+   1870.1,
+   "use AI agents more and more to do things"
+  ],
+  [
+   1872.7,
+   "like browse websites, scrape data, read"
+  ],
+  [
+   1875.0,
+   "emails, access files, and take actions"
+  ],
+  [
+   1877.1,
+   "on your behalf. But this also creates a"
+  ],
+  [
+   1879.2,
+   "huge security problem called prompt"
+  ],
+  [
+   1881.5,
+   "injection. This is where someone can"
+  ],
+  [
+   1883.6,
+   "hide malicious code within a webpage or"
+  ],
+  [
+   1886.5,
+   "email or attachment. So, when the AI"
+  ],
+  [
+   1889.0,
+   "agent reads such a file and sees these"
+  ],
+  [
+   1891.8,
+   "hidden instructions, it could end up"
+  ],
+  [
+   1894.0,
+   "leaking private data or changing account"
+  ],
+  [
+   1896.4,
+   "settings or taking some harmful action."
+  ],
+  [
+   1898.3,
+   "As you can see from the response from"
+  ],
+  [
+   1900.4,
+   "GPT-5.1. While human security"
+  ],
+  [
+   1902.9,
+   "researchers already test for these"
+  ],
+  [
+   1904.6,
+   "vulnerabilities, but that process is"
+  ],
+  [
+   1906.5,
+   "really slow and difficult to scale. So,"
+  ],
+  [
+   1908.8,
+   "what OpenAI did is they made a model"
+  ],
+  [
+   1910.8,
+   "specifically designed to find these"
+  ],
+  [
+   1913.0,
+   "vulnerabilities and attack existing"
+  ],
+  [
+   1915.4,
+   "models. And they called it GPT Red. This"
+  ],
+  [
+   1918.0,
+   "can generate and test a huge number of"
+  ],
+  [
+   1920.0,
+   "attacks automatically. Plus, it doesn't"
+  ],
+  [
+   1922.3,
+   "stop there. Once it sends an attack, it"
+  ],
+  [
+   1924.5,
+   "watches how the target model responds,"
+  ],
+  [
+   1927.0,
+   "and then it also adjusts its strategy"
+  ],
+  [
+   1928.8,
+   "until it finds something else that"
+  ],
+  [
+   1930.4,
+   "works. So, it's constantly like"
+  ],
+  [
+   1932.0,
+   "self-improving to find more and more"
+  ],
+  [
+   1934.2,
+   "vulnerabilities. The interesting part is"
+  ],
+  [
+   1936.7,
+   "that OpenAI trained it through"
+  ],
+  [
+   1938.4,
+   "self-play, where GPT Red continuously"
+  ],
+  [
+   1941.2,
+   "attacks some AI models while these"
+  ],
+  [
+   1943.5,
+   "models simultaneously learn to resist"
+  ],
+  [
+   1945.9,
+   "these attacks. So, basically, as the"
+  ],
+  [
+   1947.7,
+   "defenders become harder to break, GPT"
+  ],
+  [
+   1949.9,
+   "Red is forced to invent even more"
+  ],
+  [
+   1952.0,
+   "sophisticated attacks. And by the end of"
+  ],
+  [
+   1954.3,
+   "training, GPT Red could break nearly"
+  ],
+  [
+   1956.8,
+   "every model it was tested against, even"
+  ],
+  [
+   1959.2,
+   "models up to GPT 5.5. As you can see"
+  ],
+  [
+   1961.7,
+   "from this attack success rate, if you"
+  ],
+  [
+   1963.6,
+   "scale up compute, then GPT Red was able"
+  ],
+  [
+   1966.1,
+   "to successfully attack models around"
+  ],
+  [
+   1968.3,
+   "like 84% of the time, whereas the human"
+  ],
+  [
+   1970.6,
+   "baseline is only 13%. Now, the important"
+  ],
+  [
+   1973.4,
+   "part is what happens next. So, they used"
+  ],
+  [
+   1975.9,
+   "these attacks discovered by GPT Red to"
+  ],
+  [
+   1978.5,
+   "train their current best model, GPT 5.6,"
+  ],
+  [
+   1981.5,
+   "so that it can learn how to resist these"
+  ],
+  [
+   1983.7,
+   "malicious attacks. As a result, GPT 5.6"
+  ],
+  [
+   1987.2,
+   "produced six times fewer failures"
+  ],
+  [
+   1989.5,
+   "compared to the last model, 5.5, from"
+  ],
+  [
+   1992.4,
+   "just a few months ago. So, obviously,"
+  ],
+  [
+   1994.2,
+   "GPT Red is quite dangerous. This is a"
+  ],
+  [
+   1996.4,
+   "model that intentionally looks for ways"
+  ],
+  [
+   1998.6,
+   "to attack existing models, so this is"
+  ],
+  [
+   2000.5,
+   "going to remain internal. We're not"
+  ],
+  [
+   2002.2,
+   "going to have access to GPT Red. But,"
+  ],
+  [
+   2004.3,
+   "the big idea here is that AI models can"
+  ],
+  [
+   2006.4,
+   "now help improve not only the"
+  ],
+  [
+   2007.9,
+   "intelligence of future models, but also"
+  ],
+  [
+   2010.3,
+   "their security. If you're interested in"
+  ],
+  [
+   2012.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2014.2,
+   "page in the description below. Also this"
+  ],
+  [
+   2016.7,
+   "week, this virtual girlfriend guy is"
+  ],
+  [
+   2019.1,
+   "back. So, if you don't recognize him,"
+  ],
+  [
+   2020.8,
+   "basically in the past few weeks, I"
+  ],
+  [
+   2022.2,
+   "featured this tool called Wan Streamer,"
+  ],
+  [
+   2024.6,
+   "which allows you to talk and interact"
+  ],
+  [
+   2027.0,
+   "with any character in real time. Well,"
+  ],
+  [
+   2029.2,
+   "this week they released a better version"
+  ],
+  [
+   2031.5,
+   "0.3. You see, the previous versions"
+  ],
+  [
+   2034.0,
+   "could already have live video"
+  ],
+  [
+   2036.0,
+   "conversations with synchronized speech"
+  ],
+  [
+   2038.5,
+   "and lip movement, eye contact, or even"
+  ],
+  [
+   2040.8,
+   "nodding and different facial"
+  ],
+  [
+   2042.0,
+   "expressions. But, it can only do like"
+  ],
+  [
+   2044.2,
+   "portrait shots. But, this new version"
+  ],
+  [
+   2046.6,
+   "0.3 goes further by allowing the"
+  ],
+  [
+   2049.0,
+   "character to freely interact with its"
+  ],
+  [
+   2051.2,
+   "surroundings, instead of just sitting"
+  ],
+  [
+   2052.9,
+   "there and talking. So, here are some"
+  ],
+  [
+   2054.5,
+   "examples."
+  ],
+  [
+   2055.6,
+   ">> Make a peace sign with her fingers."
+  ],
+  [
+   2058.4,
+   ">> All right, peace sign it is."
+  ],
+  [
+   2060.9,
+   ">> Put your hands on her hips."
+  ],
+  [
+   2063.4,
+   ">> Hands on hips? What's the next command?"
+  ],
+  [
+   2066.3,
+   ">> Fix your hair."
+  ],
+  [
+   2068.5,
+   ">> My hair? Is it messy? Is that better?"
+  ],
+  [
+   2072.0,
+   ">> Look to right."
+  ],
+  [
+   2074.0,
+   ">> Looking to the right."
+  ],
+  [
+   2076.5,
+   ">> Look down at the floor."
+  ],
+  [
+   2078.8,
+   ">> Okay."
+  ],
+  [
+   2079.9,
+   ">> And the key here is to divide the video"
+  ],
+  [
+   2081.9,
+   "into two parts, the world and the event"
+  ],
+  [
+   2084.4,
+   "stream. The world contains everything"
+  ],
+  [
+   2086.4,
+   "that should remain consistent like the"
+  ],
+  [
+   2088.2,
+   "character's appearance, the room, the"
+  ],
+  [
+   2090.0,
+   "visual style, the background, etc. And"
+  ],
+  [
+   2092.6,
+   "then the event stream contains"
+  ],
+  [
+   2094.0,
+   "everything that's changing over time,"
+  ],
+  [
+   2096.0,
+   "including the speech and body movements,"
+  ],
+  [
+   2098.0,
+   "camera motions, and other events. And"
+  ],
+  [
+   2100.2,
+   "then during a live session, the user's"
+  ],
+  [
+   2102.1,
+   "camera, microphone, and text also become"
+  ],
+  [
+   2104.5,
+   "part of this event stream. For now,"
+  ],
+  [
+   2106.4,
+   "they've only released a technical paper."
+  ],
+  [
+   2108.6,
+   "Hopefully, they will open source this in"
+  ],
+  [
+   2110.4,
+   "the future, but for now, if you are"
+  ],
+  [
+   2112.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2114.2,
+   "to this main page in the description"
+  ],
+  [
+   2116.2,
+   "below. Also this week, Thinking Machines"
+  ],
+  [
+   2118.6,
+   "dropped a massive open-source model"
+  ],
+  [
+   2121.0,
+   "called Inkling. First of all, if you're"
+  ],
+  [
+   2122.6,
+   "not familiar with Thinking Machines,"
+  ],
+  [
+   2124.2,
+   "this is founded by previous OpenAI CTO"
+  ],
+  [
+   2127.0,
+   "Mira Murati. They've been building in"
+  ],
+  [
+   2128.8,
+   "stealth for the past few months, but"
+  ],
+  [
+   2130.5,
+   "finally they released this new"
+  ],
+  [
+   2132.2,
+   "open-weights model called Inkling. Now,"
+  ],
+  [
+   2134.2,
+   "this is a mixture of experts model, so"
+  ],
+  [
+   2136.2,
+   "think of it as like a team of"
+  ],
+  [
+   2137.3,
+   "specialized AIs working together, and"
+  ],
+  [
+   2139.8,
+   "the total size is quite huge at almost a"
+  ],
+  [
+   2142.0,
+   "trillion parameters, but when you use"
+  ],
+  [
+   2144.0,
+   "it, only 41 billion parameters are"
+  ],
+  [
+   2146.0,
+   "active, so it's quite efficient. And"
+  ],
+  [
+   2148.2,
+   "like most frontier models, this has a"
+  ],
+  [
+   2149.8,
+   "context window of up to a million"
+  ],
+  [
+   2151.8,
+   "tokens. Here they say that it was"
+  ],
+  [
+   2153.1,
+   "pre-trained on 45 trillion tokens of"
+  ],
+  [
+   2156.3,
+   "text, images, audio, and video, so a"
+  ],
+  [
+   2158.2,
+   "massive training data set. And because"
+  ],
+  [
+   2160.6,
+   "it's trained on all these different"
+  ],
+  [
+   2162.2,
+   "types of media, this makes it super"
+  ],
+  [
+   2164.2,
+   "powerful, especially for multimodal"
+  ],
+  [
+   2166.5,
+   "capabilities. For example, here it says"
+  ],
+  [
+   2168.5,
+   "Inkling can reason natively over text,"
+  ],
+  [
+   2170.5,
+   "images, and audio. And if you look at"
+  ],
+  [
+   2172.6,
+   "these benchmarks in terms of reasoning,"
+  ],
+  [
+   2174.4,
+   "agentic coding, factuality, and also"
+  ],
+  [
+   2176.8,
+   "audio and vision understanding, you can"
+  ],
+  [
+   2179.0,
+   "see that Inkling, which is the blue"
+  ],
+  [
+   2181.2,
+   "surface area, is actually not too bad."
+  ],
+  [
+   2183.6,
+   "If we compare this to like one of the"
+  ],
+  [
+   2185.3,
+   "leading open-source models, GLM 5.2, you"
+  ],
+  [
+   2187.8,
+   "can see it's lacking in both vision and"
+  ],
+  [
+   2190.2,
+   "audio capabilities. Same with GPT 5.6"
+  ],
+  [
+   2193.2,
+   "Soul, it doesn't really have audio. And"
+  ],
+  [
+   2194.8,
+   "also the same with Claude Fable 5. If"
+  ],
+  [
+   2197.3,
+   "you look at its performance in this"
+  ],
+  [
+   2198.8,
+   "design arena, then it's also pretty"
+  ],
+  [
+   2200.6,
+   "decent. Here are some PDFs that it has"
+  ],
+  [
+   2202.9,
+   "coded up. You can see this looks very"
+  ],
+  [
+   2204.4,
+   "professional and the layout is also very"
+  ],
+  [
+   2206.8,
+   "nice. Or here's a multiplayer snake game"
+  ],
+  [
+   2209.3,
+   "that it has coded up. Now, in addition"
+  ],
+  [
+   2211.6,
+   "to the massive full Inkling model, which"
+  ],
+  [
+   2213.4,
+   "is almost a trillion parameters, they"
+  ],
+  [
+   2215.0,
+   "also are sharing a preview of Inkling"
+  ],
+  [
+   2217.1,
+   "small, which is much tinier at only 276"
+  ],
+  [
+   2219.9,
+   "billion parameters, 12 of which are"
+  ],
+  [
+   2222.0,
+   "active. And of course, this runs a bit"
+  ],
+  [
+   2223.5,
+   "faster. This can fit on lower memory,"
+  ],
+  [
+   2225.8,
+   "but with some sacrifice in quality,"
+  ],
+  [
+   2227.9,
+   "especially for agentic coding. Now, if"
+  ],
+  [
+   2230.0,
+   "you look at this independent leaderboard"
+  ],
+  [
+   2231.7,
+   "by artificial analysis, then Inkling is"
+  ],
+  [
+   2234.2,
+   "all the way over here, even behind"
+  ],
+  [
+   2236.8,
+   "DeepSeek V4, which was released like"
+  ],
+  [
+   2238.9,
+   "months ago, and way behind the current"
+  ],
+  [
+   2241.0,
+   "leading open weights models, JLM 5.2 and"
+  ],
+  [
+   2244.3,
+   "Kimiko 3. And if you look at speed,"
+  ],
+  [
+   2246.3,
+   "Inkling is also not the fastest, so it's"
+  ],
+  [
+   2248.6,
+   "much slower than Minimaxum 3 and also"
+  ],
+  [
+   2250.9,
+   "JLM 5.2, which is all the way over here,"
+  ],
+  [
+   2253.8,
+   "which is more than double the speed. So,"
+  ],
+  [
+   2256.0,
+   "not too impressive in my honest opinion,"
+  ],
+  [
+   2258.2,
+   "but I do like that it has multimodal"
+  ],
+  [
+   2260.4,
+   "capabilities, especially audio and"
+  ],
+  [
+   2262.3,
+   "visual understanding. If you scroll down"
+  ],
+  [
+   2264.4,
+   "here, they've already released the"
+  ],
+  [
+   2265.8,
+   "models to this, so if you click on this"
+  ],
+  [
+   2267.8,
+   "Hugging Face link, note that the full"
+  ],
+  [
+   2269.7,
+   "model is 1.9 terabytes in size, so"
+  ],
+  [
+   2272.8,
+   "you're not going to be able to fit this"
+  ],
+  [
+   2274.0,
+   "on consumer devices. They also have an"
+  ],
+  [
+   2276.0,
+   "NVFP4 version, which is much smaller at"
+  ],
+  [
+   2278.6,
+   "592 gigabytes in size. Plus, Unsloth has"
+  ],
+  [
+   2282.0,
+   "already released GGUFs for Inkling, so"
+  ],
+  [
+   2284.9,
+   "the most quantized one-bit version is"
+  ],
+  [
+   2287.2,
+   "only 270 gigabytes in size. Although,"
+  ],
+  [
+   2290.3,
+   "note that for Q1 compression, you're"
+  ],
+  [
+   2292.0,
+   "going to sacrifice a lot more quality."
+  ],
+  [
+   2294.0,
+   "If you're interested in reading further,"
+  ],
+  [
+   2295.7,
+   "I'll link to this main page in the"
+  ],
+  [
+   2297.5,
+   "description below. Also this week,"
+  ],
+  [
+   2299.6,
+   "Nvidia releases a new family of models"
+  ],
+  [
+   2302.3,
+   "called Nemotron 3 embed. And this is"
+  ],
+  [
+   2305.0,
+   "actually quite interesting. You see,"
+  ],
+  [
+   2306.8,
+   "these models aren't designed to answer"
+  ],
+  [
+   2308.8,
+   "your questions directly, but instead"
+  ],
+  [
+   2311.1,
+   "these are used to help AI systems find"
+  ],
+  [
+   2313.1,
+   "or retrieve information. So, for"
+  ],
+  [
+   2315.0,
+   "example, this takes in text or code or"
+  ],
+  [
+   2317.0,
+   "documents or search queries as input and"
+  ],
+  [
+   2319.7,
+   "it outputs numerical representations"
+  ],
+  [
+   2321.8,
+   "that can be used to find similar"
+  ],
+  [
+   2323.6,
+   "information. So, this is really useful"
+  ],
+  [
+   2325.5,
+   "for like search algorithms or rag"
+  ],
+  [
+   2327.6,
+   "systems or coding agents, especially in"
+  ],
+  [
+   2330.1,
+   "terms of retrieving information. Now,"
+  ],
+  [
+   2332.0,
+   "this is fairly tiny. The full model is 8"
+  ],
+  [
+   2334.0,
+   "billion parameters. They also released a"
+  ],
+  [
+   2335.7,
+   "1 billion parameter variant, but as you"
+  ],
+  [
+   2337.8,
+   "can see, in terms of its retrieval"
+  ],
+  [
+   2339.8,
+   "accuracy across these benchmarks, it"
+  ],
+  [
+   2341.6,
+   "even outperforms other similar sized"
+  ],
+  [
+   2343.6,
+   "embedding models like Qwen 3 and Gemma."
+  ],
+  [
+   2345.9,
+   "It's also extremely cost efficient. So,"
+  ],
+  [
+   2348.4,
+   "for this chart, the x-axis is the cost"
+  ],
+  [
+   2350.7,
+   "and the y-axis is the retrieval"
+  ],
+  [
+   2352.2,
+   "accuracy. So, ideally you want to be in"
+  ],
+  [
+   2354.0,
+   "this left corner and indeed that is"
+  ],
+  [
+   2356.2,
+   "where all three of these Nemotron 3"
+  ],
+  [
+   2358.5,
+   "embed models are located. So, these are"
+  ],
+  [
+   2360.6,
+   "the most cost-efficient models given"
+  ],
+  [
+   2362.3,
+   "their size. Again, while this is not the"
+  ],
+  [
+   2364.6,
+   "usual AI model which you can chat with"
+  ],
+  [
+   2366.5,
+   "and answer questions directly, this"
+  ],
+  [
+   2368.3,
+   "embedding model is really useful for"
+  ],
+  [
+   2370.2,
+   "search engines and rag systems. The"
+  ],
+  [
+   2372.2,
+   "awesome thing is they've released"
+  ],
+  [
+   2373.2,
+   "everything already. So, if you click on"
+  ],
+  [
+   2374.8,
+   "this Hugging Face link, note that the 8"
+  ],
+  [
+   2377.0,
+   "billion parameter model is 16 GB in"
+  ],
+  [
+   2379.2,
+   "size, which should be able to fit on"
+  ],
+  [
+   2380.8,
+   "most mid to high-end GPUs. And then the"
+  ],
+  [
+   2382.9,
+   "1 billion version is even smaller at"
+  ],
+  [
+   2384.9,
+   "only 2.3 GB in size. Both models are"
+  ],
+  [
+   2388.3,
+   "also multilingual, so it's able to"
+  ],
+  [
+   2390.6,
+   "support these languages. And if you"
+  ],
+  [
+   2392.6,
+   "scroll down a bit here, it contains all"
+  ],
+  [
+   2394.2,
+   "the instructions on how to run this"
+  ],
+  [
+   2396.1,
+   "locally on your computer. If you're"
+  ],
+  [
+   2398.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2400.0,
+   "to this main page in the description"
+  ],
+  [
+   2401.9,
+   "below. And that sums up all the"
+  ],
+  [
+   2403.9,
+   "highlights in AI this week. Let me know"
+  ],
+  [
+   2406.9,
+   "in the comments what you think of all of"
+  ],
+  [
+   2408.5,
+   "this. Which piece of news was your"
+  ],
+  [
+   2410.3,
+   "favorite and which tool are you most"
+  ],
+  [
+   2412.5,
+   "looking forward to trying out? As As I"
+  ],
+  [
+   2415.7,
+   "will be on the lookout for the top AI"
+  ],
+  [
+   2418.1,
+   "news and tools to share with you. So, if"
+  ],
+  [
+   2420.6,
+   "you enjoyed this video, remember to"
+  ],
+  [
+   2422.4,
+   "like, share, subscribe, and stay tuned"
+  ],
+  [
+   2424.6,
+   "for more content. Also, there's just so"
+  ],
+  [
+   2427.2,
+   "much happening in the world of AI every"
+  ],
+  [
+   2428.9,
+   "week. I can't possibly cover everything"
+  ],
+  [
+   2431.4,
+   "on my YouTube channel. So, to really"
+  ],
+  [
+   2433.6,
+   "stay up-to-date with all that's going on"
+  ],
+  [
+   2436.1,
+   "in AI, be sure to subscribe to my free"
+  ],
+  [
+   2438.9,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   2440.8,
+   "be in the description below. Thanks for"
+  ],
+  [
+   2442.8,
+   "watching and I'll see you in the next"
+  ],
+  [
+   2444.9,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Ardy",
@@ -125,7 +4598,7 @@
    "start": 60,
    "end": 164,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Releases a really useful AI called ARTI. This is an AI that can generate realistic 3D human movements in real time while letting you change the action or control the character's path. So, here's how it works. You can input a text prompt or specify a movement or even add optional controls like paths, waypoints, key poses, or joint positions, and from that the AI can generate a continuous 3D human animation from your exact inputs, as you can see from these demos. And the cool thing is this responds in real time. You can include some pretty specific details in your prompt and it's still able to understand and handle all these movements. Plus, you can keep streaming this for a long time. In fact, they say that you can stream this potentially forever. So, this is like infinite streaming. It can keep generating the animation until you press stop. Now, instead of just generating a human animation like this, you can also use this to control a humanoid robot, specifically the Unitree G1 in this simulation as well. So, this can be useful for like games, animations, virtual characters, and of course, training robots. The interesting part is that RD plans the motion in two stages. It first works out the character's overall position and movement through the scene, then fills in detailed body motion. Think of it like planning the path first, then animating the arms and legs and body afterwards. The awesome thing is they've released the code and models to this already. So, if you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. And it's actually fairly tiny, so each model is only like 765 megabytes. If you're interested in reading further, I'll link to this main page in the description below. Also this week, this is pretty"
   },
   {
    "name": "MobileWan",
@@ -135,7 +4608,7 @@
    "start": 164,
    "end": 263,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "You can actually now generate videos locally on just a phone. So, this is called Mobile WAN, and this allows you to run Alibaba's WAN directly on a mobile device. In fact, here are some examples of the original WAN 2.25 billion parameter model versus this Mobile WAN, which is generated on just a phone. So, this is able to take in a text prompt and output a 5-second video at 480p resolution and 16 frames per second, which is already not bad considering that, you know, phones are not meant to run video generators, right? You often need quite a powerful Nvidia CUDA GPU in order to generate videos. But here it's able to generate a 5-second video just on a phone in around 20 seconds. Now, as you would expect, this requires some really heavy optimization and compression in order to make this work on a phone. So, here's what they did. It basically generates the video in small chunks instead of processing every frame together. They also had to do some really heavy pruning, so for example, they removed some less useful attention heads, they reduced generation to just three steps instead of the average 20 to 30 steps, and they also used a very memory-efficient video decoder. But afterwards, what you get is something that just works on your phone. The awesome thing is they released this already. So, if you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this on your phone. Also, if you click on their hugging face folder, notice that the total size of everything is only 9.9 GB, so it's fairly tiny. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "PiD tutorial",
@@ -155,7 +4628,7 @@
    "start": 338,
    "end": 514,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "AI is potentially really useful for making music. So, this is called Audio to MIDI by Mirelo, and like the name implies, you can upload a full song including vocals and multiple instruments, and it can generate separate MIDI tracks for each instrument. So, MIDI track basically looks like this. These are basically the notes that are played for each instrument. So, it's like you're dissecting or reverse engineering the song. In fact, you can try this out for free online. So, let me click on this Meloddyne Studio, and then after you sign up for free, let's click on audio to MIDI, and here's where I can upload a song. So, let me upload a short section from this song. >> >> So, let me drag that over here, and then afterwards, we need to click on agree and continue, and then click on identify automatically, and let's see what we get. All right, so it has automatically detected voice, drums, synth, strings, synth pad. It detect bass, but we can also manually add a bass if we wanted to. Let's just leave it at the default, and then click generate MIDI. So, afterwards, it's proceeding to generate the MIDI notes for all these instruments. How cool is that? And afterwards, let's press play. >> >> So, not too bad, as you can see. It was first able to separate the voice plus all these different instruments including the synth pad and the drums, and it's able to generate notes for each instrument. This is already really impressive. Now, it's not completely accurate. I think it's like 80% there, but then you can plug each track into a DAW and then customize and fix certain things yourself. So, if you want to take inspiration from an existing song, or if you want to easily extract the notes of all the instruments in any song, this is a very powerful AI tool to use. The awesome thing is this is already open source. So, if you click on this GitHub repo, it contains all the instructions on how to download and run this locally on your computer. Note that they released three different variants of the model. There's a small, medium, and large one, but even the large one is fairly tiny at only 1.4 billion parameters. And this large one is only 5.5 GB in size. So, all three models should be able to fit on most consumer GPUs. Here it says that if you don't have a GPU, then the small one could even potentially fit on CPU. One thing to keep in mind is that the model"
   },
   {
    "name": "WanDancer",
@@ -165,7 +4638,7 @@
    "start": 514,
    "end": 632,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new release from the Alibaba One Team. So, they just released One Dancer. Like the name implies, this can basically generate videos of characters dancing. And it can generate really long and synchronized videos. Now, the interesting thing here is that this doesn't take in the existing movements from a reference video, like other dance animation tools. Instead, this actually takes in music, and it can generate a video of any character dancing to the music. So, here's just one example, and it can dance to a variety of different music genres. For example, here is Chinese classical dance. >> >> And then here's a Latin example. And the best part is this can generate really long videos, and the character remains consistent the whole time. Whereas for other AI dancing or character animation tools, usually they can only remain consistent for a few seconds. So, I mean, with this tool, you can easily create like virtual dancers, music videos, or related content just from an image of a character and a song. You don't even need to choreograph or coordinate the dance yourself. Now, instead of just getting this model to generate a dance randomly, you can also insert keyframes to control exactly how the character dances, as you can see in these examples. The awesome thing is, as with the previous One releases, this is also open source. So, if you click on this GitHub button, and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. However, before you get too excited, note that the total size of everything is 85 GB, so you'll need a really high-end GPU to run this. But, of course, because this is open source, I'm sure there's going to be more quantized versions or maybe GGEOFs in the future that can fit on more consumer hardware. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "GNM",
@@ -175,7 +4648,7 @@
    "start": 632,
    "end": 742,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week Google releases something called GNM, which stands for generative entropic, I mean, anthropometric model and ecosystem. And this is [clears throat] basically an AI that lets you design faces and heads with extreme precision. So, this takes adjustable parameters, such as a person's identity, facial expression, head rotation, eye direction, and position, and you can drag all of these settings with sliders, and it basically outputs a dense 3D head mesh with these exact facial and head details. If you've been playing around with AI image generation, you might find that most characters generated with AI kind of look the same. They kind of have the same faces, especially with the older models. So, if you really want to generate a unique-looking character with a very specific-looking face, then GNM by Google might help you achieve your desired results. So, this even includes really precise settings for internal structures like the eyeballs, teeth, gums, and the tongue. And all these controls are separate, so you can change only that specific feature without affecting anything else in their expression or face. Now, currently this G&M head model contains 253 identity controls, including like 170 controls for the head and even 80 controls for teeth components. And then in terms of expression, it has 383 controls, including 100 settings for each eye plus 150 settings for the lower face and even 32 settings for the tongue, which is pretty crazy. The awesome thing is they've released this under the Apache 2 license, so you can pretty much do whatever you want with it, including commercial usage. And here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a super powerful open-source"
   },
   {
    "name": "Lucida",
@@ -185,7 +4658,7 @@
    "start": 742,
    "end": 864,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is able to remove backgrounds of images while preserving really difficult details like glass, camouflage, text, shadows, glow, or other tricky stuff. Here are some examples. You can choose to remove all the petals and only keep the face, and Lucida is able to handle this very well. Whereas for other background removal models, you can see it's unable to detect this because the appearance of the face and the background are very similar. And same with transparency. If we remove this background, note that this vase should also be slightly transparent. So Lucida is able to handle this, but Ideogram as you can see, was not able to add this extra transparency. And then same with text. Let's say we only want to isolate this text but not the shadow. Lucida is able to handle this very well, whereas for Ideogram, you can see that it still seems to preserve the shadow of this text. This also works very well for hair and other tricky stuff. So let's say we want to remove this background. Well, as you can see, Lucida is able to remove more of the details near the hair, where as this other competitor is not able to remove these details. The awesome thing is they released the model already. So on this page if you scroll down a bit it contains all the instructions on how to download and run this locally on your computer. They also released the details on how it was trained and also the data set. So this is completely open source and it's under the MIT license which has very minimal restrictions. And if you look at the size of this this is fairly tiny at less than 900 megabytes so you should be able to fit this on most consumer GPUs. They also have a free demo on hugging face so if you click on this link you can try out Lucida over here for free. For example, let's enter this image and then click on submit and it should proceed to remove the background of this image. And you notice that it's fairly fast this only took like 6 seconds and as you can see it's also able to make you know the water and the glass a bit transparent which is correct. If you're interested in reading further I'll link to this main page in the description below. Also this week we"
   },
   {
    "name": "Motion4motion",
@@ -195,7 +4668,7 @@
    "start": 864,
    "end": 939,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a really cool AI called Motion for Motion. This is an AI that can transfer the movement from one video over to a completely different video without requiring any matching skeletons or any control net or anything like that. Each video could have different characters with different body proportions. So here are some additional examples this works for a ton of different environments. Here's a really tricky example where you know we transfer the movements of this fox to a giraffe which has completely different proportions but it's still able to handle this very well. And of course this can also handle dancing as you can see here. Now how this works is instead of using skeletons or segmentation or control net what this does is it tracks points across the source video to create a motion flow map as you can see here. And it matches those points to the target and injects their new positions into a video model in order to create the new movement. And so that's how it's able to transfer the movements of one video onto another video, even if the character looks completely different. Now, currently they've only released a technical paper. They do have a code button, but it doesn't really take you anywhere. Hopefully, they will open source this. But for now, if you're interested in reading further, I'll link to this main page in the description below. AI agents"
   },
   {
    "name": "Bonsai 27B",
@@ -205,7 +4678,7 @@
    "start": 1047,
    "end": 1250,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "That can run locally on just your phone. And this is called Bonsai 27B. This is based off of Qwen 3.6 27B, the medium-sized open-source model from Alibaba. And this is one of the most popular and capable models that can actually fit on consumer devices. So, this has gotten like over 5 million downloads just this month. The problem is, if you click on their main repo, and you look at the total size of this, this is 56 GB. So, you'll need like a high-end GPU to run this. But here, what Bonsai did is they basically took this massive Qwen 3.6 model and compressed it and made it efficient enough to run on just a mobile phone. Now, here's the problem they faced. Like I showed you, the full model is like over 50 GB in size, and even if you compress it down to 4-bit, it's 18 GB, and this will be still too large to run on a phone, or even for most laptops. But here, they compressed it even further, and they released two different variants of this. The first one is called Ternary Bonsai 27B, which is just 5.9 GB, while the more aggressively compressed 1-bit version is only 3.9 GB. This is small enough to fit within like an iPhone 17 Pro, which is pretty insane to think about. I mean, who would have thought you could actually jam-pack a medium-sized 27 billion parameter model, which is like over 50 GB, to be able to run on just a phone? You see, here's the reason why this is able to compress the model so much. Normally, AI model weights, these are like the parameters of the neural network, they're stored as very precise numbers. So, something like 0.7342, or some really long decimal. But ternary weights replace each of these detailed numbers with only -1, 0, or +1. You can think of it as like instead of remembering the exact strength or value of every connection, ternary weights only remembers whether that connection should push the signal down, do nothing, or push it up. And as you can imagine, if you don't need to save some really long decimal number for each value, then you can shrink the size down by a lot. So, this actually becomes dramatically smaller and cheaper to run. But, of course, it can also reduce the accuracy and quality because a lot of this detail is discarded. But, the really impressive thing is that here it says, \"This ternary bonsai 27B retains 95% of the full precision baseline.\" Or, basically, the quality of the original model. And then, the smaller 1-bit variant retains"
   },
   {
    "name": "Kimi K3 review",
@@ -215,7 +4688,7 @@
    "start": 1250,
    "end": 1489,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have a new number one open-source AI model. And get this, it is caught up to the frontier. On various benchmarks, this performs just as good or even better than GPT and the best Claude. Now, I already did a full review video right when it came out with a ton of really impressive tests. I also went over its specs and benchmarks and pricing and how and where to use it. So, I'm not going to repeat too much there. See this video if you're interested in learning more. But, here are a few more updates since that video came out. So, Kimiko 3 was also added to some other leaderboards after my video was published. One of them is this debate leaderboard. This measures how well AI models perform in multi-turn debates across a wide range of topics. So, the model needs to be really knowledgeable across different domains, plus it needs to be factually accurate, and it also needs to stay responsive and defensible over several rounds. And as you can see, Kimiko 3 is second place, just slightly below Claude Fable 5, but it even beats GPT 5.6 and Opus 4.8. Really impressive performance for an open weights model. And then here's another crazy benchmark called kernel bench. This measures how well an AI is at optimizing kernels or basically really low-level GPU code. This is really complex and specialized code that determines how a GPU runs calculations that ultimately power AI models and other stuff. And as you can see for kernel bench CUDA, Kimiko 3 even beats Claude Opus 4.8. And then for kernel bench hard, it is slightly below Claude Fable 5, but it does beat Claude Opus 4.8. I'm not sure why GPT 5.6 isn't on this list. In fact, one really neat detail that I didn't mention in my previous video is that they also got Kimiko 3 to design a chip to serve a smaller model built on its own architecture. So, it ran for like 48 hours autonomously, and it was able to actually design the chip and optimize it so that it met speed and size requirements. And the result was a very small chip that could run fast enough in simulation, and this chip includes special hardware for low precision math so it can handle the model's calculations effectively. Now, this is just a proof of concept, but I hope you can see how this ability can be super helpful, especially for Chinese labs that are tight on compute and they don't have access to the best Nvidia GPUs. They need to take whatever existing"
   },
   {
    "name": "GenCeption",
@@ -225,7 +4698,7 @@
    "start": 1763,
    "end": 1852,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Introduces a new AI called Gen Seption. This basically turns a standard video model into a general purpose system that can understand videos and perform many different vision tasks. For example, instead of just building one model for depth, another for object tracking, another for camera motion, this Gen Seption basically contains all these abilities in just one unified model. So, for example, you can take an input video and use it to predict the normal or the depth, the camera pose, segmentation, density pose, and even the 3D keypoints of any objects in the video. And as you can see, compared to other specialist models, this Gen Seption is even better at predicting all these different visual attributes. Here's another example where you can easily take one input video and use it to predict the depth, normal estimation, segmentation, etc. etc. And you know, the cool part is you can then merge all these predictions together to even reconstruct a 4D scene. And you can also ask it to identify things in the scene. Because again, it has a unified visual understanding of everything. So, this research suggests that video models might not be only useful for creating clips, but they can also be repurposed into really powerful visual understanding systems. Now, for now, they've only released a technical paper. It says the code is to be announced, so it looks like they are planning to release this as well, which is great. For now, if you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "Wan Streamer v0.3",
@@ -235,7 +4708,7 @@
    "start": 2018,
    "end": 2117,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, if you don't recognize him, basically in the past few weeks, I featured this tool called Wan Streamer, which allows you to talk and interact with any character in real time. Well, this week they released a better version 0.3. You see, the previous versions could already have live video conversations with synchronized speech and lip movement, eye contact, or even nodding and different facial expressions. But, it can only do like portrait shots. But, this new version 0.3 goes further by allowing the character to freely interact with its surroundings, instead of just sitting there and talking. So, here are some examples. >> Make a peace sign with her fingers. >> All right, peace sign it is. >> Put your hands on her hips. >> Hands on hips? What's the next command? >> Fix your hair. >> My hair? Is it messy? Is that better? >> Look to right. >> Looking to the right. >> Look down at the floor. >> Okay. >> And the key here is to divide the video into two parts, the world and the event stream. The world contains everything that should remain consistent like the character's appearance, the room, the visual style, the background, etc. And then the event stream contains everything that's changing over time, including the speech and body movements, camera motions, and other events. And then during a live session, the user's camera, microphone, and text also become part of this event stream. For now, they've only released a technical paper. Hopefully, they will open source this in the future, but for now, if you are interested in reading further, I'll link to this main page in the description below. Also this week, Thinking Machines"
   },
   {
    "name": "Inkling",
@@ -245,7 +4718,7 @@
    "start": 2117,
    "end": 2298,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Dropped a massive open-source model called Inkling. First of all, if you're not familiar with Thinking Machines, this is founded by previous OpenAI CTO Mira Murati. They've been building in stealth for the past few months, but finally they released this new open-weights model called Inkling. Now, this is a mixture of experts model, so think of it as like a team of specialized AIs working together, and the total size is quite huge at almost a trillion parameters, but when you use it, only 41 billion parameters are active, so it's quite efficient. And like most frontier models, this has a context window of up to a million tokens. Here they say that it was pre-trained on 45 trillion tokens of text, images, audio, and video, so a massive training data set. And because it's trained on all these different types of media, this makes it super powerful, especially for multimodal capabilities. For example, here it says Inkling can reason natively over text, images, and audio. And if you look at these benchmarks in terms of reasoning, agentic coding, factuality, and also audio and vision understanding, you can see that Inkling, which is the blue surface area, is actually not too bad. If we compare this to like one of the leading open-source models, GLM 5.2, you can see it's lacking in both vision and audio capabilities. Same with GPT 5.6 Soul, it doesn't really have audio. And also the same with Claude Fable 5. If you look at its performance in this design arena, then it's also pretty decent. Here are some PDFs that it has coded up. You can see this looks very professional and the layout is also very nice. Or here's a multiplayer snake game that it has coded up. Now, in addition to the massive full Inkling model, which is almost a trillion parameters, they also are sharing a preview of Inkling small, which is much tinier at only 276 billion parameters, 12 of which are active. And of course, this runs a bit faster. This can fit on lower memory, but with some sacrifice in quality, especially for agentic coding. Now, if you look at this independent leaderboard by artificial analysis, then Inkling is all the way over here, even behind DeepSeek V4, which was released like months ago, and way behind the current leading open weights models, JLM 5.2 and Kimiko 3. And if you look at speed, Inkling is also not the fastest, so it's much slower than Minimaxum 3 and also JLM 5.2, which is all the way over here,"
   },
   {
    "name": "Nemotron Embed",
@@ -255,7 +4728,191 @@
    "start": 2298,
    "end": 2446,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Nvidia releases a new family of models called Nemotron 3 embed. And this is actually quite interesting. You see, these models aren't designed to answer your questions directly, but instead these are used to help AI systems find or retrieve information. So, for example, this takes in text or code or documents or search queries as input and it outputs numerical representations that can be used to find similar information. So, this is really useful for like search algorithms or rag systems or coding agents, especially in terms of retrieving information. Now, this is fairly tiny. The full model is 8 billion parameters. They also released a 1 billion parameter variant, but as you can see, in terms of its retrieval accuracy across these benchmarks, it even outperforms other similar sized embedding models like Qwen 3 and Gemma. It's also extremely cost efficient. So, for this chart, the x-axis is the cost and the y-axis is the retrieval accuracy. So, ideally you want to be in this left corner and indeed that is where all three of these Nemotron 3 embed models are located. So, these are the most cost-efficient models given their size. Again, while this is not the usual AI model which you can chat with and answer questions directly, this embedding model is really useful for search engines and rag systems. The awesome thing is they've released everything already. So, if you click on this Hugging Face link, note that the 8 billion parameter model is 16 GB in size, which should be able to fit on most mid to high-end GPUs. And then the 1 billion version is even smaller at only 2.3 GB in size. Both models are also multilingual, so it's able to support these languages. And if you scroll down a bit here, it contains all the instructions on how to run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite and which tool are you most looking forward to trying out? As As I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really"
   }
- ]
+ ],
+ "llm": {
+  "model": "prime-intellect/intellect-4:free",
+  "at": 1797675917,
+  "results": [
+   {
+    "does": "Autoregressive diffusion model that generates interactive 3D human motion in real time from text prompts with optional kinematic constraints like paths, waypoints, keyframes, and joint positions.",
+    "said": "Says releases a useful AI called ARTI generating continuous 3D human animation from text prompts plus optional paths, waypoints, key poses, or joint positions, responding in real time with potentially infinite streaming until you press stop; demos show it controlling a Unitree G1 humanoid robot.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "motion generation",
+     "text-to-motion",
+     "real-time",
+     "human animation",
+     "robot control",
+     "autoregressive diffusion"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Mobile video diffusion that runs Alibaba's Wan 2.2 5B on a phone (Snapdragon 8 Gen 6, W8A16), generating 5-second 480p 16fps text-to-video in about 20 seconds on-device.",
+    "said": "Says you can now generate videos locally on just a phone; MobileWan outputs 5-second 480p 16fps video in around 20 seconds instead of needing a powerful Nvidia CUDA GPU, using chunked generation, pruning less useful attention heads, and reducing to three steps.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "mobile",
+     "on-device",
+     "video diffusion",
+     "quantization"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "PiD tutorial video; no website text or transcript was provided, so what the tool does is unknown.",
+    "said": "Says no transcript or website text was provided for this tool, so nothing is known about the YouTuber's coverage.",
+    "category": "Other",
+    "tags": [
+     "tutorial",
+     "how-to",
+     "video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Multi-instrument audio-to-MIDI transcription: upload a full song and get separate MIDI tracks per instrument (voice, drums, bass, keys), open-sourced with Kyutai as MuScriptor.",
+    "said": "Shows uploading a song section into the free Mirelo Studio tool after free sign-up; it auto-detected voice, drums, synth, strings, synth pad, and bass, then generated separate MIDI tracks per instrument.",
+    "category": "Audio & Music",
+    "tags": [
+     "audio-to-midi",
+     "music transcription",
+     "instrument separation",
+     "song"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Hierarchical music-to-dance framework generating minute-scale, high-definition, rhythmically synchronized dance videos from music with global structure and temporal continuity.",
+    "said": "Says Alibaba's team released One Dancer, generating videos of characters dancing to music without reference movements; demos show Chinese classical and Latin dance with very long, consistent videos where rivals stay consistent only a few seconds.",
+    "category": "Video",
+    "tags": [
+     "music-to-dance",
+     "dance video",
+     "character animation",
+     "long video",
+     "music"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Open ecosystem of parametric human models starting with GNM Head: generative anthropometric model producing 3D head meshes with sliders for identity, expression, head rotation, eye direction, and internal structures.",
+    "said": "Says Google's GNM lets you design faces and heads with extreme precision via sliders for identity, facial expression, head rotation, eye direction, and position, outputting a dense 3D head mesh; includes precise settings for eyeballs, teeth, gums, and tongue, each separately controllable.",
+    "category": "3D",
+    "tags": [
+     "parametric human model",
+     "3d head",
+     "face design",
+     "avatar",
+     "morphable model"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "BiRefNet-based image matting model fine-tuned for hard background removal: semi-transparent objects, camouflage, logos/typography with soft shadows, glow/VFX, illustrations, and print designs.",
+    "said": "Shows demos removing backgrounds while preserving glass, camouflage, text, shadows, glow, and hair; removing petals keeps only the face, a vase stays slightly transparent, text isolated without its shadow, and hair details handled better than Ideogram and other removers.",
+    "category": "Image",
+    "tags": [
+     "background removal",
+     "image matting",
+     "segmentation",
+     "transparency"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Training-free, skeleton-free framework transferring motion between subjects with different morphologies across videos by tracking points into a motion flow map injected into a video model.",
+    "said": "Shows transferring movement from one video to a completely different video without matching skeletons or ControlNet, e.g., fox movements to a giraffe with different proportions, plus dancing; it tracks points across the source video into a motion flow map matched to the target.",
+    "category": "Video",
+    "tags": [
+     "motion transfer",
+     "video-to-video",
+     "training-free",
+     "skeleton-free",
+     "animation"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Compressed multimodal flagship based on Qwen3.6 27B running on phones: ternary 5.9GB for laptops, 1-bit 3.9GB for iPhone 17 Pro, 262K-token context, with reasoning, tool calls, vision, computer-use agentic abilities.",
+    "said": "Says Bonsai 27B runs locally on just a phone; the full Qwen 3.6 27B is 56GB needing a high-end GPU, and even 4-bit is 18GB, but Bonsai released Ternary at 5.9GB and a 1-bit version at only 3.9GB, small enough for phones or laptops.",
+    "category": "LLM & Chat",
+    "tags": [
+     "on-device",
+     "llm",
+     "quantization",
+     "1-bit",
+     "ternary",
+     "mobile"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Kimi K3, a new number-one open-source AI model that caught up to frontier models, performing as good as or better than GPT and the best Claude on benchmarks.",
+    "said": "Says Kimi K3 is the new number-one open-source AI model caught up to the frontier, matching or beating GPT and the best Claude on benchmarks; on the debate leaderboard it is second, just below Claude Fable 5, beating GPT 5.6 and Opus 4.8.",
+    "category": "LLM & Chat",
+    "tags": [
+     "open-source",
+     "llm",
+     "benchmarks",
+     "debate"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Unified feed-forward vision model built on video generative pretraining that solves depth, normals, pose, segmentation, keypoints, and 4D grounding tasks steered by text instructions.",
+    "said": "Says it turns a standard video model into a general-purpose system understanding videos and performing many vision tasks in one unified model; demos predict normals, depth, camera pose, segmentation, and 3D keypoints better than specialist models, merging predictions to reconstruct a 4D scene.",
+    "category": "Research & Science",
+    "tags": [
+     "vision",
+     "video understanding",
+     "depth estimation",
+     "segmentation",
+     "4d reconstruction"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Real-time audio-visual interactive video model that learns video as a persistent world plus event stream, letting characters freely interact with surroundings instead of only portrait conversations.",
+    "said": "Says v0.3 upgrades Wan Streamer from portrait-only live video conversations with synchronized speech, lip movement, eye contact, and expressions to characters freely interacting with surroundings; demos show voice commands like peace sign, hands on hips, fix hair, look right, splitting video into world and event stream.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "real-time",
+     "interactive character",
+     "lip sync",
+     "video conversation",
+     "world model"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Thinking Machines' first open-weights model: multimodal Mixture-of-Experts transformer with 975B total and 41B active parameters, million-token context, controllable reasoning effort, fine-tunable on Tinker.",
+    "said": "Says Thinking Machines (ex-OpenAI CTO Mira Murati's startup) released open-weights Inkling, a MoE with almost a trillion total parameters but only 41B active, pre-trained on 45 trillion tokens of text, images, audio, and video with up to a million-token context.",
+    "category": "LLM & Chat",
+    "tags": [
+     "open-weights",
+     "mixture-of-experts",
+     "multimodal",
+     "llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Collection of open, commercially available embedding models that convert text, code, documents, and queries into numerical representations for retrieval in search, RAG, and agentic workflows.",
+    "said": "Says Nemotron 3 Embed models don't answer questions directly but help AI systems retrieve information, outputting numerical representations for search algorithms, RAG systems, and coding agents; the 8B full model and 1B variant outperform similar-sized embeddings like Qwen 3 and Gemma while being cost efficient.",
+    "category": "LLM & Chat",
+    "tags": [
+     "embeddings",
+     "retrieval",
+     "rag",
+     "search",
+     "agentic"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }
