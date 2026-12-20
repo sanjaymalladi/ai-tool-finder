@@ -1,4 +1,10 @@
-"""Optional summaries via free OpenRouter models. Everything here may fail; callers fall back."""
+"""Optional summaries by a small LLM. Everything here may fail; callers fall back.
+
+Two backends:
+- local: an OpenAI-compatible server on this machine (llama.cpp's llama-server), when LLM_BASE_URL is set.
+  This is what GitHub Actions uses: no external service, no key.
+- OpenRouter free models, when OPENROUTER_API_KEY is set and LLM_BASE_URL is not.
+"""
 import json
 import os
 import re
@@ -24,12 +30,42 @@ PREFERRED = [
 ]
 
 
+LOCAL = os.environ.get("LLM_BASE_URL", "").rstrip("/")  # e.g. http://127.0.0.1:8080/v1
+LOCAL_MODEL = os.environ.get("LLM_MODEL", "local")
+CALL_SECONDS = 120     # hard limit per OpenRouter request, including its "still processing" keep-alives
+LOCAL_SECONDS = 900    # a CPU model is slow but steady; this only catches a stuck server
+MODELS_PER_VIDEO = 3   # models to try for one video before moving on
+
+
 class RateLimited(Exception):
     pass
 
 
+_slow: set[str] = set()  # models that timed out this run go to the back of the list
+
+
+def _post(payload: dict, url: str = f"{API}/chat/completions", seconds: float = CALL_SECONDS,
+          headers: dict | None = None) -> dict:
+    """POST with a wall-clock deadline. requests' own timeout only counts silence between bytes,
+    and OpenRouter keeps the connection busy with whitespace while a slow model thinks."""
+    deadline = time.monotonic() + seconds
+    if headers is None:
+        headers = {"Authorization": f"Bearer {key()}", "X-Title": "AI tool finder"}
+    with requests.post(
+        url, headers={"Content-Type": "application/json", **headers},
+        json=payload, timeout=(15, seconds), stream=True,
+    ) as r:
+        body = bytearray()
+        for chunk in r.iter_content(8192):
+            body += chunk
+            if time.monotonic() > deadline:
+                raise TimeoutError(f"no answer within {CALL_SECONDS}s")
+        return {"status": r.status_code, "text": body.decode("utf-8", "replace")}
+
+
 def key() -> str | None:
-    return os.environ.get("OPENROUTER_API_KEY") or None
+    """Truthy when summaries can run."""
+    return "local" if LOCAL else (os.environ.get("OPENROUTER_API_KEY") or None)
 
 
 _models_cache: list[str] | None = None
@@ -74,15 +110,34 @@ Tools:
 """
 
 
-def _tool_block(i, m, site):
+def _tool_block(i, m, site, short=False):
+    """short: smaller context for a CPU model (prompt reading is most of its time)."""
+    web, said = (450, 700) if short else (800, 1100)
     parts = [f"[{i}] {m['name']} — {m['links'][0] if m['links'] else ''}"]
     if site:
         st = " ".join(x for x in [site.get("title", ""), site.get("description", ""), site.get("text", "")[:500]] if x)
         if st:
-            parts.append(f"Website: {st[:800]}")
+            parts.append(f"Website: {st[:web]}")
     if m.get("excerpt"):
-        parts.append(f"Transcript: {m['excerpt'][:1100]}")
+        parts.append(f"Transcript: {m['excerpt'][:said]}")
     return "\n".join(parts)
+
+
+SCHEMA = {  # llama-server turns this into a grammar, so a small model cannot return broken JSON
+    "type": "array",
+    "items": {
+        "type": "object",
+        "properties": {
+            "i": {"type": "integer"},
+            "does": {"type": "string"},
+            "said": {"type": "string"},
+            "category": {"type": "string", "enum": CATEGORIES},
+            "tags": {"type": "array", "items": {"type": "string"}, "maxItems": 6},
+            "access": {"type": "string", "enum": ACCESS},
+        },
+        "required": ["i", "does", "said", "category", "tags", "access"],
+    },
+}
 
 
 def _extract_json(text: str):
@@ -97,47 +152,62 @@ def summarize_video(title: str, mentions: list[dict], sites: dict) -> tuple[list
     """Return (results aligned to mentions, model used). Raises on total failure."""
     if not key():
         raise RuntimeError("no OPENROUTER_API_KEY")
-    blocks = [_tool_block(i + 1, m, sites.get(m["links"][0]) if m["links"] else None) for i, m in enumerate(mentions)]
+    blocks = [_tool_block(i + 1, m, sites.get(m["links"][0]) if m["links"] else None, short=bool(LOCAL))
+              for i, m in enumerate(mentions)]
     prompt = PROMPT.format(title=title, categories=", ".join(CATEGORIES), access=", ".join(ACCESS),
                            tools="\n\n".join(blocks))
+    if LOCAL:
+        r = _post({"model": LOCAL_MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": 0.2,
+                   "max_tokens": 120 * len(mentions) + 400,
+                   "response_format": {"type": "json_schema", "json_schema": {"name": "tools", "schema": SCHEMA}},
+                   "chat_template_kwargs": {"enable_thinking": False}},
+                  url=f"{LOCAL}/chat/completions", seconds=LOCAL_SECONDS, headers={})
+        if r["status"] >= 400:
+            raise RuntimeError(f"local LLM: HTTP {r['status']} {r['text'][:200]}")
+        out = _align(_extract_json(json.loads(r["text"])["choices"][0]["message"]["content"] or ""), len(mentions))
+        if sum(o is not None for o in out) >= max(1, len(mentions) // 2):
+            return out, LOCAL_MODEL
+        raise RuntimeError(f"local LLM: only {sum(o is not None for o in out)}/{len(mentions)} parsed")
     last_err = None
-    for model in free_models():
+    models = [m for m in free_models() if m not in _slow] + [m for m in free_models() if m in _slow]
+    for model in models[:MODELS_PER_VIDEO]:
         try:
-            r = requests.post(
-                f"{API}/chat/completions",
-                headers={"Authorization": f"Bearer {key()}", "Content-Type": "application/json",
-                         "X-Title": "AI tool finder"},
-                json={"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.2},
-                timeout=180,
-            )
-            if r.status_code == 429:
-                body = r.text.lower()
+            r = _post({"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.2,
+                       "max_tokens": 6000, "reasoning": {"effort": "low", "exclude": True}})
+            if r["status"] == 429:
+                body = r["text"].lower()
                 if "per-day" in body or "per day" in body or "free-models-per-day" in body:
                     raise RateLimited("daily free limit reached")
                 last_err = f"{model}: 429"
                 time.sleep(8)
                 continue
-            if r.status_code >= 400:
-                last_err = f"{model}: HTTP {r.status_code}"
+            if r["status"] >= 400:
+                last_err = f"{model}: HTTP {r['status']}"
                 continue
-            content = r.json()["choices"][0]["message"]["content"] or ""
-            arr = _extract_json(content)
-            out = [None] * len(mentions)
-            for obj in arr:
-                try:
-                    i = int(obj.get("i")) - 1
-                except Exception:  # noqa: BLE001
-                    continue
-                if 0 <= i < len(mentions):
-                    out[i] = _clean(obj)
+            content = json.loads(r["text"])["choices"][0]["message"]["content"] or ""
+            out = _align(_extract_json(content), len(mentions))
             if sum(o is not None for o in out) >= max(1, len(mentions) // 2):
                 return out, model
             last_err = f"{model}: only {sum(o is not None for o in out)}/{len(mentions)} parsed"
         except RateLimited:
             raise
         except Exception as e:  # noqa: BLE001
+            if isinstance(e, (TimeoutError, requests.Timeout)):
+                _slow.add(model)
             last_err = f"{model}: {type(e).__name__}"
     raise RuntimeError(last_err or "no free models")
+
+
+def _align(arr: list, n: int) -> list:
+    out = [None] * n
+    for obj in arr:
+        try:
+            i = int(obj.get("i")) - 1
+        except Exception:  # noqa: BLE001
+            continue
+        if 0 <= i < n:
+            out[i] = _clean(obj)
+    return out
 
 
 def _clean(o: dict) -> dict:

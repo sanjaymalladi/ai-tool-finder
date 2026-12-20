@@ -48,6 +48,7 @@ jobs:
           key: embed-model-bge-small-en-v1.5
 
       - name: Run pipeline
+        timeout-minutes: 32
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: >
@@ -55,8 +56,11 @@ jobs:
           --transcripts ${{ inputs.transcripts || '10' }}
           --transcript-gap 8
           --summaries ${{ inputs.summaries || '25' }}
+          --summary-minutes 15
 
+      # runs even if the pipeline step failed or hit its time limit: every finished video is already saved
       - name: Commit and push changes
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

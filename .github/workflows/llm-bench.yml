@@ -1,0 +1,59 @@
+name: LLM benchmark (temporary)
+
+on: workflow_dispatch
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: qwen3.5-4b
+            url: https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_K_M.gguf
+          - name: gemma-4-e2b
+            url: https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/resolve/main/gemma-4-E2B-it-Q4_0.gguf
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v10.4.2
+      - name: llama.cpp
+        run: |
+          nproc; free -g
+          curl -sL https://github.com/ggml-org/llama.cpp/releases/download/b13547/llama-b13547-bin-ubuntu-x64.tar.gz | tar -xz -C "$RUNNER_TEMP"
+      - name: Model
+        run: curl -sL -o "$RUNNER_TEMP/model.gguf" "${{ matrix.url }}" && ls -la "$RUNNER_TEMP/model.gguf"
+      - name: Start server
+        run: |
+          cd "$RUNNER_TEMP/llama-b13547"
+          nohup ./llama-server -m "$RUNNER_TEMP/model.gguf" -c 16384 -np 1 -t "$(nproc)" --jinja --port 8080 > "$RUNNER_TEMP/server.log" 2>&1 &
+          for i in $(seq 1 90); do curl -sf http://127.0.0.1:8080/health && break; sleep 2; done
+          tail -5 "$RUNNER_TEMP/server.log"
+      - name: Summarise 3 videos
+        env:
+          LLM_BASE_URL: http://127.0.0.1:8080/v1
+          LLM_MODEL: ${{ matrix.name }}
+        run: |
+          cat > "$RUNNER_TEMP/bench.py" <<'PY'
+          import json, sys, time
+          sys.path.insert(0, "pipeline")
+          import llm
+          sites = json.load(open("data/cache/sites.json"))
+          for vid in ["QvN6Tu6dHYM", "J0D7qV3nl7w", "nX0fgBL3sIM"]:
+              v = json.load(open(f"data/videos/{vid}.json"))
+              t0 = time.monotonic()
+              try:
+                  res, model = llm.summarize_video(v["title"], v["mentions"], sites)
+              except Exception as e:
+                  print(f"{vid}: FAILED {e} after {time.monotonic()-t0:.0f}s", flush=True); continue
+              ok = sum(r is not None for r in res)
+              print(f"\n=== {vid}: {ok}/{len(res)} tools in {time.monotonic()-t0:.0f}s", flush=True)
+              old = ((v.get("llm") or {}).get("results")) or []
+              for k, (m, r) in enumerate(list(zip(v["mentions"], res))[:4]):
+                  if r: print(f"- {m['name']} [{r['category']} | {r['access']}] {r['does']}\n    said: {r['said']}\n    tags: {r['tags']}")
+                  if k < len(old) and old[k]: print(f"    (OpenRouter had: {old[k]['does']})")
+          PY
+          uv run --with requests python "$RUNNER_TEMP/bench.py"
+      - name: Server timings
+        if: always()
+        run: grep -E "prompt eval time|eval time|total time" "$RUNNER_TEMP/server.log" | tail -9

@@ -105,8 +105,16 @@ _rss: dict[str, dict] = {}
 
 
 def rss_ids() -> list[str]:
-    r = requests.get(RSS, timeout=30)
-    r.raise_for_status()
+    for attempt in range(3):
+        try:
+            r = requests.get(RSS, timeout=30)
+            r.raise_for_status()
+            break
+        except requests.RequestException as e:
+            if attempt == 2:
+                log(f"RSS feed unavailable ({e}); skipping new videos this run")
+                return []
+            time.sleep(20 * (attempt + 1))
     ids = []
     for e in ET.fromstring(r.content).findall("a:entry", RSS_NS):
         vid = e.findtext("yt:videoId", namespaces=RSS_NS)
@@ -339,7 +347,7 @@ def site_meta() -> dict:
     return cache
 
 
-def summaries(site_cache: dict, limit: int) -> None:
+def summaries(site_cache: dict, limit: int, minutes: float) -> None:
     if not llm.key():
         log("summaries: no OPENROUTER_API_KEY, skipping (site uses website text instead)")
         return
@@ -349,19 +357,24 @@ def summaries(site_cache: dict, limit: int) -> None:
         if v.get("mentions") and not v.get("llm") and (v.get("transcript") or gave_up(v)):
             todo.append(v)
     todo.sort(key=lambda v: v.get("upload_date", ""), reverse=True)
-    log(f"summaries: {len(todo)} videos waiting, doing up to {limit}")
+    log(f"summaries: {len(todo)} videos waiting, doing up to {limit} within {minutes:g} min")
+    stop_at = time.monotonic() + minutes * 60
     for v in todo[:limit]:
+        if time.monotonic() > stop_at:
+            log(f"  time budget used; {len(todo) - todo.index(v)} left for the next run")
+            return
+        t0 = time.monotonic()
         try:
             res, model = llm.summarize_video(v["title"], v["mentions"], site_cache)
         except llm.RateLimited as e:
             log(f"  stop: {e}")
             return
         except Exception as e:  # noqa: BLE001
-            log(f"  ✗ {v['id']} {e}")
+            log(f"  ✗ {v['id']} {e} ({time.monotonic() - t0:.0f}s)")
             continue
         v["llm"] = {"model": model, "at": int(time.time()), "results": res}
         write_json(vpath(v["id"]), v)
-        log(f"  ✓ {v['id']} {sum(r is not None for r in res)}/{len(res)} tools via {model}")
+        log(f"  ✓ {v['id']} {sum(r is not None for r in res)}/{len(res)} tools via {model} ({time.monotonic() - t0:.0f}s)")
         time.sleep(4)
 
 
@@ -372,7 +385,8 @@ def main():
     ap.add_argument("--max-new", type=int, default=400)
     ap.add_argument("--transcripts", type=int, default=40, help="max transcripts to fetch this run")
     ap.add_argument("--transcript-gap", type=float, default=25, help="seconds between transcript requests")
-    ap.add_argument("--summaries", type=int, default=25, help="max LLM calls this run")
+    ap.add_argument("--summaries", type=int, default=25, help="max videos to summarise this run")
+    ap.add_argument("--summary-minutes", type=float, default=15, help="time budget for summaries this run")
     ap.add_argument("--build-only", action="store_true")
     ap.add_argument("--no-youtube", action="store_true", help="skip discover + transcripts")
     a = ap.parse_args()
@@ -383,7 +397,7 @@ def main():
             transcripts(a.transcripts, a.transcript_gap)
         mentions()
         cache = site_meta()
-        summaries(cache, a.summaries)
+        summaries(cache, a.summaries, a.summary_minutes)
     build(ROOT)
 
 
