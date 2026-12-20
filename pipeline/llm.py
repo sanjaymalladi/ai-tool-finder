@@ -34,6 +34,7 @@ LOCAL = os.environ.get("LLM_BASE_URL", "").rstrip("/")  # e.g. http://127.0.0.1:
 LOCAL_MODEL = os.environ.get("LLM_MODEL", "local")
 CALL_SECONDS = 120     # hard limit per OpenRouter request, including its "still processing" keep-alives
 LOCAL_SECONDS = 900    # a CPU model is slow but steady; this only catches a stuck server
+LOCAL_BATCH = 12       # tools per request on a CPU model: about 6 minutes, well inside LOCAL_SECONDS
 MODELS_PER_VIDEO = 3   # models to try for one video before moving on
 
 
@@ -152,22 +153,16 @@ def summarize_video(title: str, mentions: list[dict], sites: dict) -> tuple[list
     """Return (results aligned to mentions, model used). Raises on total failure."""
     if not key():
         raise RuntimeError("no OPENROUTER_API_KEY")
-    blocks = [_tool_block(i + 1, m, sites.get(m["links"][0]) if m["links"] else None, short=bool(LOCAL))
-              for i, m in enumerate(mentions)]
-    prompt = PROMPT.format(title=title, categories=", ".join(CATEGORIES), access=", ".join(ACCESS),
-                           tools="\n\n".join(blocks))
     if LOCAL:
-        r = _post({"model": LOCAL_MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": 0.2,
-                   "max_tokens": 120 * len(mentions) + 400,
-                   "response_format": {"type": "json_schema", "json_schema": {"name": "tools", "schema": SCHEMA}},
-                   "chat_template_kwargs": {"enable_thinking": False}},
-                  url=f"{LOCAL}/chat/completions", seconds=LOCAL_SECONDS, headers={})
-        if r["status"] >= 400:
-            raise RuntimeError(f"local LLM: HTTP {r['status']} {r['text'][:200]}")
-        out = _align(_extract_json(json.loads(r["text"])["choices"][0]["message"]["content"] or ""), len(mentions))
+        out = []
+        for start in range(0, len(mentions), LOCAL_BATCH):
+            out += _local_batch(title, mentions[start:start + LOCAL_BATCH], sites)
         if sum(o is not None for o in out) >= max(1, len(mentions) // 2):
             return out, LOCAL_MODEL
         raise RuntimeError(f"local LLM: only {sum(o is not None for o in out)}/{len(mentions)} parsed")
+    blocks = [_tool_block(i + 1, m, sites.get(m["links"][0]) if m["links"] else None) for i, m in enumerate(mentions)]
+    prompt = PROMPT.format(title=title, categories=", ".join(CATEGORIES), access=", ".join(ACCESS),
+                           tools="\n\n".join(blocks))
     last_err = None
     models = [m for m in free_models() if m not in _slow] + [m for m in free_models() if m in _slow]
     for model in models[:MODELS_PER_VIDEO]:
@@ -196,6 +191,21 @@ def summarize_video(title: str, mentions: list[dict], sites: dict) -> tuple[list
                 _slow.add(model)
             last_err = f"{model}: {type(e).__name__}"
     raise RuntimeError(last_err or "no free models")
+
+
+def _local_batch(title: str, mentions: list[dict], sites: dict) -> list:
+    blocks = [_tool_block(i + 1, m, sites.get(m["links"][0]) if m["links"] else None, short=True)
+              for i, m in enumerate(mentions)]
+    prompt = PROMPT.format(title=title, categories=", ".join(CATEGORIES), access=", ".join(ACCESS),
+                           tools="\n\n".join(blocks))
+    r = _post({"model": LOCAL_MODEL, "messages": [{"role": "user", "content": prompt}], "temperature": 0.2,
+               "max_tokens": 120 * len(mentions) + 400,
+               "response_format": {"type": "json_schema", "json_schema": {"name": "tools", "schema": SCHEMA}},
+               "chat_template_kwargs": {"enable_thinking": False}},
+              url=f"{LOCAL}/chat/completions", seconds=LOCAL_SECONDS, headers={})
+    if r["status"] >= 400:
+        raise RuntimeError(f"local LLM: HTTP {r['status']} {r['text'][:200]}")
+    return _align(_extract_json(json.loads(r["text"])["choices"][0]["message"]["content"] or ""), len(mentions))
 
 
 def _align(arr: list, n: int) -> list:

@@ -22,7 +22,7 @@ YouTube RSS ─▶ description links + chapters ─▶ transcripts ─▶ tool w
 | Mentions | Tool links from the description ("Name https://…" lines or "Sources in order of mention"), matched to chapters for timestamps | `pipeline/parse.py` |
 | Transcripts | What was said about each tool, cut to its chapter | `pipeline/update.py`, `pipeline/parse.py` |
 | Websites | Title, description, preview image and a short text from each tool's site (cached, retried after 7 days) | `pipeline/sites.py` |
-| Summaries | A free OpenRouter model writes *what it does*, *what was said*, category, tags and access (open source, free, paid…) | `pipeline/llm.py` |
+| Summaries | A small LLM (Qwen 3.5 4B, run locally with llama.cpp) writes *what it does*, *what was said*, category, tags and access (open source, free, paid…) | `pipeline/llm.py` |
 | Build | Merges the same tool across videos, writes `site/data/tools.json` and the search vectors | `pipeline/build.py`, `pipeline/embed.mjs` |
 
 Each stage only does missing work, so the pipeline can be stopped and re-run at any time.
@@ -108,23 +108,38 @@ uv run pipeline/update.py --build-only           # only rebuild site/data
 | `--max-new N` | 400 | Max new videos per run |
 | `--transcripts N` | 40 | Max transcripts to fetch this run |
 | `--transcript-gap S` | 25 | Seconds between transcript requests |
-| `--summaries N` | 25 | Max videos to summarise this run (the free OpenRouter tier allows about 50 requests a day) |
+| `--summaries N` | 25 | Max videos to summarise this run |
+| `--summary-minutes M` | 15 | Time budget for summaries this run; the rest wait for the next run |
 | `--no-youtube` | off | Skip discover and transcripts |
 | `--build-only` | off | Only rebuild `site/data` |
 
-### OpenRouter key (optional)
+### Summaries
 
-Summaries use free OpenRouter models. Get a key at [openrouter.ai/keys](https://openrouter.ai/keys), then:
+Summaries need no external service. `pipeline/llm.py` talks to any OpenAI-compatible server set in `LLM_BASE_URL`;
+GitHub Actions runs [llama.cpp](https://github.com/ggml-org/llama.cpp)'s `llama-server` with
+[Qwen 3.5 4B (Q4_K_M, 3 GB)](https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF) on the runner itself. The server is
+given a JSON schema, so the model always returns valid JSON, and big videos are sent 12 tools at a time.
 
-- **Locally**: create a `.env` file in the project root with one line, `OPENROUTER_API_KEY=` followed by the key.
-  `.env` is in `.gitignore` and never committed.
-- **GitHub Actions**: the same key is stored as the repository secret `OPENROUTER_API_KEY`
-  (set with `gh secret set OPENROUTER_API_KEY`, which reads it without printing).
+Benchmarked on a GitHub runner (4 CPUs, Dec 2026):
+
+| Model | 2 tools | 5 tools | 21 tools | Notes |
+|---|---|---|---|---|
+| Qwen 3.5 4B (used) | 45 s | 1 min 51 s | 9 min 37 s | Close to the earlier cloud-model summaries |
+| Gemma 4 E2B | 21 s | 52 s | 4 min 5 s | Twice as fast, but mixed up tools and copied the transcript |
+
+To run summaries on your own machine, start a llama.cpp server and point the pipeline at it:
+
+```
+llama-server -m Qwen3.5-4B-Q4_K_M.gguf -c 16384 --jinja --port 8080
+LLM_BASE_URL=http://127.0.0.1:8080/v1 uv run pipeline/update.py
+```
+
+Fallback: without `LLM_BASE_URL`, the pipeline uses free OpenRouter models if `OPENROUTER_API_KEY` is set
+(in `.env`, which is in `.gitignore`). OpenRouter's free models were slow and unreliable in Dec 2026 (4 to 14
+minutes a video, some never answered), so each call is capped at 2 minutes. Without either, descriptions and
+categories come from the transcript and the tool's website.
 
 Vercel needs no environment variables.
-
-Without the key, descriptions and categories come from the transcript and the tool's website. With it, a free model
-is picked at run time from OpenRouter's `:free` list; if the daily limit is hit, summaries wait for the next run.
 
 To preview the site: `cd site && python3 -m http.server`, then open http://localhost:8000.
 
@@ -142,7 +157,10 @@ To preview the site: `cd site && python3 -m http.server`, then open http://local
     read from the description's timestamps, the way YouTube makes them, and the video length comes from Invidious.
     yt-dlp is not used on GitHub (YouTube blocks it there).
   - **Run it by hand**: Actions tab → "Update tools" → Run workflow, or `gh workflow run update.yml`.
-  - **Secret**: `OPENROUTER_API_KEY` (see above).
+  - **Summaries** run on the runner with the local model (see above); the model download is cached between runs.
+  - **Time limits**: summaries get 25 minutes a run, the pipeline step 50, the job 75. The commit step runs even
+    if the pipeline step fails, so finished work is never lost.
+  - **Secrets**: none needed.
 - **Laptop (optional)**: `run.bat` runs the same pipeline on Windows and logs to `data/run.log`. Its scheduled task
   ("AI Tool Finder update") is disabled; pull first if you run it by hand, so it does not clash with GitHub.
 

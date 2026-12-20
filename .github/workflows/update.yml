@@ -2,7 +2,7 @@ name: Update tools
 
 # AI Search uploads between 02:00 and 04:00 UTC (108 of 111 videos in 2026 at 03:xx UTC), every 1-7 days.
 # 04:25 picks up the new video; the later runs catch auto-captions that appear late, retry transcripts,
-# and spend the free OpenRouter quota on the backlog. Each run only does missing work.
+# and work through the summary backlog. Each run only does missing work.
 on:
   schedule:
     - cron: "25 4 * * *"
@@ -27,7 +27,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v7
 
@@ -47,16 +47,44 @@ jobs:
           path: data/cache/models
           key: embed-model-bge-small-en-v1.5
 
+      # Summaries come from a small model running on this machine (llama.cpp on 4 CPUs): no external service.
+      # Benchmarked here: Qwen 3.5 4B does a 21-tool video in about 10 minutes.
+      - name: Cache the summary model
+        uses: actions/cache@v6
+        with:
+          path: ~/llm/model.gguf
+          key: llm-qwen3.5-4b-q4_k_m
+
+      - name: Start the summary model
+        continue-on-error: true  # without it the pipeline still runs; summaries wait for the next run
+        run: |
+          mkdir -p ~/llm
+          if [ ! -f ~/llm/model.gguf ]; then
+            curl -sSfL -o ~/llm/model.gguf https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/main/Qwen3.5-4B-Q4_K_M.gguf
+          fi
+          curl -sSfL https://github.com/ggml-org/llama.cpp/releases/download/b13547/llama-b13547-bin-ubuntu-x64.tar.gz | tar -xz -C ~/llm
+          cd ~/llm/llama-b13547
+          nohup ./llama-server -m ~/llm/model.gguf -c 16384 -np 1 -t "$(nproc)" --jinja --port 8080 > ~/llm/server.log 2>&1 &
+          for i in $(seq 1 90); do
+            if curl -sf http://127.0.0.1:8080/health > /dev/null; then
+              echo "LLM_BASE_URL=http://127.0.0.1:8080/v1" >> "$GITHUB_ENV"
+              echo "LLM_MODEL=qwen3.5-4b" >> "$GITHUB_ENV"
+              echo "Summary model is up."
+              exit 0
+            fi
+            sleep 2
+          done
+          tail -20 ~/llm/server.log
+          exit 1
+
       - name: Run pipeline
-        timeout-minutes: 32
-        env:
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        timeout-minutes: 50
         run: >
           uv run pipeline/update.py
           --transcripts ${{ inputs.transcripts || '10' }}
           --transcript-gap 8
           --summaries ${{ inputs.summaries || '25' }}
-          --summary-minutes 15
+          --summary-minutes 25
 
       # runs even if the pipeline step failed or hit its time limit: every finished video is already saved
       - name: Commit and push changes
