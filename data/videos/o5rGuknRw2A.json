@@ -5529,5 +5529,265 @@
    "chapter_matched": true,
    "excerpt": "Have a new AI by Google, which is very interesting. It's called VGG-RPO, and this solves one of the biggest problems with AI video right now, which is that it might look good frame by frame, but the world itself doesn't actually stay consistent. Especially with videos of high motion, then you can see a lot of warping and jittery stuff going on. The scene kind of falls apart. Well, this new system fixes exactly that. Basically, it takes a video diffusion model and makes them understand the 3D world much better without retraining anything from scratch. So, in simple terms, it teaches the model to keep the scene stable as the camera moves. So, if you generate a video of a room, the walls stay where they should be. The objects should not morph randomly, and the camera motion should feel smooth and real. Now, how it does this is really clever. It uses something called a latent geometry model. Think of this as like giving the AI a built-in sense of 3D structure. So, it can actually infer the geometry of the scene, like where the surfaces are, how things are positioned, instead of just 2D pixels. So, now instead of just guessing frame by frame, the video model understands the scene as a coherent 3D world over time. And from it, you get a lot more consistent videos with a lot fewer errors. Now, currently, they've only released a technical paper on this. There's no indication whether they will open-source this or not. But if you are interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797800322,
+  "results": [
+   {
+    "does": "Gemma 4 is a family of open-source AI models designed for advanced reasoning and running on consumer hardware.",
+    "said": "Shows Gemma 4 runs on phones and Raspberry Pis. Says it comes in sizes from 2B to 31B parameters under the Apache 2 license.",
+    "category": "LLM & Chat",
+    "tags": [
+     "open-source",
+     "llm",
+     "reasoning",
+     "edge-ai",
+     "google",
+     "consumer-hardware"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "VOID is an open-source model that allows users to delete specific objects from videos while maintaining physical realism.",
+    "said": "Shows deleting a ball and people from a bowling scene while pins stay upright. Says it fills in blanks naturally using a VLM pipeline.",
+    "category": "Video",
+    "tags": [
+     "video-editing",
+     "object-removal",
+     "open-source",
+     "video-generation",
+     "netflix",
+     "causal-ai"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generative World Renderer edits AAA game gameplay by extracting G-buffers and restyling scenes via text prompts.",
+    "said": "Shows turning Wukong gameplay into sand environments with controlled lighting. Says it uses graphics data like depth and normals for editing.",
+    "category": "World Models & Games",
+    "tags": [
+     "game-editing",
+     "world-model",
+     "g-buffer",
+     "text-to-video",
+     "alaya-studio",
+     "rendering"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "GenSearcher is an agent that searches the web for references before generating accurate images of specific characters.",
+    "said": "Shows generating a Wuthering Waves character by searching for official art first. Says it uses agentic reinforcement learning for better accuracy.",
+    "category": "Image",
+    "tags": [
+     "image-generation",
+     "web-search",
+     "agent",
+     "character-design",
+     "reinforcement-learning",
+     "reference-based"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "TokenDial converts text-to-video models into continuous editors allowing precise control over attributes via sliders.",
+    "said": "Shows adjusting sliders to make explosions smokier or campfires bluer. Says it turns pretrained models into continuous video editors.",
+    "category": "Video",
+    "tags": [
+     "video-editing",
+     "attribute-control",
+     "sliders",
+     "text-to-video",
+     "visual-dial",
+     "post-processing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "LongCat Audio is a diffusion-based text-to-speech model that supports voice cloning in the waveform latent space.",
+    "said": "Shows cloning an Aussie voice to speak new text. Says it is non-autoregressive and operates directly in waveform latent space.",
+    "category": "Voice & Speech",
+    "tags": [
+     "text-to-speech",
+     "voice-cloning",
+     "diffusion",
+     "waveform",
+     "meituan",
+     "tts"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "SeeThrough decomposes single images into separate layers for anime characters, including depth and occluded parts.",
+    "said": "Shows breaking down an image into chair, face, hair, and body layers. Says it fills in covered parts and outputs editable layers.",
+    "category": "Image",
+    "tags": [
+     "image-decomposition",
+     "layer-separation",
+     "anime",
+     "depth-map",
+     "siggraph",
+     "editing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Hybrid Memory is a framework that helps video world models remember objects consistently when the camera pans away.",
+    "said": "Shows panning away from a character and returning to find them consistent. Says it uses a new HM World dataset with 59k clips.",
+    "category": "World Models & Games",
+    "tags": [
+     "world-model",
+     "video-consistency",
+     "memory",
+     "camera-panning",
+     "research",
+     "kuaishou"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "DreamLite is a tiny on-device diffusion model for generating and editing images directly on an iPhone.",
+    "said": "Shows generating a portrait and editing it to an oil painting on an iPhone 17 Pro. Says it runs offline in 3 seconds.",
+    "category": "Image",
+    "tags": [
+     "image-generation",
+     "on-device",
+     "iphone",
+     "offline-ai",
+     "diffusion",
+     "byte-dance"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Status is a social media platform for sharing updates and announcements.",
+    "said": "Shows a tweet from Fried_rice about AI news. Says it is a status update on X (Twitter).",
+    "category": "Other",
+    "tags": [
+     "social-media",
+     "news",
+     "twitter",
+     "update",
+     "x",
+     "status"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "PSDesigner generates editable Photoshop files with layers and structure from text prompts for graphic design.",
+    "said": "Shows creating posters with layers that can be tweaked further. Says it builds full Photoshop files automatically.",
+    "category": "Productivity",
+    "tags": [
+     "graphic-design",
+     "photoshop",
+     "automated-design",
+     "layers",
+     "poster-generation",
+     "creative-ai"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Qwen 3.5 Omni is a full-modal model supporting text, image, audio, and video understanding and generation.",
+    "said": "Shows benchmarks outperforming Gemini 3.1 Pro in audio-visual tasks. Says it supports 113 languages and 256k context.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "multimodal",
+     "qwen",
+     "audio-visual",
+     "omni",
+     "alibaba"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Qwen 3.6-Plus is an open-source large language model with enhanced agentic coding and multimodal reasoning capabilities.",
+    "said": "Shows a 1 million token context window and improved agent programming for complex code tasks. Notes it supports multimodal inputs like documents and images for analysis.",
+    "category": "Coding",
+    "tags": [
+     "llm",
+     "coding",
+     "agent",
+     "multimodal",
+     "context-window"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "OmniVoice is a zero-shot text-to-speech model supporting over 600 languages with high-quality voice cloning.",
+    "said": "Says it uses a diffusion language model architecture and requires only a few seconds of voice samples for cloning. Demonstrates voice replication across many languages.",
+    "category": "Voice & Speech",
+    "tags": [
+     "tts",
+     "voice-cloning",
+     "multilingual",
+     "zero-shot"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "LGTM is an open-source method for generating high-fidelity 4K textured 3D scenes from a few input images.",
+    "said": "Shows a comparison where LGTM reconstructs detailed 4K scenes from sparse inputs, outperforming competitors in texture and detail. Highlights its feed-forward architecture.",
+    "category": "3D",
+    "tags": [
+     "3d-generation",
+     "texture",
+     "gaussian-splatting",
+     "image-to-3d"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "HandX is a dataset providing detailed bimanual hand motion data for training realistic humanoid robot movements.",
+    "said": "Says it includes fine-grained annotations for finger articulation and inter-hand coordination to improve dexterity. Explains how it helps robots learn complex hand interactions.",
+    "category": "Robotics",
+    "tags": [
+     "robotics",
+     "motion-dataset",
+     "hand-motion",
+     "bimanual"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "GLM-5V Turbo is a multimodal open-source model capable of visual understanding and agentic coding tasks.",
+    "said": "Shows it can analyze images, videos, and documents while performing multi-step reasoning. Demonstrates coding an app from a rough sketch.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "vision",
+     "coding",
+     "multimodal",
+     "reasoning"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Wan 2.7 is a video generation model that supports native audio, image, and audio-to-video creation.",
+    "said": "Shows improved fidelity and motion stability compared to previous versions. Notes it allows custom character creation via uploaded reference images.",
+    "category": "Video",
+    "tags": [
+     "video-generation",
+     "text-to-video",
+     "audio-generation",
+     "character-animation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "VGGRPO is a research paper proposing a method to ensure world-consistency in AI video generation.",
+    "said": "Shows how the method prevents warping and jitter in high-motion scenes by teaching models to understand 3D structure. Explains it avoids full retraining.",
+    "category": "Video",
+    "tags": [
+     "video-generation",
+     "world-model",
+     "consistency",
+     "3d-structure"
+    ],
+    "access": "research-only"
+   }
+  ]
+ }
 }

@@ -2885,5 +2885,39 @@
    "chapter_matched": false,
    "excerpt": "Referring to the cat because of context. Now, before transformers came out, it was actually really hard for a language model to actually understand this context. Before transformers, the best thing we had was recurrent neural networks or RNN for short. The architecture looks something like this. And these models processed text one word at a time. It basically compresses everything that it sees before inside a hidden state, which you can think of as like a memory. Now, if you give an RNN a huge amount of text to process, then it suffers heavily from the same kind of amnesia. By the time the model reached the end of your paragraph, it would easily forget earlier parts. That's because it's compressing the past information so much. As it reads the paragraph, it keeps compressing and compressing that eventually its memory just becomes overloaded and it fails to remember the earliest stuff. But transformers, on the other hand, was able to fix this issue by introducing this attention mechanism. Instead of passing along a single compressed memory, the model can look back at any previous word directly and see which ones are relevant to the current word. That means it could selectively get exactly the information it needed. And this was the breakthrough that made modern AI possible. In fact, if you're"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797800364,
+  "results": [
+   {
+    "does": "Attention Residuals replaces fixed accumulation with softmax attention to prevent hidden-state growth and improve long-context memory in LLMs.",
+    "said": "Shows how AI suffers from 'amnesia' like humans when thinking deeply. The paper proposes a cure using attention mechanisms to retain earlier thoughts.",
+    "category": "Research & Science",
+    "tags": [
+     "llm",
+     "memory",
+     "attention",
+     "architecture",
+     "research",
+     "long-context"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Explains how Transformers use parallel context processing to solve the memory loss problem inherent in older RNN architectures.",
+    "said": "Says RNNs compress text into a hidden state, causing severe amnesia over long paragraphs. Demonstrates how Transformers fix this by processing context simultaneously.",
+    "category": "Research & Science",
+    "tags": [
+     "transformer",
+     "rnn",
+     "context",
+     "memory",
+     "architecture",
+     "explanation"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

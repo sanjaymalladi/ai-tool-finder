@@ -2460,5 +2460,37 @@
    "chapter_matched": false,
    "excerpt": "Which I've gone over in my previous A-Step tutorial, so definitely check it out to learn more. In this video, I'm not going to repeat everything. I'm just going to show you quickly how to load the Excel model and how to offload it to your CPU if you don't have enough VRAM, and how to compress it to int8 so that you can generate a full song even with lower VRAM. Now, there are a few sections in this interface. First, you do need to configure all your preferred settings and then click on initialize service before you can start generating any songs. So, here yes, let's select the UI language to English and then here it should automatically detect my GPU and then automatically select the tier. So, I don't really need to touch this override setting. For the checkpoint file, it should just automatically be this checkpoints folder and then within it it should contain what I just downloaded, the XL Turbo model. And then for device, again, I just leave it at auto and it would auto detect, but if you want to manually specify a device, you can choose from all these different options. And then for this language model, this basically powers the think mode of the model. Now, this is optional, but in theory it produces better results. It produces better quality, better lyrics, the song just sounds better. Now, if you do decide to use a language model, then note that"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797799932,
+  "results": [
+   {
+    "does": "An open-source AI music generation model capable of creating high-quality songs from text prompts and lyrics.",
+    "said": "Shows that it beats closed models like Suno and Udio while running fast on regular consumer GPUs, including AMD and Apple Silicon. The YouTuber demonstrates diverse demos and explains how to install it locally for free, unlimited generation.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-music",
+     "local-ai",
+     "open-source",
+     "music-generation",
+     "gpu-computing"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A tutorial guide demonstrating how to load, offload, and compress the Ace-Step model for local music generation.",
+    "said": "Says the video shows how to configure settings, initialize the service, and offload to CPU for low VRAM users. It also explains compressing the model to int8 to generate full songs with limited hardware resources.",
+    "category": "Productivity",
+    "tags": [
+     "tutorial",
+     "model-loading",
+     "gpu-offloading",
+     "int8-compression",
+     "local-ai-setup"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

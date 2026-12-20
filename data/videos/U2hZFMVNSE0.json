@@ -3617,5 +3617,25 @@
    "chapter_matched": false,
    "excerpt": "First introduced in this legendary paper called Attention is All You Need by Google DeepMind. And the architecture used by most AI models today is nearly identical to this original paper. Yes, the models have gotten much larger, they've been trained on way more data, and researchers have made various improvements along the way to make them better, but the fundamental structure is still the same. Note that for the original Transformer model, it had two halves, an encoder and a decoder. Think of it like a translator sitting between two people who speak different languages. Now, this setup was originally meant for translation, but it turns out that for chatbots like GPT and Gemini, we don't actually need this encoder component. So, we can simplify it to look like this. And that's what we're going to go over in this video. We're going to go over how a decoder-only Transformer works. First, let me give you a high-level on how this works. This Transformer is basically given a sentence fragment, which is broken down into data that flows through the Transformer. At the end, it spits out the next most probable word. This word gets added back to the original sentence, and then that process repeats again and again. It spits out the next most probable word one at a time until it finishes its response. You might be"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797800766,
+  "results": [
+   {
+    "does": "A seminal research paper introducing the Transformer architecture that underpins modern large language models.",
+    "said": "Shows how the original encoder-decoder structure from this paper is nearly identical to models used today. Says the fundamental design remains the same despite larger sizes and more data.",
+    "category": "Research & Science",
+    "tags": [
+     "transformer",
+     "attention",
+     "llm",
+     "architecture",
+     "research",
+     "deep-learning"
+    ],
+    "access": "research-only"
+   }
+  ]
+ }
 }

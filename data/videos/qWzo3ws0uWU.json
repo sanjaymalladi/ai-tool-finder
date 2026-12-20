@@ -134,8 +134,4813 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/qWzo3ws0uWU/hqdefault.jpg",
  "view_count": 104549,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.6,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.9,
+   "absolutely"
+  ],
+  [
+   5.4,
+   "insane. Google added some really cool AI"
+  ],
+  [
+   8.5,
+   "features to Google Maps. This AI is now"
+  ],
+  [
+   11.0,
+   "the best at separating people in videos,"
+  ],
+  [
+   13.3,
+   "even if the scene is very tricky or high"
+  ],
+  [
+   15.5,
+   "action. We have a new super powerful"
+  ],
+  [
+   17.8,
+   "image model for generating anime. This"
+  ],
+  [
+   20.0,
+   "AI can generate multi-shot videos in one"
+  ],
+  [
+   22.5,
+   "go. Nvidia releases their best agentic"
+  ],
+  [
+   25.2,
+   "model yet. We have an interactive 3D"
+  ],
+  [
+   27.8,
+   "world generator that can run real time"
+  ],
+  [
+   30.1,
+   "on just a CPU. But get this, we have"
+  ],
+  [
+   33.0,
+   "another 3D viewer that can just run real"
+  ],
+  [
+   35.7,
+   "time on your phone. This AI can clone"
+  ],
+  [
+   38.4,
+   "video effects and apply them to a new"
+  ],
+  [
+   40.6,
+   "video. We have some state-of-the-art"
+  ],
+  [
+   42.2,
+   "voice cloners and texttospech generators"
+  ],
+  [
+   44.4,
+   "that are really good. We also have some"
+  ],
+  [
+   46.6,
+   "pretty strange robot demos and a lot"
+  ],
+  [
+   49.4,
+   "more. So, let's jump right in. First up,"
+  ],
+  [
+   52.4,
+   "we have a really useful AI called Matt"
+  ],
+  [
+   55.2,
+   "Anyone 2. This allows you to separate"
+  ],
+  [
+   57.8,
+   "any person from the background of a"
+  ],
+  [
+   60.2,
+   "video super cleanly. Even if it's a"
+  ],
+  [
+   62.6,
+   "really tricky shot with a ton of motion,"
+  ],
+  [
+   64.5,
+   "it's able to create a mask of this"
+  ],
+  [
+   66.9,
+   "character very accurately. So, for"
+  ],
+  [
+   69.0,
+   "reference, here is the mask or basically"
+  ],
+  [
+   71.8,
+   "the alpha channel. Even though this guy"
+  ],
+  [
+   73.5,
+   "is dancing pretty quickly and also his"
+  ],
+  [
+   75.7,
+   "hair is really challenging to segment,"
+  ],
+  [
+   78.2,
+   "this new Matt Anyone to is able to"
+  ],
+  [
+   80.6,
+   "separate this very well. Here's another"
+  ],
+  [
+   82.9,
+   "example of really tricky hair, but as"
+  ],
+  [
+   85.5,
+   "you can see, it's able to separate this"
+  ],
+  [
+   87.9,
+   "person from the background extremely"
+  ],
+  [
+   89.6,
+   "well. All right, here's another example"
+  ],
+  [
+   91.2,
+   "of really tricky dance scene, but as you"
+  ],
+  [
+   93.7,
+   "can see, it's able to very accurately"
+  ],
+  [
+   96.5,
+   "identify and segment this person from"
+  ],
+  [
+   99.4,
+   "the background. Now, this doesn't just"
+  ],
+  [
+   101.2,
+   "have to work with realistic photos. You"
+  ],
+  [
+   103.8,
+   "can also apply this to like 3D Pixar"
+  ],
+  [
+   106.6,
+   "characters like this. And this also"
+  ],
+  [
+   108.8,
+   "works with multiple characters. You can"
+  ],
+  [
+   111.0,
+   "see that the separation of this is super"
+  ],
+  [
+   113.4,
+   "clean. Here's another example with some"
+  ],
+  [
+   115.6,
+   "really tough hair. The background is"
+  ],
+  [
+   117.5,
+   "also pretty messy, but it's able to"
+  ],
+  [
+   120.2,
+   "separate the character from the"
+  ],
+  [
+   121.8,
+   "background very well. Now, there are"
+  ],
+  [
+   123.8,
+   "already existing AI tools out there that"
+  ],
+  [
+   126.6,
+   "can do the same thing. For example, one"
+  ],
+  [
+   128.3,
+   "of them is called GVM. But as you can"
+  ],
+  [
+   130.2,
+   "see, the resolution of GVM, which is on"
+  ],
+  [
+   132.7,
+   "the left, is a lot worse. You can see"
+  ],
+  [
+   134.8,
+   "for Matt Anyone, the resolution and the"
+  ],
+  [
+   137.1,
+   "clarity, especially around the edges of"
+  ],
+  [
+   139.3,
+   "her hair are just a lot better. And then"
+  ],
+  [
+   141.6,
+   "here's another example. You can see for"
+  ],
+  [
+   143.6,
+   "GVM, especially around the hair, the"
+  ],
+  [
+   146.4,
+   "resolution is very low. It's not very"
+  ],
+  [
+   148.5,
+   "accurate. But for Matt Anyone, the hair"
+  ],
+  [
+   151.0,
+   "looks a lot better. So again, here's GVM"
+  ],
+  [
+   154.0,
+   "and then here is Matt Anyone too. The"
+  ],
+  [
+   156.7,
+   "awesome thing is if you scroll up to the"
+  ],
+  [
+   158.4,
+   "top of the page and you click on this"
+  ],
+  [
+   160.2,
+   "code button, it takes you to their"
+  ],
+  [
+   161.8,
+   "GitHub repo. And if you scroll down a"
+  ],
+  [
+   164.1,
+   "bit here, it contains all the"
+  ],
+  [
+   165.5,
+   "instructions on how to download and run"
+  ],
+  [
+   167.8,
+   "this locally on your computer. Note that"
+  ],
+  [
+   170.2,
+   "the model is actually very tiny. It's"
+  ],
+  [
+   172.5,
+   "only like 140 megabytes in size. In"
+  ],
+  [
+   175.6,
+   "addition, they've also released a free"
+  ],
+  [
+   177.6,
+   "hugging face space for you to try this"
+  ],
+  [
+   179.6,
+   "out online. So, here's where you can"
+  ],
+  [
+   181.7,
+   "select the model. Of course, we're going"
+  ],
+  [
+   183.1,
+   "to go with the latest version two. And"
+  ],
+  [
+   185.2,
+   "then here's where you can upload any"
+  ],
+  [
+   187.2,
+   "video to segment the character. So let's"
+  ],
+  [
+   189.8,
+   "try this one and then press load video."
+  ],
+  [
+   192.5,
+   "And then here is where I can click"
+  ],
+  [
+   194.5,
+   "anywhere in the video for it to auto"
+  ],
+  [
+   196.4,
+   "select the person. So let me click here."
+  ],
+  [
+   198.7,
+   "And then let's also select his body. So"
+  ],
+  [
+   201.2,
+   "in just two clicks, it's able to"
+  ],
+  [
+   203.0,
+   "automatically detect this person. Now if"
+  ],
+  [
+   205.4,
+   "I want to select the other characters in"
+  ],
+  [
+   208.2,
+   "the background, I can do so as well. But"
+  ],
+  [
+   210.6,
+   "for this example, let's just select the"
+  ],
+  [
+   212.7,
+   "Joker and then press video Madden. And"
+  ],
+  [
+   215.6,
+   "here's our result. Anyways, all the"
+  ],
+  [
+   217.8,
+   "links are up here. So, if you're"
+  ],
+  [
+   219.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   221.5,
+   "to this main page in the description"
+  ],
+  [
+   223.3,
+   "below. Also, this week, Alibaba"
+  ],
+  [
+   225.8,
+   "continues to drop some pretty cool"
+  ],
+  [
+   227.4,
+   "stuff. So, this one is called RL 3DEit,"
+  ],
+  [
+   230.2,
+   "and this can edit 3D scenes just with a"
+  ],
+  [
+   232.7,
+   "text prompt. For example, you can get"
+  ],
+  [
+   234.9,
+   "this person to open his mouth like this."
+  ],
+  [
+   237.5,
+   "Or you can get this man to hold a"
+  ],
+  [
+   239.4,
+   "ceramic cup. Or you can even change this"
+  ],
+  [
+   241.8,
+   "guy to the Hulk, which looks like this."
+  ],
+  [
+   243.9,
+   "Or turn this guy into a Minecraft"
+  ],
+  [
+   245.9,
+   "character. Or you can do a ton of other"
+  ],
+  [
+   247.8,
+   "things like changing objects into"
+  ],
+  [
+   249.8,
+   "something else or changing the artistic"
+  ],
+  [
+   251.9,
+   "style. You can also add things to a 3D"
+  ],
+  [
+   254.0,
+   "scene. So here we can add a wall along"
+  ],
+  [
+   256.6,
+   "the road or we can add this red rubber"
+  ],
+  [
+   259.3,
+   "ball next to the stone base or we can"
+  ],
+  [
+   262.2,
+   "completely replace the background with a"
+  ],
+  [
+   264.4,
+   "desert like this or turn this horse into"
+  ],
+  [
+   267.4,
+   "porcelain. Here are some additional"
+  ],
+  [
+   269.4,
+   "examples. Now note that the quality of"
+  ],
+  [
+   271.4,
+   "this isn't perfect because this isn't"
+  ],
+  [
+   273.5,
+   "just a video. This is an entire 3D"
+  ],
+  [
+   275.6,
+   "scene. So there's a lot more data that"
+  ],
+  [
+   277.7,
+   "it has to work with. The impressive"
+  ],
+  [
+   279.4,
+   "thing is if you compare this with other"
+  ],
+  [
+   281.8,
+   "3D editing methods, notice that this new"
+  ],
+  [
+   284.3,
+   "RL3DEit on average performs a lot"
+  ],
+  [
+   287.3,
+   "better. It has better quality and fewer"
+  ],
+  [
+   289.9,
+   "errors. Plus, it also executes faster."
+  ],
+  [
+   292.4,
+   "Now, if you scroll up to the top here,"
+  ],
+  [
+   294.2,
+   "they have released a GitHub repo. And"
+  ],
+  [
+   296.5,
+   "here it contains all the instructions on"
+  ],
+  [
+   298.6,
+   "how to download and run this locally on"
+  ],
+  [
+   301.3,
+   "your computer. Plus, they've also"
+  ],
+  [
+   303.0,
+   "released the code on how you can train"
+  ],
+  [
+   305.1,
+   "this yourself. Now, the model is still"
+  ],
+  [
+   307.3,
+   "pending. Here it says it's coming soon."
+  ],
+  [
+   309.7,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   311.5,
+   "further, I'll link to this main page in"
+  ],
+  [
+   313.7,
+   "the description below. Next up, this AI"
+  ],
+  [
+   316.2,
+   "is really cool. It's called In Spacehow"
+  ],
+  [
+   318.7,
+   "World FM, and this can build interactive"
+  ],
+  [
+   321.5,
+   "3D worlds from just one photo or prompt"
+  ],
+  [
+   324.3,
+   "in real time. Here are some examples."
+  ],
+  [
+   326.7,
+   "For example, we can upload this image"
+  ],
+  [
+   328.8,
+   "and this prompt, and it can generate"
+  ],
+  [
+   331.2,
+   "this scene, which you can drag around in"
+  ],
+  [
+   333.7,
+   "real time. Or here's another example."
+  ],
+  [
+   336.2,
+   "You can walk around and look around and"
+  ],
+  [
+   338.8,
+   "everything looks very consistent. Now,"
+  ],
+  [
+   341.2,
+   "the quality isn't great. There is"
+  ],
+  [
+   343.1,
+   "considerable noise with this, but I"
+  ],
+  [
+   345.1,
+   "mean, this is generating in real time,"
+  ],
+  [
+   347.1,
+   "so it's really impressive. Here are some"
+  ],
+  [
+   349.1,
+   "other examples for your reference. Now,"
+  ],
+  [
+   351.2,
+   "this doesn't require an image. You can"
+  ],
+  [
+   353.4,
+   "just use a text prompt and it can also"
+  ],
+  [
+   355.5,
+   "generate a 3D scene from that. Or here's"
+  ],
+  [
+   358.1,
+   "another thing you can do. You can take"
+  ],
+  [
+   360.2,
+   "an existing scene and then add a prompt"
+  ],
+  [
+   362.5,
+   "to edit the scene further. For example,"
+  ],
+  [
+   365.0,
+   "we can turn this scene into European"
+  ],
+  [
+   368.1,
+   "style with wooden floors and beautiful"
+  ],
+  [
+   370.8,
+   "ceilings. And here's what we get. This"
+  ],
+  [
+   373.1,
+   "also has really good long-term memory of"
+  ],
+  [
+   376.4,
+   "the scene. So even if you look away or"
+  ],
+  [
+   378.6,
+   "you walk somewhere else and then you go"
+  ],
+  [
+   380.3,
+   "back to your original location, the"
+  ],
+  [
+   382.2,
+   "arrangement of things remains the same"
+  ],
+  [
+   384.5,
+   "as before. Now, in the past, I've"
+  ],
+  [
+   386.4,
+   "featured a ton of real-time tools, but"
+  ],
+  [
+   388.5,
+   "you know, they require some pretty"
+  ],
+  [
+   390.4,
+   "insane GPUs like the H100 or 200, but"
+  ],
+  [
+   393.8,
+   "for this one here, it says this actually"
+  ],
+  [
+   396.6,
+   "works real time on just consumer GPUs,"
+  ],
+  [
+   400.0,
+   "specifically on a single RTX 4090. This"
+  ],
+  [
+   403.0,
+   "is still quite a high-end GPU, but at"
+  ],
+  [
+   405.4,
+   "least some of you can afford this. So,"
+  ],
+  [
+   407.5,
+   "it's pretty cool how now you can"
+  ],
+  [
+   409.4,
+   "actually generate an interactive 3D"
+  ],
+  [
+   412.0,
+   "scene from just a normal computer. Now,"
+  ],
+  [
+   414.3,
+   "if you scroll up to the top of the page,"
+  ],
+  [
+   415.8,
+   "they have open-sourced the code for this"
+  ],
+  [
+   418.6,
+   "project. So, if you click on this GitHub"
+  ],
+  [
+   420.6,
+   "repo here, it contains all the"
+  ],
+  [
+   422.6,
+   "instructions on how to download and run"
+  ],
+  [
+   424.9,
+   "this locally on your computer. Plus,"
+  ],
+  [
+   427.4,
+   "over here, you can try this out online."
+  ],
+  [
+   429.5,
+   "So, here's what the interface looks"
+  ],
+  [
+   431.1,
+   "like. I can press the WD keys to walk"
+  ],
+  [
+   434.0,
+   "around like this. And then also the"
+  ],
+  [
+   436.2,
+   "arrow keys to look up, down, left,"
+  ],
+  [
+   438.2,
+   "right. Pretty cool. Or let's choose"
+  ],
+  [
+   440.7,
+   "another example. And this loads really"
+  ],
+  [
+   442.9,
+   "quick. This is indeed real time. The"
+  ],
+  [
+   445.2,
+   "latency is super low. Now, it's not"
+  ],
+  [
+   447.8,
+   "perfect. There's a lot of warping and"
+  ],
+  [
+   449.3,
+   "distortions, especially around the"
+  ],
+  [
+   450.9,
+   "edges, but still very impressive"
+  ],
+  [
+   452.7,
+   "considering that this can run real time"
+  ],
+  [
+   454.5,
+   "on just a consumer GPU. Anyways, all the"
+  ],
+  [
+   457.1,
+   "links are up here. So, if you're"
+  ],
+  [
+   458.9,
+   "interested in reading further, I'll link"
+  ],
+  [
+   460.6,
+   "to this main page in the description"
+  ],
+  [
+   462.6,
+   "below. Also, this week, Chinese food"
+  ],
+  [
+   465.1,
+   "delivery company MTON continues to"
+  ],
+  [
+   467.7,
+   "release some really cool AI tools. So"
+  ],
+  [
+   470.2,
+   "one of them is called wild actor and"
+  ],
+  [
+   472.4,
+   "this helps make consistent and realistic"
+  ],
+  [
+   475.1,
+   "photos of any person doing anything. For"
+  ],
+  [
+   477.8,
+   "example, here we can upload three images"
+  ],
+  [
+   481.0,
+   "of this person and then enter a prompt"
+  ],
+  [
+   483.8,
+   "describing what we want him to do and it"
+  ],
+  [
+   486.2,
+   "would generate a very consistent video"
+  ],
+  [
+   488.3,
+   "of this. Or here's another example."
+  ],
+  [
+   491.0,
+   "Notice that the appearance of this woman"
+  ],
+  [
+   492.8,
+   "including her face and her outfit"
+  ],
+  [
+   494.7,
+   "remains the same across the entire"
+  ],
+  [
+   496.6,
+   "video. And here's another example. Now,"
+  ],
+  [
+   499.4,
+   "this doesn't just have to work with real"
+  ],
+  [
+   501.4,
+   "characters. You can also upload this"
+  ],
+  [
+   503.8,
+   "cartoon character, and it's also able to"
+  ],
+  [
+   506.1,
+   "generate a consistent video of her. Now,"
+  ],
+  [
+   508.5,
+   "if you scroll up to the top of the page"
+  ],
+  [
+   510.1,
+   "and you click on this code button, it"
+  ],
+  [
+   512.1,
+   "takes you to their GitHub repo. And down"
+  ],
+  [
+   514.5,
+   "here, it does say that they do plan to"
+  ],
+  [
+   516.9,
+   "release the code to the model as well as"
+  ],
+  [
+   520.0,
+   "the data set that was used to train"
+  ],
+  [
+   521.9,
+   "this. Anyways, for now, if you're"
+  ],
+  [
+   523.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   525.6,
+   "to this main page in the description"
+  ],
+  [
+   527.4,
+   "below. Also this week, if you've been"
+  ],
+  [
+   529.8,
+   "playing around with open- source image"
+  ],
+  [
+   531.4,
+   "and video generators, you're going to"
+  ],
+  [
+   533.0,
+   "love this. So, one of the most popular"
+  ],
+  [
+   535.0,
+   "platforms to use these open source"
+  ],
+  [
+   537.5,
+   "generative models is Comfy UI. But Comfy"
+  ],
+  [
+   540.6,
+   "looks like this, and it's often a mess"
+  ],
+  [
+   542.6,
+   "with a ton of nodes and noodles that you"
+  ],
+  [
+   544.6,
+   "need to drag around to get things to"
+  ],
+  [
+   546.2,
+   "work. What if instead you can reduce"
+  ],
+  [
+   548.6,
+   "this to a really nice interface with"
+  ],
+  [
+   550.7,
+   "just an input and an output? Well, this"
+  ],
+  [
+   553.3,
+   "week they've introduced this new app"
+  ],
+  [
+   555.7,
+   "mode, and this allows you to do exactly"
+  ],
+  [
+   557.9,
+   "that. It can turn a really complex"
+  ],
+  [
+   559.9,
+   "workflow into a simpletouse interface."
+  ],
+  [
+   562.6,
+   "So, here's an example of how this works."
+  ],
+  [
+   565.1,
+   "Let's say you have a really complex"
+  ],
+  [
+   566.9,
+   "workflow like this. Well, now at the top"
+  ],
+  [
+   570.2,
+   "left corner, you can click on app mode"
+  ],
+  [
+   573.0,
+   "instead, and it would turn your workflow"
+  ],
+  [
+   576.2,
+   "into something like this. Now on the"
+  ],
+  [
+   579.0,
+   "right sidebar is where you enter your"
+  ],
+  [
+   581.4,
+   "inputs such as a reference image or a"
+  ],
+  [
+   584.1,
+   "prompt etc. And then you would press run"
+  ],
+  [
+   587.0,
+   "and then on the left is where you would"
+  ],
+  [
+   588.9,
+   "see your generations. So it makes it a"
+  ],
+  [
+   591.4,
+   "lot simpler to use. And once you've"
+  ],
+  [
+   593.4,
+   "built this app you can also share this"
+  ],
+  [
+   596.1,
+   "interface with others. All right. So"
+  ],
+  [
+   597.8,
+   "that's a quick preview of it. Next let's"
+  ],
+  [
+   599.6,
+   "go over how you can actually get this to"
+  ],
+  [
+   601.5,
+   "work. So in your workflow view at the"
+  ],
+  [
+   604.8,
+   "top left if you click on the graph"
+  ],
+  [
+   606.6,
+   "dropdown there's this new button called"
+  ],
+  [
+   608.6,
+   "enter app mode and here's where it"
+  ],
+  [
+   611.0,
+   "allows you to build an app. So after you"
+  ],
+  [
+   613.5,
+   "click on that what you need to do is"
+  ],
+  [
+   615.5,
+   "first of all choose the inputs. So you"
+  ],
+  [
+   618.4,
+   "just need to select which node you want"
+  ],
+  [
+   620.4,
+   "to show as the input for the user and"
+  ],
+  [
+   623.0,
+   "then afterwards number two is we need to"
+  ],
+  [
+   625.4,
+   "select the output. So that's often like"
+  ],
+  [
+   627.4,
+   "the save image or save video nodes. And"
+  ],
+  [
+   630.1,
+   "then afterwards you can preview it and"
+  ],
+  [
+   631.8,
+   "review the app layout. And then that's"
+  ],
+  [
+   633.8,
+   "pretty much it. You can click apply. And"
+  ],
+  [
+   635.7,
+   "then here is the final app with the"
+  ],
+  [
+   638.0,
+   "inputs you selected. And then the"
+  ],
+  [
+   639.8,
+   "outputs would appear on the left. The"
+  ],
+  [
+   642.4,
+   "awesome thing is you can also share this"
+  ],
+  [
+   644.2,
+   "workflow with this app mode enabled and"
+  ],
+  [
+   646.9,
+   "then share it with other users. And this"
+  ],
+  [
+   649.1,
+   "enables other users to use this really"
+  ],
+  [
+   651.4,
+   "simple app interface without ever"
+  ],
+  [
+   653.2,
+   "touching nodes or noodles. Really cool."
+  ],
+  [
+   655.7,
+   "Anyways, here is the official"
+  ],
+  [
+   657.3,
+   "announcement page. If you're interested"
+  ],
+  [
+   659.0,
+   "in reading further, I'll link to this in"
+  ],
+  [
+   661.0,
+   "the description below. Also, this week,"
+  ],
+  [
+   663.1,
+   "if you're into creating anime images, we"
+  ],
+  [
+   665.8,
+   "have a new state-of-the-art anime image"
+  ],
+  [
+   668.5,
+   "model, which is incredibly good and"
+  ],
+  [
+   670.9,
+   "versatile. Here are just a few examples"
+  ],
+  [
+   673.1,
+   "of different images it can create. It"
+  ],
+  [
+   675.9,
+   "can even create some rough line art"
+  ],
+  [
+   677.5,
+   "sketches like this, and also different"
+  ],
+  [
+   679.6,
+   "anime styles like this. You can also add"
+  ],
+  [
+   682.4,
+   "in different existing characters. And"
+  ],
+  [
+   684.9,
+   "here are some other examples for your"
+  ],
+  [
+   686.6,
+   "reference. So this is called and this"
+  ],
+  [
+   689.5,
+   "week they released version two preview."
+  ],
+  [
+   692.1,
+   "Now this is a really tiny image model"
+  ],
+  [
+   694.6,
+   "with about 2 billion parameters. So the"
+  ],
+  [
+   697.4,
+   "model is only 4.18 GB in size. So this"
+  ],
+  [
+   701.2,
+   "should fit comfortably within most"
+  ],
+  [
+   703.1,
+   "consumer GPUs. This is even smaller and"
+  ],
+  [
+   706.2,
+   "faster than Z image which is already"
+  ],
+  [
+   708.6,
+   "incredibly fast. If you scroll down"
+  ],
+  [
+   710.6,
+   "here, it says this was trained on"
+  ],
+  [
+   712.9,
+   "several million anime images and around"
+  ],
+  [
+   715.4,
+   "800,000 non-anime artistic images. No"
+  ],
+  [
+   719.0,
+   "synthetic data or basically AI generated"
+  ],
+  [
+   721.5,
+   "images were used during training. And"
+  ],
+  [
+   723.6,
+   "the knowledge cutoff date is September"
+  ],
+  [
+   725.4,
+   "of last year, which is pretty recent."
+  ],
+  [
+   727.3,
+   "Now, like I said, this is great for"
+  ],
+  [
+   729.9,
+   "anime and manga and other stylized"
+  ],
+  [
+   733.0,
+   "illustrations. It's not good at photo"
+  ],
+  [
+   735.0,
+   "realism. The cool thing is this supports"
+  ],
+  [
+   737.3,
+   "Donburu style tags. So stuff like one"
+  ],
+  [
+   740.0,
+   "girl, one boy, character, series, etc."
+  ],
+  [
+   742.9,
+   "as well as just natural language"
+  ],
+  [
+   744.3,
+   "prompts. You can also add tags for like"
+  ],
+  [
+   746.6,
+   "quality like score 9, score 8, as well"
+  ],
+  [
+   749.6,
+   "as time period as well as artist tags."
+  ],
+  [
+   752.2,
+   "So you can prefix any artist to copy"
+  ],
+  [
+   755.0,
+   "their style. For example, at"
+  ],
+  [
+   757.5,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   759.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   761.5,
+   "the description below. Also this week,"
+  ],
+  [
+   763.6,
+   "Google releases a really cool model"
+  ],
+  [
+   765.8,
+   "called Gemini embedding 2. This is what"
+  ],
+  [
+   768.2,
+   "they call their first natively"
+  ],
+  [
+   770.2,
+   "multimodal embedding model. Now, what"
+  ],
+  [
+   772.4,
+   "exactly is this? You see, when we feed a"
+  ],
+  [
+   775.1,
+   "prompt to GPT or another language model,"
+  ],
+  [
+   778.0,
+   "it doesn't understand text. That text"
+  ],
+  [
+   780.3,
+   "needs to be converted into numbers which"
+  ],
+  [
+   782.9,
+   "the model understands. Specifically, it"
+  ],
+  [
+   785.0,
+   "needs to be converted into what are"
+  ],
+  [
+   786.9,
+   "called embeddings. Now for multimodal"
+  ],
+  [
+   789.1,
+   "models when you upload an image or an"
+  ],
+  [
+   791.8,
+   "audio clip that image or audio also"
+  ],
+  [
+   794.3,
+   "needs to be converted into numbers. Now"
+  ],
+  [
+   797.0,
+   "previously we need different models to"
+  ],
+  [
+   799.2,
+   "handle different types of formats. So"
+  ],
+  [
+   801.2,
+   "your text prompt would be converted into"
+  ],
+  [
+   803.4,
+   "one type of embedding vectors. Your"
+  ],
+  [
+   805.5,
+   "image would be converted into some other"
+  ],
+  [
+   807.4,
+   "embedding vectors and same with audio"
+  ],
+  [
+   809.4,
+   "and so on. But for this new Gemini"
+  ],
+  [
+   811.5,
+   "embedding 2, it basically turns every"
+  ],
+  [
+   814.4,
+   "format including text, images, videos,"
+  ],
+  [
+   817.0,
+   "audio, and documents into the same"
+  ],
+  [
+   820.0,
+   "embedding space. So this model is able"
+  ],
+  [
+   822.2,
+   "to convert all these different formats"
+  ],
+  [
+   824.2,
+   "into one shared dimension which an AI"
+  ],
+  [
+   827.1,
+   "model can understand. And this is super"
+  ],
+  [
+   829.5,
+   "important. So, here it says for text,"
+  ],
+  [
+   832.2,
+   "this supports a context of over 8,000"
+  ],
+  [
+   834.5,
+   "tokens. Plus, this can process up to six"
+  ],
+  [
+   837.0,
+   "images per request or up to 120 seconds"
+  ],
+  [
+   840.3,
+   "of video or audio or PDFs of up to six"
+  ],
+  [
+   844.2,
+   "pages long. And this is super important."
+  ],
+  [
+   846.7,
+   "So, this allows an AI model to process"
+  ],
+  [
+   849.4,
+   "all these different types of documents"
+  ],
+  [
+   851.2,
+   "at once. For example, let's say you want"
+  ],
+  [
+   854.2,
+   "to look for an image that's found in a"
+  ],
+  [
+   857.3,
+   "particular document or you want to find"
+  ],
+  [
+   859.8,
+   "a snippet of audio that is contained in"
+  ],
+  [
+   862.3,
+   "a video. With this new embedding model,"
+  ],
+  [
+   865.1,
+   "you can now you can now do this. Plus,"
+  ],
+  [
+   867.9,
+   "this supports over 100 languages. Now,"
+  ],
+  [
+   870.8,
+   "currently, this new Gemini embedding 2"
+  ],
+  [
+   873.3,
+   "model is available through API or Vertex"
+  ],
+  [
+   876.6,
+   "AI. If you're interested in reading"
+  ],
+  [
+   878.7,
+   "further, I'll link to this main page in"
+  ],
+  [
+   881.0,
+   "the description below. Also, this week,"
+  ],
+  [
+   883.2,
+   "this AI is pretty interesting. It's"
+  ],
+  [
+   885.4,
+   "called Holy Smokes. No, I'm just"
+  ],
+  [
+   887.5,
+   "kidding. It's called Holy Spatial, and"
+  ],
+  [
+   889.8,
+   "this can take in a firsterson video and"
+  ],
+  [
+   891.9,
+   "build a full 3D understanding of that"
+  ],
+  [
+   895.0,
+   "scene, including the space, the objects,"
+  ],
+  [
+   897.2,
+   "and the depth of everything. So, here's"
+  ],
+  [
+   899.2,
+   "one example. We can plug in this video"
+  ],
+  [
+   902.0,
+   "through holy spatial. And notice that"
+  ],
+  [
+   903.8,
+   "it's able to detect all the objects in"
+  ],
+  [
+   906.0,
+   "the video and segment and label"
+  ],
+  [
+   907.8,
+   "everything. And not only that, but on"
+  ],
+  [
+   909.8,
+   "the right, you can see that it's also"
+  ],
+  [
+   911.3,
+   "able to estimate the depth of everything"
+  ],
+  [
+   913.4,
+   "in the video. Here's another example"
+  ],
+  [
+   915.8,
+   "where we can upload this video. And"
+  ],
+  [
+   918.2,
+   "again, it's able to detect all the"
+  ],
+  [
+   920.6,
+   "objects and label them in the video and"
+  ],
+  [
+   923.0,
+   "also detect the depth of the scene. Or"
+  ],
+  [
+   925.3,
+   "here's another example. So it kind of"
+  ],
+  [
+   927.2,
+   "creates like a 3D map with the location"
+  ],
+  [
+   929.6,
+   "of all the objects in the video. So"
+  ],
+  [
+   932.0,
+   "afterwards because of this understanding"
+  ],
+  [
+   934.0,
+   "of the entire scene, you can ask it"
+  ],
+  [
+   936.6,
+   "questions like this. What's the camera"
+  ],
+  [
+   939.4,
+   "motion direction from view A to view B?"
+  ],
+  [
+   942.2,
+   "Or what's the camera translation"
+  ],
+  [
+   944.5,
+   "distance in meters? And it's able to"
+  ],
+  [
+   946.7,
+   "answer this very well because it has a"
+  ],
+  [
+   948.6,
+   "nice spatial understanding. Or you can"
+  ],
+  [
+   950.6,
+   "also ask it to identify where a certain"
+  ],
+  [
+   954.0,
+   "object is in the scene. So here are some"
+  ],
+  [
+   956.3,
+   "additional examples of that. So it's"
+  ],
+  [
+   958.5,
+   "able to understand the spatial"
+  ],
+  [
+   960.6,
+   "relationships between different objects"
+  ],
+  [
+   962.8,
+   "in the scene. Now if you compare this"
+  ],
+  [
+   965.0,
+   "with other similar tools such as SPLOM"
+  ],
+  [
+   967.9,
+   "or SS, notice that on the left is the"
+  ],
+  [
+   970.2,
+   "ground truth and this new holy spatial"
+  ],
+  [
+   973.0,
+   "is the most accurate to the actual"
+  ],
+  [
+   975.6,
+   "answer. The other two competitors just"
+  ],
+  [
+   977.6,
+   "label a ton of things wrong. You can see"
+  ],
+  [
+   979.7,
+   "the outlines are just not correct. Now,"
+  ],
+  [
+   981.8,
+   "if you scroll up here, there is a code"
+  ],
+  [
+   984.1,
+   "button which takes you to their GitHub"
+  ],
+  [
+   986.4,
+   "repo. And here they are planning to"
+  ],
+  [
+   988.5,
+   "release the code, the data sets, and the"
+  ],
+  [
+   990.9,
+   "models before April 1st. Hopefully, this"
+  ],
+  [
+   993.6,
+   "ain't going to be an April Fool's joke."
+  ],
+  [
+   995.6,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   997.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   999.5,
+   "the description below. Also this week,"
+  ],
+  [
+   1001.8,
+   "Yan Lun, who was previously the chief AI"
+  ],
+  [
+   1005.0,
+   "scientist at Meta, announced his new"
+  ],
+  [
+   1007.3,
+   "startup, which is called AMI Labs, which"
+  ],
+  [
+   1009.8,
+   "stands for advanced machine"
+  ],
+  [
+   1011.3,
+   "intelligence. The crazy thing is he's"
+  ],
+  [
+   1013.5,
+   "already raised over $1 billion. Now,"
+  ],
+  [
+   1016.3,
+   "their goal is to build world models as"
+  ],
+  [
+   1019.4,
+   "an alternative path to today's large"
+  ],
+  [
+   1021.7,
+   "language models. In fact, Lun has always"
+  ],
+  [
+   1024.2,
+   "been vocal against simply scaling large"
+  ],
+  [
+   1027.4,
+   "language models. He argues that LLMs"
+  ],
+  [
+   1029.8,
+   "alone cannot deliver human level"
+  ],
+  [
+   1031.8,
+   "reasoning and planning and that's why"
+  ],
+  [
+   1033.4,
+   "he's focusing on building world models"
+  ],
+  [
+   1035.9,
+   "instead. And you know the most"
+  ],
+  [
+   1037.4,
+   "interesting thing I found from this"
+  ],
+  [
+   1039.4,
+   "article is not that he created a new"
+  ],
+  [
+   1041.2,
+   "startup but that the CEO is called Leon."
+  ],
+  [
+   1045.0,
+   "So it's Lacun and Leun. That's the most"
+  ],
+  [
+   1047.8,
+   "interesting thing I got from this"
+  ],
+  [
+   1049.0,
+   "article. Also this week Google"
+  ],
+  [
+   1050.9,
+   "introduces some really cool AI features"
+  ],
+  [
+   1053.3,
+   "to Google Maps. The first feature is"
+  ],
+  [
+   1055.7,
+   "called Ask Maps. Think of this as like"
+  ],
+  [
+   1058.0,
+   "an AI chat built into the maps app. So"
+  ],
+  [
+   1061.3,
+   "you can just ask Gemini any question and"
+  ],
+  [
+   1064.2,
+   "it can respond to you with the right"
+  ],
+  [
+   1066.2,
+   "locations or routes within maps. For"
+  ],
+  [
+   1069.1,
+   "example, you can ask it to find some"
+  ],
+  [
+   1071.8,
+   "cozy aesthetic spots at a particular"
+  ],
+  [
+   1074.3,
+   "location. And it's able to pull up all"
+  ],
+  [
+   1077.1,
+   "these locations with tailored"
+  ],
+  [
+   1079.0,
+   "recommendations for you. And as you can"
+  ],
+  [
+   1080.8,
+   "see, this isn't just pulling up the"
+  ],
+  [
+   1083.0,
+   "restaurant listing. It's actually using"
+  ],
+  [
+   1085.2,
+   "AI to search reviews and comments and"
+  ],
+  [
+   1087.9,
+   "then summarizing the key points that are"
+  ],
+  [
+   1089.8,
+   "suitable for you. It pulls from a ton of"
+  ],
+  [
+   1092.1,
+   "information including real-time traffic"
+  ],
+  [
+   1094.6,
+   "and also billions of photos and reviews"
+  ],
+  [
+   1097.3,
+   "and business information and location."
+  ],
+  [
+   1099.9,
+   "So that makes it incredibly"
+  ],
+  [
+   1101.5,
+   "knowledgeable and helpful. Or here's"
+  ],
+  [
+   1103.4,
+   "another example where we can ask it to"
+  ],
+  [
+   1106.1,
+   "plan out my February road trip. And then"
+  ],
+  [
+   1108.8,
+   "here it can actually give you an entire"
+  ],
+  [
+   1111.9,
+   "itinerary with the route and also"
+  ],
+  [
+   1114.7,
+   "activities, mustsee locations, etc. Look"
+  ],
+  [
+   1117.8,
+   "at how detailed and thorough and"
+  ],
+  [
+   1119.8,
+   "accurate everything is. Here's another"
+  ],
+  [
+   1122.2,
+   "even cooler feature called immersive"
+  ],
+  [
+   1124.6,
+   "navigation. So, this features way"
+  ],
+  [
+   1127.0,
+   "clearer visuals and intuitive guidance."
+  ],
+  [
+   1129.4,
+   "You'll be able to see buildings,"
+  ],
+  [
+   1131.2,
+   "overpasses, different lanes, and"
+  ],
+  [
+   1133.2,
+   "highways, and terrain from around you in"
+  ],
+  [
+   1136.1,
+   "a really accurate 3D view. This is made"
+  ],
+  [
+   1138.6,
+   "possible with Gemini models. So, this"
+  ],
+  [
+   1141.0,
+   "allows you to see more of your"
+  ],
+  [
+   1142.7,
+   "surroundings and prepare for what's"
+  ],
+  [
+   1144.6,
+   "coming next. It even includes helpful"
+  ],
+  [
+   1146.9,
+   "details like parking and entrance"
+  ],
+  [
+   1149.0,
+   "information. So, here's an example where"
+  ],
+  [
+   1151.9,
+   "it's even able to detect that there's a"
+  ],
+  [
+   1154.0,
+   "left turn lane which we need to turn"
+  ],
+  [
+   1155.4,
+   "into. Plus, after we left turn, you can"
+  ],
+  [
+   1157.7,
+   "see that you can prepare in advance"
+  ],
+  [
+   1159.2,
+   "because right afterwards, we need to do"
+  ],
+  [
+   1161.3,
+   "a quick right turn through this smaller"
+  ],
+  [
+   1164.1,
+   "lane. The current Google Maps does not"
+  ],
+  [
+   1166.4,
+   "have this level of detail. Or here's one"
+  ],
+  [
+   1168.6,
+   "of my favorite examples. I find this to"
+  ],
+  [
+   1171.2,
+   "be super helpful because on the highway"
+  ],
+  [
+   1172.9,
+   "there are just so many damn lanes, it's"
+  ],
+  [
+   1175.0,
+   "really hard to know sometimes which lane"
+  ],
+  [
+   1177.3,
+   "to take. But with this new Google Maps,"
+  ],
+  [
+   1179.5,
+   "you can see that it clearly lists out"
+  ],
+  [
+   1181.5,
+   "the lane to drive in. Plus, I can also"
+  ],
+  [
+   1184.3,
+   "select alternatives and easily switch"
+  ],
+  [
+   1187.0,
+   "like this. And then here as I reach the"
+  ],
+  [
+   1190.2,
+   "destination, you can see that it also"
+  ],
+  [
+   1191.9,
+   "gives me details on nearby parking lots"
+  ],
+  [
+   1194.8,
+   "with the estimated walk time to my"
+  ],
+  [
+   1197.1,
+   "destination. This is really detailed and"
+  ],
+  [
+   1199.4,
+   "thorough. Now, here it says these"
+  ],
+  [
+   1201.4,
+   "features are rolling out today across"
+  ],
+  [
+   1203.0,
+   "the US and availability will expand over"
+  ],
+  [
+   1205.5,
+   "the coming months. I hope they release"
+  ],
+  [
+   1207.3,
+   "this fast because I think these features"
+  ],
+  [
+   1209.3,
+   "are super helpful. Anyways, if you're"
+  ],
+  [
+   1211.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1213.1,
+   "to this main page in the description"
+  ],
+  [
+   1215.0,
+   "below. I've been covering the best image"
+  ],
+  [
+   1217.2,
+   "and video generators, and it can get"
+  ],
+  [
+   1219.2,
+   "very overwhelming. Fortunately,"
+  ],
+  [
+   1220.8,
+   "Higsfield, the sponsor of this video,"
+  ],
+  [
+   1222.8,
+   "brings everything together all in one"
+  ],
+  [
+   1224.9,
+   "place. From leading image and video"
+  ],
+  [
+   1227.6,
+   "generation models to AI cinematic"
+  ],
+  [
+   1230.1,
+   "workflows, the idea here is to bring"
+  ],
+  [
+   1233.0,
+   "more of a filmmaking workflow to AI"
+  ],
+  [
+   1235.2,
+   "video creation. Instead of you just"
+  ],
+  [
+   1237.0,
+   "typing a prompt and hoping for the best,"
+  ],
+  [
+   1239.1,
+   "you actually follow a creative pipeline."
+  ],
+  [
+   1241.3,
+   "Cast your actor, build the scene, and"
+  ],
+  [
+   1243.5,
+   "direct the shot. It starts with soul"
+  ],
+  [
+   1245.7,
+   "cast, which is Higsfield's AI actor"
+  ],
+  [
+   1248.1,
+   "creation system. Instead of prompting"
+  ],
+  [
+   1250.0,
+   "random faces every time, you can design"
+  ],
+  [
+   1252.6,
+   "fully customizable characters that stay"
+  ],
+  [
+   1254.7,
+   "visually consistent across your scenes."
+  ],
+  [
+   1257.8,
+   "You can define their genre, age,"
+  ],
+  [
+   1260.1,
+   "identity, physical features, clothing"
+  ],
+  [
+   1262.0,
+   "style, and more. Next comes Soul Cinema,"
+  ],
+  [
+   1265.2,
+   "which generates cinematic grade images"
+  ],
+  [
+   1267.2,
+   "to build your scenes. The model focuses"
+  ],
+  [
+   1269.5,
+   "heavily on lighting, composition, and"
+  ],
+  [
+   1271.6,
+   "texture so the outputs look like films"
+  ],
+  [
+   1274.4,
+   "instead of AI slop. Once your characters"
+  ],
+  [
+   1276.8,
+   "and scenes are ready, you can move"
+  ],
+  [
+   1278.7,
+   "everything into Cinema Studio 2, which"
+  ],
+  [
+   1281.9,
+   "is where the actual video direction"
+  ],
+  [
+   1284.1,
+   "happens. This works like a miniature"
+  ],
+  [
+   1286.5,
+   "film studio where you can create"
+  ],
+  [
+   1288.2,
+   "multi-shot sequences, control the speed"
+  ],
+  [
+   1290.8,
+   "and the camera motion, or you can even"
+  ],
+  [
+   1293.0,
+   "define start and end frames and the"
+  ],
+  [
+   1295.1,
+   "system generates the intermediate motion"
+  ],
+  [
+   1297.1,
+   "automatically. essentially filling in"
+  ],
+  [
+   1298.9,
+   "the animation. All of this makes"
+  ],
+  [
+   1300.3,
+   "Higsfield one of the first platforms to"
+  ],
+  [
+   1302.6,
+   "truly connect characters, cinematic"
+  ],
+  [
+   1304.9,
+   "image generation, and video direction in"
+  ],
+  [
+   1307.2,
+   "one seamless workflow. Whether you're"
+  ],
+  [
+   1309.4,
+   "making short films, cinematic ads, music"
+  ],
+  [
+   1311.9,
+   "videos, or any other content, the entire"
+  ],
+  [
+   1314.4,
+   "process can happen inside one tool. If"
+  ],
+  [
+   1317.4,
+   "you want to try it yourself, check out"
+  ],
+  [
+   1318.9,
+   "Higsfield using the link in the"
+  ],
+  [
+   1320.8,
+   "description below. Also, this week, we"
+  ],
+  [
+   1323.4,
+   "have some pretty strange robot demos."
+  ],
+  [
+   1326.8,
+   "This Chinese robot company called Deep"
+  ],
+  [
+   1328.6,
+   "Robotics, they didn't make a humanoid"
+  ],
+  [
+   1330.3,
+   "robot, but instead they made these"
+  ],
+  [
+   1332.6,
+   "horses. Here you can see that this robot"
+  ],
+  [
+   1335.1,
+   "is able to walk and trot and even rear"
+  ],
+  [
+   1337.9,
+   "up on its hind legs just like a real"
+  ],
+  [
+   1340.3,
+   "horse. Plus, you can also ride these"
+  ],
+  [
+   1343.5,
+   "robots. So, it can even handle the"
+  ],
+  [
+   1345.9,
+   "weight of an adult, as you can see here."
+  ],
+  [
+   1348.9,
+   "They even redesigned its legs to look"
+  ],
+  [
+   1351.0,
+   "just like a horses. Now, I think they"
+  ],
+  [
+   1353.3,
+   "did this because this year is the year"
+  ],
+  [
+   1355.4,
+   "of the horse, and this could be a"
+  ],
+  [
+   1357.7,
+   "useful, you know, feature in amusement"
+  ],
+  [
+   1359.4,
+   "parks or something, but I think it's"
+  ],
+  [
+   1360.8,
+   "more of a marketing play than anything."
+  ],
+  [
+   1362.5,
+   "In other news, we have another humanoid"
+  ],
+  [
+   1364.4,
+   "robot demo. This time, it's from Reflex"
+  ],
+  [
+   1367.0,
+   "Robotics, which is quite low-key, but"
+  ],
+  [
+   1369.7,
+   "this is a New York-based startup, and"
+  ],
+  [
+   1371.8,
+   "they're building generalpurpose humanoid"
+  ],
+  [
+   1373.7,
+   "robots for warehouse and factory"
+  ],
+  [
+   1375.7,
+   "automation. Now, instead of using"
+  ],
+  [
+   1377.4,
+   "bipedal legs like we've seen with Uni"
+  ],
+  [
+   1379.6,
+   "Tree or Optimus, this one uses a wheeled"
+  ],
+  [
+   1382.3,
+   "base. So, it just rolls around. It can't"
+  ],
+  [
+   1384.7,
+   "really navigate upstairs or rough"
+  ],
+  [
+   1387.0,
+   "terrain or anything like that. But, as"
+  ],
+  [
+   1389.0,
+   "you can see from these demos, it's able"
+  ],
+  [
+   1390.7,
+   "to do a ton of really useful household"
+  ],
+  [
+   1393.4,
+   "stuff. It can open window blinds. It can"
+  ],
+  [
+   1395.9,
+   "move to the kitchen counter and prepare"
+  ],
+  [
+   1398.1,
+   "breakfast for me. It's able to pick up"
+  ],
+  [
+   1400.3,
+   "and position fruit slices and handle"
+  ],
+  [
+   1402.7,
+   "different types of fruits and add them"
+  ],
+  [
+   1404.8,
+   "into the cup. It's even able to pour"
+  ],
+  [
+   1407.0,
+   "liquid, add powder, and then bring the"
+  ],
+  [
+   1409.4,
+   "cup to the blender base to blend the"
+  ],
+  [
+   1411.8,
+   "drink. This seems easy for a human, but"
+  ],
+  [
+   1414.1,
+   "it's quite challenging for a humanoid"
+  ],
+  [
+   1415.9,
+   "robot to be able to do all these tasks."
+  ],
+  [
+   1419.1,
+   "And then here's another demo from the"
+  ],
+  [
+   1421.4,
+   "same robot. Here you can see it"
+  ],
+  [
+   1423.0,
+   "unloading stuff from the dishwasher and"
+  ],
+  [
+   1425.2,
+   "placing them back into the cabinet. And"
+  ],
+  [
+   1428.0,
+   "then it's even able to grab a paper"
+  ],
+  [
+   1429.8,
+   "towel and then wipe the counter like"
+  ],
+  [
+   1432.6,
+   "this. Again, very hard for a humanoid"
+  ],
+  [
+   1435.3,
+   "robot. And then it's even able to hold"
+  ],
+  [
+   1437.5,
+   "an item and then use its other hand to"
+  ],
+  [
+   1439.9,
+   "operate this faucet. So, here you can"
+  ],
+  [
+   1442.2,
+   "see it opening up this packaged steak"
+  ],
+  [
+   1445.0,
+   "and then now it's proceeding to actually"
+  ],
+  [
+   1447.8,
+   "pick up the steak and then put it in"
+  ],
+  [
+   1449.8,
+   "this pan. Although there are hard cuts"
+  ],
+  [
+   1451.8,
+   "between the scenes, so it's not like one"
+  ],
+  [
+   1453.5,
+   "continuous shot. I'm not sure how much"
+  ],
+  [
+   1455.9,
+   "this scene was manipulated, but here you"
+  ],
+  [
+   1458.0,
+   "can see it like flipping the steak and"
+  ],
+  [
+   1460.2,
+   "also adding butter to the steak. Pretty"
+  ],
+  [
+   1462.7,
+   "cool. And then finally, here is our"
+  ],
+  [
+   1464.8,
+   "finished steak, which looks pretty good."
+  ],
+  [
+   1466.6,
+   "And then here, it's like sending this"
+  ],
+  [
+   1468.6,
+   "tray of asparagus into the oven. And"
+  ],
+  [
+   1471.2,
+   "here's what we get. And then the human"
+  ],
+  [
+   1473.1,
+   "owner now comes back home from work and"
+  ],
+  [
+   1476.2,
+   "can enjoy a freshly cooked meal. Also,"
+  ],
+  [
+   1479.0,
+   "this week, one of the best open-source"
+  ],
+  [
+   1480.8,
+   "image generators and editors just got"
+  ],
+  [
+   1483.5,
+   "better. It's called Flux 2 Klein. I"
+  ],
+  [
+   1485.8,
+   "featured this a few weeks ago when it"
+  ],
+  [
+   1487.6,
+   "was first released, but this week they"
+  ],
+  [
+   1489.7,
+   "released a new KV version. First of all,"
+  ],
+  [
+   1492.5,
+   "here are some examples of its"
+  ],
+  [
+   1494.4,
+   "generations for your reference. It can"
+  ],
+  [
+   1496.3,
+   "do a ton of different artistic styles"
+  ],
+  [
+   1498.4,
+   "and photo angles, different subjects,"
+  ],
+  [
+   1500.9,
+   "and it's also pretty good at generating"
+  ],
+  [
+   1502.8,
+   "text. Now, Flux Klein is also incredibly"
+  ],
+  [
+   1505.6,
+   "good at editing photos. So, for example,"
+  ],
+  [
+   1507.9,
+   "if you take this original photo, you can"
+  ],
+  [
+   1510.3,
+   "get him to turn around and zoom in to"
+  ],
+  [
+   1512.6,
+   "show this. And then next you can get him"
+  ],
+  [
+   1514.9,
+   "to hold balloons like this and then put"
+  ],
+  [
+   1516.8,
+   "him on a skateboard like this. Or let's"
+  ],
+  [
+   1519.1,
+   "say you have this image. Well, you can"
+  ],
+  [
+   1521.4,
+   "turn this into the style of this other"
+  ],
+  [
+   1523.6,
+   "reference image. And here's what you"
+  ],
+  [
+   1525.5,
+   "get. It's also great for rendering a ton"
+  ],
+  [
+   1527.9,
+   "of different artistic styles as you can"
+  ],
+  [
+   1530.0,
+   "see here. Now, this new KV version"
+  ],
+  [
+   1532.2,
+   "basically has something called KV cache"
+  ],
+  [
+   1534.5,
+   "support for accelerated multi-reference"
+  ],
+  [
+   1536.9,
+   "editing. That means that when you upload"
+  ],
+  [
+   1539.4,
+   "multiple reference images to use, then"
+  ],
+  [
+   1541.8,
+   "this KV caching basically lets the model"
+  ],
+  [
+   1543.9,
+   "skip redundant computations on your"
+  ],
+  [
+   1546.2,
+   "reference images and therefore it speeds"
+  ],
+  [
+   1548.3,
+   "up your generation. Here it says it can"
+  ],
+  [
+   1550.1,
+   "speed up your generations by up to 2.5"
+  ],
+  [
+   1552.9,
+   "times when you're doing multi-reference"
+  ],
+  [
+   1555.1,
+   "editing tasks. In other words, when you"
+  ],
+  [
+   1556.8,
+   "upload multiple reference images to use."
+  ],
+  [
+   1559.3,
+   "The awesome thing is they've already"
+  ],
+  [
+   1561.0,
+   "released the model. This safe tensors"
+  ],
+  [
+   1563.1,
+   "file is like 18 GB in size. I'm sure"
+  ],
+  [
+   1566.0,
+   "there's going to be quantized versions"
+  ],
+  [
+   1567.5,
+   "of this as well for even lower VRAM."
+  ],
+  [
+   1569.8,
+   "Now, one thing to note is that for Flux,"
+  ],
+  [
+   1572.2,
+   "unfortunately, you need to use this"
+  ],
+  [
+   1573.8,
+   "under the non-commercial license. So,"
+  ],
+  [
+   1576.4,
+   "you can only use it for personal use."
+  ],
+  [
+   1578.7,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   1580.6,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1582.8,
+   "the description below. Also, this week"
+  ],
+  [
+   1584.8,
+   "we have a super useful AI called"
+  ],
+  [
+   1587.8,
+   "Shotverse, and this can generate"
+  ],
+  [
+   1589.7,
+   "multi-shot videos with smooth prolooking"
+  ],
+  [
+   1592.7,
+   "camera movements. So here are some"
+  ],
+  [
+   1595.0,
+   "sample generations. This is actually"
+  ],
+  [
+   1597.2,
+   "just one generation, but as you can see,"
+  ],
+  [
+   1599.4,
+   "it's like cutting from scene to scene"
+  ],
+  [
+   1601.6,
+   "quite seamlessly. Or here's another"
+  ],
+  [
+   1603.6,
+   "example. Again, you can see that it's"
+  ],
+  [
+   1605.5,
+   "cutting from scene to scene quite"
+  ],
+  [
+   1607.4,
+   "seamlessly. The character remains"
+  ],
+  [
+   1609.0,
+   "consistent across these scenes. And this"
+  ],
+  [
+   1612.0,
+   "looks a lot more cinematic as if this"
+  ],
+  [
+   1614.2,
+   "was straight from a drama or movie. And"
+  ],
+  [
+   1616.5,
+   "then here's another example. Again, this"
+  ],
+  [
+   1618.3,
+   "is just one generation. And the woman"
+  ],
+  [
+   1620.8,
+   "looks consistent across these shots. And"
+  ],
+  [
+   1623.2,
+   "then here's another example for your"
+  ],
+  [
+   1625.3,
+   "reference. Again, this looks very"
+  ],
+  [
+   1627.4,
+   "cinematic as if it was straight from"
+  ],
+  [
+   1629.3,
+   "some drama. Now, in terms of camera"
+  ],
+  [
+   1631.3,
+   "control, here they're comparing this new"
+  ],
+  [
+   1633.2,
+   "Shotverse with other competitors. And"
+  ],
+  [
+   1635.2,
+   "you can see Shotverse just looks way"
+  ],
+  [
+   1637.7,
+   "better and more cinematic. And then here"
+  ],
+  [
+   1639.8,
+   "is another comparison with other"
+  ],
+  [
+   1641.5,
+   "competitors like Hollow Scene and"
+  ],
+  [
+   1643.0,
+   "Multi-Shot Master. Both of these are"
+  ],
+  [
+   1645.1,
+   "able to generate the same scene, but"
+  ],
+  [
+   1647.3,
+   "using different shots. But as you can"
+  ],
+  [
+   1648.8,
+   "see, this new shot verse just looks a"
+  ],
+  [
+   1650.6,
+   "lot better and more consistent. Now, the"
+  ],
+  [
+   1653.0,
+   "reason why this is so good is because"
+  ],
+  [
+   1654.9,
+   "they used real cinematic data, as you"
+  ],
+  [
+   1657.3,
+   "can see on the right, to train this"
+  ],
+  [
+   1660.0,
+   "model. If you add in synthetic or"
+  ],
+  [
+   1662.0,
+   "basically AI generated videos, then it"
+  ],
+  [
+   1664.2,
+   "actually hurts the quality quite a bit."
+  ],
+  [
+   1666.0,
+   "Now, there are a ton of examples on this"
+  ],
+  [
+   1667.8,
+   "page. In the interest of time, I'm not"
+  ],
+  [
+   1669.8,
+   "going to go over everything, but if you"
+  ],
+  [
+   1671.8,
+   "scroll up to the top here, they have"
+  ],
+  [
+   1673.4,
+   "released a GitHub repo. And here it says"
+  ],
+  [
+   1676.0,
+   "that the code will be released after the"
+  ],
+  [
+   1678.2,
+   "paper has been accepted. And this"
+  ],
+  [
+   1679.9,
+   "includes the models and inference code"
+  ],
+  [
+   1681.9,
+   "as well as the data set and the training"
+  ],
+  [
+   1684.2,
+   "code. So they plan to like fully open"
+  ],
+  [
+   1686.2,
+   "source this which is great. Anyways, if"
+  ],
+  [
+   1688.3,
+   "you're interested in reading further,"
+  ],
+  [
+   1690.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   1691.9,
+   "description below. Also, this week we"
+  ],
+  [
+   1693.9,
+   "have a new way to speed up your video"
+  ],
+  [
+   1696.2,
+   "generations by like over 270 times."
+  ],
+  [
+   1700.0,
+   "That's an insane speed up. So this is"
+  ],
+  [
+   1702.2,
+   "called diagonal distillation. And here"
+  ],
+  [
+   1704.4,
+   "are a few examples. First, here is one"
+  ],
+  [
+   1706.8,
+   "example. And as you can see, it's able"
+  ],
+  [
+   1709.0,
+   "to stream this out in just a second. As"
+  ],
+  [
+   1711.7,
+   "soon as you enter a prompt and press"
+  ],
+  [
+   1713.4,
+   "start generation, like in just a second,"
+  ],
+  [
+   1715.3,
+   "the generation is already streamed on"
+  ],
+  [
+   1717.6,
+   "the right. Pretty crazy. And the video"
+  ],
+  [
+   1719.8,
+   "quality is actually decent. Like"
+  ],
+  [
+   1721.7,
+   "everything looks quite coherent and"
+  ],
+  [
+   1723.4,
+   "consistent. All right, so here it says"
+  ],
+  [
+   1725.0,
+   "our model can generate a 5-second video"
+  ],
+  [
+   1727.1,
+   "in just 2.6 seconds while maintaining"
+  ],
+  [
+   1730.3,
+   "comparable quality. And this equates to"
+  ],
+  [
+   1732.6,
+   "like a 270 times speed up over the"
+  ],
+  [
+   1735.6,
+   "baseline model. Almost twice the prior"
+  ],
+  [
+   1738.6,
+   "state-of-the-art acceleration, which is"
+  ],
+  [
+   1740.5,
+   "only 140 times. So here are some"
+  ],
+  [
+   1743.1,
+   "comparisons where the base model is one"
+  ],
+  [
+   1745.5,
+   "2.1. And here are two other acceleration"
+  ],
+  [
+   1748.2,
+   "techniques called cosvid and"
+  ],
+  [
+   1749.6,
+   "self-forcing. And then on the right is"
+  ],
+  [
+   1751.8,
+   "this new one, diagill. And you know, the"
+  ],
+  [
+   1754.6,
+   "quality is pretty good. It's pretty"
+  ],
+  [
+   1756.5,
+   "similar to just the base model without"
+  ],
+  [
+   1758.3,
+   "any acceleration. Here's another example"
+  ],
+  [
+   1760.4,
+   "for your reference. You can see that"
+  ],
+  [
+   1762.2,
+   "it's a lot more consistent and detailed"
+  ],
+  [
+   1764.3,
+   "than the other acceleration methods."
+  ],
+  [
+   1766.2,
+   "Now, the awesome thing is this can even"
+  ],
+  [
+   1767.8,
+   "do long video generation. So, as you can"
+  ],
+  [
+   1770.2,
+   "see, this video is like 45 seconds long."
+  ],
+  [
+   1773.3,
+   "And if you compare this with the other"
+  ],
+  [
+   1775.0,
+   "acceleration methods like self-forcing"
+  ],
+  [
+   1777.0,
+   "or covid, the quality and consistency of"
+  ],
+  [
+   1779.7,
+   "those start to deteriorate quite a bit."
+  ],
+  [
+   1782.4,
+   "But as you can see with this new diag"
+  ],
+  [
+   1784.6,
+   "still method, the car remains fairly the"
+  ],
+  [
+   1787.0,
+   "same across this entire generation. This"
+  ],
+  [
+   1789.8,
+   "can even do videos of up to 5 minutes."
+  ],
+  [
+   1792.9,
+   "The generation quality remains"
+  ],
+  [
+   1794.6,
+   "consistent the entire time. So here's an"
+  ],
+  [
+   1797.1,
+   "example of a 5-minute video. I'm going"
+  ],
+  [
+   1799.0,
+   "to speed this up. And as you can see,"
+  ],
+  [
+   1800.5,
+   "the dude remains consistent throughout"
+  ],
+  [
+   1802.5,
+   "the video. Now, if you scroll up to the"
+  ],
+  [
+   1804.4,
+   "top of the page, the awesome thing is"
+  ],
+  [
+   1805.9,
+   "they've released the code to this"
+  ],
+  [
+   1807.4,
+   "already. So if you click here, it takes"
+  ],
+  [
+   1809.7,
+   "you to their GitHub repo. And down here,"
+  ],
+  [
+   1812.2,
+   "it contains all the instructions on how"
+  ],
+  [
+   1814.3,
+   "to download and run this locally on your"
+  ],
+  [
+   1816.8,
+   "computer. Notice that here it says they"
+  ],
+  [
+   1819.0,
+   "tested this on an Nvidia GPU with at"
+  ],
+  [
+   1821.2,
+   "least 24 GB of VRAM plus 64 GB of RAM."
+  ],
+  [
+   1825.0,
+   "Other hardware setups could work, but"
+  ],
+  [
+   1827.1,
+   "has not been tested. So, they haven't"
+  ],
+  [
+   1829.0,
+   "mentioned like the minimum requirement."
+  ],
+  [
+   1831.0,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   1833.0,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1835.1,
+   "the description below. Next up, this AI"
+  ],
+  [
+   1837.4,
+   "is pretty cool. It's called Mobile GS"
+  ],
+  [
+   1840.3,
+   "and this allows you to view or render 3D"
+  ],
+  [
+   1843.2,
+   "scenes with Gausian splatting just on"
+  ],
+  [
+   1846.0,
+   "your phone as you can see here. So"
+  ],
+  [
+   1848.0,
+   "here's their demo. This works right on a"
+  ],
+  [
+   1850.2,
+   "phone and as you can see from the frames"
+  ],
+  [
+   1852.1,
+   "per second this can run on well over 120"
+  ],
+  [
+   1855.8,
+   "frames per second in real time just on a"
+  ],
+  [
+   1858.7,
+   "Snapdragon 8 Gen 3 phone. Now if you run"
+  ],
+  [
+   1861.6,
+   "this with a GPU then it gets even"
+  ],
+  [
+   1863.5,
+   "crazier. You can render this at a,000"
+  ],
+  [
+   1865.8,
+   "frames per second. Now, they've"
+  ],
+  [
+   1867.4,
+   "basically shrunk this model down to only"
+  ],
+  [
+   1870.2,
+   "4.8 megabytes while preserving the same"
+  ],
+  [
+   1873.4,
+   "quality, which is incredibly impressive."
+  ],
+  [
+   1875.8,
+   "Now, if you compare this with another 3D"
+  ],
+  [
+   1878.5,
+   "model viewer called 3DGS, notice that"
+  ],
+  [
+   1881.0,
+   "the quality is pretty much the same,"
+  ],
+  [
+   1883.0,
+   "even though this Mobile GS is like way"
+  ],
+  [
+   1885.4,
+   "smaller and way more efficient. Here are"
+  ],
+  [
+   1887.6,
+   "some other comparisons for your"
+  ],
+  [
+   1889.1,
+   "reference. And again, it's really hard"
+  ],
+  [
+   1890.8,
+   "to notice any degradation in quality."
+  ],
+  [
+   1893.7,
+   "The awesome thing is they've released"
+  ],
+  [
+   1895.3,
+   "this already. So, if you click on this"
+  ],
+  [
+   1897.3,
+   "code button and you scroll down a bit"
+  ],
+  [
+   1899.3,
+   "here, you can see they released this"
+  ],
+  [
+   1901.0,
+   "code yesterday and here are the setup"
+  ],
+  [
+   1903.3,
+   "instructions on how to install and run"
+  ],
+  [
+   1905.5,
+   "this locally on just your phone."
+  ],
+  [
+   1907.5,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   1909.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1911.6,
+   "the description below. Also, this week,"
+  ],
+  [
+   1913.5,
+   "Nvidia releases their best agentic"
+  ],
+  [
+   1916.4,
+   "language model yet called Neotron 3"
+  ],
+  [
+   1919.4,
+   "Super. This is an open- source model and"
+  ],
+  [
+   1921.8,
+   "here are the specs. This is a mixture of"
+  ],
+  [
+   1924.3,
+   "experts models. So think of it as like a"
+  ],
+  [
+   1926.2,
+   "team of AIs working together to help you"
+  ],
+  [
+   1928.9,
+   "solve a problem. This is quite large at"
+  ],
+  [
+   1932.1,
+   "120 billion parameters, but when you use"
+  ],
+  [
+   1934.0,
+   "it, only 12 billion parameters are"
+  ],
+  [
+   1936.0,
+   "active. So it's quite efficient. Plus,"
+  ],
+  [
+   1938.1,
+   "the awesome thing is this has a context"
+  ],
+  [
+   1940.2,
+   "window of a million tokens. This is how"
+  ],
+  [
+   1942.6,
+   "much you can fit into your prompt at"
+  ],
+  [
+   1944.2,
+   "once. And a million tokens is one of the"
+  ],
+  [
+   1946.6,
+   "highest in the industry. You can fit"
+  ],
+  [
+   1948.4,
+   "like 700,000 words or entire code bases"
+  ],
+  [
+   1951.4,
+   "or thousands of pages of documents in a"
+  ],
+  [
+   1954.1,
+   "single prompt at once. Now if you"
+  ],
+  [
+   1956.0,
+   "compare Neotron with other open- source"
+  ],
+  [
+   1958.6,
+   "competitors such as GPTO OSS and Quen"
+  ],
+  [
+   1961.4,
+   "3.5 122 billion. So these are like"
+  ],
+  [
+   1964.5,
+   "similarsized models. You can see that"
+  ],
+  [
+   1966.7,
+   "Neotron on average outperforms the rest"
+  ],
+  [
+   1969.4,
+   "across all these different benchmarks"
+  ],
+  [
+   1971.2,
+   "including instruction following math"
+  ],
+  [
+   1973.4,
+   "coding science and also agentic"
+  ],
+  [
+   1975.8,
+   "capabilities. And then for long context,"
+  ],
+  [
+   1978.2,
+   "you can see that it performs very well."
+  ],
+  [
+   1980.5,
+   "Now, these are just their self-reported"
+  ],
+  [
+   1982.4,
+   "benchmarks. If you look at this"
+  ],
+  [
+   1983.9,
+   "leaderboard from artificial analysis and"
+  ],
+  [
+   1986.4,
+   "you rank all the open-source models, you"
+  ],
+  [
+   1988.9,
+   "can see that Neotron 3 Super is still"
+  ],
+  [
+   1991.8,
+   "all the way down here. So, it still"
+  ],
+  [
+   1994.1,
+   "underperforms the top open source models"
+  ],
+  [
+   1996.6,
+   "out there like Quen 3.5, Kimate 2.5, as"
+  ],
+  [
+   2000.1,
+   "well as GLM5. But nevertheless, this is"
+  ],
+  [
+   2002.6,
+   "fully open weights. Plus, they've also"
+  ],
+  [
+   2004.6,
+   "released the data sets to this. So, you"
+  ],
+  [
+   2007.1,
+   "can access everything on hugging face or"
+  ],
+  [
+   2009.9,
+   "through Nvidia Nim. Now, at 120 billion"
+  ],
+  [
+   2013.4,
+   "parameters, this is quite a large model."
+  ],
+  [
+   2015.4,
+   "So, it's 128 GB in size. You won't be"
+  ],
+  [
+   2018.1,
+   "able to fit this on a consumer GPU."
+  ],
+  [
+   2020.3,
+   "You're going to need to link multiple"
+  ],
+  [
+   2021.9,
+   "GPUs together or maybe use a DGX Spark."
+  ],
+  [
+   2024.7,
+   "But anyways, if you're interested in"
+  ],
+  [
+   2026.5,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2028.6,
+   "page in the description below. Also this"
+  ],
+  [
+   2030.9,
+   "week, Tencent Hunen drops a really cool"
+  ],
+  [
+   2033.6,
+   "AI called effect maker. Essentially,"
+  ],
+  [
+   2036.2,
+   "this can copy and apply VFX from one"
+  ],
+  [
+   2039.3,
+   "video onto a new video. Here are some"
+  ],
+  [
+   2041.8,
+   "examples. For example, let's say you"
+  ],
+  [
+   2043.9,
+   "have this original video where you get"
+  ],
+  [
+   2046.3,
+   "these glowing angel wings. Well, you can"
+  ],
+  [
+   2048.7,
+   "take this effect and apply it to a"
+  ],
+  [
+   2050.6,
+   "target image. And here is the resulting"
+  ],
+  [
+   2052.8,
+   "video. Pretty cool. Or here's another"
+  ],
+  [
+   2054.7,
+   "pretty creepy effect where the guy's"
+  ],
+  [
+   2056.6,
+   "face turns into a robot. Well, we can"
+  ],
+  [
+   2058.8,
+   "apply this effect to this new character."
+  ],
+  [
+   2061.5,
+   "And here's our result. Here's a really"
+  ],
+  [
+   2063.7,
+   "strange effect where we have this"
+  ],
+  [
+   2065.2,
+   "massive pizza dropped on top of this"
+  ],
+  [
+   2067.2,
+   "girl. Well, we can copy this same effect"
+  ],
+  [
+   2070.3,
+   "and apply it to a new character and it"
+  ],
+  [
+   2072.5,
+   "also drops a giant pizza on her like"
+  ],
+  [
+   2074.7,
+   "this. Here's another effect of this guy"
+  ],
+  [
+   2077.3,
+   "breathing this blue smoke. Well, we can"
+  ],
+  [
+   2079.6,
+   "apply it to this new character. And"
+  ],
+  [
+   2081.7,
+   "here's our result. Anyways, there are a"
+  ],
+  [
+   2083.7,
+   "ton of examples on this page. In the"
+  ],
+  [
+   2085.6,
+   "interest of time, I'm not going to go"
+  ],
+  [
+   2087.0,
+   "over everything, but as you can see,"
+  ],
+  [
+   2088.9,
+   "this is a really useful tool if you see"
+  ],
+  [
+   2091.2,
+   "an existing video and you want to copy"
+  ],
+  [
+   2093.0,
+   "that effect over to a new generation."
+  ],
+  [
+   2095.6,
+   "Now, if you scroll up to the top of the"
+  ],
+  [
+   2097.1,
+   "page here, it says that the code and the"
+  ],
+  [
+   2099.8,
+   "training data set are coming soon, which"
+  ],
+  [
+   2101.9,
+   "is fantastic. For now, if you're"
+  ],
+  [
+   2104.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2106.0,
+   "to this main page in the description"
+  ],
+  [
+   2107.9,
+   "below. All right, next up, we have this"
+  ],
+  [
+   2110.2,
+   "new open- source texttospech generator"
+  ],
+  [
+   2112.3,
+   "called Tada. All right. So, here's what"
+  ],
+  [
+   2114.3,
+   "the hugging face space looks like. It's"
+  ],
+  [
+   2116.5,
+   "pretty easy to use. This is like a"
+  ],
+  [
+   2118.5,
+   "standard voice cloner and text to speech"
+  ],
+  [
+   2120.5,
+   "generator. So, here is where we would"
+  ],
+  [
+   2122.5,
+   "enter someone's voice to clone. Let's"
+  ],
+  [
+   2125.0,
+   "play this original voice first."
+  ],
+  [
+   2127.0,
+   ">> She's like painting all over his face."
+  ],
+  [
+   2128.9,
+   "Like all over his face, like the cheeks,"
+  ],
+  [
+   2131.4,
+   "the forehead, the the nose, everything."
+  ],
+  [
+   2134.5,
+   "Like if he wakes up, man, he will have"
+  ],
+  [
+   2136.6,
+   "like a"
+  ],
+  [
+   2137.8,
+   ">> All right, so just 10 seconds of this"
+  ],
+  [
+   2140.2,
+   "audio and then let's get this voice to"
+  ],
+  [
+   2142.7,
+   "speak out this transcript. Let's press"
+  ],
+  [
+   2145.0,
+   "generate and see what we get. Now, as"
+  ],
+  [
+   2146.8,
+   "you can see, this is quite fast. It's"
+  ],
+  [
+   2149.0,
+   "probably going to finish in like less"
+  ],
+  [
+   2150.8,
+   "than 30 seconds. All right, here's our"
+  ],
+  [
+   2153.0,
+   "result. H I wonder what that cookie"
+  ],
+  [
+   2156.2,
+   "tastes like. It looks like it has some"
+  ],
+  [
+   2158.4,
+   "kind of uh sea salt or something on top."
+  ],
+  [
+   2161.8,
+   "Oh, and what is that over there? Is that"
+  ],
+  [
+   2164.1,
+   "a vintage camera collection? That is so"
+  ],
+  [
+   2167.7,
+   "cool. So, what exactly is it that you do"
+  ],
+  [
+   2171.4,
+   "for a living? Again, I remember you"
+  ],
+  [
+   2173.5,
+   "mentioning something about tech, but I'd"
+  ],
+  [
+   2175.5,
+   "love to hear the specifics. It sounds"
+  ],
+  [
+   2177.8,
+   "like a a pretty unique gig. I'm always"
+  ],
+  [
+   2180.6,
+   "fascinated by people who have these"
+  ],
+  [
+   2182.6,
+   "niche careers that you don't hear about"
+  ],
+  [
+   2184.7,
+   "every day. How did you even get started"
+  ],
+  [
+   2187.0,
+   "in that field? Was it something you"
+  ],
+  [
+   2189.0,
+   "always wanted to do, or did you just"
+  ],
+  [
+   2190.6,
+   "kind of stumble into it? I'm genuinely"
+  ],
+  [
+   2193.0,
+   "curious because it seems like you need a"
+  ],
+  [
+   2195.0,
+   "really specific set of skills to make"
+  ],
+  [
+   2196.7,
+   "that work. Tell me everything."
+  ],
+  [
+   2198.8,
+   ">> So, as you can hear, this sounds super"
+  ],
+  [
+   2201.0,
+   "natural as if it's just a regular person"
+  ],
+  [
+   2203.4,
+   "talking. It doesn't really sound robotic"
+  ],
+  [
+   2205.4,
+   "or AI. Plus, it sounds exactly like the"
+  ],
+  [
+   2208.2,
+   "reference voice. This is incredibly good"
+  ],
+  [
+   2210.4,
+   "at voice cloning. Now, here are some"
+  ],
+  [
+   2212.4,
+   "benchmark scores for your reference. In"
+  ],
+  [
+   2214.5,
+   "terms of hallucination rate, like"
+  ],
+  [
+   2216.2,
+   "mispronouncing words or skipping words,"
+  ],
+  [
+   2218.5,
+   "you can see that it has a crazy score of"
+  ],
+  [
+   2220.8,
+   "zero. So, it seems like it doesn't"
+  ],
+  [
+   2222.8,
+   "hallucinate at all. And then in terms of"
+  ],
+  [
+   2224.8,
+   "naturalness, you can see that it even"
+  ],
+  [
+   2226.6,
+   "beats index TDS or fire red TDS. It's"
+  ],
+  [
+   2229.7,
+   "still a bit below Vibe Voice from"
+  ],
+  [
+   2231.7,
+   "Microsoft, which is really good. I"
+  ],
+  [
+   2233.8,
+   "already did a full tutorial on Viveoice."
+  ],
+  [
+   2235.9,
+   "So, just search Vibe Voice on my channel"
+  ],
+  [
+   2238.2,
+   "to check it out. Now, Tada is insanely"
+  ],
+  [
+   2240.8,
+   "fast. So, here's the time it takes to"
+  ],
+  [
+   2243.0,
+   "synthesize 1 second of audio. And as you"
+  ],
+  [
+   2245.4,
+   "can see, this is way faster than all the"
+  ],
+  [
+   2247.3,
+   "other competitors. And in terms of"
+  ],
+  [
+   2249.1,
+   "speaker similarity or like how good it"
+  ],
+  [
+   2251.4,
+   "is at cloning a voice, it's also among"
+  ],
+  [
+   2254.0,
+   "the top out there. This time it's"
+  ],
+  [
+   2256.0,
+   "actually better than Vibe Voice, but not"
+  ],
+  [
+   2258.3,
+   "as good as Index TDS, which I also"
+  ],
+  [
+   2260.5,
+   "featured on my channel. This is a very"
+  ],
+  [
+   2262.3,
+   "solid model, so definitely check it out."
+  ],
+  [
+   2264.9,
+   "Now, here they've released two different"
+  ],
+  [
+   2267.0,
+   "models. A 1 billion parameter model,"
+  ],
+  [
+   2269.0,
+   "which can only do English, and also a"
+  ],
+  [
+   2271.0,
+   "larger three billion parameter model,"
+  ],
+  [
+   2273.0,
+   "which can do multiple languages. And"
+  ],
+  [
+   2275.5,
+   "here, if we click into the 3 billion"
+  ],
+  [
+   2277.4,
+   "parameter model, you can see that the"
+  ],
+  [
+   2279.0,
+   "total size of everything is roughly 8.8"
+  ],
+  [
+   2282.0,
+   "GB. So, this can still fit comfortably"
+  ],
+  [
+   2284.1,
+   "on most consumer GPUs. Plus, they've"
+  ],
+  [
+   2286.7,
+   "also released a free online space for"
+  ],
+  [
+   2289.3,
+   "you to try this out, which is what I"
+  ],
+  [
+   2291.0,
+   "demoed over here. Anyways, if you're"
+  ],
+  [
+   2293.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2294.9,
+   "to this main page in the description"
+  ],
+  [
+   2296.8,
+   "below. Now, in addition to TADA, we have"
+  ],
+  [
+   2299.4,
+   "another open- source model called Fish"
+  ],
+  [
+   2301.7,
+   "Audio S2. This is also incredibly"
+  ],
+  [
+   2304.8,
+   "powerful. The awesome thing is you can"
+  ],
+  [
+   2306.8,
+   "add tags directly in your transcript. So"
+  ],
+  [
+   2309.8,
+   "this includes things like pausing,"
+  ],
+  [
+   2311.5,
+   "emphasis, laughing, inhaling, chuckling,"
+  ],
+  [
+   2314.0,
+   "whispering, screaming, shouting, etc."
+  ],
+  [
+   2316.3,
+   "All right, so let's try this out. First,"
+  ],
+  [
+   2318.2,
+   "let's input the transcript. So it's"
+  ],
+  [
+   2319.9,
+   "going to be this. Let's add in some tags"
+  ],
+  [
+   2321.7,
+   "like inhale, emphasis, pause, and then"
+  ],
+  [
+   2324.3,
+   "you can also optionally choose to upload"
+  ],
+  [
+   2326.4,
+   "a voice to clone. I'm going to use the"
+  ],
+  [
+   2329.0,
+   "same sample that was used in the"
+  ],
+  [
+   2330.7,
+   "previous TADA text to speech. So, let me"
+  ],
+  [
+   2332.9,
+   "play you the first few seconds of this."
+  ],
+  [
+   2335.0,
+   ">> She's like painting all over his face."
+  ],
+  [
+   2336.9,
+   "Like all over his face, like the cheeks,"
+  ],
+  [
+   2339.4,
+   "the forehead, the the nose, everything."
+  ],
+  [
+   2342.4,
+   "Like if he wakes up, man."
+  ],
+  [
+   2344.5,
+   ">> All right. So, we also need to input the"
+  ],
+  [
+   2347.0,
+   "transcript of this. So, let me paste"
+  ],
+  [
+   2349.0,
+   "this in really quickly. And that's"
+  ],
+  [
+   2350.6,
+   "pretty much it. Let's press generate."
+  ],
+  [
+   2352.9,
+   "All right. And here's our result. So the"
+  ],
+  [
+   2356.1,
+   "key to effective noise reduction is um"
+  ],
+  [
+   2361.0,
+   "understanding signal processing at a"
+  ],
+  [
+   2363.5,
+   "fundamental level."
+  ],
+  [
+   2365.0,
+   ">> So it's not bad. You can see that he is"
+  ],
+  [
+   2367.2,
+   "inhaling over here. He does kind of"
+  ],
+  [
+   2369.8,
+   "emphasize the word key and then he is"
+  ],
+  [
+   2372.5,
+   "pausing here. It's hit or miss at times"
+  ],
+  [
+   2374.6,
+   "but on average it's pretty good. The"
+  ],
+  [
+   2376.6,
+   "awesome thing is they've open sourced"
+  ],
+  [
+   2378.6,
+   "this. So if you click on this GitHub"
+  ],
+  [
+   2380.4,
+   "repo and you scroll down a bit here, it"
+  ],
+  [
+   2382.7,
+   "contains all the instructions on how to"
+  ],
+  [
+   2384.8,
+   "set this up on your computer. So the"
+  ],
+  [
+   2387.0,
+   "model is called S2 Pro. And if you click"
+  ],
+  [
+   2389.4,
+   "on this hugging face link, this is quite"
+  ],
+  [
+   2391.8,
+   "large. So the total size of all these"
+  ],
+  [
+   2394.1,
+   "files are roughly 11 GB in size."
+  ],
+  [
+   2397.3,
+   "Definitely a lot larger than the"
+  ],
+  [
+   2399.0,
+   "previous Tada TDX, but the advantage of"
+  ],
+  [
+   2401.4,
+   "this is that you can add all these tags"
+  ],
+  [
+   2404.2,
+   "within the transcript to control exactly"
+  ],
+  [
+   2406.6,
+   "how you want the speaker to speak out"
+  ],
+  [
+   2408.6,
+   "the transcript. Anyways, if you're"
+  ],
+  [
+   2410.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2412.0,
+   "to this main page in the description"
+  ],
+  [
+   2413.8,
+   "below. All right, next up, this is also"
+  ],
+  [
+   2416.4,
+   "really cool. So, this is from Google"
+  ],
+  [
+   2418.3,
+   "Deepmind and this is called logger or"
+  ],
+  [
+   2421.0,
+   "loader, I guess, which stands for long"
+  ],
+  [
+   2423.2,
+   "context geometric reconstruction. And"
+  ],
+  [
+   2425.4,
+   "this basically turns very long videos"
+  ],
+  [
+   2427.6,
+   "into accurate 3D models without losing"
+  ],
+  [
+   2430.4,
+   "track of the thousands of frames in the"
+  ],
+  [
+   2432.6,
+   "video. So all you need to do is input a"
+  ],
+  [
+   2434.9,
+   "really long video stream and it would"
+  ],
+  [
+   2437.1,
+   "output a very clean 3D reconstruction of"
+  ],
+  [
+   2439.9,
+   "the scene. As you can see from some of"
+  ],
+  [
+   2441.8,
+   "these examples, these basically use"
+  ],
+  [
+   2443.7,
+   "gausian splats. Now it's not perfect and"
+  ],
+  [
+   2446.0,
+   "it can only fill in the data of where"
+  ],
+  [
+   2448.8,
+   "you filmed. For the other places, it"
+  ],
+  [
+   2451.2,
+   "remains blank, but still very impressive"
+  ],
+  [
+   2453.5,
+   "nonetheless. So, here are some visual"
+  ],
+  [
+   2455.8,
+   "examples of scenes for your reference."
+  ],
+  [
+   2457.9,
+   "Here you can see the path of the camera"
+  ],
+  [
+   2459.8,
+   "like this. And it's able to basically"
+  ],
+  [
+   2461.9,
+   "detect everything that it sees from the"
+  ],
+  [
+   2464.3,
+   "video and reconstruct a 3D render of the"
+  ],
+  [
+   2467.3,
+   "scene like this. And then here are some"
+  ],
+  [
+   2469.5,
+   "other examples of scenes where it's able"
+  ],
+  [
+   2472.0,
+   "to detect the camera motion and also"
+  ],
+  [
+   2474.4,
+   "render out everything that it sees in"
+  ],
+  [
+   2476.4,
+   "this coherent 3D space. Here are some"
+  ],
+  [
+   2479.1,
+   "benchmarks for your reference. And then"
+  ],
+  [
+   2481.0,
+   "at the top here, you can see like the"
+  ],
+  [
+   2483.0,
+   "number of frames of the video as well as"
+  ],
+  [
+   2485.0,
+   "the distance the camera moved. So for"
+  ],
+  [
+   2487.3,
+   "example, this first video is like 4,500"
+  ],
+  [
+   2490.2,
+   "frames and the camera moved 3.7 km. Now"
+  ],
+  [
+   2493.6,
+   "these values are basically the error"
+  ],
+  [
+   2495.4,
+   "rate. So the lower the value, the better"
+  ],
+  [
+   2498.2,
+   "and more accurate it is. So across all"
+  ],
+  [
+   2500.6,
+   "10 of these videos, you can see that for"
+  ],
+  [
+   2502.7,
+   "loader, it has on average the lowest"
+  ],
+  [
+   2505.8,
+   "error rate, which means it's the most"
+  ],
+  [
+   2507.7,
+   "accurate. Now, for now, this is all the"
+  ],
+  [
+   2509.6,
+   "information we have. There's no"
+  ],
+  [
+   2511.1,
+   "technical paper or GitHub repo, but if"
+  ],
+  [
+   2513.5,
+   "you're interested in reading further,"
+  ],
+  [
+   2515.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   2517.0,
+   "description below. Next up, I think this"
+  ],
+  [
+   2519.4,
+   "might be the future of advertising. So,"
+  ],
+  [
+   2521.5,
+   "this is called Brand Fusion, and this"
+  ],
+  [
+   2523.7,
+   "basically allows you to seamlessly"
+  ],
+  [
+   2525.8,
+   "integrate ads within videos, and you can"
+  ],
+  [
+   2528.6,
+   "use this framework on any video"
+  ],
+  [
+   2530.6,
+   "generator, including Vio, Sora, Cling,"
+  ],
+  [
+   2533.4,
+   "Juan, and more. So, here's how it works."
+  ],
+  [
+   2536.1,
+   "Now, in a simplest sense, this brand"
+  ],
+  [
+   2538.2,
+   "Fusion takes your original prompt and"
+  ],
+  [
+   2541.0,
+   "just reformats it to inject various"
+  ],
+  [
+   2544.1,
+   "elements from the advertiser. For"
+  ],
+  [
+   2545.9,
+   "example, instead of just this person"
+  ],
+  [
+   2548.1,
+   "working at a modern office desk, after"
+  ],
+  [
+   2550.4,
+   "plugging it through brand Fusion, now it"
+  ],
+  [
+   2552.5,
+   "injects the prompt with a ton of"
+  ],
+  [
+   2554.1,
+   "different Apple devices such as iPad,"
+  ],
+  [
+   2556.2,
+   "using an Apple Pencil, including a"
+  ],
+  [
+   2558.0,
+   "MacBook Pro, etc., etc. And here's the"
+  ],
+  [
+   2560.6,
+   "final video. So, you can see this person"
+  ],
+  [
+   2563.0,
+   "is indeed using an Apple Pencil on an"
+  ],
+  [
+   2565.2,
+   "iPad. Plus, it has a MacBook Pro in the"
+  ],
+  [
+   2567.8,
+   "background. Or here's an example of a"
+  ],
+  [
+   2569.9,
+   "Coca-Cola commercial. So, the original"
+  ],
+  [
+   2572.3,
+   "prompt is just a group of friends having"
+  ],
+  [
+   2574.1,
+   "a barbecue. But after plugging it"
+  ],
+  [
+   2576.3,
+   "through this brand fusion, now it"
+  ],
+  [
+   2578.0,
+   "injects the prompt with a ton of"
+  ],
+  [
+   2579.8,
+   "different Coca-Cola elements. And then"
+  ],
+  [
+   2582.1,
+   "afterwards, here is the final"
+  ],
+  [
+   2583.8,
+   "generation. This does turn into more of"
+  ],
+  [
+   2586.6,
+   "a Coca-Cola ad with a ton of Coca-Cola"
+  ],
+  [
+   2589.2,
+   "products within the video. Or here's an"
+  ],
+  [
+   2591.5,
+   "IKEA example. Here's the original"
+  ],
+  [
+   2593.8,
+   "prompt, just someone decorating her new"
+  ],
+  [
+   2596.1,
+   "apartment. And then here, this brand"
+  ],
+  [
+   2598.2,
+   "fusion agent basically does research on"
+  ],
+  [
+   2600.4,
+   "some IKEA products. And then it injects"
+  ],
+  [
+   2602.8,
+   "all these IKEA products into the prompt."
+  ],
+  [
+   2605.3,
+   "And here's our results. It even includes"
+  ],
+  [
+   2607.2,
+   "a nice IKEA box. Plus, you know, all"
+  ],
+  [
+   2609.7,
+   "this furniture is also from IKEA. Or"
+  ],
+  [
+   2612.2,
+   "here's a cool Starbucks example. Again,"
+  ],
+  [
+   2614.5,
+   "here's the original prompt, but Brand"
+  ],
+  [
+   2616.4,
+   "Fusion spices this up by adding a ton of"
+  ],
+  [
+   2619.1,
+   "Starbucks elements in the video. And"
+  ],
+  [
+   2621.1,
+   "here's what we get from that. Pretty"
+  ],
+  [
+   2622.7,
+   "cool. Now, how this works is actually"
+  ],
+  [
+   2624.4,
+   "pretty cool. You can think of this as"
+  ],
+  [
+   2626.1,
+   "like an automated marketing agency where"
+  ],
+  [
+   2628.5,
+   "it would have a ton of these different"
+  ],
+  [
+   2630.6,
+   "brands and sponsors in its knowledge"
+  ],
+  [
+   2632.8,
+   "base. And then afterwards, the user"
+  ],
+  [
+   2635.4,
+   "would enter a prompt to generate a"
+  ],
+  [
+   2637.5,
+   "certain video. And this would"
+  ],
+  [
+   2639.0,
+   "automatically be plugged through this"
+  ],
+  [
+   2640.6,
+   "brand selection agent to select the most"
+  ],
+  [
+   2643.4,
+   "suitable brand that can be placed within"
+  ],
+  [
+   2645.8,
+   "this video from its brand knowledge"
+  ],
+  [
+   2647.8,
+   "base. And then afterwards it goes"
+  ],
+  [
+   2650.0,
+   "through this strategy generation agent"
+  ],
+  [
+   2652.3,
+   "plus prompt rewriting agent plus critic"
+  ],
+  [
+   2654.6,
+   "agent which work together to enhance the"
+  ],
+  [
+   2657.5,
+   "original prompt with the sponsored"
+  ],
+  [
+   2659.4,
+   "elements. And this would iterate a few"
+  ],
+  [
+   2661.2,
+   "times until the prompt is actually good."
+  ],
+  [
+   2663.4,
+   "Now, if you scroll up to the top of the"
+  ],
+  [
+   2665.0,
+   "page, for now, they've only released a"
+  ],
+  [
+   2667.0,
+   "technical paper on this, but hopefully"
+  ],
+  [
+   2668.9,
+   "they will open source this in the near"
+  ],
+  [
+   2670.9,
+   "future. For now, if you're interested in"
+  ],
+  [
+   2672.8,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2674.9,
+   "page in the description below. And that"
+  ],
+  [
+   2677.0,
+   "sums up all the highlights in AI this"
+  ],
+  [
+   2679.6,
+   "week. Let me know in the comments what"
+  ],
+  [
+   2681.6,
+   "you think of all of this. Which piece of"
+  ],
+  [
+   2683.5,
+   "news was your favorite? And which tool"
+  ],
+  [
+   2685.8,
+   "are you most looking forward to trying"
+  ],
+  [
+   2687.9,
+   "out? Thanks for watching, and if you"
+  ],
+  [
+   2689.9,
+   "enjoyed this video, remember to like and"
+  ],
+  [
+   2691.8,
+   "subscribe. And if you've made it to"
+  ],
+  [
+   2693.5,
+   "here, I've got a treat for you. I'm"
+  ],
+  [
+   2696.0,
+   "partnering with Nvidia to give away an"
+  ],
+  [
+   2698.1,
+   "RTX 5090 GPU around their GTC 2026"
+  ],
+  [
+   2702.5,
+   "event. With this, you can easily run AI"
+  ],
+  [
+   2705.5,
+   "tools locally on your computer. Here's"
+  ],
+  [
+   2707.8,
+   "how to enter. Simply click the link in"
+  ],
+  [
+   2710.0,
+   "the description to register and attend"
+  ],
+  [
+   2712.3,
+   "at least one GTC 2026 session, which"
+  ],
+  [
+   2715.8,
+   "will be on March 16th to 19th. You can"
+  ],
+  [
+   2718.6,
+   "attend virtually or in person. Here are"
+  ],
+  [
+   2721.1,
+   "some of my favorites. Jensen Huang's"
+  ],
+  [
+   2723.0,
+   "keynote is an obvious one, but this one"
+  ],
+  [
+   2725.5,
+   "on humanoid robots at scale as well as"
+  ],
+  [
+   2728.6,
+   "this one on openw world models are also"
+  ],
+  [
+   2731.4,
+   "on my watch list. Again, make sure you"
+  ],
+  [
+   2733.5,
+   "sign up for GTC using the link in the"
+  ],
+  [
+   2736.3,
+   "description below. And then afterwards,"
+  ],
+  [
+   2738.2,
+   "fill out the form and you're good to go."
+  ],
+  [
+   2740.3,
+   "It's totally free to enter."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "MatAnyone 2",
@@ -145,7 +4950,7 @@
    "start": 50,
    "end": 223,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a really useful AI called Matt Anyone 2. This allows you to separate any person from the background of a video super cleanly. Even if it's a really tricky shot with a ton of motion, it's able to create a mask of this character very accurately. So, for reference, here is the mask or basically the alpha channel. Even though this guy is dancing pretty quickly and also his hair is really challenging to segment, this new Matt Anyone to is able to separate this very well. Here's another example of really tricky hair, but as you can see, it's able to separate this person from the background extremely well. All right, here's another example of really tricky dance scene, but as you can see, it's able to very accurately identify and segment this person from the background. Now, this doesn't just have to work with realistic photos. You can also apply this to like 3D Pixar characters like this. And this also works with multiple characters. You can see that the separation of this is super clean. Here's another example with some really tough hair. The background is also pretty messy, but it's able to separate the character from the background very well. Now, there are already existing AI tools out there that can do the same thing. For example, one of them is called GVM. But as you can see, the resolution of GVM, which is on the left, is a lot worse. You can see for Matt Anyone, the resolution and the clarity, especially around the edges of her hair are just a lot better. And then here's another example. You can see for GVM, especially around the hair, the resolution is very low. It's not very accurate. But for Matt Anyone, the hair looks a lot better. So again, here's GVM and then here is Matt Anyone too. The awesome thing is if you scroll up to the top of the page and you click on this code button, it takes you to their GitHub repo. And if you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. Note that the model is actually very tiny. It's only like 140 megabytes in size. In addition, they've also released a free hugging face space for you to try this out online. So, here's where you can select the model. Of course, we're going to go with the latest version two. And then here's where you can upload any video to segment the character. So let's try this one and then press load video. And then here is where I can click"
   },
   {
    "name": "RL3Dedit",
@@ -155,7 +4960,7 @@
    "start": 223,
    "end": 311,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Alibaba continues to drop some pretty cool stuff. So, this one is called RL 3DEit, and this can edit 3D scenes just with a text prompt. For example, you can get this person to open his mouth like this. Or you can get this man to hold a ceramic cup. Or you can even change this guy to the Hulk, which looks like this. Or turn this guy into a Minecraft character. Or you can do a ton of other things like changing objects into something else or changing the artistic style. You can also add things to a 3D scene. So here we can add a wall along the road or we can add this red rubber ball next to the stone base or we can completely replace the background with a desert like this or turn this horse into porcelain. Here are some additional examples. Now note that the quality of this isn't perfect because this isn't just a video. This is an entire 3D scene. So there's a lot more data that it has to work with. The impressive thing is if you compare this with other 3D editing methods, notice that this new RL3DEit on average performs a lot better. It has better quality and fewer errors. Plus, it also executes faster. Now, if you scroll up to the top here, they have released a GitHub repo. And here it contains all the instructions on how to download and run this locally on your computer. Plus, they've also released the code on how you can train this yourself. Now, the model is still pending. Here it says it's coming soon. Anyways, if you're interested in reading"
   },
   {
    "name": "Inspatial WorldFM",
@@ -165,7 +4970,7 @@
    "start": 311,
    "end": 463,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "I'll link to this main page in the description below. Next up, this AI is really cool. It's called In Spacehow World FM, and this can build interactive 3D worlds from just one photo or prompt in real time. Here are some examples. For example, we can upload this image and this prompt, and it can generate this scene, which you can drag around in real time. Or here's another example. You can walk around and look around and everything looks very consistent. Now, the quality isn't great. There is considerable noise with this, but I mean, this is generating in real time, so it's really impressive. Here are some other examples for your reference. Now, this doesn't require an image. You can just use a text prompt and it can also generate a 3D scene from that. Or here's another thing you can do. You can take an existing scene and then add a prompt to edit the scene further. For example, we can turn this scene into European style with wooden floors and beautiful ceilings. And here's what we get. This also has really good long-term memory of the scene. So even if you look away or you walk somewhere else and then you go back to your original location, the arrangement of things remains the same as before. Now, in the past, I've featured a ton of real-time tools, but you know, they require some pretty insane GPUs like the H100 or 200, but for this one here, it says this actually works real time on just consumer GPUs, specifically on a single RTX 4090. This is still quite a high-end GPU, but at least some of you can afford this. So, it's pretty cool how now you can actually generate an interactive 3D scene from just a normal computer. Now, if you scroll up to the top of the page, they have open-sourced the code for this project. So, if you click on this GitHub repo here, it contains all the instructions on how to download and run this locally on your computer. Plus, over here, you can try this out online. So, here's what the interface looks like. I can press the WD keys to walk around like this. And then also the arrow keys to look up, down, left, right. Pretty cool. Or let's choose another example. And this loads really quick. This is indeed real time. The latency is super low. Now, it's not perfect. There's a lot of warping and distortions, especially around the edges, but still very impressive considering that this can run real time on just a consumer GPU. Anyways, all the"
   },
   {
    "name": "WildActor",
@@ -175,7 +4980,7 @@
    "start": 463,
    "end": 527,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Delivery company MTON continues to release some really cool AI tools. So one of them is called wild actor and this helps make consistent and realistic photos of any person doing anything. For example, here we can upload three images of this person and then enter a prompt describing what we want him to do and it would generate a very consistent video of this. Or here's another example. Notice that the appearance of this woman including her face and her outfit remains the same across the entire video. And here's another example. Now, this doesn't just have to work with real characters. You can also upload this cartoon character, and it's also able to generate a consistent video of her. Now, if you scroll up to the top of the page and you click on this code button, it takes you to their GitHub repo. And down here, it does say that they do plan to release the code to the model as well as the data set that was used to train this. Anyways, for now, if you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "ComfyUI app mode",
@@ -185,7 +4990,7 @@
    "start": 527,
    "end": 661,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, if you've been playing around with open- source image and video generators, you're going to love this. So, one of the most popular platforms to use these open source generative models is Comfy UI. But Comfy looks like this, and it's often a mess with a ton of nodes and noodles that you need to drag around to get things to work. What if instead you can reduce this to a really nice interface with just an input and an output? Well, this week they've introduced this new app mode, and this allows you to do exactly that. It can turn a really complex workflow into a simpletouse interface. So, here's an example of how this works. Let's say you have a really complex workflow like this. Well, now at the top left corner, you can click on app mode instead, and it would turn your workflow into something like this. Now on the right sidebar is where you enter your inputs such as a reference image or a prompt etc. And then you would press run and then on the left is where you would see your generations. So it makes it a lot simpler to use. And once you've built this app you can also share this interface with others. All right. So that's a quick preview of it. Next let's go over how you can actually get this to work. So in your workflow view at the top left if you click on the graph dropdown there's this new button called enter app mode and here's where it allows you to build an app. So after you click on that what you need to do is first of all choose the inputs. So you just need to select which node you want to show as the input for the user and then afterwards number two is we need to select the output. So that's often like the save image or save video nodes. And then afterwards you can preview it and review the app layout. And then that's pretty much it. You can click apply. And then here is the final app with the inputs you selected. And then the outputs would appear on the left. The awesome thing is you can also share this workflow with this app mode enabled and then share it with other users. And this enables other users to use this really simple app interface without ever touching nodes or noodles. Really cool. Anyways, here is the official announcement page. If you're interested in reading further, I'll link to this in"
   },
   {
    "name": "Anima V2",
@@ -195,7 +5000,7 @@
    "start": 661,
    "end": 763,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, if you're into creating anime images, we have a new state-of-the-art anime image model, which is incredibly good and versatile. Here are just a few examples of different images it can create. It can even create some rough line art sketches like this, and also different anime styles like this. You can also add in different existing characters. And here are some other examples for your reference. So this is called and this week they released version two preview. Now this is a really tiny image model with about 2 billion parameters. So the model is only 4.18 GB in size. So this should fit comfortably within most consumer GPUs. This is even smaller and faster than Z image which is already incredibly fast. If you scroll down here, it says this was trained on several million anime images and around 800,000 non-anime artistic images. No synthetic data or basically AI generated images were used during training. And the knowledge cutoff date is September of last year, which is pretty recent. Now, like I said, this is great for anime and manga and other stylized illustrations. It's not good at photo realism. The cool thing is this supports Donburu style tags. So stuff like one girl, one boy, character, series, etc. as well as just natural language prompts. You can also add tags for like quality like score 9, score 8, as well as time period as well as artist tags. So you can prefix any artist to copy their style. For example, at Anyways, if you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "Gemini Embedding 2",
@@ -205,7 +5010,7 @@
    "start": 763,
    "end": 883,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google releases a really cool model called Gemini embedding 2. This is what they call their first natively multimodal embedding model. Now, what exactly is this? You see, when we feed a prompt to GPT or another language model, it doesn't understand text. That text needs to be converted into numbers which the model understands. Specifically, it needs to be converted into what are called embeddings. Now for multimodal models when you upload an image or an audio clip that image or audio also needs to be converted into numbers. Now previously we need different models to handle different types of formats. So your text prompt would be converted into one type of embedding vectors. Your image would be converted into some other embedding vectors and same with audio and so on. But for this new Gemini embedding 2, it basically turns every format including text, images, videos, audio, and documents into the same embedding space. So this model is able to convert all these different formats into one shared dimension which an AI model can understand. And this is super important. So, here it says for text, this supports a context of over 8,000 tokens. Plus, this can process up to six images per request or up to 120 seconds of video or audio or PDFs of up to six pages long. And this is super important. So, this allows an AI model to process all these different types of documents at once. For example, let's say you want to look for an image that's found in a particular document or you want to find a snippet of audio that is contained in a video. With this new embedding model, you can now you can now do this. Plus, this supports over 100 languages. Now, currently, this new Gemini embedding 2 model is available through API or Vertex AI. If you're interested in reading further, I'll link to this main page in the description below. Also, this week,"
   },
   {
    "name": "Holi Spatial",
@@ -215,7 +5020,7 @@
    "start": 883,
    "end": 1000,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Holy Smokes. No, I'm just kidding. It's called Holy Spatial, and this can take in a firsterson video and build a full 3D understanding of that scene, including the space, the objects, and the depth of everything. So, here's one example. We can plug in this video through holy spatial. And notice that it's able to detect all the objects in the video and segment and label everything. And not only that, but on the right, you can see that it's also able to estimate the depth of everything in the video. Here's another example where we can upload this video. And again, it's able to detect all the objects and label them in the video and also detect the depth of the scene. Or here's another example. So it kind of creates like a 3D map with the location of all the objects in the video. So afterwards because of this understanding of the entire scene, you can ask it questions like this. What's the camera motion direction from view A to view B? Or what's the camera translation distance in meters? And it's able to answer this very well because it has a nice spatial understanding. Or you can also ask it to identify where a certain object is in the scene. So here are some additional examples of that. So it's able to understand the spatial relationships between different objects in the scene. Now if you compare this with other similar tools such as SPLOM or SS, notice that on the left is the ground truth and this new holy spatial is the most accurate to the actual answer. The other two competitors just label a ton of things wrong. You can see the outlines are just not correct. Now, if you scroll up here, there is a code button which takes you to their GitHub repo. And here they are planning to release the code, the data sets, and the models before April 1st. Hopefully, this ain't going to be an April Fool's joke. Anyways, if you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "AMI labs",
@@ -225,7 +5030,7 @@
    "start": 1000,
    "end": 1053,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Yan Lun, who was previously the chief AI scientist at Meta, announced his new startup, which is called AMI Labs, which stands for advanced machine intelligence. The crazy thing is he's already raised over $1 billion. Now, their goal is to build world models as an alternative path to today's large language models. In fact, Lun has always been vocal against simply scaling large language models. He argues that LLMs alone cannot deliver human level reasoning and planning and that's why he's focusing on building world models instead. And you know the most interesting thing I found from this article is not that he created a new startup but that the CEO is called Leon. So it's Lacun and Leun. That's the most interesting thing I got from this article. Also this week Google introduces some really cool AI features"
   },
   {
    "name": "ShotVerse",
@@ -235,7 +5040,7 @@
    "start": 1582,
    "end": 1691,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week we have a super useful AI called Shotverse, and this can generate multi-shot videos with smooth prolooking camera movements. So here are some sample generations. This is actually just one generation, but as you can see, it's like cutting from scene to scene quite seamlessly. Or here's another example. Again, you can see that it's cutting from scene to scene quite seamlessly. The character remains consistent across these scenes. And this looks a lot more cinematic as if this was straight from a drama or movie. And then here's another example. Again, this is just one generation. And the woman looks consistent across these shots. And then here's another example for your reference. Again, this looks very cinematic as if it was straight from some drama. Now, in terms of camera control, here they're comparing this new Shotverse with other competitors. And you can see Shotverse just looks way better and more cinematic. And then here is another comparison with other competitors like Hollow Scene and Multi-Shot Master. Both of these are able to generate the same scene, but using different shots. But as you can see, this new shot verse just looks a lot better and more consistent. Now, the reason why this is so good is because they used real cinematic data, as you can see on the right, to train this model. If you add in synthetic or basically AI generated videos, then it actually hurts the quality quite a bit. Now, there are a ton of examples on this page. In the interest of time, I'm not going to go over everything, but if you scroll up to the top here, they have released a GitHub repo. And here it says that the code will be released after the paper has been accepted. And this includes the models and inference code as well as the data set and the training code. So they plan to like fully open source this which is great. Anyways, if you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "DiagDistill",
@@ -245,7 +5050,7 @@
    "start": 1691,
    "end": 1834,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week we have a new way to speed up your video generations by like over 270 times. That's an insane speed up. So this is called diagonal distillation. And here are a few examples. First, here is one example. And as you can see, it's able to stream this out in just a second. As soon as you enter a prompt and press start generation, like in just a second, the generation is already streamed on the right. Pretty crazy. And the video quality is actually decent. Like everything looks quite coherent and consistent. All right, so here it says our model can generate a 5-second video in just 2.6 seconds while maintaining comparable quality. And this equates to like a 270 times speed up over the baseline model. Almost twice the prior state-of-the-art acceleration, which is only 140 times. So here are some comparisons where the base model is one 2.1. And here are two other acceleration techniques called cosvid and self-forcing. And then on the right is this new one, diagill. And you know, the quality is pretty good. It's pretty similar to just the base model without any acceleration. Here's another example for your reference. You can see that it's a lot more consistent and detailed than the other acceleration methods. Now, the awesome thing is this can even do long video generation. So, as you can see, this video is like 45 seconds long. And if you compare this with the other acceleration methods like self-forcing or covid, the quality and consistency of those start to deteriorate quite a bit. But as you can see with this new diag still method, the car remains fairly the same across this entire generation. This can even do videos of up to 5 minutes. The generation quality remains consistent the entire time. So here's an example of a 5-minute video. I'm going to speed this up. And as you can see, the dude remains consistent throughout the video. Now, if you scroll up to the top of the page, the awesome thing is they've released the code to this already. So if you click here, it takes you to their GitHub repo. And down here, it contains all the instructions on how to download and run this locally on your computer. Notice that here it says they tested this on an Nvidia GPU with at least 24 GB of VRAM plus 64 GB of RAM. Other hardware setups could work, but has not been tested. So, they haven't mentioned like the minimum requirement. Anyways, if you're interested in reading"
   },
   {
    "name": "MobileGS",
@@ -255,7 +5060,7 @@
    "start": 1834,
    "end": 1911,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Next up, this AI is pretty cool. It's called Mobile GS and this allows you to view or render 3D scenes with Gausian splatting just on your phone as you can see here. So here's their demo. This works right on a phone and as you can see from the frames per second this can run on well over 120 frames per second in real time just on a Snapdragon 8 Gen 3 phone. Now if you run this with a GPU then it gets even crazier. You can render this at a,000 frames per second. Now, they've basically shrunk this model down to only 4.8 megabytes while preserving the same quality, which is incredibly impressive. Now, if you compare this with another 3D model viewer called 3DGS, notice that the quality is pretty much the same, even though this Mobile GS is like way smaller and way more efficient. Here are some other comparisons for your reference. And again, it's really hard to notice any degradation in quality. The awesome thing is they've released this already. So, if you click on this code button and you scroll down a bit here, you can see they released this code yesterday and here are the setup instructions on how to install and run this locally on just your phone. Anyways, if you're interested in reading further, I'll link to this main page in"
   },
   {
    "name": "Nemotron 3 Super",
@@ -265,7 +5070,7 @@
    "start": 1911,
    "end": 2028,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Nvidia releases their best agentic language model yet called Neotron 3 Super. This is an open- source model and here are the specs. This is a mixture of experts models. So think of it as like a team of AIs working together to help you solve a problem. This is quite large at 120 billion parameters, but when you use it, only 12 billion parameters are active. So it's quite efficient. Plus, the awesome thing is this has a context window of a million tokens. This is how much you can fit into your prompt at once. And a million tokens is one of the highest in the industry. You can fit like 700,000 words or entire code bases or thousands of pages of documents in a single prompt at once. Now if you compare Neotron with other open- source competitors such as GPTO OSS and Quen 3.5 122 billion. So these are like similarsized models. You can see that Neotron on average outperforms the rest across all these different benchmarks including instruction following math coding science and also agentic capabilities. And then for long context, you can see that it performs very well. Now, these are just their self-reported benchmarks. If you look at this leaderboard from artificial analysis and you rank all the open-source models, you can see that Neotron 3 Super is still all the way down here. So, it still underperforms the top open source models out there like Quen 3.5, Kimate 2.5, as well as GLM5. But nevertheless, this is fully open weights. Plus, they've also released the data sets to this. So, you can access everything on hugging face or through Nvidia Nim. Now, at 120 billion parameters, this is quite a large model. So, it's 128 GB in size. You won't be able to fit this on a consumer GPU. You're going to need to link multiple GPUs together or maybe use a DGX Spark. But anyways, if you're interested in reading further, I'll link to this main"
   },
   {
    "name": "EffectMaker",
@@ -275,7 +5080,7 @@
    "start": 2028,
    "end": 2107,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Tencent Hunen drops a really cool AI called effect maker. Essentially, this can copy and apply VFX from one video onto a new video. Here are some examples. For example, let's say you have this original video where you get these glowing angel wings. Well, you can take this effect and apply it to a target image. And here is the resulting video. Pretty cool. Or here's another pretty creepy effect where the guy's face turns into a robot. Well, we can apply this effect to this new character. And here's our result. Here's a really strange effect where we have this massive pizza dropped on top of this girl. Well, we can copy this same effect and apply it to a new character and it also drops a giant pizza on her like this. Here's another effect of this guy breathing this blue smoke. Well, we can apply it to this new character. And here's our result. Anyways, there are a ton of examples on this page. In the interest of time, I'm not going to go over everything, but as you can see, this is a really useful tool if you see an existing video and you want to copy that effect over to a new generation. Now, if you scroll up to the top of the page here, it says that the code and the training data set are coming soon, which is fantastic. For now, if you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "TADA",
@@ -285,7 +5090,7 @@
    "start": 2107,
    "end": 2298,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "All right, next up, we have this new open- source texttospech generator called Tada. All right. So, here's what the hugging face space looks like. It's pretty easy to use. This is like a standard voice cloner and text to speech generator. So, here is where we would enter someone's voice to clone. Let's play this original voice first. >> She's like painting all over his face. Like all over his face, like the cheeks, the forehead, the the nose, everything. Like if he wakes up, man, he will have like a >> All right, so just 10 seconds of this audio and then let's get this voice to speak out this transcript. Let's press generate and see what we get. Now, as you can see, this is quite fast. It's probably going to finish in like less than 30 seconds. All right, here's our result. H I wonder what that cookie tastes like. It looks like it has some kind of uh sea salt or something on top. Oh, and what is that over there? Is that a vintage camera collection? That is so cool. So, what exactly is it that you do for a living? Again, I remember you mentioning something about tech, but I'd love to hear the specifics. It sounds like a a pretty unique gig. I'm always fascinated by people who have these niche careers that you don't hear about every day. How did you even get started in that field? Was it something you always wanted to do, or did you just kind of stumble into it? I'm genuinely curious because it seems like you need a really specific set of skills to make that work. Tell me everything. >> So, as you can hear, this sounds super natural as if it's just a regular person talking. It doesn't really sound robotic or AI. Plus, it sounds exactly like the reference voice. This is incredibly good at voice cloning. Now, here are some benchmark scores for your reference. In terms of hallucination rate, like mispronouncing words or skipping words, you can see that it has a crazy score of zero. So, it seems like it doesn't hallucinate at all. And then in terms of naturalness, you can see that it even beats index TDS or fire red TDS. It's still a bit below Vibe Voice from Microsoft, which is really good. I already did a full tutorial on Viveoice. So, just search Vibe Voice on my channel to check it out. Now, Tada is insanely fast. So, here's the time it takes to synthesize 1 second of audio. And as you can see, this is way faster than all the other competitors. And in terms of"
   },
   {
    "name": "FishAudio S2",
@@ -295,7 +5100,7 @@
    "start": 2298,
    "end": 2413,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Another open- source model called Fish Audio S2. This is also incredibly powerful. The awesome thing is you can add tags directly in your transcript. So this includes things like pausing, emphasis, laughing, inhaling, chuckling, whispering, screaming, shouting, etc. All right, so let's try this out. First, let's input the transcript. So it's going to be this. Let's add in some tags like inhale, emphasis, pause, and then you can also optionally choose to upload a voice to clone. I'm going to use the same sample that was used in the previous TADA text to speech. So, let me play you the first few seconds of this. >> She's like painting all over his face. Like all over his face, like the cheeks, the forehead, the the nose, everything. Like if he wakes up, man. >> All right. So, we also need to input the transcript of this. So, let me paste this in really quickly. And that's pretty much it. Let's press generate. All right. And here's our result. So the key to effective noise reduction is um understanding signal processing at a fundamental level. >> So it's not bad. You can see that he is inhaling over here. He does kind of emphasize the word key and then he is pausing here. It's hit or miss at times but on average it's pretty good. The awesome thing is they've open sourced this. So if you click on this GitHub repo and you scroll down a bit here, it contains all the instructions on how to set this up on your computer. So the model is called S2 Pro. And if you click on this hugging face link, this is quite large. So the total size of all these files are roughly 11 GB in size. Definitely a lot larger than the previous Tada TDX, but the advantage of this is that you can add all these tags within the transcript to control exactly how you want the speaker to speak out the transcript. Anyways, if you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Loger",
@@ -305,7 +5110,7 @@
    "start": 2413,
    "end": 2517,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "All right, next up, this is also really cool. So, this is from Google Deepmind and this is called logger or loader, I guess, which stands for long context geometric reconstruction. And this basically turns very long videos into accurate 3D models without losing track of the thousands of frames in the video. So all you need to do is input a really long video stream and it would output a very clean 3D reconstruction of the scene. As you can see from some of these examples, these basically use gausian splats. Now it's not perfect and it can only fill in the data of where you filmed. For the other places, it remains blank, but still very impressive nonetheless. So, here are some visual examples of scenes for your reference. Here you can see the path of the camera like this. And it's able to basically detect everything that it sees from the video and reconstruct a 3D render of the scene like this. And then here are some other examples of scenes where it's able to detect the camera motion and also render out everything that it sees in this coherent 3D space. Here are some benchmarks for your reference. And then at the top here, you can see like the number of frames of the video as well as the distance the camera moved. So for example, this first video is like 4,500 frames and the camera moved 3.7 km. Now these values are basically the error rate. So the lower the value, the better and more accurate it is. So across all 10 of these videos, you can see that for loader, it has on average the lowest error rate, which means it's the most accurate. Now, for now, this is all the information we have. There's no technical paper or GitHub repo, but if you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "BrandFusion",
@@ -315,7 +5120,7 @@
    "start": 2517,
    "end": 2688,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Next up, I think this might be the future of advertising. So, this is called Brand Fusion, and this basically allows you to seamlessly integrate ads within videos, and you can use this framework on any video generator, including Vio, Sora, Cling, Juan, and more. So, here's how it works. Now, in a simplest sense, this brand Fusion takes your original prompt and just reformats it to inject various elements from the advertiser. For example, instead of just this person working at a modern office desk, after plugging it through brand Fusion, now it injects the prompt with a ton of different Apple devices such as iPad, using an Apple Pencil, including a MacBook Pro, etc., etc. And here's the final video. So, you can see this person is indeed using an Apple Pencil on an iPad. Plus, it has a MacBook Pro in the background. Or here's an example of a Coca-Cola commercial. So, the original prompt is just a group of friends having a barbecue. But after plugging it through this brand fusion, now it injects the prompt with a ton of different Coca-Cola elements. And then afterwards, here is the final generation. This does turn into more of a Coca-Cola ad with a ton of Coca-Cola products within the video. Or here's an IKEA example. Here's the original prompt, just someone decorating her new apartment. And then here, this brand fusion agent basically does research on some IKEA products. And then it injects all these IKEA products into the prompt. And here's our results. It even includes a nice IKEA box. Plus, you know, all this furniture is also from IKEA. Or here's a cool Starbucks example. Again, here's the original prompt, but Brand Fusion spices this up by adding a ton of Starbucks elements in the video. And here's what we get from that. Pretty cool. Now, how this works is actually pretty cool. You can think of this as like an automated marketing agency where it would have a ton of these different brands and sponsors in its knowledge base. And then afterwards, the user would enter a prompt to generate a certain video. And this would automatically be plugged through this brand selection agent to select the most suitable brand that can be placed within this video from its brand knowledge base. And then afterwards it goes through this strategy generation agent plus prompt rewriting agent plus critic agent which work together to enhance the original prompt with the sponsored"
   }
  ]
 }

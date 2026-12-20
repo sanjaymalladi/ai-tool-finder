@@ -64,8 +64,2293 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/ZqRtR6Z2U6U/hqdefault.jpg",
  "view_count": 109698,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "The AI that you and I use every day,"
+  ],
+  [
+   2.2,
+   "including Chat GPT and Gemini, they live"
+  ],
+  [
+   5.3,
+   "in code like this. For example, here's"
+  ],
+  [
+   7.9,
+   "the Python code for a transformer model."
+  ],
+  [
+   10.2,
+   "And this code lives in a silicon chip,"
+  ],
+  [
+   12.4,
+   "specifically a GPU or many GPUs in a"
+  ],
+  [
+   15.2,
+   "data center like this. But here's a"
+  ],
+  [
+   17.5,
+   "problem. These silicon chips are"
+  ],
+  [
+   19.6,
+   "starting to run out of room. You see,"
+  ],
+  [
+   21.6,
+   "transistors inside modern chips are"
+  ],
+  [
+   23.7,
+   "already just a few nanometers wide, and"
+  ],
+  [
+   26.1,
+   "they can't really get physically smaller"
+  ],
+  [
+   28.2,
+   "or more efficient. So we're hitting a"
+  ],
+  [
+   30.0,
+   "hard limit. But here's a wild idea."
+  ],
+  [
+   32.6,
+   "Instead of using silicon chips, what if"
+  ],
+  [
+   34.8,
+   "we ran chips powered by living human"
+  ],
+  [
+   37.2,
+   "brain cells? That sounds pretty crazy or"
+  ],
+  [
+   39.4,
+   "sci-fi to some of you, but researchers"
+  ],
+  [
+   41.7,
+   "have already recently built this. They"
+  ],
+  [
+   43.8,
+   "built a chip powered by living human"
+  ],
+  [
+   46.4,
+   "neurons and even taught it to play the"
+  ],
+  [
+   48.1,
+   "video game Doom. Now, this is much"
+  ],
+  [
+   50.4,
+   "bigger than just playing video games."
+  ],
+  [
+   52.3,
+   "These living brain chips could power the"
+  ],
+  [
+   55.0,
+   "future of AI. They're way more energy"
+  ],
+  [
+   57.5,
+   "efficient, they learn way faster, and"
+  ],
+  [
+   60.0,
+   "they're also way better at controlling"
+  ],
+  [
+   62.1,
+   "robots in the real world. So in this"
+  ],
+  [
+   64.4,
+   "video, we're going to go over the exact"
+  ],
+  [
+   66.4,
+   "details of this chip, how they got it to"
+  ],
+  [
+   68.6,
+   "play Doom, and what this means for the"
+  ],
+  [
+   70.5,
+   "future of AI. As always, I'm going to"
+  ],
+  [
+   72.6,
+   "break this down into simple terms so"
+  ],
+  [
+   74.3,
+   "that even your grandma can understand."
+  ],
+  [
+   76.4,
+   "Let's jump right in. Now, at first"
+  ],
+  [
+   78.6,
+   "glance, the idea of living brain chips"
+  ],
+  [
+   81.3,
+   "feels like pure sci-fi horror, but in a"
+  ],
+  [
+   83.4,
+   "strange way, it's actually the next"
+  ],
+  [
+   85.6,
+   "logical step. You see, current AI"
+  ],
+  [
+   87.6,
+   "systems are designed from neural"
+  ],
+  [
+   89.5,
+   "networks, which are actually inspired by"
+  ],
+  [
+   92.1,
+   "the brain. Our brains, for example, are"
+  ],
+  [
+   94.3,
+   "also made up of biological neurons,"
+  ],
+  [
+   96.6,
+   "which form a huge interconnected"
+  ],
+  [
+   98.7,
+   "network. But there are key differences"
+  ],
+  [
+   100.8,
+   "between AI systems and our brain. AI"
+  ],
+  [
+   103.4,
+   "runs on software, which run on GPUs, and"
+  ],
+  [
+   107.0,
+   "this is already quite inefficient. Plus,"
+  ],
+  [
+   109.3,
+   "they are very rigid and deterministic."
+  ],
+  [
+   111.5,
+   "Think of billions of transistors firing"
+  ],
+  [
+   113.6,
+   "on and off in very predictable ways. But"
+  ],
+  [
+   116.5,
+   "biological neurons, like our brains, are"
+  ],
+  [
+   119.3,
+   "very different. They're dynamic. They"
+  ],
+  [
+   121.8,
+   "can reorganize themselves and they can"
+  ],
+  [
+   123.5,
+   "adapt and learn new things. Plus, they"
+  ],
+  [
+   125.7,
+   "use way less energy than GPUs, which"
+  ],
+  [
+   128.2,
+   "I'll talk about later in the video. So,"
+  ],
+  [
+   130.2,
+   "researchers at Cortical Labs decided to"
+  ],
+  [
+   132.8,
+   "take a very different approach. Instead"
+  ],
+  [
+   135.0,
+   "of just making neural networks in"
+  ],
+  [
+   137.0,
+   "software, what if we used real neurons?"
+  ],
+  [
+   140.0,
+   "Well, last week they did just that."
+  ],
+  [
+   142.6,
+   "Plus, they got it to successfully play"
+  ],
+  [
+   144.9,
+   "the video game Doom. But, before we talk"
+  ],
+  [
+   146.9,
+   "about this, we have to go back to an"
+  ],
+  [
+   148.5,
+   "earlier prototype that led to all of"
+  ],
+  [
+   150.7,
+   "this. And that system was known as"
+  ],
+  [
+   153.1,
+   "Dishbrain. This is their original"
+  ],
+  [
+   155.0,
+   "proof-of-concept developed around 2021"
+  ],
+  [
+   157.6,
+   "and 2022. In that experiment,"
+  ],
+  [
+   159.8,
+   "researchers showed that clusters of"
+  ],
+  [
+   162.0,
+   "human and mouse neurons could actually"
+  ],
+  [
+   164.2,
+   "learn to play a simple arcade game,"
+  ],
+  [
+   166.4,
+   "Pong, which was already a pretty wild"
+  ],
+  [
+   168.6,
+   "result. But, Dishbrain was still very"
+  ],
+  [
+   171.5,
+   "much a research prototype. It required a"
+  ],
+  [
+   174.0,
+   "massive neural culture, up to 1 million"
+  ],
+  [
+   176.9,
+   "neurons. And even with that many cells,"
+  ],
+  [
+   179.5,
+   "the training process was extremely slow."
+  ],
+  [
+   182.3,
+   "It took researchers roughly 18 months"
+  ],
+  [
+   184.9,
+   "before the system showed any reliable"
+  ],
+  [
+   187.0,
+   "learning behavior. Plus, it could only"
+  ],
+  [
+   189.2,
+   "play Pong, which is a relatively simple"
+  ],
+  [
+   191.5,
+   "game to learn. And the chip didn't"
+  ],
+  [
+   193.3,
+   "really survive very well. It struggled"
+  ],
+  [
+   195.5,
+   "with what they call capacitance issues."
+  ],
+  [
+   198.1,
+   "You see, when you get it to play Pong or"
+  ],
+  [
+   200.0,
+   "get it to do other stuff, you're"
+  ],
+  [
+   201.3,
+   "basically sending electric signals to"
+  ],
+  [
+   203.6,
+   "these neural cells. If the signals"
+  ],
+  [
+   205.6,
+   "aren't carefully balanced, the cells can"
+  ],
+  [
+   207.5,
+   "become overstimulated. In extreme cases,"
+  ],
+  [
+   210.2,
+   "this causes something called"
+  ],
+  [
+   211.6,
+   "excitotoxicity, where the neurons are"
+  ],
+  [
+   214.2,
+   "basically shocked to death. So, it was"
+  ],
+  [
+   216.5,
+   "quite a sad experiment, to be honest."
+  ],
+  [
+   218.5,
+   "Dishbrain was a decent prototype, but it"
+  ],
+  [
+   220.9,
+   "had many flaws. The entire thing needed"
+  ],
+  [
+   223.6,
+   "a serious redesign. And that brings us"
+  ],
+  [
+   226.3,
+   "to their latest system called CL1, which"
+  ],
+  [
+   229.7,
+   "is way better. One of the biggest"
+  ],
+  [
+   231.6,
+   "changes is the scale of the neural"
+  ],
+  [
+   233.8,
+   "network itself. DishBrain required"
+  ],
+  [
+   236.4,
+   "almost 1 million neurons to function,"
+  ],
+  [
+   238.6,
+   "but the CL1 reduced that way down to"
+  ],
+  [
+   241.1,
+   "just 200,000 neurons while still"
+  ],
+  [
+   243.6,
+   "maintaining stable learning behavior."
+  ],
+  [
+   246.1,
+   "That's a huge improvement in efficiency."
+  ],
+  [
+   248.7,
+   "Now, the real innovation isn't just the"
+  ],
+  [
+   251.0,
+   "neuron count. It's keeping the thing"
+  ],
+  [
+   253.0,
+   "alive. You see, in the human body, our"
+  ],
+  [
+   255.4,
+   "brain cells survive because they're"
+  ],
+  [
+   256.9,
+   "supported by entire biological systems."
+  ],
+  [
+   259.6,
+   "Our body helps deliver nutrients and"
+  ],
+  [
+   261.6,
+   "oxygen to it, plus it also helps get rid"
+  ],
+  [
+   263.7,
+   "of waste and carbon dioxide. Now, inside"
+  ],
+  [
+   266.2,
+   "a computer, none of this exists. So, we"
+  ],
+  [
+   268.9,
+   "also need to artificially create all"
+  ],
+  [
+   271.5,
+   "these life-supporting processes. We need"
+  ],
+  [
+   273.8,
+   "a way to constantly feed the neurons"
+  ],
+  [
+   276.0,
+   "nutrients and oxygen and a way to remove"
+  ],
+  [
+   278.8,
+   "and filter out its waste. So, they"
+  ],
+  [
+   280.8,
+   "designed something called a microfluidic"
+  ],
+  [
+   282.8,
+   "perfusion circuit. Think of it as like a"
+  ],
+  [
+   285.0,
+   "tiny automated plumbing system which"
+  ],
+  [
+   287.3,
+   "constantly delivers a nutrient-rich"
+  ],
+  [
+   290.0,
+   "liquid to the neurons. This liquid acts"
+  ],
+  [
+   292.6,
+   "like a synthetic bloodstream delivering"
+  ],
+  [
+   294.8,
+   "glucose and other nutrients the neurons"
+  ],
+  [
+   297.0,
+   "need to function and stay alive. But,"
+  ],
+  [
+   299.1,
+   "just as important is the other half of"
+  ],
+  [
+   300.9,
+   "the process, which is removing its poop."
+  ],
+  [
+   303.2,
+   "As neurons function, they also produce"
+  ],
+  [
+   305.2,
+   "waste, and if this waste builds up in"
+  ],
+  [
+   307.5,
+   "the fluid around them, it can quickly"
+  ],
+  [
+   309.3,
+   "become toxic and actually kill the"
+  ],
+  [
+   311.3,
+   "neurons. So, the CL1 also has a"
+  ],
+  [
+   314.0,
+   "microscopic filtration system that, as"
+  ],
+  [
+   316.8,
+   "the name implies, constantly filters out"
+  ],
+  [
+   319.1,
+   "waste produced by the neurons. You can"
+  ],
+  [
+   321.2,
+   "think of it as performing the same job"
+  ],
+  [
+   323.1,
+   "as a kidney. Now, there's even more you"
+  ],
+  [
+   325.1,
+   "need to do to keep the cells alive."
+  ],
+  [
+   327.1,
+   "Temperature control has to be very"
+  ],
+  [
+   329.2,
+   "precise. So, the system has to keep"
+  ],
+  [
+   331.3,
+   "everything at exactly 37° C, which is"
+  ],
+  [
+   334.9,
+   "standard human body temperature. Even"
+  ],
+  [
+   336.9,
+   "small changes in the temperature can"
+  ],
+  [
+   338.7,
+   "mess up the neurons' function. Next, the"
+  ],
+  [
+   340.6,
+   "neurons also need to breathe. Neurons"
+  ],
+  [
+   343.0,
+   "consume oxygen, and they produce carbon"
+  ],
+  [
+   345.0,
+   "dioxide just like all the other cells in"
+  ],
+  [
+   347.4,
+   "your body. So, to manage this, the CL1"
+  ],
+  [
+   350.0,
+   "also introduces an automated gas mixing"
+  ],
+  [
+   352.4,
+   "system that carefully regulates the"
+  ],
+  [
+   354.4,
+   "oxygen and carbon dioxide in the"
+  ],
+  [
+   356.5,
+   "chamber. So, with all these systems"
+  ],
+  [
+   358.6,
+   "working together, nutrient delivery,"
+  ],
+  [
+   361.1,
+   "waste filtration, temperature"
+  ],
+  [
+   362.6,
+   "regulation, and gas control, the CL1 can"
+  ],
+  [
+   366.0,
+   "keep its neurons alive and functioning"
+  ],
+  [
+   368.2,
+   "for up to 6 months. Still quite short in"
+  ],
+  [
+   370.9,
+   "my opinion, but much better than the"
+  ],
+  [
+   372.6,
+   "earlier prototype Dishbrain. What's even"
+  ],
+  [
+   374.9,
+   "more impressive is the actual form"
+  ],
+  [
+   377.2,
+   "factor. So, the CL1 looks like this."
+  ],
+  [
+   380.1,
+   "It's completely self-contained. The"
+  ],
+  [
+   382.2,
+   "pumps, the gas reservoirs, the heating,"
+  ],
+  [
+   384.7,
+   "the computer interfaces, they're all"
+  ],
+  [
+   386.5,
+   "housed in this thing. You don't need to"
+  ],
+  [
+   388.5,
+   "hook up a separate external computer or"
+  ],
+  [
+   390.7,
+   "some massive life support system. The"
+  ],
+  [
+   393.0,
+   "entire thing is pretty small and it's"
+  ],
+  [
+   394.6,
+   "designed to fit in a standard server"
+  ],
+  [
+   396.9,
+   "rack, just like any normal computer"
+  ],
+  [
+   399.0,
+   "server. So, maybe in the future, instead"
+  ],
+  [
+   401.6,
+   "of walking into a data center with a ton"
+  ],
+  [
+   403.8,
+   "of GPUs, imagine seeing rows and rows of"
+  ],
+  [
+   406.8,
+   "these with living neurons powering the"
+  ],
+  [
+   409.4,
+   "top AI models. It sounds wild, but it"
+  ],
+  [
+   412.3,
+   "might actually be closer to reality than"
+  ],
+  [
+   414.8,
+   "you'd expect. By now, you probably have"
+  ],
+  [
+   417.0,
+   "a burning question in your head. Where"
+  ],
+  [
+   419.0,
+   "do they get these living human brain"
+  ],
+  [
+   420.9,
+   "cells? Well, they actually killed some"
+  ],
+  [
+   423.0,
+   "humans and harvested their brains and"
+  ],
+  [
+   424.7,
+   "extracted the brain cells."
+  ],
+  [
+   426.5,
+   "No, I'm just kidding. Fortunately, no"
+  ],
+  [
+   428.3,
+   "humans were harmed in this process. The"
+  ],
+  [
+   430.5,
+   "brain cells are created in the lab using"
+  ],
+  [
+   433.1,
+   "a technique that won a Nobel Prize. So,"
+  ],
+  [
+   435.2,
+   "it's called human induced pluripotent"
+  ],
+  [
+   437.6,
+   "stem cells, or iPSCs for short. In"
+  ],
+  [
+   440.4,
+   "simple terms, it begins with a"
+  ],
+  [
+   442.2,
+   "non-invasive cellular donation from a"
+  ],
+  [
+   444.7,
+   "human, just like a skin swab or a blood"
+  ],
+  [
+   447.2,
+   "draw. Now, from this, you get completely"
+  ],
+  [
+   449.7,
+   "normal skin cells or blood cells. These"
+  ],
+  [
+   452.5,
+   "are fully mature cells that already have"
+  ],
+  [
+   454.6,
+   "a role in the body, but scientists"
+  ],
+  [
+   456.8,
+   "discovered something interesting. When"
+  ],
+  [
+   458.2,
+   "you expose these cells to some"
+  ],
+  [
+   460.2,
+   "biochemical signals, especially"
+  ],
+  [
+   462.0,
+   "transcription factors, you actually get"
+  ],
+  [
+   464.4,
+   "to reprogram the cell. These chemical"
+  ],
+  [
+   466.7,
+   "signals erase the cell's memory and"
+  ],
+  [
+   469.1,
+   "reset it back to being a stem cell. It's"
+  ],
+  [
+   472.1,
+   "like turning the cell into a blank"
+  ],
+  [
+   473.7,
+   "slate. Specifically, this is called an"
+  ],
+  [
+   475.8,
+   "induced pluripotent stem cell. And now"
+  ],
+  [
+   478.4,
+   "you can reprogram this stem cell into"
+  ],
+  [
+   481.2,
+   "any type of cell you want. Heart cells,"
+  ],
+  [
+   483.2,
+   "liver cells, muscle cells, or in our"
+  ],
+  [
+   485.3,
+   "case, neurons. So in a nutshell, that"
+  ],
+  [
+   488.0,
+   "explains how they actually sourced these"
+  ],
+  [
+   490.4,
+   "living human brain cells. Okay, now that"
+  ],
+  [
+   492.4,
+   "we have the brain cells, how exactly do"
+  ],
+  [
+   494.0,
+   "we arrange them on this chip? They"
+  ],
+  [
+   496.3,
+   "aren't just floating randomly in this"
+  ],
+  [
+   498.2,
+   "container, right? Instead, they're"
+  ],
+  [
+   499.9,
+   "carefully placed into what is called a"
+  ],
+  [
+   501.9,
+   "2D monolayer. Basically, a very thin"
+  ],
+  [
+   504.8,
+   "sheet of cells arranged in a single flat"
+  ],
+  [
+   507.7,
+   "layer. And this layer of neurons is then"
+  ],
+  [
+   510.2,
+   "grown directly on top of a specialized"
+  ],
+  [
+   512.6,
+   "silicon interface known as a"
+  ],
+  [
+   514.5,
+   "high-density microelectrode array, or"
+  ],
+  [
+   517.2,
+   "HDMEA. And this is where live cells and"
+  ],
+  [
+   520.6,
+   "computer meet. This array is made of a"
+  ],
+  [
+   523.0,
+   "substrate of glass and metal, and then"
+  ],
+  [
+   524.8,
+   "embedded within it are microscopic"
+  ],
+  [
+   527.2,
+   "electrodes. Because the neurons are"
+  ],
+  [
+   529.2,
+   "grown flat across the surface, they end"
+  ],
+  [
+   531.7,
+   "up directly touching these electrodes."
+  ],
+  [
+   534.0,
+   "In other words, the living cells are"
+  ],
+  [
+   535.5,
+   "literally touching the hardware. And"
+  ],
+  [
+   537.8,
+   "that allows this chip to function as a"
+  ],
+  [
+   539.8,
+   "two-way communication device. First, it"
+  ],
+  [
+   542.5,
+   "can stimulate the neurons. So the system"
+  ],
+  [
+   544.8,
+   "can send electrical pulses to activate"
+  ],
+  [
+   547.6,
+   "certain regions of this living neural"
+  ],
+  [
+   549.7,
+   "network. But it can also do the"
+  ],
+  [
+   551.2,
+   "opposite. It can record natural"
+  ],
+  [
+   553.3,
+   "electrical activity from the neurons"
+  ],
+  [
+   555.4,
+   "themselves. Whenever a neuron fires, it"
+  ],
+  [
+   557.6,
+   "produces a tiny electric signal, and the"
+  ],
+  [
+   560.0,
+   "HDMEA can detect these spikes with"
+  ],
+  [
+   563.0,
+   "extremely high precision. It captures"
+  ],
+  [
+   564.8,
+   "changes in voltage at sub-millisecond"
+  ],
+  [
+   567.4,
+   "resolution. And this is what turns this"
+  ],
+  [
+   569.6,
+   "dish of cells into an actual interactive"
+  ],
+  [
+   572.3,
+   "computational system. If you want to go"
+  ],
+  [
+   574.5,
+   "beyond chatbots and actually get real"
+  ],
+  [
+   576.8,
+   "work done with AI, you need to check out"
+  ],
+  [
+   579.1,
+   "Manas, the sponsor of this video. Manas"
+  ],
+  [
+   581.9,
+   "isn't just another AI chatbot. It's a"
+  ],
+  [
+   583.9,
+   "proactive AI agent designed to deliver"
+  ],
+  [
+   586.6,
+   "real tangible results. Manas understands"
+  ],
+  [
+   589.4,
+   "your goal, plans the steps, and then"
+  ],
+  [
+   591.4,
+   "executes the entire task all"
+  ],
+  [
+   593.2,
+   "autonomously. Here are some insane"
+  ],
+  [
+   595.1,
+   "examples. I can upload this earnings"
+  ],
+  [
+   597.6,
+   "report from Google and then ask Manas to"
+  ],
+  [
+   600.1,
+   "turn this into a professional"
+  ],
+  [
+   601.6,
+   "presentation. Manas autonomously"
+  ],
+  [
+   603.8,
+   "analyzes the attached PDF and extracts"
+  ],
+  [
+   606.4,
+   "relevant information and then"
+  ],
+  [
+   607.7,
+   "autonomously prepares, designs, and"
+  ],
+  [
+   610.0,
+   "generates the entire presentation for"
+  ],
+  [
+   612.1,
+   "me. And here's what I got. This looks"
+  ],
+  [
+   614.1,
+   "incredibly professional, all the data is"
+  ],
+  [
+   616.3,
+   "correct, and this can already be used as"
+  ],
+  [
+   618.8,
+   "the actual presentation. Very"
+  ],
+  [
+   620.4,
+   "impressive. Or here's another example. I"
+  ],
+  [
+   622.5,
+   "can upload this image of a very complex"
+  ],
+  [
+   624.7,
+   "taxonomy tree and get Manas to turn this"
+  ],
+  [
+   626.9,
+   "into an interactive graph. And"
+  ],
+  [
+   628.9,
+   "afterwards, here is what I got."
+  ],
+  [
+   630.8,
+   "Everything is interactive and I can move"
+  ],
+  [
+   633.0,
+   "stuff around. What makes Manas different"
+  ],
+  [
+   635.6,
+   "is that it can take action. It can"
+  ],
+  [
+   637.4,
+   "autonomously browse the web, write and"
+  ],
+  [
+   639.8,
+   "run code, create files, and interact"
+  ],
+  [
+   642.4,
+   "with tools all autonomously. My favorite"
+  ],
+  [
+   644.9,
+   "part is you can connect to different"
+  ],
+  [
+   647.3,
+   "platforms like Gmail, Google Drive,"
+  ],
+  [
+   650.0,
+   "GitHub, Slack, Notion, and more. This"
+  ],
+  [
+   652.8,
+   "allows me to easily pass my existing"
+  ],
+  [
+   655.2,
+   "files, folders, and media into Manas, so"
+  ],
+  [
+   657.8,
+   "I don't have to click between different"
+  ],
+  [
+   659.3,
+   "pages and then copy and paste files"
+  ],
+  [
+   661.1,
+   "myself. Whether you're building"
+  ],
+  [
+   662.7,
+   "projects, creating content, doing"
+  ],
+  [
+   664.7,
+   "research, or automating complex"
+  ],
+  [
+   666.8,
+   "workflows, Manas AI feels like having an"
+  ],
+  [
+   670.0,
+   "extra operator on your team instead of"
+  ],
+  [
+   672.2,
+   "another chat window. If you want AI that"
+  ],
+  [
+   674.5,
+   "actually does things, definitely check"
+  ],
+  [
+   676.8,
+   "out Manas. Click my link in the"
+  ],
+  [
+   678.9,
+   "description below to get 1,000 free"
+  ],
+  [
+   681.2,
+   "credits. Now, to understand the scale of"
+  ],
+  [
+   683.8,
+   "what's happening here, it helps to"
+  ],
+  [
+   685.6,
+   "compare neuron counts. You see, the"
+  ],
+  [
+   688.1,
+   "human brain contains roughly 86 billion"
+  ],
+  [
+   691.1,
+   "neurons, whereas a fruit fly has roughly"
+  ],
+  [
+   694.1,
+   "100,000 neurons. But even this fly brain"
+  ],
+  [
+   697.4,
+   "is capable of an insane amount of stuff."
+  ],
+  [
+   700.1,
+   "It can fly, walk, explore environments,"
+  ],
+  [
+   702.7,
+   "find food, clean itself, avoid"
+  ],
+  [
+   704.6,
+   "predators, and more. Now, the C elegans"
+  ],
+  [
+   707.1,
+   "system has around 200 neurons, double"
+  ],
+  [
+   710.6,
+   "what a fruit fly has. So, this is"
+  ],
+  [
+   712.8,
+   "roughly comparable to the brain of a"
+  ],
+  [
+   714.8,
+   "complex insect. And they managed to get"
+  ],
+  [
+   717.2,
+   "this to do something fairly complicated."
+  ],
+  [
+   719.9,
+   "Playing a 3D first-person shooter game."
+  ],
+  [
+   722.7,
+   "But this leads us to the next obvious"
+  ],
+  [
+   724.8,
+   "question, which is that neurons don't"
+  ],
+  [
+   726.7,
+   "have eyes. They don't have hands. They"
+  ],
+  [
+   728.6,
+   "don't have a controller. How exactly"
+  ],
+  [
+   730.6,
+   "does this cluster of brain cells play"
+  ],
+  [
+   732.8,
+   "the game Doom? The answer is that the"
+  ],
+  [
+   735.4,
+   "entire game has to be translated into"
+  ],
+  [
+   738.0,
+   "language the nervous system understands."
+  ],
+  [
+   740.5,
+   "In other words, the game has to be"
+  ],
+  [
+   742.0,
+   "turned into electric signals. So, let's"
+  ],
+  [
+   744.4,
+   "track how this works step-by-step."
+  ],
+  [
+   746.4,
+   "First, the system runs the visual"
+  ],
+  [
+   748.4,
+   "gameplay data through an encoder. It"
+  ],
+  [
+   750.8,
+   "uses a technique called ray casting,"
+  ],
+  [
+   752.7,
+   "which helps detect the geometry of the"
+  ],
+  [
+   754.8,
+   "environment, including where the walls"
+  ],
+  [
+   756.6,
+   "and enemies are. So, it creates a highly"
+  ],
+  [
+   759.0,
+   "simplified 3D map of the game"
+  ],
+  [
+   761.0,
+   "environment. Next, it has to turn this"
+  ],
+  [
+   763.5,
+   "geometric data into electric pulses that"
+  ],
+  [
+   766.9,
+   "neurons can understand. So, how does it"
+  ],
+  [
+   769.0,
+   "do that? Well, the encoder actually"
+  ],
+  [
+   770.9,
+   "varies the frequency, amplitude, and"
+  ],
+  [
+   773.2,
+   "timing of the electric pulses to"
+  ],
+  [
+   775.4,
+   "represent different elements of the"
+  ],
+  [
+   777.4,
+   "gameplay. The pulses are then sent to"
+  ],
+  [
+   779.6,
+   "certain electrodes touching the brain"
+  ],
+  [
+   781.4,
+   "cells to stimulate them. This is a very"
+  ],
+  [
+   783.8,
+   "rough example, but you can think of it"
+  ],
+  [
+   785.6,
+   "like this. If an enemy appears on the"
+  ],
+  [
+   788.0,
+   "left side of the screen, the system"
+  ],
+  [
+   790.1,
+   "might stimulate electrodes that are"
+  ],
+  [
+   791.8,
+   "touching the left side of the neural"
+  ],
+  [
+   793.6,
+   "network. If the player hits a wall, a"
+  ],
+  [
+   795.6,
+   "different pattern of pulses might"
+  ],
+  [
+   797.3,
+   "activate different regions of this"
+  ],
+  [
+   799.1,
+   "neural network. So, a wall feels like"
+  ],
+  [
+   801.5,
+   "one type of zap, an enemy feels like"
+  ],
+  [
+   803.4,
+   "another type of zap, killing an enemy,"
+  ],
+  [
+   805.4,
+   "losing, getting shot might feel like"
+  ],
+  [
+   807.3,
+   "another type of zap. And once the"
+  ],
+  [
+   809.2,
+   "neurons receive the signals, they can"
+  ],
+  [
+   811.6,
+   "react by firing back. Remember, this"
+  ],
+  [
+   814.2,
+   "HD-MEA continuously records this firing"
+  ],
+  [
+   817.5,
+   "activity up to 40,000 times per second."
+  ],
+  [
+   820.6,
+   "Now, the final step is translating this"
+  ],
+  [
+   823.0,
+   "neural activity back into game controls."
+  ],
+  [
+   826.3,
+   "So, they use a decoder to basically turn"
+  ],
+  [
+   828.7,
+   "the electric signals from the neurons"
+  ],
+  [
+   830.7,
+   "into specific commands in the game. For"
+  ],
+  [
+   833.0,
+   "example, one firing pattern might mean"
+  ],
+  [
+   835.5,
+   "turn right, another one might mean to"
+  ],
+  [
+   837.4,
+   "move forward, and another one might mean"
+  ],
+  [
+   839.4,
+   "to shoot. This entire process happens"
+  ],
+  [
+   841.7,
+   "extremely fast. The gameplay is"
+  ],
+  [
+   844.0,
+   "analyzed, converted into electric"
+  ],
+  [
+   845.9,
+   "signals, injected into the neural"
+  ],
+  [
+   847.9,
+   "network, and the cells process this, and"
+  ],
+  [
+   849.8,
+   "then send back its electric signals,"
+  ],
+  [
+   852.2,
+   "which are then decoded back into"
+  ],
+  [
+   853.6,
+   "commands, and then sent to the game"
+  ],
+  [
+   855.5,
+   "engine, all in fractions of a"
+  ],
+  [
+   857.4,
+   "millisecond. It's a seamless loop"
+  ],
+  [
+   859.3,
+   "between biology and software. We now"
+  ],
+  [
+   861.9,
+   "have a living neural network made of"
+  ],
+  [
+   864.2,
+   "living human brain cells interacting"
+  ],
+  [
+   866.5,
+   "with a video game. At this point, you"
+  ],
+  [
+   868.4,
+   "should be able to understand the"
+  ],
+  [
+   869.4,
+   "communication system, but that alone"
+  ],
+  [
+   871.7,
+   "doesn't explain learning. Just because"
+  ],
+  [
+   874.3,
+   "the neurons can interact with the game"
+  ],
+  [
+   875.9,
+   "doesn't mean it'll actually try to play"
+  ],
+  [
+   878.0,
+   "and win the game. Without some kind of"
+  ],
+  [
+   880.2,
+   "incentive, the neurons could just fire"
+  ],
+  [
+   882.4,
+   "randomly or do whatever it wants. So,"
+  ],
+  [
+   884.8,
+   "the challenge becomes how do we motivate"
+  ],
+  [
+   887.0,
+   "a dish of neurons to actually learn?"
+  ],
+  [
+   889.6,
+   "Inside a living brain, learning is"
+  ],
+  [
+   892.0,
+   "usually driven by chemical rewards. For"
+  ],
+  [
+   894.4,
+   "example, when you do something"
+  ],
+  [
+   895.8,
+   "beneficial, the brain releases stuff"
+  ],
+  [
+   898.0,
+   "like dopamine, which reinforces that"
+  ],
+  [
+   900.3,
+   "behavior. Or when you do something"
+  ],
+  [
+   902.2,
+   "harmful, you feel pain, and the brain"
+  ],
+  [
+   904.9,
+   "can learn not to do that again. But a"
+  ],
+  [
+   907.1,
+   "dish of neurons doesn't have any of"
+  ],
+  [
+   909.0,
+   "this. There's no dopamine system, no"
+  ],
+  [
+   911.2,
+   "hormones, no pain. So, the researchers"
+  ],
+  [
+   913.6,
+   "need to design a completely different"
+  ],
+  [
+   915.6,
+   "training method. It's based on something"
+  ],
+  [
+   917.4,
+   "called the free energy principle. This"
+  ],
+  [
+   919.6,
+   "suggests that biological systems, from"
+  ],
+  [
+   922.2,
+   "simple cells up to entire brains, try to"
+  ],
+  [
+   925.2,
+   "minimize surprise. Living systems prefer"
+  ],
+  [
+   927.8,
+   "environments that are predictable and"
+  ],
+  [
+   929.5,
+   "stable. And conversely, they don't like"
+  ],
+  [
+   931.2,
+   "things to be chaotic or unpredictable,"
+  ],
+  [
+   933.4,
+   "or else they would feel stressed. So,"
+  ],
+  [
+   935.3,
+   "the researchers came up with a brilliant"
+  ],
+  [
+   937.2,
+   "way to use this idea to motivate"
+  ],
+  [
+   939.7,
+   "neurons. Whenever it does a useful"
+  ],
+  [
+   942.2,
+   "action in the game, like moving through"
+  ],
+  [
+   944.0,
+   "a corridor correctly or killing an"
+  ],
+  [
+   945.9,
+   "enemy, the system delivers a smooth,"
+  ],
+  [
+   948.5,
+   "predictable electrical signal. From the"
+  ],
+  [
+   950.7,
+   "neurons' perspective, this signal is"
+  ],
+  [
+   952.7,
+   "stable and organized, which is what they"
+  ],
+  [
+   954.7,
+   "prefer. But if they make a bad decision,"
+  ],
+  [
+   957.0,
+   "like running into a wall or getting"
+  ],
+  [
+   958.7,
+   "shot, the system sends the opposite"
+  ],
+  [
+   960.7,
+   "signal. It blasts the neurons with"
+  ],
+  [
+   962.7,
+   "chaotic electric noise, which they"
+  ],
+  [
+   964.9,
+   "absolutely hate. And the only way they"
+  ],
+  [
+   967.2,
+   "can reduce that chaos is by changing"
+  ],
+  [
+   969.7,
+   "itself. The neurons can change how they"
+  ],
+  [
+   972.0,
+   "fire or even rewire their own"
+  ],
+  [
+   974.0,
+   "connections. And this is how a living"
+  ],
+  [
+   976.0,
+   "system of brain cells learns to adapt"
+  ],
+  [
+   978.7,
+   "and play Doom properly. It's a brilliant"
+  ],
+  [
+   981.0,
+   "idea, and it's pretty incredible to"
+  ],
+  [
+   982.8,
+   "watch, but let's be clear here. These"
+  ],
+  [
+   984.8,
+   "neurons aren't exactly eSports"
+  ],
+  [
+   986.9,
+   "champions. In fact, the gameplay is"
+  ],
+  [
+   989.0,
+   "pretty rough. It's kind of like a baby"
+  ],
+  [
+   990.9,
+   "or an insect trying to make sense of"
+  ],
+  [
+   992.6,
+   "this new 3D game, which it has never"
+  ],
+  [
+   994.8,
+   "seen before. But the real achievement"
+  ],
+  [
+   996.7,
+   "isn't how it can play video games. This"
+  ],
+  [
+   999.2,
+   "signifies something way bigger. You see,"
+  ],
+  [
+   1001.8,
+   "this living neural chip can learn"
+  ],
+  [
+   1003.8,
+   "incredibly fast. Within just a few hours"
+  ],
+  [
+   1006.3,
+   "of exposure, the neural network begins"
+  ],
+  [
+   1008.4,
+   "adapting to the rules of the game. It"
+  ],
+  [
+   1010.4,
+   "starts forming patterns, reacting to the"
+  ],
+  [
+   1012.8,
+   "environment, and gradually improving its"
+  ],
+  [
+   1015.1,
+   "responses. If you compare this with"
+  ],
+  [
+   1017.2,
+   "modern AI models, they take way longer"
+  ],
+  [
+   1019.8,
+   "to train. They usually need millions of"
+  ],
+  [
+   1022.1,
+   "training iterations and tons of training"
+  ],
+  [
+   1024.3,
+   "data before they start performing well."
+  ],
+  [
+   1027.0,
+   "So, using living neurons in chips could"
+  ],
+  [
+   1029.3,
+   "be a way for AI to learn way faster."
+  ],
+  [
+   1032.0,
+   "Now, in addition to learning speed,"
+  ],
+  [
+   1033.7,
+   "here's something even more important:"
+  ],
+  [
+   1035.8,
+   "energy. Modern AI models require huge"
+  ],
+  [
+   1038.5,
+   "amounts of energy. For example, training"
+  ],
+  [
+   1040.5,
+   "GPT-3 required like almost 1,300"
+  ],
+  [
+   1043.6,
+   "megawatt hours of electricity. That's"
+  ],
+  [
+   1046.1,
+   "enough to power a small town for an"
+  ],
+  [
+   1048.1,
+   "entire year. And that's just the"
+  ],
+  [
+   1049.9,
+   "training phase. Every time you use"
+  ],
+  [
+   1052.1,
+   "ChatGPT or Gemini, the data centers"
+  ],
+  [
+   1054.7,
+   "powering these models also consume"
+  ],
+  [
+   1056.7,
+   "substantial power. Because of AI, data"
+  ],
+  [
+   1059.6,
+   "centers are already approaching the"
+  ],
+  [
+   1061.4,
+   "limits of city power grids nearby."
+  ],
+  [
+   1063.9,
+   "There's just not enough power to sustain"
+  ],
+  [
+   1066.0,
+   "this. And that's why the top AI labs are"
+  ],
+  [
+   1068.0,
+   "like racing to build massive new data"
+  ],
+  [
+   1070.2,
+   "centers around the world. Because as we"
+  ],
+  [
+   1072.3,
+   "scale up AI, it requires way more"
+  ],
+  [
+   1074.6,
+   "compute and way more power. But what if"
+  ],
+  [
+   1077.0,
+   "we used living neurons instead of"
+  ],
+  [
+   1079.0,
+   "silicon GPUs? You see, the human brain"
+  ],
+  [
+   1081.9,
+   "can do so much stuff. It's capable of"
+  ],
+  [
+   1084.7,
+   "seeing, smelling, talking, language,"
+  ],
+  [
+   1086.9,
+   "reasoning, thinking, running, jumping,"
+  ],
+  [
+   1089.3,
+   "dancing, riding a bike, driving a car,"
+  ],
+  [
+   1091.9,
+   "etc. Yet, your brain runs on only 20"
+  ],
+  [
+   1095.0,
+   "watts of power, less energy than a"
+  ],
+  [
+   1097.6,
+   "normal light bulb. So, biological neural"
+  ],
+  [
+   1100.5,
+   "networks are incredibly efficient. If we"
+  ],
+  [
+   1103.3,
+   "apply this into the chips that power AI,"
+  ],
+  [
+   1106.6,
+   "it's going to save us a lot of energy."
+  ],
+  [
+   1108.8,
+   "Finally, here's another huge reason why"
+  ],
+  [
+   1111.1,
+   "these brain chips are such a big deal."
+  ],
+  [
+   1113.4,
+   "And this brings us to something called"
+  ],
+  [
+   1115.3,
+   "the Moravec's paradox. This is the"
+  ],
+  [
+   1117.6,
+   "observation that tasks which humans find"
+  ],
+  [
+   1120.0,
+   "difficult, like playing chess, are"
+  ],
+  [
+   1121.8,
+   "actually quite easy for computers. And"
+  ],
+  [
+   1124.1,
+   "the reverse is also true. Tasks that"
+  ],
+  [
+   1126.3,
+   "humans find easy, like walking or riding"
+  ],
+  [
+   1128.8,
+   "a bike or picking up a fragile object,"
+  ],
+  [
+   1131.1,
+   "are extremely hard for robots. The"
+  ],
+  [
+   1133.3,
+   "reason is that real-world environments"
+  ],
+  [
+   1135.6,
+   "are messy and unpredictable. Robots have"
+  ],
+  [
+   1138.3,
+   "to calculate a ton of stuff in real"
+  ],
+  [
+   1140.3,
+   "time, like force, friction, balance,"
+  ],
+  [
+   1142.7,
+   "motion, and a ton of other stuff using"
+  ],
+  [
+   1144.6,
+   "their algorithms. But biological"
+  ],
+  [
+   1146.7,
+   "systems, our brains or just living"
+  ],
+  [
+   1149.0,
+   "neural cells, have already evolved to"
+  ],
+  [
+   1151.5,
+   "deal with these unpredictable"
+  ],
+  [
+   1153.1,
+   "environments in real life. So, they're"
+  ],
+  [
+   1155.4,
+   "incredibly good at handling physical"
+  ],
+  [
+   1157.7,
+   "motion. So, with these living neuron"
+  ],
+  [
+   1159.7,
+   "chips, there's also a huge potential for"
+  ],
+  [
+   1162.2,
+   "them to be used in robotics or other"
+  ],
+  [
+   1164.2,
+   "physical AI systems. Finally, it's"
+  ],
+  [
+   1166.6,
+   "important to also bring up ethics into"
+  ],
+  [
+   1168.6,
+   "the discussion. Current AI models just"
+  ],
+  [
+   1170.9,
+   "live in software code and silicon chips,"
+  ],
+  [
+   1173.6,
+   "so they might not be conscious or"
+  ],
+  [
+   1175.1,
+   "sentient, although this is also a gray"
+  ],
+  [
+   1177.2,
+   "area. But, what about the chip we're"
+  ],
+  [
+   1179.4,
+   "talking about today? This uses real"
+  ],
+  [
+   1182.2,
+   "living human brain cells. So, in this"
+  ],
+  [
+   1184.5,
+   "case, is it conscious or sentient? Is it"
+  ],
+  [
+   1187.2,
+   "ethical to constantly zap these living"
+  ],
+  [
+   1190.2,
+   "neurons to play video games or force it"
+  ],
+  [
+   1192.4,
+   "to answer your prompt? That's where we"
+  ],
+  [
+   1194.0,
+   "kind of start to get into sci-fi horror"
+  ],
+  [
+   1196.7,
+   "territory. Is this a form of digital"
+  ],
+  [
+   1198.8,
+   "torture? Are they suffering in a"
+  ],
+  [
+   1200.7,
+   "never-ending simulation? According to"
+  ],
+  [
+   1202.8,
+   "the researchers at Cortical Labs, the"
+  ],
+  [
+   1204.9,
+   "CL1 chip should not be conscious or"
+  ],
+  [
+   1207.2,
+   "sentient because it's way too small."
+  ],
+  [
+   1209.1,
+   "They argue that a real brain isn't just"
+  ],
+  [
+   1211.3,
+   "a collection of neurons. It's very"
+  ],
+  [
+   1213.2,
+   "complex system with specialized"
+  ],
+  [
+   1215.4,
+   "structures. We have a central nervous"
+  ],
+  [
+   1217.1,
+   "system, sensory organs, and other"
+  ],
+  [
+   1219.1,
+   "systems responsible for things like"
+  ],
+  [
+   1221.1,
+   "emotion, memory, awareness, and pain."
+  ],
+  [
+   1223.6,
+   "None of that exists in these cultures,"
+  ],
+  [
+   1225.7,
+   "and therefore, they claim that it's not"
+  ],
+  [
+   1228.5,
+   "conscious or sentient. But, what happens"
+  ],
+  [
+   1230.9,
+   "if you scale this up to data centers?"
+  ],
+  [
+   1233.0,
+   "Imagine rows and rows of these living"
+  ],
+  [
+   1235.4,
+   "brain chips hooked up together in a"
+  ],
+  [
+   1237.5,
+   "massive data center. In that case, would"
+  ],
+  [
+   1239.8,
+   "it be big or complex enough to be"
+  ],
+  [
+   1242.1,
+   "considered conscious? And if so, would"
+  ],
+  [
+   1244.4,
+   "it then be considered unethical? Let me"
+  ],
+  [
+   1246.6,
+   "know in the comments what you think."
+  ],
+  [
+   1248.6,
+   "Anyways, we covered a lot of ground"
+  ],
+  [
+   1250.4,
+   "today. Hopefully, it was easy to"
+  ],
+  [
+   1252.2,
+   "understand, and hopefully, you learned"
+  ],
+  [
+   1253.9,
+   "something interesting from this. As"
+  ],
+  [
+   1255.9,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1258.2,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1261.0,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1263.1,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1265.1,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1267.4,
+   "just so much happening in the world of"
+  ],
+  [
+   1269.3,
+   "AI every week, I can't possibly cover"
+  ],
+  [
+   1271.7,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1274.2,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1276.5,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1279.1,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1281.4,
+   "that will be in the description below."
+  ],
+  [
+   1283.4,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1285.5,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "The Matrix is coming",
@@ -73,7 +2358,7 @@
    "start": 0,
    "end": 1287,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "The AI that you and I use every day, including Chat GPT and Gemini, they live in code like this. For example, here's the Python code for a transformer model. And this code lives in a silicon chip, specifically a GPU or many GPUs in a data center like this. But here's a problem. These silicon chips are starting to run out of room. You see, transistors inside modern chips are already just a few nanometers wide, and they can't really get physically smaller or more efficient. So we're hitting a hard limit. But here's a wild idea. Instead of using silicon chips, what if we ran chips powered by living human brain cells? That sounds pretty crazy or sci-fi to some of you, but researchers have already recently built this. They built a chip powered by living human neurons and even taught it to play the video game Doom. Now, this is much bigger than just playing video games. These living brain chips could power the future of AI. They're way more energy efficient, they learn way faster, and they're also way better at controlling robots in the real world. So in this video, we're going to go over the exact details of this chip, how they got it to play Doom, and what this means for the future of AI. As always, I'm going to break this down into simple terms so that even your grandma can understand. Let's jump right in. Now, at first glance, the idea of living brain chips feels like pure sci-fi horror, but in a strange way, it's actually the next logical step. You see, current AI systems are designed from neural networks, which are actually inspired by the brain. Our brains, for example, are also made up of biological neurons, which form a huge interconnected network. But there are key differences between AI systems and our brain. AI runs on software, which run on GPUs, and this is already quite inefficient. Plus, they are very rigid and deterministic. Think of billions of transistors firing on and off in very predictable ways. But biological neurons, like our brains, are very different. They're dynamic. They can reorganize themselves and they can adapt and learn new things. Plus, they use way less energy than GPUs, which I'll talk about later in the video. So, researchers at Cortical Labs decided to take a very different approach. Instead of just making neural networks in software, what if we used real neurons? Well, last week they did just that. Plus, they got it to successfully play"
   }
  ]
 }

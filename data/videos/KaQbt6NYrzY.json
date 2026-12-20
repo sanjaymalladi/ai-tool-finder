@@ -119,8 +119,3269 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/KaQbt6NYrzY/hqdefault.jpg",
  "view_count": 221660,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "This is now the best open-source video"
+  ],
+  [
+   2.5,
+   "generator with audio built in. It's"
+  ],
+  [
+   4.8,
+   "called LTX 2.3 and this is blazing fast."
+  ],
+  [
+   8.3,
+   "It can run on low VRAM, plus it can"
+  ],
+  [
+   10.4,
+   "generate up to 20 seconds of video and"
+  ],
+  [
+   12.2,
+   "up to 4K in resolution. So, in this"
+  ],
+  [
+   14.9,
+   "video, I'm going to show you some"
+  ],
+  [
+   16.2,
+   "personal demos and compare it with the"
+  ],
+  [
+   18.2,
+   "previous version. Plus, of course, I'm"
+  ],
+  [
+   19.8,
+   "going to show you how to install this"
+  ],
+  [
+   22.3,
+   "locally on your computer so you can run"
+  ],
+  [
+   24.7,
+   "it for free and unlimited times offline,"
+  ],
+  [
+   27.2,
+   "even if you have low VRAM. Let's jump"
+  ],
+  [
+   29.7,
+   "right in. First of all, here's a brief"
+  ],
+  [
+   31.8,
+   "background on the state of open-source"
+  ],
+  [
+   34.1,
+   "AI video generation. So far, the only"
+  ],
+  [
+   36.4,
+   "good quality model that can generate"
+  ],
+  [
+   38.6,
+   "video with audio natively baked in was"
+  ],
+  [
+   41.4,
+   "LTX2, which was already pretty good. But"
+  ],
+  [
+   44.0,
+   "a few days ago, they just released LTX"
+  ],
+  [
+   46.7,
+   "2.3, which is quite a significant"
+  ],
+  [
+   49.4,
+   "upgrade. They claim that it has much"
+  ],
+  [
+   51.5,
+   "better motion consistency and prompt"
+  ],
+  [
+   53.7,
+   "understanding and audio quality compared"
+  ],
+  [
+   56.3,
+   "to version 2. Plus, it has new"
+  ],
+  [
+   58.4,
+   "capabilities like first frame, last"
+  ],
+  [
+   60.4,
+   "frame, as well as vertical formats. Now,"
+  ],
+  [
+   62.8,
+   "is this really true? Here are some of my"
+  ],
+  [
+   64.7,
+   "personal tests comparing the previous"
+  ],
+  [
+   67.2,
+   "version 2 with this latest 2.3. So, for"
+  ],
+  [
+   70.4,
+   "my first prompt, I put \"They are"
+  ],
+  [
+   72.1,
+   "fighting intensely, high action, fast"
+  ],
+  [
+   74.3,
+   "movements, shaky camera, intense and"
+  ],
+  [
+   76.2,
+   "cinematic\" and I uploaded this image as"
+  ],
+  [
+   78.9,
+   "the start frame. First, here's the"
+  ],
+  [
+   80.3,
+   "generation from the older LTX2."
+  ],
+  [
+   88.4,
+   ">> [screaming]"
+  ],
+  [
+   90.2,
+   ">> As you can see, there's a lot more noise"
+  ],
+  [
+   92.2,
+   "and distortions and inconsistencies with"
+  ],
+  [
+   94.8,
+   "these high-moving scenes. Sometimes the"
+  ],
+  [
+   97.1,
+   "limbs and the hands are messed up,"
+  ],
+  [
+   98.4,
+   "sometimes the faces are messed up. It's"
+  ],
+  [
+   100.4,
+   "just not very consistent. And then here"
+  ],
+  [
+   102.3,
+   "we have the newer LTX 2.3."
+  ],
+  [
+   113.1,
+   "Now, as you can see, it's a lot more"
+  ],
+  [
+   114.8,
+   "coherent. We get considerably less"
+  ],
+  [
+   117.2,
+   "warping, especially with the faces and"
+  ],
+  [
+   119.8,
+   "the hands and the limbs as they move"
+  ],
+  [
+   121.7,
+   "around. If you play this in slow motion"
+  ],
+  [
+   123.9,
+   "or you freeze some of the frames, then"
+  ],
+  [
+   125.5,
+   "you can still see some slight noise and"
+  ],
+  [
+   127.9,
+   "distortions, but it's a lot less"
+  ],
+  [
+   129.7,
+   "noticeable compared to the previous"
+  ],
+  [
+   131.6,
+   "version. All right, here's my next"
+  ],
+  [
+   133.4,
+   "prompt. Instead of image to video, this"
+  ],
+  [
+   135.1,
+   "is just going to be a simple text to"
+  ],
+  [
+   136.8,
+   "video example. A group of ninjas"
+  ],
+  [
+   138.6,
+   "ambushing a heavily armored samurai in a"
+  ],
+  [
+   141.0,
+   "bamboo forest with swift sword strikes,"
+  ],
+  [
+   143.3,
+   "acrobatic flips, and leaves swirling in"
+  ],
+  [
+   145.4,
+   "the wind. And here's what I got from the"
+  ],
+  [
+   147.2,
+   "older LTX 2."
+  ],
+  [
+   156.5,
+   "Again, with these high action scenes,"
+  ],
+  [
+   158.2,
+   "the older version 2 is very"
+  ],
+  [
+   160.3,
+   "inconsistent. It can't really do a sword"
+  ],
+  [
+   162.4,
+   "fight very well, so the samurai isn't"
+  ],
+  [
+   164.6,
+   "even striking in the right direction."
+  ],
+  [
+   166.4,
+   "He's just swinging the sword randomly."
+  ],
+  [
+   168.4,
+   "And again, we get a lot of warping and"
+  ],
+  [
+   170.3,
+   "distortions around the edges of the"
+  ],
+  [
+   172.2,
+   "characters, especially their limbs. And"
+  ],
+  [
+   174.4,
+   "then here's what we got from LTX 2.3."
+  ],
+  [
+   185.1,
+   "This looks a lot more physically correct"
+  ],
+  [
+   187.0,
+   "in terms of an actual sword fight. The"
+  ],
+  [
+   188.7,
+   "dude is actually swinging in the right"
+  ],
+  [
+   190.4,
+   "direction. He is trying to fight off"
+  ],
+  [
+   192.5,
+   "these two ninjas, and everything just"
+  ],
+  [
+   194.3,
+   "looks slightly more coherent. All right,"
+  ],
+  [
+   196.7,
+   "next we got to test out the famous Will"
+  ],
+  [
+   198.9,
+   "Smith prompt. So, I'm going to upload a"
+  ],
+  [
+   200.9,
+   "photo of Will Smith eating spaghetti."
+  ],
+  [
+   203.0,
+   "For the prompt, let's write he says,"
+  ],
+  [
+   205.0,
+   "\"Bro, there's no need to test this"
+  ],
+  [
+   206.3,
+   "prompt anymore.\" while eating spaghetti."
+  ],
+  [
+   208.1,
+   "Then massive explosions occur in the"
+  ],
+  [
+   210.2,
+   "background. Here's what I got from the"
+  ],
+  [
+   211.8,
+   "older version 2. Bro, there's no need to"
+  ],
+  [
+   215.0,
+   "test this prompt anymore."
+  ],
+  [
+   221.1,
+   "So, interestingly, it added a British"
+  ],
+  [
+   222.6,
+   "accent to him. He can speak out the"
+  ],
+  [
+   224.1,
+   "dialogue and eat the spaghetti fine, but"
+  ],
+  [
+   226.1,
+   "the main problem I have with this is the"
+  ],
+  [
+   227.9,
+   "audio of the explosion sounds really"
+  ],
+  [
+   229.8,
+   "bad. It just sounds like some static"
+  ],
+  [
+   231.5,
+   "noise, and that's one of the main issues"
+  ],
+  [
+   233.6,
+   "with LTX is it can't generate these more"
+  ],
+  [
+   236.4,
+   "dramatic audio effects very cleanly."
+  ],
+  [
+   238.7,
+   "Anyways, here's the generation from the"
+  ],
+  [
+   240.3,
+   "newer 2.3."
+  ],
+  [
+   243.7,
+   "Bro, there's no need to test this prompt"
+  ],
+  [
+   245.4,
+   "anymore."
+  ],
+  [
+   249.8,
+   "He can talk and eat just fine, but the"
+  ],
+  [
+   251.6,
+   "difference of this one is that the"
+  ],
+  [
+   253.7,
+   "explosions look more natural, plus the"
+  ],
+  [
+   256.4,
+   "audio does sound a bit cleaner. We still"
+  ],
+  [
+   258.9,
+   "get some remnants of that static noise,"
+  ],
+  [
+   261.2,
+   "but it does sound a lot better than the"
+  ],
+  [
+   263.5,
+   "previous version. All right, next let's"
+  ],
+  [
+   265.3,
+   "test out an anime example, and let's"
+  ],
+  [
+   267.5,
+   "also add in some dialogue to see if they"
+  ],
+  [
+   269.7,
+   "can speak Japanese. So, I'm going to"
+  ],
+  [
+   271.8,
+   "upload this image, and then for the"
+  ],
+  [
+   273.4,
+   "prompt, I'm going to write the guy says"
+  ],
+  [
+   274.9,
+   "this and the girl says this. Now, here's"
+  ],
+  [
+   277.2,
+   "what we got from the older LTX 2."
+  ],
+  [
+   287.7,
+   "It did not pronounce the Japanese"
+  ],
+  [
+   289.3,
+   "correctly, plus it kind of messed up"
+  ],
+  [
+   291.3,
+   "their mouths and faces. Their mouths"
+  ],
+  [
+   293.4,
+   "look really weird, but anyways, here is"
+  ],
+  [
+   295.5,
+   "the generation from the newer 2.3."
+  ],
+  [
+   305.9,
+   "It was able to make them pronounce the"
+  ],
+  [
+   307.6,
+   "Japanese correctly, and the lip sync"
+  ],
+  [
+   309.8,
+   "looks a lot better when they're"
+  ],
+  [
+   311.5,
+   "speaking. You can clearly see that LTX"
+  ],
+  [
+   313.7,
+   "2.3 is a lot more capable and"
+  ],
+  [
+   316.1,
+   "consistent. All right, next let's also"
+  ],
+  [
+   318.3,
+   "test if it can generate a group of"
+  ],
+  [
+   319.9,
+   "people singing and dancing consistently."
+  ],
+  [
+   322.5,
+   "So, here I'm going to upload this photo,"
+  ],
+  [
+   324.6,
+   "and then for the prompt, I'm going to"
+  ],
+  [
+   325.7,
+   "put a K-pop group singing and dancing on"
+  ],
+  [
+   328.2,
+   "stage, upbeat Korean pop song. First of"
+  ],
+  [
+   330.8,
+   "all, here is what I got from LTX 2."
+  ],
+  [
+   337.3,
+   ">> [music and singing]"
+  ],
+  [
+   341.6,
+   ">> It's not bad. It could kind of generate"
+  ],
+  [
+   344.0,
+   "a Korean pop song, but again, the"
+  ],
+  [
+   345.8,
+   "problem with LTX 2 is if we have a high"
+  ],
+  [
+   348.2,
+   "action scene with a ton of movement,"
+  ],
+  [
+   350.2,
+   "then we do get some considerable warping"
+  ],
+  [
+   353.5,
+   "and inconsistencies, especially with the"
+  ],
+  [
+   355.5,
+   "faces and the hands, as you can see"
+  ],
+  [
+   357.8,
+   "here. Now, here's the generation from"
+  ],
+  [
+   359.6,
+   "LTX 2.3."
+  ],
+  [
+   362.2,
+   ">> [singing]"
+  ],
+  [
+   362.9,
+   "[music]"
+  ],
+  [
+   369.1,
+   ">> So, I hope you can see a noticeable"
+  ],
+  [
+   370.8,
+   "difference. It's a lot more consistent,"
+  ],
+  [
+   372.9,
+   "especially with the faces and the limbs"
+  ],
+  [
+   375.1,
+   "and the edges of the characters compared"
+  ],
+  [
+   376.9,
+   "to the previous version. And it's also"
+  ],
+  [
+   378.6,
+   "able to kind of generate a K-pop"
+  ],
+  [
+   380.6,
+   "sounding song. So, if you're looking to"
+  ],
+  [
+   382.4,
+   "generate these high action scenes with a"
+  ],
+  [
+   384.2,
+   "ton of different characters or different"
+  ],
+  [
+   385.9,
+   "elements, then definitely this latest"
+  ],
+  [
+   388.0,
+   "version 2.3 is a lot more coherent and"
+  ],
+  [
+   390.8,
+   "consistent. All right, next up, let's"
+  ],
+  [
+   392.8,
+   "see if it can generate someone singing"
+  ],
+  [
+   394.8,
+   "opera. So, I'm going to upload this"
+  ],
+  [
+   397.1,
+   "image and then let's write she is"
+  ],
+  [
+   399.2,
+   "singing opera passionately with string"
+  ],
+  [
+   401.7,
+   "orchestra music in the background."
+  ],
+  [
+   403.3,
+   "Here's what we got from LTX2."
+  ],
+  [
+   412.0,
+   ">> [singing]"
+  ],
+  [
+   413.5,
+   ">> It's not bad, she is able to sing opera,"
+  ],
+  [
+   416.5,
+   "but here is LTX 2.3."
+  ],
+  [
+   424.4,
+   ">> [music]"
+  ],
+  [
+   427.5,
+   ">> This one is a hard call, they're both"
+  ],
+  [
+   429.1,
+   "pretty good. I would say the one from"
+  ],
+  [
+   431.3,
+   "LTX 2.3 is singing a lot more"
+  ],
+  [
+   433.6,
+   "expressively and passionately. Let me"
+  ],
+  [
+   435.8,
+   "know in the comments what you think."
+  ],
+  [
+   437.4,
+   "Next, let's also test out some anatomy"
+  ],
+  [
+   440.0,
+   "and physics. So, here we have a gymnast"
+  ],
+  [
+   442.2,
+   "doing a flip on a balance beam. First,"
+  ],
+  [
+   444.2,
+   "here is the generation from LTX2."
+  ],
+  [
+   455.2,
+   "You can see this looks absolutely awful."
+  ],
+  [
+   457.3,
+   "It has all of the classic flaws of the"
+  ],
+  [
+   460.0,
+   "older generation of video models. She"
+  ],
+  [
+   462.4,
+   "has extra limbs, sometimes her head is"
+  ],
+  [
+   464.6,
+   "in the wrong direction. This looks"
+  ],
+  [
+   466.3,
+   "pretty awful. Now, here's the generation"
+  ],
+  [
+   467.9,
+   "from the newer 2.3."
+  ],
+  [
+   477.6,
+   "As you can see, this looks a lot"
+  ],
+  [
+   479.4,
+   "cleaner. It's still not perfect,"
+  ],
+  [
+   481.2,
+   "especially if you slow down the shot and"
+  ],
+  [
+   484.1,
+   "you view it frame by frame, but overall,"
+  ],
+  [
+   486.3,
+   "it contains way fewer errors compared to"
+  ],
+  [
+   488.8,
+   "LTX 2. And then here's another example."
+  ],
+  [
+   491.8,
+   "Here the prompt is a young figure skater"
+  ],
+  [
+   493.8,
+   "gracefully ice skating on a frozen river"
+  ],
+  [
+   496.2,
+   "that winds through a snowy mountainous"
+  ],
+  [
+   498.2,
+   "canyon. The camera follows her dynamic"
+  ],
+  [
+   500.4,
+   "movements as she skates and twirls, fast"
+  ],
+  [
+   502.9,
+   "tracking shot, high action. Here's what"
+  ],
+  [
+   504.9,
+   "we got from LTX 2, and again, this looks"
+  ],
+  [
+   507.3,
+   "absolutely awful. Sometimes her body is"
+  ],
+  [
+   509.7,
+   "just facing in the wrong direction as"
+  ],
+  [
+   511.4,
+   "she spins, so everything is just"
+  ],
+  [
+   513.3,
+   "anatomically incorrect. And then here we"
+  ],
+  [
+   515.5,
+   "have the newer LTX 2.3."
+  ],
+  [
+   526.2,
+   "This is way more coherent and"
+  ],
+  [
+   528.0,
+   "anatomically accurate. All right, next,"
+  ],
+  [
+   530.0,
+   "let's also test my classic prompt, a"
+  ],
+  [
+   532.6,
+   "princess wearing a glittery white dress."
+  ],
+  [
+   534.9,
+   "She's running away from a massive red"
+  ],
+  [
+   536.7,
+   "dragon with glowing red eyes, 3D Disney"
+  ],
+  [
+   539.4,
+   "Pixar style, high action, and fast"
+  ],
+  [
+   541.7,
+   "movements. Now, here's the generation"
+  ],
+  [
+   543.4,
+   "from the previous LTX 2, which is"
+  ],
+  [
+   545.2,
+   "already really good."
+  ],
+  [
+   550.2,
+   ">> [crying]"
+  ],
+  [
+   554.6,
+   ">> This is one of the best generations from"
+  ],
+  [
+   556.6,
+   "an open source model I've seen so far."
+  ],
+  [
+   558.7,
+   "Now, let's see if LTX 2.3 can make it"
+  ],
+  [
+   561.7,
+   "even better."
+  ],
+  [
+   565.9,
+   ">> [snorts]"
+  ],
+  [
+   566.6,
+   "[sighs and gasps]"
+  ],
+  [
+   570.5,
+   ">> So, that's the generation from LTX 2.3."
+  ],
+  [
+   572.8,
+   "Honestly, both of them are very good."
+  ],
+  [
+   575.2,
+   "Let me know in the comments what you"
+  ],
+  [
+   576.3,
+   "think. And then finally, let's also test"
+  ],
+  [
+   578.8,
+   "how good it is at following camera"
+  ],
+  [
+   580.6,
+   "movements as well as rendering text. So,"
+  ],
+  [
+   584.0,
+   "we have this prompt, the camera pushes"
+  ],
+  [
+   586.0,
+   "in towards the couple kissing, the man"
+  ],
+  [
+   587.9,
+   "is in a black suit, the woman is wearing"
+  ],
+  [
+   590.0,
+   "a red dress, then tilts up to show the"
+  ],
+  [
+   592.0,
+   "sky and overlay text, and they lived"
+  ],
+  [
+   594.1,
+   "happily ever after. Here is what I got"
+  ],
+  [
+   596.3,
+   "from LTX 2. As you can see, the camera"
+  ],
+  [
+   598.8,
+   "isn't really pushing in towards the"
+  ],
+  [
+   601.0,
+   "couple as they kiss and then tilting up."
+  ],
+  [
+   603.7,
+   "It's not as good as following the camera"
+  ],
+  [
+   605.8,
+   "movement. And also, the text is just"
+  ],
+  [
+   607.8,
+   "gibberish. Here is my generation from"
+  ],
+  [
+   609.9,
+   "LTX 2.3."
+  ],
+  [
+   619.0,
+   "Here you can see that the camera is"
+  ],
+  [
+   620.6,
+   "actually pushing in and then tilting up"
+  ],
+  [
+   623.0,
+   "to show the sky with a text. So, in"
+  ],
+  [
+   624.9,
+   "terms of following camera movements,"
+  ],
+  [
+   626.5,
+   "then LTX 2.3 is definitely better than"
+  ],
+  [
+   629.2,
+   "the previous version. However, the text"
+  ],
+  [
+   631.3,
+   "is still incorrect as you can see here,"
+  ],
+  [
+   633.1,
+   "but at least it got most of the text"
+  ],
+  [
+   635.0,
+   "correct, whereas for the previous"
+  ],
+  [
+   636.4,
+   "version, it was just absolute gibberish."
+  ],
+  [
+   638.6,
+   "I wouldn't rely on LTX 2 to render text"
+  ],
+  [
+   641.8,
+   "in a video, at least not from just a"
+  ],
+  [
+   643.6,
+   "text prompt. It's best if you guide it"
+  ],
+  [
+   645.5,
+   "with a reference image. And that brings"
+  ],
+  [
+   647.6,
+   "us to the new features of LTX 2.3, which"
+  ],
+  [
+   651.6,
+   "is that now this natively supports first"
+  ],
+  [
+   654.5,
+   "frame and last frame uploads. That means"
+  ],
+  [
+   656.8,
+   "you can upload an image to use as the"
+  ],
+  [
+   658.5,
+   "first frame as well as the last frame of"
+  ],
+  [
+   660.8,
+   "your generation. Now, the previous"
+  ],
+  [
+   662.8,
+   "version can already do this with some"
+  ],
+  [
+   665.0,
+   "unofficial workflows, but for this newer"
+  ],
+  [
+   667.4,
+   "2.3, it's supported natively. So, let's"
+  ],
+  [
+   670.2,
+   "do a quick example. I'm going to upload"
+  ],
+  [
+   672.0,
+   "these two photos, and then for the"
+  ],
+  [
+   673.9,
+   "prompt, I'm going to put a time lapse of"
+  ],
+  [
+   675.8,
+   "a butterfly emerging from its cocoon."
+  ],
+  [
+   677.7,
+   "And here's my result. It's not too bad."
+  ],
+  [
+   680.0,
+   "And then here's another even harder"
+  ],
+  [
+   682.4,
+   "test. So, I'm going to upload these two"
+  ],
+  [
+   684.3,
+   "photos of two completely different"
+  ],
+  [
+   686.7,
+   "scenes, and then let's put a"
+  ],
+  [
+   688.2,
+   "professional commercial of this sport"
+  ],
+  [
+   690.2,
+   "shoe, the athlete starts running, then"
+  ],
+  [
+   692.6,
+   "zoom into the shoe, then show it"
+  ],
+  [
+   694.4,
+   "rotating on a black background with"
+  ],
+  [
+   696.3,
+   "electric bolts. One continuous shot,"
+  ],
+  [
+   698.8,
+   "seamless transition. Now, these two"
+  ],
+  [
+   700.5,
+   "frames are very different. So, as you"
+  ],
+  [
+   702.3,
+   "can see, it didn't really generate a"
+  ],
+  [
+   703.8,
+   "seamless shot. It just cut halfway to"
+  ],
+  [
+   706.2,
+   "the black background, and that's what I"
+  ],
+  [
+   708.4,
+   "tend to find with LT X 2.3 first frame"
+  ],
+  [
+   711.4,
+   "last frame. If you want a seamless"
+  ],
+  [
+   713.3,
+   "transition, you have to upload two"
+  ],
+  [
+   715.3,
+   "reference images that are quite similar"
+  ],
+  [
+   717.4,
+   "to each other. If the last frame is very"
+  ],
+  [
+   719.6,
+   "different from the first frame, then"
+  ],
+  [
+   721.0,
+   "it's going to have a hard time, and it"
+  ],
+  [
+   722.8,
+   "just ends up doing a hard cut instead of"
+  ],
+  [
+   724.9,
+   "a seamless transition. Now, the next"
+  ],
+  [
+   727.2,
+   "really awesome feature about LT X 2.3 is"
+  ],
+  [
+   729.8,
+   "that it can now generate vertical"
+  ],
+  [
+   731.5,
+   "formats, whereas the previous version"
+  ],
+  [
+   733.4,
+   "cannot do vertical. So, here's a quick"
+  ],
+  [
+   735.3,
+   "example. I'm going to upload this photo,"
+  ],
+  [
+   737.5,
+   "and then let's also test if it can"
+  ],
+  [
+   739.2,
+   "generate different accents. So, we have"
+  ],
+  [
+   741.0,
+   "an Australian influencer introducing"
+  ],
+  [
+   743.1,
+   "this face lotion. She says in a thick"
+  ],
+  [
+   745.4,
+   "Aussie accent, \"Guys, you have to check"
+  ],
+  [
+   747.3,
+   "out this face lotion. It's absolutely"
+  ],
+  [
+   749.2,
+   "incredible. Just one today, and your"
+  ],
+  [
+   751.0,
+   "face will feel amazing.\" And here's our"
+  ],
+  [
+   753.3,
+   "result."
+  ],
+  [
+   755.2,
+   "Guys, you have to check out this face"
+  ],
+  [
+   756.6,
+   "lotion. It's absolutely incredible. Just"
+  ],
+  [
+   759.3,
+   "once a day, and your face will feel"
+  ],
+  [
+   761.3,
+   "amazing. Now, it could make her speak"
+  ],
+  [
+   763.2,
+   "this out in kind of an Australian"
+  ],
+  [
+   765.3,
+   "accent. The main issue I have with this"
+  ],
+  [
+   767.7,
+   "is that it makes the lip sync way too"
+  ],
+  [
+   769.9,
+   "exaggerated. It seems like she's"
+  ],
+  [
+   771.6,
+   "speaking out this dialogue very"
+  ],
+  [
+   773.4,
+   "forcefully. I do see this pattern like"
+  ],
+  [
+   775.6,
+   "half of the time where it generates"
+  ],
+  [
+   777.6,
+   "someone talking very forcefully, and the"
+  ],
+  [
+   779.6,
+   "lip sync just looks way too exaggerated."
+  ],
+  [
+   782.0,
+   "Anyways, those are some of my quick"
+  ],
+  [
+   784.1,
+   "demos with version 2.3. It is noticeably"
+  ],
+  [
+   787.4,
+   "better in terms of motion consistency,"
+  ],
+  [
+   789.6,
+   "and the audio quality is also noticeably"
+  ],
+  [
+   792.8,
+   "better compared to version two. All"
+  ],
+  [
+   795.2,
+   "right, next, let's go over how to"
+  ],
+  [
+   797.0,
+   "install this so you can run it offline"
+  ],
+  [
+   799.3,
+   "for free and unlimited times. Now, there"
+  ],
+  [
+   801.8,
+   "are already official workflows for this"
+  ],
+  [
+   804.4,
+   "using a platform called ComfyUI, but"
+  ],
+  [
+   807.0,
+   "it's quite a mess. You need to work with"
+  ],
+  [
+   808.8,
+   "a ton of nodes and noodles, so it's not"
+  ],
+  [
+   810.8,
+   "for everyone. And with these workflows,"
+  ],
+  [
+   812.8,
+   "you need to manually download a ton of"
+  ],
+  [
+   814.6,
+   "models and place them in the correct"
+  ],
+  [
+   816.0,
+   "folders, and then also ensure that these"
+  ],
+  [
+   818.0,
+   "nodes and noodles are connected"
+  ],
+  [
+   819.2,
+   "properly, so it's a pain to install and"
+  ],
+  [
+   821.8,
+   "use. Instead, what I'm going to show you"
+  ],
+  [
+   823.6,
+   "today is a much easier platform that"
+  ],
+  [
+   826.1,
+   "just auto installs everything. Plus,"
+  ],
+  [
+   828.4,
+   "this works with as low as 6 GB of VRAM"
+  ],
+  [
+   831.1,
+   "as long as you have enough RAM. So, the"
+  ],
+  [
+   833.5,
+   "platform is called One to GP or 1 GP."
+  ],
+  [
+   836.7,
+   "Now, I've gone over this on my channel"
+  ],
+  [
+   838.4,
+   "before, but in case you're not familiar"
+  ],
+  [
+   840.1,
+   "with it, let's go over a fresh install"
+  ],
+  [
+   842.5,
+   "from scratch. So, I'll link to this main"
+  ],
+  [
+   845.1,
+   "page in the description below. Note that"
+  ],
+  [
+   847.1,
+   "this is optimized for users with low"
+  ],
+  [
+   849.3,
+   "VRAM. So, here it says that as low as 6"
+  ],
+  [
+   852.3,
+   "GB of VRAM is sufficient for certain"
+  ],
+  [
+   854.7,
+   "models. I've even heard reports of users"
+  ],
+  [
+   857.1,
+   "just running the older LTX version 2"
+  ],
+  [
+   860.1,
+   "with as low as like 2 GB of VRAM as long"
+  ],
+  [
+   862.6,
+   "as they have enough RAM. So, this is the"
+  ],
+  [
+   865.0,
+   "best and the simplest option to use LTX"
+  ],
+  [
+   867.8,
+   "2.3, especially on consumer hardware. If"
+  ],
+  [
+   870.5,
+   "we scroll way down, here are the"
+  ],
+  [
+   872.3,
+   "instructions on how to set this up. Note"
+  ],
+  [
+   874.6,
+   "that for me, I'm using an RTX 5000 Ada"
+  ],
+  [
+   877.7,
+   "with 16 GB of VRAM, and I'm using"
+  ],
+  [
+   880.3,
+   "Windows 11. Anyways, let's go over these"
+  ],
+  [
+   882.8,
+   "instructions step-by-step. Now, there is"
+  ],
+  [
+   885.5,
+   "a one-click installer via the Pinocchio"
+  ],
+  [
+   888.0,
+   "app, which you can go over if you want."
+  ],
+  [
+   890.0,
+   "However, some users, when they use"
+  ],
+  [
+   891.5,
+   "Pinocchio and it doesn't work, it's"
+  ],
+  [
+   893.2,
+   "really hard to troubleshoot the errors."
+  ],
+  [
+   895.1,
+   "So, what I like to do instead is just"
+  ],
+  [
+   897.0,
+   "manually download everything. So, that's"
+  ],
+  [
+   898.8,
+   "what I'm going to go over in this video."
+  ],
+  [
+   900.6,
+   "So, if we scroll down a bit, here we"
+  ],
+  [
+   902.3,
+   "have a new Python 3.11 setup, and here"
+  ],
+  [
+   905.7,
+   "are the instructions. For the first"
+  ],
+  [
+   907.4,
+   "line, you do need to have Git installed"
+  ],
+  [
+   909.4,
+   "on your computer first in order for this"
+  ],
+  [
+   911.2,
+   "to work. If you already have Git"
+  ],
+  [
+   912.9,
+   "installed, feel free to skip to the next"
+  ],
+  [
+   914.9,
+   "section. If you don't, here's how to"
+  ],
+  [
+   916.6,
+   "install it. I'll link to this installer"
+  ],
+  [
+   918.7,
+   "page in the description below. All you"
+  ],
+  [
+   920.4,
+   "need to do is download the latest"
+  ],
+  [
+   922.2,
+   "release for whatever operating system"
+  ],
+  [
+   924.0,
+   "you're using. So, I'm using Windows, so"
+  ],
+  [
+   925.8,
+   "I'm just going to click on download for"
+  ],
+  [
+   927.3,
+   "Windows. I'm running 64-bit, so I'm"
+  ],
+  [
+   929.6,
+   "going to click on this to download, and"
+  ],
+  [
+   931.1,
+   "it's now downloading this EXE file. So,"
+  ],
+  [
+   933.4,
+   "once that's completed, all we got to do"
+  ],
+  [
+   934.8,
+   "is open that EXE file, and then follow"
+  ],
+  [
+   937.4,
+   "the steps. So, I'm going to click on"
+  ],
+  [
+   938.8,
+   "next. I'm just going to go with the"
+  ],
+  [
+   940.2,
+   "default install location, which is"
+  ],
+  [
+   942.2,
+   "program files/git. So, I'll click next"
+  ],
+  [
+   945.0,
+   "for that, and then I'm just going to"
+  ],
+  [
+   946.2,
+   "leave this at the default. And then I'm"
+  ],
+  [
+   948.5,
+   "going to click on next again, and click"
+  ],
+  [
+   950.3,
+   "next here. We're just going to use the"
+  ],
+  [
+   951.6,
+   "default settings for all of these."
+  ],
+  [
+   953.4,
+   "There's a lot of settings that you need"
+  ],
+  [
+   954.9,
+   "to go through, so I'm just going to"
+  ],
+  [
+   956.5,
+   "click next for all of these."
+  ],
+  [
+   958.4,
+   "All right, and then it should go ahead"
+  ],
+  [
+   959.9,
+   "and install all the files. So, this"
+  ],
+  [
+   962.0,
+   "might take a few minutes."
+  ],
+  [
+   964.2,
+   "Perfect. So, now we have Git installed."
+  ],
+  [
+   966.5,
+   "All right, so assuming you do have Git"
+  ],
+  [
+   968.3,
+   "installed, the first step is to choose"
+  ],
+  [
+   971.0,
+   "where on your computer you want to"
+  ],
+  [
+   973.0,
+   "install Waifu2x-GUI. In my case, I'm"
+  ],
+  [
+   975.5,
+   "just going to install it on my desktop."
+  ],
+  [
+   977.4,
+   "So, in my desktop folder, in this top"
+  ],
+  [
+   979.8,
+   "bar here, I'm just going to type cmd to"
+  ],
+  [
+   982.0,
+   "open this up in command prompt. So, you"
+  ],
+  [
+   984.4,
+   "can see right now I'm in command prompt"
+  ],
+  [
+   986.5,
+   "with this desktop folder open. And then"
+  ],
+  [
+   988.4,
+   "I just need to copy this line, and then"
+  ],
+  [
+   990.6,
+   "paste it in here. So, afterwards, you"
+  ],
+  [
+   992.8,
+   "can see that it's basically cloning this"
+  ],
+  [
+   995.2,
+   "GitHub repository into a folder on my"
+  ],
+  [
+   998.0,
+   "desktop. So, afterwards, if I go to my"
+  ],
+  [
+   1000.4,
+   "desktop, you can see this new"
+  ],
+  [
+   1001.8,
+   "Waifu2x-GUI folder over here. And if I"
+  ],
+  [
+   1004.4,
+   "double-click into it, it contains all"
+  ],
+  [
+   1006.2,
+   "the files and folders that you see in"
+  ],
+  [
+   1008.9,
+   "this GitHub repo. Now, right now, in our"
+  ],
+  [
+   1011.1,
+   "terminal, we are still in this desktop"
+  ],
+  [
+   1013.0,
+   "folder. We need to change the directory"
+  ],
+  [
+   1015.2,
+   "to this new Waifu2x-GUI folder. So, I'm"
+  ],
+  [
+   1017.4,
+   "going to copy this line, and then paste"
+  ],
+  [
+   1019.3,
+   "it in here. So, right now, you can see"
+  ],
+  [
+   1020.8,
+   "that we are within this Waifu2x-GUI"
+  ],
+  [
+   1022.6,
+   "folder instead of desktop. All right,"
+  ],
+  [
+   1024.6,
+   "the next step is we need to use conda to"
+  ],
+  [
+   1026.6,
+   "create a new virtual environment. Now,"
+  ],
+  [
+   1029.2,
+   "this does require that you have conda"
+  ],
+  [
+   1031.0,
+   "installed first. If you already have"
+  ],
+  [
+   1032.9,
+   "conda installed, feel free to skip to"
+  ],
+  [
+   1034.5,
+   "the next section. If you don't, here's"
+  ],
+  [
+   1036.3,
+   "how to install it. Now Anaconda is a"
+  ],
+  [
+   1038.5,
+   "package that installs a ton of different"
+  ],
+  [
+   1040.7,
+   "Python libraries for data science and"
+  ],
+  [
+   1042.8,
+   "machine learning. And most of these"
+  ],
+  [
+   1044.2,
+   "packages are needed to run AI tools like"
+  ],
+  [
+   1046.4,
+   "one to GP. However, Anaconda is quite"
+  ],
+  [
+   1048.8,
+   "bulky so it takes up a few gigabytes in"
+  ],
+  [
+   1051.1,
+   "size. So what I recommend instead is"
+  ],
+  [
+   1053.4,
+   "installing Miniconda. This is a"
+  ],
+  [
+   1055.4,
+   "bare-bones package of Anaconda which"
+  ],
+  [
+   1057.8,
+   "only installs the essential packages and"
+  ],
+  [
+   1060.4,
+   "you can always install additional"
+  ],
+  [
+   1062.2,
+   "packages later if you want. So this"
+  ],
+  [
+   1064.0,
+   "saves you a lot of space and it's faster"
+  ],
+  [
+   1066.2,
+   "to install. So I'm going to link to this"
+  ],
+  [
+   1068.3,
+   "Miniconda installer page in the"
+  ],
+  [
+   1070.0,
+   "description below. And then if you"
+  ],
+  [
+   1071.6,
+   "scroll down here, all you need to do is"
+  ],
+  [
+   1073.8,
+   "click on this link to sign up for free"
+  ],
+  [
+   1078.7,
+   "first, but then afterwards you can"
+  ],
+  [
+   1080.1,
+   "download this Miniconda installer. So"
+  ],
+  [
+   1082.8,
+   "let's click on this and then you can"
+  ],
+  [
+   1084.5,
+   "save this anywhere. All right, after"
+  ],
+  [
+   1085.9,
+   "downloading the EXE I'm going to open"
+  ],
+  [
+   1087.6,
+   "this up and it's going to launch this"
+  ],
+  [
+   1089.6,
+   "installer. So I'm going to click next"
+  ],
+  [
+   1092.2,
+   "and then agree and then let's set this"
+  ],
+  [
+   1094.5,
+   "to all users. I'm going to go with the"
+  ],
+  [
+   1097.0,
+   "default destination folder and then I'm"
+  ],
+  [
+   1099.4,
+   "going to check this as well, clear the"
+  ],
+  [
+   1102.4,
+   "package cache upon completion. This just"
+  ],
+  [
+   1104.9,
+   "gives you back some more disk space"
+  ],
+  [
+   1107.0,
+   "without affecting functionality. All"
+  ],
+  [
+   1109.2,
+   "right, once that's completed let's click"
+  ],
+  [
+   1111.7,
+   "next and then we are finished. Now we"
+  ],
+  [
+   1114.7,
+   "aren't done yet. So if you open up the"
+  ],
+  [
+   1117.1,
+   "command prompt and you type in conda"
+  ],
+  [
+   1119.4,
+   "version, you're still going to see that"
+  ],
+  [
+   1121.7,
+   "conda is not recognized. This is because"
+  ],
+  [
+   1124.4,
+   "we haven't added Anaconda to our path"
+  ],
+  [
+   1126.9,
+   "yet. So let's exit out of this and then"
+  ],
+  [
+   1129.6,
+   "to add it to our path, we simply search"
+  ],
+  [
+   1131.8,
+   "for this function, edit the system"
+  ],
+  [
+   1134.2,
+   "environment variables. We're going to"
+  ],
+  [
+   1136.5,
+   "click on this and then click on"
+  ],
+  [
+   1138.4,
+   "environment variables and then click on"
+  ],
+  [
+   1140.6,
+   "the one that says path and then click"
+  ],
+  [
+   1142.8,
+   "edit. And here's where you add in the"
+  ],
+  [
+   1145.0,
+   "path of Anaconda. So it depends where"
+  ],
+  [
+   1148.0,
+   "you installed Anaconda. For me I"
+  ],
+  [
+   1149.9,
+   "installed it in program data. So it's"
+  ],
+  [
+   1152.9,
+   "going to be in program data {slash} mini"
+  ],
+  [
+   1155.1,
+   "conda. And then if I double click on"
+  ],
+  [
+   1157.1,
+   "scripts, you can see that conda is here."
+  ],
+  [
+   1160.0,
+   "So, this is the folder we want to paste"
+  ],
+  [
+   1162.2,
+   "in. So, I'm going to right click on this"
+  ],
+  [
+   1164.2,
+   "and then copy as path. And then back in"
+  ],
+  [
+   1167.0,
+   "the environment variables window, I'm"
+  ],
+  [
+   1168.9,
+   "going to click new and then paste in the"
+  ],
+  [
+   1171.0,
+   "path here and then click okay, and then"
+  ],
+  [
+   1173.6,
+   "okay, and then okay again. Now, when you"
+  ],
+  [
+   1176.2,
+   "open up command prompt again and you"
+  ],
+  [
+   1177.8,
+   "type in conda {dash} {dash} version, you"
+  ],
+  [
+   1180.2,
+   "should see a version of conda installed"
+  ],
+  [
+   1182.6,
+   "on your computer. So, this signifies"
+  ],
+  [
+   1184.6,
+   "that you have now successfully installed"
+  ],
+  [
+   1186.6,
+   "conda. All right, so going back to our"
+  ],
+  [
+   1188.2,
+   "installation tutorial, assuming that you"
+  ],
+  [
+   1190.3,
+   "do have conda installed, the next step"
+  ],
+  [
+   1192.3,
+   "is to copy and paste this line into our"
+  ],
+  [
+   1195.1,
+   "command prompt within this one to GP"
+  ],
+  [
+   1197.3,
+   "folder. So, I'm going to paste this in"
+  ],
+  [
+   1199.8,
+   "and press enter. And what this does is"
+  ],
+  [
+   1202.0,
+   "it's going to use conda to create a new"
+  ],
+  [
+   1204.0,
+   "virtual environment which we are going"
+  ],
+  [
+   1205.8,
+   "to name one to GP. And this is going to"
+  ],
+  [
+   1208.3,
+   "use Python 3.11. Now, the point of"
+  ],
+  [
+   1211.3,
+   "creating a virtual environment is think"
+  ],
+  [
+   1213.2,
+   "of it as like a separate hard drive on"
+  ],
+  [
+   1214.9,
+   "your computer that houses all the"
+  ],
+  [
+   1216.4,
+   "packages and dependencies needed for one"
+  ],
+  [
+   1218.9,
+   "to GP. And this ensures that one to GP"
+  ],
+  [
+   1221.8,
+   "runs smoothly and that it doesn't affect"
+  ],
+  [
+   1224.4,
+   "other existing AI tools on your computer"
+  ],
+  [
+   1226.8,
+   "which might require different versions"
+  ],
+  [
+   1228.7,
+   "of different packages. And then once you"
+  ],
+  [
+   1230.7,
+   "see this message, press Y to proceed."
+  ],
+  [
+   1233.6,
+   "All right, afterwards you should see"
+  ],
+  [
+   1235.2,
+   "this line again with no error messages,"
+  ],
+  [
+   1237.3,
+   "which means you have successfully"
+  ],
+  [
+   1239.0,
+   "created the virtual environment. Now,"
+  ],
+  [
+   1241.1,
+   "the next step is we need to use conda to"
+  ],
+  [
+   1243.0,
+   "actually activate or go in the virtual"
+  ],
+  [
+   1245.2,
+   "environment first. So, we need to copy"
+  ],
+  [
+   1247.6,
+   "and paste this line into our terminal"
+  ],
+  [
+   1250.3,
+   "like this. Now, afterwards you should"
+  ],
+  [
+   1252.0,
+   "see the name of your virtual"
+  ],
+  [
+   1253.6,
+   "environment, in our case one to GP, in"
+  ],
+  [
+   1255.4,
+   "parentheses at the start of the line"
+  ],
+  [
+   1257.1,
+   "which signifies that you are now within"
+  ],
+  [
+   1259.1,
+   "your virtual environment. So, the next"
+  ],
+  [
+   1261.2,
+   "step is we then need to use pip to"
+  ],
+  [
+   1263.6,
+   "install all these packages and"
+  ],
+  [
+   1266.0,
+   "dependencies. So, let's copy this first"
+  ],
+  [
+   1268.3,
+   "line and then paste it in here. So, this"
+  ],
+  [
+   1270.8,
+   "is first going to proceed to install"
+  ],
+  [
+   1273.0,
+   "torch, torch vision, and torch audio,"
+  ],
+  [
+   1275.1,
+   "which are like several gigabytes in"
+  ],
+  [
+   1277.1,
+   "size, so it's going to take a while"
+  ],
+  [
+   1278.9,
+   "depending on the speed of your internet."
+  ],
+  [
+   1280.8,
+   "All right, after that you should see"
+  ],
+  [
+   1282.8,
+   "this line again with no error messages."
+  ],
+  [
+   1285.2,
+   "So, next we just need to copy this final"
+  ],
+  [
+   1287.5,
+   "line to use pip to install the rest of"
+  ],
+  [
+   1290.0,
+   "the requirements for 1 to GP. So, again,"
+  ],
+  [
+   1292.9,
+   "let's go back to our command prompt and"
+  ],
+  [
+   1295.0,
+   "then paste this in. So, this is going to"
+  ],
+  [
+   1297.6,
+   "proceed to install some additional"
+  ],
+  [
+   1299.1,
+   "packages, as you can see here, which is"
+  ],
+  [
+   1301.3,
+   "going to take a while to download. All"
+  ],
+  [
+   1302.8,
+   "right, so after installing all these"
+  ],
+  [
+   1305.0,
+   "packages, you should see this line again"
+  ],
+  [
+   1306.9,
+   "with no error messages. So, that sums up"
+  ],
+  [
+   1309.2,
+   "how to install 1 to GP. It's only"
+  ],
+  [
+   1311.4,
+   "copying and pasting a few lines of code,"
+  ],
+  [
+   1313.0,
+   "so it's not too bad. So, next let me"
+  ],
+  [
+   1315.1,
+   "exit out of this terminal and show you"
+  ],
+  [
+   1316.8,
+   "how to start this from scratch the next"
+  ],
+  [
+   1318.6,
+   "day. So, first we just need to"
+  ],
+  [
+   1320.3,
+   "double-click into your 1 to GP folder,"
+  ],
+  [
+   1322.9,
+   "wherever you downloaded this, and then"
+  ],
+  [
+   1324.6,
+   "at the top here, type in CMD to open"
+  ],
+  [
+   1327.4,
+   "this up in command prompt. And then next"
+  ],
+  [
+   1329.4,
+   "we need to use conda to activate or go"
+  ],
+  [
+   1332.0,
+   "in our virtual environment first. So,"
+  ],
+  [
+   1334.0,
+   "let's type in conda activate and then"
+  ],
+  [
+   1336.0,
+   "whatever we named our virtual"
+  ],
+  [
+   1337.3,
+   "environment, in our case 1 to GP. So,"
+  ],
+  [
+   1340.2,
+   "you should see your environment name in"
+  ],
+  [
+   1341.8,
+   "parentheses at the start of the line,"
+  ],
+  [
+   1343.6,
+   "which signifies that you are now within"
+  ],
+  [
+   1345.4,
+   "your virtual environment. And the next"
+  ],
+  [
+   1347.3,
+   "step here is to just copy and paste this"
+  ],
+  [
+   1349.3,
+   "line. So, this is going to use Python to"
+  ],
+  [
+   1351.3,
+   "run this WGP.py file, which starts up"
+  ],
+  [
+   1354.7,
+   "the interface. So, I'm just going to"
+  ],
+  [
+   1356.3,
+   "paste this in here and then press enter,"
+  ],
+  [
+   1358.4,
+   "and fingers crossed this is going to"
+  ],
+  [
+   1360.1,
+   "start the interface in my browser. Now,"
+  ],
+  [
+   1362.2,
+   "the first time you run this it might"
+  ],
+  [
+   1363.8,
+   "take a few more minutes because it needs"
+  ],
+  [
+   1365.5,
+   "to install this FFmpeg.zip"
+  ],
+  [
+   1367.9,
+   "file, but afterwards you should see this"
+  ],
+  [
+   1370.1,
+   "line, and you just need to hold down"
+  ],
+  [
+   1372.2,
+   "control and then click this link to open"
+  ],
+  [
+   1374.6,
+   "this interface on your web browser. So,"
+  ],
+  [
+   1377.1,
+   "this is the 1 to GP interface, and down"
+  ],
+  [
+   1380.5,
+   "here is where you can select whichever"
+  ],
+  [
+   1382.9,
+   "video generator you want. Now, LTX 2.3"
+  ],
+  [
+   1386.0,
+   "is actually hidden in LTX 2. So, let's"
+  ],
+  [
+   1388.8,
+   "select LTX 2 first and then down here is"
+  ],
+  [
+   1391.6,
+   "where we can select 2.3. And here is"
+  ],
+  [
+   1394.4,
+   "where we can select dev and distilled."
+  ],
+  [
+   1396.6,
+   "For the dev model, this takes a bit"
+  ],
+  [
+   1398.9,
+   "longer to run, but it's better quality."
+  ],
+  [
+   1401.0,
+   "And then for distilled, this requires"
+  ],
+  [
+   1402.8,
+   "fewer steps, so it runs a bit faster,"
+  ],
+  [
+   1404.6,
+   "but at the sacrifice of some quality."
+  ],
+  [
+   1406.8,
+   "Let's just go with the distilled version"
+  ],
+  [
+   1409.0,
+   "for my demonstration. Now, before we"
+  ],
+  [
+   1410.9,
+   "even start generating any videos, what I"
+  ],
+  [
+   1412.9,
+   "like to do first is go to configuration."
+  ],
+  [
+   1415.5,
+   "And then over here, if we click on"
+  ],
+  [
+   1417.5,
+   "performance, down here for default"
+  ],
+  [
+   1420.0,
+   "memory profile for video, since we are"
+  ],
+  [
+   1422.6,
+   "generating videos in our instance, make"
+  ],
+  [
+   1424.6,
+   "sure you select the appropriate profile"
+  ],
+  [
+   1427.2,
+   "that fits your hardware. For example, if"
+  ],
+  [
+   1429.3,
+   "you happen to have a ton of RAM, here it"
+  ],
+  [
+   1431.1,
+   "says 64 GB of RAM, but low VRAM, then"
+  ],
+  [
+   1434.7,
+   "profile 2 would be right for you. Or if"
+  ],
+  [
+   1437.0,
+   "you have the reverse, if you have low"
+  ],
+  [
+   1438.8,
+   "RAM but high VRAM, then you can choose"
+  ],
+  [
+   1441.1,
+   "profile 3. So, just choose the profile"
+  ],
+  [
+   1443.5,
+   "that's right for you so that the"
+  ],
+  [
+   1445.4,
+   "performance is more optimized. And then"
+  ],
+  [
+   1447.5,
+   "over here, we can either choose to enter"
+  ],
+  [
+   1449.9,
+   "a text prompt or enter a reference image"
+  ],
+  [
+   1452.5,
+   "as the starting frame of the image."
+  ],
+  [
+   1454.2,
+   "Plus, we can also check this to add an"
+  ],
+  [
+   1456.8,
+   "image as the end frame, which I'll show"
+  ],
+  [
+   1458.8,
+   "you in a second. And then also, we can"
+  ],
+  [
+   1460.6,
+   "click on continue video to, well,"
+  ],
+  [
+   1462.4,
+   "continue an existing video. First of"
+  ],
+  [
+   1464.5,
+   "all, let's select this text prompt only"
+  ],
+  [
+   1466.5,
+   "first and then let's ignore this control"
+  ],
+  [
+   1468.9,
+   "video process for now. Let's just go"
+  ],
+  [
+   1470.8,
+   "with the default prompt. And then here,"
+  ],
+  [
+   1472.8,
+   "we can select the resolution. This goes"
+  ],
+  [
+   1475.0,
+   "up to 1080p and then the aspect ratio."
+  ],
+  [
+   1477.6,
+   "Again, note that the nice thing about"
+  ],
+  [
+   1478.8,
+   "this new LTX 2.3 is it can do vertical"
+  ],
+  [
+   1481.6,
+   "ratios as well. All right, so"
+  ],
+  [
+   1483.5,
+   "afterwards, that is pretty much it. And"
+  ],
+  [
+   1485.8,
+   "then here is the number of frames"
+  ],
+  [
+   1487.6,
+   "divided by 24 frames per second. So,"
+  ],
+  [
+   1489.6,
+   "right now it's 241, which is roughly 10"
+  ],
+  [
+   1492.7,
+   "seconds. Let's just set this to"
+  ],
+  [
+   1494.8,
+   "something like 100, which is roughly 4.4"
+  ],
+  [
+   1497.9,
+   "seconds. So, in a nutshell, that is how"
+  ],
+  [
+   1500.2,
+   "you can use text to video. And then,"
+  ],
+  [
+   1502.4,
+   "let's press generate. Now, the first"
+  ],
+  [
+   1504.6,
+   "time you press generate, it has to load"
+  ],
+  [
+   1506.9,
+   "up the LTX2 model first, depending on"
+  ],
+  [
+   1509.6,
+   "what you selected up here. So, if you"
+  ],
+  [
+   1511.3,
+   "open up your terminal, you can see that"
+  ],
+  [
+   1513.0,
+   "now it's proceeding to download all the"
+  ],
+  [
+   1515.0,
+   "models that are required to run this,"
+  ],
+  [
+   1517.5,
+   "which is, again, going to take several"
+  ],
+  [
+   1519.8,
+   "minutes. Now, as you can see here,"
+  ],
+  [
+   1521.2,
+   "there's actually a ton of stuff that it"
+  ],
+  [
+   1522.9,
+   "needs to download. First, it needs to"
+  ],
+  [
+   1524.4,
+   "download the video generator model,"
+  ],
+  [
+   1526.2,
+   "which is almost 20 GB in size, plus then"
+  ],
+  [
+   1529.4,
+   "it needs to download this upscaler,"
+  ],
+  [
+   1531.7,
+   "which is almost a GB in size, and then"
+  ],
+  [
+   1533.8,
+   "this VAE, which is 1.5 GB in size, and"
+  ],
+  [
+   1537.0,
+   "then also this text embedding safe"
+  ],
+  [
+   1539.2,
+   "tensors file, which is like over 2 GB in"
+  ],
+  [
+   1542.2,
+   "size, and right now it's downloading"
+  ],
+  [
+   1543.6,
+   "this one, which is 4 GB in size. So,"
+  ],
+  [
+   1545.7,
+   "make sure you do have enough space on"
+  ],
+  [
+   1547.3,
+   "your hard drive in order to install"
+  ],
+  [
+   1549.3,
+   "everything. All right, then it proceeded"
+  ],
+  [
+   1551.0,
+   "to download another model, which is 13"
+  ],
+  [
+   1553.5,
+   "GB in size. But then, afterwards, it's"
+  ],
+  [
+   1555.6,
+   "now proceeding to generate the video for"
+  ],
+  [
+   1558.2,
+   "me. And that's why I would highly"
+  ],
+  [
+   1560.1,
+   "recommend you use Wantu GP instead of"
+  ],
+  [
+   1562.2,
+   "ComfyUI, because for Wantu GP, it's"
+  ],
+  [
+   1564.2,
+   "actually really good at making things a"
+  ],
+  [
+   1566.5,
+   "lot more efficient, even if you have low"
+  ],
+  [
+   1568.6,
+   "VRAM or RAM. So, you can see like here,"
+  ],
+  [
+   1571.1,
+   "the model is partially pinned to reserve"
+  ],
+  [
+   1573.4,
+   "RAM, and it separated this into like 59"
+  ],
+  [
+   1575.9,
+   "blocks spread across 12 GB. So,"
+  ],
+  [
+   1578.9,
+   "especially if you're poor like me, and"
+  ],
+  [
+   1580.8,
+   "you don't have enough high-end hardware"
+  ],
+  [
+   1582.6,
+   "to run this, then Wantu GP would be the"
+  ],
+  [
+   1584.8,
+   "best option. Anyways, you can see now it"
+  ],
+  [
+   1587.2,
+   "is generating the video. So, how LTX 2.3"
+  ],
+  [
+   1591.3,
+   "works is it first generates the video at"
+  ],
+  [
+   1593.9,
+   "like half the resolution that you"
+  ],
+  [
+   1595.5,
+   "specified, and this makes it a lot"
+  ],
+  [
+   1597.4,
+   "faster. And then, after that first pass,"
+  ],
+  [
+   1599.4,
+   "it then goes through a second round,"
+  ],
+  [
+   1601.4,
+   "which plugs that video through an"
+  ],
+  [
+   1603.4,
+   "upscaler at 2x, so that the resulting"
+  ],
+  [
+   1606.4,
+   "video matches your specified resolution."
+  ],
+  [
+   1608.9,
+   "And here's my resulting video. So, this"
+  ],
+  [
+   1611.6,
+   "duration is not correct. That's because"
+  ],
+  [
+   1613.4,
+   "it's spent a lot of time downloading the"
+  ],
+  [
+   1614.8,
+   "models to be used, but you look at my"
+  ],
+  [
+   1617.1,
+   "terminal, the first pass took around 1"
+  ],
+  [
+   1619.7,
+   "minute and 12 seconds, and the second"
+  ],
+  [
+   1621.4,
+   "pass took just under a minute. So,"
+  ],
+  [
+   1623.7,
+   "roughly 2 minutes to generate this"
+  ],
+  [
+   1625.6,
+   "video. And note that I do have an RTX"
+  ],
+  [
+   1627.5,
+   "5000 with 16 GB of VRAM. Now, there's"
+  ],
+  [
+   1630.4,
+   "more you can do with this. So, you can"
+  ],
+  [
+   1632.7,
+   "also click on this option to upload an"
+  ],
+  [
+   1636.0,
+   "image to use as the first frame. So, for"
+  ],
+  [
+   1638.4,
+   "example, I can drag and drop this image"
+  ],
+  [
+   1640.7,
+   "onto here, and then again, let's ignore"
+  ],
+  [
+   1642.7,
+   "this control video process for now. I'll"
+  ],
+  [
+   1644.4,
+   "talk more about that in a second. And"
+  ],
+  [
+   1646.1,
+   "then, here is where you can control how"
+  ],
+  [
+   1648.0,
+   "strongly you want this image to"
+  ],
+  [
+   1649.8,
+   "influence your generation. Of course,"
+  ],
+  [
+   1652.2,
+   "the default is one because I do want to"
+  ],
+  [
+   1654.1,
+   "use this entire image as the start"
+  ],
+  [
+   1655.9,
+   "frame. And then, again, we're going to"
+  ],
+  [
+   1657.3,
+   "ignore this control video process for"
+  ],
+  [
+   1659.2,
+   "now. I'll talk more about that in a"
+  ],
+  [
+   1660.7,
+   "second. And then, let's just add in the"
+  ],
+  [
+   1662.9,
+   "prompt to describe the scene really"
+  ],
+  [
+   1664.5,
+   "quickly. And then, let's press generate."
+  ],
+  [
+   1667.2,
+   "All right. So, as you can see from my"
+  ],
+  [
+   1669.9,
+   "dashboard here, this generation took 4"
+  ],
+  [
+   1672.2,
+   "minutes and 12 seconds. Let's play this."
+  ],
+  [
+   1679.3,
+   "All right, not too bad. Now, instead of"
+  ],
+  [
+   1681.5,
+   "just using an image as the first frame,"
+  ],
+  [
+   1683.5,
+   "I can also click on this to add an image"
+  ],
+  [
+   1686.1,
+   "as the end frame. So, here's how it"
+  ],
+  [
+   1687.9,
+   "works. First, let me upload an image for"
+  ],
+  [
+   1690.6,
+   "the start frame. So, I'm going to use"
+  ],
+  [
+   1692.3,
+   "this one. And then, down here, I can"
+  ],
+  [
+   1694.8,
+   "select the image to use as the end"
+  ],
+  [
+   1696.6,
+   "frame. So, I'm going to upload this,"
+  ],
+  [
+   1698.6,
+   "which is basically this scene, but"
+  ],
+  [
+   1700.4,
+   "zoomed out. And then, let's enter in the"
+  ],
+  [
+   1702.7,
+   "prompt to describe this more accurately."
+  ],
+  [
+   1704.8,
+   "So, it's going to be an opera singer"
+  ],
+  [
+   1706.5,
+   "singing passionately with an orchestra,"
+  ],
+  [
+   1708.4,
+   "gradual zoom out to view the entire"
+  ],
+  [
+   1710.4,
+   "stage. And then, I'm going to leave the"
+  ],
+  [
+   1712.0,
+   "rest of the settings the same, and then"
+  ],
+  [
+   1713.9,
+   "click generate. All right. So, this one"
+  ],
+  [
+   1716.0,
+   "took 4 minutes. Let's play this."
+  ],
+  [
+   1722.8,
+   "So, that's what I got. It's not really"
+  ],
+  [
+   1724.5,
+   "good at starting and frames, and if the"
+  ],
+  [
+   1726.2,
+   "frames are too different from each"
+  ],
+  [
+   1728.2,
+   "other, then it ends up just fading into"
+  ],
+  [
+   1730.1,
+   "the other scene instead of a gradual"
+  ],
+  [
+   1731.9,
+   "transition. So, anyways, that is video"
+  ],
+  [
+   1734.3,
+   "with start and end frames. Next, let's"
+  ],
+  [
+   1736.6,
+   "go back to a text prompt example, and"
+  ],
+  [
+   1739.4,
+   "then here I'm going to talk about this"
+  ],
+  [
+   1740.6,
+   "control video process. So, this is"
+  ],
+  [
+   1742.5,
+   "basically like ControlNet. You can"
+  ],
+  [
+   1744.6,
+   "upload a reference video and choose to"
+  ],
+  [
+   1746.4,
+   "transfer the pose of that reference"
+  ],
+  [
+   1748.4,
+   "video onto your new video, or you can"
+  ],
+  [
+   1750.4,
+   "also transfer depth, or you can also"
+  ],
+  [
+   1752.5,
+   "transfer the edge of your reference"
+  ],
+  [
+   1754.4,
+   "video onto your new video. So, let's do"
+  ],
+  [
+   1756.8,
+   "a quick example. I'm going to choose"
+  ],
+  [
+   1759.0,
+   "transfer human motion, and let's upload"
+  ],
+  [
+   1762.0,
+   "this video of these two dudes fighting."
+  ],
+  [
+   1764.1,
+   "Let me play you the video first. All"
+  ],
+  [
+   1766.0,
+   "right, so it looks like this, and then"
+  ],
+  [
+   1767.8,
+   "here is where we can choose how much"
+  ],
+  [
+   1770.2,
+   "influence we want the pose of this video"
+  ],
+  [
+   1772.4,
+   "to control our final generation. So,"
+  ],
+  [
+   1774.4,
+   "yes, let's leave it at one, and let's"
+  ],
+  [
+   1776.5,
+   "write something like two princesses"
+  ],
+  [
+   1778.2,
+   "fighting in the forest, intense fight,"
+  ],
+  [
+   1780.2,
+   "high action. And because this one is 5"
+  ],
+  [
+   1783.2,
+   "seconds, let me also increase the number"
+  ],
+  [
+   1785.5,
+   "of frames, so it's roughly 5 seconds."
+  ],
+  [
+   1788.4,
+   "And that's pretty much it. Let's press"
+  ],
+  [
+   1790.7,
+   "generate. All right, and here's what we"
+  ],
+  [
+   1792.7,
+   "get. You can see some really noticeable"
+  ],
+  [
+   1795.1,
+   "flaws with this generation, especially"
+  ],
+  [
+   1797.2,
+   "distortions with the faces and the"
+  ],
+  [
+   1799.0,
+   "limbs. So, honestly, this control video"
+  ],
+  [
+   1801.4,
+   "feature isn't as good as some other"
+  ],
+  [
+   1803.2,
+   "tools like One animate or scale, which"
+  ],
+  [
+   1805.5,
+   "are used for 1.2.2. But, that's just one"
+  ],
+  [
+   1807.7,
+   "quick example of how you can use one of"
+  ],
+  [
+   1810.0,
+   "these features to control the movements"
+  ],
+  [
+   1812.6,
+   "or composition of your videos. All"
+  ],
+  [
+   1814.8,
+   "right, so that sums up how you can use"
+  ],
+  [
+   1817.1,
+   "these control video features to control"
+  ],
+  [
+   1820.3,
+   "the pose or composition of your"
+  ],
+  [
+   1822.3,
+   "generation with a reference video. And"
+  ],
+  [
+   1824.6,
+   "that sums up my review and installation"
+  ],
+  [
+   1827.0,
+   "tutorial on LTX 2.3. Let me know in the"
+  ],
+  [
+   1830.7,
+   "comments what you think of this, what"
+  ],
+  [
+   1832.5,
+   "other cool or impressive things were you"
+  ],
+  [
+   1834.4,
+   "able to get it to generate. If you run"
+  ],
+  [
+   1836.7,
+   "into any errors with the installation,"
+  ],
+  [
+   1838.7,
+   "welcome to copy and paste the exact"
+  ],
+  [
+   1840.8,
+   "error message that you see in the"
+  ],
+  [
+   1842.2,
+   "comments below and I'll try to help you"
+  ],
+  [
+   1843.6,
+   "troubleshoot as much as possible. As"
+  ],
+  [
+   1846.4,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1848.6,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1851.5,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1853.5,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1855.5,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1857.8,
+   "just so much happening in the world of"
+  ],
+  [
+   1859.6,
+   "AI every week, I can't possibly cover"
+  ],
+  [
+   1862.0,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1864.5,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1866.8,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1869.5,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1871.8,
+   "that will be in the description below."
+  ],
+  [
+   1873.7,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   1875.8,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "LTX 2.3",
@@ -130,7 +3391,7 @@
    "start": 0,
    "end": 66,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is now the best open-source video generator with audio built in. It's called LTX 2.3 and this is blazing fast. It can run on low VRAM, plus it can generate up to 20 seconds of video and up to 4K in resolution. So, in this video, I'm going to show you some personal demos and compare it with the previous version. Plus, of course, I'm going to show you how to install this locally on your computer so you can run it for free and unlimited times offline, even if you have low VRAM. Let's jump right in. First of all, here's a brief background on the state of open-source AI video generation. So far, the only good quality model that can generate video with audio natively baked in was LTX2, which was already pretty good. But a few days ago, they just released LTX 2.3, which is quite a significant upgrade. They claim that it has much better motion consistency and prompt understanding and audio quality compared to version 2. Plus, it has new capabilities like first frame, last frame, as well as vertical formats. Now, is this really true? Here are some of my personal tests comparing the previous"
   },
   {
    "name": "Wan2GP",
@@ -140,7 +3401,7 @@
    "start": 1320,
    "end": 1630,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Double-click into your 1 to GP folder, wherever you downloaded this, and then at the top here, type in CMD to open this up in command prompt. And then next we need to use conda to activate or go in our virtual environment first. So, let's type in conda activate and then whatever we named our virtual environment, in our case 1 to GP. So, you should see your environment name in parentheses at the start of the line, which signifies that you are now within your virtual environment. And the next step here is to just copy and paste this line. So, this is going to use Python to run this WGP.py file, which starts up the interface. So, I'm just going to paste this in here and then press enter, and fingers crossed this is going to start the interface in my browser. Now, the first time you run this it might take a few more minutes because it needs to install this FFmpeg.zip file, but afterwards you should see this line, and you just need to hold down control and then click this link to open this interface on your web browser. So, this is the 1 to GP interface, and down here is where you can select whichever video generator you want. Now, LTX 2.3 is actually hidden in LTX 2. So, let's select LTX 2 first and then down here is where we can select 2.3. And here is where we can select dev and distilled. For the dev model, this takes a bit longer to run, but it's better quality. And then for distilled, this requires fewer steps, so it runs a bit faster, but at the sacrifice of some quality. Let's just go with the distilled version for my demonstration. Now, before we even start generating any videos, what I like to do first is go to configuration. And then over here, if we click on performance, down here for default memory profile for video, since we are generating videos in our instance, make sure you select the appropriate profile that fits your hardware. For example, if you happen to have a ton of RAM, here it says 64 GB of RAM, but low VRAM, then profile 2 would be right for you. Or if you have the reverse, if you have low RAM but high VRAM, then you can choose profile 3. So, just choose the profile that's right for you so that the performance is more optimized. And then over here, we can either choose to enter a text prompt or enter a reference image as the starting frame of the image. Plus, we can also check this to add an image as the end frame, which I'll show you in a second. And then also, we can"
   },
   {
    "name": "Git",
@@ -150,7 +3411,7 @@
    "start": 908,
    "end": 970,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "On your computer first in order for this to work. If you already have Git installed, feel free to skip to the next section. If you don't, here's how to install it. I'll link to this installer page in the description below. All you need to do is download the latest release for whatever operating system you're using. So, I'm using Windows, so I'm just going to click on download for Windows. I'm running 64-bit, so I'm going to click on this to download, and it's now downloading this EXE file. So, once that's completed, all we got to do is open that EXE file, and then follow the steps. So, I'm going to click on next. I'm just going to go with the default install location, which is program files/git. So, I'll click next for that, and then I'm just going to leave this at the default. And then I'm going to click on next again, and click next here. We're just going to use the default settings for all of these. There's a lot of settings that you need to go through, so I'm just going to click next for all of these. All right, and then it should go ahead and install all the files. So, this might take a few minutes. Perfect. So, now we have Git installed. All right, so assuming you do have Git installed, the first step is to choose"
   },
   {
    "name": "Miniconda",
@@ -160,7 +3421,7 @@
    "start": 1028,
    "end": 1188,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This does require that you have conda installed first. If you already have conda installed, feel free to skip to the next section. If you don't, here's how to install it. Now Anaconda is a package that installs a ton of different Python libraries for data science and machine learning. And most of these packages are needed to run AI tools like one to GP. However, Anaconda is quite bulky so it takes up a few gigabytes in size. So what I recommend instead is installing Miniconda. This is a bare-bones package of Anaconda which only installs the essential packages and you can always install additional packages later if you want. So this saves you a lot of space and it's faster to install. So I'm going to link to this Miniconda installer page in the description below. And then if you scroll down here, all you need to do is click on this link to sign up for free first, but then afterwards you can download this Miniconda installer. So let's click on this and then you can save this anywhere. All right, after downloading the EXE I'm going to open this up and it's going to launch this installer. So I'm going to click next and then agree and then let's set this to all users. I'm going to go with the default destination folder and then I'm going to check this as well, clear the package cache upon completion. This just gives you back some more disk space without affecting functionality. All right, once that's completed let's click next and then we are finished. Now we aren't done yet. So if you open up the command prompt and you type in conda version, you're still going to see that conda is not recognized. This is because we haven't added Anaconda to our path yet. So let's exit out of this and then to add it to our path, we simply search for this function, edit the system environment variables. We're going to click on this and then click on environment variables and then click on the one that says path and then click edit. And here's where you add in the path of Anaconda. So it depends where you installed Anaconda. For me I installed it in program data. So it's going to be in program data {slash} mini conda. And then if I double click on scripts, you can see that conda is here. So, this is the folder we want to paste in. So, I'm going to right click on this and then copy as path. And then back in the environment variables window, I'm going to click new and then paste in the"
   }
  ]
 }

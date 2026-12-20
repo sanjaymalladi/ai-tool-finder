@@ -2974,5 +2974,25 @@
    "chapter_matched": false,
    "excerpt": "OpenAI just released their latest model, GPT 5.5, and this is now the best and most performant AI model you can use. This is a huge upgrade if you use it properly. So, in this video, I'm going to show you all of the incredible things you can do with it. Plus, we're going to go over its specs and where to use it, and finally, we're going to compare its performance and benchmarks against other competitor models. Let's jump right in. Thanks to HubSpot for sponsoring this video. First of all, note that all the top models out there can already do simple stuff like helping you summarize things, writing an essay, writing emails or social media posts, and other simple stuff. So, I'm not going to test any of these in this video. I'm going to give it way trickier tasks and really push it to its limits so you can see how performant this is. Now, there are several places where you can use GPT 5.5. Of course, you can use it on ChatGPT, but especially if you're trying to build or vibe code something, then it's highly recommended that you use their Codex app instead, which you can download and try for free. Because in Codex, you can basically get an agent or multiple agents to work on an entire project in a folder. For example, for this video, you can see that I have all these different folders, and each is a separate project, which I'll show you in a second. And this allows you to build way more complex stuff and also keep iterating on your project. This is much more effective compared to just using the ChatGPT interface. Let's start off with a really hard test already. Build a fully interactive 3D digital twin of Earth that allows users to zoom seamlessly from outer space down to individual city streets. Show a realistic Planet Earth. Use publicly available assets, models, and layers if needed. Make sure it loads efficiently on a regular web browser. And then for this, I'm going to select GPT 5 extra high, and then press run. Now, this is a thinking model, so it actually thought for quite a while before it gave me this output. And this output is already pretty good. But the 3D buildings were kind of lackluster, so I wrote make the 3D view look better. It should span all buildings. And then afterwards, it was kind of laggy, so I wrote the buildings should be loaded more efficiently for a regular web browser. And finally, here is what we get. So, here is what the Earth digital twin looks like. It even"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797799279,
+  "results": [
+   {
+    "does": "GPT-5.5 is an advanced large language model capable of summarizing text, writing essays, emails, and social media posts.",
+    "said": "The YouTuber claims it is the best and most performant AI model available, offering huge upgrades when used properly. He notes it can handle simple tasks like summarization and writing.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "chat",
+     "text-generation",
+     "writing",
+     "summarization",
+     "openai"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

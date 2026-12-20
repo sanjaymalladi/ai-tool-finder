@@ -4620,5 +4620,235 @@
    "chapter_matched": true,
    "excerpt": "Is an AI that can generate floor plans. The project is called Unified Vector Floor Plan Generation, and they basically trained an AI to take a description of a room or building as input, and then it outputs a floor plan image. And it can create floor plans with variable numbers of rooms and doors, which is an improvement over previous methods. The reason they're able to train this is because of a special language called FML. Not this FML, it actually stands for Floor Plan Markup Language. So, think of this as like HTML, but for houses. Instead of pixels, you get structured tags that describe everything in the layout, including rooms, walls, doors, positions, all written in a sequence. And once you represent a floor plan this way, then it becomes a language problem, right? You can easily train an AI to generate this type of output. So, that's what the researchers here did. Now, they've only released a technical paper on this right now. There's no GitHub or anything, so I'm not going to spend too much time on it. If you're interested in reading further, I'll link to this page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797799890,
+  "results": [
+   {
+    "does": "A general-purpose AI model capable of finding and exploiting deep software vulnerabilities.",
+    "said": "Shows it surpasses skilled humans at hacking, finding hidden flaws in OS and core infrastructure. Verdict: Too dangerous to release publicly yet.",
+    "category": "Other",
+    "tags": [
+     "cybersecurity",
+     "vulnerability",
+     "hacking",
+     "software",
+     "anthropic",
+     "glasswing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source LLM that excels at agentic coding and handling complex long-term tasks.",
+    "said": "Shows it beats closed models like GPT-5.4 on SWE Bench Pro. Verdict: Best open-source model for building full AI agents.",
+    "category": "Coding",
+    "tags": [
+     "llm",
+     "open-source",
+     "coding",
+     "agents",
+     "glm",
+     "z-ai"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A 4D world model that turns reference videos into interactive, explorable 3D environments.",
+    "said": "Shows consistent navigation and interaction within the generated world. Verdict: Useful for training robots, autonomous driving, and games.",
+    "category": "World Models & Games",
+    "tags": [
+     "video",
+     "3d",
+     "world-model",
+     "interactive",
+     "robotics",
+     "inspatio"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A suite of tools including realistic avatars, a new anime model, and a real-time video game generator.",
+    "said": "Shows the new compression method beats Google's Turbo Quant. Verdict: Teases DeepSeek v4 and features fast, lightweight anime generation.",
+    "category": "Other",
+    "tags": [
+     "avatars",
+     "anime",
+     "video-game",
+     "compression",
+     "deepseek",
+     "real-time"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A generative world model designed to run interactively on consumer hardware GPUs.",
+    "said": "Shows 720p/60fps generation on high-end systems and 360p on lower-end hardware. Verdict: Trade-off between quality and real-time performance.",
+    "category": "World Models & Games",
+    "tags": [
+     "generative",
+     "world",
+     "gpu",
+     "real-time",
+     "overworld",
+     "consumer"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Meta's new AI model released after months of silence following team restructuring.",
+    "said": "Shows performance benchmarks where the highlighted column indicates the best performer. Verdict: A new team released it after poaching researchers.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "meta",
+     "benchmark",
+     "muse-spark",
+     "ai-news",
+     "research"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source AI model that generates full songs from prompts and lyrics.",
+    "said": "Shows it beats Udio and Suno on benchmarks but is close to Suno v4. Verdict: Runs incredibly fast on consumer devices.",
+    "category": "Audio & Music",
+    "tags": [
+     "music",
+     "song-generation",
+     "open-source",
+     "audio",
+     "step-xl",
+     "suno"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A method that aligns text prompts with visual instances to fix object count errors in video generation.",
+    "said": "Shows it correctly generates exactly two kids and two snowmen instead of hallucinating extra items. Verdict: Fixes counting hallucinations in diffusion models.",
+    "category": "Video",
+    "tags": [
+     "video",
+     "counting",
+     "diffusion",
+     "prompt",
+     "numina",
+     "alignment"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source KV cache compression algorithm that beats Google's Turbo Quant in speed and quality.",
+    "said": "Shows 28% faster decode and 44x fewer parameters. Verdict: A technical improvement for running LLMs locally.",
+    "category": "Other",
+    "tags": [
+     "llm",
+     "compression",
+     "quantization",
+     "tech",
+     "rotorquant",
+     "performance"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A framework that scales physical plausibility in video generation through joint multimodal modeling.",
+    "said": "Shows videos with realistic motion and object interaction instead of warped pixels. Verdict: Adds physical understanding to fix strange physics.",
+    "category": "Video",
+    "tags": [
+     "video",
+     "physics",
+     "generation",
+     "multimodal",
+     "mmphysvideo",
+     "realism"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A virtual try-on tool that animates humans wearing new clothing based on pose videos.",
+    "said": "Shows retaining facial features and body shape while changing outfits. Verdict: Works for upper and lower body clothing with pose skeletons.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "virtual-try-on",
+     "animation",
+     "clothing",
+     "avatar",
+     "vton",
+     "pose"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A lightweight 2 billion parameter model optimized for generating anime images and non-photorealistic art.",
+    "said": "Shows excellent understanding of Danbooru tags and quality tags. Verdict: Best option for fast, lightweight anime image generation.",
+    "category": "Image",
+    "tags": [
+     "anime",
+     "image-generation",
+     "lightweight",
+     "modelscope",
+     "anima-v3",
+     "tags"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates high-quality 3D human and robot motions from text prompts using kinematic motion diffusion.",
+    "said": "Shows examples of running, dancing, and robot stumbling with proper physics. Verdict: Creates realistic movements with object interaction and balance.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "3d-motion",
+     "human-animation",
+     "robotics",
+     "text-to-motion",
+     "physics-simulation",
+     "mocap"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Allows precise fine-grained editing of object positions and camera angles in static images.",
+    "said": "Demonstrates moving objects and adjusting yaw, pitch, and zoom. Says it outperforms competitors like Nano Banana and Seedream on benchmarks.",
+    "category": "Image",
+    "tags": [
+     "image-editing",
+     "object-placement",
+     "camera-angle",
+     "fine-grained",
+     "spatial-editing",
+     "3d-view"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates full conversational avatars in real-time capable of singing and multiple languages.",
+    "said": "Shows a demo of an avatar introducing itself, high-fiving, and singing a song. Verdict: Handles emotions and multi-modal interactions smoothly.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "conversational-avatars",
+     "real-time",
+     "lip-sync",
+     "singing",
+     "multi-language",
+     "video-generation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates vector floorplan images from text descriptions using a structured markup language.",
+    "said": "Shows creation of layouts with variable rooms and doors. Says it uses FML (Floor Plan Markup Language) instead of pixels for structured output.",
+    "category": "Productivity",
+    "tags": [
+     "floorplan-generation",
+     "vector-graphics",
+     "text-to-image",
+     "architecture",
+     "markup-language",
+     "room-layout"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

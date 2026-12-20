@@ -4199,5 +4199,194 @@
    "chapter_matched": true,
    "excerpt": "Google releases their most expressive text-to-speech model yet. It's called Gemini 3.1 Flash text-to-speech and here are some of its examples. Note that this new TTS model can now accept meta tags that dictate the emotion or how the sentence should be spoken. For example, excited, amazed, whispers, panicked, sighs, and laughs. Let's hear the results. >> Welcome to the next generation of Gemini text-to-speech. Watch how these tags transform the tone. We can drop into a dark, suspenseful whisper or speed things UP TO ABSOLUTE PANIC mode because we're running out of time. The model breathes. It even laughs. The best part is being able to control the timing with a dramatic pause. >> As you can see, this new model generates very natural sounding speech with fine-grained control over the style, pacing, and delivery. You can add these tags that control emotion and rhythm right within your prompt. Here's another fun example where we can generate different ways to speak up this script. So first, here's just a safe, neutral academic who speaks like he's giving a lecture. >> To be or not to be. That is the question. Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune. >> And then next we have a troubled philosopher who's having an internal debate with himself. You can even specify like really subtle stuff like this. >> To be or not to be. That is the question. Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune. >> And then next we have a deranged outcast. >> To be or not to be, that is the question. Whether 'tis nobler in the mind to suffer the slings and arrows of outrageous fortune. Or to take arms against a sea of troubles and by opposing end them? >> [snorts] >> To die, to sleep, no more. And by a sleep to say we end the heartache and the thousand natural shocks that flesh is heir to. >> So this is an extremely expressive result. You can see it even beats 11 Labs version 3. This supports over 70 languages as well. Now this is already out via API and Google's AI Studio. So if you click on this link here, you can select the latest Gemini 3.1 flash TTS and you can try this for free. So for example, here is where you can add a scene, here's where you can add context and then here's where you can add a script with meta tags that control the expressiveness and pacing of the speech. Now unfortunately, this Gemini TTS only"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797799583,
+  "results": [
+   {
+    "does": "A training-free method for fine-grained temporal control in multi-event video generation.",
+    "said": "Shows seamless transitions between multiple scenes (e.g., eagle to cyberpunk city) using Alibaba's Wan model. It is a plug-and-play technique that solves the lack of temporal control in existing video generators.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "temporal-control",
+     "multi-scene",
+     "video-generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A family of ultra-efficient 1.58-bit language models designed for edge devices.",
+    "said": "Says these models balance strict memory constraints with high accuracy by using ternary logic instead of standard 16-bit precision. They allow running AI on consumer or edge devices where large models cannot fit.",
+    "category": "LLM & Chat",
+    "tags": [
+     "language-model",
+     "edge-ai",
+     "low-bit",
+     "efficient-llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A specialized reasoning model for accelerating drug discovery and life sciences research.",
+    "said": "Shows how it helps with literature review and experimental design to speed up the 10-15 year drug discovery process. It addresses bottlenecks in scientific workflows by automating complex research tasks.",
+    "category": "Research & Science",
+    "tags": [
+     "drug-discovery",
+     "genomics",
+     "scientific-ai",
+     "reasoning"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "An open-vocabulary monocular 3D detector capable of handling 13.5K categories.",
+    "said": "Demonstrates understanding objects in 3D from a single RGB image across diverse real-world scenarios. It recovers object extent, location, and orientation without requiring labeled training data for every category.",
+    "category": "3D",
+    "tags": [
+     "3d-detection",
+     "monocular",
+     "object-detection",
+     "spatial-intelligence"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A lightweight 2B parameter diffusion model for efficient text-to-video generation.",
+    "said": "Shows it requires significantly less compute (under 100K GPU hours) and training data than state-of-the-art methods. It generates diverse scenes and art styles with high efficiency compared to larger models.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "diffusion",
+     "lightweight",
+     "video-generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A framework for generating animatable 3D assets with built-in skeletons from single images.",
+    "said": "Shows it can create articulated rigs for humans, animals, and machinery directly from photos. Users can plug these assets into animation software without messy post-processing to fully animate the objects.",
+    "category": "3D",
+    "tags": [
+     "3d-generation",
+     "animatable",
+     "skeleton",
+     "asset-generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "An open-ended world model for real-time interactive creation and exploration.",
+    "said": "Shows users can create infinite 3D worlds with characters riding horses, dragons, or skateboards. It allows direct scene creation via text, voice, or images for continuous audio-video generation.",
+    "category": "World Models & Games",
+    "tags": [
+     "world-model",
+     "3d-generation",
+     "interactive",
+     "real-time"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A 3D world generator that converts videos into explorable interactive 3D environments.",
+    "said": "Shows it accurately reconstructs scenes from raw video into 3D Gaussian splats. It maintains consistency even when exploring different angles or returning to the scene after a long time.",
+    "category": "3D",
+    "tags": [
+     "3d-reconstruction",
+     "video-to-3d",
+     "point-cloud",
+     "gaussian-splats"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A multimodal world model for reconstructing, generating, and simulating interactive 3D worlds.",
+    "said": "Shows it can generate complete 3D scenes from text, images, or videos with first-person or third-person perspectives. It allows controlling different characters within the generated environment.",
+    "category": "World Models & Games",
+    "tags": [
+     "3d-generation",
+     "world-model",
+     "simulation",
+     "interactive"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A model for generating realistic human-object interaction videos from reference images and audio.",
+    "said": "Shows it creates UGC content by making fictional characters talk about specific products like makeup or protein powder. It offers better consistency than competitors when injecting reference images for both person and product.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "human-object",
+     "reference-video",
+     "marketing-content"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An advanced software engineering model with gains in autonomous agentic workflows.",
+    "said": "Shows it handles complex long-running tasks with less supervision than previous versions. It outperforms the previous leader on benchmarks like SweepBench Pro and Terminal Bench for software engineering.",
+    "category": "Agents & Automation",
+    "tags": [
+     "software-engineering",
+     "agentic-ai",
+     "coding",
+     "autonomous"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "A sparse MoE language model optimized for autonomous coding and agentic tasks.",
+    "said": "Shows it outperforms similar-sized models on benchmarks like Terminal Bench and SweepBench. It activates only 3 billion parameters out of 35 billion, making it efficient for autonomous programming tasks.",
+    "category": "Coding",
+    "tags": [
+     "language-model",
+     "coding",
+     "moe",
+     "autonomous-ai"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "TokenLight enables precise 3D lighting control in static images using attribute tokens.",
+    "said": "Shows continuous control over intensity, color, and 3D light positions via arrow keys. The YouTuber demonstrates moving lights closer/farther and changing colors like yellow in real-time.",
+    "category": "Image",
+    "tags": [
+     "image-editing",
+     "lighting",
+     "3d-control",
+     "photography",
+     "cv2026"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "GameWorld provides a standardized benchmark for evaluating multimodal AI agents playing browser games.",
+    "said": "Says it includes 34 games and 170 tasks with outcome-based state verification. Shows a live stream of an AI model playing a game to demonstrate evaluation reliability.",
+    "category": "World Models & Games",
+    "tags": [
+     "benchmark",
+     "game-ai",
+     "multimodal",
+     "browser-games",
+     "evaluation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Gemini 3.1 Flash TTS generates expressive speech using granular audio tags for emotion and timing.",
+    "said": "Shows examples of whispering, panicking, laughing, and dramatic pauses controlled by meta tags. Demonstrates how tags transform tone from excited to panicked instantly.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-speech",
+     "emotion",
+     "voice-generation",
+     "audio-tags",
+     "google"
+    ],
+    "access": "freemium"
+   }
+  ]
+ }
 }

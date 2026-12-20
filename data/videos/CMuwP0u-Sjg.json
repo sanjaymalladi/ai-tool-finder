@@ -89,8 +89,3217 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/CMuwP0u-Sjg/hqdefault.jpg",
  "view_count": 101029,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "Finally, we have a free and open source"
+  ],
+  [
+   2.1,
+   "AI that's pretty good for music"
+  ],
+  [
+   3.8,
+   "production. This allows you to create"
+  ],
+  [
+   5.8,
+   "separate stems that actually fit"
+  ],
+  [
+   7.9,
+   "together so you can mix and master them"
+  ],
+  [
+   10.1,
+   "manually to create a full song. And the"
+  ],
+  [
+   12.4,
+   "best part is this works with low VRAM."
+  ],
+  [
+   15.2,
+   "Plus this is insanely fast. So in this"
+  ],
+  [
+   17.6,
+   "video I'm going to show you some really"
+  ],
+  [
+   19.4,
+   "cool demos. Plus of course I'm also"
+  ],
+  [
+   21.4,
+   "going to go over how to install this so"
+  ],
+  [
+   23.4,
+   "you can run it for free and unlimited"
+  ],
+  [
+   25.2,
+   "times offline. Let's jump right in. All"
+  ],
+  [
+   27.7,
+   "right, so the model is called Foundation"
+  ],
+  [
+   29.8,
+   "1. And the really awesome thing about"
+  ],
+  [
+   31.8,
+   "this is this actually follows the tempo,"
+  ],
+  [
+   35.4,
+   "the key, and the number of bars that you"
+  ],
+  [
+   37.4,
+   "specify. Plus this is also trained to"
+  ],
+  [
+   40.0,
+   "understand instruments, timbre, effects,"
+  ],
+  [
+   42.7,
+   "and notation in your prompt. Here's some"
+  ],
+  [
+   45.2,
+   "more details on what Foundation 1 does."
+  ],
+  [
+   47.7,
+   "This can generate musically coherent"
+  ],
+  [
+   50.0,
+   "loops for production workflows. As I"
+  ],
+  [
+   52.2,
+   "mentioned before, this understands BPM"
+  ],
+  [
+   54.1,
+   "and bar count and also major and minor"
+  ],
+  [
+   57.0,
+   "keys. This also is able to understand a"
+  ],
+  [
+   59.9,
+   "ton of different effects like reverb,"
+  ],
+  [
+   62.0,
+   "delay, distortion, modulation in your"
+  ],
+  [
+   64.0,
+   "prompt. You can also specify wet or dry"
+  ],
+  [
+   67.7,
+   "within your prompt and it's able to"
+  ],
+  [
+   69.1,
+   "understand this. Anyways, let's jump"
+  ],
+  [
+   71.0,
+   "straight in with some demos. So here is"
+  ],
+  [
+   73.7,
+   "their prompt. This is going to be a bass"
+  ],
+  [
+   75.4,
+   "with medium delay, medium reverb, low"
+  ],
+  [
+   77.5,
+   "distortion, phaser, sub bass, upper"
+  ],
+  [
+   79.9,
+   "mids, acid, gritty, wide, dubstep, etc."
+  ],
+  [
+   82.7,
+   "etc. Plus it's going to be eight bars at"
+  ],
+  [
+   85.0,
+   "140 BPM in the key of E minor. Let's"
+  ],
+  [
+   88.3,
+   "hear what this sounds like."
+  ],
+  [
+   90.4,
+   ">> [music]"
+  ],
+  [
+   96.9,
+   "[music]"
+  ],
+  [
+   103.5,
+   ">> So it does have some bass plus mids."
+  ],
+  [
+   106.3,
+   "There is some phaser effect. Plus there"
+  ],
+  [
+   108.2,
+   "is like medium delay and reverb. Plus it"
+  ],
+  [
+   110.1,
+   "does sound acid and gritty. And I"
+  ],
+  [
+   112.3,
+   "verified that this is indeed eight bars"
+  ],
+  [
+   114.4,
+   "at 140 BPM in the key of E minor. Here's"
+  ],
+  [
+   117.5,
+   "another example. Here's another bass"
+  ],
+  [
+   119.6,
+   "track, so it's going to be sub bass,"
+  ],
+  [
+   121.3,
+   "bass, gritty, small, square. So, you can"
+  ],
+  [
+   123.9,
+   "even like define the shape of the synth,"
+  ],
+  [
+   126.6,
+   "and then dark, digital, thick, etc.,"
+  ],
+  [
+   128.5,
+   "etc. Epic, choppy, melody, four bars,"
+  ],
+  [
+   131.5,
+   "150 bpm in the key of G sharp minor."
+  ],
+  [
+   135.6,
+   ">> [music]"
+  ],
+  [
+   140.2,
+   "[music]"
+  ],
+  [
+   141.4,
+   ">> And indeed, this does sound like a"
+  ],
+  [
+   142.9,
+   "square shape. It's pretty small, plus"
+  ],
+  [
+   144.9,
+   "it's clean and simple. Or here's a flute"
+  ],
+  [
+   147.4,
+   "example, so it's going to be flute, and"
+  ],
+  [
+   149.1,
+   "then pizzicato, punchy, present,"
+  ],
+  [
+   151.4,
+   "ambient, etc., etc."
+  ],
+  [
+   153.9,
+   ">> [music]"
+  ],
+  [
+   162.4,
+   "[music]"
+  ],
+  [
+   165.8,
+   ">> And then here we have a high saw, spacey"
+  ],
+  [
+   168.4,
+   "lead, warm, silky, smooth, etc., etc."
+  ],
+  [
+   171.3,
+   "We're even going to add some pitch"
+  ],
+  [
+   172.7,
+   "blend, plus it's going to be an arpeggio"
+  ],
+  [
+   175.0,
+   "with these settings. Let's hear what"
+  ],
+  [
+   177.2,
+   "this synth lead sounds like."
+  ],
+  [
+   189.3,
+   ">> [music]"
+  ],
+  [
+   192.6,
+   ">> And this sounds beautiful. Indeed, we"
+  ],
+  [
+   194.8,
+   "have some upper mids. This does sound"
+  ],
+  [
+   197.0,
+   "like high saw, plus we do hear some"
+  ],
+  [
+   199.4,
+   "really obvious pitch blends, and this is"
+  ],
+  [
+   201.3,
+   "an arpeggio. This sounds like a"
+  ],
+  [
+   202.8,
+   "beautiful synth lead to put on a track."
+  ],
+  [
+   204.8,
+   "Then next, here's a trumpet example."
+  ],
+  [
+   216.8,
+   ">> [music]"
+  ],
+  [
+   221.7,
+   ">> Not bad. And then here's a piccolo"
+  ],
+  [
+   223.6,
+   "example."
+  ],
+  [
+   224.7,
+   ">> [music]"
+  ],
+  [
+   229.3,
+   "[music]"
+  ],
+  [
+   234.5,
+   "[music]"
+  ],
+  [
+   238.2,
+   ">> Also pretty decent. I could hear some"
+  ],
+  [
+   240.4,
+   "elements of a flute and also a music box"
+  ],
+  [
+   242.8,
+   "in this track. Next here is a fiddle"
+  ],
+  [
+   245.6,
+   "bowed strings example. Let's hear what"
+  ],
+  [
+   248.0,
+   "this sounds like."
+  ],
+  [
+   259.4,
+   ">> [music]"
+  ],
+  [
+   263.8,
+   ">> Again, not bad. Now, this doesn't really"
+  ],
+  [
+   266.0,
+   "sound like a real string orchestra, but"
+  ],
+  [
+   268.6,
+   "this can easily be a sample which you"
+  ],
+  [
+   270.6,
+   "overlay in the background of a track."
+  ],
+  [
+   272.8,
+   "And then here is a kalimba mallet medium"
+  ],
+  [
+   275.6,
+   "reverb, etc., etc. Let's hear what this"
+  ],
+  [
+   278.1,
+   "sounds like."
+  ],
+  [
+   279.7,
+   ">> [music]"
+  ],
+  [
+   288.9,
+   "[music]"
+  ],
+  [
+   294.9,
+   ">> Really cool. So, those are some of their"
+  ],
+  [
+   297.6,
+   "examples. Next, let me actually show you"
+  ],
+  [
+   299.6,
+   "my personal demo on how I can get this"
+  ],
+  [
+   301.9,
+   "to generate a few samples and then layer"
+  ],
+  [
+   304.0,
+   "these samples together to create a full"
+  ],
+  [
+   306.0,
+   "song in a DAW. Now, here's what the"
+  ],
+  [
+   308.1,
+   "interface looks like. Don't worry, in"
+  ],
+  [
+   309.9,
+   "the latter half of the video, I'm going"
+  ],
+  [
+   311.4,
+   "to show you exactly how to install and"
+  ],
+  [
+   313.4,
+   "set this up so you can run it for free"
+  ],
+  [
+   315.7,
+   "and offline on your computer. Here's"
+  ],
+  [
+   317.9,
+   "where I enter my prompt. For my first"
+  ],
+  [
+   319.6,
+   "prompt, let's do something like high"
+  ],
+  [
+   321.2,
+   "saw, spacey lead, warm, silky smooth,"
+  ],
+  [
+   323.9,
+   "etc., etc. Pitch bend and arpeggio."
+  ],
+  [
+   326.6,
+   "Notice that it can actually understand"
+  ],
+  [
+   328.3,
+   "all these different keywords. And then"
+  ],
+  [
+   330.4,
+   "over here, I'm going to select eight"
+  ],
+  [
+   332.6,
+   "bars. And then for BPM, let's go with"
+  ],
+  [
+   334.8,
+   "120. And let's set the key to G major."
+  ],
+  [
+   338.2,
+   "Note that this model is able to generate"
+  ],
+  [
+   340.4,
+   "something that follows all these"
+  ],
+  [
+   342.0,
+   "settings. Anyways, let's press generate."
+  ],
+  [
+   344.3,
+   "And note that I'm using an RTX 5000 Ada"
+  ],
+  [
+   347.0,
+   "which has 16 GB of VRAM, so you can see"
+  ],
+  [
+   350.3,
+   "that it only takes like 15 seconds to"
+  ],
+  [
+   352.8,
+   "generate one audio track. So, this is"
+  ],
+  [
+   355.2,
+   "incredibly fast given that everything is"
+  ],
+  [
+   357.7,
+   "local and offline. And here's what I"
+  ],
+  [
+   360.1,
+   "got. Let me play this for you first."
+  ],
+  [
+   368.1,
+   ">> [music]"
+  ],
+  [
+   378.4,
+   ">> Not bad. So, next what I'm going to do"
+  ],
+  [
+   380.3,
+   "is download this file, and I'm going to"
+  ],
+  [
+   382.8,
+   "drag and drop this into a DAW. So, let"
+  ],
+  [
+   385.8,
+   "me drop it in here, and let me also make"
+  ],
+  [
+   387.8,
+   "sure the BPM is set to 120, and let's"
+  ],
+  [
+   391.2,
+   "call this something like synth. So,"
+  ],
+  [
+   392.9,
+   "that's my first track. By itself, it's"
+  ],
+  [
+   395.1,
+   "nothing much, but let's add more to"
+  ],
+  [
+   396.9,
+   "this. So, let's generate another track."
+  ],
+  [
+   399.4,
+   "This time, it's going to be fast, Rhodes"
+  ],
+  [
+   401.2,
+   "piano, dance, upbeat, energetic, ping"
+  ],
+  [
+   404.0,
+   "pong, and wide. I'm going to leave all"
+  ],
+  [
+   406.2,
+   "these settings the same so it can blend"
+  ],
+  [
+   408.0,
+   "in nicely with my previous track. Let's"
+  ],
+  [
+   410.3,
+   "press generate. And again, this is super"
+  ],
+  [
+   412.1,
+   "quick. It only takes around 15 seconds"
+  ],
+  [
+   414.3,
+   "to generate an audio clip. And here's"
+  ],
+  [
+   416.5,
+   "what I got."
+  ],
+  [
+   418.5,
+   ">> [music]"
+  ],
+  [
+   423.8,
+   "[music]"
+  ],
+  [
+   429.7,
+   "[music]"
+  ],
+  [
+   433.5,
+   ">> Not bad. Let me download this, and then"
+  ],
+  [
+   436.2,
+   "I'm going to drag and drop it as another"
+  ],
+  [
+   437.8,
+   "track on my DAW. So, now if I play both"
+  ],
+  [
+   441.1,
+   "tracks together, here's what it sounds"
+  ],
+  [
+   442.8,
+   "like."
+  ],
+  [
+   451.7,
+   "So, you can see they do kind of fit"
+  ],
+  [
+   453.3,
+   "together. It's the same key and the same"
+  ],
+  [
+   455.4,
+   "BPM. Now, of course, I'm not just going"
+  ],
+  [
+   457.1,
+   "to layer them like this. I'm going to"
+  ],
+  [
+   458.5,
+   "mix and master them a bit better"
+  ],
+  [
+   460.3,
+   "afterwards. But next, let's generate yet"
+  ],
+  [
+   462.9,
+   "another track. This time, let's try"
+  ],
+  [
+   464.8,
+   "spacey, futuristic, kawaii lead, warm,"
+  ],
+  [
+   468.0,
+   "silky smooth, etc., etc. Let's see what"
+  ],
+  [
+   470.9,
+   "that gives us. All right, here's my"
+  ],
+  [
+   472.4,
+   "result."
+  ],
+  [
+   489.4,
+   "You can hear it's quite a nice arpeggio"
+  ],
+  [
+   491.3,
+   "with some nice reverb. Let me download"
+  ],
+  [
+   493.6,
+   "this and again, I'm going to drag and"
+  ],
+  [
+   494.7,
+   "drop it onto my DAW like this. So now we"
+  ],
+  [
+   497.8,
+   "have three tracks. Now, a really cool"
+  ],
+  [
+   500.0,
+   "thing about this is you can also"
+  ],
+  [
+   502.0,
+   "download the MIDI file of your generated"
+  ],
+  [
+   504.6,
+   "audio. So these are basically the notes"
+  ],
+  [
+   506.9,
+   "of this audio clip and you can plug in"
+  ],
+  [
+   508.8,
+   "another instrument to play these notes"
+  ],
+  [
+   510.8,
+   "afterwards. So let me download this MIDI"
+  ],
+  [
+   512.8,
+   "file and then back to my DAW, let me"
+  ],
+  [
+   515.6,
+   "first create a new instrument. So I'm"
+  ],
+  [
+   517.9,
+   "going to use this chimes virtual"
+  ],
+  [
+   519.7,
+   "instrument. For your reference, here's"
+  ],
+  [
+   521.4,
+   "what it sounds like."
+  ],
+  [
+   524.0,
+   "Now, what I'm going to do is take the"
+  ],
+  [
+   525.7,
+   "MIDI file that I downloaded and drag it"
+  ],
+  [
+   527.9,
+   "onto here. So now if I just solo this"
+  ],
+  [
+   530.3,
+   "track, it's going to play this sound."
+  ],
+  [
+   537.1,
+   "But using my chimes instrument. So let's"
+  ],
+  [
+   539.0,
+   "hear what that sounds like."
+  ],
+  [
+   549.3,
+   "Now, it's not perfect, but it's pretty"
+  ],
+  [
+   550.8,
+   "close to the original melody. Now,"
+  ],
+  [
+   552.7,
+   "there's too many mids for all these"
+  ],
+  [
+   555.0,
+   "tracks. So actually, what I'm going to"
+  ],
+  [
+   556.6,
+   "do is select everything and move it one"
+  ],
+  [
+   558.8,
+   "octave up."
+  ],
+  [
+   562.3,
+   "Let's play this again."
+  ],
+  [
+   570.2,
+   "Perfect. So by now, we already have four"
+  ],
+  [
+   572.5,
+   "tracks that were generated with this AI."
+  ],
+  [
+   575.1,
+   "Next, I feel like adding some staccato"
+  ],
+  [
+   577.1,
+   "strings to the song as well. So, for my"
+  ],
+  [
+   579.2,
+   "prompt up here, let's try something like"
+  ],
+  [
+   581.4,
+   "fiddle strings staccato short powerful"
+  ],
+  [
+   584.2,
+   "epic etc. etc. And here is my result."
+  ],
+  [
+   594.9,
+   "Not bad. Next, let me also download this"
+  ],
+  [
+   597.2,
+   "track and then drag and drop it into my"
+  ],
+  [
+   599.5,
+   "DAW. So, right now we have all five of"
+  ],
+  [
+   602.3,
+   "these tracks. Let me play you everything"
+  ],
+  [
+   604.3,
+   "first. This is going to sound pretty"
+  ],
+  [
+   606.0,
+   "noisy and muddy, but I'm going to clean"
+  ],
+  [
+   607.5,
+   "it up afterwards."
+  ],
+  [
+   614.1,
+   "All right, so it sounds like that. Now,"
+  ],
+  [
+   615.8,
+   "what I'm going to do is manually add"
+  ],
+  [
+   617.7,
+   "some bass and also some drums because"
+  ],
+  [
+   620.3,
+   "apparently for this AI, note that"
+  ],
+  [
+   622.4,
+   "percussion and drum sounds are outside"
+  ],
+  [
+   624.6,
+   "the scope. So, I'm going to add some"
+  ],
+  [
+   626.3,
+   "bass and drums. I'm going to rearrange"
+  ],
+  [
+   628.2,
+   "certain things, pan stuff left and right"
+  ],
+  [
+   630.4,
+   "to basically mix this better. All right,"
+  ],
+  [
+   632.4,
+   "so that's pretty much it. It's just a"
+  ],
+  [
+   633.9,
+   "really simple song that I made in like 3"
+  ],
+  [
+   636.4,
+   "minutes. Here's what it sounds like from"
+  ],
+  [
+   638.1,
+   "beginning to end."
+  ],
+  [
+   656.3,
+   ">> [music]"
+  ],
+  [
+   664.2,
+   "[music]"
+  ],
+  [
+   676.0,
+   "[music]"
+  ],
+  [
+   680.6,
+   "[music]"
+  ],
+  [
+   685.8,
+   "[music]"
+  ],
+  [
+   704.1,
+   ">> Nothing too fancy, but as you can see"
+  ],
+  [
+   705.9,
+   "with this AI, I can now create like"
+  ],
+  [
+   708.0,
+   "multiple samples that align to the same"
+  ],
+  [
+   711.2,
+   "BPM and key and then mix and master them"
+  ],
+  [
+   713.4,
+   "together myself to create a full song. I"
+  ],
+  [
+   716.0,
+   "can also download the MIDI file, so I"
+  ],
+  [
+   718.3,
+   "only get information about the notes and"
+  ],
+  [
+   720.6,
+   "then I can play these notes with another"
+  ],
+  [
+   722.5,
+   "virtual instrument if I want. I can also"
+  ],
+  [
+   724.4,
+   "take an existing track and use that as a"
+  ],
+  [
+   726.2,
+   "reference to generate a new track, which"
+  ],
+  [
+   728.5,
+   "I'll show you later in the video. So"
+  ],
+  [
+   730.3,
+   "overall, a super flexible tool. On my"
+  ],
+  [
+   732.7,
+   "channel, I featured so many different AI"
+  ],
+  [
+   734.8,
+   "models and tools. It can be very"
+  ],
+  [
+   736.9,
+   "overwhelming. What if you can use all of"
+  ],
+  [
+   739.0,
+   "these models all in one platform? And"
+  ],
+  [
+   741.2,
+   "that brings us to Chat LLM by Abacus AI,"
+  ],
+  [
+   744.5,
+   "the sponsor of this video. Chat LLM is"
+  ],
+  [
+   746.7,
+   "an all-in-one platform for you to use"
+  ],
+  [
+   748.8,
+   "the best AI models out there. You can"
+  ],
+  [
+   751.0,
+   "seamlessly switch between different"
+  ],
+  [
+   752.7,
+   "models in your chats. Plus, you can also"
+  ],
+  [
+   754.9,
+   "use all the top image generators out"
+  ],
+  [
+   757.1,
+   "there, as well as the top video models"
+  ],
+  [
+   759.3,
+   "out there, all in one integrated"
+  ],
+  [
+   761.0,
+   "platform. And they're usually very quick"
+  ],
+  [
+   762.8,
+   "to add a model to their site once it"
+  ],
+  [
+   764.3,
+   "comes out. Plus, if you're coding"
+  ],
+  [
+   765.9,
+   "something, they have a really useful"
+  ],
+  [
+   767.9,
+   "artifacts feature so that you can"
+  ],
+  [
+   769.8,
+   "preview your generation side by side."
+  ],
+  [
+   772.4,
+   "Plus, they have a deep agent feature"
+  ],
+  [
+   774.5,
+   "which can do some really complex tasks"
+  ],
+  [
+   776.7,
+   "all autonomously, like creating"
+  ],
+  [
+   778.4,
+   "PowerPoints, websites, and research"
+  ],
+  [
+   780.5,
+   "reports. It's going to supercharge your"
+  ],
+  [
+   782.6,
+   "productivity. Best of all, you can"
+  ],
+  [
+   784.6,
+   "access all of these AI models and image"
+  ],
+  [
+   787.0,
+   "and video generators and deep agent for"
+  ],
+  [
+   789.1,
+   "only $10 a month. This is way cheaper"
+  ],
+  [
+   791.8,
+   "than if you paid for each tool"
+  ],
+  [
+   793.4,
+   "separately. Definitely check out Chat"
+  ],
+  [
+   795.4,
+   "LLM that comes with Deep Agent in the"
+  ],
+  [
+   797.5,
+   "description below. Now, before we go"
+  ],
+  [
+   799.3,
+   "over how to install this, let's also go"
+  ],
+  [
+   801.6,
+   "over some additional specs of this"
+  ],
+  [
+   803.3,
+   "model. On this main page, which I'll"
+  ],
+  [
+   804.8,
+   "link to in the description below, this"
+  ],
+  [
+   806.4,
+   "includes all the instruments that"
+  ],
+  [
+   808.3,
+   "Foundation 1 was trained on. So, it's"
+  ],
+  [
+   810.2,
+   "especially good at synths, as you can"
+  ],
+  [
+   812.1,
+   "hear from my examples. You can also do"
+  ],
+  [
+   813.9,
+   "like keys, bass, bowed strings, mallet,"
+  ],
+  [
+   816.7,
+   "wind, guitar, brass, vocal, and plucked"
+  ],
+  [
+   819.2,
+   "strings. So, these are the main"
+  ],
+  [
+   821.1,
+   "categories of instruments, and if you"
+  ],
+  [
+   822.6,
+   "break that down further, it includes all"
+  ],
+  [
+   825.0,
+   "of these. So, like it includes different"
+  ],
+  [
+   826.7,
+   "types of synths. You can also do digital"
+  ],
+  [
+   828.7,
+   "piano or a pluck or a grand piano, bell,"
+  ],
+  [
+   831.8,
+   "pad, atmosphere, digital strings,"
+  ],
+  [
+   834.1,
+   "violin, etc., etc. There's a Rhodes"
+  ],
+  [
+   836.4,
+   "piano here, cello, flute, marimba,"
+  ],
+  [
+   839.0,
+   "trumpet, pan flute, choir, harp, church"
+  ],
+  [
+   841.6,
+   "organ, acoustic guitar, etc., etc. So,"
+  ],
+  [
+   844.4,
+   "these are all the instruments that it"
+  ],
+  [
+   845.9,
+   "supports. If you don't see the"
+  ],
+  [
+   847.6,
+   "instrument on your list, then chances"
+  ],
+  [
+   849.4,
+   "are it's not going to generate a good"
+  ],
+  [
+   851.0,
+   "sample of it. Here's the instrument"
+  ],
+  [
+   853.0,
+   "breakdown from its training data for"
+  ],
+  [
+   854.8,
+   "your reference. You can see it's mostly"
+  ],
+  [
+   856.7,
+   "like synth lead and synth bass, and"
+  ],
+  [
+   858.5,
+   "that's why it does really well in"
+  ],
+  [
+   860.2,
+   "generating synth samples. And then you"
+  ],
+  [
+   862.2,
+   "can also control the timbre of your"
+  ],
+  [
+   864.5,
+   "samples. So, you can use words like"
+  ],
+  [
+   866.9,
+   "warm, bright, wide, airy, thick, rich,"
+  ],
+  [
+   869.3,
+   "etc., etc. A ton of different keywords"
+  ],
+  [
+   871.7,
+   "which you can use to shape your sample"
+  ],
+  [
+   874.3,
+   "even further. And then as I've showed"
+  ],
+  [
+   876.0,
+   "you, you can also add additional effects"
+  ],
+  [
+   878.0,
+   "to your sample. For example, you can"
+  ],
+  [
+   879.8,
+   "control the reverb and the delay, and"
+  ],
+  [
+   882.2,
+   "also distortion, phaser, bit crush. And"
+  ],
+  [
+   885.0,
+   "then you can also control like the music"
+  ],
+  [
+   887.5,
+   "notation and structure of the sample."
+  ],
+  [
+   889.5,
+   "For example, you can make it a chord"
+  ],
+  [
+   891.8,
+   "progression or a melody or an arpeggio,"
+  ],
+  [
+   894.7,
+   "etc., etc. So, like these are all the"
+  ],
+  [
+   896.6,
+   "keywords which you can add to your"
+  ],
+  [
+   898.2,
+   "prompt to control the musical structure"
+  ],
+  [
+   900.8,
+   "further. And then like I said, this also"
+  ],
+  [
+   903.2,
+   "can follow the bar length and the BPM"
+  ],
+  [
+   905.5,
+   "that you specify. But note that"
+  ],
+  [
+   907.1,
+   "currently it only works with these BPMs,"
+  ],
+  [
+   910.0,
+   "so you can't do faster or slower. So,"
+  ],
+  [
+   912.7,
+   "here's the recommended prompt structure."
+  ],
+  [
+   914.8,
+   "You would add an instrument family and"
+  ],
+  [
+   917.0,
+   "then the specific instrument, and then"
+  ],
+  [
+   919.1,
+   "you would add some timbre tags if you"
+  ],
+  [
+   920.7,
+   "want, such as warm, smooth, etc. And"
+  ],
+  [
+   923.6,
+   "then you would add the notation, so like"
+  ],
+  [
+   926.1,
+   "melody or arpeggio, etc. And then you"
+  ],
+  [
+   928.5,
+   "would add the effect like reverb, delay,"
+  ],
+  [
+   931.0,
+   "etc. And that's pretty much it. All"
+  ],
+  [
+   932.5,
+   "right, next let's go over how to install"
+  ],
+  [
+   934.9,
+   "this. So, I'll link to this main page in"
+  ],
+  [
+   937.5,
+   "the description below, and if you scroll"
+  ],
+  [
+   939.4,
+   "all the way down, here are the"
+  ],
+  [
+   941.3,
+   "installation instructions. First, note"
+  ],
+  [
+   943.4,
+   "that this is designed to run really"
+  ],
+  [
+   945.5,
+   "quickly on consumer GPUs. So, the"
+  ],
+  [
+   947.8,
+   "typical VRAM usage is approximately 9"
+  ],
+  [
+   950.8,
+   "GB. So, you should have at least 8 GB of"
+  ],
+  [
+   954.2,
+   "VRAM to run this. That's the minimum"
+  ],
+  [
+   956.4,
+   "requirement. I'm sure because this is"
+  ],
+  [
+   958.1,
+   "open source, if this gets popular, there"
+  ],
+  [
+   960.3,
+   "might also be more quantized versions of"
+  ],
+  [
+   962.7,
+   "this that can fit on lower VRAM, but"
+  ],
+  [
+   964.6,
+   "just note that the official version"
+  ],
+  [
+   966.4,
+   "requires 8 GB of VRAM. And this is"
+  ],
+  [
+   969.0,
+   "insanely fast. So, on an RTX 3090, they"
+  ],
+  [
+   972.0,
+   "say that this only takes like 7 to 8"
+  ],
+  [
+   974.0,
+   "seconds per sample. Here, they recommend"
+  ],
+  [
+   975.9,
+   "that you use this stable audio fork. So,"
+  ],
+  [
+   978.4,
+   "we first need to download this. So, I'm"
+  ],
+  [
+   980.4,
+   "going to click on this link here. I'll"
+  ],
+  [
+   982.0,
+   "also link to this in the description"
+  ],
+  [
+   983.6,
+   "below. So, this is called RC Stable"
+  ],
+  [
+   985.6,
+   "Audio Tools. The interface is really"
+  ],
+  [
+   987.8,
+   "simple, and here are the instructions."
+  ],
+  [
+   989.8,
+   "So, let's go over this really quickly."
+  ],
+  [
+   992.0,
+   "Now, for the first line, you do need Git"
+  ],
+  [
+   994.4,
+   "installed on your computer first. If you"
+  ],
+  [
+   996.6,
+   "don't have Git installed, here's how to"
+  ],
+  [
+   998.4,
+   "install it. If you already have Git"
+  ],
+  [
+   999.9,
+   "installed, feel free to skip to the next"
+  ],
+  [
+   1001.7,
+   "section. I'll link to this page in the"
+  ],
+  [
+   1003.5,
+   "description below. Simply select the"
+  ],
+  [
+   1005.5,
+   "release for whatever operating system"
+  ],
+  [
+   1007.5,
+   "you're using. I'm using Windows, so I'm"
+  ],
+  [
+   1009.5,
+   "just going to click on download for"
+  ],
+  [
+   1010.8,
+   "Windows. I'm running 64-bit, so I'm"
+  ],
+  [
+   1013.2,
+   "going to click on this to download, and"
+  ],
+  [
+   1014.6,
+   "it's now downloading this EXE file. So,"
+  ],
+  [
+   1016.9,
+   "once that's completed, all we got to do"
+  ],
+  [
+   1018.3,
+   "is open that EXE file, and then follow"
+  ],
+  [
+   1020.9,
+   "the steps. So, I'm going to click on"
+  ],
+  [
+   1022.4,
+   "next. I'm just going to go with the"
+  ],
+  [
+   1023.7,
+   "default install location, which is"
+  ],
+  [
+   1025.7,
+   "Program Files/Git. So, I'll click next"
+  ],
+  [
+   1028.5,
+   "for that, and then I'm just going to"
+  ],
+  [
+   1029.7,
+   "leave this at the default. And then I'm"
+  ],
+  [
+   1032.0,
+   "going to click next again, and click"
+  ],
+  [
+   1033.8,
+   "next here. We're just going to use the"
+  ],
+  [
+   1035.1,
+   "default settings for all of these."
+  ],
+  [
+   1036.9,
+   "There's a lot of settings that you need"
+  ],
+  [
+   1038.5,
+   "to go through, so I'm just going to"
+  ],
+  [
+   1040.1,
+   "click next for all of these."
+  ],
+  [
+   1042.0,
+   "All right, and then it should go ahead"
+  ],
+  [
+   1043.4,
+   "and install all the files. So, this"
+  ],
+  [
+   1045.6,
+   "might take a few minutes."
+  ],
+  [
+   1047.8,
+   "Perfect. So, now we have Git installed."
+  ],
+  [
+   1050.0,
+   "All right, so assuming you do have Git"
+  ],
+  [
+   1051.8,
+   "installed, the next step is to choose"
+  ],
+  [
+   1053.6,
+   "where on your computer you want to"
+  ],
+  [
+   1055.7,
+   "download this. For me, I'm going to"
+  ],
+  [
+   1057.3,
+   "download it on my desktop, so in my"
+  ],
+  [
+   1059.3,
+   "desktop folder at the top here, I'm"
+  ],
+  [
+   1061.1,
+   "going to type cmd to open up my desktop"
+  ],
+  [
+   1064.4,
+   "in command prompt. And then afterwards,"
+  ],
+  [
+   1066.3,
+   "we simply need to copy this line to use"
+  ],
+  [
+   1069.2,
+   "Git to clone this repository. So, let me"
+  ],
+  [
+   1072.1,
+   "press enter, and this is going to"
+  ],
+  [
+   1074.0,
+   "basically proceed to clone all these"
+  ],
+  [
+   1076.7,
+   "files and folders into a folder on my"
+  ],
+  [
+   1079.2,
+   "desktop. All right, so after that's"
+  ],
+  [
+   1081.3,
+   "done, you should see this new folder on"
+  ],
+  [
+   1084.0,
+   "your desktop. And if I open this, it's"
+  ],
+  [
+   1086.1,
+   "going to contain all the files and"
+  ],
+  [
+   1087.6,
+   "folders from the GitHub repo. Now, right"
+  ],
+  [
+   1089.8,
+   "now in our command prompt terminal, we"
+  ],
+  [
+   1091.6,
+   "are within our desktop folder. We need"
+  ],
+  [
+   1093.6,
+   "to change our directory to this new RC"
+  ],
+  [
+   1096.7,
+   "stable audio tools folder. So, let me"
+  ],
+  [
+   1099.2,
+   "copy this line and then paste it in"
+  ],
+  [
+   1101.4,
+   "here. So, you can see right now we are"
+  ],
+  [
+   1103.0,
+   "within this new folder, which we just"
+  ],
+  [
+   1105.0,
+   "downloaded. All right, the next step is"
+  ],
+  [
+   1106.8,
+   "we need to create a virtual environment."
+  ],
+  [
+   1109.5,
+   "Now, you could just download Python on"
+  ],
+  [
+   1112.2,
+   "your computer and create a virtual"
+  ],
+  [
+   1114.2,
+   "environment using this way, but what I"
+  ],
+  [
+   1116.2,
+   "would highly recommend instead is to use"
+  ],
+  [
+   1118.5,
+   "conda to create a virtual environment,"
+  ],
+  [
+   1120.6,
+   "because conda allows you to create"
+  ],
+  [
+   1122.3,
+   "virtual environments using whatever"
+  ],
+  [
+   1124.5,
+   "Python version you specify. And this is"
+  ],
+  [
+   1126.8,
+   "going to save you a ton of headache,"
+  ],
+  [
+   1128.4,
+   "especially when you download other AI"
+  ],
+  [
+   1131.0,
+   "tools on your computer. Now, if you"
+  ],
+  [
+   1133.1,
+   "don't have conda installed, here's how"
+  ],
+  [
+   1134.9,
+   "to install it. If you already have conda"
+  ],
+  [
+   1136.8,
+   "installed, feel free to skip to the next"
+  ],
+  [
+   1138.5,
+   "section. Now, Anaconda is a package that"
+  ],
+  [
+   1141.1,
+   "installs a ton of different Python"
+  ],
+  [
+   1142.9,
+   "libraries for data science and machine"
+  ],
+  [
+   1144.9,
+   "learning. However, Anaconda is quite"
+  ],
+  [
+   1146.9,
+   "bulky, so it takes up a few gigabytes in"
+  ],
+  [
+   1149.1,
+   "size. So, what I recommend instead is"
+  ],
+  [
+   1151.5,
+   "installing miniconda. This is a"
+  ],
+  [
+   1153.5,
+   "bare-bones package of Anaconda, which"
+  ],
+  [
+   1155.9,
+   "only installs the essential packages,"
+  ],
+  [
+   1158.3,
+   "and you can always install additional"
+  ],
+  [
+   1160.2,
+   "packages later if you want. So, this"
+  ],
+  [
+   1162.1,
+   "saves you a lot of space, and it's"
+  ],
+  [
+   1163.8,
+   "faster to install. So, I'm going to link"
+  ],
+  [
+   1165.6,
+   "to this Miniconda installer page in the"
+  ],
+  [
+   1168.1,
+   "description below, and then if you"
+  ],
+  [
+   1169.8,
+   "scroll down here, all you need to do is"
+  ],
+  [
+   1171.9,
+   "click on this link,"
+  ],
+  [
+   1173.0,
+   "anaconda.com/download,"
+  ],
+  [
+   1175.0,
+   "and then you do need to sign up for free"
+  ],
+  [
+   1176.8,
+   "first, but then afterwards, you can"
+  ],
+  [
+   1178.3,
+   "download this Miniconda installer. So,"
+  ],
+  [
+   1181.0,
+   "let's click on this, and then you can"
+  ],
+  [
+   1182.6,
+   "save this anywhere. All right, after"
+  ],
+  [
+   1184.0,
+   "downloading the EXE, I'm going to open"
+  ],
+  [
+   1185.7,
+   "this up, and it's going to launch this"
+  ],
+  [
+   1187.7,
+   "installer. So, I'm going to click next,"
+  ],
+  [
+   1190.3,
+   "and then agree, and then let's set this"
+  ],
+  [
+   1192.6,
+   "to all users. I'm going to go with the"
+  ],
+  [
+   1195.0,
+   "default destination folder, and then I'm"
+  ],
+  [
+   1197.5,
+   "going to check this as well, clear the"
+  ],
+  [
+   1200.5,
+   "package cache upon completion. This just"
+  ],
+  [
+   1203.0,
+   "gives you back some more disk space"
+  ],
+  [
+   1205.0,
+   "without affecting functionality. All"
+  ],
+  [
+   1207.4,
+   "right, once that's completed, let's"
+  ],
+  [
+   1209.5,
+   "click next, and then we are finished."
+  ],
+  [
+   1212.3,
+   "Now, we aren't done yet, so if you open"
+  ],
+  [
+   1214.9,
+   "up the command prompt, and you type in"
+  ],
+  [
+   1216.8,
+   "conda {dash} {dash} version, you're"
+  ],
+  [
+   1218.7,
+   "still going to see that conda is not"
+  ],
+  [
+   1220.8,
+   "recognized. This is because we haven't"
+  ],
+  [
+   1223.2,
+   "added Anaconda to our path yet. So,"
+  ],
+  [
+   1225.8,
+   "let's exit out of this, and then to add"
+  ],
+  [
+   1228.0,
+   "it to our path, we simply search for"
+  ],
+  [
+   1230.4,
+   "this function, edit the system"
+  ],
+  [
+   1232.4,
+   "environment variables. We're going to"
+  ],
+  [
+   1234.6,
+   "click on this, and then click on"
+  ],
+  [
+   1236.5,
+   "environment variables, and then click on"
+  ],
+  [
+   1238.7,
+   "the one that says path, and then click"
+  ],
+  [
+   1240.9,
+   "edit. And here's where you add in the"
+  ],
+  [
+   1243.2,
+   "path of Anaconda. So, it depends where"
+  ],
+  [
+   1246.1,
+   "you installed Anaconda. For me, I"
+  ],
+  [
+   1248.0,
+   "installed it in program data, so it's"
+  ],
+  [
+   1251.0,
+   "going to be in program data/miniconda,"
+  ],
+  [
+   1253.7,
+   "and then if I double-click on scripts,"
+  ],
+  [
+   1255.8,
+   "you can see that conda is here. So, this"
+  ],
+  [
+   1258.9,
+   "is the folder we want to paste in. So,"
+  ],
+  [
+   1260.7,
+   "I'm going to right-click on this, and"
+  ],
+  [
+   1262.4,
+   "then copy as path, and then back in in"
+  ],
+  [
+   1265.2,
+   "environment variables window, I'm going"
+  ],
+  [
+   1267.2,
+   "to click new and then paste in the path"
+  ],
+  [
+   1269.6,
+   "here and then click okay and then okay"
+  ],
+  [
+   1272.3,
+   "and then okay again. Now, when you open"
+  ],
+  [
+   1274.5,
+   "up command prompt again and you type in"
+  ],
+  [
+   1276.5,
+   "conda {dash} {dash} version, you should"
+  ],
+  [
+   1278.7,
+   "see a version of conda installed on your"
+  ],
+  [
+   1281.0,
+   "computer. So, this signifies that you"
+  ],
+  [
+   1283.0,
+   "have now successfully installed conda."
+  ],
+  [
+   1285.3,
+   "All right, so assuming you do have conda"
+  ],
+  [
+   1287.3,
+   "installed, note that here it's"
+  ],
+  [
+   1289.2,
+   "recommended that you use Python 3.10"
+  ],
+  [
+   1292.1,
+   "because newer versions like 3.11 or"
+  ],
+  [
+   1294.6,
+   "beyond can fail dependency resolution."
+  ],
+  [
+   1297.4,
+   "So, going back to our terminal again"
+  ],
+  [
+   1299.5,
+   "within this new folder, I'm going to"
+  ],
+  [
+   1301.8,
+   "type this. I'm going to use conda to"
+  ],
+  [
+   1303.8,
+   "create a new virtual environment which"
+  ],
+  [
+   1306.0,
+   "we will name stable audio and it's going"
+  ],
+  [
+   1308.4,
+   "to use Python 3.10. So, let's press"
+  ],
+  [
+   1311.7,
+   "enter and it's now proceeding to create"
+  ],
+  [
+   1314.4,
+   "this virtual environment which is going"
+  ],
+  [
+   1316.0,
+   "to be named stable audio. Now, the point"
+  ],
+  [
+   1318.3,
+   "of creating a virtual environment is"
+  ],
+  [
+   1320.3,
+   "that you can think of this as like a"
+  ],
+  [
+   1321.7,
+   "separate hard drive on your computer"
+  ],
+  [
+   1323.8,
+   "that houses all the packages and"
+  ],
+  [
+   1325.6,
+   "dependencies needed to run this tool."
+  ],
+  [
+   1327.6,
+   "You want to make it separate so that it"
+  ],
+  [
+   1329.3,
+   "doesn't conflict with existing AI tools"
+  ],
+  [
+   1332.0,
+   "or other stuff on your computer which"
+  ],
+  [
+   1333.6,
+   "might use different dependencies or"
+  ],
+  [
+   1335.9,
+   "different versions of Python. So,"
+  ],
+  [
+   1337.5,
+   "anyways, afterwards you should see this"
+  ],
+  [
+   1339.8,
+   "line again with no error messages. Now,"
+  ],
+  [
+   1342.1,
+   "the next step is to use conda to"
+  ],
+  [
+   1344.7,
+   "activate this new virtual environment"
+  ],
+  [
+   1346.7,
+   "which we named stable audio. So, let me"
+  ],
+  [
+   1348.6,
+   "copy this line and then paste it in here"
+  ],
+  [
+   1351.1,
+   "and you should see stable audio, the"
+  ],
+  [
+   1353.1,
+   "name of your virtual environment, in"
+  ],
+  [
+   1354.6,
+   "parentheses at the start of the line"
+  ],
+  [
+   1356.5,
+   "which signifies that you are now within"
+  ],
+  [
+   1358.4,
+   "your virtual environment. Now, the next"
+  ],
+  [
+   1360.3,
+   "step is to use pip to install stable"
+  ],
+  [
+   1362.6,
+   "audio tools as well as all the other"
+  ],
+  [
+   1364.6,
+   "dependencies and packages. Now, we're"
+  ],
+  [
+   1366.5,
+   "going to skip this step for now and then"
+  ],
+  [
+   1368.9,
+   "proceed with this one first. So, if you"
+  ],
+  [
+   1371.5,
+   "do have a CUDA GPU, then it's best to"
+  ],
+  [
+   1374.2,
+   "actually install the CUDA version of"
+  ],
+  [
+   1376.2,
+   "torch first before you proceed with the"
+  ],
+  [
+   1378.1,
+   "other dependencies. So, what I'm I'm do"
+  ],
+  [
+   1380.2,
+   "first is copy this line and then paste"
+  ],
+  [
+   1383.0,
+   "it in here. So, this is going to install"
+  ],
+  [
+   1384.9,
+   "torch, torch vision, and torch audio for"
+  ],
+  [
+   1387.3,
+   "a CUDA environment. And this is over 2"
+  ],
+  [
+   1390.4,
+   "GB in size, so it's going to take a"
+  ],
+  [
+   1392.2,
+   "while depending on the speed of your"
+  ],
+  [
+   1393.8,
+   "internet. All right, afterwards you"
+  ],
+  [
+   1395.2,
+   "should see this line again with no error"
+  ],
+  [
+   1397.6,
+   "messages, which means you have"
+  ],
+  [
+   1398.9,
+   "successfully installed torch for CUDA."
+  ],
+  [
+   1401.4,
+   "Now, the next step is to go back here"
+  ],
+  [
+   1403.2,
+   "and install all these additional"
+  ],
+  [
+   1405.4,
+   "dependencies. So, I'm just going to"
+  ],
+  [
+   1407.1,
+   "select this first line and then paste it"
+  ],
+  [
+   1409.5,
+   "in here. So, this is going to proceed to"
+  ],
+  [
+   1411.8,
+   "install stable audio tools, which also"
+  ],
+  [
+   1414.7,
+   "takes a while to download. All right,"
+  ],
+  [
+   1416.4,
+   "afterwards you should see this line"
+  ],
+  [
+   1418.4,
+   "again with no error messages, which"
+  ],
+  [
+   1420.6,
+   "means you have successfully installed"
+  ],
+  [
+   1422.9,
+   "stable audio tools. Now, the next step"
+  ],
+  [
+   1425.2,
+   "is to also install the rest of the"
+  ],
+  [
+   1427.5,
+   "packages. So, let's copy this line and"
+  ],
+  [
+   1430.2,
+   "then paste it in here. And again, this"
+  ],
+  [
+   1432.1,
+   "is going to proceed to install a ton of"
+  ],
+  [
+   1434.4,
+   "dependencies, which is going to take a"
+  ],
+  [
+   1436.6,
+   "while. So, let's give it a few minutes"
+  ],
+  [
+   1438.2,
+   "for this to complete. All right,"
+  ],
+  [
+   1439.9,
+   "afterwards you should see this line"
+  ],
+  [
+   1441.4,
+   "again and that means you have"
+  ],
+  [
+   1443.2,
+   "successfully installed RC stable audio."
+  ],
+  [
+   1446.3,
+   "Next, let me show you how to start this"
+  ],
+  [
+   1448.0,
+   "from scratch the next day. So, I'm going"
+  ],
+  [
+   1449.9,
+   "to exit out of this terminal and all you"
+  ],
+  [
+   1452.1,
+   "need to do is click into this newly"
+  ],
+  [
+   1454.2,
+   "downloaded stable audio tools folder and"
+  ],
+  [
+   1456.6,
+   "then at the top here type in CMD to open"
+  ],
+  [
+   1459.5,
+   "this up in command prompt. And then"
+  ],
+  [
+   1461.3,
+   "afterwards, type in conda activate and"
+  ],
+  [
+   1463.6,
+   "then whatever you named your virtual"
+  ],
+  [
+   1465.7,
+   "environment. In our case, we named it"
+  ],
+  [
+   1467.7,
+   "stable-audio. So, after entering that"
+  ],
+  [
+   1470.8,
+   "line, we are now within our stable audio"
+  ],
+  [
+   1473.6,
+   "virtual environment. So, the next step"
+  ],
+  [
+   1475.6,
+   "is to simply copy and paste this line."
+  ],
+  [
+   1478.6,
+   "So, this uses Python to open this run"
+  ],
+  [
+   1481.4,
+   "gradio.py file, which basically starts"
+  ],
+  [
+   1483.7,
+   "up the interface. So, let's enter this"
+  ],
+  [
+   1486.0,
+   "and wait for it to load. All right,"
+  ],
+  [
+   1487.5,
+   "afterwards you should see this link. So,"
+  ],
+  [
+   1489.7,
+   "let's hold down control and click on"
+  ],
+  [
+   1491.5,
+   "this, which will open up this interface"
+  ],
+  [
+   1494.0,
+   "on your web browser. After you see this"
+  ],
+  [
+   1496.0,
+   "interface here, it actually prompts you"
+  ],
+  [
+   1497.9,
+   "to download a model first. So, yes, we"
+  ],
+  [
+   1500.2,
+   "are going to select this foundation one"
+  ],
+  [
+   1502.3,
+   "model. So, let's click on download and"
+  ],
+  [
+   1505.4,
+   "this is going to proceed to download"
+  ],
+  [
+   1506.8,
+   "this model. Now, note that the model is"
+  ],
+  [
+   1508.7,
+   "roughly 2.4 GB, so it's going to take a"
+  ],
+  [
+   1511.8,
+   "few minutes to download. Now,"
+  ],
+  [
+   1513.2,
+   "afterwards, it should say download"
+  ],
+  [
+   1515.2,
+   "complete, so we need to now start this"
+  ],
+  [
+   1518.2,
+   "interface from scratch again. So, let me"
+  ],
+  [
+   1520.3,
+   "exit out of this and also exit out of"
+  ],
+  [
+   1522.3,
+   "this and let's start this again. So, in"
+  ],
+  [
+   1524.7,
+   "my stable audio tools folder here at the"
+  ],
+  [
+   1526.7,
+   "top here, I'm going to type CMD and then"
+  ],
+  [
+   1529.2,
+   "type conda activate stable-audio to open"
+  ],
+  [
+   1533.3,
+   "the virtual environment and then I'm"
+  ],
+  [
+   1534.9,
+   "going to type python run gradio.py."
+  ],
+  [
+   1538.5,
+   "So, let's hold down control and then"
+  ],
+  [
+   1540.4,
+   "click on this link and now since we've"
+  ],
+  [
+   1542.6,
+   "downloaded the model, we see this new"
+  ],
+  [
+   1544.8,
+   "interface and we can now start"
+  ],
+  [
+   1546.8,
+   "generating some audio clips. Here's how"
+  ],
+  [
+   1549.0,
+   "it works. Let's go over all these"
+  ],
+  [
+   1551.2,
+   "settings. So, here is where you would"
+  ],
+  [
+   1552.9,
+   "enter the prompt describing the audio"
+  ],
+  [
+   1554.8,
+   "that you want and then over here is"
+  ],
+  [
+   1556.9,
+   "where you can select the model to use to"
+  ],
+  [
+   1559.3,
+   "generate the audio. Now, for me, I've"
+  ],
+  [
+   1561.1,
+   "only downloaded this foundation one"
+  ],
+  [
+   1562.8,
+   "model, so that's what I'm going to use."
+  ],
+  [
+   1564.5,
+   "And then here is where you can specify"
+  ],
+  [
+   1567.1,
+   "the number of bars to generate as well"
+  ],
+  [
+   1569.2,
+   "as the beats per minute and then also"
+  ],
+  [
+   1571.6,
+   "the key to use and then here's where you"
+  ],
+  [
+   1574.1,
+   "set the seed. So, if you're not familiar"
+  ],
+  [
+   1576.2,
+   "with the term seed, this is basically"
+  ],
+  [
+   1577.9,
+   "like the starting point of your"
+  ],
+  [
+   1579.5,
+   "generation. If you use the exact same"
+  ],
+  [
+   1581.7,
+   "prompt and the exact same settings, but"
+  ],
+  [
+   1583.6,
+   "you use a different seed, then it gives"
+  ],
+  [
+   1585.2,
+   "you a slightly different variation,"
+  ],
+  [
+   1587.3,
+   "which is what you usually want. So, for"
+  ],
+  [
+   1589.1,
+   "me, I just leave this at minus one,"
+  ],
+  [
+   1590.7,
+   "which would set the seed at a random"
+  ],
+  [
+   1592.4,
+   "value, so I would get a slightly"
+  ],
+  [
+   1594.3,
+   "different variation every time. Now, if"
+  ],
+  [
+   1596.4,
+   "we expand this sampler params component,"
+  ],
+  [
+   1599.5,
+   "here are some additional settings which"
+  ],
+  [
+   1601.8,
+   "you can tweak. So, the number of steps"
+  ],
+  [
+   1603.5,
+   "is how many well, steps it takes for the"
+  ],
+  [
+   1605.8,
+   "model to generate the audio. In general,"
+  ],
+  [
+   1608.0,
+   "the more steps you have, the higher"
+  ],
+  [
+   1609.6,
+   "quality will be, but at a certain point,"
+  ],
+  [
+   1611.4,
+   "you're going to get diminishing returns."
+  ],
+  [
+   1612.9,
+   "And of course, the more steps you have,"
+  ],
+  [
+   1614.2,
+   "the longer it will take to generate."
+  ],
+  [
+   1616.1,
+   "Conversely, if you set this to a lower"
+  ],
+  [
+   1618.0,
+   "number, then it's going to generate"
+  ],
+  [
+   1619.4,
+   "faster, but at the sacrifice of some"
+  ],
+  [
+   1621.4,
+   "quality. It seems like the sweet spot"
+  ],
+  [
+   1623.1,
+   "here is 75, so let's just leave it at"
+  ],
+  [
+   1625.4,
+   "that. And then CFG is like how literally"
+  ],
+  [
+   1627.7,
+   "you want the AI to follow your prompt up"
+  ],
+  [
+   1630.4,
+   "here. So, setting this to a higher value"
+  ],
+  [
+   1632.4,
+   "would make it listen to your prompt"
+  ],
+  [
+   1634.2,
+   "more, whereas setting this lower would"
+  ],
+  [
+   1636.6,
+   "make it more creative and introduce some"
+  ],
+  [
+   1638.6,
+   "more randomness to your prompt. And then"
+  ],
+  [
+   1640.6,
+   "here is also where you can select the"
+  ],
+  [
+   1642.4,
+   "different algorithm used to actually"
+  ],
+  [
+   1644.3,
+   "generate the audio. For me, I just tend"
+  ],
+  [
+   1646.1,
+   "to leave all these settings at the"
+  ],
+  [
+   1647.7,
+   "default. And that's pretty much it. For"
+  ],
+  [
+   1649.2,
+   "the prompt, let's just try a simple one"
+  ],
+  [
+   1651.4,
+   "like synth pad and then press generate."
+  ],
+  [
+   1653.9,
+   "Now, note that I'm using an RTX 5000"
+  ],
+  [
+   1656.2,
+   "Ada, which has 16 GB of VRAM, and for"
+  ],
+  [
+   1659.2,
+   "eight bars, this is actually pretty"
+  ],
+  [
+   1661.1,
+   "quick, so it only takes around like less"
+  ],
+  [
+   1663.0,
+   "than 20 seconds. And here's what I got."
+  ],
+  [
+   1668.3,
+   ">> [music]"
+  ],
+  [
+   1680.1,
+   "[music]"
+  ],
+  [
+   1680.8,
+   ">> And there you go. That was a pretty"
+  ],
+  [
+   1682.2,
+   "simple one, but this is indeed eight"
+  ],
+  [
+   1684.6,
+   "bars at 128 BPM in the key of F minor."
+  ],
+  [
+   1688.1,
+   "It even gives you a nice piano roll"
+  ],
+  [
+   1689.6,
+   "here, so you can see the exact keys that"
+  ],
+  [
+   1691.7,
+   "were played in the sample. Plus, you can"
+  ],
+  [
+   1693.9,
+   "also download the MIDI file to drag and"
+  ],
+  [
+   1696.1,
+   "drop onto your DAW. For example, let me"
+  ],
+  [
+   1699.0,
+   "download this MIDI file and then drag"
+  ],
+  [
+   1701.2,
+   "and drop it onto my DAW. And here's what"
+  ],
+  [
+   1703.8,
+   "the MIDI file looks like. Here are the"
+  ],
+  [
+   1705.4,
+   "notes from my audio samples. So, you can"
+  ],
+  [
+   1707.7,
+   "select any instrument to play these"
+  ],
+  [
+   1710.0,
+   "notes out. For example, here I just have"
+  ],
+  [
+   1711.8,
+   "a simple synth. Here's what the default"
+  ],
+  [
+   1714.0,
+   "sound sounds like."
+  ],
+  [
+   1716.8,
+   ">> [music]"
+  ],
+  [
+   1717.6,
+   ">> All right, and then let's play this MIDI"
+  ],
+  [
+   1720.2,
+   "file out."
+  ],
+  [
+   1728.4,
+   "Really cool. So, not only can you just"
+  ],
+  [
+   1730.3,
+   "download this raw audio clip, but you"
+  ],
+  [
+   1732.1,
+   "can also download the notes via a MIDI"
+  ],
+  [
+   1734.5,
+   "file and then change up the instrument"
+  ],
+  [
+   1736.2,
+   "yourself. Now, here's another really"
+  ],
+  [
+   1738.5,
+   "cool feature called style transfer. So,"
+  ],
+  [
+   1741.0,
+   "here is where you can upload a reference"
+  ],
+  [
+   1743.6,
+   "clip for you to edit or copy the style"
+  ],
+  [
+   1746.5,
+   "of. For example, I'm going to upload"
+  ],
+  [
+   1748.6,
+   "this clip. Let me play this for you"
+  ],
+  [
+   1750.2,
+   "first."
+  ],
+  [
+   1755.4,
+   ">> [music]"
+  ],
+  [
+   1757.7,
+   ">> All right. So, that's the original clip"
+  ],
+  [
+   1759.4,
+   "and yes, I'm going to check this to use"
+  ],
+  [
+   1761.9,
+   "for style transfer. Now, here is"
+  ],
+  [
+   1764.2,
+   "basically where you set the influence of"
+  ],
+  [
+   1767.2,
+   "this clip. So, the lower this setting,"
+  ],
+  [
+   1770.0,
+   "the more influence or the stronger your"
+  ],
+  [
+   1772.3,
+   "output would resemble this clip. If you"
+  ],
+  [
+   1774.4,
+   "drag it more to the right, then this"
+  ],
+  [
+   1776.4,
+   "clip will have less influence. Let's set"
+  ],
+  [
+   1778.6,
+   "it to something like 2.5 for example and"
+  ],
+  [
+   1782.1,
+   "just to give you a simple example, let's"
+  ],
+  [
+   1784.2,
+   "add more reverb and ping pong delay to"
+  ],
+  [
+   1787.7,
+   "this clip and let's press generate."
+  ],
+  [
+   1789.8,
+   "Again, this is super quick for me. It"
+  ],
+  [
+   1791.3,
+   "only takes like 16 seconds to generate"
+  ],
+  [
+   1793.8,
+   "an eight-bar audio clip. All right, and"
+  ],
+  [
+   1796.4,
+   "here's what I got."
+  ],
+  [
+   1801.3,
+   ">> [music]"
+  ],
+  [
+   1807.8,
+   "[music]"
+  ],
+  [
+   1811.6,
+   ">> So, as you can hear, indeed, it added"
+  ],
+  [
+   1814.0,
+   "some more reverb and a ping pong delay"
+  ],
+  [
+   1816.4,
+   "to this original track. Now, let's try"
+  ],
+  [
+   1818.6,
+   "something else. Instead of just adding"
+  ],
+  [
+   1820.5,
+   "additional effects, let's turn the"
+  ],
+  [
+   1822.2,
+   "instruments into something else. So, I'm"
+  ],
+  [
+   1824.4,
+   "going to type grand piano and then at"
+  ],
+  [
+   1826.3,
+   "the bottom here, because we are"
+  ],
+  [
+   1827.9,
+   "replacing this completely with a new"
+  ],
+  [
+   1829.8,
+   "instrument, it's better to drag this to"
+  ],
+  [
+   1831.6,
+   "a higher value so that it doesn't"
+  ],
+  [
+   1833.5,
+   "actually retain the original stuff. And"
+  ],
+  [
+   1836.0,
+   "that's pretty much it. Let's press"
+  ],
+  [
+   1837.4,
+   "generate. All right, here's what I got."
+  ],
+  [
+   1840.6,
+   ">> [music]"
+  ],
+  [
+   1845.2,
+   "[music]"
+  ],
+  [
+   1853.4,
+   ">> And there you go. It's able to play this"
+  ],
+  [
+   1855.7,
+   "audio clip but using a new instrument"
+  ],
+  [
+   1858.0,
+   "which I specify in the prompt. So, this"
+  ],
+  [
+   1860.0,
+   "is a super flexible tool. So, that sums"
+  ],
+  [
+   1862.4,
+   "up all the settings in this default"
+  ],
+  [
+   1865.0,
+   "interface. And of course, I showed you"
+  ],
+  [
+   1867.0,
+   "at the beginning of the video how you"
+  ],
+  [
+   1868.4,
+   "can create a ton of different clips and"
+  ],
+  [
+   1870.2,
+   "then layer them in a DAW to actually"
+  ],
+  [
+   1872.7,
+   "compose a full song. Now, this interface"
+  ],
+  [
+   1875.0,
+   "is really simple to download and use."
+  ],
+  [
+   1877.2,
+   "So, this is what I highly recommend. But"
+  ],
+  [
+   1879.4,
+   "for those comfy UI fans out there, note"
+  ],
+  [
+   1881.5,
+   "that there's already a comfy UI node for"
+  ],
+  [
+   1883.5,
+   "Foundation 1 which looks like this. Now,"
+  ],
+  [
+   1886.4,
+   "I believe currently this comfy workflow"
+  ],
+  [
+   1888.8,
+   "does not include style transfer. So, you"
+  ],
+  [
+   1891.4,
+   "can only generate audio from a text"
+  ],
+  [
+   1893.5,
+   "prompt without any reference audio. And"
+  ],
+  [
+   1895.7,
+   "that's why I prefer to use this Gradio"
+  ],
+  [
+   1897.9,
+   "interface instead. But if you are"
+  ],
+  [
+   1899.8,
+   "interested in trying this out in"
+  ],
+  [
+   1900.7,
+   "ComfyUI, I will also link to this page"
+  ],
+  [
+   1904.7,
+   "in the description below. Anyways, that"
+  ],
+  [
+   1906.4,
+   "sums up my review and tutorial of"
+  ],
+  [
+   1909.3,
+   "Foundation 1. It's not perfect. It's"
+  ],
+  [
+   1911.6,
+   "great for synths, but for other"
+  ],
+  [
+   1913.6,
+   "instruments, they don't sound as"
+  ],
+  [
+   1915.4,
+   "realistic. I also find that it's great"
+  ],
+  [
+   1917.4,
+   "for arpeggios, but not so well for other"
+  ],
+  [
+   1920.2,
+   "things like melodies or more slower or"
+  ],
+  [
+   1922.4,
+   "more ambient samples. But this is just"
+  ],
+  [
+   1925.0,
+   "version 1. Hopefully, they'll continue"
+  ],
+  [
+   1927.3,
+   "to iterate on this. Also, if you're"
+  ],
+  [
+   1929.3,
+   "interested I featured a ton of other"
+  ],
+  [
+   1931.2,
+   "really useful music generators on my"
+  ],
+  [
+   1933.0,
+   "channel such as A Step 1.5 as well as"
+  ],
+  [
+   1936.0,
+   "Heart Moolah. So, definitely check out"
+  ],
+  [
+   1937.7,
+   "these videos if you're interested in"
+  ],
+  [
+   1939.5,
+   "learning more. I'll link to everything"
+  ],
+  [
+   1941.5,
+   "in the description below. As always, I"
+  ],
+  [
+   1943.7,
+   "will be on the lookout for the top AI"
+  ],
+  [
+   1946.0,
+   "news and tools to share with you. So, if"
+  ],
+  [
+   1948.6,
+   "you enjoyed this video, remember to"
+  ],
+  [
+   1950.4,
+   "like, share, subscribe, and stay tuned"
+  ],
+  [
+   1952.6,
+   "for more content. Also, there's just so"
+  ],
+  [
+   1955.1,
+   "much happening in the world of AI every"
+  ],
+  [
+   1956.9,
+   "week, I can't possibly cover everything"
+  ],
+  [
+   1959.4,
+   "on my YouTube channel. So, to really"
+  ],
+  [
+   1961.6,
+   "stay up-to-date with all that's going on"
+  ],
+  [
+   1964.1,
+   "in AI, be sure to subscribe to my free"
+  ],
+  [
+   1966.9,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1968.8,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1970.8,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1972.9,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Foundation 1",
@@ -100,27 +3309,27 @@
    "start": 0,
    "end": 32,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Finally, we have a free and open source AI that's pretty good for music production. This allows you to create separate stems that actually fit together so you can mix and master them manually to create a full song. And the best part is this works with low VRAM. Plus this is insanely fast. So in this video I'm going to show you some really cool demos. Plus of course I'm also going to go over how to install this so you can run it for free and unlimited times offline. Let's jump right in. All right, so the model is called Foundation 1. And the really awesome thing about this is this actually follows the tempo,"
   },
   {
    "name": "RC Stable Audio Tools",
    "links": [
     "https://github.com/RoyalCities/RC-stable-audio-tools"
    ],
-   "start": null,
-   "end": null,
+   "start": 972,
+   "end": 1047,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Here, they recommend that you use this stable audio fork. So, we first need to download this. So, I'm going to click on this link here. I'll also link to this in the description below. So, this is called RC Stable Audio Tools. The interface is really simple, and here are the instructions. So, let's go over this really quickly. Now, for the first line, you do need Git installed on your computer first. If you don't have Git installed, here's how to install it. If you already have Git installed, feel free to skip to the next section. I'll link to this page in the description below. Simply select the release for whatever operating system you're using. I'm using Windows, so I'm just going to click on download for Windows. I'm running 64-bit, so I'm going to click on this to download, and it's now downloading this EXE file. So, once that's completed, all we got to do is open that EXE file, and then follow the steps. So, I'm going to click on next. I'm just going to go with the default install location, which is Program Files/Git. So, I'll click next for that, and then I'm just going to leave this at the default. And then I'm going to click next again, and click next here. We're just going to use the default settings for all of these. There's a lot of settings that you need to go through, so I'm just going to click next for all of these. All right, and then it should go ahead and install all the files. So, this might take a few minutes. Perfect. So, now we have Git installed."
   },
   {
    "name": "Foundation 1 for ComfyUI",
    "links": [
     "https://github.com/Saganaki22/ComfyUI-Foundation-1"
    ],
-   "start": null,
-   "end": null,
+   "start": 24,
+   "end": 99,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Let's jump right in. All right, so the model is called Foundation 1. And the really awesome thing about this is this actually follows the tempo, the key, and the number of bars that you specify. Plus this is also trained to understand instruments, timbre, effects, and notation in your prompt. Here's some more details on what Foundation 1 does. This can generate musically coherent loops for production workflows. As I mentioned before, this understands BPM and bar count and also major and minor keys. This also is able to understand a ton of different effects like reverb, delay, distortion, modulation in your prompt. You can also specify wet or dry within your prompt and it's able to understand this. Anyways, let's jump straight in with some demos. So here is their prompt. This is going to be a bass with medium delay, medium reverb, low distortion, phaser, sub bass, upper mids, acid, gritty, wide, dubstep, etc. etc. Plus it's going to be eight bars at 140 BPM in the key of E minor. Let's hear what this sounds like. >>"
   },
   {
    "name": "Git",
@@ -130,7 +3339,7 @@
    "start": 992,
    "end": 1050,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Now, for the first line, you do need Git installed on your computer first. If you don't have Git installed, here's how to install it. If you already have Git installed, feel free to skip to the next section. I'll link to this page in the description below. Simply select the release for whatever operating system you're using. I'm using Windows, so I'm just going to click on download for Windows. I'm running 64-bit, so I'm going to click on this to download, and it's now downloading this EXE file. So, once that's completed, all we got to do is open that EXE file, and then follow the steps. So, I'm going to click on next. I'm just going to go with the default install location, which is Program Files/Git. So, I'll click next for that, and then I'm just going to leave this at the default. And then I'm going to click next again, and click next here. We're just going to use the default settings for all of these. There's a lot of settings that you need to go through, so I'm just going to click next for all of these. All right, and then it should go ahead and install all the files. So, this might take a few minutes. Perfect. So, now we have Git installed."
   },
   {
    "name": "Conda",
@@ -140,7 +3349,7 @@
    "start": 1118,
    "end": 1284,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Conda to create a virtual environment, because conda allows you to create virtual environments using whatever Python version you specify. And this is going to save you a ton of headache, especially when you download other AI tools on your computer. Now, if you don't have conda installed, here's how to install it. If you already have conda installed, feel free to skip to the next section. Now, Anaconda is a package that installs a ton of different Python libraries for data science and machine learning. However, Anaconda is quite bulky, so it takes up a few gigabytes in size. So, what I recommend instead is installing miniconda. This is a bare-bones package of Anaconda, which only installs the essential packages, and you can always install additional packages later if you want. So, this saves you a lot of space, and it's faster to install. So, I'm going to link to this Miniconda installer page in the description below, and then if you scroll down here, all you need to do is click on this link, anaconda.com/download, and then you do need to sign up for free first, but then afterwards, you can download this Miniconda installer. So, let's click on this, and then you can save this anywhere. All right, after downloading the EXE, I'm going to open this up, and it's going to launch this installer. So, I'm going to click next, and then agree, and then let's set this to all users. I'm going to go with the default destination folder, and then I'm going to check this as well, clear the package cache upon completion. This just gives you back some more disk space without affecting functionality. All right, once that's completed, let's click next, and then we are finished. Now, we aren't done yet, so if you open up the command prompt, and you type in conda {dash} {dash} version, you're still going to see that conda is not recognized. This is because we haven't added Anaconda to our path yet. So, let's exit out of this, and then to add it to our path, we simply search for this function, edit the system environment variables. We're going to click on this, and then click on environment variables, and then click on the one that says path, and then click edit. And here's where you add in the path of Anaconda. So, it depends where you installed Anaconda. For me, I installed it in program data, so it's going to be in program data/miniconda, and then if I double-click on scripts, you can see that conda is here. So, this"
   },
   {
    "name": "Heartmula",
@@ -157,10 +3366,10 @@
    "links": [
     "https://youtu.be/QzddQoCKKss"
    ],
-   "start": null,
-   "end": null,
+   "start": 76,
+   "end": 151,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Distortion, phaser, sub bass, upper mids, acid, gritty, wide, dubstep, etc. etc. Plus it's going to be eight bars at 140 BPM in the key of E minor. Let's hear what this sounds like. >> >> So it does have some bass plus mids. There is some phaser effect. Plus there is like medium delay and reverb. Plus it does sound acid and gritty. And I verified that this is indeed eight bars at 140 BPM in the key of E minor. Here's another example. Here's another bass track, so it's going to be sub bass, bass, gritty, small, square. So, you can even like define the shape of the synth, and then dark, digital, thick, etc., etc. Epic, choppy, melody, four bars, 150 bpm in the key of G sharp minor. >> >> And indeed, this does sound like a square shape. It's pretty small, plus it's clean and simple. Or here's a flute example, so it's going to be flute, and then pizzicato, punchy, present, ambient, etc., etc."
   }
  ]
 }

@@ -119,8 +119,4145 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/KRE8JqTAEQk/hqdefault.jpg",
  "view_count": 92487,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane. The best open-source"
+  ],
+  [
+   8.0,
+   "video generator with audio just dropped."
+  ],
+  [
+   10.8,
+   "We also have not one, but two"
+  ],
+  [
+   12.6,
+   "state-of-the-art open-source image"
+  ],
+  [
+   14.5,
+   "editors, just like Nano Banana. We have"
+  ],
+  [
+   16.8,
+   "not one, but two real-time video"
+  ],
+  [
+   19.3,
+   "generators that can just run on a single"
+  ],
+  [
+   21.0,
+   "GPU. Alibaba continues to release even"
+  ],
+  [
+   23.9,
+   "smaller models of Qwen, and these ones"
+  ],
+  [
+   26.3,
+   "can run just on your smartphone or other"
+  ],
+  [
+   28.8,
+   "edge devices. Nvidia releases an AI that"
+  ],
+  [
+   31.5,
+   "can fix and add more details to 3D"
+  ],
+  [
+   33.8,
+   "scenes in real time. This AI takes a"
+  ],
+  [
+   36.2,
+   "single video and turns it into a 360°"
+  ],
+  [
+   39.0,
+   "video, which you can view at any angle."
+  ],
+  [
+   41.7,
+   "We have a ton of ridiculous humanoid"
+  ],
+  [
+   43.7,
+   "robot demos and a lot more. So, let's"
+  ],
+  [
+   46.1,
+   "jump right in. First up, this AI is"
+  ],
+  [
+   49.0,
+   "pretty cool. So, it's called Kiwi Edit,"
+  ],
+  [
+   51.6,
+   "and this is an open-source video editing"
+  ],
+  [
+   54.0,
+   "tool. So, it's just like Nano Banana,"
+  ],
+  [
+   55.9,
+   "but for video. Here are some examples."
+  ],
+  [
+   58.2,
+   "You can turn an existing video into any"
+  ],
+  [
+   60.6,
+   "style you want. So, for example, here we"
+  ],
+  [
+   62.9,
+   "can turn this into sketch style. Or"
+  ],
+  [
+   65.5,
+   "here's another example where we can turn"
+  ],
+  [
+   68.0,
+   "this video into cartoon animation. Or we"
+  ],
+  [
+   71.1,
+   "can turn this into watercolor style. You"
+  ],
+  [
+   73.6,
+   "can also input reference images. So, for"
+  ],
+  [
+   75.7,
+   "example, here we can input this"
+  ],
+  [
+   77.6,
+   "reference image, and here is our"
+  ],
+  [
+   79.0,
+   "original video, and we can get to"
+  ],
+  [
+   80.8,
+   "replace the background with this image,"
+  ],
+  [
+   83.5,
+   "and here is our results. Or here's"
+  ],
+  [
+   85.7,
+   "another example where we can replace the"
+  ],
+  [
+   88.6,
+   "background with this image. And here's"
+  ],
+  [
+   91.2,
+   "yet another example. Now, you can also"
+  ],
+  [
+   93.8,
+   "add stuff to an existing video. For"
+  ],
+  [
+   95.4,
+   "example, you can get the boy to wear"
+  ],
+  [
+   98.0,
+   "this hat. Or conversely, you can also"
+  ],
+  [
+   100.2,
+   "remove anything in a video. So, for"
+  ],
+  [
+   102.0,
+   "example, here we're prompting it to"
+  ],
+  [
+   103.6,
+   "remove this person from the video. And"
+  ],
+  [
+   106.0,
+   "you can also upload a photo of any"
+  ],
+  [
+   108.1,
+   "object and add that to a video. For"
+  ],
+  [
+   110.2,
+   "example, we can get this girl to wear"
+  ],
+  [
+   112.3,
+   "the sunglasses. And how this works is"
+  ],
+  [
+   114.4,
+   "they combined a multimodal LLM for"
+  ],
+  [
+   117.0,
+   "understanding instructions with a video"
+  ],
+  [
+   119.5,
+   "diffusion transformer model, which is in"
+  ],
+  [
+   121.6,
+   "charge of actually generating and"
+  ],
+  [
+   123.2,
+   "editing the video. Now, if you compare"
+  ],
+  [
+   125.0,
+   "this to other open-source video editors,"
+  ],
+  [
+   127.4,
+   "then you can see that on average this"
+  ],
+  [
+   129.5,
+   "one performs a lot better than other"
+  ],
+  [
+   131.4,
+   "ones I featured on my channel like Vase"
+  ],
+  [
+   133.8,
+   "and Lucy Edit. Now, if you compare this"
+  ],
+  [
+   136.0,
+   "with closed-source video editors like"
+  ],
+  [
+   138.3,
+   "Kling 01, then Kling 01 is still the"
+  ],
+  [
+   140.8,
+   "best. It still beats Qubit Edit."
+  ],
+  [
+   142.7,
+   "Anyways, the awesome thing is if you"
+  ],
+  [
+   143.9,
+   "scroll up to the top of the page they've"
+  ],
+  [
+   145.4,
+   "already released everything. So, if you"
+  ],
+  [
+   147.6,
+   "click on this GitHub repo and you scroll"
+  ],
+  [
+   149.8,
+   "down a bit, here it contains all the"
+  ],
+  [
+   151.4,
+   "instructions on how to download and run"
+  ],
+  [
+   153.8,
+   "this locally on your computer. Plus,"
+  ],
+  [
+   156.3,
+   "they've also released the code on"
+  ],
+  [
+   158.2,
+   "training and evaluation. Now, if I go on"
+  ],
+  [
+   160.5,
+   "Hugging Face and inspect one of these"
+  ],
+  [
+   162.2,
+   "models, it is quite large, so the total"
+  ],
+  [
+   164.6,
+   "size is 20 GB in size. You'll need a"
+  ],
+  [
+   167.2,
+   "higher-end consumer GPU to run this."
+  ],
+  [
+   169.8,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   171.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   173.8,
+   "the description below. Also this week,"
+  ],
+  [
+   176.0,
+   "Tencent releases a really powerful image"
+  ],
+  [
+   178.8,
+   "editor just like Nano Banana. So, it's"
+  ],
+  [
+   181.2,
+   "called HY Woo, and this is an image"
+  ],
+  [
+   184.2,
+   "editor that is especially good at close"
+  ],
+  [
+   186.9,
+   "swapping and style transfer. Here are"
+  ],
+  [
+   188.9,
+   "some examples. You can plug in this"
+  ],
+  [
+   191.6,
+   "initial image as well as these reference"
+  ],
+  [
+   193.8,
+   "images and get Elon to wear these"
+  ],
+  [
+   196.3,
+   "costumes like this. You can see it's"
+  ],
+  [
+   198.3,
+   "able to preserve the details of both"
+  ],
+  [
+   201.1,
+   "reference images very well. Or here's"
+  ],
+  [
+   203.2,
+   "another example where we can upload this"
+  ],
+  [
+   205.9,
+   "image and get her to wear all these"
+  ],
+  [
+   207.9,
+   "different costumes from these reference"
+  ],
+  [
+   209.8,
+   "images, and as you can see it's able to"
+  ],
+  [
+   212.0,
+   "apply this close swap very seamlessly."
+  ],
+  [
+   215.3,
+   "And then here are some other examples of"
+  ],
+  [
+   217.7,
+   "applying an outfit from another"
+  ],
+  [
+   220.0,
+   "reference photo. So, how this works is"
+  ],
+  [
+   222.3,
+   "it turns the reference images and your"
+  ],
+  [
+   224.5,
+   "text prompt into special code and then"
+  ],
+  [
+   227.1,
+   "instantly makes a tiny Laura from it."
+  ],
+  [
+   229.7,
+   "And then it injects this Laura or this"
+  ],
+  [
+   232.1,
+   "fine-tuned model into the native image"
+  ],
+  [
+   234.3,
+   "editor to generate your final image. And"
+  ],
+  [
+   237.4,
+   "this makes the results a lot more"
+  ],
+  [
+   238.9,
+   "accurate and consistent. Now, here's the"
+  ],
+  [
+   241.0,
+   "win rate between HYWOO and some other"
+  ],
+  [
+   244.1,
+   "leading open-source and close-source"
+  ],
+  [
+   246.4,
+   "image editors. So, as you can see, for"
+  ],
+  [
+   248.9,
+   "the open-source ones like WinImage Edit"
+  ],
+  [
+   251.0,
+   "and LongCat Image Edit and Flux 2, HYWOO"
+  ],
+  [
+   254.7,
+   "wins most of the time. And even for the"
+  ],
+  [
+   257.3,
+   "closed C-Dream 4.5 and GPT Image 1.5,"
+  ],
+  [
+   260.8,
+   "HYWOO seems to win most of the time."
+  ],
+  [
+   263.6,
+   "However, it still loses to Nano Banana 2"
+  ],
+  [
+   266.7,
+   "and Nano Banana Pro. Note that this is"
+  ],
+  [
+   269.3,
+   "open-source. They released this already."
+  ],
+  [
+   271.0,
+   "So, if you click on this GitHub repo and"
+  ],
+  [
+   273.4,
+   "you scroll down a bit, here it contains"
+  ],
+  [
+   275.2,
+   "all the instructions on how to download"
+  ],
+  [
+   277.4,
+   "and run this locally on your computer."
+  ],
+  [
+   279.8,
+   "However, note that the base model is"
+  ],
+  [
+   282.3,
+   "quite large, so you need like 8 * 40 GB"
+  ],
+  [
+   285.9,
+   "or 4 * 80 GB of VRAM, which I'm sure"
+  ],
+  [
+   288.8,
+   "most of you don't have. However, if you"
+  ],
+  [
+   290.6,
+   "scroll up to the top here, it looks like"
+  ],
+  [
+   292.2,
+   "they are planning to release a distilled"
+  ],
+  [
+   294.8,
+   "checkpoint, which should be a bit"
+  ],
+  [
+   296.6,
+   "smaller. Anyways, if you're interested"
+  ],
+  [
+   298.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   300.2,
+   "main page in the description below. Also"
+  ],
+  [
+   302.7,
+   "this week, this AI is super cool. It's"
+  ],
+  [
+   305.3,
+   "called Cube Composer, and this can take"
+  ],
+  [
+   307.5,
+   "a normal video shot from just one camera"
+  ],
+  [
+   310.0,
+   "and turn it into a full 360° video that"
+  ],
+  [
+   313.4,
+   "you can view in any direction, like for"
+  ],
+  [
+   315.6,
+   "virtual reality. Plus, this can also"
+  ],
+  [
+   318.0,
+   "upscale the damn video to 4K resolution."
+  ],
+  [
+   321.0,
+   "So, on the site, they actually give you"
+  ],
+  [
+   322.6,
+   "some interactive demos of the 360°"
+  ],
+  [
+   325.4,
+   "videos that this AI was able to"
+  ],
+  [
+   327.7,
+   "generate. So, here I'm playing around"
+  ],
+  [
+   330.0,
+   "with this example, and then here's"
+  ],
+  [
+   332.0,
+   "another example of a snowy field. The"
+  ],
+  [
+   334.2,
+   "details are pretty good. Now, there are"
+  ],
+  [
+   336.6,
+   "some distortions and errors with this"
+  ],
+  [
+   339.2,
+   "generation. It's not perfect, but it's"
+  ],
+  [
+   341.3,
+   "still pretty impressive that it's able"
+  ],
+  [
+   342.5,
+   "to take just one video and convert it"
+  ],
+  [
+   344.4,
+   "into a 360°"
+  ],
+  [
+   346.5,
+   "scene like this. And then here's an"
+  ],
+  [
+   348.6,
+   "example of a highway, and again, it's"
+  ],
+  [
+   350.7,
+   "able to even guess, you know, what the"
+  ],
+  [
+   352.8,
+   "back of the scene would look like. Now,"
+  ],
+  [
+   354.7,
+   "if you compare this to other"
+  ],
+  [
+   356.8,
+   "competitors, like Argus, you can see"
+  ],
+  [
+   358.8,
+   "that the quality is a lot worse. Here's"
+  ],
+  [
+   360.8,
+   "the same snow field example with Argus."
+  ],
+  [
+   363.3,
+   "This is absolutely awful. Here's another"
+  ],
+  [
+   365.4,
+   "competitor called Viewpoint, and this"
+  ],
+  [
+   367.3,
+   "looks even worse. And then here's the"
+  ],
+  [
+   369.0,
+   "highway example with Viewpoint. This"
+  ],
+  [
+   371.1,
+   "just looks awful. So, at least comparing"
+  ],
+  [
+   373.2,
+   "to these two competitors, then Cube"
+  ],
+  [
+   375.2,
+   "Composer is by far the one with the best"
+  ],
+  [
+   378.0,
+   "quality. All right, so here's how it"
+  ],
+  [
+   379.8,
+   "works. It uses a diffusion model that"
+  ],
+  [
+   382.2,
+   "inspects your video one piece at a time,"
+  ],
+  [
+   384.5,
+   "and then it breaks it down into a 360°"
+  ],
+  [
+   387.2,
+   "sphere with six main components. Each"
+  ],
+  [
+   390.4,
+   "generates a face of the 3D scene at a"
+  ],
+  [
+   393.2,
+   "time in short chunks. And then it uses"
+  ],
+  [
+   395.8,
+   "this context pool with sparse attention"
+  ],
+  [
+   398.2,
+   "to remember past and future parts, and"
+  ],
+  [
+   400.4,
+   "also nearby faces or segments of the 3D"
+  ],
+  [
+   403.3,
+   "scene, so that everything blends in"
+  ],
+  [
+   405.7,
+   "seamlessly. And then it also adds some"
+  ],
+  [
+   408.0,
+   "special stuff, like cube-aware"
+  ],
+  [
+   410.0,
+   "positional encoding, and also some"
+  ],
+  [
+   412.2,
+   "padding and blending to make it look"
+  ],
+  [
+   414.1,
+   "even more smooth and seamless. The"
+  ],
+  [
+   416.2,
+   "awesome thing is they've already"
+  ],
+  [
+   417.7,
+   "released the code to this. So, if you"
+  ],
+  [
+   420.0,
+   "click on this GitHub repo at the top,"
+  ],
+  [
+   422.1,
+   "and you scroll down a bit, here it"
+  ],
+  [
+   423.6,
+   "contains all the instructions on how to"
+  ],
+  [
+   425.8,
+   "download and run this locally on your"
+  ],
+  [
+   428.3,
+   "computer. Anyways, if you're interested"
+  ],
+  [
+   430.2,
+   "in reading further, I'll link to this"
+  ],
+  [
+   432.0,
+   "main page in the description below. Also"
+  ],
+  [
+   434.4,
+   "this week, we have a new top open source"
+  ],
+  [
+   437.6,
+   "image editor. So, it's called Fire Red"
+  ],
+  [
+   439.9,
+   "Image Edit 1.1. The previous version,"
+  ],
+  [
+   443.0,
+   "1.0, was also really good, but here"
+  ],
+  [
+   445.2,
+   "they've upgraded this to be even better."
+  ],
+  [
+   447.3,
+   "Here are some examples. So, you can take"
+  ],
+  [
+   449.2,
+   "this original image and change the"
+  ],
+  [
+   451.3,
+   "background and her outfit and her pose."
+  ],
+  [
+   454.1,
+   "But, it's able to keep her face"
+  ],
+  [
+   455.8,
+   "consistent the whole time. Or here's"
+  ],
+  [
+   457.6,
+   "another example where we can take this"
+  ],
+  [
+   459.3,
+   "baby and change the pose and the"
+  ],
+  [
+   461.1,
+   "background and generate a completely new"
+  ],
+  [
+   463.3,
+   "photo of this, but notice that it keeps"
+  ],
+  [
+   465.4,
+   "the face consistent. And then, here's"
+  ],
+  [
+   467.2,
+   "another example where we can keep his"
+  ],
+  [
+   469.5,
+   "face plus his outfit consistent the"
+  ],
+  [
+   471.9,
+   "entire time. You can also upload a ton"
+  ],
+  [
+   474.6,
+   "of different reference images and merge"
+  ],
+  [
+   476.3,
+   "them all together into one photo like"
+  ],
+  [
+   479.1,
+   "this. So, it works just like Nano"
+  ],
+  [
+   481.1,
+   "Banana. Here are some more examples"
+  ],
+  [
+   483.2,
+   "where we can get this woman and get her"
+  ],
+  [
+   485.5,
+   "to wear all these items, and it's able"
+  ],
+  [
+   487.9,
+   "to seamlessly generate an image from"
+  ],
+  [
+   490.0,
+   "that. Or here's yet another example."
+  ],
+  [
+   492.5,
+   "Notice that both this dress plus these"
+  ],
+  [
+   495.1,
+   "shoes are really complex and detailed,"
+  ],
+  [
+   497.2,
+   "but it's able to accurately render this"
+  ],
+  [
+   499.6,
+   "in its generation. This is a semantic"
+  ],
+  [
+   501.6,
+   "image editor, so you can just prompt it"
+  ],
+  [
+   503.6,
+   "on what you want to edit. Here's an"
+  ],
+  [
+   505.0,
+   "example where we can take an original"
+  ],
+  [
+   507.0,
+   "image and prompt it to add different"
+  ],
+  [
+   509.2,
+   "makeup styles to this face. Here's"
+  ],
+  [
+   511.0,
+   "another cool example where we have this"
+  ],
+  [
+   513.2,
+   "reference photo plus this reference"
+  ],
+  [
+   515.2,
+   "photo of a poster, and let's say we want"
+  ],
+  [
+   517.5,
+   "to add this style of text to this photo."
+  ],
+  [
+   520.7,
+   "Well, it's able to accurately apply this"
+  ],
+  [
+   523.6,
+   "font like this. Or here's another"
+  ],
+  [
+   525.6,
+   "example where it can accurately apply"
+  ],
+  [
+   527.6,
+   "the font from this reference image onto"
+  ],
+  [
+   530.4,
+   "here. And if you look at these benchmark"
+  ],
+  [
+   532.4,
+   "scores, as you can see, this new Fire"
+  ],
+  [
+   535.0,
+   "Red 1.1 even beats the leading"
+  ],
+  [
+   537.7,
+   "open-source image generators like Quint"
+  ],
+  [
+   540.2,
+   "Image Edit as well as Long Cat Image"
+  ],
+  [
+   543.1,
+   "Edit. So, currently, at least according"
+  ],
+  [
+   544.9,
+   "to these benchmarks, Fire Red Image Edit"
+  ],
+  [
+   547.6,
+   "1.1 is the best open-source image"
+  ],
+  [
+   550.3,
+   "editor. For some of these benchmarks, it"
+  ],
+  [
+   552.1,
+   "even surpasses Nano Banana Pro, which is"
+  ],
+  [
+   554.7,
+   "in yellow. The awesome thing is, as with"
+  ],
+  [
+   557.2,
+   "the previous Fire Red models, they've"
+  ],
+  [
+   559.2,
+   "already open-sourced this. Now, if you"
+  ],
+  [
+   561.1,
+   "click on files and versions, note that"
+  ],
+  [
+   563.2,
+   "this is like almost 60 GB in size, so"
+  ],
+  [
+   566.6,
+   "unfortunately, you're not going to be"
+  ],
+  [
+   568.2,
+   "able to fit this on most consumer GPUs,"
+  ],
+  [
+   570.6,
+   "but hopefully, there's going to be some"
+  ],
+  [
+   572.4,
+   "GG UFs or quantized versions of this"
+  ],
+  [
+   574.9,
+   "which will be more compressed. Anyways,"
+  ],
+  [
+   576.8,
+   "if you're interested in reading further,"
+  ],
+  [
+   578.7,
+   "I'll link to this main page in the"
+  ],
+  [
+   580.5,
+   "description below. Next up, this AI is"
+  ],
+  [
+   583.4,
+   "also pretty crazy. So, it's called"
+  ],
+  [
+   585.4,
+   "Helios, and this can generate long"
+  ],
+  [
+   587.7,
+   "videos in real time. Here it says, \"This"
+  ],
+  [
+   590.2,
+   "can generate 19.5 frames per second"
+  ],
+  [
+   592.8,
+   "video on a single H100 GPU, and this can"
+  ],
+  [
+   596.2,
+   "generate videos up to a minute long.\""
+  ],
+  [
+   598.4,
+   "Now, I featured several real-time AI"
+  ],
+  [
+   600.7,
+   "video generators in the past, but all of"
+  ],
+  [
+   603.0,
+   "them were pretty bad quality. This is"
+  ],
+  [
+   605.4,
+   "actually the best quality one I've seen"
+  ],
+  [
+   607.7,
+   "so far. Now, yes, this still requires an"
+  ],
+  [
+   610.4,
+   "H100, which I'm sure most of you do not"
+  ],
+  [
+   612.6,
+   "have, but it's a good start. I mean, the"
+  ],
+  [
+   614.9,
+   "fact that this can generate almost 20"
+  ],
+  [
+   616.8,
+   "frames per second of this quality with"
+  ],
+  [
+   619.0,
+   "just one GPU is already really"
+  ],
+  [
+   621.0,
+   "impressive. And I'm sure it's only going"
+  ],
+  [
+   623.0,
+   "to get faster and more efficient in the"
+  ],
+  [
+   625.1,
+   "coming months. Now, given that this is"
+  ],
+  [
+   627.3,
+   "real-time, the quality isn't as great as"
+  ],
+  [
+   629.4,
+   "like the top models out there, which are"
+  ],
+  [
+   631.4,
+   "a lot sharper. You can still see some"
+  ],
+  [
+   633.5,
+   "like noticeable noise and lack of"
+  ],
+  [
+   635.7,
+   "detail, but it's pretty good. And then"
+  ],
+  [
+   637.7,
+   "here's an example of the terminal as it"
+  ],
+  [
+   640.2,
+   "generates a video. So, you can see how"
+  ],
+  [
+   642.3,
+   "fast this is. And this is incredibly"
+  ],
+  [
+   644.6,
+   "fast, as you can see here. It takes like"
+  ],
+  [
+   646.6,
+   "less than 2 seconds to generate over 30"
+  ],
+  [
+   648.8,
+   "frames. I featured a ton of these"
+  ],
+  [
+   650.8,
+   "methods on my channel before, such as"
+  ],
+  [
+   652.4,
+   "like reward forcing, self-forcing, and"
+  ],
+  [
+   654.7,
+   "as you can see, in terms of frames per"
+  ],
+  [
+   656.4,
+   "second, the distilled version of Helios"
+  ],
+  [
+   658.5,
+   "is really quick. It's among the top out"
+  ],
+  [
+   660.4,
+   "there at 19.5 frames per second. Not the"
+  ],
+  [
+   663.2,
+   "fastest, but the ones that beat it are"
+  ],
+  [
+   665.4,
+   "really bad in quality. And notice that"
+  ],
+  [
+   667.4,
+   "they're only 1.3 billion parameters,"
+  ],
+  [
+   669.6,
+   "whereas Helios is a lot larger. So,"
+  ],
+  [
+   671.4,
+   "especially if you look at this graph and"
+  ],
+  [
+   673.1,
+   "you compare the video quality of long"
+  ],
+  [
+   675.7,
+   "real-time video generation, notice that"
+  ],
+  [
+   677.4,
+   "Helios outperforms the other methods."
+  ],
+  [
+   679.8,
+   "And if you look at this graph, where you"
+  ],
+  [
+   681.3,
+   "compare Helios with other top video"
+  ],
+  [
+   683.5,
+   "generators that are not real-time, such"
+  ],
+  [
+   685.5,
+   "as 1.2, LongCat Video, and LTX2, you can"
+  ],
+  [
+   688.7,
+   "see that it's actually on par with some"
+  ],
+  [
+   690.7,
+   "of the top models. Anyways, if you"
+  ],
+  [
+   692.3,
+   "scroll up to the top of the page,"
+  ],
+  [
+   693.6,
+   "they've released everything already. So,"
+  ],
+  [
+   695.6,
+   "if you click on this GitHub repo and you"
+  ],
+  [
+   697.9,
+   "scroll down a bit, here it contains all"
+  ],
+  [
+   700.0,
+   "the instructions on how to install and"
+  ],
+  [
+   702.4,
+   "run this locally on your computer. They"
+  ],
+  [
+   704.6,
+   "offer a ton of different pipelines where"
+  ],
+  [
+   706.6,
+   "you can run this. Plus, they also"
+  ],
+  [
+   708.4,
+   "released the training code for this as"
+  ],
+  [
+   710.4,
+   "well. Anyways, if you're interested in"
+  ],
+  [
+   712.2,
+   "reading further, I'll link to this main"
+  ],
+  [
+   714.1,
+   "page in the description below. Also this"
+  ],
+  [
+   716.5,
+   "week, we have this really cool project"
+  ],
+  [
+   718.6,
+   "called Enhancing Spatial Under standing"
+  ],
+  [
+   720.3,
+   "in image generation via reward modeling."
+  ],
+  [
+   723.1,
+   "In simple terms, this is basically a"
+  ],
+  [
+   725.0,
+   "framework that improves image generators"
+  ],
+  [
+   727.6,
+   "so they can better understand spatial"
+  ],
+  [
+   729.4,
+   "relationships in your prompt. For"
+  ],
+  [
+   731.1,
+   "example, if you add words like left or"
+  ],
+  [
+   733.6,
+   "right of something, behind something,"
+  ],
+  [
+   735.4,
+   "above, below, then for most image models"
+  ],
+  [
+   737.6,
+   "out there, it's not able to actually"
+  ],
+  [
+   739.4,
+   "capture the position of everything that"
+  ],
+  [
+   741.7,
+   "you specify. But, after adding this"
+  ],
+  [
+   743.7,
+   "framework, it's a lot better. So, here"
+  ],
+  [
+   745.6,
+   "are some examples. Let's say here's the"
+  ],
+  [
+   747.3,
+   "text prompt, \"In a dining room, a long"
+  ],
+  [
+   749.0,
+   "table holds three candles arranged in a"
+  ],
+  [
+   751.3,
+   "line. From the viewer's perspective, the"
+  ],
+  [
+   753.0,
+   "tallest candle is on the left, medium is"
+  ],
+  [
+   755.2,
+   "in the center, shortest is on the right."
+  ],
+  [
+   757.1,
+   "We have a bowl of fruit sit sitting"
+  ],
+  [
+   758.8,
+   "behind the center candle aligned with"
+  ],
+  [
+   761.6,
+   "it. And then we have two plates placed"
+  ],
+  [
+   763.3,
+   "in front of the line of candles, one"
+  ],
+  [
+   765.6,
+   "aligned with the tallest and one aligned"
+  ],
+  [
+   767.6,
+   "with the shortest. And then a painting"
+  ],
+  [
+   769.5,
+   "hangs on the wall centered above the"
+  ],
+  [
+   771.2,
+   "bowl.\" Now, here is the generation from"
+  ],
+  [
+   773.6,
+   "just the raw flux model and as you can"
+  ],
+  [
+   775.7,
+   "see, the candles aren't arranged in a"
+  ],
+  [
+   778.1,
+   "line, plus the tallest candle on the"
+  ],
+  [
+   780.4,
+   "left, the bowl is not behind the center"
+  ],
+  [
+   782.7,
+   "candle. There are just a lot of errors"
+  ],
+  [
+   784.5,
+   "with this generation. However, if you"
+  ],
+  [
+   786.4,
+   "use this new model, you can see that it"
+  ],
+  [
+   789.2,
+   "actually follows your prompt exactly."
+  ],
+  [
+   791.7,
+   "The candles are arranged in a line, we"
+  ],
+  [
+   794.1,
+   "have the tallest candle on the left,"
+  ],
+  [
+   796.2,
+   "there is a bowl of fruits behind the"
+  ],
+  [
+   798.0,
+   "center candle, there is a plate in front"
+  ],
+  [
+   800.6,
+   "of the left and the right candle. Plus,"
+  ],
+  [
+   803.0,
+   "a painting is also centered and behind"
+  ],
+  [
+   805.5,
+   "the center candle. It follows this"
+  ],
+  [
+   807.2,
+   "perfectly. Or here's another example."
+  ],
+  [
+   809.1,
+   "Here we have an armchair faces a small"
+  ],
+  [
+   811.5,
+   "round table, a floor lamp sits behind"
+  ],
+  [
+   814.0,
+   "the chair aligned with its backrest"
+  ],
+  [
+   816.4,
+   "center. A teacup sits on the table's"
+  ],
+  [
+   818.6,
+   "left side, small plate of cookies sits"
+  ],
+  [
+   821.0,
+   "on the table's right side, etc. etc."
+  ],
+  [
+   823.8,
+   "Now, again, here is the original image"
+  ],
+  [
+   825.8,
+   "from Flux, but as you can see the lamp"
+  ],
+  [
+   828.0,
+   "isn't actually behind the backrest of"
+  ],
+  [
+   830.7,
+   "the chair, the cup isn't on the table's"
+  ],
+  [
+   832.6,
+   "left side, and the cookies aren't on the"
+  ],
+  [
+   834.6,
+   "right side. Whereas for this new method,"
+  ],
+  [
+   837.3,
+   "you can see the lamp is indeed centered"
+  ],
+  [
+   839.2,
+   "behind the backrest of the chair, plus"
+  ],
+  [
+   841.7,
+   "the items on the table are also arranged"
+  ],
+  [
+   844.1,
+   "properly. Or here's another example"
+  ],
+  [
+   845.8,
+   "where we have an orange cone centered"
+  ],
+  [
+   848.0,
+   "behind a car, a backpack lies on the"
+  ],
+  [
+   850.4,
+   "ground to the car's left rear tire, a"
+  ],
+  [
+   853.3,
+   "water bottle stands to the car's right"
+  ],
+  [
+   855.9,
+   "rear tire, and then a map is spread on"
+  ],
+  [
+   858.5,
+   "the car trunk lid center. A jacket is"
+  ],
+  [
+   861.5,
+   "draped over the trunk's right edge. So,"
+  ],
+  [
+   864.0,
+   "you can see here the jacket is wrong,"
+  ],
+  [
+   866.1,
+   "the map is not centered, plus the water"
+  ],
+  [
+   867.9,
+   "bottle is not near the right tire."
+  ],
+  [
+   871.0,
+   "Whereas for this new method, it got"
+  ],
+  [
+   873.4,
+   "everything correct. So, how they made"
+  ],
+  [
+   875.4,
+   "this is they first created this huge"
+  ],
+  [
+   877.6,
+   "dataset with over 80,000 pairs comparing"
+  ],
+  [
+   881.0,
+   "correct versus incorrect spatial"
+  ],
+  [
+   883.1,
+   "arrangements. For example, here is the"
+  ],
+  [
+   885.2,
+   "prompt and here's the correct answer,"
+  ],
+  [
+   886.8,
+   "but they also intentionally edited the"
+  ],
+  [
+   889.4,
+   "image to make it wrong. And then"
+  ],
+  [
+   891.6,
+   "afterwards, they trained a reward model"
+  ],
+  [
+   893.6,
+   "using this dataset of correct and"
+  ],
+  [
+   895.9,
+   "incorrect pairs. And afterwards, this"
+  ],
+  [
+   897.7,
+   "framework now understands, you know, the"
+  ],
+  [
+   899.4,
+   "spatial arrangement of objects based on"
+  ],
+  [
+   901.6,
+   "your prompt a lot better. The awesome"
+  ],
+  [
+   903.2,
+   "thing is if you scroll up to the top of"
+  ],
+  [
+   904.6,
+   "the page and you click on this GitHub"
+  ],
+  [
+   906.5,
+   "repo, here it says we are planning to"
+  ],
+  [
+   908.8,
+   "release the dataset and the model"
+  ],
+  [
+   911.1,
+   "weights. So, stay tuned for that. If you"
+  ],
+  [
+   913.2,
+   "really care about, you know, the spatial"
+  ],
+  [
+   914.6,
+   "arrangement of objects in your images,"
+  ],
+  [
+   916.6,
+   "then this might be a good framework to"
+  ],
+  [
+   918.4,
+   "use. Anyways, if you're interested, I'll"
+  ],
+  [
+   920.4,
+   "link to this main page in the"
+  ],
+  [
+   922.0,
+   "description below. Also this week"
+  ],
+  [
+   923.9,
+   "ByteDance isn't done cooking yet, so"
+  ],
+  [
+   926.2,
+   "they also released this crazy tool"
+  ],
+  [
+   928.6,
+   "called Spectrum. And this is a way to"
+  ],
+  [
+   930.6,
+   "speed up AI image and video generation"
+  ],
+  [
+   933.2,
+   "by predicting future steps instead of"
+  ],
+  [
+   935.6,
+   "actually computing them. So you can"
+  ],
+  [
+   937.3,
+   "basically apply Spectrum on top of any"
+  ],
+  [
+   940.0,
+   "existing video or image workflow. So for"
+  ],
+  [
+   942.0,
+   "example, here they applied it to Hunyuan"
+  ],
+  [
+   944.0,
+   "video to get it to speed up the"
+  ],
+  [
+   945.8,
+   "generation by like 3.5 times without any"
+  ],
+  [
+   949.4,
+   "loss in quality. And then instead of"
+  ],
+  [
+   951.4,
+   "video, you can also apply Spectrum to an"
+  ],
+  [
+   954.1,
+   "image generator like Flux to also speed"
+  ],
+  [
+   956.8,
+   "up the generation by 3.5 times. So"
+  ],
+  [
+   959.2,
+   "here's a comparison with its image"
+  ],
+  [
+   961.0,
+   "generations compared to other"
+  ],
+  [
+   962.4,
+   "acceleration methods, Spectrum is on the"
+  ],
+  [
+   964.8,
+   "far right and as you can see with the"
+  ],
+  [
+   967.4,
+   "same prompt, the quality is pretty much"
+  ],
+  [
+   969.3,
+   "the same as the original Flux"
+  ],
+  [
+   971.4,
+   "generation. But it's just that Spectrum"
+  ],
+  [
+   973.3,
+   "is like 4.7 times faster, even faster"
+  ],
+  [
+   976.2,
+   "than the other acceleration methods"
+  ],
+  [
+   977.8,
+   "which introduce a ton of errors in the"
+  ],
+  [
+   979.7,
+   "generation. And then here is a video"
+  ],
+  [
+   981.4,
+   "generation comparison. So on the left is"
+  ],
+  [
+   983.6,
+   "the original video generated with"
+  ],
+  [
+   986.0,
+   "Hunyuan video at 50 steps, in the middle"
+  ],
+  [
+   988.2,
+   "is this new Spectrum generated with only"
+  ],
+  [
+   990.3,
+   "14 steps so it's a 3.5 times increase,"
+  ],
+  [
+   993.3,
+   "and then on the right is another"
+  ],
+  [
+   994.5,
+   "acceleration called Taylor Seer, but as"
+  ],
+  [
+   996.5,
+   "you can see the quality of this"
+  ],
+  [
+   998.6,
+   "competitor is a lot worse. The colors"
+  ],
+  [
+   1000.7,
+   "are a lot more saturated, whereas for"
+  ],
+  [
+   1003.0,
+   "Spectrum it's really hard to tell this"
+  ],
+  [
+   1005.0,
+   "apart from the original generation even"
+  ],
+  [
+   1007.0,
+   "though it's a lot faster. And then"
+  ],
+  [
+   1008.8,
+   "instead of Hunyuan video, here's another"
+  ],
+  [
+   1010.4,
+   "test using Wan 2.1. Again, Spectrum is"
+  ],
+  [
+   1013.2,
+   "in the middle, a competitor Taylor Seer"
+  ],
+  [
+   1015.4,
+   "is on the right, and it just has way too"
+  ],
+  [
+   1017.7,
+   "many errors. As you can see here,"
+  ],
+  [
+   1019.2,
+   "Spectrum looks almost the same as the"
+  ],
+  [
+   1021.6,
+   "original video. So the quality is great,"
+  ],
+  [
+   1024.3,
+   "but you can generate this like 3.5 times"
+  ],
+  [
+   1026.5,
+   "faster. If you're curious on how this"
+  ],
+  [
+   1028.3,
+   "works, it basically uses a math"
+  ],
+  [
+   1029.9,
+   "technique called the Chebyshev"
+  ],
+  [
+   1031.6,
+   "polynomials to model how features change"
+  ],
+  [
+   1034.3,
+   "over time. And it uses this to forecast"
+  ],
+  [
+   1036.8,
+   "future steps without spending more"
+  ],
+  [
+   1039.0,
+   "compute. So, that makes it a lot faster,"
+  ],
+  [
+   1040.8,
+   "but without degrading the quality much."
+  ],
+  [
+   1043.2,
+   "The awesome thing is they've already"
+  ],
+  [
+   1044.8,
+   "released the code to this. So, if you"
+  ],
+  [
+   1046.7,
+   "click on this GitHub repo and you scroll"
+  ],
+  [
+   1048.9,
+   "down a bit, here it contains all the"
+  ],
+  [
+   1050.6,
+   "instructions on how to download and run"
+  ],
+  [
+   1052.9,
+   "this locally on your computer. Note that"
+  ],
+  [
+   1055.2,
+   "it works for both text-to-image for a"
+  ],
+  [
+   1057.3,
+   "ton of different models like Flux and"
+  ],
+  [
+   1059.1,
+   "SDXL, as well as text-to-video for"
+  ],
+  [
+   1061.6,
+   "Phenaki and Imagen 2.1. Anyways, if"
+  ],
+  [
+   1064.2,
+   "you're interested in reading further,"
+  ],
+  [
+   1066.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   1067.8,
+   "description below. I've been covering"
+  ],
+  [
+   1069.7,
+   "the best image and video generators and"
+  ],
+  [
+   1072.0,
+   "it can get very overwhelming."
+  ],
+  [
+   1073.6,
+   "Fortunately, Higgsfield, the sponsor of"
+  ],
+  [
+   1075.4,
+   "this video, brings everything together"
+  ],
+  [
+   1077.4,
+   "all in one place. They just released"
+  ],
+  [
+   1080.2,
+   "Soul Cinema Preview, their most"
+  ],
+  [
+   1082.2,
+   "cinematic in-house photo model yet,"
+  ],
+  [
+   1084.8,
+   "built specifically for creators and AI"
+  ],
+  [
+   1087.0,
+   "filmmakers. It produces cinema-grade"
+  ],
+  [
+   1089.4,
+   "images with rich textures, deep mood,"
+  ],
+  [
+   1092.0,
+   "and spontaneous quality. This works"
+  ],
+  [
+   1094.4,
+   "seamlessly with Soul ID, so you can make"
+  ],
+  [
+   1096.9,
+   "your own character and generate images"
+  ],
+  [
+   1098.9,
+   "from that. It also works great with Soul"
+  ],
+  [
+   1101.6,
+   "Hex for precise color control over your"
+  ],
+  [
+   1104.2,
+   "generations. Think commercial campaigns,"
+  ],
+  [
+   1106.7,
+   "AI filmmaking, and music videos."
+  ],
+  [
+   1108.8,
+   "Anything that needs to feel high-end."
+  ],
+  [
+   1111.0,
+   "And right now, it comes with 10,000 free"
+  ],
+  [
+   1113.5,
+   "generations on Pro Plus plans, so it's a"
+  ],
+  [
+   1116.1,
+   "great time to jump in. If you want to"
+  ],
+  [
+   1117.8,
+   "try Soul Cinema Preview, as well as the"
+  ],
+  [
+   1120.3,
+   "other top image and video generators out"
+  ],
+  [
+   1122.8,
+   "there, all in one platform, definitely"
+  ],
+  [
+   1125.3,
+   "check out Higgsfield. Click the link in"
+  ],
+  [
+   1127.1,
+   "the description below to try it out"
+  ],
+  [
+   1128.7,
+   "today. Next up, this AI is pretty crazy."
+  ],
+  [
+   1131.7,
+   "So, ByteDance just built an AI system"
+  ],
+  [
+   1134.1,
+   "that automatically writes faster GPU"
+  ],
+  [
+   1136.4,
+   "code for AI. It's called CUDA Agent, and"
+  ],
+  [
+   1139.8,
+   "this is quite technical, so let's break"
+  ],
+  [
+   1141.6,
+   "this down in simple terms. You see, most"
+  ],
+  [
+   1144.2,
+   "modern AI systems, like GPT or image"
+  ],
+  [
+   1147.2,
+   "models, video generators, they all run"
+  ],
+  [
+   1149.4,
+   "on GPUs. And GPUs use special programs"
+  ],
+  [
+   1152.2,
+   "called kernels that execute code in"
+  ],
+  [
+   1154.5,
+   "parallel really fast. So, a kernel is"
+  ],
+  [
+   1157.0,
+   "basically a program that runs on a ton"
+  ],
+  [
+   1159.4,
+   "of GPU cores at once. But, these are"
+  ],
+  [
+   1162.3,
+   "really hard to write and optimize. So,"
+  ],
+  [
+   1164.7,
+   "here they've created a tool called CUDA"
+  ],
+  [
+   1166.9,
+   "agent, which not only writes out this"
+  ],
+  [
+   1168.9,
+   "GPU code, but it also tests it and"
+  ],
+  [
+   1171.0,
+   "measures its speed and improves the"
+  ],
+  [
+   1172.8,
+   "quality until it becomes faster and"
+  ],
+  [
+   1174.8,
+   "faster. So, it's like an AI agent that's"
+  ],
+  [
+   1176.6,
+   "optimized for writing code for GPUs. And"
+  ],
+  [
+   1179.4,
+   "the output of this CUDA agent is"
+  ],
+  [
+   1181.4,
+   "actually ridiculously good. So, here are"
+  ],
+  [
+   1183.8,
+   "some metrics for your reference. Here"
+  ],
+  [
+   1185.6,
+   "they're comparing it with some of the"
+  ],
+  [
+   1187.0,
+   "top models out there, including Gemini 3"
+  ],
+  [
+   1189.2,
+   "Pro and Opus 4.5. But, as you can see,"
+  ],
+  [
+   1191.9,
+   "this new CUDA agent is even better at"
+  ],
+  [
+   1194.3,
+   "writing GPU code across all these"
+  ],
+  [
+   1196.2,
+   "metrics. So, the correct rate of the GPU"
+  ],
+  [
+   1198.6,
+   "code, as well as all these speed"
+  ],
+  [
+   1200.9,
+   "metrics, you can see by far it's better"
+  ],
+  [
+   1203.3,
+   "than the other models. Now, the awesome"
+  ],
+  [
+   1205.1,
+   "thing is they've released everything"
+  ],
+  [
+   1207.2,
+   "already. So, if you click on this GitHub"
+  ],
+  [
+   1209.2,
+   "repo and you scroll down a bit, here it"
+  ],
+  [
+   1211.2,
+   "contains the entire data set that they"
+  ],
+  [
+   1213.4,
+   "used to train this agent. And then here"
+  ],
+  [
+   1215.9,
+   "is the entire agent workflow, so you can"
+  ],
+  [
+   1218.1,
+   "download and try this yourself as well."
+  ],
+  [
+   1220.1,
+   "This is very technical, but it's quite a"
+  ],
+  [
+   1221.7,
+   "big deal if you're into optimizing CUDA"
+  ],
+  [
+   1224.0,
+   "kernels to make AI models run faster."
+  ],
+  [
+   1226.2,
+   "So, if you're interested, I'll link to"
+  ],
+  [
+   1227.9,
+   "this main page in the description below."
+  ],
+  [
+   1230.2,
+   "Next up, this AI is super helpful. So,"
+  ],
+  [
+   1232.8,
+   "it's called Eutonia, and this is a"
+  ],
+  [
+   1235.0,
+   "single AI model that understands all"
+  ],
+  [
+   1237.0,
+   "types of 3D point cloud data. Now,"
+  ],
+  [
+   1239.8,
+   "traditionally, you need to build"
+  ],
+  [
+   1241.3,
+   "separate models for scanning different"
+  ],
+  [
+   1243.5,
+   "types of 3D data. For example,"
+  ],
+  [
+   1245.3,
+   "self-driving lidar scans would have a"
+  ],
+  [
+   1247.0,
+   "separate model from indoor room scans,"
+  ],
+  [
+   1249.3,
+   "which would also be separate from like"
+  ],
+  [
+   1251.0,
+   "satellite or remote sensing data. But,"
+  ],
+  [
+   1253.0,
+   "here Eutonia is one encoder that works"
+  ],
+  [
+   1255.4,
+   "across all of them. And this allows the"
+  ],
+  [
+   1257.8,
+   "same model to be used for many things"
+  ],
+  [
+   1260.0,
+   "like robotics, autonomous driving,"
+  ],
+  [
+   1262.0,
+   "virtual reality, spatial reasoning, 3D"
+  ],
+  [
+   1264.8,
+   "segmentation, and more. So, as you can"
+  ],
+  [
+   1267.1,
+   "see here, it can work with a ton of"
+  ],
+  [
+   1268.9,
+   "different types of point cloud data."
+  ],
+  [
+   1270.6,
+   "This is a unified model that can convert"
+  ],
+  [
+   1273.0,
+   "any type of 3D point cloud data,"
+  ],
+  [
+   1274.8,
+   "including outdoor lidar data or indoor"
+  ],
+  [
+   1277.2,
+   "scans or CAD models, and basically"
+  ],
+  [
+   1279.6,
+   "encode them to be used for downstream"
+  ],
+  [
+   1282.0,
+   "tasks. The awesome thing is they've"
+  ],
+  [
+   1284.3,
+   "already released this. So, if you click"
+  ],
+  [
+   1286.3,
+   "on this GitHub repo and you scroll down"
+  ],
+  [
+   1288.3,
+   "a bit, here it contains all the"
+  ],
+  [
+   1289.7,
+   "instructions on how to install and run"
+  ],
+  [
+   1291.9,
+   "this locally on your computer. Note that"
+  ],
+  [
+   1294.3,
+   "this is quite model, so if I click on"
+  ],
+  [
+   1296.6,
+   "the hugging face repo, this is only like"
+  ],
+  [
+   1298.5,
+   "550 megabytes in size. Anyways, if"
+  ],
+  [
+   1301.1,
+   "you're interested in reading further,"
+  ],
+  [
+   1302.8,
+   "I'll link to this main page in the"
+  ],
+  [
+   1304.6,
+   "description below. Also this week, we"
+  ],
+  [
+   1306.7,
+   "have another video editor called free"
+  ],
+  [
+   1309.6,
+   "edit. And this is quite interesting. So,"
+  ],
+  [
+   1311.7,
+   "this edits videos by changing the first"
+  ],
+  [
+   1314.1,
+   "frame and then having the AI propagate"
+  ],
+  [
+   1316.0,
+   "those changes throughout the rest of the"
+  ],
+  [
+   1318.0,
+   "video. For example, we can change the"
+  ],
+  [
+   1320.3,
+   "background from this desert hill into"
+  ],
+  [
+   1322.3,
+   "some sand castles, and that would just"
+  ],
+  [
+   1324.2,
+   "be the first frame. Now, what free edit"
+  ],
+  [
+   1326.0,
+   "does is it then applies this background"
+  ],
+  [
+   1328.8,
+   "change to the rest of the video. Or"
+  ],
+  [
+   1331.0,
+   "here's another example where we can take"
+  ],
+  [
+   1333.1,
+   "the first frame of this video and turn"
+  ],
+  [
+   1335.1,
+   "the cart to red, and then free edit"
+  ],
+  [
+   1337.4,
+   "would make this car red throughout the"
+  ],
+  [
+   1339.3,
+   "rest of the video. Now, if you compare"
+  ],
+  [
+   1341.3,
+   "this with other video editing methods"
+  ],
+  [
+   1343.4,
+   "like go with the flow or ITV edit, etc.,"
+  ],
+  [
+   1346.7,
+   "notice that this new one, free edit,"
+  ],
+  [
+   1349.0,
+   "just performs a lot better. Everything"
+  ],
+  [
+   1351.1,
+   "is a lot more consistent. Here's another"
+  ],
+  [
+   1353.4,
+   "example for your reference. Now, how"
+  ],
+  [
+   1355.5,
+   "this works is it uses something called"
+  ],
+  [
+   1358.0,
+   "editing aware REE injection. So, as the"
+  ],
+  [
+   1361.1,
+   "diffusion model is generating the video,"
+  ],
+  [
+   1363.1,
+   "you can see that it adds these REE"
+  ],
+  [
+   1364.8,
+   "blocks, which basically uses optical"
+  ],
+  [
+   1367.1,
+   "flow to track the edited regions across"
+  ],
+  [
+   1369.9,
+   "frames. And then it adaptively controls"
+  ],
+  [
+   1372.6,
+   "how much of the original video gets"
+  ],
+  [
+   1374.8,
+   "edited with the new features."
+  ],
+  [
+   1376.4,
+   "Unfortunately for this one, they haven't"
+  ],
+  [
+   1378.4,
+   "released the code or anything yet, so"
+  ],
+  [
+   1381.0,
+   "all we have is a technical paper on"
+  ],
+  [
+   1383.0,
+   "this, but if you're interested in"
+  ],
+  [
+   1384.4,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1386.5,
+   "page in the description below. Also this"
+  ],
+  [
+   1389.1,
+   "week, we have yet another real-time"
+  ],
+  [
+   1391.4,
+   "video generator. It's called Real-World"
+  ],
+  [
+   1393.8,
+   "Wonder, and this lets you generate"
+  ],
+  [
+   1395.6,
+   "real-time videos showing what happens"
+  ],
+  [
+   1397.6,
+   "when you apply a force to objects in a"
+  ],
+  [
+   1400.2,
+   "certain direction. So for example, here"
+  ],
+  [
+   1402.4,
+   "we can adjust how this object would move"
+  ],
+  [
+   1405.0,
+   "in this water in real-time as dictated"
+  ],
+  [
+   1407.5,
+   "by the direction of the orange arrow. Or"
+  ],
+  [
+   1410.2,
+   "here's another example where we can"
+  ],
+  [
+   1411.6,
+   "adjust the orange arrow to the right,"
+  ],
+  [
+   1414.2,
+   "and here's what happens. Or here's"
+  ],
+  [
+   1415.9,
+   "another example where we can apply wind"
+  ],
+  [
+   1418.5,
+   "in the direction of this orange arrow to"
+  ],
+  [
+   1420.8,
+   "these clothes. And here's what happens."
+  ],
+  [
+   1423.7,
+   "Here's another example where if we apply"
+  ],
+  [
+   1426.0,
+   "force in one direction, the objects"
+  ],
+  [
+   1428.2,
+   "would move in that direction in"
+  ],
+  [
+   1430.0,
+   "real-time. You can even apply multiple"
+  ],
+  [
+   1432.4,
+   "forces, so for example, one to the left"
+  ],
+  [
+   1435.3,
+   "and one to the right, and it would still"
+  ],
+  [
+   1436.9,
+   "work. Now here are some specs. This can"
+  ],
+  [
+   1439.3,
+   "run on 13 frames per second on a single"
+  ],
+  [
+   1442.6,
+   "H200 GPU at 480p resolution. Now of"
+  ],
+  [
+   1446.4,
+   "course, most of you don't have an H200."
+  ],
+  [
+   1448.4,
+   "This is still too bulky to run on a"
+  ],
+  [
+   1450.7,
+   "consumer GPU, but it's a nice proof of"
+  ],
+  [
+   1452.8,
+   "concept. Now if you scroll up here, the"
+  ],
+  [
+   1454.4,
+   "awesome thing is they've released the"
+  ],
+  [
+   1455.9,
+   "code to this already. So if you click on"
+  ],
+  [
+   1458.2,
+   "this GitHub repo, and you scroll down a"
+  ],
+  [
+   1460.2,
+   "bit, here it contains all the"
+  ],
+  [
+   1461.6,
+   "instructions on how to download and run"
+  ],
+  [
+   1463.9,
+   "this locally on your computer. Anyways,"
+  ],
+  [
+   1466.5,
+   "if you're interested in reading further,"
+  ],
+  [
+   1468.3,
+   "I'll link to this main page in the"
+  ],
+  [
+   1470.1,
+   "description below. Next up, this AI is"
+  ],
+  [
+   1473.0,
+   "really helpful for creating ads. So it's"
+  ],
+  [
+   1475.6,
+   "called HiFi Paint, and this seamlessly"
+  ],
+  [
+   1478.3,
+   "inserts products into photos of people"
+  ],
+  [
+   1480.6,
+   "holding them. So for example, let's say"
+  ],
+  [
+   1482.7,
+   "you have this product image and this"
+  ],
+  [
+   1485.6,
+   "person, well, you can insert the product"
+  ],
+  [
+   1487.6,
+   "into this person seamlessly like this."
+  ],
+  [
+   1490.6,
+   "Or here's another example, you can"
+  ],
+  [
+   1492.2,
+   "insert this product into this photo like"
+  ],
+  [
+   1495.0,
+   "this. Or this product into this photo"
+  ],
+  [
+   1497.6,
+   "like this. Now, we already have a ton of"
+  ],
+  [
+   1500.2,
+   "image editors that can do this like when"
+  ],
+  [
+   1502.4,
+   "image edit and nano banana, but this one"
+  ],
+  [
+   1505.0,
+   "they claim is specialized to do this"
+  ],
+  [
+   1507.8,
+   "particular task. So, in theory, it"
+  ],
+  [
+   1509.7,
+   "should preserve the accuracy and"
+  ],
+  [
+   1511.7,
+   "consistency of the product even better."
+  ],
+  [
+   1514.2,
+   "So, for example, here's a comparison"
+  ],
+  [
+   1516.0,
+   "with this new HiFi in paint with other"
+  ],
+  [
+   1518.6,
+   "methods like Ace plus plus or insert"
+  ],
+  [
+   1521.0,
+   "anything or flux context, which is"
+  ],
+  [
+   1523.1,
+   "pretty old. So, it seems like they're"
+  ],
+  [
+   1524.7,
+   "cherry picking here, but nevertheless,"
+  ],
+  [
+   1526.4,
+   "you can see that this new HiFi in paint"
+  ],
+  [
+   1528.8,
+   "is the best in terms of preserving the"
+  ],
+  [
+   1531.2,
+   "product accuracy. Here's another example"
+  ],
+  [
+   1533.4,
+   "where as you can see, HiFi in paint is a"
+  ],
+  [
+   1535.8,
+   "lot better at preserving the look of the"
+  ],
+  [
+   1537.9,
+   "product. Here are some other examples"
+  ],
+  [
+   1540.1,
+   "for your reference. So, how this works"
+  ],
+  [
+   1541.9,
+   "is they use a regular diffusion"
+  ],
+  [
+   1543.8,
+   "transformer model to generate the image,"
+  ],
+  [
+   1546.1,
+   "but they added a special component"
+  ],
+  [
+   1548.2,
+   "called this shared enhancement"
+  ],
+  [
+   1550.2,
+   "attention, which refines the product"
+  ],
+  [
+   1552.4,
+   "details using high-frequency maps. Now,"
+  ],
+  [
+   1555.2,
+   "if you scroll up to the top, here they"
+  ],
+  [
+   1557.0,
+   "have released a GitHub repo, and here it"
+  ],
+  [
+   1559.3,
+   "says, \"We will release the code, data"
+  ],
+  [
+   1561.6,
+   "set, and model after internal review.\""
+  ],
+  [
+   1564.2,
+   "So, stay tuned for that. Anyways, if"
+  ],
+  [
+   1566.3,
+   "you're interested in reading further,"
+  ],
+  [
+   1568.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   1569.8,
+   "description below. Also this week,"
+  ],
+  [
+   1571.9,
+   "Alibaba continues to release some really"
+  ],
+  [
+   1574.6,
+   "cool models. So, last week I mentioned"
+  ],
+  [
+   1577.2,
+   "that they released Qwen 3 medium. These"
+  ],
+  [
+   1580.0,
+   "are a family of medium-sized models. So,"
+  ],
+  [
+   1582.4,
+   "one is 27 billion parameters, and"
+  ],
+  [
+   1584.8,
+   "another is a mixture of experts with 35"
+  ],
+  [
+   1587.3,
+   "billion parameters, but only 3 billion"
+  ],
+  [
+   1589.7,
+   "are active when you use it. Well, you"
+  ],
+  [
+   1591.4,
+   "can run those on like high-end consumer"
+  ],
+  [
+   1593.4,
+   "GPUs, but what if you don't even have a"
+  ],
+  [
+   1595.8,
+   "high-end GPU? Well, this week they"
+  ],
+  [
+   1598.1,
+   "released even smaller Qwen 3.5 models."
+  ],
+  [
+   1601.7,
+   "So, this week we have Qwen 9 billion"
+  ],
+  [
+   1604.1,
+   "parameters, 4 billion parameters, 2"
+  ],
+  [
+   1606.4,
+   "billion, and even 0.8 billion"
+  ],
+  [
+   1608.8,
+   "parameters. If I click on this 0.8 one,"
+  ],
+  [
+   1611.3,
+   "it's only 2 GB in size, so you can even"
+  ],
+  [
+   1613.8,
+   "fit this comfortably on just a CPU or"
+  ],
+  [
+   1616.6,
+   "even a mobile device. And if I click on"
+  ],
+  [
+   1618.8,
+   "the 9 billion one, this is like 20 GB in"
+  ],
+  [
+   1621.8,
+   "size, but with some compression or"
+  ],
+  [
+   1623.7,
+   "quantization, you can probably"
+  ],
+  [
+   1625.3,
+   "comfortably fit this on a regular"
+  ],
+  [
+   1627.1,
+   "consumer GPU. Now, here's the cool thing"
+  ],
+  [
+   1629.4,
+   "about these small models. So, the"
+  ],
+  [
+   1631.8,
+   "leftmost columns are Qwen 3.5 9B and 4B,"
+  ],
+  [
+   1635.2,
+   "and as you can see, it's on par with"
+  ],
+  [
+   1637.4,
+   "some even larger models like Qwen 80B as"
+  ],
+  [
+   1641.2,
+   "well as some closed-source flash models"
+  ],
+  [
+   1643.7,
+   "like GPT-5 Nano and Gemini 2.5 Flash"
+  ],
+  [
+   1646.8,
+   "Light. This is extremely impressive. So,"
+  ],
+  [
+   1649.5,
+   "for like instruction following, it does"
+  ],
+  [
+   1651.7,
+   "incredibly good. Same with"
+  ],
+  [
+   1653.2,
+   "graduate-level science questions. Same"
+  ],
+  [
+   1655.4,
+   "with Harvard-level mathematics and also"
+  ],
+  [
+   1657.4,
+   "multilingual knowledge. It's especially"
+  ],
+  [
+   1659.7,
+   "good at MMU Pro, which is like visual"
+  ],
+  [
+   1662.0,
+   "understanding and reasoning. So,"
+  ],
+  [
+   1663.7,
+   "anyways, if you are looking for the best"
+  ],
+  [
+   1666.2,
+   "but smallest model to fit on a low-end"
+  ],
+  [
+   1669.2,
+   "GPU or on your mobile phone or other"
+  ],
+  [
+   1672.0,
+   "edge devices, these smaller Qwen 3.5"
+  ],
+  [
+   1675.0,
+   "models might be a good option for you."
+  ],
+  [
+   1677.3,
+   "Anyways, all of them are listed on this"
+  ],
+  [
+   1679.2,
+   "Qwen 3.5 collections page, so if you're"
+  ],
+  [
+   1681.9,
+   "interested, I'll link to this page in"
+  ],
+  [
+   1684.4,
+   "the description below. Also this week,"
+  ],
+  [
+   1686.6,
+   "we have a new open-source video"
+  ],
+  [
+   1689.0,
+   "generator with audio natively built in."
+  ],
+  [
+   1691.8,
+   "So, it's called LCX 2.3, and this is"
+  ],
+  [
+   1694.7,
+   "incredibly powerful. Here are some"
+  ],
+  [
+   1696.9,
+   "examples."
+  ],
+  [
+   1725.7,
+   "Audio has been greatly improved."
+  ],
+  [
+   1728.5,
+   "Dialogue sounds especially clean."
+  ],
+  [
+   1731.7,
+   "Are you sure this is a good idea? You're"
+  ],
+  [
+   1733.7,
+   "going to love it."
+  ],
+  [
+   1738.6,
+   "Now, this is a super flexible tool. This"
+  ],
+  [
+   1741.2,
+   "can take in just a text prompt or also"
+  ],
+  [
+   1743.6,
+   "an image to use as the first frame or"
+  ],
+  [
+   1745.3,
+   "basically image to video. Plus, this can"
+  ],
+  [
+   1747.3,
+   "also take an audio which you want to"
+  ],
+  [
+   1749.3,
+   "use. Now, this can do up to 20 seconds"
+  ],
+  [
+   1752.1,
+   "and up to 4K in resolution. Plus, the"
+  ],
+  [
+   1755.1,
+   "biggest upgrade for me is that now"
+  ],
+  [
+   1757.5,
+   "version 2.3 can do a vertical videos as"
+  ],
+  [
+   1760.6,
+   "well. Whereas for the previous version,"
+  ],
+  [
+   1762.5,
+   "it can only do horizontal videos. And"
+  ],
+  [
+   1764.7,
+   "here they claim that version 2.3 is"
+  ],
+  [
+   1767.0,
+   "sharper in detail. It's better at"
+  ],
+  [
+   1768.9,
+   "following your prompt. It's better"
+  ],
+  [
+   1770.5,
+   "consistency if you use image to video."
+  ],
+  [
+   1773.0,
+   "Plus, the audio is a bit cleaner. Now,"
+  ],
+  [
+   1775.1,
+   "if you want to get this installed on"
+  ],
+  [
+   1776.6,
+   "your computer, don't worry. I'm working"
+  ],
+  [
+   1778.4,
+   "on a full tutorial which will come out"
+  ],
+  [
+   1780.5,
+   "next. I was actually planning to release"
+  ],
+  [
+   1782.7,
+   "the tutorial, but GPT 5.4 also came out"
+  ],
+  [
+   1785.9,
+   "on the same day, so I decided to"
+  ],
+  [
+   1787.7,
+   "prioritize that instead. For now, if"
+  ],
+  [
+   1789.9,
+   "you're interested in reading further,"
+  ],
+  [
+   1791.6,
+   "I'll link to this main page in the"
+  ],
+  [
+   1793.4,
+   "description below. All right, so that"
+  ],
+  [
+   1795.2,
+   "brings me to GPT 5.4 which was actually"
+  ],
+  [
+   1798.7,
+   "released the same day as LTX 2.3. This"
+  ],
+  [
+   1802.2,
+   "is OpenAI's most capable and efficient"
+  ],
+  [
+   1805.4,
+   "frontier model yet. And this is so good"
+  ],
+  [
+   1808.6,
+   "at reasoning, agentic coding, doing"
+  ],
+  [
+   1811.0,
+   "regular office tasks like working with"
+  ],
+  [
+   1813.7,
+   "spreadsheets, docs, and PowerPoint"
+  ],
+  [
+   1815.9,
+   "presentations. Plus, it's also"
+  ],
+  [
+   1817.7,
+   "incredibly good at physics and math."
+  ],
+  [
+   1820.3,
+   "Anyways, I already did a full review"
+  ],
+  [
+   1822.4,
+   "video on it, so I'm not going to repeat"
+  ],
+  [
+   1824.4,
+   "so much here. Definitely see this video"
+  ],
+  [
+   1826.9,
+   "to get a sense of all the cool things"
+  ],
+  [
+   1828.9,
+   "that it can do. Next up, this AI is"
+  ],
+  [
+   1831.4,
+   "pretty cool. So, it's called Artifixer"
+  ],
+  [
+   1833.8,
+   "and this enhances and fixes 3D"
+  ],
+  [
+   1836.4,
+   "reconstructions. So, here are some"
+  ],
+  [
+   1838.4,
+   "examples. We currently have a ton of"
+  ],
+  [
+   1840.2,
+   "different methods to reconstruct a 3D"
+  ],
+  [
+   1842.8,
+   "view from just a few photos of that"
+  ],
+  [
+   1844.8,
+   "scene. However, if you have just a few"
+  ],
+  [
+   1847.0,
+   "photos like two or three of the scene,"
+  ],
+  [
+   1849.2,
+   "then it's really hard to construct an"
+  ],
+  [
+   1850.6,
+   "entire 3D scene from that. So, these are"
+  ],
+  [
+   1852.8,
+   "called sparse 3D reconstructions because"
+  ],
+  [
+   1855.3,
+   "you don't really have a lot of data. So,"
+  ],
+  [
+   1857.3,
+   "there's a lot of missing details in the"
+  ],
+  [
+   1859.6,
+   "scene, as you can see from these three"
+  ],
+  [
+   1861.7,
+   "different models. Well, this new"
+  ],
+  [
+   1864.1,
+   "Artifixer basically takes in these"
+  ],
+  [
+   1866.4,
+   "reconstructions and uses diffusion"
+  ],
+  [
+   1868.4,
+   "models to enhance the details and fix"
+  ],
+  [
+   1871.1,
+   "all these issues. So, after plugging it"
+  ],
+  [
+   1873.1,
+   "through Artifixer 3D, you can see that"
+  ],
+  [
+   1876.0,
+   "the scene looks a lot more coherent and"
+  ],
+  [
+   1878.4,
+   "detailed. And then here's an indoor"
+  ],
+  [
+   1880.4,
+   "example of this bonsai tree. Notice the"
+  ],
+  [
+   1883.7,
+   "floor and the background is very messy"
+  ],
+  [
+   1886.1,
+   "with a ton of different items, but it's"
+  ],
+  [
+   1887.8,
+   "able to make this super coherent and fix"
+  ],
+  [
+   1890.8,
+   "all these issues. Here's another really"
+  ],
+  [
+   1893.4,
+   "difficult example of this messy counter."
+  ],
+  [
+   1896.0,
+   "And again, as you can see, Artifixer is"
+  ],
+  [
+   1898.5,
+   "able to fill in any missing data, fix"
+  ],
+  [
+   1900.8,
+   "any artifacts, and generate a very"
+  ],
+  [
+   1903.2,
+   "coherent 3D render of this scene. Here's"
+  ],
+  [
+   1906.2,
+   "another indoor example of a really messy"
+  ],
+  [
+   1908.8,
+   "living room. And again, Artifixer 3D is"
+  ],
+  [
+   1911.8,
+   "the only one that is able to generate"
+  ],
+  [
+   1914.0,
+   "this 3D scene smoothly. Here's another"
+  ],
+  [
+   1916.4,
+   "comparison. And note that from the"
+  ],
+  [
+   1918.4,
+   "original image data of the 3D scene, you"
+  ],
+  [
+   1921.3,
+   "can see like the background isn't really"
+  ],
+  [
+   1923.2,
+   "captured properly, especially if you"
+  ],
+  [
+   1924.8,
+   "look at the first two columns. So, it's"
+  ],
+  [
+   1927.3,
+   "really hard for the AI to guess the"
+  ],
+  [
+   1928.9,
+   "background. Artifixer is able to fill in"
+  ],
+  [
+   1931.8,
+   "the background incredibly seamlessly,"
+  ],
+  [
+   1934.0,
+   "much better than the other competitors."
+  ],
+  [
+   1936.3,
+   "Now, while this is a really incredibly"
+  ],
+  [
+   1938.7,
+   "useful model, for now, that's all the"
+  ],
+  [
+   1940.8,
+   "information we have. There's no"
+  ],
+  [
+   1942.4,
+   "indication whether they will open source"
+  ],
+  [
+   1944.3,
+   "this or not. There's not even a GitHub"
+  ],
+  [
+   1946.0,
+   "repo. But, if you are interested in"
+  ],
+  [
+   1948.3,
+   "reading further and checking out more"
+  ],
+  [
+   1949.7,
+   "examples, I'll link to this main page in"
+  ],
+  [
+   1952.3,
+   "the description below. Now, actually,"
+  ],
+  [
+   1954.1,
+   "similar to the previous tool, NVIDIA"
+  ],
+  [
+   1956.6,
+   "also teases their own 3D enhancer. So,"
+  ],
+  [
+   1960.0,
+   "it's called Diffusion Harmonizer, and"
+  ],
+  [
+   1962.3,
+   "this also fixes visual artifacts in"
+  ],
+  [
+   1964.5,
+   "real-time simulations. So, here's one"
+  ],
+  [
+   1966.7,
+   "example. Here's a frame in the video"
+  ],
+  [
+   1968.8,
+   "where you can just randomly paste in"
+  ],
+  [
+   1970.6,
+   "these cars from somewhere else. You can"
+  ],
+  [
+   1972.2,
+   "see that they're not really blending in"
+  ],
+  [
+   1973.9,
+   "the scene, but after plugging it through"
+  ],
+  [
+   1975.7,
+   "Diffusion Harmonizer, all three cars are"
+  ],
+  [
+   1978.1,
+   "able to blend in seamlessly with this"
+  ],
+  [
+   1980.9,
+   "environment. It's able to change the"
+  ],
+  [
+   1982.5,
+   "white balance, the colors, the shadows,"
+  ],
+  [
+   1984.4,
+   "et cetera. All right, here's an example"
+  ],
+  [
+   1986.2,
+   "where on the left, again, we just paste"
+  ],
+  [
+   1988.3,
+   "in some random cars. They don't even"
+  ],
+  [
+   1990.2,
+   "have shadows. Everything looks very"
+  ],
+  [
+   1992.1,
+   "fake, but after plugging it through"
+  ],
+  [
+   1994.4,
+   "Diffusion Harmonizer, you can see that"
+  ],
+  [
+   1996.5,
+   "this scene looks very seamless, as if"
+  ],
+  [
+   1998.4,
+   "these cars are actually driving on this"
+  ],
+  [
+   2000.2,
+   "road. Here's another example where on"
+  ],
+  [
+   2002.4,
+   "the left is just a simulation. You can"
+  ],
+  [
+   2004.3,
+   "see this looks really fake, but after"
+  ],
+  [
+   2006.8,
+   "plugging it through Diffusion"
+  ],
+  [
+   2008.3,
+   "Harmonizer, it adds shadows to the cars,"
+  ],
+  [
+   2010.6,
+   "and everything just looks a lot more"
+  ],
+  [
+   2012.5,
+   "real. Now, there are other alternatives"
+  ],
+  [
+   2015.1,
+   "for you to kind of edit and enhance a"
+  ],
+  [
+   2017.8,
+   "simulation, but as you can see, they're"
+  ],
+  [
+   2020.0,
+   "pretty bad. They're probably"
+  ],
+  [
+   2021.6,
+   "cherry-picking here. I mean, like SD"
+  ],
+  [
+   2023.4,
+   "edit based on Stable Diffusion 3 is"
+  ],
+  [
+   2025.4,
+   "extremely old, but nevertheless, you can"
+  ],
+  [
+   2027.9,
+   "see that this new method from Nvidia"
+  ],
+  [
+   2030.6,
+   "just looks a lot more realistic. Now, if"
+  ],
+  [
+   2032.6,
+   "you scroll up to the top, right now"
+  ],
+  [
+   2034.0,
+   "they've only released a technical paper."
+  ],
+  [
+   2036.3,
+   "There's no indication whether they will"
+  ],
+  [
+   2037.9,
+   "open-source this or not, but if you're"
+  ],
+  [
+   2039.7,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2041.8,
+   "to this main page in the description"
+  ],
+  [
+   2043.6,
+   "below. All right, next up, this AI is"
+  ],
+  [
+   2046.4,
+   "incredible. So, it's called Omni"
+  ],
+  [
+   2048.6,
+   "Extreme, and this controls humanoid"
+  ],
+  [
+   2051.4,
+   "robots and allows them to perform some"
+  ],
+  [
+   2053.6,
+   "incredibly athletic and extreme"
+  ],
+  [
+   2055.7,
+   "movements like breakdancing, flips, and"
+  ],
+  [
+   2058.2,
+   "martial arts. So, after applying this"
+  ],
+  [
+   2061.2,
+   "framework to the robot, you can see that"
+  ],
+  [
+   2063.1,
+   "it's able to do some incredible stuff"
+  ],
+  [
+   2065.6,
+   "like jumping, dancing, and flipping. I"
+  ],
+  [
+   2067.6,
+   "mean, look at that. You can see here"
+  ],
+  [
+   2069.5,
+   "it's doing like two consecutive"
+  ],
+  [
+   2071.2,
+   "backflips, and now it's breakdancing. I"
+  ],
+  [
+   2073.8,
+   "mean, this is crazy. And everything"
+  ],
+  [
+   2075.8,
+   "looks so fluid and natural. Here are"
+  ],
+  [
+   2077.8,
+   "some other breakdancing examples. It can"
+  ],
+  [
+   2080.2,
+   "even do like high-speed flips like this."
+  ],
+  [
+   2083.1,
+   "And notice that it's able to do all of"
+  ],
+  [
+   2084.8,
+   "these kicks in one continuous scene. And"
+  ],
+  [
+   2087.2,
+   "then here are some other examples of"
+  ],
+  [
+   2089.1,
+   "some high-speed flips. It can even flip"
+  ],
+  [
+   2091.2,
+   "from just jumping with one leg, which is"
+  ],
+  [
+   2093.5,
+   "crazy. Here you can see it trying to do"
+  ],
+  [
+   2095.7,
+   "a handstand and balancing. And then here"
+  ],
+  [
+   2098.1,
+   "is another incredibly impressive"
+  ],
+  [
+   2100.1,
+   "balancing act. This is really hard for a"
+  ],
+  [
+   2102.8,
+   "humanoid robot to pull off. Here's how"
+  ],
+  [
+   2104.9,
+   "this works in simple terms. So, they"
+  ],
+  [
+   2107.2,
+   "first broke this down into a"
+  ],
+  [
+   2108.7,
+   "pre-training phase where the robot"
+  ],
+  [
+   2111.0,
+   "learns each individual movement in"
+  ],
+  [
+   2113.7,
+   "simulation. So, they use what are called"
+  ],
+  [
+   2115.6,
+   "motion tracking experts, which are"
+  ],
+  [
+   2117.5,
+   "basically teachers that are really good"
+  ],
+  [
+   2119.3,
+   "at imitating one kind of hard movements,"
+  ],
+  [
+   2121.6,
+   "such as breakdancing or kung fu or"
+  ],
+  [
+   2123.8,
+   "flips. And then these experts are"
+  ],
+  [
+   2125.7,
+   "combined into one unified base policy"
+  ],
+  [
+   2129.2,
+   "using a technique called flow matching."
+  ],
+  [
+   2131.9,
+   "So, this creates a really high-capacity"
+  ],
+  [
+   2133.9,
+   "brain that already knows how to roughly"
+  ],
+  [
+   2136.4,
+   "do a huge variety of these extreme"
+  ],
+  [
+   2139.0,
+   "motions. However, to make it actually"
+  ],
+  [
+   2141.2,
+   "work on the real robot, you also need"
+  ],
+  [
+   2143.5,
+   "post-training. So, here in the"
+  ],
+  [
+   2145.5,
+   "post-training, this policy is basically"
+  ],
+  [
+   2148.0,
+   "frozen. But they also add another"
+  ],
+  [
+   2150.0,
+   "lightweight residual policy, and this"
+  ],
+  [
+   2152.8,
+   "part makes sure the moves don't destroy"
+  ],
+  [
+   2154.8,
+   "the real motors or make the robot lose"
+  ],
+  [
+   2156.9,
+   "balance or violate any physics limits."
+  ],
+  [
+   2159.4,
+   "So, this post-training part basically"
+  ],
+  [
+   2161.0,
+   "allows the robot to execute these moves"
+  ],
+  [
+   2163.6,
+   "fluidly and naturally without falling"
+  ],
+  [
+   2165.7,
+   "down or breaking things. The awesome"
+  ],
+  [
+   2167.6,
+   "thing is, if you scroll up to the top of"
+  ],
+  [
+   2169.2,
+   "the page, they've actually released the"
+  ],
+  [
+   2171.1,
+   "code to this. So, on their GitHub repo,"
+  ],
+  [
+   2173.8,
+   "if you scroll down a bit, here it says"
+  ],
+  [
+   2175.9,
+   "they've already released the checkpoints"
+  ],
+  [
+   2177.7,
+   "and the evaluation code. So, here are"
+  ],
+  [
+   2180.2,
+   "all the instructions on how to download"
+  ],
+  [
+   2182.4,
+   "and test this out yourself if you happen"
+  ],
+  [
+   2184.4,
+   "to have a Unitree robot lying around."
+  ],
+  [
+   2186.7,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   2188.6,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2190.7,
+   "the description below. Also this week,"
+  ],
+  [
+   2192.8,
+   "this AI is pretty interesting. It's"
+  ],
+  [
+   2194.9,
+   "called Track for World, and this takes a"
+  ],
+  [
+   2197.5,
+   "normal video and figures out exactly"
+  ],
+  [
+   2199.7,
+   "where every single pixel moves in 3D"
+  ],
+  [
+   2202.6,
+   "space over time. So, for example here,"
+  ],
+  [
+   2205.2,
+   "let's say we take this parkour video."
+  ],
+  [
+   2207.6,
+   "Well, we can plug it through this AI and"
+  ],
+  [
+   2209.6,
+   "it's able to track all the pixels and"
+  ],
+  [
+   2211.9,
+   "how they move in this scene. Or here's a"
+  ],
+  [
+   2214.0,
+   "skiing example, and again it's able to"
+  ],
+  [
+   2216.4,
+   "track all the pixels of the scene as"
+  ],
+  [
+   2218.7,
+   "they move over time. And then here is a"
+  ],
+  [
+   2221.0,
+   "swing example. So, from just one video,"
+  ],
+  [
+   2223.8,
+   "this is able to create like 3D paths for"
+  ],
+  [
+   2226.4,
+   "every point of the scene, plus the basic"
+  ],
+  [
+   2228.8,
+   "3D shape of the scene. So, you can"
+  ],
+  [
+   2230.9,
+   "potentially use this data to reconstruct"
+  ],
+  [
+   2233.0,
+   "this in 3D. And you can also use this"
+  ],
+  [
+   2235.3,
+   "for very accurate motion tracking. So,"
+  ],
+  [
+   2237.4,
+   "here's an example of a video and we can"
+  ],
+  [
+   2239.2,
+   "plug it through this AI to very"
+  ],
+  [
+   2241.3,
+   "accurately track the motion of this"
+  ],
+  [
+   2244.0,
+   "person. Or here's another example. And"
+  ],
+  [
+   2246.6,
+   "then here's an example of a 3D scene"
+  ],
+  [
+   2248.4,
+   "reconstructed from this video, where it"
+  ],
+  [
+   2250.5,
+   "tracks the moving characters. So, how"
+  ],
+  [
+   2252.3,
+   "this works is it uses one big vision"
+  ],
+  [
+   2254.9,
+   "transformer model to understand the"
+  ],
+  [
+   2257.2,
+   "whole scene at once, and then it also"
+  ],
+  [
+   2259.3,
+   "uses other components to predict the 2D"
+  ],
+  [
+   2262.2,
+   "and 3D motion together to combine them"
+  ],
+  [
+   2264.9,
+   "smoothly into one coherent scene. Now,"
+  ],
+  [
+   2267.5,
+   "on this page they have released an"
+  ],
+  [
+   2269.2,
+   "interactive demo for you to try this"
+  ],
+  [
+   2270.9,
+   "out. Also, they've released the GitHub"
+  ],
+  [
+   2272.7,
+   "to this already. So, if you scroll down"
+  ],
+  [
+   2274.5,
+   "a bit here, it contains all the"
+  ],
+  [
+   2275.9,
+   "instructions on how to download and run"
+  ],
+  [
+   2278.0,
+   "this locally on your computer. Anyways,"
+  ],
+  [
+   2280.4,
+   "if you're interested in reading further,"
+  ],
+  [
+   2282.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   2284.0,
+   "description below. And that sums up all"
+  ],
+  [
+   2286.4,
+   "the highlights in AI this week. Let me"
+  ],
+  [
+   2289.3,
+   "know in the comments what you think of"
+  ],
+  [
+   2290.8,
+   "all of this. Which piece of news was"
+  ],
+  [
+   2292.7,
+   "your favorite and which tool are you"
+  ],
+  [
+   2294.8,
+   "most looking forward to trying out?"
+  ],
+  [
+   2297.3,
+   "Thanks for watching, and if you enjoyed"
+  ],
+  [
+   2298.9,
+   "this video, remember to like and"
+  ],
+  [
+   2300.4,
+   "subscribe. And if you've made it so"
+  ],
+  [
+   2302.2,
+   "here, I've got a treat for you. I'm"
+  ],
+  [
+   2304.7,
+   "partnering with Nvidia to give away an"
+  ],
+  [
+   2306.8,
+   "RTX 5090 GPU around their GTC 2026"
+  ],
+  [
+   2311.1,
+   "event. With this, you can easily run AI"
+  ],
+  [
+   2314.0,
+   "tools locally on your computer. Here's"
+  ],
+  [
+   2316.4,
+   "how to enter. Simply click the link in"
+  ],
+  [
+   2318.6,
+   "the description to register and attend"
+  ],
+  [
+   2321.1,
+   "at least one GTC 2026 session, which"
+  ],
+  [
+   2324.6,
+   "will be on March 16th to 19th. You can"
+  ],
+  [
+   2327.4,
+   "attend virtually or in person. Here are"
+  ],
+  [
+   2329.8,
+   "some of my favorites. Jensen Huang's"
+  ],
+  [
+   2331.6,
+   "keynote is an obvious one, but this one"
+  ],
+  [
+   2334.4,
+   "on humanoid robots at scale, as well as"
+  ],
+  [
+   2337.3,
+   "this one on open-world models are also"
+  ],
+  [
+   2340.3,
+   "on my watch list. Again, make sure you"
+  ],
+  [
+   2342.2,
+   "sign up for GTC using the link in the"
+  ],
+  [
+   2344.9,
+   "description below. And then afterwards,"
+  ],
+  [
+   2347.0,
+   "fill out the form and you're good to go."
+  ],
+  [
+   2349.0,
+   "It's totally free to enter."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GPT 5.4 review",
@@ -134,7 +4271,7 @@
    "start": 1795,
    "end": 1830,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Brings me to GPT 5.4 which was actually released the same day as LTX 2.3. This is OpenAI's most capable and efficient frontier model yet. And this is so good at reasoning, agentic coding, doing regular office tasks like working with spreadsheets, docs, and PowerPoint presentations. Plus, it's also incredibly good at physics and math. Anyways, I already did a full review video on it, so I'm not going to repeat so much here. Definitely see this video to get a sense of all the cool things that it can do. Next up, this AI is"
   }
  ]
 }

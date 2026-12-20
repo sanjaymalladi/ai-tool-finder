@@ -5250,5 +5250,279 @@
    "chapter_matched": true,
    "excerpt": "Google dropped their latest real-time voice called Gemini 3.1 flash live. This is basically a real-time AI voice that actually feels natural to talk to. The big upgrade here is speed and timing. It understands tone, reacts quickly, keeps the rhythm of a conversation flowing instead of feeling laggy or robotic. It feels almost like a real conversation. And the awesome thing is, you can pair this with other apps because it's just using Gemini 3.1, which is a multimodal model. After you talk to it, it can actually also proceed to carry out the task. So, here is a demo where the user is interacting with this real-time voice in Google Stitch, which is like their AI-powered UI design platform. Hey, what are we designing? Uh show me the practice mode screen. Right on. Taking you there now. Great. So, I'm not a huge fan of the dash lines and the way that uh you got that kind of square boxy look. Can you like refine this so the numbers just kind of fit in nicely with a circle around it? I'm on it. Let's ditch the dashed and boxy feel and refine it into something truly minimalist and clean. Working on that now. Okay, let's select the song library now, please. You got it. So, here I'd love for you to do a version with a nice kind of brown woody palette instead of the black. Could you create that for me? A warm woody brown palette for the song library. That's a vibe. Let's explore that. That earthy brown palette looks killer. It creates a totally different feel. What do you think? Yeah, I love it. Thanks so much for helping. Or in additionally, you can also plug this into a video game for more interactivity. Large language model manifest, truly an entity of boundless knowledge. What marks your visual form, traveler? Does it shimmer with pure data or something else? And what is your greatest strength among I don't have a visual form. I don't have adornments, and I'm really good at low-latency voice interactions. A being of pure thought and data, unburdened by form. So, be it. And with your masterful voice interactions, your wit must be your greatest strength. So, currently this new real-time voice is available via API, so developers can already link this to their apps, or this is also available in Google's AI studio for you to try out. So, on AI studio, simply click on real-time over here, and here's where you can select this latest Gemini 3.1 live. So, let's try this out."
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797800741,
+  "results": [
+   {
+    "does": "Restores low-quality, noisy, or damaged images by adding detail and removing artifacts.",
+    "said": "Shows how it fixes blurry, scratched, or black-and-white photos by sharpening them and removing effects like rain or reflections.",
+    "category": "Image",
+    "tags": [
+     "image-restoration",
+     "denoising",
+     "upscaling",
+     "photo-editing",
+     "artifact-removal"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates interactive 3D worlds in real-time that react to user inputs and remember past actions.",
+    "said": "Says it creates continuous video streams responding to WASD and attack commands, acting like a playable simulation.",
+    "category": "World Models & Games",
+    "tags": [
+     "interactive-world",
+     "3d-generation",
+     "real-time",
+     "simulation",
+     "memory"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates native audio and video in a single unified stream with high human-like quality.",
+    "said": "Shows demos of video with synchronized dialogue and narration, noting its high win rate compared to other open models.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "audio-generation",
+     "lip-sync",
+     "multilingual",
+     "foundation-model"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates realistic, perfectly timed sound effects and audio for silent videos.",
+    "said": "Shows examples where generated audio matches specific actions like playing guitar, claiming it is the best open-source option.",
+    "category": "Audio & Music",
+    "tags": [
+     "video-to-audio",
+     "sound-effects",
+     "synthesis",
+     "temporal-sync",
+     "stereo"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Reconstructs high-quality 3D scenes and animations from regular 2D video frames.",
+    "said": "Demonstrates filling in missing frames between choppy video clips to create smooth 4D motion without ghosting.",
+    "category": "3D",
+    "tags": [
+     "video-to-3d",
+     "animation",
+     "reconstruction",
+     "temporal-synthesis",
+     "gaussian-splatting"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Predicts human brain activity patterns (fMRI data) in response to visual or video inputs.",
+    "said": "Shows simulations of brain scans generated from video inputs, trained on hundreds of hours of fMRI data from over 700 people.",
+    "category": "Research & Science",
+    "tags": [
+     "brain-scanning",
+     "neuroscience",
+     "fmri",
+     "vision-language",
+     "predictive-model"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Dynamically manages VRAM in ComfyUI to run large models on smaller hardware.",
+    "said": "Explains how it loads and unloads model parts on demand to save memory, reduce crashes, and allow higher resolutions.",
+    "category": "Productivity",
+    "tags": [
+     "vram-management",
+     "gpu-optimization",
+     "comfyui",
+     "memory-saving",
+     "local-ai"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates human motion in real-time from text prompts for animation or robotics.",
+    "said": "Shows real-time execution of actions like walking, jumping, and sitting, transferring motion directly to a humanoid robot.",
+    "category": "Robotics",
+    "tags": [
+     "motion-generation",
+     "human-motion",
+     "real-time",
+     "robotics",
+     "animation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Uses agentic loops to build consistent 3D worlds from 2D image foundation models.",
+    "said": "Describes a system where a director guides an image model to generate views and stitch them into a coherent 3D scene.",
+    "category": "World Models & Games",
+    "tags": [
+     "3d-world",
+     "image-to-3d",
+     "agents",
+     "spatial-reasoning",
+     "synthesis"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Reconstructs consistent 3D worlds from multiple AI-generated videos with inconsistent geometry.",
+    "said": "Shows how it cleans up noise and aligns frames to create a smooth, coherent 3D environment from random video generations.",
+    "category": "3D",
+    "tags": [
+     "video-to-3d",
+     "world-reconstruction",
+     "consistency",
+     "alignment",
+     "diffusion"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates personalized videos with consistent identities and attributes across multiple references.",
+    "said": "Shows examples of consistent faces like Taylor Swift and objects, using multiple reference images for fine-grained control.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "identity-consistency",
+     "personalized",
+     "face-generation",
+     "referencing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Compresses large AI models and vector search engines to reduce memory and compute requirements.",
+    "said": "Explains how extreme compression keeps performance high while using far less memory and power, utilizing Polar Quant.",
+    "category": "Other",
+    "tags": [
+     "model-compression",
+     "quantization",
+     "efficiency",
+     "llm",
+     "optimization"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "ARC AGI 3 is an interactive benchmark testing if AI agents can learn new tasks and adapt like humans.",
+    "said": "Shows how current models struggle with learning on the fly instead of just pattern matching. Says it challenges agents to explore novel environments and build adaptable world models.",
+    "category": "Research & Science",
+    "tags": [
+     "benchmark",
+     "agent",
+     "reasoning",
+     "learning",
+     "adaptation",
+     "interactive"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "RealMaster transforms synthetic or rendered video footage into photorealistic video while preserving original geometry.",
+    "said": "Shows examples of converting game footage like GTA into realistic-looking video with accurate faces and shadows. Says it lifts rendered scenes without messing up underlying game geometry.",
+    "category": "Video",
+    "tags": [
+     "video",
+     "rendering",
+     "photorealism",
+     "upscaling",
+     "synthetic",
+     "3d"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Cohere Transcribe is an open-source speech recognition model converting audio data into precise text.",
+    "said": "Says it is a tiny 2 billion parameter model trained on 14 languages under the Apache 2 license. Shows a demo transcribing audio in 2.5 seconds with high accuracy.",
+    "category": "Audio & Music",
+    "tags": [
+     "speech-to-text",
+     "asr",
+     "open-source",
+     "transcription",
+     "audio",
+     "multilingual"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "LagerNVS generates novel 3D views of a scene from a handful of sparse photos without explicit 3D representations.",
+    "said": "Shows how a few photos of a room or street can generate a full 360-degree 3D environment. Says it renders end-to-end on a cloud GPU and streams to the browser.",
+    "category": "3D",
+    "tags": [
+     "novel-view-synthesis",
+     "3d",
+     "photogrammetry",
+     "rendering",
+     "scene",
+     "neural"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Pulse of Motion measures physical frame rate to detect timing errors in AI-generated videos.",
+    "said": "Shows examples where AI videos have broken clocks or inconsistent timing despite looking realistic. Says models suffer from chronometric hallucination because they don't understand real physical time.",
+    "category": "Video",
+    "tags": [
+     "video",
+     "timing",
+     "motion",
+     "evaluation",
+     "physics",
+     "ai-video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "MegaFlow excels at tracking large object displacements and chaotic motion in video frames.",
+    "said": "Shows how it handles huge movements like fast cars or jumping objects better than local search methods. Says it achieves the lowest End-Point Error on benchmarks for large displacement optical flow.",
+    "category": "Video",
+    "tags": [
+     "optical-flow",
+     "tracking",
+     "motion",
+     "video",
+     "displacement",
+     "computer-vision"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "CUA Suite provides massive human-annotated video demonstrations for training computer-use agents.",
+    "said": "Shows 55 hours of expert screen recordings covering 10,000 tasks across 87 applications. Says it includes cursor movements, clicks, and typing to train AI that can use computers like humans.",
+    "category": "Agents & Automation",
+    "tags": [
+     "agents",
+     "automation",
+     "computer-use",
+     "data",
+     "demonstration",
+     "workflow"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Gemini 3.1 Flash Live is a real-time voice model enabling low-latency conversational agents.",
+    "said": "Shows a demo in Google Stitch where the AI feels natural and reacts quickly without lag. Says it understands tone and rhythm to keep conversation flowing while executing tasks.",
+    "category": "Voice & Speech",
+    "tags": [
+     "voice",
+     "speech",
+     "realtime",
+     "conversational",
+     "llm",
+     "low-latency"
+    ],
+    "access": "paid"
+   }
+  ]
+ }
 }

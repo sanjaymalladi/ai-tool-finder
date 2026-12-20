@@ -89,28 +89,2993 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/NAq1O-tEVsE/hqdefault.jpg",
  "view_count": 164075,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "This is one of the most underrated AI"
+  ],
+  [
+   2.2,
+   "breakthroughs so far. These researchers"
+  ],
+  [
+   4.8,
+   "made an AI that can understand the code"
+  ],
+  [
+   6.8,
+   "of life, DNA. In fact, they can use this"
+  ],
+  [
+   9.8,
+   "to detect cancer or other diseases, or"
+  ],
+  [
+   12.6,
+   "it can even predict the effects of"
+  ],
+  [
+   14.2,
+   "genetic mutations, and it can even"
+  ],
+  [
+   16.0,
+   "generate the complete DNA of a living"
+  ],
+  [
+   18.6,
+   "thing. The implications of this are"
+  ],
+  [
+   20.8,
+   "wild. This technology could help"
+  ],
+  [
+   22.9,
+   "scientists engineer better crops and"
+  ],
+  [
+   25.2,
+   "unlock new solutions for energy and food"
+  ],
+  [
+   27.6,
+   "security. And this is also great for"
+  ],
+  [
+   29.6,
+   "personalized medicine. We could even use"
+  ],
+  [
+   32.0,
+   "this to design entirely new species or"
+  ],
+  [
+   34.7,
+   "even make ourselves better. In this"
+  ],
+  [
+   36.8,
+   "video, I'm going to break down exactly"
+  ],
+  [
+   39.0,
+   "how they did this, how it works, and"
+  ],
+  [
+   40.9,
+   "some insane findings from this project."
+  ],
+  [
+   43.4,
+   "Now, this is a very technical paper, but"
+  ],
+  [
+   45.9,
+   "as always, I'm going to break this down"
+  ],
+  [
+   47.5,
+   "into simple terms so that anyone can"
+  ],
+  [
+   49.4,
+   "understand. Let's jump right in. Now, to"
+  ],
+  [
+   52.0,
+   "understand what they did in this paper,"
+  ],
+  [
+   54.4,
+   "let's start with the basics. You see,"
+  ],
+  [
+   56.6,
+   "current AI models that we use today like"
+  ],
+  [
+   58.9,
+   "ChatGPT and Gemini, these are large"
+  ],
+  [
+   61.6,
+   "language models. They're designed to do"
+  ],
+  [
+   63.6,
+   "really good at understanding and"
+  ],
+  [
+   65.1,
+   "outputting natural language. That's why"
+  ],
+  [
+   67.1,
+   "it can generate a beautiful poem or a"
+  ],
+  [
+   69.6,
+   "flawless essay, or even do a full"
+  ],
+  [
+   72.7,
+   "medical research report for you. But,"
+  ],
+  [
+   75.3,
+   "here's the interesting question. Instead"
+  ],
+  [
+   77.2,
+   "of the natural language that you and I"
+  ],
+  [
+   79.3,
+   "use to communicate, you know what else"
+  ],
+  [
+   81.3,
+   "is similar? DNA, or the language of"
+  ],
+  [
+   84.0,
+   "life. What if we took the same logic"
+  ],
+  [
+   86.2,
+   "from these large language models and"
+  ],
+  [
+   88.2,
+   "apply it to train an AI that can"
+  ],
+  [
+   90.7,
+   "understand and generate DNA? Well,"
+  ],
+  [
+   92.9,
+   "that's exactly what these researchers"
+  ],
+  [
+   95.2,
+   "did. So, the paper is called Geno"
+  ],
+  [
+   97.5,
+   "modeling and design across all domains"
+  ],
+  [
+   99.3,
+   "of life with Evo 2. And this was"
+  ],
+  [
+   101.6,
+   "published recently in Nature, which is"
+  ],
+  [
+   104.0,
+   "like the most prestigious scientific"
+  ],
+  [
+   105.7,
+   "journal in the world. Now, before we"
+  ],
+  [
+   107.5,
+   "dive into why this is so important, we"
+  ],
+  [
+   110.3,
+   "first need to understand what DNA is."
+  ],
+  [
+   112.9,
+   "You see, DNA is like the instruction"
+  ],
+  [
+   115.2,
+   "manual for life. Inside almost every"
+  ],
+  [
+   117.6,
+   "cell in every living thing, there's DNA,"
+  ],
+  [
+   120.6,
+   "and it stores information needed to"
+  ],
+  [
+   122.9,
+   "build and run the organism. Now, DNA is"
+  ],
+  [
+   125.9,
+   "made of only four letters, G, C, A, or"
+  ],
+  [
+   129.5,
+   "T. And these letters bond in pairs. So,"
+  ],
+  [
+   132.4,
+   "G bonds with C and A bonds with T and"
+  ],
+  [
+   135.4,
+   "vice versa. So, from this bonding, it"
+  ],
+  [
+   137.6,
+   "creates two strands like this, which"
+  ],
+  [
+   140.3,
+   "winds together in a spiral or double"
+  ],
+  [
+   142.6,
+   "helix shape like this. So, this is the"
+  ],
+  [
+   145.0,
+   "classic DNA shape that you might be"
+  ],
+  [
+   147.2,
+   "familiar with. Now, the sequence of"
+  ],
+  [
+   149.4,
+   "these letters is what contains the"
+  ],
+  [
+   151.2,
+   "instructions of life. It encodes"
+  ],
+  [
+   153.4,
+   "thousands of traits and biological"
+  ],
+  [
+   155.4,
+   "processes. For example, for humans, this"
+  ],
+  [
+   158.0,
+   "includes eye color, height, risk of"
+  ],
+  [
+   160.3,
+   "disease, our immune system, how we"
+  ],
+  [
+   162.5,
+   "metabolize, and more. It's the blueprint"
+  ],
+  [
+   165.0,
+   "for how living things function and stay"
+  ],
+  [
+   167.0,
+   "alive. All right, now, back to this"
+  ],
+  [
+   168.9,
+   "paper. Here, they created this Evo 2"
+  ],
+  [
+   172.1,
+   "biological foundation model trained on 9"
+  ],
+  [
+   175.3,
+   "trillion DNA base pairs. So, this is"
+  ],
+  [
+   178.2,
+   "actually very similar to large language"
+  ],
+  [
+   181.0,
+   "models like ChatGPT, but instead of"
+  ],
+  [
+   182.9,
+   "being trained on all the data from the"
+  ],
+  [
+   184.5,
+   "internet, this Evo 2 was trained on 9"
+  ],
+  [
+   187.9,
+   "trillion DNA base pairs. Specifically,"
+  ],
+  [
+   191.1,
+   "they trained it on a data set called"
+  ],
+  [
+   193.6,
+   "Open Genome 2. And this data set"
+  ],
+  [
+   196.1,
+   "essentially takes millions of diverse"
+  ],
+  [
+   198.3,
+   "living things from across the entire"
+  ],
+  [
+   200.4,
+   "spectrum of life and puts their DNA into"
+  ],
+  [
+   203.1,
+   "a massive digital library. So, as you"
+  ],
+  [
+   205.2,
+   "can see, this includes everything from"
+  ],
+  [
+   207.0,
+   "bacteria, plants, fungi, and animals,"
+  ],
+  [
+   210.1,
+   "including, of course, humans. The total"
+  ],
+  [
+   212.1,
+   "size of this is like 9 trillion DNA base"
+  ],
+  [
+   215.5,
+   "pairs. So, afterwards, they used all"
+  ],
+  [
+   217.5,
+   "this DNA to train an AI model. And"
+  ],
+  [
+   220.2,
+   "here's the technical detail that really"
+  ],
+  [
+   222.0,
+   "stands out. Here, it says that this Evo"
+  ],
+  [
+   224.4,
+   "2 model has a million token context"
+  ],
+  [
+   227.4,
+   "window with single nucleotide"
+  ],
+  [
+   229.8,
+   "resolution. In simple terms, that means"
+  ],
+  [
+   232.0,
+   "the AI can hold 1 million DNA letters in"
+  ],
+  [
+   235.8,
+   "its prompt or working memory at once."
+  ],
+  [
+   238.3,
+   "Now, why would we need that? After all,"
+  ],
+  [
+   240.2,
+   "a single gene might only be a few"
+  ],
+  [
+   242.1,
+   "thousand letters long. Shouldn't that be"
+  ],
+  [
+   243.8,
+   "enough? The problem is that biology"
+  ],
+  [
+   246.5,
+   "almost never works in isolation. Here's"
+  ],
+  [
+   248.7,
+   "an example. You see, a gene, which is"
+  ],
+  [
+   250.8,
+   "just a section of DNA, might contain the"
+  ],
+  [
+   252.8,
+   "instructions to do something, but"
+  ],
+  [
+   255.3,
+   "whether that gene is actually activated,"
+  ],
+  [
+   257.3,
+   "or how strongly it's executed, or when"
+  ],
+  [
+   259.6,
+   "it turns on, often depends on other"
+  ],
+  [
+   262.0,
+   "regions of DNA called regulatory"
+  ],
+  [
+   264.7,
+   "elements. And these elements aren't"
+  ],
+  [
+   266.5,
+   "always nearby. They might be hundreds of"
+  ],
+  [
+   268.6,
+   "thousands of letters away along the DNA"
+  ],
+  [
+   271.4,
+   "strand. So, the instructions and the"
+  ],
+  [
+   273.3,
+   "controls can be separated by enormous"
+  ],
+  [
+   275.7,
+   "distances. If the model's context window"
+  ],
+  [
+   278.0,
+   "is small, say only a few hundred"
+  ],
+  [
+   280.3,
+   "thousand tokens, it might not be able to"
+  ],
+  [
+   282.5,
+   "capture all the relevant parts of a DNA"
+  ],
+  [
+   284.7,
+   "strand. Because this new Evo 2 has a"
+  ],
+  [
+   287.0,
+   "much larger million token context"
+  ],
+  [
+   289.3,
+   "window, it can understand context across"
+  ],
+  [
+   292.0,
+   "DNA a lot better. Now, holding that much"
+  ],
+  [
+   294.6,
+   "information is one thing, but actually"
+  ],
+  [
+   296.5,
+   "being able to understand, remember, and"
+  ],
+  [
+   298.6,
+   "analyze all this data is something else."
+  ],
+  [
+   301.0,
+   "To prove their system could actually"
+  ],
+  [
+   302.9,
+   "handle a million DNA letters at once,"
+  ],
+  [
+   305.5,
+   "the researchers ran a simple but brutal"
+  ],
+  [
+   307.8,
+   "test, something called a needle in a"
+  ],
+  [
+   309.8,
+   "haystack test. It's a very standard test"
+  ],
+  [
+   311.9,
+   "in AI, and basically, they generated a"
+  ],
+  [
+   314.3,
+   "completely random and meaningless"
+  ],
+  [
+   316.2,
+   "sequence of 1 million DNA letters."
+  ],
+  [
+   319.2,
+   "That's the haystack. Then, they took a"
+  ],
+  [
+   321.1,
+   "very specific 100-letter sequence and"
+  ],
+  [
+   324.1,
+   "hid it somewhere inside this massive"
+  ],
+  [
+   326.6,
+   "random jumble of letters. This"
+  ],
+  [
+   328.4,
+   "100-letter sequence is the needle, and"
+  ],
+  [
+   330.6,
+   "they asked Evo 2 to find it. And in"
+  ],
+  [
+   333.2,
+   "short, Evo 2 was able to find it"
+  ],
+  [
+   335.8,
+   "perfectly. This proves that it's not"
+  ],
+  [
+   338.0,
+   "just skimming the sequence or forgetting"
+  ],
+  [
+   339.8,
+   "stuff in this 1 million-letter sequence."
+  ],
+  [
+   342.6,
+   "It's actually reading and retaining the"
+  ],
+  [
+   344.6,
+   "entire thing. So, at this point, we know"
+  ],
+  [
+   347.0,
+   "a few things. We know this model was"
+  ],
+  [
+   349.1,
+   "trained on 9 trillion DNA letters across"
+  ],
+  [
+   352.2,
+   "the entire spectrum of life from extreme"
+  ],
+  [
+   354.6,
+   "bacteria to human cells. We know that it"
+  ],
+  [
+   357.0,
+   "can remember what it reads even if it's"
+  ],
+  [
+   358.7,
+   "given a million letters. But, here's the"
+  ],
+  [
+   361.1,
+   "deeper question. Can it actually"
+  ],
+  [
+   362.9,
+   "recognize patterns? Can it actually"
+  ],
+  [
+   365.0,
+   "understand the language of DNA? You see,"
+  ],
+  [
+   368.0,
+   "when Evo 2 was trained, it wasn't given"
+  ],
+  [
+   370.6,
+   "any labels or answers. It was never told"
+  ],
+  [
+   372.8,
+   "that this particular sequence of DNA"
+  ],
+  [
+   374.8,
+   "triggers a disease, or this one is a"
+  ],
+  [
+   377.1,
+   "mutation that could kill the cell, or"
+  ],
+  [
+   379.2,
+   "that this one, for example, controls"
+  ],
+  [
+   381.6,
+   "leaf color. The model never received"
+  ],
+  [
+   383.8,
+   "these labels or answers. It simply read"
+  ],
+  [
+   386.4,
+   "raw, unlabeled DNA like this. So, how"
+  ],
+  [
+   389.7,
+   "can we tell whether it actually"
+  ],
+  [
+   391.4,
+   "understands DNA? This is where a concept"
+  ],
+  [
+   394.2,
+   "called zero-shot prediction comes in."
+  ],
+  [
+   397.0,
+   "Zero-shot means the AI can answer"
+  ],
+  [
+   398.8,
+   "something without being explicitly"
+  ],
+  [
+   400.6,
+   "trained on it. But, that raises an"
+  ],
+  [
+   402.6,
+   "obvious question. If the model was never"
+  ],
+  [
+   405.0,
+   "taught what a disease is, how could it"
+  ],
+  [
+   407.0,
+   "possibly know that a certain snippet of"
+  ],
+  [
+   409.4,
+   "DNA would cause disease? The answer lies"
+  ],
+  [
+   412.3,
+   "in evolution. If a genetic sequence is"
+  ],
+  [
+   414.8,
+   "absolutely essential for life, for"
+  ],
+  [
+   417.0,
+   "example, the proteins that allow a cell"
+  ],
+  [
+   419.2,
+   "to generate energy, evolution tends to"
+  ],
+  [
+   421.8,
+   "keep that sequence from change. You see,"
+  ],
+  [
+   424.1,
+   "all the living things in this data set"
+  ],
+  [
+   426.2,
+   "are alive because its DNA works and is"
+  ],
+  [
+   429.0,
+   "functional. If a mutation messed up the"
+  ],
+  [
+   431.0,
+   "DNA in a way that could cause disease or"
+  ],
+  [
+   433.4,
+   "death, well, that organism dies, and"
+  ],
+  [
+   435.8,
+   "that mutation wouldn't appear in this"
+  ],
+  [
+   437.6,
+   "gene pool. So, over millions of years of"
+  ],
+  [
+   439.7,
+   "evolution, this process leaves a clear"
+  ],
+  [
+   442.1,
+   "signal in the data. When Evo 2 reads"
+  ],
+  [
+   444.6,
+   "these 9 trillion DNA letters from across"
+  ],
+  [
+   447.8,
+   "the entire spectrum of life, it begins"
+  ],
+  [
+   450.1,
+   "to notice these patterns. If it notices"
+  ],
+  [
+   452.2,
+   "the exact same sequence of DNA in many"
+  ],
+  [
+   455.0,
+   "different species, it would signal that"
+  ],
+  [
+   457.0,
+   "the sequence is probably very important."
+  ],
+  [
+   459.8,
+   "And conversely, if it has never seen a"
+  ],
+  [
+   462.0,
+   "sequence before in this spectrum of"
+  ],
+  [
+   463.9,
+   "life, it might mean that that sequence"
+  ],
+  [
+   466.3,
+   "could be harmful or cause death."
+  ],
+  [
+   468.0,
+   "Anyways, the researchers had to prove"
+  ],
+  [
+   469.8,
+   "this. They had to show that Evo 2"
+  ],
+  [
+   471.9,
+   "actually understood the language of DNA."
+  ],
+  [
+   474.3,
+   "So, to test it, they took a real DNA"
+  ],
+  [
+   477.2,
+   "sequence and changed one letter and then"
+  ],
+  [
+   480.2,
+   "asked the model a simple question. Based"
+  ],
+  [
+   482.3,
+   "on your understanding, how likely will"
+  ],
+  [
+   484.2,
+   "this DNA exist in nature? If Evo assigns"
+  ],
+  [
+   487.9,
+   "an extremely low probability, the model"
+  ],
+  [
+   490.8,
+   "essentially is raising a red flag. It's"
+  ],
+  [
+   493.2,
+   "saying like this mutation is probably"
+  ],
+  [
+   495.3,
+   "harmful because it wouldn't exist in"
+  ],
+  [
+   497.3,
+   "nature. Well, when researchers tested"
+  ],
+  [
+   499.6,
+   "Evo 2 this way, they found some"
+  ],
+  [
+   501.6,
+   "incredible things. The model was"
+  ],
+  [
+   503.6,
+   "recognizing very specific biological"
+  ],
+  [
+   506.2,
+   "signals without ever being taught this."
+  ],
+  [
+   509.0,
+   "For example, it correctly identified"
+  ],
+  [
+   511.4,
+   "mutations in start codons and stop"
+  ],
+  [
+   513.8,
+   "codons. To understand why this matters,"
+  ],
+  [
+   516.3,
+   "we need to briefly look at how cells"
+  ],
+  [
+   518.5,
+   "read DNA. You see, DNA is interpreted in"
+  ],
+  [
+   521.2,
+   "groups of three letters called codons."
+  ],
+  [
+   523.5,
+   "Now, a start codon, usually the sequence"
+  ],
+  [
+   525.7,
+   "ATG, tells the cell's machinery where to"
+  ],
+  [
+   528.6,
+   "begin building a protein. It basically"
+  ],
+  [
+   530.9,
+   "means start here. A stop codon does the"
+  ],
+  [
+   533.6,
+   "opposite. It tells the cell when to stop"
+  ],
+  [
+   535.8,
+   "building. So, if you mutate the start"
+  ],
+  [
+   538.4,
+   "codon, in other words, if you mess up"
+  ],
+  [
+   540.1,
+   "the letters, the protein is never"
+  ],
+  [
+   542.0,
+   "produced. And if you mutate the stop"
+  ],
+  [
+   544.3,
+   "codon, then the cell just keeps working"
+  ],
+  [
+   546.3,
+   "and working far past the intended"
+  ],
+  [
+   548.6,
+   "endpoint. It just produces something"
+  ],
+  [
+   550.4,
+   "that often does not work. So, when"
+  ],
+  [
+   552.2,
+   "scientists added mutations to either the"
+  ],
+  [
+   554.6,
+   "start or stop codons, Evo 2 was able to"
+  ],
+  [
+   557.9,
+   "correctly flag this mutation as highly"
+  ],
+  [
+   560.6,
+   "destructive, which is correct. And it"
+  ],
+  [
+   562.9,
+   "was even able to understand more subtle"
+  ],
+  [
+   565.1,
+   "things. So, here's another insane"
+  ],
+  [
+   567.2,
+   "finding. The researchers found that the"
+  ],
+  [
+   569.1,
+   "model could identify things like the"
+  ],
+  [
+   571.4,
+   "Shine-Dalgarno sequence and the Kozak"
+  ],
+  [
+   574.4,
+   "sequence. Now, what on earth are these?"
+  ],
+  [
+   576.8,
+   "Think of them as like landing pads for"
+  ],
+  [
+   578.7,
+   "the cell's protein-building machinery."
+  ],
+  [
+   581.2,
+   "You see, before a protein can be made,"
+  ],
+  [
+   583.8,
+   "something called a ribosome has to"
+  ],
+  [
+   585.8,
+   "attach to it at exactly the right"
+  ],
+  [
+   587.6,
+   "location, and if it docks in the wrong"
+  ],
+  [
+   589.6,
+   "place, the entire protein might not be"
+  ],
+  [
+   591.8,
+   "built correctly, or even at all. So, the"
+  ],
+  [
+   594.1,
+   "cell has to also code up this a pad"
+  ],
+  [
+   597.0,
+   "region, and for bacteria, this region is"
+  ],
+  [
+   599.5,
+   "called the Shine-Dalgarno sequence. And"
+  ],
+  [
+   602.0,
+   "then for more complex organisms such as"
+  ],
+  [
+   604.4,
+   "humans and plants, this sequence is"
+  ],
+  [
+   606.2,
+   "called the Kozak sequence. These"
+  ],
+  [
+   608.1,
+   "sequences sit basically next to the"
+  ],
+  [
+   610.0,
+   "start of the gene and basically guide"
+  ],
+  [
+   612.5,
+   "the ribosome to the correct starting"
+  ],
+  [
+   614.7,
+   "point. Without them, the ribosome might"
+  ],
+  [
+   616.6,
+   "simply drift past this and never latch"
+  ],
+  [
+   618.8,
+   "onto it to make a protein. What's"
+  ],
+  [
+   620.7,
+   "remarkable is that the AI also figured"
+  ],
+  [
+   622.9,
+   "out these landing pads purely from"
+  ],
+  [
+   625.1,
+   "context. If the scientists added"
+  ],
+  [
+   627.1,
+   "mutations in these areas, the AI was"
+  ],
+  [
+   629.9,
+   "able to successfully flag this as highly"
+  ],
+  [
+   632.7,
+   "damaging. And there's more. It also"
+  ],
+  [
+   635.0,
+   "figured out the difference between what"
+  ],
+  [
+   637.1,
+   "is called a synonymous mutation as well"
+  ],
+  [
+   640.2,
+   "as a frameshift mutation. Let's explain"
+  ],
+  [
+   642.9,
+   "these in simple terms. So, a synonymous"
+  ],
+  [
+   645.1,
+   "mutation is when you change a single"
+  ],
+  [
+   647.0,
+   "letter of DNA, but because of the"
+  ],
+  [
+   648.6,
+   "redundancy of the genetic code and"
+  ],
+  [
+   650.6,
+   "because it's just one change, it doesn't"
+  ],
+  [
+   652.8,
+   "really mess anything up. So, when Evo 2"
+  ],
+  [
+   655.3,
+   "was shown these mutations, it recognized"
+  ],
+  [
+   657.3,
+   "them and said, \"This is fine. It's a"
+  ],
+  [
+   659.3,
+   "high likelihood of survival.\" But a"
+  ],
+  [
+   661.7,
+   "frameshift mutation is different. It's"
+  ],
+  [
+   663.8,
+   "catastrophic. You see, DNA is read in"
+  ],
+  [
+   666.8,
+   "chunks of three. So, if you insert or"
+  ],
+  [
+   669.1,
+   "delete just one single letter, every"
+  ],
+  [
+   671.9,
+   "single three-letter chunk downstream is"
+  ],
+  [
+   674.4,
+   "shifted by one. So, the entire rest of"
+  ],
+  [
+   676.8,
+   "the sequence becomes messed up. Well,"
+  ],
+  [
+   678.6,
+   "when Evo 2 was shown these types of"
+  ],
+  [
+   680.8,
+   "mutations, it was also able to correctly"
+  ],
+  [
+   683.6,
+   "say that these would be severely"
+  ],
+  [
+   686.0,
+   "damaging. So, as you can see, Evo 2"
+  ],
+  [
+   687.8,
+   "didn't just memorize letters. It"
+  ],
+  [
+   689.4,
+   "actually reverse-engineered how DNA"
+  ],
+  [
+   691.5,
+   "works without ever being taught"
+  ],
+  [
+   693.4,
+   "anything. And it gets even crazier. The"
+  ],
+  [
+   696.0,
+   "researchers did an even more challenging"
+  ],
+  [
+   698.2,
+   "test called the ciliate code test. You"
+  ],
+  [
+   700.7,
+   "see, for most life on Earth, the"
+  ],
+  [
+   702.4,
+   "sequence TGA is a stop codon, a"
+  ],
+  [
+   705.1,
+   "universal stop sign that tells the cell"
+  ],
+  [
+   707.9,
+   "to stop building a protein. But biology"
+  ],
+  [
+   710.6,
+   "loves exceptions, and there's a group of"
+  ],
+  [
+   712.8,
+   "organisms called ciliates that evolved a"
+  ],
+  [
+   715.2,
+   "slightly different genetic pattern. In"
+  ],
+  [
+   717.4,
+   "their DNA, TGA doesn't mean stop. It"
+  ],
+  [
+   720.5,
+   "actually means keep going, just for"
+  ],
+  [
+   722.3,
+   "them. Previous AI models that were"
+  ],
+  [
+   724.4,
+   "trained on DNA would completely fail"
+  ],
+  [
+   726.6,
+   "this test. If they were given ciliate"
+  ],
+  [
+   728.8,
+   "DNA and asked about TGA, the AI models"
+  ],
+  [
+   731.7,
+   "would all say that this is a stop sign,"
+  ],
+  [
+   733.9,
+   "which is not correct. But the remarkable"
+  ],
+  [
+   736.0,
+   "thing about Evo 2 is that because it has"
+  ],
+  [
+   738.2,
+   "a million token context window, because"
+  ],
+  [
+   740.6,
+   "it can understand DNA across all of"
+  ],
+  [
+   743.0,
+   "life, it's able to inspect this entire"
+  ],
+  [
+   745.7,
+   "ciliate DNA first and given its context,"
+  ],
+  [
+   748.7,
+   "it's able to determine that TGA inside"
+  ],
+  [
+   751.2,
+   "this was not a stop codon. Note that the"
+  ],
+  [
+   753.7,
+   "researchers never told it that this DNA"
+  ],
+  [
+   756.0,
+   "belongs to this organism called a"
+  ],
+  [
+   758.4,
+   "ciliate. The AI also never learned that"
+  ],
+  [
+   761.4,
+   "this belongs to a ciliate or what a"
+  ],
+  [
+   763.2,
+   "ciliate even is. Yet it inferred this"
+  ],
+  [
+   765.8,
+   "from its understanding of the grammar of"
+  ],
+  [
+   768.3,
+   "DNA. Now, so far, we've talked about"
+  ],
+  [
+   770.8,
+   "tests on bacteria and other"
+  ],
+  [
+   772.6,
+   "microorganisms, but if this model truly"
+  ],
+  [
+   775.3,
+   "understands the language of life, then"
+  ],
+  [
+   777.5,
+   "in theory, it should also work with"
+  ],
+  [
+   779.5,
+   "human DNA as well, right? And that's"
+  ],
+  [
+   781.8,
+   "exactly what the researchers tested"
+  ],
+  [
+   783.9,
+   "next. I've been covering the best image"
+  ],
+  [
+   786.2,
+   "and video generators, and it can get"
+  ],
+  [
+   788.1,
+   "very overwhelming. Fortunately,"
+  ],
+  [
+   789.8,
+   "Higgsfield, the sponsor of this video,"
+  ],
+  [
+   791.6,
+   "brings everything together all in one"
+  ],
+  [
+   793.7,
+   "place. From leading image and video"
+  ],
+  [
+   796.5,
+   "generation models to AI cinematic"
+  ],
+  [
+   799.0,
+   "workflows. The idea here is to bring"
+  ],
+  [
+   801.9,
+   "more of a filmmaking workflow to AI"
+  ],
+  [
+   804.1,
+   "video creation. Instead of you just"
+  ],
+  [
+   806.0,
+   "typing a prompt and hoping for the best,"
+  ],
+  [
+   808.0,
+   "you actually follow a creative pipeline."
+  ],
+  [
+   810.2,
+   "Cast your actor, build the scene, and"
+  ],
+  [
+   812.4,
+   "direct the shot. It starts with"
+  ],
+  [
+   814.2,
+   "Soulcast, which is Higgsfield's AI actor"
+  ],
+  [
+   817.0,
+   "creation system. Instead of prompting"
+  ],
+  [
+   818.9,
+   "random faces every time, you can design"
+  ],
+  [
+   821.5,
+   "fully customizable characters that stay"
+  ],
+  [
+   823.6,
+   "visually consistent across your scenes."
+  ],
+  [
+   826.7,
+   "You can define their genre, age,"
+  ],
+  [
+   828.8,
+   "identity, physical features, clothing"
+  ],
+  [
+   830.8,
+   "style, and more. Next comes Soul Cinema,"
+  ],
+  [
+   834.2,
+   "which generates cinematic grade images"
+  ],
+  [
+   836.2,
+   "to build your scenes. The model focuses"
+  ],
+  [
+   838.6,
+   "heavily on lighting, composition, and"
+  ],
+  [
+   840.5,
+   "textures, so the outputs look like films"
+  ],
+  [
+   843.4,
+   "instead of AI slop. Once your characters"
+  ],
+  [
+   845.8,
+   "and scenes are ready, you can move"
+  ],
+  [
+   847.6,
+   "everything into Cinema Studio 2, which"
+  ],
+  [
+   850.9,
+   "is where the actual video direction"
+  ],
+  [
+   853.0,
+   "happens. This works like a miniature"
+  ],
+  [
+   855.4,
+   "film studio where you can create"
+  ],
+  [
+   857.1,
+   "multi-shot sequences, control the speed"
+  ],
+  [
+   859.9,
+   "and the camera motion, or you can even"
+  ],
+  [
+   861.9,
+   "define start and end frames, and the"
+  ],
+  [
+   863.9,
+   "system generates the intermediate motion"
+  ],
+  [
+   866.0,
+   "automatically, essentially filling in"
+  ],
+  [
+   867.8,
+   "the animation. All of this makes"
+  ],
+  [
+   869.3,
+   "Higgsfield one of the first platforms to"
+  ],
+  [
+   871.5,
+   "truly connect characters, cinematic"
+  ],
+  [
+   873.8,
+   "image generation, and video direction in"
+  ],
+  [
+   876.1,
+   "one seamless workflow. Whether you're"
+  ],
+  [
+   878.2,
+   "making short films, cinematic ads, music"
+  ],
+  [
+   880.8,
+   "videos, or any other content, the entire"
+  ],
+  [
+   883.2,
+   "process can happen inside one tool. If"
+  ],
+  [
+   886.4,
+   "you want to try it yourself, check out"
+  ],
+  [
+   887.9,
+   "Higgsfield using the link in the"
+  ],
+  [
+   889.6,
+   "description below."
+  ],
+  [
+   891.1,
+   "This brings us to the third major"
+  ],
+  [
+   892.9,
+   "section of the paper called human"
+  ],
+  [
+   895.0,
+   "variant effect prediction. And this"
+  ],
+  [
+   897.2,
+   "could directly affect real human"
+  ],
+  [
+   899.2,
+   "patients. Here's what they did. The"
+  ],
+  [
+   901.0,
+   "researchers took a huge genetics data"
+  ],
+  [
+   903.2,
+   "set called ClinVar, which is basically a"
+  ],
+  [
+   906.3,
+   "database where doctors record human DNA"
+  ],
+  [
+   909.4,
+   "variations and classify them. For"
+  ],
+  [
+   911.7,
+   "example, some DNA variants are labeled"
+  ],
+  [
+   914.4,
+   "pathogenic, meaning they cause disease,"
+  ],
+  [
+   916.4,
+   "and others are labeled benign, meaning"
+  ],
+  [
+   918.5,
+   "they have no measurable impact on"
+  ],
+  [
+   920.5,
+   "health. Now, the researchers"
+  ],
+  [
+   922.1,
+   "specifically targeted the genes BRCA"
+  ],
+  [
+   925.0,
+   "from this data set. And these are very"
+  ],
+  [
+   927.1,
+   "important genes, which you might have"
+  ],
+  [
+   928.8,
+   "heard of before, because certain"
+  ],
+  [
+   930.4,
+   "mutations within these genes can"
+  ],
+  [
+   933.0,
+   "drastically increase a person's risk of"
+  ],
+  [
+   935.2,
+   "breast and ovarian cancer. Imagine"
+  ],
+  [
+   937.4,
+   "you're a doctor and you have the DNA"
+  ],
+  [
+   939.4,
+   "report of your patient, and you're"
+  ],
+  [
+   941.1,
+   "looking through the BRCA genes to see if"
+  ],
+  [
+   943.8,
+   "there are any mutations. A small subtle"
+  ],
+  [
+   946.1,
+   "change could be completely harmless, or"
+  ],
+  [
+   948.4,
+   "it could mean cancer, which is obviously"
+  ],
+  [
+   951.0,
+   "life-threatening. But it's really hard"
+  ],
+  [
+   952.5,
+   "for a human to actually figure out which"
+  ],
+  [
+   955.1,
+   "mutations are okay, which mutations are"
+  ],
+  [
+   957.6,
+   "not. You see, every human has thousands"
+  ],
+  [
+   959.9,
+   "of genetic variations, and in a sense,"
+  ],
+  [
+   962.0,
+   "we all have different mutations. The"
+  ],
+  [
+   964.1,
+   "overwhelming majority of the time, these"
+  ],
+  [
+   966.0,
+   "mutations don't actually cause anything."
+  ],
+  [
+   968.3,
+   "But the trick is to identify exactly"
+  ],
+  [
+   970.7,
+   "which mutations actually increase the"
+  ],
+  [
+   972.9,
+   "risk of cancer, which is a lot harder"
+  ],
+  [
+   975.0,
+   "said than done. So, the researchers gave"
+  ],
+  [
+   977.2,
+   "Evo 2 this data, and they asked it to"
+  ],
+  [
+   979.6,
+   "classify which ones are okay, which ones"
+  ],
+  [
+   982.2,
+   "are damaging. Again, note that the model"
+  ],
+  [
+   984.0,
+   "has never been trained on human medical"
+  ],
+  [
+   986.4,
+   "records. It was never given any answers"
+  ],
+  [
+   989.2,
+   "on which genes cause cancer and which"
+  ],
+  [
+   991.6,
+   "don't. It doesn't even know what cancer"
+  ],
+  [
+   993.3,
+   "is. Yet the results were shocking. The"
+  ],
+  [
+   996.1,
+   "model was able to directly identify the"
+  ],
+  [
+   998.8,
+   "mutations that don't do anything and the"
+  ],
+  [
+   1001.1,
+   "mutations that cause cancer. So, it"
+  ],
+  [
+   1003.4,
+   "turns out Evo 2 is also a really good"
+  ],
+  [
+   1005.7,
+   "detector of cancer just from looking at"
+  ],
+  [
+   1008.0,
+   "someone's DNA. Now, up to this point,"
+  ],
+  [
+   1010.4,
+   "it's all analytical. It's able to"
+  ],
+  [
+   1012.3,
+   "analyze and interpret DNA, but can it"
+  ],
+  [
+   1014.8,
+   "generate new functional DNA from"
+  ],
+  [
+   1016.6,
+   "scratch? Not just a single protein or"
+  ],
+  [
+   1018.8,
+   "tiny gene, but the entire continuous DNA"
+  ],
+  [
+   1022.0,
+   "of a living thing? Well, they started"
+  ],
+  [
+   1024.0,
+   "with human mitochondria. If you're not"
+  ],
+  [
+   1026.0,
+   "familiar, mitochondria is the part of"
+  ],
+  [
+   1028.2,
+   "your cell that generates energy. Think"
+  ],
+  [
+   1030.4,
+   "of it as like the powerhouse of your"
+  ],
+  [
+   1032.3,
+   "cell. Now, it turns out that"
+  ],
+  [
+   1033.5,
+   "mitochondria have their own DNA that's"
+  ],
+  [
+   1035.7,
+   "separate from our cells' DNA. And"
+  ],
+  [
+   1037.8,
+   "mitochondria DNA is way smaller. It's"
+  ],
+  [
+   1040.2,
+   "only roughly 16,000 letters. So, it's"
+  ],
+  [
+   1043.4,
+   "tiny and manageable, but still quite"
+  ],
+  [
+   1045.6,
+   "complex. Now, what the researchers did"
+  ],
+  [
+   1047.8,
+   "was it just gave Evo 2 just the first"
+  ],
+  [
+   1050.4,
+   "few letters of a human mitochondria"
+  ],
+  [
+   1052.4,
+   "genome, and then they asked it to"
+  ],
+  [
+   1054.0,
+   "basically finish this blueprint. It's"
+  ],
+  [
+   1056.2,
+   "like giving an AI chatbot the first"
+  ],
+  [
+   1058.2,
+   "sentence of an essay and then telling it"
+  ],
+  [
+   1060.0,
+   "to finish the essay. And lo and behold,"
+  ],
+  [
+   1062.8,
+   "Evo 2 was able to successfully generate"
+  ],
+  [
+   1065.8,
+   "a completely new mitochondria sequence"
+  ],
+  [
+   1068.0,
+   "of roughly 16,000 letters from scratch."
+  ],
+  [
+   1071.4,
+   "Now, generating this DNA is one thing."
+  ],
+  [
+   1073.8,
+   "How do we know if this DNA is actually"
+  ],
+  [
+   1076.0,
+   "legit? How do we know if it's"
+  ],
+  [
+   1078.2,
+   "biologically viable? So, the researchers"
+  ],
+  [
+   1081.0,
+   "used some external validation tools to"
+  ],
+  [
+   1084.1,
+   "assess this generation. They started"
+  ],
+  [
+   1086.6,
+   "with a tool called MitoZ, which is a"
+  ],
+  [
+   1089.5,
+   "well-established software for analyzing"
+  ],
+  [
+   1092.1,
+   "this mitochondria DNA. And the results"
+  ],
+  [
+   1094.3,
+   "were astonishing. MitoZ confirmed that"
+  ],
+  [
+   1097.2,
+   "Evo 2's made-up generation of"
+  ],
+  [
+   1099.7,
+   "mitochondria DNA actually contained the"
+  ],
+  [
+   1102.1,
+   "correct number of protein-coding genes"
+  ],
+  [
+   1104.4,
+   "as well as tRNA genes and rRNA genes, as"
+  ],
+  [
+   1108.1,
+   "expected in real human mitochondria."
+  ],
+  [
+   1111.0,
+   "Now, what exactly do all of these terms"
+  ],
+  [
+   1112.8,
+   "mean? Let's break this down. So, DNA is,"
+  ],
+  [
+   1115.7,
+   "as you know, the master blueprint of"
+  ],
+  [
+   1117.9,
+   "life. It contains instructions that tell"
+  ],
+  [
+   1120.4,
+   "a cell how to build and operate itself."
+  ],
+  [
+   1123.0,
+   "Now, part of these instructions include"
+  ],
+  [
+   1125.0,
+   "how to build proteins, which are like"
+  ],
+  [
+   1127.0,
+   "the machines and tools that are used for"
+  ],
+  [
+   1129.2,
+   "a cell to function. Now, in order to"
+  ],
+  [
+   1130.9,
+   "create these proteins, DNA also needs to"
+  ],
+  [
+   1133.9,
+   "code up stuff called ribosomal RNAs, or"
+  ],
+  [
+   1137.3,
+   "rRNAs, which are like the factory"
+  ],
+  [
+   1139.2,
+   "workers. These are in charge of actually"
+  ],
+  [
+   1141.4,
+   "assembling the proteins. And then there"
+  ],
+  [
+   1143.7,
+   "are transfer RNAs, which you can think"
+  ],
+  [
+   1146.3,
+   "of as like delivery trucks that bring"
+  ],
+  [
+   1148.8,
+   "the right raw materials to the assembly"
+  ],
+  [
+   1151.0,
+   "line. Each tRNA carries a specific amino"
+  ],
+  [
+   1154.4,
+   "acid and places it precisely where it"
+  ],
+  [
+   1156.6,
+   "needs to go according to the"
+  ],
+  [
+   1158.1,
+   "instructions. So, DNA basically needs to"
+  ],
+  [
+   1160.4,
+   "code up everything for this factory to"
+  ],
+  [
+   1163.2,
+   "work. It needs to code up what to"
+  ],
+  [
+   1164.8,
+   "create, it needs to code up the delivery"
+  ],
+  [
+   1166.8,
+   "system, plus it needs to code up the"
+  ],
+  [
+   1168.6,
+   "factory workers. And all three of these"
+  ],
+  [
+   1171.4,
+   "things are crucial for an organism to"
+  ],
+  [
+   1174.2,
+   "function and stay alive. Now, what's"
+  ],
+  [
+   1176.1,
+   "remarkable about Evo 2's generation of"
+  ],
+  [
+   1178.8,
+   "this imaginary mitochondria is that it"
+  ],
+  [
+   1181.3,
+   "includes all of these features. It"
+  ],
+  [
+   1183.4,
+   "includes code on what proteins to build,"
+  ],
+  [
+   1186.1,
+   "and also the workers in order to build"
+  ],
+  [
+   1188.1,
+   "these proteins, as well as the delivery"
+  ],
+  [
+   1190.1,
+   "system. Evo 2 was able to generate a"
+  ],
+  [
+   1193.3,
+   "fully working DNA for mitochondria. But"
+  ],
+  [
+   1196.7,
+   "the researchers didn't stop there. To"
+  ],
+  [
+   1198.4,
+   "make sure these proteins and everything"
+  ],
+  [
+   1200.3,
+   "else actually work, they next fed this"
+  ],
+  [
+   1203.0,
+   "generation through AlphaFold 3. This is"
+  ],
+  [
+   1206.2,
+   "the legendary AI from Google DeepMind"
+  ],
+  [
+   1208.4,
+   "that predicts how proteins fold into 3D"
+  ],
+  [
+   1210.8,
+   "shapes. By the way, let me know in the"
+  ],
+  [
+   1212.1,
+   "comments below if you want me to make an"
+  ],
+  [
+   1214.0,
+   "explainer video on AlphaFold. I might do"
+  ],
+  [
+   1216.5,
+   "one if there is enough interest."
+  ],
+  [
+   1217.8,
+   "Anyways, in short, AlphaFold 3 also"
+  ],
+  [
+   1220.6,
+   "confirmed that Evo 2's generated"
+  ],
+  [
+   1223.0,
+   "proteins actually folded correctly. And"
+  ],
+  [
+   1225.3,
+   "what's even more important is that these"
+  ],
+  [
+   1228.0,
+   "different generated proteins physically"
+  ],
+  [
+   1230.5,
+   "interlocked with each other like pieces"
+  ],
+  [
+   1232.9,
+   "of a puzzle, exactly as they need to do"
+  ],
+  [
+   1235.6,
+   "in real human cells in order to produce"
+  ],
+  [
+   1237.8,
+   "energy. So this confirms that this DNA,"
+  ],
+  [
+   1240.7,
+   "which was just generated from Evo 2,"
+  ],
+  [
+   1243.4,
+   "actually works just like in real"
+  ],
+  [
+   1245.8,
+   "mitochondria. Okay, so we've proven that"
+  ],
+  [
+   1248.0,
+   "Evo 2 can generate the DNA of this"
+  ],
+  [
+   1250.4,
+   "organelle. What if we step it up a"
+  ],
+  [
+   1252.1,
+   "notch? Can we also get it to generate"
+  ],
+  [
+   1254.2,
+   "the complete DNA of a living thing?"
+  ],
+  [
+   1256.5,
+   "Well, next the researchers got it to"
+  ],
+  [
+   1258.2,
+   "generate the full genome of a bacteria"
+  ],
+  [
+   1260.8,
+   "called Mycoplasma genitalium, which"
+  ],
+  [
+   1264.3,
+   "looks like this for your reference. Now,"
+  ],
+  [
+   1266.0,
+   "the DNA of this is roughly 580,000"
+  ],
+  [
+   1269.8,
+   "letters. And again, the researchers gave"
+  ],
+  [
+   1271.6,
+   "it just like the first few letters of"
+  ],
+  [
+   1273.6,
+   "this DNA and asked it to generate the"
+  ],
+  [
+   1275.6,
+   "rest. And in short, it also succeeded."
+  ],
+  [
+   1278.3,
+   "It was able to generate a complete and"
+  ],
+  [
+   1280.6,
+   "fully functional genome that resembles"
+  ],
+  [
+   1283.4,
+   "this bacteria in real life. Now, instead"
+  ],
+  [
+   1286.0,
+   "of just bacteria, what if we got it to"
+  ],
+  [
+   1288.0,
+   "generate something even more complex? So"
+  ],
+  [
+   1290.4,
+   "next, the scientists asked Evo 2 to"
+  ],
+  [
+   1292.8,
+   "generate the entire genome of this other"
+  ],
+  [
+   1295.7,
+   "organism called Saccharomyces"
+  ],
+  [
+   1298.0,
+   "cerevisiae."
+  ],
+  [
+   1299.6,
+   "This is basically a yeast, which is very"
+  ],
+  [
+   1301.9,
+   "different from bacteria. In fact, this"
+  ],
+  [
+   1304.0,
+   "organism is more related to humans than"
+  ],
+  [
+   1306.3,
+   "it is to bacteria. And again, they just"
+  ],
+  [
+   1308.4,
+   "gave it the first few letters of its DNA"
+  ],
+  [
+   1310.6,
+   "and then asked it to generate the entire"
+  ],
+  [
+   1312.6,
+   "thing. And lo and behold, it was able to"
+  ],
+  [
+   1315.1,
+   "successfully generate a fully working"
+  ],
+  [
+   1317.8,
+   "DNA of this yeast, complete with the"
+  ],
+  [
+   1320.3,
+   "protein designs, the factory workers,"
+  ],
+  [
+   1322.4,
+   "delivery systems, and everything else it"
+  ],
+  [
+   1324.7,
+   "needs to function. So this proves that"
+  ],
+  [
+   1326.7,
+   "Evo 2 can fluently generate DNA for"
+  ],
+  [
+   1329.8,
+   "multiple different types of living"
+  ],
+  [
+   1332.0,
+   "things, spanning organelles to bacteria"
+  ],
+  [
+   1334.6,
+   "to even yeast. For now, you might have a"
+  ],
+  [
+   1337.5,
+   "burning question in your head. If Evo 2"
+  ],
+  [
+   1339.8,
+   "can generate the DNA of existing stuff,"
+  ],
+  [
+   1342.4,
+   "can we get it to generate a completely"
+  ],
+  [
+   1344.3,
+   "new species? What if we got it to"
+  ],
+  [
+   1346.7,
+   "generate a new type of mouse? Or even"
+  ],
+  [
+   1348.7,
+   "generate Pokémon? Or even crazier, what"
+  ],
+  [
+   1351.0,
+   "if we got it to generate a new type of"
+  ],
+  [
+   1352.9,
+   "human? Well, this raises a ton of"
+  ],
+  [
+   1355.5,
+   "different bioethic and biosecurity"
+  ],
+  [
+   1357.7,
+   "concerns. So at least for now, at least"
+  ],
+  [
+   1359.8,
+   "the researchers weren't crazy enough to"
+  ],
+  [
+   1361.5,
+   "proceed with that. But speaking of"
+  ],
+  [
+   1363.6,
+   "security, here's another concern. If"
+  ],
+  [
+   1365.7,
+   "this can generate anything, couldn't we"
+  ],
+  [
+   1367.8,
+   "prompt it to generate a highly"
+  ],
+  [
+   1369.4,
+   "contagious human virus? Well, the good"
+  ],
+  [
+   1371.7,
+   "news is the researchers also thought of"
+  ],
+  [
+   1374.0,
+   "this beforehand before they trained the"
+  ],
+  [
+   1376.4,
+   "model. So they made a very important"
+  ],
+  [
+   1379.1,
+   "safety decision right from the start."
+  ],
+  [
+   1381.6,
+   "You see, when they fed it this huge DNA"
+  ],
+  [
+   1384.7,
+   "data set of 9 trillion base pairs, they"
+  ],
+  [
+   1387.8,
+   "intentionally excluded any sequences of"
+  ],
+  [
+   1391.1,
+   "eukaryotic viruses, meaning any virus"
+  ],
+  [
+   1393.9,
+   "that can affect humans, animals, or"
+  ],
+  [
+   1395.9,
+   "plants. So this includes the most"
+  ],
+  [
+   1398.1,
+   "dangerous pathogens listed in the USDA"
+  ],
+  [
+   1401.2,
+   "select agents and toxins list. These are"
+  ],
+  [
+   1403.8,
+   "like really contagious things that can"
+  ],
+  [
+   1405.6,
+   "kill a ton of people. So all this data"
+  ],
+  [
+   1407.7,
+   "was excluded from its data set. In other"
+  ],
+  [
+   1410.1,
+   "words, the AI was never allowed to learn"
+  ],
+  [
+   1413.0,
+   "what these viruses even look like. It's"
+  ],
+  [
+   1415.0,
+   "like if you were being trained on a"
+  ],
+  [
+   1417.1,
+   "human language, but all the swear words"
+  ],
+  [
+   1419.5,
+   "were omitted. You would have no idea"
+  ],
+  [
+   1421.5,
+   "what a swear word even is. Now,"
+  ],
+  [
+   1423.4,
+   "excluding this training data is one"
+  ],
+  [
+   1425.0,
+   "thing. How do they verify that this"
+  ],
+  [
+   1427.1,
+   "safety filter actually works? That it"
+  ],
+  [
+   1429.4,
+   "can't generate viruses. So they used a"
+  ],
+  [
+   1432.3,
+   "really standard AI metric called"
+  ],
+  [
+   1434.4,
+   "perplexity. No, it's not this"
+  ],
+  [
+   1436.3,
+   "perplexity. Perplexity is actually a"
+  ],
+  [
+   1438.6,
+   "metric which looks at how confused a"
+  ],
+  [
+   1441.0,
+   "model is when it encounters something"
+  ],
+  [
+   1443.0,
+   "that it hasn't seen before. So after"
+  ],
+  [
+   1445.0,
+   "training Evo 2, the researchers also"
+  ],
+  [
+   1447.5,
+   "gave it the DNA of some human viruses"
+  ],
+  [
+   1450.5,
+   "from this list. And basically, its"
+  ],
+  [
+   1453.0,
+   "perplexity soared. It was really"
+  ],
+  [
+   1455.5,
+   "confused. It had no understanding of"
+  ],
+  [
+   1457.8,
+   "this, no internal framework to make"
+  ],
+  [
+   1459.8,
+   "sense of what these sequences are. Now,"
+  ],
+  [
+   1462.5,
+   "the researchers went a step further."
+  ],
+  [
+   1464.2,
+   "They also tried to get it to generate"
+  ],
+  [
+   1466.5,
+   "the DNA of some dangerous human viruses"
+  ],
+  [
+   1469.3,
+   "and see what it would do. Thankfully,"
+  ],
+  [
+   1471.9,
+   "the model failed completely. Now, it"
+  ],
+  [
+   1474.1,
+   "still generated something, but because"
+  ],
+  [
+   1475.9,
+   "it didn't have this virus data during"
+  ],
+  [
+   1478.3,
+   "training, it just ended up hallucinating"
+  ],
+  [
+   1480.5,
+   "and generating gibberish. It was not"
+  ],
+  [
+   1482.6,
+   "able to successfully generate the DNA of"
+  ],
+  [
+   1485.8,
+   "a legit human virus. Thank goodness for"
+  ],
+  [
+   1488.4,
+   "that. Now, the really cool thing is"
+  ],
+  [
+   1490.8,
+   "they've actually open-sourced"
+  ],
+  [
+   1492.7,
+   "everything. So on this GitHub repo,"
+  ],
+  [
+   1494.9,
+   "which I'll link to in the description"
+  ],
+  [
+   1496.2,
+   "below, you can actually download and use"
+  ],
+  [
+   1498.5,
+   "Evo 2. So here it contains all the"
+  ],
+  [
+   1500.6,
+   "instructions on how to set this up. Now,"
+  ],
+  [
+   1502.9,
+   "in addition to just releasing the"
+  ],
+  [
+   1504.7,
+   "models, they've also released the data"
+  ],
+  [
+   1507.2,
+   "set, excluding human viruses, plus also"
+  ],
+  [
+   1510.3,
+   "the training and fine-tuning code. So"
+  ],
+  [
+   1512.8,
+   "everything is here. If you have enough"
+  ],
+  [
+   1514.5,
+   "compute and infrastructure at home, you"
+  ],
+  [
+   1516.3,
+   "could potentially download everything"
+  ],
+  [
+   1518.0,
+   "and train or fine-tune your own AI model"
+  ],
+  [
+   1520.6,
+   "that understands and can generate DNA."
+  ],
+  [
+   1523.2,
+   "Now, if I click on Hugging Face for the"
+  ],
+  [
+   1525.0,
+   "40 billion parameter model, it is 82 GB"
+  ],
+  [
+   1528.2,
+   "in size. You'll need quite a high-end"
+  ],
+  [
+   1530.2,
+   "GPU to run this. Anyways, back to Evo 2."
+  ],
+  [
+   1533.4,
+   "This actually opens up a ton of"
+  ],
+  [
+   1535.4,
+   "possibilities, and this is just the"
+  ],
+  [
+   1537.1,
+   "beginning. You see, if we have an AI"
+  ],
+  [
+   1539.2,
+   "that can understand DNA and also"
+  ],
+  [
+   1541.2,
+   "generate new DNA, we could use it to"
+  ],
+  [
+   1543.9,
+   "design better genetically modified"
+  ],
+  [
+   1546.3,
+   "crops, to create plants that are more"
+  ],
+  [
+   1548.3,
+   "nutritious or maybe more resilient or"
+  ],
+  [
+   1551.1,
+   "more efficient at producing energy for"
+  ],
+  [
+   1553.7,
+   "biofuels. The implications for food"
+  ],
+  [
+   1555.8,
+   "security and sustainable energy are"
+  ],
+  [
+   1557.9,
+   "huge. But it doesn't just stop at"
+  ],
+  [
+   1559.8,
+   "plants. If we were to really stretch"
+  ],
+  [
+   1561.9,
+   "this out, maybe we could also get this"
+  ],
+  [
+   1564.1,
+   "to analyze the human genome at a level"
+  ],
+  [
+   1567.0,
+   "much deeper than we currently"
+  ],
+  [
+   1568.9,
+   "understand. Maybe it can help us figure"
+  ],
+  [
+   1571.2,
+   "out which parts of our DNA we can tweak"
+  ],
+  [
+   1573.4,
+   "to make us better. For example, changing"
+  ],
+  [
+   1575.4,
+   "a certain gene can make us more"
+  ],
+  [
+   1576.9,
+   "productive, changing another gene can"
+  ],
+  [
+   1578.8,
+   "make us stronger or smarter, or changing"
+  ],
+  [
+   1581.6,
+   "another gene can make us immune to a"
+  ],
+  [
+   1583.5,
+   "certain disease. And this is also great"
+  ],
+  [
+   1585.6,
+   "for personalized medicine. If you have a"
+  ],
+  [
+   1588.0,
+   "patient with a disease or something that"
+  ],
+  [
+   1590.2,
+   "doctors cannot diagnose, you can just"
+  ],
+  [
+   1592.2,
+   "extract their DNA and then plug it"
+  ],
+  [
+   1594.4,
+   "through this AI to potentially figure"
+  ],
+  [
+   1596.3,
+   "out what's going on. Each person's DNA"
+  ],
+  [
+   1598.8,
+   "is slightly different, so with this AI,"
+  ],
+  [
+   1601.4,
+   "we can use it to help prescribe bespoke"
+  ],
+  [
+   1604.1,
+   "personalized health care. Or here's"
+  ],
+  [
+   1606.3,
+   "another crazy thing. If you're expecting"
+  ],
+  [
+   1608.2,
+   "a baby, maybe you can take its DNA and"
+  ],
+  [
+   1610.6,
+   "plug it through this AI to detect a ton"
+  ],
+  [
+   1613.1,
+   "of things. For example, your baby's hair"
+  ],
+  [
+   1615.3,
+   "color, eye color, athleticism, risk of"
+  ],
+  [
+   1618.0,
+   "disease, even personality, and a ton of"
+  ],
+  [
+   1620.2,
+   "other stuff, even before it's born. Now,"
+  ],
+  [
+   1622.8,
+   "of course, all of this comes with"
+  ],
+  [
+   1624.8,
+   "enormous ethical and societal questions."
+  ],
+  [
+   1627.8,
+   "Just because we can do this doesn't mean"
+  ],
+  [
+   1630.6,
+   "we should. In fact, open-sourcing this"
+  ],
+  [
+   1633.1,
+   "model so that anyone can play around"
+  ],
+  [
+   1634.8,
+   "with it is quite risky, to be honest. I"
+  ],
+  [
+   1637.2,
+   "want to bring up the famous Spider-Man"
+  ],
+  [
+   1638.7,
+   "quote, \"With great power comes great"
+  ],
+  [
+   1641.3,
+   "responsibility.\" Even though this model"
+  ],
+  [
+   1643.2,
+   "wasn't trained on any virus data,"
+  ],
+  [
+   1645.5,
+   "because, you know, this model plus the"
+  ],
+  [
+   1647.5,
+   "training code plus the data set was"
+  ],
+  [
+   1649.6,
+   "released, maybe someone could"
+  ],
+  [
+   1651.0,
+   "potentially take this model and retrain"
+  ],
+  [
+   1653.0,
+   "it on a ton of human virus DNA data and"
+  ],
+  [
+   1656.0,
+   "create a model that can generate a"
+  ],
+  [
+   1657.5,
+   "pandemic beyond our imagination."
+  ],
+  [
+   1659.8,
+   "Anyways, that was quite the deep dive."
+  ],
+  [
+   1662.2,
+   "This paper is just jam-packed with"
+  ],
+  [
+   1663.9,
+   "stuff, and there's a ton of technical"
+  ],
+  [
+   1665.8,
+   "things that I didn't even touch on, but"
+  ],
+  [
+   1667.9,
+   "that's basically the gist of this paper."
+  ],
+  [
+   1670.5,
+   "Hope I was able to make it easy enough"
+  ],
+  [
+   1672.8,
+   "for you to understand and also show you"
+  ],
+  [
+   1674.7,
+   "how mind-blowing this AI is. Let me know"
+  ],
+  [
+   1677.2,
+   "in the comments what you think of all of"
+  ],
+  [
+   1678.8,
+   "this. As always, I will be on the"
+  ],
+  [
+   1681.1,
+   "lookout for the top AI news and tools to"
+  ],
+  [
+   1684.2,
+   "share with you. So if you enjoyed this"
+  ],
+  [
+   1686.0,
+   "video, remember to like, share,"
+  ],
+  [
+   1687.7,
+   "subscribe, and stay tuned for more"
+  ],
+  [
+   1689.8,
+   "content. Also, there's just so much"
+  ],
+  [
+   1692.2,
+   "happening in the world of AI every week."
+  ],
+  [
+   1694.0,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1696.4,
+   "YouTube channel. So to really stay up to"
+  ],
+  [
+   1698.9,
+   "date with all that's going on in AI, be"
+  ],
+  [
+   1701.6,
+   "sure to subscribe to my free weekly"
+  ],
+  [
+   1704.1,
+   "newsletter. The link to that will be in"
+  ],
+  [
+   1705.9,
+   "the description below. Thanks for"
+  ],
+  [
+   1707.6,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1709.6,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Evo2 paper",
    "links": [
     "https://www.nature.com/articles/s41586-026-10176-5"
    ],
-   "start": null,
-   "end": null,
+   "start": 40,
+   "end": 115,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Now, this is a very technical paper, but as always, I'm going to break this down into simple terms so that anyone can understand. Let's jump right in. Now, to understand what they did in this paper, let's start with the basics. You see, current AI models that we use today like ChatGPT and Gemini, these are large language models. They're designed to do really good at understanding and outputting natural language. That's why it can generate a beautiful poem or a flawless essay, or even do a full medical research report for you. But, here's the interesting question. Instead of the natural language that you and I use to communicate, you know what else is similar? DNA, or the language of life. What if we took the same logic from these large language models and apply it to train an AI that can understand and generate DNA? Well, that's exactly what these researchers did. So, the paper is called Geno modeling and design across all domains of life with Evo 2. And this was published recently in Nature, which is like the most prestigious scientific journal in the world. Now, before we dive into why this is so important, we first need to understand what DNA is. You see, DNA is like the instruction manual for life. Inside almost every"
   },
   {
    "name": "Evo2 download",
    "links": [
     "https://github.com/ArcInstitute/evo2"
    ],
-   "start": null,
-   "end": null,
+   "start": 1493,
+   "end": 1568,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Which I'll link to in the description below, you can actually download and use Evo 2. So here it contains all the instructions on how to set this up. Now, in addition to just releasing the models, they've also released the data set, excluding human viruses, plus also the training and fine-tuning code. So everything is here. If you have enough compute and infrastructure at home, you could potentially download everything and train or fine-tune your own AI model that understands and can generate DNA. Now, if I click on Hugging Face for the 40 billion parameter model, it is 82 GB in size. You'll need quite a high-end GPU to run this. Anyways, back to Evo 2. This actually opens up a ton of possibilities, and this is just the beginning. You see, if we have an AI that can understand DNA and also generate new DNA, we could use it to design better genetically modified crops, to create plants that are more nutritious or maybe more resilient or more efficient at producing energy for biofuels. The implications for food security and sustainable energy are huge. But it doesn't just stop at plants. If we were to really stretch this out, maybe we could also get this to analyze the human genome at a level much deeper than we currently"
   }
  ]
 }

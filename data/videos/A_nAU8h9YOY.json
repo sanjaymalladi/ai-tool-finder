@@ -2728,5 +2728,25 @@
    "chapter_matched": false,
    "excerpt": "Installed yet, see this video for a full installation tutorial. Anyways, back to this video, I'm going to assume you already have ComfyUI installed. So, I'm just opening up my folder which contains Comfy, and first you'll need to update to the latest version. So, simply double click into this update folder, and then I'm just going to double click on update comfyui.bat, and this is going to proceed to update to the latest version. All right, after that's done, let's proceed to run ComfyUI. So, I'm going to double click on this run.bat file. All right, after opening up ComfyUI, simply click on templates in the left side bar, and then search for Ernie at the top. And you should see that we have these two workflows. Now, both workflows are the same, it's just they use different models. Ernie image requires more steps, Ernie image turbo requires fewer steps. So, for me, I'm going to choose this Ernie image turbo. So, you're going to get something like this, and you're going to get some missing models. So, if you click on see errors, the nice thing about ComfyUI is you can see that right now it has detected that we don't have this Ernie image turbo model, but the nice thing is you can just click on this download button here, and it would automatically download the model for you. Or alternatively, if for whatever reason you don't see this left side bar,"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797799607,
+  "results": [
+   {
+    "does": "A node-based graphical interface for building and running complex AI workflows and custom models.",
+    "said": "Shows the YouTuber updating ComfyUI to the latest version and launching it via a batch file. He demonstrates navigating to templates to find the Ernie model.",
+    "category": "Other",
+    "tags": [
+     "workflow",
+     "node-based",
+     "custom-models",
+     "installation",
+     "open-source",
+     "image-generation"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }
