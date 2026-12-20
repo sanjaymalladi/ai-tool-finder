@@ -4265,5 +4265,245 @@
    "chapter_matched": true,
    "excerpt": "We have a new AI called Unimesh, and this can both generate and edit 3D models. Here are some examples. Given just a text prompt or an image, it's able to generate a full 3D model like what you see on the left, but you can also edit it further with a text prompt. For example, you can get the astronaut to hold the moon, or make this air balloon made of grapes, or add wheels to this bulldozer, or change the color of this motorcycle, and so on and so forth. Now, because it has such a good understanding of, you know, 3D objects, you can also do the reverse. You can also plug in a 3D object and get it to describe it. This is called option captioning, and here are some examples of its descriptions based on the above 3D object. Now, at the top, they have released a GitHub repo, and here it says they are planning to release the model by late May of 2026. So, stay tuned for that. If you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797782166,
+  "results": [
+   {
+    "does": "Generates multi-agent, multi-view video worlds for games and robotics.",
+    "said": "Shows examples of two characters interacting in a game with consistent camera angles from different positions.",
+    "category": "World Models & Games",
+    "tags": [
+     "multi-agent",
+     "video-generation",
+     "robotics",
+     "game-sim",
+     "multi-view",
+     "3d-environment"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source agentic framework for automatically building and testing video games.",
+    "said": "Says it is the first open-source framework for end-to-end game creation, showing playable games it coded.",
+    "category": "Agents & Automation",
+    "tags": [
+     "game-dev",
+     "coding-agent",
+     "autonomous",
+     "video-game",
+     "testing",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Co-evolves image generation and detection to identify realistic vs. fake images.",
+    "said": "Shows examples where the system correctly identifies fake images with odd textures and real images with natural details.",
+    "category": "Research & Science",
+    "tags": [
+     "image-detection",
+     "ai-fake",
+     "verification",
+     "computer-vision",
+     "deepfake",
+     "alignment"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source coding model with agent swarm capabilities and long-horizon execution.",
+    "said": "Says it is a top open-source model on par with closed leaders, showing it downloaded and optimized Qwen 3.5 in Zig.",
+    "category": "Coding",
+    "tags": [
+     "coding",
+     "open-source",
+     "agent-swarm",
+     "long-horizon",
+     "optimization",
+     "llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A self-hosted open-source design tool for creating UIs, slides, and marketing assets.",
+    "said": "Shows an agent autonomously building a product change log page using text prompts and reference images.",
+    "category": "Productivity",
+    "tags": [
+     "design",
+     "ui-generation",
+     "self-hosted",
+     "agent",
+     "marketing",
+     "local-ai"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A powerful coding model capable of building full-featured video editors autonomously.",
+    "said": "Shows it coded a desktop video editor with 8,000 lines of code and 11.5 hours of autonomous work.",
+    "category": "Coding",
+    "tags": [
+     "coding",
+     "video-editor",
+     "agent",
+     "autonomous",
+     "software-dev",
+     "benchmark"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An agent that reads research papers to train models and write AI code autonomously.",
+    "said": "Shows it fine-tuned Qwen 3 on scientific reasoning benchmarks after reading papers and running for 10 hours.",
+    "category": "Research & Science",
+    "tags": [
+     "research",
+     "model-training",
+     "agent",
+     "paper-reading",
+     "fine-tuning",
+     "automation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A high-performance AI model for coding and general tasks with reduced errors.",
+    "said": "Says it is noticeably more performant than competitors, showing it can code autonomously with little back-and-forth.",
+    "category": "Coding",
+    "tags": [
+     "coding",
+     "llm",
+     "agent",
+     "benchmark",
+     "performance",
+     "general-ai"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "An image editing tool that allows precise camera movement control via prompts.",
+    "said": "Shows examples of panning and tilting camera angles to edit images without structural distortions.",
+    "category": "Image",
+    "tags": [
+     "image-editing",
+     "camera-control",
+     "3d",
+     "prompting",
+     "pan-tilt",
+     "video-models"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Edits high-resolution images up to 4K without requiring additional fine-tuning.",
+    "said": "Shows converting cherry blossoms to maple leaves and changing moon to earth while preserving details.",
+    "category": "Image",
+    "tags": [
+     "image-editing",
+     "high-res",
+     "diffusion",
+     "4k",
+     "style-transfer",
+     "tuning-free"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates realistic images, diagrams, and infographics with high accuracy.",
+    "said": "Shows generating 100 anime posters and a complex Windows 11 desktop with accurate text in chat windows.",
+    "category": "Image",
+    "tags": [
+     "image-generation",
+     "diagram",
+     "infographic",
+     "realistic",
+     "chat-ui",
+     "detail"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "An understanding and generation model for segmentation, depth, and surface normal estimation.",
+    "said": "Shows segmentation maps and depth estimation results for various image elements and objects.",
+    "category": "Image",
+    "tags": [
+     "segmentation",
+     "depth-estimation",
+     "computer-vision",
+     "surface-normal",
+     "understanding",
+     "deepmind"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A hybrid expert language model with 295 billion parameters and 256K context length.",
+    "said": "Shows it is efficient with only 21 billion active parameters, punching above its weight despite being smaller than trillion-parameter models.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "hybrid",
+     "long-context",
+     "tencent",
+     "hunyuan"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Open-sourced language models offering 1M context length and performance rivaling top closed models.",
+    "said": "Says the Pro version has 1.6T total parameters with 49B active, while the Flash model is smaller but cost-effective.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "open-source",
+     "long-context",
+     "deepseek",
+     "api"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates physically-consistent videos of people introducing products using dual-stream code generation.",
+    "said": "Shows it takes two images and a prompt to create realistic influencer-style videos with step-by-step instructions.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "product-demo",
+     "physical-consistency",
+     "image-to-video",
+     "ai-video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A dense open-source multimodal model with 27 billion parameters and flagship coding capabilities.",
+    "said": "Shows it uses all 27 billion parameters for superior performance compared to its MoE counterpart, ideal for developers.",
+    "category": "Coding",
+    "tags": [
+     "llm",
+     "coding",
+     "open-source",
+     "multimodal",
+     "alibaba",
+     "qwen"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates and edits 3D models from text prompts or images with advanced understanding.",
+    "said": "Shows it can create full 3D models from images and perform option captioning to describe existing 3D objects.",
+    "category": "3D",
+    "tags": [
+     "mesh-generation",
+     "3d-model",
+     "image-to-3d",
+     "text-to-3d",
+     "mesh-editing"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

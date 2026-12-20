@@ -69,28 +69,2821 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/2IfAVV7ewO0/hqdefault.jpg",
  "view_count": 308626,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "This is a pretty big deal. This recent"
+  ],
+  [
+   2.2,
+   "breakthrough by the team behind Kimmy,"
+  ],
+  [
+   4.6,
+   "which is like another deep seek,"
+  ],
+  [
+   6.3,
+   "completely shatters our limitation of"
+  ],
+  [
+   8.9,
+   "building better AI models. Not only does"
+  ],
+  [
+   11.4,
+   "this fix the amnesia problem of current"
+  ],
+  [
+   14.1,
+   "AI, but in fact, they've kind of created"
+  ],
+  [
+   16.5,
+   "a new architecture design which can even"
+  ],
+  [
+   19.0,
+   "reconfigure itself and kind of learn"
+  ],
+  [
+   20.9,
+   "things on the fly. Before we jump into"
+  ],
+  [
+   23.5,
+   "the paper, let's understand the problem"
+  ],
+  [
+   25.8,
+   "a bit more. Imagine you're taking the"
+  ],
+  [
+   28.0,
+   "hardest math exam of your life. Not a"
+  ],
+  [
+   30.3,
+   "quick quiz, but a brutal problem that"
+  ],
+  [
+   32.7,
+   "requires like 50 steps. Now, you start"
+  ],
+  [
+   35.0,
+   "off strong, you can easily do step one,"
+  ],
+  [
+   37.6,
+   "step two, step three, and so on. It's"
+  ],
+  [
+   40.0,
+   "pretty easy. But once you get to step"
+  ],
+  [
+   42.0,
+   "48, your brain is overloaded. It's"
+  ],
+  [
+   44.6,
+   "completely overwhelmed by the sheer"
+  ],
+  [
+   46.9,
+   "volume of numbers you had to process."
+  ],
+  [
+   49.4,
+   "Your working memory just maxes out."
+  ],
+  [
+   51.4,
+   "You're staring at these massive"
+  ],
+  [
+   53.0,
+   "complicated calculations, but you've"
+  ],
+  [
+   54.8,
+   "completely lost the thread of what you"
+  ],
+  [
+   57.4,
+   "originally set out to solve. It's like"
+  ],
+  [
+   59.8,
+   "you kind of have localized amnesia."
+  ],
+  [
+   62.4,
+   "You're thinking so deeply that you're"
+  ],
+  [
+   64.3,
+   "just drowning out your own earlier"
+  ],
+  [
+   66.5,
+   "thoughts. This is a very common human"
+  ],
+  [
+   68.8,
+   "problem. Our working memory has strict"
+  ],
+  [
+   71.5,
+   "physical limits. If we think too long or"
+  ],
+  [
+   73.8,
+   "too deep, we just get overwhelmed. And"
+  ],
+  [
+   76.4,
+   "strangely enough, it turns out that the"
+  ],
+  [
+   78.4,
+   "massive trillion parameter AI models"
+  ],
+  [
+   80.9,
+   "that we use every day, like GPT or"
+  ],
+  [
+   83.2,
+   "Gemini, they're suffering from the exact"
+  ],
+  [
+   85.6,
+   "same amnesia. But this recent"
+  ],
+  [
+   87.9,
+   "breakthrough actually presents a cure"
+  ],
+  [
+   90.3,
+   "for this AI amnesia. So, the paper is"
+  ],
+  [
+   92.5,
+   "called attention residuals by the Kimmy"
+  ],
+  [
+   96.0,
+   "team. And this is a super fascinating"
+  ],
+  [
+   98.0,
+   "read, but it's extremely technical. So,"
+  ],
+  [
+   101.1,
+   "in this video, I'm going to break"
+  ],
+  [
+   102.8,
+   "everything down for you so it's easy to"
+  ],
+  [
+   104.8,
+   "understand. Let's jump right in. First,"
+  ],
+  [
+   107.6,
+   "let's start with a brief background on"
+  ],
+  [
+   109.6,
+   "the design of AI models today. To"
+  ],
+  [
+   112.2,
+   "understand why the AI gets overwhelmed,"
+  ],
+  [
+   115.1,
+   "we first need to look at how these"
+  ],
+  [
+   116.8,
+   "models are actually built. When we talk"
+  ],
+  [
+   118.9,
+   "about large language models, we're"
+  ],
+  [
+   120.9,
+   "talking about really deep models that"
+  ],
+  [
+   122.9,
+   "have over like a hundred sequential"
+  ],
+  [
+   125.5,
+   "blocks or layers. And each block"
+  ],
+  [
+   127.6,
+   "performs a ton of really complex matrix"
+  ],
+  [
+   130.2,
+   "calculations. Conceptually, you can"
+  ],
+  [
+   132.4,
+   "think of it like this. The first layer"
+  ],
+  [
+   134.4,
+   "would process the raw text. The next"
+  ],
+  [
+   136.4,
+   "layer might look at grammatical"
+  ],
+  [
+   137.9,
+   "patterns. The next one starts to"
+  ],
+  [
+   139.8,
+   "understand intent. The next layer might"
+  ],
+  [
+   141.9,
+   "analyze text even deeper, and the next"
+  ],
+  [
+   144.4,
+   "one even deeper. By the time you reach"
+  ],
+  [
+   146.4,
+   "like the 120th layer, the model is"
+  ],
+  [
+   148.7,
+   "performing some incredibly abstract and"
+  ],
+  [
+   151.1,
+   "deep thinking. Now, for years, we"
+  ],
+  [
+   153.3,
+   "couldn't actually build these models to"
+  ],
+  [
+   155.3,
+   "be very deep. If you made the model too"
+  ],
+  [
+   157.6,
+   "deep, it would be really hard to train."
+  ],
+  [
+   159.9,
+   "Really quickly, here's how an AI model"
+  ],
+  [
+   161.7,
+   "learns. During training, the AI compares"
+  ],
+  [
+   164.4,
+   "its response with the answer, and if it"
+  ],
+  [
+   166.5,
+   "gets the answer wrong, then it incurs a"
+  ],
+  [
+   168.7,
+   "loss or a penalty. And this penalty"
+  ],
+  [
+   170.9,
+   "flows backwards through the model to"
+  ],
+  [
+   173.5,
+   "tweak its parameters so that next time"
+  ],
+  [
+   176.0,
+   "it would be less wrong. This is a"
+  ],
+  [
+   177.7,
+   "process called backpropagation and"
+  ],
+  [
+   179.3,
+   "gradient descent. However, if you build"
+  ],
+  [
+   181.6,
+   "these models too deeply, in other words,"
+  ],
+  [
+   183.6,
+   "if you stack too many layers together,"
+  ],
+  [
+   186.3,
+   "this learning signal which flows"
+  ],
+  [
+   188.0,
+   "backwards through the model would simply"
+  ],
+  [
+   190.3,
+   "vanish before it could even reach the"
+  ],
+  [
+   192.5,
+   "beginning of the model. So, this problem"
+  ],
+  [
+   194.6,
+   "is called the vanishing gradient"
+  ],
+  [
+   196.6,
+   "problem. Fortunately, in 2015,"
+  ],
+  [
+   199.1,
+   "researchers came up with a fix called"
+  ],
+  [
+   201.6,
+   "residual connections. The idea was"
+  ],
+  [
+   204.0,
+   "really simple. Instead of each layer"
+  ],
+  [
+   205.7,
+   "trying to completely transform the"
+  ],
+  [
+   207.8,
+   "information it receives, you let the"
+  ],
+  [
+   210.3,
+   "original data skip the layer entirely"
+  ],
+  [
+   212.8,
+   "and add it back to the end. Think of"
+  ],
+  [
+   214.8,
+   "this as like a shortcut or highway for"
+  ],
+  [
+   217.4,
+   "information to zip through the network"
+  ],
+  [
+   219.5,
+   "without much change. And it's this"
+  ],
+  [
+   221.8,
+   "highway that allowed us to scale models"
+  ],
+  [
+   224.2,
+   "from only a few dozen layers to hundreds"
+  ],
+  [
+   226.8,
+   "or even thousands of layers deep. And"
+  ],
+  [
+   229.1,
+   "this is how we design modern AI models."
+  ],
+  [
+   232.1,
+   "But as the Kimmy team points out in"
+  ],
+  [
+   234.2,
+   "their new paper, this highway is"
+  ],
+  [
+   236.5,
+   "actually a huge fundamental flaw. In"
+  ],
+  [
+   238.9,
+   "fact, this is what leads to the amnesia"
+  ],
+  [
+   241.1,
+   "that AI experiences when it handles a"
+  ],
+  [
+   243.3,
+   "ton of stuff at once. Because we're just"
+  ],
+  [
+   246.0,
+   "adding the results of every layer"
+  ],
+  [
+   247.5,
+   "together, layer after layer, the final"
+  ],
+  [
+   250.0,
+   "result is just one massive cumulative"
+  ],
+  [
+   252.4,
+   "pile of data. The total magnitude of the"
+  ],
+  [
+   254.8,
+   "signal increases the deeper it gets. As"
+  ],
+  [
+   257.5,
+   "this signal gets larger and larger, the"
+  ],
+  [
+   259.5,
+   "importance of any single layer's"
+  ],
+  [
+   261.3,
+   "contribution shrinks. So, this kind of"
+  ],
+  [
+   263.5,
+   "buries early information and makes it"
+  ],
+  [
+   265.6,
+   "really hard to retrieve or remember."
+  ],
+  [
+   268.1,
+   "Essentially, we've built a system where"
+  ],
+  [
+   270.0,
+   "the AI is thinking so hard and adding so"
+  ],
+  [
+   272.6,
+   "many new thoughts to the pile that it"
+  ],
+  [
+   274.7,
+   "can no longer remember what it was"
+  ],
+  [
+   276.3,
+   "thinking at the beginning of the"
+  ],
+  [
+   277.6,
+   "problem. Here's a nice analogy on how"
+  ],
+  [
+   280.0,
+   "you can think of this. Imagine 50 chefs"
+  ],
+  [
+   282.5,
+   "lined up in a kitchen representing like"
+  ],
+  [
+   284.6,
+   "50 layers of our AI. The first chef"
+  ],
+  [
+   287.1,
+   "chops some delicate basil and throws it"
+  ],
+  [
+   289.6,
+   "in the empty pot. They pass it to chef"
+  ],
+  [
+   291.9,
+   "two who dumps in a gallon of beef broth."
+  ],
+  [
+   294.4,
+   "Chef three adds some potatoes. Chef four"
+  ],
+  [
+   296.9,
+   "adds tomatoes. Chef five hauls over a"
+  ],
+  [
+   299.6,
+   "whole crate of their own ingredients."
+  ],
+  [
+   301.4,
+   "Chef six tips in a sack of his"
+  ],
+  [
+   303.6,
+   "ingredients. And chef seven dumps in"
+  ],
+  [
+   306.0,
+   "some other ingredients, and so on and so"
+  ],
+  [
+   308.6,
+   "forth, until it reaches the 50th chef."
+  ],
+  [
+   311.6,
+   "Now, because it has gone through 50"
+  ],
+  [
+   313.2,
+   "chefs, each pouring their own"
+  ],
+  [
+   314.8,
+   "ingredients in there, not only is the"
+  ],
+  [
+   316.5,
+   "bowl of soup just overflowing, but when"
+  ],
+  [
+   319.2,
+   "you taste the final soup, it gets really"
+  ],
+  [
+   321.2,
+   "hard to taste the original basil from"
+  ],
+  [
+   323.8,
+   "the first chef. Because everything is"
+  ],
+  [
+   325.5,
+   "just mixed into this giant slop. And"
+  ],
+  [
+   327.7,
+   "this also creates a second problem. The"
+  ],
+  [
+   330.1,
+   "layers in this deep AI model have to"
+  ],
+  [
+   333.1,
+   "produce stronger and stronger signals"
+  ],
+  [
+   335.3,
+   "just to have any noticeable influence on"
+  ],
+  [
+   337.7,
+   "the final result. It's like these layers"
+  ],
+  [
+   339.7,
+   "have to scream to be heard over the"
+  ],
+  [
+   341.9,
+   "noise of earlier layers. Going back to"
+  ],
+  [
+   344.4,
+   "our analogy, after the 50 chefs make"
+  ],
+  [
+   347.3,
+   "this massive pot of soup, if you decide"
+  ],
+  [
+   349.6,
+   "that it needs to be a bit saltier, well,"
+  ],
+  [
+   352.1,
+   "you can't just add a pinch of salt"
+  ],
+  [
+   354.0,
+   "anymore. You need to add a massive bag"
+  ],
+  [
+   356.4,
+   "of it just to make it a bit saltier"
+  ],
+  [
+   358.4,
+   "because of the sheer volume of the pot"
+  ],
+  [
+   360.6,
+   "of soup. At this point, you might be"
+  ],
+  [
+   362.3,
+   "wondering, well, if the problem is just"
+  ],
+  [
+   364.1,
+   "the signal getting too big, can't we"
+  ],
+  [
+   366.6,
+   "just scale it down? For example, can't"
+  ],
+  [
+   368.8,
+   "we add a volume dial to earlier layers"
+  ],
+  [
+   371.3,
+   "to turn down their signals and also"
+  ],
+  [
+   373.6,
+   "volume dials to later layers to amplify"
+  ],
+  [
+   376.5,
+   "their signals? Well, in short, we've"
+  ],
+  [
+   378.6,
+   "already tried that. There are already"
+  ],
+  [
+   380.5,
+   "some clever ways such as scaled residual"
+  ],
+  [
+   383.1,
+   "paths or multi-stream recurrences. But"
+  ],
+  [
+   385.9,
+   "in short, none of these actually solved"
+  ],
+  [
+   388.1,
+   "the core issue. They all had the same"
+  ],
+  [
+   390.6,
+   "fundamental flaw with each layer getting"
+  ],
+  [
+   393.0,
+   "the single aggregated result of all the"
+  ],
+  [
+   395.6,
+   "previous layers. Everything was just"
+  ],
+  [
+   397.6,
+   "mixed and compressed together like a"
+  ],
+  [
+   399.9,
+   "giant pot of soup with so many"
+  ],
+  [
+   401.8,
+   "ingredients, you can't make out"
+  ],
+  [
+   403.4,
+   "anything. Now, the proposal from this"
+  ],
+  [
+   406.4,
+   "paper from the Kimmy team is absolutely"
+  ],
+  [
+   408.7,
+   "brilliant. They took a step back and"
+  ],
+  [
+   410.9,
+   "actually realized that we already have a"
+  ],
+  [
+   413.2,
+   "solution to this. Now, before I go over"
+  ],
+  [
+   415.8,
+   "the solution, it's important to give you"
+  ],
+  [
+   417.8,
+   "a brief history of AI language models."
+  ],
+  [
+   420.6,
+   "You see, current AI models are based off"
+  ],
+  [
+   422.8,
+   "of this transformer architecture, and"
+  ],
+  [
+   425.1,
+   "this allows AI to do some incredible"
+  ],
+  [
+   427.5,
+   "stuff like writing a poem for you or"
+  ],
+  [
+   429.8,
+   "writing an essay or even a complete"
+  ],
+  [
+   431.8,
+   "research report. It's able to understand"
+  ],
+  [
+   434.4,
+   "natural language so well because the"
+  ],
+  [
+   436.9,
+   "transformer is able to understand"
+  ],
+  [
+   438.8,
+   "context. For example, take the sentence"
+  ],
+  [
+   441.5,
+   "the cat didn't cross the street because"
+  ],
+  [
+   443.3,
+   "it was too tired. Note that it could"
+  ],
+  [
+   445.8,
+   "refer to the street or the cat. But when"
+  ],
+  [
+   449.0,
+   "we humans read it, we know that it's"
+  ],
+  [
+   450.9,
+   "referring to the cat because of context."
+  ],
+  [
+   453.5,
+   "Now, before transformers came out, it"
+  ],
+  [
+   455.4,
+   "was actually really hard for a language"
+  ],
+  [
+   457.0,
+   "model to actually understand this"
+  ],
+  [
+   458.8,
+   "context. Before transformers, the best"
+  ],
+  [
+   461.6,
+   "thing we had was recurrent neural"
+  ],
+  [
+   464.0,
+   "networks or RNN for short. The"
+  ],
+  [
+   466.1,
+   "architecture looks something like this."
+  ],
+  [
+   468.2,
+   "And these models processed text one word"
+  ],
+  [
+   470.6,
+   "at a time. It basically compresses"
+  ],
+  [
+   472.4,
+   "everything that it sees before inside a"
+  ],
+  [
+   474.8,
+   "hidden state, which you can think of as"
+  ],
+  [
+   476.7,
+   "like a memory. Now, if you give an RNN a"
+  ],
+  [
+   479.5,
+   "huge amount of text to process, then it"
+  ],
+  [
+   482.1,
+   "suffers heavily from the same kind of"
+  ],
+  [
+   484.6,
+   "amnesia. By the time the model reached"
+  ],
+  [
+   486.4,
+   "the end of your paragraph, it would"
+  ],
+  [
+   488.5,
+   "easily forget earlier parts. That's"
+  ],
+  [
+   490.9,
+   "because it's compressing the past"
+  ],
+  [
+   492.5,
+   "information so much. As it reads the"
+  ],
+  [
+   494.6,
+   "paragraph, it keeps compressing and"
+  ],
+  [
+   496.4,
+   "compressing that eventually its memory"
+  ],
+  [
+   498.2,
+   "just becomes overloaded and it fails to"
+  ],
+  [
+   500.6,
+   "remember the earliest stuff. But"
+  ],
+  [
+   502.9,
+   "transformers, on the other hand, was"
+  ],
+  [
+   504.6,
+   "able to fix this issue by introducing"
+  ],
+  [
+   507.0,
+   "this attention mechanism. Instead of"
+  ],
+  [
+   509.4,
+   "passing along a single compressed"
+  ],
+  [
+   511.4,
+   "memory, the model can look back at any"
+  ],
+  [
+   513.8,
+   "previous word directly and see which"
+  ],
+  [
+   516.3,
+   "ones are relevant to the current word."
+  ],
+  [
+   518.3,
+   "That means it could selectively get"
+  ],
+  [
+   520.6,
+   "exactly the information it needed. And"
+  ],
+  [
+   523.3,
+   "this was the breakthrough that made"
+  ],
+  [
+   525.2,
+   "modern AI possible. In fact, if you're"
+  ],
+  [
+   527.4,
+   "curious about the technical details on"
+  ],
+  [
+   530.0,
+   "how a transformer actually works,"
+  ],
+  [
+   532.3,
+   "definitely see this video where I did a"
+  ],
+  [
+   534.8,
+   "deep dive on the transformer. Anyways,"
+  ],
+  [
+   536.9,
+   "the design of this transformer led to"
+  ],
+  [
+   539.4,
+   "the aha moment from the Kimmy"
+  ],
+  [
+   541.4,
+   "researchers. Modern transformer models"
+  ],
+  [
+   543.9,
+   "already solved this amnesia problem of"
+  ],
+  [
+   546.9,
+   "older recurrent neural networks by"
+  ],
+  [
+   549.2,
+   "processing text using attention. But"
+  ],
+  [
+   551.1,
+   "instead of the text dimension in a"
+  ],
+  [
+   553.2,
+   "paragraph, what if they applied the same"
+  ],
+  [
+   555.6,
+   "fix for the depth dimension of an AI"
+  ],
+  [
+   558.0,
+   "model? After all, an AI model that's"
+  ],
+  [
+   559.8,
+   "hundreds of thousands of layers deep is"
+  ],
+  [
+   561.7,
+   "pretty much the same thing as a"
+  ],
+  [
+   563.6,
+   "paragraph of text. And the way it's"
+  ],
+  [
+   565.6,
+   "currently designed is like a recurrent"
+  ],
+  [
+   567.8,
+   "neural network. As data flows forward,"
+  ],
+  [
+   570.2,
+   "it compresses all its calculations into"
+  ],
+  [
+   572.2,
+   "one cumulative signal, layer after"
+  ],
+  [
+   574.4,
+   "layer, which makes it suffer from"
+  ],
+  [
+   576.1,
+   "amnesia. Signals get diluted,"
+  ],
+  [
+   578.2,
+   "intermediate steps get entangled, and by"
+  ],
+  [
+   580.3,
+   "the time you reach the final layers, the"
+  ],
+  [
+   582.2,
+   "original signal is barely recoverable."
+  ],
+  [
+   584.9,
+   "Just like an RNN fails to process a long"
+  ],
+  [
+   587.9,
+   "piece of text. So, it seems like we"
+  ],
+  [
+   590.2,
+   "might have the answer hiding in plain"
+  ],
+  [
+   592.1,
+   "sight. What if we added attention to"
+  ],
+  [
+   594.7,
+   "these residual connections of a very"
+  ],
+  [
+   597.2,
+   "deep AI model. Hence, the name of the"
+  ],
+  [
+   599.7,
+   "paper, attention residuals. So, here's"
+  ],
+  [
+   602.4,
+   "how the Kimi team designed it. It's a"
+  ],
+  [
+   604.4,
+   "lot of math under the hood, but let me"
+  ],
+  [
+   606.2,
+   "explain this to you in simple terms."
+  ],
+  [
+   608.2,
+   "Instead of just being a conveyor belt"
+  ],
+  [
+   610.3,
+   "where information flows from one end to"
+  ],
+  [
+   612.8,
+   "the other linearly, now for every layer,"
+  ],
+  [
+   615.7,
+   "it can actually reach back and look at"
+  ],
+  [
+   617.8,
+   "any previous layers output. This"
+  ],
+  [
+   620.1,
+   "prevents the AI from getting confused or"
+  ],
+  [
+   622.7,
+   "forgetting its earlier thoughts as it"
+  ],
+  [
+   624.8,
+   "thinks deeper. Now, to do this, the"
+  ],
+  [
+   626.8,
+   "model uses a system of query, key, and"
+  ],
+  [
+   629.6,
+   "value vectors, or QKV for short, exactly"
+  ],
+  [
+   633.2,
+   "like the attention mechanism of the"
+  ],
+  [
+   635.4,
+   "transformer. Again, if you're not"
+  ],
+  [
+   637.0,
+   "familiar with the transformer, I highly"
+  ],
+  [
+   638.8,
+   "recommend you watch this video first."
+  ],
+  [
+   641.0,
+   "But anyways, you can think of each layer"
+  ],
+  [
+   642.9,
+   "as having a specific query or question."
+  ],
+  [
+   645.7,
+   "It's like they're each asking, \"Okay,"
+  ],
+  [
+   647.9,
+   "what do I need from all the previous"
+  ],
+  [
+   649.8,
+   "layers before me? What information am I"
+  ],
+  [
+   652.0,
+   "looking for?\" And then, the key is like"
+  ],
+  [
+   654.7,
+   "a label for each previous layer"
+  ],
+  [
+   656.8,
+   "describing its contents. The key is like"
+  ],
+  [
+   659.2,
+   "each layer raising its hand and saying,"
+  ],
+  [
+   661.1,
+   "\"All right, here's where I am. Here's"
+  ],
+  [
+   663.0,
+   "what I represent. See if your query"
+  ],
+  [
+   665.2,
+   "matches what I have to offer.\" And then,"
+  ],
+  [
+   667.1,
+   "the value is the actual information"
+  ],
+  [
+   669.0,
+   "inside each layer. So, how it works is,"
+  ],
+  [
+   671.7,
+   "let's say this is our current layer"
+  ],
+  [
+   673.8,
+   "that's processing data. Well, it could"
+  ],
+  [
+   675.8,
+   "compare its query to every layer's key"
+  ],
+  [
+   678.7,
+   "before it and see how well they match."
+  ],
+  [
+   681.5,
+   "And if it's a good match, that means"
+  ],
+  [
+   683.5,
+   "that previous layer would have some"
+  ],
+  [
+   685.3,
+   "relevant information for the current"
+  ],
+  [
+   687.3,
+   "layer. And then, it would mix in the"
+  ],
+  [
+   689.0,
+   "value of that layer with the output."
+  ],
+  [
+   691.4,
+   "This brilliant design allows the AI to"
+  ],
+  [
+   693.8,
+   "stay perfectly focused on the most"
+  ],
+  [
+   696.1,
+   "important details, no matter how many"
+  ],
+  [
+   698.2,
+   "steps of thinking it has to do, no"
+  ],
+  [
+   700.0,
+   "matter how many layers the model has."
+  ],
+  [
+   702.4,
+   "Each layer can selectively choose which"
+  ],
+  [
+   704.8,
+   "layer's information to use instead of"
+  ],
+  [
+   707.2,
+   "just using an incredibly messy"
+  ],
+  [
+   709.2,
+   "cumulative signal. Going back to our"
+  ],
+  [
+   711.3,
+   "chef analogy, now instead of just each"
+  ],
+  [
+   714.2,
+   "chef throwing their ingredients into a"
+  ],
+  [
+   716.0,
+   "massive pot of soup and mixing"
+  ],
+  [
+   717.7,
+   "everything together, with this attention"
+  ],
+  [
+   720.2,
+   "residual method, it's like each layer"
+  ],
+  [
+   722.2,
+   "walks into a buffet. Every previous"
+  ],
+  [
+   724.6,
+   "layer lays out its output in a clean"
+  ],
+  [
+   726.9,
+   "separate dish. One tray for potatoes,"
+  ],
+  [
+   729.2,
+   "one for carrots, one for tomatoes, and"
+  ],
+  [
+   731.4,
+   "so on. Each layer gets to selectively"
+  ],
+  [
+   733.8,
+   "choose exactly what it needs. Some"
+  ],
+  [
+   736.2,
+   "layers matter a lot, while others get"
+  ],
+  [
+   738.4,
+   "ignored entirely. And that's the beauty"
+  ],
+  [
+   740.8,
+   "of this design. Each layer can adjust"
+  ],
+  [
+   743.7,
+   "what it searches based on what it's"
+  ],
+  [
+   746.0,
+   "processing. If the model sees a word"
+  ],
+  [
+   748.3,
+   "like therefore, it might pull heavily"
+  ],
+  [
+   750.5,
+   "from the layers that specialize in logic"
+  ],
+  [
+   753.3,
+   "or order. Or when it sees the word"
+  ],
+  [
+   755.1,
+   "betrayed, it might shift its focus"
+  ],
+  [
+   757.6,
+   "toward layers that involve emotion or"
+  ],
+  [
+   760.4,
+   "relationships. At least conceptually,"
+  ],
+  [
+   762.4,
+   "that's how you can think of this. And in"
+  ],
+  [
+   764.4,
+   "theory, this should solve the amnesia"
+  ],
+  [
+   766.7,
+   "problem, right? Well, just when you"
+  ],
+  [
+   768.8,
+   "think we solved it, reality slaps you"
+  ],
+  [
+   770.9,
+   "hard in the face. You see, when we scale"
+  ],
+  [
+   773.0,
+   "this to the size of the top AI models"
+  ],
+  [
+   775.6,
+   "with hundreds of billions or even over a"
+  ],
+  [
+   778.0,
+   "trillion parameters, you run straight"
+  ],
+  [
+   780.3,
+   "into a brick wall of physics"
+  ],
+  [
+   782.1,
+   "limitations. If you've been keeping up"
+  ],
+  [
+   784.2,
+   "with AI lately, you've probably seen a"
+  ],
+  [
+   786.5,
+   "ton of tools that can spit out wild"
+  ],
+  [
+   788.8,
+   "videos or avatars in seconds. But here's"
+  ],
+  [
+   791.6,
+   "the real question, can you actually turn"
+  ],
+  [
+   793.3,
+   "any of that into something useful?"
+  ],
+  [
+   795.0,
+   "That's the problem I have. These AI"
+  ],
+  [
+   797.0,
+   "clips are great, but I still need to"
+  ],
+  [
+   798.7,
+   "stitch everything together and edit them"
+  ],
+  [
+   800.4,
+   "further myself. You still need editing"
+  ],
+  [
+   802.2,
+   "skills, a voiceover, music, captions,"
+  ],
+  [
+   804.8,
+   "branding, etc. Well, that's where"
+  ],
+  [
+   806.6,
+   "Wondercraft comes in. Wondercraft is an"
+  ],
+  [
+   808.8,
+   "AI video studio built to help you create"
+  ],
+  [
+   811.4,
+   "complete polished videos that are"
+  ],
+  [
+   812.9,
+   "actually ready to publish. It's a full"
+  ],
+  [
+   814.8,
+   "platform with templates and workflows"
+  ],
+  [
+   816.5,
+   "designed for anyone who wants complete"
+  ],
+  [
+   818.8,
+   "high-quality videos. And ready to"
+  ],
+  [
+   820.8,
+   "publish means ready to monetize. These"
+  ],
+  [
+   823.2,
+   "are kinds of videos you can actually"
+  ],
+  [
+   824.5,
+   "upload, run ads on, sell courses with,"
+  ],
+  [
+   826.8,
+   "or use for client work. Here's how it"
+  ],
+  [
+   829.0,
+   "works. You start by picking a workflow."
+  ],
+  [
+   831.1,
+   "Things like explainers or onboarding,"
+  ],
+  [
+   832.9,
+   "training videos, promotional videos,"
+  ],
+  [
+   835.0,
+   "even video podcasts. Then, you add your"
+  ],
+  [
+   837.4,
+   "idea and answer a few questions, and"
+  ],
+  [
+   839.6,
+   "Wondercraft generates a full first draft"
+  ],
+  [
+   841.6,
+   "for you. For example, let's select the"
+  ],
+  [
+   843.3,
+   "explainer video workflow, and let's get"
+  ],
+  [
+   845.5,
+   "it to create a short kids video"
+  ],
+  [
+   847.1,
+   "explaining the history of the Roman"
+  ],
+  [
+   848.9,
+   "Empire. Let's press run. And then, here"
+  ],
+  [
+   851.4,
+   "I can select different custom styles."
+  ],
+  [
+   853.8,
+   "So, for example, let's select this"
+  ],
+  [
+   855.7,
+   "playful pastel style. You can also"
+  ],
+  [
+   858.1,
+   "select all these different languages,"
+  ],
+  [
+   859.7,
+   "the video type, format, duration, and"
+  ],
+  [
+   862.3,
+   "the pace. And here's our result. Long"
+  ],
+  [
+   864.8,
+   "ago, the story of Rome began with twin"
+  ],
+  [
+   866.6,
+   "brothers, Romulus and Remus, raised by a"
+  ],
+  [
+   869.0,
+   "wolf."
+  ],
+  [
+   870.6,
+   "Rome grew from a small village into a"
+  ],
+  [
+   872.3,
+   "powerful republic, where senators made"
+  ],
+  [
+   874.8,
+   "laws for everyone."
+  ],
+  [
+   876.9,
+   "Soon, great emperors ruled. The Roman"
+  ],
+  [
+   879.5,
+   "army was very strong, marching across"
+  ],
+  [
+   882.1,
+   "many far-off lands. In one go,"
+  ],
+  [
+   884.8,
+   "Wondercraft generates the video with"
+  ],
+  [
+   886.8,
+   "B-roll, captions, music, and a"
+  ],
+  [
+   888.8,
+   "voiceover. From there, I can refine it"
+  ],
+  [
+   890.7,
+   "further in the studio, just like a video"
+  ],
+  [
+   892.6,
+   "editor. I can move things around, or I"
+  ],
+  [
+   894.8,
+   "can also just chat with this AI to edit"
+  ],
+  [
+   897.2,
+   "it for me. It's not just a one-off clip."
+  ],
+  [
+   899.2,
+   "You can edit it, brand it, and turn it"
+  ],
+  [
+   901.0,
+   "into something you'd actually upload and"
+  ],
+  [
+   902.8,
+   "make money from. Wondercraft is trusted"
+  ],
+  [
+   904.7,
+   "by big teams at companies like Amazon"
+  ],
+  [
+   907.3,
+   "and Spotify, and it's just as useful for"
+  ],
+  [
+   909.7,
+   "small businesses, agencies, or solo"
+  ],
+  [
+   912.3,
+   "creators. If you want to automate"
+  ],
+  [
+   914.1,
+   "complete high-quality videos with AI,"
+  ],
+  [
+   916.6,
+   "check out Wondercraft. Use my link in"
+  ],
+  [
+   918.8,
+   "the description below, and go make your"
+  ],
+  [
+   920.6,
+   "first video for free. You see, a"
+  ],
+  [
+   923.1,
+   "state-of-the-art model like GPT or"
+  ],
+  [
+   924.8,
+   "Gemini is usually so big that one"
+  ],
+  [
+   927.5,
+   "top-tier GPU can't fit the entire model."
+  ],
+  [
+   931.4,
+   "After all, even the H100 GPU only has 80"
+  ],
+  [
+   934.4,
+   "GB of memory, whereas these top AI"
+  ],
+  [
+   936.9,
+   "models might be over a terabyte in size."
+  ],
+  [
+   939.6,
+   "So, how the AI labs overcome this is"
+  ],
+  [
+   942.1,
+   "currently the model lives inside"
+  ],
+  [
+   944.2,
+   "multiple racks in a data center. This is"
+  ],
+  [
+   946.9,
+   "also called pipeline parallelism, where"
+  ],
+  [
+   949.1,
+   "they slice the model up. For example,"
+  ],
+  [
+   951.2,
+   "layers 1 to 10 might be on server rack"
+  ],
+  [
+   953.6,
+   "A, 11 to 20 might be on the next server"
+  ],
+  [
+   956.3,
+   "rack in a different part of the data"
+  ],
+  [
+   957.8,
+   "center, and they would each be connected"
+  ],
+  [
+   959.9,
+   "by fiber optic cables. Now,"
+  ],
+  [
+   961.9,
+   "traditionally, this ain't a problem."
+  ],
+  [
+   963.8,
+   "When server A finishes its work, it's"
+  ],
+  [
+   966.0,
+   "just one single compressed output that"
+  ],
+  [
+   968.2,
+   "would be sent to the next data server."
+  ],
+  [
+   970.6,
+   "And then, once that block finishes, it"
+  ],
+  [
+   972.1,
+   "would send one output to the next"
+  ],
+  [
+   974.1,
+   "server, and so on. It's just one linear"
+  ],
+  [
+   976.3,
+   "sequence. But with this new buffet style"
+  ],
+  [
+   979.2,
+   "of attention residuals, where every"
+  ],
+  [
+   981.6,
+   "layer needs to inspect the previous"
+  ],
+  [
+   983.5,
+   "layers to make its decision, suddenly"
+  ],
+  [
+   985.6,
+   "you aren't sending one output in one"
+  ],
+  [
+   987.9,
+   "direction anymore. If for each layer, it"
+  ],
+  [
+   990.2,
+   "has to talk to all the previous layers"
+  ],
+  [
+   992.2,
+   "before it, then the data traffic just"
+  ],
+  [
+   994.4,
+   "explodes. It requires a lot more"
+  ],
+  [
+   997.0,
+   "communication between different server"
+  ],
+  [
+   998.8,
+   "racks, which makes it extremely"
+  ],
+  [
+   1000.7,
+   "inefficient. So, with this current"
+  ],
+  [
+   1003.0,
+   "attention residuals design, you can't"
+  ],
+  [
+   1005.0,
+   "actually apply this to huge models in a"
+  ],
+  [
+   1007.1,
+   "data center. We also need to consider"
+  ],
+  [
+   1009.8,
+   "the infrastructure limitations. So, the"
+  ],
+  [
+   1012.1,
+   "Kimi team came up with something"
+  ],
+  [
+   1013.9,
+   "brilliant called block attention"
+  ],
+  [
+   1016.0,
+   "residuals. In simple terms, the model is"
+  ],
+  [
+   1018.2,
+   "basically broken down into separate"
+  ],
+  [
+   1020.4,
+   "blocks, and within each block, we have"
+  ],
+  [
+   1022.5,
+   "these new attention residuals, which can"
+  ],
+  [
+   1024.8,
+   "understand context, but between"
+  ],
+  [
+   1027.2,
+   "different blocks, we just have the old"
+  ],
+  [
+   1029.2,
+   "linear communication. The layers inside"
+  ],
+  [
+   1031.8,
+   "each block combine their work into one"
+  ],
+  [
+   1033.9,
+   "representative summary, and only this is"
+  ],
+  [
+   1036.1,
+   "sent to the next server rack. So, this"
+  ],
+  [
+   1038.5,
+   "way, it includes the benefits of these"
+  ],
+  [
+   1040.7,
+   "attention residuals, where each layer"
+  ],
+  [
+   1042.7,
+   "can look at previous layers outputs in a"
+  ],
+  [
+   1045.2,
+   "buffet style, but it can also be"
+  ],
+  [
+   1047.8,
+   "efficiently applied to multiple server"
+  ],
+  [
+   1049.9,
+   "racks without having an insane amount of"
+  ],
+  [
+   1052.6,
+   "data transfer back and forth, which"
+  ],
+  [
+   1054.5,
+   "slows everything down. So, it's awesome"
+  ],
+  [
+   1056.1,
+   "that the Kimi team didn't just publish"
+  ],
+  [
+   1058.1,
+   "something theoretical. They even applied"
+  ],
+  [
+   1060.2,
+   "it to real-life infrastructure to make"
+  ],
+  [
+   1062.2,
+   "sure it works. All right, so that's the"
+  ],
+  [
+   1064.8,
+   "design of everything, but how well does"
+  ],
+  [
+   1067.5,
+   "this work? Well, the results were pretty"
+  ],
+  [
+   1069.8,
+   "shocking. Here's one figure from the"
+  ],
+  [
+   1072.0,
+   "paper for your reference. The blue line"
+  ],
+  [
+   1074.3,
+   "is the base model without attention"
+  ],
+  [
+   1076.9,
+   "residuals. The red line is with full"
+  ],
+  [
+   1079.1,
+   "attention residuals. The orange line is"
+  ],
+  [
+   1081.2,
+   "with block attention residuals, where"
+  ],
+  [
+   1083.3,
+   "you segment the model based on server"
+  ],
+  [
+   1085.2,
+   "racks. And you can see that for both"
+  ],
+  [
+   1087.4,
+   "models with attention residuals, they"
+  ],
+  [
+   1089.9,
+   "achieve the same amount of performance"
+  ],
+  [
+   1092.4,
+   "during training while using 1.25 times"
+  ],
+  [
+   1095.8,
+   "less compute. This might not sound huge"
+  ],
+  [
+   1098.5,
+   "at first, but at the scale of modern AI,"
+  ],
+  [
+   1100.8,
+   "where a single training run can cost"
+  ],
+  [
+   1103.0,
+   "tens or even hundreds of millions of"
+  ],
+  [
+   1105.0,
+   "dollars, that difference is massive. It"
+  ],
+  [
+   1108.0,
+   "means saving millions of dollars or"
+  ],
+  [
+   1109.8,
+   "building significantly more powerful"
+  ],
+  [
+   1111.8,
+   "models for the exact same budget. In"
+  ],
+  [
+   1114.8,
+   "fact, here it says that this new"
+  ],
+  [
+   1116.7,
+   "attention residual method even"
+  ],
+  [
+   1118.8,
+   "outperforms DeepSeek's recent"
+  ],
+  [
+   1120.8,
+   "breakthrough called MHC, which stands"
+  ],
+  [
+   1123.2,
+   "for manifold constraint"
+  ],
+  [
+   1124.3,
+   "hyperconnections. So, this is a huge"
+  ],
+  [
+   1126.5,
+   "breakthrough, but efficiency isn't the"
+  ],
+  [
+   1128.5,
+   "most exciting part. The real"
+  ],
+  [
+   1130.5,
+   "breakthrough shows up in reasoning. In"
+  ],
+  [
+   1132.7,
+   "GPQA Diamond, which is like a really"
+  ],
+  [
+   1135.4,
+   "hard benchmark filled with"
+  ],
+  [
+   1136.6,
+   "graduate-level science questions, the"
+  ],
+  [
+   1138.4,
+   "model with attention residuals jumps by"
+  ],
+  [
+   1140.6,
+   "7.5 points, which is a huge leap. This"
+  ],
+  [
+   1143.9,
+   "shows that the model actually performs"
+  ],
+  [
+   1145.8,
+   "better, especially for multi-step"
+  ],
+  [
+   1147.9,
+   "reasoning tasks. And if you look at"
+  ],
+  [
+   1150.2,
+   "MMLU, which is another benchmark"
+  ],
+  [
+   1152.0,
+   "designed to evaluate world knowledge and"
+  ],
+  [
+   1154.3,
+   "reasoning capabilities. So, this covers"
+  ],
+  [
+   1156.1,
+   "things from STEM subjects, humanities,"
+  ],
+  [
+   1158.4,
+   "social sciences, law, and more. Again,"
+  ],
+  [
+   1161.2,
+   "the model with attention residuals"
+  ],
+  [
+   1163.5,
+   "performs better. In terms of all these"
+  ],
+  [
+   1165.5,
+   "general knowledge benchmarks, the model"
+  ],
+  [
+   1167.7,
+   "with attention residuals just scores"
+  ],
+  [
+   1169.9,
+   "better than the base model. The same"
+  ],
+  [
+   1171.7,
+   "pattern applies if you look at"
+  ],
+  [
+   1173.6,
+   "specialized tasks in math and coding."
+  ],
+  [
+   1176.7,
+   "These are tasks that require really long"
+  ],
+  [
+   1178.8,
+   "multi-step reasoning, not just pattern"
+  ],
+  [
+   1180.8,
+   "matching, and that's exactly where this"
+  ],
+  [
+   1183.1,
+   "new architecture shines. Now, under the"
+  ],
+  [
+   1185.7,
+   "hood, what's really happening is that"
+  ],
+  [
+   1187.8,
+   "the model fixes the core issue we talked"
+  ],
+  [
+   1190.1,
+   "about earlier, which is signal dilution."
+  ],
+  [
+   1192.4,
+   "Instead of letting internal"
+  ],
+  [
+   1194.0,
+   "representations grow uncontrollably as"
+  ],
+  [
+   1196.6,
+   "they pass through layer after layer, as"
+  ],
+  [
+   1199.1,
+   "you can see from this red line from a"
+  ],
+  [
+   1201.2,
+   "normal model, adding attention residuals"
+  ],
+  [
+   1204.0,
+   "would keep the signal bounded and"
+  ],
+  [
+   1206.0,
+   "stable. You can see this green line"
+  ],
+  [
+   1208.0,
+   "looks a lot more stable. It doesn't just"
+  ],
+  [
+   1210.1,
+   "explode exponentially, and the earlier"
+  ],
+  [
+   1212.0,
+   "signal doesn't get buried. And because"
+  ],
+  [
+   1213.8,
+   "of that, something subtle but incredibly"
+  ],
+  [
+   1216.0,
+   "important happens. The learning process"
+  ],
+  [
+   1218.6,
+   "itself becomes more balanced. So, if you"
+  ],
+  [
+   1221.2,
+   "look at this other figure from the"
+  ],
+  [
+   1223.3,
+   "paper, these are the gradients, so the"
+  ],
+  [
+   1225.7,
+   "signals that tell the model how to"
+  ],
+  [
+   1227.6,
+   "improve, and as you can see, with"
+  ],
+  [
+   1229.8,
+   "attention residuals, this signal is also"
+  ],
+  [
+   1232.5,
+   "distributed more evenly across all"
+  ],
+  [
+   1235.0,
+   "layers. Every part of the network gets a"
+  ],
+  [
+   1237.7,
+   "clear, usable learning signal. The"
+  ],
+  [
+   1240.0,
+   "entire system becomes healthier. But"
+  ],
+  [
+   1242.2,
+   "we're not done yet. This breakthrough"
+  ],
+  [
+   1244.2,
+   "also changes how we design models."
+  ],
+  [
+   1246.8,
+   "Traditionally, going deeper was quite"
+  ],
+  [
+   1249.3,
+   "risky. Too many layers and the signal"
+  ],
+  [
+   1251.3,
+   "would collapse. Researchers were"
+  ],
+  [
+   1253.3,
+   "terrified of making networks too deep"
+  ],
+  [
+   1255.7,
+   "because the amnesia would take over."
+  ],
+  [
+   1258.1,
+   "They were forced to build wider models"
+  ],
+  [
+   1259.6,
+   "instead. But these were slow and"
+  ],
+  [
+   1262.0,
+   "inefficient. But now, with attention"
+  ],
+  [
+   1264.0,
+   "residuals, that constraint disappears."
+  ],
+  [
+   1266.7,
+   "Now, we can actually build deeper and"
+  ],
+  [
+   1268.5,
+   "deeper models without this amnesia"
+  ],
+  [
+   1270.6,
+   "problem. But this brings us to the next"
+  ],
+  [
+   1272.6,
+   "question, which is should we build wider"
+  ],
+  [
+   1275.0,
+   "models or deeper models? Which ones"
+  ],
+  [
+   1277.3,
+   "actually perform better? Well, the Kimi"
+  ],
+  [
+   1279.4,
+   "researchers also took that into"
+  ],
+  [
+   1281.2,
+   "consideration, and they ran a massive"
+  ],
+  [
+   1283.4,
+   "experiment. They trained 25 different"
+  ],
+  [
+   1286.1,
+   "models with different shapes. Some of"
+  ],
+  [
+   1288.2,
+   "them are short and wide, others deep and"
+  ],
+  [
+   1291.1,
+   "narrow, but all of them had the same"
+  ],
+  [
+   1292.9,
+   "number of parameters so that it's an"
+  ],
+  [
+   1294.5,
+   "equal comparison. And the goal was to"
+  ],
+  [
+   1296.4,
+   "see which models performed better. So,"
+  ],
+  [
+   1298.7,
+   "here is the result. This is figure seven"
+  ],
+  [
+   1301.0,
+   "from the paper. It's quite a technical"
+  ],
+  [
+   1303.2,
+   "figure, but the takeaway here is that"
+  ],
+  [
+   1305.4,
+   "both architectures improved as they"
+  ],
+  [
+   1308.0,
+   "became deeper, not wider. But the base"
+  ],
+  [
+   1310.7,
+   "models without attention residuals hit a"
+  ],
+  [
+   1313.4,
+   "wall. If you go too deep, the"
+  ],
+  [
+   1315.2,
+   "performance collapsed. However, the"
+  ],
+  [
+   1317.4,
+   "models with attention residuals pushed"
+  ],
+  [
+   1320.0,
+   "this even further. They kept improving,"
+  ],
+  [
+   1322.8,
+   "and you can build even deeper models. In"
+  ],
+  [
+   1325.6,
+   "other words, depth is no longer a"
+  ],
+  [
+   1327.4,
+   "limitation. It's an advantage. And this"
+  ],
+  [
+   1329.8,
+   "unlocks something powerful. Now, you can"
+  ],
+  [
+   1332.2,
+   "build models that think in longer"
+  ],
+  [
+   1334.2,
+   "chains, models that specialize layer by"
+  ],
+  [
+   1336.8,
+   "layer, models that don't lose their"
+  ],
+  [
+   1338.6,
+   "earlier reasoning as they go deeper. In"
+  ],
+  [
+   1341.1,
+   "fact, the most fascinating part is when"
+  ],
+  [
+   1343.0,
+   "you actually take a look inside the"
+  ],
+  [
+   1344.9,
+   "model. The researchers visualized the"
+  ],
+  [
+   1347.1,
+   "attention patterns across different"
+  ],
+  [
+   1349.2,
+   "layers, essentially mapping how each"
+  ],
+  [
+   1351.2,
+   "layer pulls information from other"
+  ],
+  [
+   1353.2,
+   "layers. And what they found almost looks"
+  ],
+  [
+   1355.3,
+   "like a brain scan. First, there's"
+  ],
+  [
+   1357.2,
+   "locality. So, most layers still rely on"
+  ],
+  [
+   1359.8,
+   "their immediate neighbors. That's the"
+  ],
+  [
+   1361.8,
+   "default, step-by-step processing. But"
+  ],
+  [
+   1364.0,
+   "then you see something new. You see some"
+  ],
+  [
+   1366.0,
+   "sudden long-range connections. A layer"
+  ],
+  [
+   1368.6,
+   "deep in the network would suddenly reach"
+  ],
+  [
+   1371.2,
+   "all the way back to like the earlier"
+  ],
+  [
+   1373.1,
+   "layers, completely skipping everything"
+  ],
+  [
+   1375.3,
+   "in between. It's like the model"
+  ],
+  [
+   1377.0,
+   "realizes, wait, I need to revisit the"
+  ],
+  [
+   1379.5,
+   "original premise. And it dynamically"
+  ],
+  [
+   1382.0,
+   "rewires itself to do exactly that. It"
+  ],
+  [
+   1384.6,
+   "creates its own residual connections on"
+  ],
+  [
+   1387.1,
+   "the fly. And then there's"
+  ],
+  [
+   1388.7,
+   "specialization. Different types of"
+  ],
+  [
+   1390.5,
+   "layers behave differently. Some act like"
+  ],
+  [
+   1392.8,
+   "short-term memory, focusing locally."
+  ],
+  [
+   1395.1,
+   "Others act like global coordinators,"
+  ],
+  [
+   1397.2,
+   "pulling information from across the"
+  ],
+  [
+   1399.1,
+   "entire network. The system isn't uniform"
+  ],
+  [
+   1402.2,
+   "anymore. It's structured, organized,"
+  ],
+  [
+   1404.6,
+   "almost hierarchical in function, exactly"
+  ],
+  [
+   1407.2,
+   "like how the human brain works. And this"
+  ],
+  [
+   1410.0,
+   "leads to a profound shift in how we"
+  ],
+  [
+   1412.2,
+   "think about neural networks. With"
+  ],
+  [
+   1414.2,
+   "attention residuals, they're no longer"
+  ],
+  [
+   1416.4,
+   "static pipelines. They're actually"
+  ],
+  [
+   1418.2,
+   "dynamic systems. Instead of a fixed"
+  ],
+  [
+   1420.6,
+   "sequence of operations, the model can"
+  ],
+  [
+   1422.7,
+   "now constantly reconfigure itself based"
+  ],
+  [
+   1425.2,
+   "on what it receives. For every input it"
+  ],
+  [
+   1428.1,
+   "receives, it builds a custom pathway"
+  ],
+  [
+   1430.7,
+   "through its layers, uses it, and then"
+  ],
+  [
+   1433.0,
+   "discards it. It's not just computing,"
+  ],
+  [
+   1434.9,
+   "but it's like it's routing and selecting"
+  ],
+  [
+   1437.2,
+   "and deciding. And this brings up a"
+  ],
+  [
+   1438.9,
+   "really fascinating insight. By using"
+  ],
+  [
+   1441.1,
+   "these attention residuals, they don't"
+  ],
+  [
+   1443.2,
+   "just improve performance, but they"
+  ],
+  [
+   1445.4,
+   "change the nature of the system itself."
+  ],
+  [
+   1447.9,
+   "This turns a static structure into"
+  ],
+  [
+   1450.0,
+   "something fluid and adaptive. If you"
+  ],
+  [
+   1452.6,
+   "zoom out, it starts to look strangely"
+  ],
+  [
+   1454.6,
+   "familiar. It starts to resemble the"
+  ],
+  [
+   1456.6,
+   "human brain. Because when humans think,"
+  ],
+  [
+   1459.2,
+   "we don't just accumulate thoughts"
+  ],
+  [
+   1460.7,
+   "blindly. We pause, we go back, and we"
+  ],
+  [
+   1463.3,
+   "retrieve past information. We also"
+  ],
+  [
+   1465.6,
+   "ignore irrelevant ideas and focus on"
+  ],
+  [
+   1468.3,
+   "what matters. We kind of manage our own"
+  ],
+  [
+   1470.8,
+   "internal attention. And that's exactly"
+  ],
+  [
+   1473.0,
+   "what these attention residuals do. And"
+  ],
+  [
+   1475.0,
+   "also, as we learn, our brain is"
+  ],
+  [
+   1477.1,
+   "constantly rewiring itself,"
+  ],
+  [
+   1479.2,
+   "strengthening useful connections,"
+  ],
+  [
+   1481.3,
+   "pruning away the noise, and also"
+  ],
+  [
+   1483.4,
+   "building new connections that it finds"
+  ],
+  [
+   1485.6,
+   "would be relevant. This ability is known"
+  ],
+  [
+   1488.2,
+   "as neural plasticity. And now, with"
+  ],
+  [
+   1490.8,
+   "these attention residuals, AI can kind"
+  ],
+  [
+   1493.4,
+   "of do the same thing. It's not just"
+  ],
+  [
+   1494.9,
+   "remembering better, but deciding what to"
+  ],
+  [
+   1497.1,
+   "remember. It can rewire its own"
+  ],
+  [
+   1499.3,
+   "connections based on context. Perhaps"
+  ],
+  [
+   1502.0,
+   "this might be the next step in designing"
+  ],
+  [
+   1504.3,
+   "self-improving AI that can continuously"
+  ],
+  [
+   1506.9,
+   "learn over time. All right, that was"
+  ],
+  [
+   1509.0,
+   "quite the deep dive. As you can see,"
+  ],
+  [
+   1510.7,
+   "this paper is incredibly deep and"
+  ],
+  [
+   1513.0,
+   "technical, so I had to simplify a ton of"
+  ],
+  [
+   1515.4,
+   "stuff, but that is the gist of it."
+  ],
+  [
+   1517.8,
+   "Hopefully, I've made it easy enough for"
+  ],
+  [
+   1519.3,
+   "you to understand, and and I hope you"
+  ],
+  [
+   1521.1,
+   "can see how this can change how we"
+  ],
+  [
+   1523.2,
+   "design better AI models in the future."
+  ],
+  [
+   1525.8,
+   "Let me know in the comments what you"
+  ],
+  [
+   1526.8,
+   "think of this. As always, I will be on"
+  ],
+  [
+   1529.2,
+   "the lookout for the top AI news and"
+  ],
+  [
+   1531.8,
+   "tools to share with you. So, if you"
+  ],
+  [
+   1533.7,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1535.6,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1537.8,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1540.4,
+   "happening in the world of AI every week."
+  ],
+  [
+   1542.2,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1544.6,
+   "YouTube channel. So, to really stay up"
+  ],
+  [
+   1547.0,
+   "to date with all that's going on in AI,"
+  ],
+  [
+   1549.8,
+   "be sure to subscribe to my free weekly"
+  ],
+  [
+   1552.3,
+   "newsletter. The link to that will be in"
+  ],
+  [
+   1554.1,
+   "the description below. Thanks for"
+  ],
+  [
+   1555.8,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1557.8,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Original paper",
    "links": [
     "https://arxiv.org/abs/2603.15031"
    ],
-   "start": null,
-   "end": null,
+   "start": 54,
+   "end": 129,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Completely lost the thread of what you originally set out to solve. It's like you kind of have localized amnesia. You're thinking so deeply that you're just drowning out your own earlier thoughts. This is a very common human problem. Our working memory has strict physical limits. If we think too long or too deep, we just get overwhelmed. And strangely enough, it turns out that the massive trillion parameter AI models that we use every day, like GPT or Gemini, they're suffering from the exact same amnesia. But this recent breakthrough actually presents a cure for this AI amnesia. So, the paper is called attention residuals by the Kimmy team. And this is a super fascinating read, but it's extremely technical. So, in this video, I'm going to break everything down for you so it's easy to understand. Let's jump right in. First, let's start with a brief background on the design of AI models today. To understand why the AI gets overwhelmed, we first need to look at how these models are actually built. When we talk about large language models, we're talking about really deep models that have over like a hundred sequential blocks or layers. And each block performs a ton of really complex matrix"
   },
   {
    "name": "Transformers explainer",
    "links": [
     "https://youtu.be/U2hZFMVNSE0"
    ],
-   "start": null,
-   "end": null,
+   "start": 450,
+   "end": 525,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Referring to the cat because of context. Now, before transformers came out, it was actually really hard for a language model to actually understand this context. Before transformers, the best thing we had was recurrent neural networks or RNN for short. The architecture looks something like this. And these models processed text one word at a time. It basically compresses everything that it sees before inside a hidden state, which you can think of as like a memory. Now, if you give an RNN a huge amount of text to process, then it suffers heavily from the same kind of amnesia. By the time the model reached the end of your paragraph, it would easily forget earlier parts. That's because it's compressing the past information so much. As it reads the paragraph, it keeps compressing and compressing that eventually its memory just becomes overloaded and it fails to remember the earliest stuff. But transformers, on the other hand, was able to fix this issue by introducing this attention mechanism. Instead of passing along a single compressed memory, the model can look back at any previous word directly and see which ones are relevant to the current word. That means it could selectively get exactly the information it needed. And this was the breakthrough that made modern AI possible. In fact, if you're"
   }
  ]
 }

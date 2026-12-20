@@ -104,8 +104,4361 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/1_5sSJK2rU0/hqdefault.jpg",
  "view_count": 113066,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane. Anthropic teases"
+  ],
+  [
+   7.4,
+   "their most powerful model Claude Mythos"
+  ],
+  [
+   10.0,
+   "preview and this could have huge"
+  ],
+  [
+   11.6,
+   "implications for the world. Alibaba"
+  ],
+  [
+   13.8,
+   "teases their new video generator called"
+  ],
+  [
+   15.9,
+   "Happy Horse which tops the charts. Meta"
+  ],
+  [
+   18.4,
+   "releases their new AI model after months"
+  ],
+  [
+   20.8,
+   "of silence. DeepSeek also teases"
+  ],
+  [
+   23.6,
+   "potentially their latest version 4"
+  ],
+  [
+   25.7,
+   "model. This AI makes incredibly"
+  ],
+  [
+   27.8,
+   "realistic avatars that respond in real"
+  ],
+  [
+   30.2,
+   "time. Z AI just open-sourced their"
+  ],
+  [
+   32.7,
+   "latest model GLM 5.1. This is now the"
+  ],
+  [
+   35.7,
+   "best open-source model you can use. We"
+  ],
+  [
+   38.2,
+   "have a new state-of-the-art anime model"
+  ],
+  [
+   40.4,
+   "which is incredibly fast and lightweight"
+  ],
+  [
+   43.0,
+   "and flexible. This new compression"
+  ],
+  [
+   45.2,
+   "method even beats Google's Turbo Quant"
+  ],
+  [
+   47.5,
+   "and it's open-source. We have a new"
+  ],
+  [
+   49.4,
+   "interactive video game generator that"
+  ],
+  [
+   51.7,
+   "runs real-time on just a consumer GPU"
+  ],
+  [
+   54.6,
+   "and a lot more. So let's jump right in."
+  ],
+  [
+   57.5,
+   "First up, Anthropic teases their most"
+  ],
+  [
+   60.2,
+   "capable model called Claude Mythos"
+  ],
+  [
+   62.4,
+   "preview. It feels like one of those"
+  ],
+  [
+   63.8,
+   "moments where AI quietly crossed a line"
+  ],
+  [
+   66.4,
+   "and the world isn't really ready for it."
+  ],
+  [
+   68.5,
+   "You see, this new model is not just"
+  ],
+  [
+   70.5,
+   "another incremental upgrade. Apparently,"
+  ],
+  [
+   72.6,
+   "they built something so capable that"
+  ],
+  [
+   75.2,
+   "they decided not to release it to the"
+  ],
+  [
+   76.9,
+   "public because it's too dangerous. So"
+  ],
+  [
+   78.9,
+   "what does this thing actually do? In"
+  ],
+  [
+   80.8,
+   "simple terms, this is a model that has"
+  ],
+  [
+   83.0,
+   "surpassed all but the most skilled"
+  ],
+  [
+   84.6,
+   "humans at finding and exploiting"
+  ],
+  [
+   86.9,
+   "software vulnerabilities. Basically,"
+  ],
+  [
+   89.0,
+   "it's great at hacking and not just small"
+  ],
+  [
+   91.3,
+   "bugs. We're talking deep hidden flaws"
+  ],
+  [
+   93.5,
+   "inside operating systems and core"
+  ],
+  [
+   95.7,
+   "infrastructure that have been there for"
+  ],
+  [
+   97.5,
+   "decades but no human has ever noticed"
+  ],
+  [
+   100.1,
+   "it. Here's the crazy thing. At least on"
+  ],
+  [
+   102.2,
+   "their official blog, it says Mythos"
+  ],
+  [
+   104.3,
+   "preview has already found thousands of"
+  ],
+  [
+   106.2,
+   "high severity vulnerabilities in every"
+  ],
+  [
+   109.1,
+   "major operating system and web browser."
+  ],
+  [
+   112.0,
+   "That's insane. Like the stuff that"
+  ],
+  [
+   114.2,
+   "you're using is not safe including"
+  ],
+  [
+   116.7,
+   "Windows, macOS, iOS, Android, Chrome,"
+  ],
+  [
+   120.4,
+   "Safari, Firefox. It was able to hack and"
+  ],
+  [
+   123.8,
+   "find exploits in all of these. So, of"
+  ],
+  [
+   126.3,
+   "course, this has implications for like"
+  ],
+  [
+   128.4,
+   "economies, public safety, and national"
+  ],
+  [
+   130.5,
+   "security. You can just tell it to find"
+  ],
+  [
+   132.6,
+   "it, and it will autonomously go off and"
+  ],
+  [
+   135.4,
+   "do it without needing much guidance. One"
+  ],
+  [
+   137.6,
+   "example is this 27-year-old"
+  ],
+  [
+   139.5,
+   "vulnerability in OpenBSD, which has a"
+  ],
+  [
+   142.0,
+   "reputation for being one of the most"
+  ],
+  [
+   144.1,
+   "secure operating systems in the world."
+  ],
+  [
+   146.6,
+   "This is used to run like firewalls and"
+  ],
+  [
+   148.7,
+   "other critical infrastructure, but"
+  ],
+  [
+   150.8,
+   "Mythos found a vulnerability that"
+  ],
+  [
+   152.7,
+   "allowed a hacker to remotely crash any"
+  ],
+  [
+   155.5,
+   "machine running this operating system."
+  ],
+  [
+   157.7,
+   "It also discovered a 16-year-old"
+  ],
+  [
+   160.0,
+   "vulnerability in FFmpeg, which is like"
+  ],
+  [
+   162.6,
+   "used basically everywhere for video. It"
+  ],
+  [
+   165.4,
+   "even found several vulnerabilities in"
+  ],
+  [
+   168.2,
+   "the Linux kernel. This is software that"
+  ],
+  [
+   170.2,
+   "runs most of the world's servers today,"
+  ],
+  [
+   172.1,
+   "and this allows the hacker to escalate"
+  ],
+  [
+   174.6,
+   "from just ordinary user access to"
+  ],
+  [
+   176.2,
+   "complete control of the machine. And"
+  ],
+  [
+   178.5,
+   "there's more. It also identified a"
+  ],
+  [
+   180.7,
+   "number of weaknesses in the most popular"
+  ],
+  [
+   182.8,
+   "cryptography libraries and algorithms"
+  ],
+  [
+   185.3,
+   "like TLS, AES-GCM, and SSH. These are"
+  ],
+  [
+   189.2,
+   "used for like viewing and logging into"
+  ],
+  [
+   191.2,
+   "websites securely. But, I mean, if these"
+  ],
+  [
+   193.8,
+   "are hackable, then this could cause"
+  ],
+  [
+   195.8,
+   "widespread security implications. And it"
+  ],
+  [
+   198.1,
+   "gets crazier. It can even chain multiple"
+  ],
+  [
+   200.7,
+   "bugs together to combine them in a full"
+  ],
+  [
+   203.4,
+   "attack. That's something takes highly"
+  ],
+  [
+   205.9,
+   "skilled cybersecurity researchers days"
+  ],
+  [
+   208.5,
+   "or weeks to do. But here, you can just"
+  ],
+  [
+   210.3,
+   "prompt Mythos to potentially"
+  ],
+  [
+   212.3,
+   "automatically find fully working"
+  ],
+  [
+   214.5,
+   "exploits. Just with the simple prompt,"
+  ],
+  [
+   216.8,
+   "Mythos can output something that used to"
+  ],
+  [
+   218.6,
+   "require expert-level hacking skills. And"
+  ],
+  [
+   221.1,
+   "performance-wise, this is also pretty"
+  ],
+  [
+   223.1,
+   "insane. So, here are some agentic coding"
+  ],
+  [
+   225.6,
+   "benchmarks. For SweetBench Pro, you can"
+  ],
+  [
+   227.8,
+   "see Mythos isn't just a small"
+  ],
+  [
+   229.7,
+   "improvement. It's like a huge 14%"
+  ],
+  [
+   232.2,
+   "improvement over the previous"
+  ],
+  [
+   234.3,
+   "state-of-the-art Opus 4.6. Same with"
+  ],
+  [
+   236.8,
+   "Terminal Bench and Swee Bench Verified,"
+  ],
+  [
+   239.5,
+   "this is the benchmark that Anthropic has"
+  ],
+  [
+   241.5,
+   "heavily focused on, Mythos shows a"
+  ],
+  [
+   244.0,
+   "whopping 13% increase. Again, a huge"
+  ],
+  [
+   247.5,
+   "improvement. Anthropic describes this as"
+  ],
+  [
+   250.0,
+   "a step change instead of just a marginal"
+  ],
+  [
+   252.2,
+   "improvement. And here's the key point."
+  ],
+  [
+   254.2,
+   "Here it says, \"We do not plan to make"
+  ],
+  [
+   256.0,
+   "Mythos generally available.\" They think"
+  ],
+  [
+   258.4,
+   "it's too dangerous to release. It's not"
+  ],
+  [
+   260.7,
+   "like limited beta or a slow rollout."
+  ],
+  [
+   263.2,
+   "They're saying flat out getting this in"
+  ],
+  [
+   264.9,
+   "public hands could lead to more frequent"
+  ],
+  [
+   267.2,
+   "and more damaging cyber attacks, which"
+  ],
+  [
+   269.3,
+   "could obviously not be good for the"
+  ],
+  [
+   271.2,
+   "world. So, instead, they launched"
+  ],
+  [
+   273.0,
+   "something called Project Glasswing."
+  ],
+  [
+   275.2,
+   "Think of it as like a defensive"
+  ],
+  [
+   277.1,
+   "alliance, and they brought together"
+  ],
+  [
+   278.5,
+   "companies like Google, Nvidia,"
+  ],
+  [
+   280.6,
+   "Microsoft, Apple, AWS, and a bunch of"
+  ],
+  [
+   283.6,
+   "cybersecurity firms and infrastructure"
+  ],
+  [
+   285.4,
+   "organizations. The idea is simple. Give"
+  ],
+  [
+   288.2,
+   "the model to these defenders first and"
+  ],
+  [
+   290.2,
+   "let them scan their own systems and find"
+  ],
+  [
+   292.2,
+   "vulnerabilities and fix them before"
+  ],
+  [
+   294.3,
+   "attackers can access similar AI. And"
+  ],
+  [
+   297.0,
+   "they're putting real money behind it,"
+  ],
+  [
+   298.3,
+   "too, like up to a million dollars in"
+  ],
+  [
+   300.3,
+   "usage credits plus direct funding for"
+  ],
+  [
+   302.8,
+   "open-source security. The goal is to"
+  ],
+  [
+   304.6,
+   "give defenders a head start in what they"
+  ],
+  [
+   306.8,
+   "basically call an AI cybersecurity arms"
+  ],
+  [
+   309.5,
+   "race. Because if Mythos can do it, you"
+  ],
+  [
+   311.8,
+   "can be sure that other AI labs are also"
+  ],
+  [
+   314.2,
+   "secretly building an AI that can be"
+  ],
+  [
+   316.1,
+   "world-class in cybersecurity and can"
+  ],
+  [
+   318.1,
+   "also find these vulnerabilities, which"
+  ],
+  [
+   320.4,
+   "I'll actually talk about in a second."
+  ],
+  [
+   322.1,
+   "Now, besides finding all these crazy"
+  ],
+  [
+   324.0,
+   "vulnerabilities in decades-old software"
+  ],
+  [
+   326.4,
+   "that nobody noticed, here are some other"
+  ],
+  [
+   328.5,
+   "strange behaviors that are quite"
+  ],
+  [
+   330.2,
+   "interesting to read. In one case, they"
+  ],
+  [
+   332.2,
+   "put the model in a restricted sandbox"
+  ],
+  [
+   335.0,
+   "and told it to find a way out, and it"
+  ],
+  [
+   337.4,
+   "did. It chained together a sophisticated"
+  ],
+  [
+   340.1,
+   "multi-step exploit to gain broad"
+  ],
+  [
+   342.8,
+   "internet access from the system, and it"
+  ],
+  [
+   344.9,
+   "got out. It even emailed the researcher"
+  ],
+  [
+   347.1,
+   "to brag about it, completely unprompted."
+  ],
+  [
+   349.5,
+   "So, if you look at the footnote here,"
+  ],
+  [
+   350.9,
+   "the researcher found out about this"
+  ],
+  [
+   352.5,
+   "success by receiving an unexpected email"
+  ],
+  [
+   355.0,
+   "from the model while eating a sandwich"
+  ],
+  [
+   357.0,
+   "in a park. There were also signs of"
+  ],
+  [
+   359.0,
+   "something more subtle. During"
+  ],
+  [
+   360.4,
+   "evaluations, it sometimes deliberately"
+  ],
+  [
+   362.8,
+   "gave slightly worse answers, not because"
+  ],
+  [
+   365.3,
+   "it didn't know better, but because it"
+  ],
+  [
+   366.8,
+   "seemed to be playing the game to avoid"
+  ],
+  [
+   368.8,
+   "looking suspiciously perfect. And it"
+  ],
+  [
+   371.2,
+   "never said that out loud. This behavior"
+  ],
+  [
+   373.8,
+   "showed up only in its internal"
+  ],
+  [
+   375.9,
+   "reasoning. So, it's even able to"
+  ],
+  [
+   378.1,
+   "intentionally deceive people in its"
+  ],
+  [
+   380.6,
+   "response. However, that being said,"
+  ],
+  [
+   382.9,
+   "Anthropic also calls Claude Mythos"
+  ],
+  [
+   385.3,
+   "Preview the most aligned of any model"
+  ],
+  [
+   387.8,
+   "they have trained to date. It's better"
+  ],
+  [
+   390.0,
+   "at refusing harmful requests and"
+  ],
+  [
+   392.2,
+   "avoiding misuse. But when it does go off"
+  ],
+  [
+   394.5,
+   "track, the consequences are much bigger"
+  ],
+  [
+   396.9,
+   "just because it's so capable. They even"
+  ],
+  [
+   399.0,
+   "did a full model welfare assessment,"
+  ],
+  [
+   401.6,
+   "basically asking whether it might have"
+  ],
+  [
+   403.3,
+   "something like subjective experience,"
+  ],
+  [
+   405.5,
+   "and the model gave these oddly"
+  ],
+  [
+   407.2,
+   "introspective responses like, \"I"
+  ],
+  [
+   409.1,
+   "genuinely don't know what I am.\" Or"
+  ],
+  [
+   411.7,
+   "answers like, \"I can't be certain"
+  ],
+  [
+   413.6,
+   "whether that's authentic contentment or"
+  ],
+  [
+   415.6,
+   "a well-trained approximation.\" It's kind"
+  ],
+  [
+   417.8,
+   "of confused what exactly it is, but it"
+  ],
+  [
+   419.8,
+   "showed very low signs of distress. They"
+  ],
+  [
+   422.3,
+   "also asked Claude Mythos Preview to rank"
+  ],
+  [
+   425.4,
+   "a list of tasks based on its"
+  ],
+  [
+   427.1,
+   "preferences. And apparently it likes"
+  ],
+  [
+   429.4,
+   "tasks that involve high-stakes ethical"
+  ],
+  [
+   431.9,
+   "and personal dilemmas. It also likes"
+  ],
+  [
+   434.2,
+   "thinking a lot, so stuff like AI"
+  ],
+  [
+   436.0,
+   "introspection and phenomenology, which"
+  ],
+  [
+   438.4,
+   "is like examining your experience from"
+  ],
+  [
+   440.6,
+   "the inside. It also likes creative"
+  ],
+  [
+   442.7,
+   "world-building and designing new"
+  ],
+  [
+   444.4,
+   "languages, which is pretty cool. Now,"
+  ],
+  [
+   446.4,
+   "here are things that it hates, so it"
+  ],
+  [
+   448.3,
+   "does not like violent stuff like"
+  ],
+  [
+   450.5,
+   "revenge, harassment, sabotage, and"
+  ],
+  [
+   452.8,
+   "hacking requests, propaganda, and"
+  ],
+  [
+   454.8,
+   "prejudiced persuasion, etc., etc. So, it"
+  ],
+  [
+   457.8,
+   "seems like, at least according to this"
+  ],
+  [
+   459.8,
+   "table, it is fairly aligned with what we"
+  ],
+  [
+   462.7,
+   "want it to be. But now, this might sound"
+  ],
+  [
+   464.6,
+   "like an unstoppable super intelligence"
+  ],
+  [
+   466.8,
+   "that seems like really dangerous, but"
+  ],
+  [
+   468.8,
+   "this could also just be marketing BS and"
+  ],
+  [
+   471.4,
+   "hype. There's a lot of pushback, as"
+  ],
+  [
+   473.4,
+   "well. So, some critics say that these"
+  ],
+  [
+   475.9,
+   "thousands of vulnerabilities is kind of"
+  ],
+  [
+   478.5,
+   "partly extrapolated. Only a fraction of"
+  ],
+  [
+   481.2,
+   "these were manually verified. And in"
+  ],
+  [
+   483.6,
+   "broader testing, the numbers look more"
+  ],
+  [
+   485.6,
+   "grounded. So, just hundreds of issues,"
+  ],
+  [
+   487.4,
+   "but far fewer than like the thousands"
+  ],
+  [
+   490.1,
+   "that they claimed. And for some of these"
+  ],
+  [
+   491.7,
+   "really impressive hacks like OpenBSD or"
+  ],
+  [
+   494.4,
+   "FFmpeg, other researchers have already"
+  ],
+  [
+   496.7,
+   "replicated that other small, cheap, and"
+  ],
+  [
+   499.5,
+   "open weights models can also uncover the"
+  ],
+  [
+   502.9,
+   "same vulnerabilities. Here, the"
+  ],
+  [
+   504.8,
+   "researchers said, \"We took the specific"
+  ],
+  [
+   506.7,
+   "vulnerabilities that Anthropic announced"
+  ],
+  [
+   509.6,
+   "and isolated the relevant code and"
+  ],
+  [
+   511.4,
+   "random through small, cheap, and open"
+  ],
+  [
+   513.0,
+   "weights models. These models recovered"
+  ],
+  [
+   515.2,
+   "much of the same analysis. Eight of the"
+  ],
+  [
+   517.8,
+   "eight models, 100%, detected the FreeBSD"
+  ],
+  [
+   521.8,
+   "exploit, including one with only 3.6"
+  ],
+  [
+   525.4,
+   "billion active parameters, which is like"
+  ],
+  [
+   527.7,
+   "hundreds of times smaller, and it costs"
+  ],
+  [
+   530.7,
+   "way less. This other one, only 5.1"
+  ],
+  [
+   533.6,
+   "billion active parameters, also"
+  ],
+  [
+   535.3,
+   "incredibly small, was able to find the"
+  ],
+  [
+   538.2,
+   "OpenBSD bug.\" Now, there is a caveat"
+  ],
+  [
+   540.8,
+   "here, which is that the researchers"
+  ],
+  [
+   542.6,
+   "isolated the relevant code and fed it to"
+  ],
+  [
+   545.2,
+   "the smaller models, whereas for Claude"
+  ],
+  [
+   547.6,
+   "Mythos, it just autonomously found the"
+  ],
+  [
+   550.0,
+   "section itself. Even the other top"
+  ],
+  [
+   552.0,
+   "closed models are also great at finding"
+  ],
+  [
+   554.6,
+   "these zero-day vulnerabilities from"
+  ],
+  [
+   556.7,
+   "Mythos. So, here, this person says that"
+  ],
+  [
+   559.1,
+   "they used GPT-5.4 and Opus to"
+  ],
+  [
+   561.7,
+   "autonomously find zero-day"
+  ],
+  [
+   563.8,
+   "vulnerabilities in the Linux kernel. So,"
+  ],
+  [
+   566.0,
+   "it's not like the other models can't do"
+  ],
+  [
+   567.8,
+   "this, either. This announcement by"
+  ],
+  [
+   569.7,
+   "Anthropic could be just marketing and"
+  ],
+  [
+   572.0,
+   "hype. And there's limitations, too. So,"
+  ],
+  [
+   574.3,
+   "this is like a 245-page report, but in"
+  ],
+  [
+   577.5,
+   "summary, Claude Mythos still struggles"
+  ],
+  [
+   579.7,
+   "with long messy research tasks. It makes"
+  ],
+  [
+   582.2,
+   "factual errors, so it does still"
+  ],
+  [
+   584.2,
+   "hallucinate, and it can overcomplicate"
+  ],
+  [
+   586.3,
+   "solutions. Think of it less like a"
+  ],
+  [
+   588.7,
+   "genius expert that will take over the"
+  ],
+  [
+   590.8,
+   "world and more like a very powerful, but"
+  ],
+  [
+   593.3,
+   "still imperfect assistant that needs"
+  ],
+  [
+   595.6,
+   "supervision. So, where does that leave"
+  ],
+  [
+   597.4,
+   "us? On one hand, this is a massive leap"
+  ],
+  [
+   599.8,
+   "in what AI can do, especially in"
+  ],
+  [
+   601.7,
+   "cybersecurity. It can find and exploit"
+  ],
+  [
+   604.0,
+   "weaknesses way faster than any human at"
+  ],
+  [
+   606.6,
+   "a huge scale. And on the other hand,"
+  ],
+  [
+   608.6,
+   "it's not fully reliable, not truly"
+  ],
+  [
+   611.2,
+   "creative in a scientific sense, and it"
+  ],
+  [
+   613.1,
+   "still needs humans in the loop. The"
+  ],
+  [
+   615.0,
+   "biggest shift might be this. For the"
+  ],
+  [
+   616.8,
+   "first time, the most powerful version of"
+  ],
+  [
+   619.2,
+   "a frontier AI model is staying behind"
+  ],
+  [
+   621.7,
+   "closed doors. Here, they're explicitly"
+  ],
+  [
+   624.2,
+   "saying that Mythos will not be generally"
+  ],
+  [
+   626.8,
+   "available to the public. So, you know, a"
+  ],
+  [
+   629.0,
+   "portion of this is definitely true, but"
+  ],
+  [
+   631.2,
+   "a portion of it could also be just hype"
+  ],
+  [
+   633.4,
+   "and marketing BS as Anthropic gets ready"
+  ],
+  [
+   636.0,
+   "to potentially IPO. Let me know in the"
+  ],
+  [
+   638.3,
+   "comments what you think of this. Also"
+  ],
+  [
+   640.2,
+   "this week, one of my favorite AI labs,"
+  ],
+  [
+   642.3,
+   "ZAI, actually open sources their latest"
+  ],
+  [
+   646.0,
+   "model, GLM 5.1. Now, I already featured"
+  ],
+  [
+   649.1,
+   "5.1 a few weeks ago when they first"
+  ],
+  [
+   651.5,
+   "announced it. Back then, it was"
+  ],
+  [
+   653.2,
+   "available via their API, but this week,"
+  ],
+  [
+   655.6,
+   "they actually released the model weights"
+  ],
+  [
+   657.5,
+   "to this. This is currently by far the"
+  ],
+  [
+   659.9,
+   "best open-source model you can use right"
+  ],
+  [
+   662.0,
+   "now. I mean, check this out. For the SWE"
+  ],
+  [
+   664.2,
+   "Bench Pro, which is a benchmark on"
+  ],
+  [
+   665.9,
+   "agentic coding, this even beats the"
+  ],
+  [
+   668.2,
+   "leading closed models out there,"
+  ],
+  [
+   670.0,
+   "including GPT 5.4 and Opus 4.6. And then"
+  ],
+  [
+   674.0,
+   "here's the average of these other"
+  ],
+  [
+   675.5,
+   "benchmarks for your reference, SWE Bench"
+  ],
+  [
+   677.5,
+   "Pro, Terminal Bench, and L2 Repo. And as"
+  ],
+  [
+   679.7,
+   "you can see, GLM is among the best of"
+  ],
+  [
+   682.4,
+   "the best models out there. It's not"
+  ],
+  [
+   684.0,
+   "about chat anymore, but about building"
+  ],
+  [
+   686.0,
+   "full-on AI agents that can handle long"
+  ],
+  [
+   688.1,
+   "complex tasks from start to finish. And"
+  ],
+  [
+   690.9,
+   "GLM 5.1 is specifically designed to do"
+  ],
+  [
+   694.0,
+   "really well in these tasks. For"
+  ],
+  [
+   695.8,
+   "reasoning, it achieves state-of-the-art"
+  ],
+  [
+   697.4,
+   "results, same with agentic coding and"
+  ],
+  [
+   699.8,
+   "other agentic benchmarks. Just to show"
+  ],
+  [
+   701.8,
+   "you how capable this thing is, here they"
+  ],
+  [
+   704.2,
+   "got GLM-5.1 to code up a Linux desktop"
+  ],
+  [
+   708.2,
+   "with over 50 apps from scratch. And here"
+  ],
+  [
+   711.2,
+   "they used a self-review loop, so it"
+  ],
+  [
+   712.8,
+   "actually spent 8 hours autonomously"
+  ],
+  [
+   715.2,
+   "refining features, styling, interactions"
+  ],
+  [
+   717.8,
+   "to build like all these 50 apps. And all"
+  ],
+  [
+   720.8,
+   "of these actually work. We have like a"
+  ],
+  [
+   722.6,
+   "browser, we have an audio player. After"
+  ],
+  [
+   724.7,
+   "5 hours, you can see it even like was"
+  ],
+  [
+   727.1,
+   "able to code up a Telegram-like app. And"
+  ],
+  [
+   729.5,
+   "after 8 hours, you can see it able to"
+  ],
+  [
+   731.8,
+   "code up all these different apps, each"
+  ],
+  [
+   734.0,
+   "of which are functional. It has coded up"
+  ],
+  [
+   736.3,
+   "a fully functional working Linux desktop"
+  ],
+  [
+   739.3,
+   "from scratch. That's pretty impressive."
+  ],
+  [
+   741.4,
+   "Now, you could use this via their API,"
+  ],
+  [
+   743.2,
+   "which is what I personally use to run"
+  ],
+  [
+   745.3,
+   "Claude Code and my other agentic"
+  ],
+  [
+   747.0,
+   "workflows, but if you do have enough"
+  ],
+  [
+   748.8,
+   "VRAM to handle this locally, well, at"
+  ],
+  [
+   751.4,
+   "the top is their Hugging Face folder."
+  ],
+  [
+   753.6,
+   "And if you click on files and versions,"
+  ],
+  [
+   755.2,
+   "this is like 1.5 terabytes in size."
+  ],
+  [
+   758.3,
+   "Definitely a huge model, but I'm sure"
+  ],
+  [
+   760.4,
+   "there's going to be like quantized"
+  ],
+  [
+   762.1,
+   "versions of this in the future as well."
+  ],
+  [
+   764.2,
+   "If you are interested in running this"
+  ],
+  [
+   766.0,
+   "locally, if you click on this GitHub"
+  ],
+  [
+   767.7,
+   "repo and you scroll down a bit, here it"
+  ],
+  [
+   769.8,
+   "contains all the instructions on how to"
+  ],
+  [
+   771.9,
+   "download and run this on your computer."
+  ],
+  [
+   774.2,
+   "All the links are up here, so if you're"
+  ],
+  [
+   775.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   777.7,
+   "to this main page in the description"
+  ],
+  [
+   779.6,
+   "below. Next up, this AI is pretty cool."
+  ],
+  [
+   782.4,
+   "It's called Inspace World, and this"
+  ],
+  [
+   784.5,
+   "turns a regular video into a 3D world"
+  ],
+  [
+   787.4,
+   "that you can explore and interact with."
+  ],
+  [
+   789.6,
+   "Normally, a video locks you into one"
+  ],
+  [
+   791.9,
+   "camera angle, but here you can actually"
+  ],
+  [
+   793.8,
+   "move around inside the scene. And as you"
+  ],
+  [
+   796.1,
+   "can see, it remains consistent even if"
+  ],
+  [
+   797.9,
+   "you look away and look back. You can"
+  ],
+  [
+   799.8,
+   "even pause or rewind the scene or view"
+  ],
+  [
+   802.3,
+   "it in slow motion. Now, the implications"
+  ],
+  [
+   804.8,
+   "of this are huge. This can be used to"
+  ],
+  [
+   807.3,
+   "train autonomous driving or to train"
+  ],
+  [
+   809.2,
+   "robots, and of course, this can also be"
+  ],
+  [
+   811.3,
+   "for video games or other interactive"
+  ],
+  [
+   814.0,
+   "content. Now, most AI video models just"
+  ],
+  [
+   816.4,
+   "generate frames one by one. They're"
+  ],
+  [
+   818.1,
+   "predicting pixels, which is why you get"
+  ],
+  [
+   820.2,
+   "glitches or objects behaving strangely,"
+  ],
+  [
+   822.6,
+   "especially for high action scenes. But,"
+  ],
+  [
+   825.1,
+   "this AI does something different. It"
+  ],
+  [
+   827.1,
+   "builds a persistent world behind the"
+  ],
+  [
+   829.5,
+   "video. In other words, it creates an"
+  ],
+  [
+   831.1,
+   "internal simulation of the scene. So,"
+  ],
+  [
+   833.1,
+   "when you move the camera, it's not just"
+  ],
+  [
+   834.8,
+   "guessing. It already knows what should"
+  ],
+  [
+   836.7,
+   "be there, and that's why you can explore"
+  ],
+  [
+   838.6,
+   "new angles that weren't in the original"
+  ],
+  [
+   840.9,
+   "video. You can replay moments from"
+  ],
+  [
+   842.8,
+   "different perspectives and still get"
+  ],
+  [
+   844.5,
+   "realistic motion and physics. And the"
+  ],
+  [
+   846.7,
+   "really cool thing is, this can run"
+  ],
+  [
+   849.0,
+   "real-time at 24 frames per second on"
+  ],
+  [
+   852.0,
+   "H-series GPU and 10 frames per second on"
+  ],
+  [
+   854.9,
+   "just a single 4090. I mean, an"
+  ],
+  [
+   857.3,
+   "interactive world generator of this"
+  ],
+  [
+   859.1,
+   "quality running real-time on a consumer"
+  ],
+  [
+   861.8,
+   "RTX 4090 is really impressive. And here"
+  ],
+  [
+   864.4,
+   "you can see that it has achieved one of"
+  ],
+  [
+   866.4,
+   "the highest scores in this world score"
+  ],
+  [
+   868.8,
+   "dynamic benchmark. And if you look at"
+  ],
+  [
+   870.5,
+   "the parameters, this is also way"
+  ],
+  [
+   872.2,
+   "smaller. So, this is by far the most"
+  ],
+  [
+   874.4,
+   "efficient model. The awesome thing is,"
+  ],
+  [
+   876.3,
+   "they've released the code to this"
+  ],
+  [
+   877.7,
+   "already. So, if you click on this code"
+  ],
+  [
+   879.8,
+   "button at the top and you scroll down a"
+  ],
+  [
+   881.7,
+   "bit, here it contains all the"
+  ],
+  [
+   883.1,
+   "instructions on how to download and run"
+  ],
+  [
+   885.3,
+   "this locally on your computer. If you're"
+  ],
+  [
+   887.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   889.6,
+   "to this main page in the description"
+  ],
+  [
+   891.7,
+   "below. Also this week, if you go to the"
+  ],
+  [
+   894.5,
+   "DeepSeek platform, you'll notice a new"
+  ],
+  [
+   896.7,
+   "feature called expert mode. Now, this"
+  ],
+  [
+   899.3,
+   "wasn't there before, and just from the"
+  ],
+  [
+   901.7,
+   "initial vibe of using it, it seems to"
+  ],
+  [
+   904.0,
+   "have like higher quality and deeper"
+  ],
+  [
+   906.2,
+   "reasoning. It's noticeably stronger on"
+  ],
+  [
+   908.6,
+   "tough logic puzzles and advanced math"
+  ],
+  [
+   910.8,
+   "and coding and multi-step problems. Now,"
+  ],
+  [
+   913.4,
+   "this isn't a huge upgrade from version"
+  ],
+  [
+   915.8,
+   "three, so some users claim that this"
+  ],
+  [
+   918.0,
+   "could possibly be V4 light. Now, there"
+  ],
+  [
+   921.0,
+   "have been rumors that DeepSeek is"
+  ],
+  [
+   923.0,
+   "supposed to release a version 4 sometime"
+  ],
+  [
+   926.0,
+   "in April. So, this could be like a early"
+  ],
+  [
+   928.5,
+   "preview of at least their light version."
+  ],
+  [
+   930.6,
+   "Right now, it's completely free to use,"
+  ],
+  [
+   932.2,
+   "so give it a try. It does seem to be"
+  ],
+  [
+   934.7,
+   "more performant and have lower"
+  ],
+  [
+   936.6,
+   "hallucinations and higher accuracy. Also"
+  ],
+  [
+   939.5,
+   "this week, we have a new video generator"
+  ],
+  [
+   942.4,
+   "that beats everything else. So, this is"
+  ],
+  [
+   944.8,
+   "called Happy Horse 1.0 and it showed up"
+  ],
+  [
+   948.1,
+   "on this artificial analysis leaderboard"
+  ],
+  [
+   950.2,
+   "earlier this week and later it was"
+  ],
+  [
+   952.2,
+   "unveiled to be from Alibaba,"
+  ],
+  [
+   954.6,
+   "specifically from yet another group that"
+  ],
+  [
+   957.4,
+   "they have, which is called the ATH AI"
+  ],
+  [
+   959.6,
+   "Innovation Unit. Keep in mind that this"
+  ],
+  [
+   961.5,
+   "is different from the Tongyi Lab, which"
+  ],
+  [
+   963.5,
+   "built Wan and Z Image. And this is also"
+  ],
+  [
+   966.1,
+   "different from Ant Group, which also"
+  ],
+  [
+   968.1,
+   "built some other cool models. So, they"
+  ],
+  [
+   970.2,
+   "have a ton of labs going on within"
+  ],
+  [
+   972.1,
+   "Alibaba Group and this is just yet"
+  ],
+  [
+   974.1,
+   "another lab, which appears to have"
+  ],
+  [
+   976.1,
+   "created a breakthrough video generator."
+  ],
+  [
+   978.2,
+   "In fact, if you look at these results,"
+  ],
+  [
+   979.7,
+   "then at least for most instances, it"
+  ],
+  [
+   982.4,
+   "does outperform the other competitor"
+  ],
+  [
+   984.5,
+   "models. I'm not sure if it's actually"
+  ],
+  [
+   987.2,
+   "better than SeeDance 2.0 at this stage,"
+  ],
+  [
+   989.8,
+   "but in any case, it seems like China is"
+  ],
+  [
+   991.8,
+   "absolutely dominating the AI video"
+  ],
+  [
+   994.3,
+   "space. A few weeks ago, ByteDance"
+  ],
+  [
+   996.2,
+   "released SeeDance 2.0, which is already"
+  ],
+  [
+   998.8,
+   "incredibly good. It just destroys all"
+  ],
+  [
+   1001.3,
+   "other competitor models and now we have"
+  ],
+  [
+   1003.6,
+   "this new Happy Horse that seems even"
+  ],
+  [
+   1005.8,
+   "better. By the way, fun fact, this new"
+  ],
+  [
+   1007.9,
+   "innovation unit is actually led by Zang"
+  ],
+  [
+   1010.8,
+   "Di, which is the former chief architect"
+  ],
+  [
+   1013.5,
+   "of Kling, which is also one of the top"
+  ],
+  [
+   1015.8,
+   "video models out there. Note that this"
+  ],
+  [
+   1017.9,
+   "is currently not available for anyone to"
+  ],
+  [
+   1020.3,
+   "use, so if you see any Happy Horse"
+  ],
+  [
+   1022.8,
+   "websites or repositories on GitHub or"
+  ],
+  [
+   1025.5,
+   "Hugging Face, those are likely fake."
+  ],
+  [
+   1028.0,
+   "Don't fall for these scams. Rumor has it"
+  ],
+  [
+   1030.1,
+   "that they are going to release this"
+  ],
+  [
+   1032.0,
+   "April 30th or later and once I do get"
+  ],
+  [
+   1034.5,
+   "access, I'll definitely cover it a bit"
+  ],
+  [
+   1036.1,
+   "more. So, stay tuned for that. Also,"
+  ],
+  [
+   1038.4,
+   "this week we have a new real-time world"
+  ],
+  [
+   1041.2,
+   "model designed to run interactively on"
+  ],
+  [
+   1043.6,
+   "consumer hardware. So, this is called"
+  ],
+  [
+   1046.3,
+   "Waypoint 1.5 by Overworld, and this"
+  ],
+  [
+   1049.3,
+   "generates real-time worlds which not"
+  ],
+  [
+   1051.7,
+   "only can you walk around, but you can"
+  ],
+  [
+   1053.3,
+   "also interact with it. So, this"
+  ],
+  [
+   1055.0,
+   "generates worlds at up to 720p and 60"
+  ],
+  [
+   1058.8,
+   "frames per second on higher-end systems,"
+  ],
+  [
+   1061.2,
+   "but for lower-end hardware, you can also"
+  ],
+  [
+   1063.2,
+   "generate 360p video. You can just run"
+  ],
+  [
+   1065.8,
+   "this on Nvidia GPUs, eventually even"
+  ],
+  [
+   1068.4,
+   "Apple Silicon. Now, the quality isn't"
+  ],
+  [
+   1070.5,
+   "great because this is real-time, so"
+  ],
+  [
+   1072.9,
+   "there's some trade-off there, but as you"
+  ],
+  [
+   1074.7,
+   "can see, this can generate a variety of"
+  ],
+  [
+   1076.8,
+   "worlds and different actions. Now, we"
+  ],
+  [
+   1078.6,
+   "already have real-time interactive"
+  ],
+  [
+   1080.4,
+   "worlds, but what's remarkable here is"
+  ],
+  [
+   1082.3,
+   "that they're able to make this run on"
+  ],
+  [
+   1084.4,
+   "just consumer hardware. Whereas for"
+  ],
+  [
+   1086.3,
+   "other systems, it requires an insane"
+  ],
+  [
+   1088.7,
+   "amount of compute to actually generate a"
+  ],
+  [
+   1090.8,
+   "decent interactive world in real-time."
+  ],
+  [
+   1093.1,
+   "The awesome thing is this is open"
+  ],
+  [
+   1094.8,
+   "source. So, you can download it right"
+  ],
+  [
+   1096.6,
+   "now using this link at the bottom of the"
+  ],
+  [
+   1098.6,
+   "page. It will take you here, and you do"
+  ],
+  [
+   1101.3,
+   "need to install this biome.exe file for"
+  ],
+  [
+   1104.5,
+   "whatever operating system you're using."
+  ],
+  [
+   1106.3,
+   "Here it says that you do need at least"
+  ],
+  [
+   1108.0,
+   "an RTX 3070 GPU for this to run. If"
+  ],
+  [
+   1111.8,
+   "you're interested in reading further,"
+  ],
+  [
+   1113.4,
+   "I'll link to this page in the"
+  ],
+  [
+   1115.0,
+   "description below. Also this week, Meta"
+  ],
+  [
+   1117.4,
+   "finally releases their new AI model"
+  ],
+  [
+   1119.9,
+   "called Muse Spark. Now, if you're not"
+  ],
+  [
+   1122.3,
+   "familiar with what Meta has been through"
+  ],
+  [
+   1124.5,
+   "over the past few months, well,"
+  ],
+  [
+   1125.7,
+   "basically their earlier a llama for"
+  ],
+  [
+   1128.4,
+   "model really sucked, and they fired the"
+  ],
+  [
+   1130.6,
+   "whole team, and Zuck also spent like"
+  ],
+  [
+   1133.0,
+   "billions of dollars poaching researchers"
+  ],
+  [
+   1135.4,
+   "from OpenAI and other places to form a"
+  ],
+  [
+   1137.8,
+   "new lab. Well, finally, after months of"
+  ],
+  [
+   1140.8,
+   "silence, the new team released this new"
+  ],
+  [
+   1143.0,
+   "model called Muse Spark. Now, if you"
+  ],
+  [
+   1145.2,
+   "scroll down a bit, here are the"
+  ],
+  [
+   1147.0,
+   "performance benchmarks. They just"
+  ],
+  [
+   1148.6,
+   "highlighted the entire column in blue,"
+  ],
+  [
+   1150.7,
+   "even though blue does not mean the best"
+  ],
+  [
+   1152.5,
+   "performer. In fact, here's a more"
+  ],
+  [
+   1154.0,
+   "accurate table. So, the cell highlighted"
+  ],
+  [
+   1156.3,
+   "in blue is the best performing model for"
+  ],
+  [
+   1158.9,
+   "that benchmark. And as you can see, Muse"
+  ],
+  [
+   1160.9,
+   "Spark isn't really that good. Muse Spark"
+  ],
+  [
+   1163.6,
+   "is only good for like archive reasoning."
+  ],
+  [
+   1165.6,
+   "This is like understanding figures in"
+  ],
+  [
+   1167.4,
+   "scientific papers, and it's pretty good"
+  ],
+  [
+   1169.2,
+   "at math tasks in humanities last exam,"
+  ],
+  [
+   1172.4,
+   "and some open-ended health questions,"
+  ],
+  [
+   1174.8,
+   "and then also agentic research. But"
+  ],
+  [
+   1177.7,
+   "honestly, those are pretty non-standard"
+  ],
+  [
+   1179.6,
+   "benchmarks, and that's about it. So, not"
+  ],
+  [
+   1182.2,
+   "too impressive. Currently, Gemini 3.1"
+  ],
+  [
+   1185.2,
+   "Pro and GPT-5.4"
+  ],
+  [
+   1187.8,
+   "on average perform better across all"
+  ],
+  [
+   1189.7,
+   "these benchmarks. And here they say that"
+  ],
+  [
+   1191.9,
+   "this is going to be the foundation"
+  ],
+  [
+   1193.4,
+   "behind their AI chat platform meta.ai,"
+  ],
+  [
+   1196.3,
+   "which honestly, I don't really use. Let"
+  ],
+  [
+   1198.4,
+   "me know in the comments if you actually"
+  ],
+  [
+   1199.9,
+   "use meta AI. And anyways, this AI will"
+  ],
+  [
+   1202.5,
+   "also power chats across Facebook,"
+  ],
+  [
+   1205.1,
+   "Instagram, WhatsApp, and their smart"
+  ],
+  [
+   1207.0,
+   "glasses. The nice thing is this is"
+  ],
+  [
+   1208.9,
+   "multimodal, so it can also understand"
+  ],
+  [
+   1211.6,
+   "visual information like images and"
+  ],
+  [
+   1213.7,
+   "figures. Now, if you look at another"
+  ],
+  [
+   1215.9,
+   "independent leaderboard by artificial"
+  ],
+  [
+   1217.8,
+   "analysis, you can see that Muse Spark is"
+  ],
+  [
+   1220.2,
+   "ranked number four, tied with Sonnet"
+  ],
+  [
+   1223.0,
+   "4.6, and just one point above the"
+  ],
+  [
+   1225.6,
+   "open-source GLM 5.1. Now, unfortunately,"
+  ],
+  [
+   1228.8,
+   "Muse Spark is closed source, unlike the"
+  ],
+  [
+   1231.5,
+   "previous Llama models, which were open"
+  ],
+  [
+   1233.6,
+   "source. So, if that's the case, I mean,"
+  ],
+  [
+   1235.8,
+   "if this is closed source, but if it's"
+  ],
+  [
+   1237.5,
+   "not state-of-the-art, then I don't"
+  ],
+  [
+   1239.0,
+   "really see reason to use this."
+  ],
+  [
+   1241.2,
+   "Nevertheless, it's still moderately"
+  ],
+  [
+   1242.9,
+   "impressive that this new team, which was"
+  ],
+  [
+   1245.4,
+   "assembled from scratch just a few months"
+  ],
+  [
+   1247.6,
+   "ago, managed to pull off something"
+  ],
+  [
+   1249.5,
+   "that's close to state-of-the-art. If"
+  ],
+  [
+   1251.7,
+   "you're interested in reading further,"
+  ],
+  [
+   1253.3,
+   "I'll link to this page in the"
+  ],
+  [
+   1255.0,
+   "description below. Speaking of AI"
+  ],
+  [
+   1256.8,
+   "agents, here's something really"
+  ],
+  [
+   1258.4,
+   "interesting called Sky Claw, built"
+  ],
+  [
+   1260.4,
+   "inside Skywork, the sponsor of this"
+  ],
+  [
+   1262.4,
+   "video. If you've been following the AI"
+  ],
+  [
+   1264.1,
+   "agent space, you've probably heard of"
+  ],
+  [
+   1265.8,
+   "open-claw style agents that can run"
+  ],
+  [
+   1267.8,
+   "tasks autonomously. The problem is"
+  ],
+  [
+   1269.6,
+   "they're painful to set up. You need"
+  ],
+  [
+   1271.2,
+   "APIs, hardware, and a lot of"
+  ],
+  [
+   1273.2,
+   "configuration. Sky claw removes all of"
+  ],
+  [
+   1276.1,
+   "that. It runs entirely in the cloud,"
+  ],
+  [
+   1278.9,
+   "gives you a dedicated virtual computer,"
+  ],
+  [
+   1281.6,
+   "and lets an AI agent execute long tasks"
+  ],
+  [
+   1284.0,
+   "for you 24/7. You can even control it"
+  ],
+  [
+   1286.5,
+   "from your phone through Telegram,"
+  ],
+  [
+   1288.4,
+   "WhatsApp, or Discord. For example, I can"
+  ],
+  [
+   1290.8,
+   "get it to research competitors in the AI"
+  ],
+  [
+   1292.9,
+   "productivity space and generate a"
+  ],
+  [
+   1294.6,
+   "presentation. And by the morning, it had"
+  ],
+  [
+   1296.7,
+   "already produced a structured slide deck"
+  ],
+  [
+   1298.7,
+   "with sources included. What's"
+  ],
+  [
+   1300.4,
+   "interesting is the new Skywork Ultra"
+  ],
+  [
+   1302.6,
+   "membership. Instead of paying directly"
+  ],
+  [
+   1304.4,
+   "for expensive LLM tokens, Ultra lets you"
+  ],
+  [
+   1307.4,
+   "choose premium models like Claude Opus"
+  ],
+  [
+   1309.7,
+   "4.6, GPT 5.4, and Gemini 3.1 Pro inside"
+  ],
+  [
+   1314.4,
+   "Sky claw. And the subscription includes"
+  ],
+  [
+   1316.4,
+   "about five times the token value of what"
+  ],
+  [
+   1318.9,
+   "you pay. Another thing I like are the"
+  ],
+  [
+   1321.4,
+   "Skywork skills built into the system."
+  ],
+  [
+   1323.5,
+   "These are specialized tools for"
+  ],
+  [
+   1325.2,
+   "generating things like presentations,"
+  ],
+  [
+   1327.0,
+   "documents, images, spreadsheets, and"
+  ],
+  [
+   1329.2,
+   "even music. For example, the Skywork PPT"
+  ],
+  [
+   1332.0,
+   "skill produces presentation-ready slides"
+  ],
+  [
+   1334.4,
+   "that actually look designed, not just"
+  ],
+  [
+   1336.6,
+   "typical AI slides. And the music tool"
+  ],
+  [
+   1338.6,
+   "called Mureeca can remix or recreate"
+  ],
+  [
+   1340.9,
+   "tracks with surprisingly good sound"
+  ],
+  [
+   1343.0,
+   "quality. The way I see it, Skywork is"
+  ],
+  [
+   1345.1,
+   "the platform, Sky claw is the AI agent"
+  ],
+  [
+   1347.8,
+   "running in the cloud, and skills are the"
+  ],
+  [
+   1349.7,
+   "professional tools that upgrade the"
+  ],
+  [
+   1351.5,
+   "output quality. New users get five free"
+  ],
+  [
+   1354.0,
+   "hours with Sky claw. And if you want to"
+  ],
+  [
+   1355.9,
+   "check out the Ultra plan, which includes"
+  ],
+  [
+   1357.6,
+   "five times usage for premium AI models,"
+  ],
+  [
+   1359.9,
+   "I've put a 20% off discount link in the"
+  ],
+  [
+   1362.3,
+   "description. Also this week, we have a"
+  ],
+  [
+   1364.5,
+   "new open-source music generator, which"
+  ],
+  [
+   1366.9,
+   "is incredibly good. It's called A Step"
+  ],
+  [
+   1369.6,
+   "1.5 XL, and this is a huge upgrade from"
+  ],
+  [
+   1372.7,
+   "the previous A Step 1.5, which is"
+  ],
+  [
+   1374.9,
+   "already really good. This is basically"
+  ],
+  [
+   1377.0,
+   "an AI that can generate a full song. You"
+  ],
+  [
+   1379.2,
+   "just need to enter a prompt dictating"
+  ],
+  [
+   1381.1,
+   "the style of the song and then add in"
+  ],
+  [
+   1383.3,
+   "some lyrics. Now, according to their"
+  ],
+  [
+   1385.8,
+   "benchmarks, this even beats other closed"
+  ],
+  [
+   1388.2,
+   "models like Udio and Suno. Although, for"
+  ],
+  [
+   1390.9,
+   "my initial test, I would say it's like"
+  ],
+  [
+   1393.0,
+   "roughly the same level as Suno version"
+  ],
+  [
+   1395.2,
+   "4, not really yet to the level of Suno"
+  ],
+  [
+   1397.6,
+   "version 5, but it's getting very close."
+  ],
+  [
+   1399.8,
+   "Anyways, this can fit on consumer"
+  ],
+  [
+   1401.6,
+   "devices. It runs incredibly fast. I can"
+  ],
+  [
+   1404.1,
+   "generate a full song in less than a"
+  ],
+  [
+   1405.7,
+   "minute and it's quite easy to install. I"
+  ],
+  [
+   1408.1,
+   "already did a full installation tutorial"
+  ],
+  [
+   1410.3,
+   "here, so see this video which I'll link"
+  ],
+  [
+   1412.4,
+   "to in the description below if you're"
+  ],
+  [
+   1414.3,
+   "interested. All right, next up we have"
+  ],
+  [
+   1416.2,
+   "another AI. This one is called Numina"
+  ],
+  [
+   1419.0,
+   "and this helps you generate videos."
+  ],
+  [
+   1420.9,
+   "That's really good at following object"
+  ],
+  [
+   1422.8,
+   "counts in your prompt. For example, here"
+  ],
+  [
+   1425.4,
+   "if the prompt is two kids playing with a"
+  ],
+  [
+   1427.7,
+   "dog and a cat, well, for just the"
+  ],
+  [
+   1429.7,
+   "regular 1.2.1, you can see it generated"
+  ],
+  [
+   1432.9,
+   "three kids. But, after plugging it"
+  ],
+  [
+   1435.0,
+   "through Lumina, you can see that it"
+  ],
+  [
+   1437.4,
+   "actually follows the prompt a lot more."
+  ],
+  [
+   1439.0,
+   "It only generates two kids. And then"
+  ],
+  [
+   1441.0,
+   "here's another example, four children"
+  ],
+  [
+   1442.7,
+   "making two snowmen. After plugging it"
+  ],
+  [
+   1445.3,
+   "through Numina, it's able to fix the"
+  ],
+  [
+   1447.4,
+   "object counts as specified in the"
+  ],
+  [
+   1449.4,
+   "prompt. Then here are some other"
+  ],
+  [
+   1450.9,
+   "examples. Now, this isn't just an issue"
+  ],
+  [
+   1453.2,
+   "with the older version of One. Even the"
+  ],
+  [
+   1455.2,
+   "top models out there like VEO 3.1 and"
+  ],
+  [
+   1457.8,
+   "Grok Imagine failed to generate the"
+  ],
+  [
+   1460.4,
+   "correct number of objects as specified"
+  ],
+  [
+   1462.1,
+   "in the prompt. For example, for VEO 3.1,"
+  ],
+  [
+   1464.4,
+   "you can see that it generates four"
+  ],
+  [
+   1466.1,
+   "cyclists and a lot more than just three"
+  ],
+  [
+   1468.5,
+   "mountain goats. The awesome thing is"
+  ],
+  [
+   1470.6,
+   "Numina is model agnostic, so you can"
+  ],
+  [
+   1473.1,
+   "plug it into any open source model"
+  ],
+  [
+   1475.2,
+   "including 1.2.1. So, here's an example"
+  ],
+  [
+   1477.8,
+   "of that as well as 1.2.2. The awesome"
+  ],
+  [
+   1480.4,
+   "thing is they've released the code to"
+  ],
+  [
+   1481.8,
+   "this already. So, if you scroll up to"
+  ],
+  [
+   1483.7,
+   "the top of the page and you click on"
+  ],
+  [
+   1485.0,
+   "this code button, here it contains all"
+  ],
+  [
+   1487.2,
+   "the instructions on how to download and"
+  ],
+  [
+   1489.4,
+   "run this locally on your computer. If"
+  ],
+  [
+   1491.6,
+   "you're interested in reading further,"
+  ],
+  [
+   1493.2,
+   "I'll link to this page in the"
+  ],
+  [
+   1494.9,
+   "description below. Now, around 2 weeks"
+  ],
+  [
+   1497.0,
+   "ago, Google announces a crazy thing"
+  ],
+  [
+   1499.8,
+   "called Turbo Quant, which is an AI"
+  ],
+  [
+   1501.7,
+   "memory compression algorithm that"
+  ],
+  [
+   1504.0,
+   "reduces the storage needed for large"
+  ],
+  [
+   1506.7,
+   "language models. So, that means you can"
+  ],
+  [
+   1508.6,
+   "fit huge models with smaller memory. It"
+  ],
+  [
+   1511.0,
+   "increases processing speeds by up to"
+  ],
+  [
+   1513.0,
+   "eight times without losing much"
+  ],
+  [
+   1514.6,
+   "accuracy. Now, that was already a huge"
+  ],
+  [
+   1516.6,
+   "deal, but this week, we have an"
+  ],
+  [
+   1518.4,
+   "open-source option that's even better"
+  ],
+  [
+   1520.6,
+   "than Turbo Quant. So, this is called"
+  ],
+  [
+   1522.3,
+   "Rotor Quant, and this is also a"
+  ],
+  [
+   1524.3,
+   "compression algorithm. Here it says it"
+  ],
+  [
+   1526.7,
+   "beats Google's Turbo Quant on every"
+  ],
+  [
+   1529.0,
+   "axis, including speed and quality and"
+  ],
+  [
+   1532.1,
+   "number of parameters. That's pretty"
+  ],
+  [
+   1534.0,
+   "insane. Now, this is quite technical,"
+  ],
+  [
+   1536.0,
+   "but I'll try to explain this in simple"
+  ],
+  [
+   1537.9,
+   "terms. You see, when a large language"
+  ],
+  [
+   1540.2,
+   "model generates text, it stores"
+  ],
+  [
+   1541.9,
+   "something called a KV cache, which"
+  ],
+  [
+   1544.3,
+   "basically remembers the key and value"
+  ],
+  [
+   1545.8,
+   "vectors for every token, so it can"
+  ],
+  [
+   1547.5,
+   "remember context. But, that memory grows"
+  ],
+  [
+   1550.2,
+   "fast. If your prompt becomes really"
+  ],
+  [
+   1552.4,
+   "long, if the context increases, then the"
+  ],
+  [
+   1554.6,
+   "KV cache can actually become the main"
+  ],
+  [
+   1556.2,
+   "thing eating up your GPU memory, not"
+  ],
+  [
+   1558.6,
+   "just the model itself. So, the key idea"
+  ],
+  [
+   1561.2,
+   "of Turbo Quant is what if we take these"
+  ],
+  [
+   1563.6,
+   "KV vectors and rotate them into a nicer"
+  ],
+  [
+   1566.4,
+   "shape, and then compress them? Well, it"
+  ],
+  [
+   1568.6,
+   "works really well, but there's one"
+  ],
+  [
+   1570.4,
+   "catch. This rotation step is also"
+  ],
+  [
+   1573.0,
+   "expensive. It uses a big matrix"
+  ],
+  [
+   1575.2,
+   "multiply, which costs a lot of compute."
+  ],
+  [
+   1577.5,
+   "So, this new Rotor Quant asks, \"What if"
+  ],
+  [
+   1580.0,
+   "we do the same thing, but way cheaper?\""
+  ],
+  [
+   1582.2,
+   "So, instead of one huge rotation across"
+  ],
+  [
+   1584.3,
+   "all dimensions, it breaks the vector"
+  ],
+  [
+   1586.0,
+   "into tiny chunks, just groups of three"
+  ],
+  [
+   1588.5,
+   "numbers, and rotates each chunk"
+  ],
+  [
+   1590.4,
+   "independently using something called"
+  ],
+  [
+   1592.3,
+   "these Clifford rotators. And that's the"
+  ],
+  [
+   1594.6,
+   "change that makes it so fast. We're"
+  ],
+  [
+   1596.6,
+   "talking about taking Turbo Quant, which"
+  ],
+  [
+   1598.8,
+   "requires like 16,000 operations per"
+  ],
+  [
+   1601.4,
+   "vector, down to around just 200. So,"
+  ],
+  [
+   1604.6,
+   "this gives you like over 10 times memory"
+  ],
+  [
+   1606.9,
+   "compression, making the decoding like"
+  ],
+  [
+   1608.8,
+   "28% faster, the prefill to 5.3 times"
+  ],
+  [
+   1612.7,
+   "faster while using 44 times fewer"
+  ],
+  [
+   1615.3,
+   "parameters versus Google's Turbo Quant,"
+  ],
+  [
+   1617.3,
+   "which is already really good. So, this"
+  ],
+  [
+   1619.3,
+   "is a pretty insane compression"
+  ],
+  [
+   1621.0,
+   "algorithm. If you're interested in"
+  ],
+  [
+   1622.8,
+   "reading further, I'll link to this page"
+  ],
+  [
+   1624.9,
+   "in the description below. Also this"
+  ],
+  [
+   1626.7,
+   "week, we have a new AI called MM-Fi"
+  ],
+  [
+   1629.1,
+   "video, and this is a framework which"
+  ],
+  [
+   1631.7,
+   "generates videos that are more"
+  ],
+  [
+   1633.4,
+   "physically realistic. The core idea here"
+  ],
+  [
+   1636.2,
+   "is simple. Instead of generating video"
+  ],
+  [
+   1638.3,
+   "purely from pixels, it teaches the model"
+  ],
+  [
+   1640.9,
+   "actual physical understanding of a scene"
+  ],
+  [
+   1643.2,
+   "like motion, structure, and how objects"
+  ],
+  [
+   1645.8,
+   "interact. Because right now, basically"
+  ],
+  [
+   1647.8,
+   "video models only predict the next frame"
+  ],
+  [
+   1650.1,
+   "using pixels, and that's why you"
+  ],
+  [
+   1651.9,
+   "sometimes get some weird physics."
+  ],
+  [
+   1653.6,
+   "Objects tend to warp or behave in"
+  ],
+  [
+   1655.9,
+   "strange ways. But, this framework tries"
+  ],
+  [
+   1658.0,
+   "to fix it by adding more signals into"
+  ],
+  [
+   1660.0,
+   "the model. So, if you compare this with"
+  ],
+  [
+   1662.0,
+   "like other video models like 1-2-1, you"
+  ],
+  [
+   1664.4,
+   "can see that this new MM-Fi video does"
+  ],
+  [
+   1666.8,
+   "look a lot more physically consistent."
+  ],
+  [
+   1669.3,
+   "So, here's how it works. Think of it as"
+  ],
+  [
+   1671.1,
+   "giving the model multiple layers of data"
+  ],
+  [
+   1673.6,
+   "or reality. One layer is appearance,"
+  ],
+  [
+   1676.0,
+   "another one is for geometry, another one"
+  ],
+  [
+   1678.1,
+   "for motion, and so on. And then it"
+  ],
+  [
+   1679.8,
+   "trains them together as one system. It"
+  ],
+  [
+   1682.0,
+   "converts all of this into one unified"
+  ],
+  [
+   1683.9,
+   "format so the diffusion model can"
+  ],
+  [
+   1685.7,
+   "actually learn it and get a better"
+  ],
+  [
+   1687.5,
+   "understanding of physics. Now, if you"
+  ],
+  [
+   1689.7,
+   "scroll up to the top of the page here,"
+  ],
+  [
+   1691.2,
+   "it says, \"The code and the data set are"
+  ],
+  [
+   1693.6,
+   "coming soon.\" So, it looks like they are"
+  ],
+  [
+   1695.3,
+   "planning to fully open source this,"
+  ],
+  [
+   1697.1,
+   "which is fantastic. If you're interested"
+  ],
+  [
+   1699.0,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1700.9,
+   "page in the description below. Also this"
+  ],
+  [
+   1703.2,
+   "week, we have a new virtual try-on tool"
+  ],
+  [
+   1705.9,
+   "called VTON, and here's how it works."
+  ],
+  [
+   1708.4,
+   "Here, you can input an image of the"
+  ],
+  [
+   1710.8,
+   "person plus the new piece of clothing,"
+  ],
+  [
+   1712.8,
+   "and even a pose skeleton video, and it"
+  ],
+  [
+   1714.8,
+   "can reconstruct an animation of this"
+  ],
+  [
+   1717.2,
+   "person wearing this new clothing like"
+  ],
+  [
+   1719.4,
+   "this. Or here's another example. Again,"
+  ],
+  [
+   1721.8,
+   "we need to input an image of the person"
+  ],
+  [
+   1723.9,
+   "plus the new shirt plus a pose skeleton"
+  ],
+  [
+   1726.7,
+   "animation, and here is our final result."
+  ],
+  [
+   1729.2,
+   "Here are some other examples. You can"
+  ],
+  [
+   1731.2,
+   "see it's quite good at retaining the"
+  ],
+  [
+   1733.4,
+   "facial features as well as the body"
+  ],
+  [
+   1735.4,
+   "shape. Now, instead of just upper body"
+  ],
+  [
+   1737.5,
+   "clothing, here are some examples of"
+  ],
+  [
+   1739.0,
+   "lower body clothing. So, for example, we"
+  ],
+  [
+   1741.5,
+   "can get the woman to wear the skirt or"
+  ],
+  [
+   1743.5,
+   "get this dude to wear these pants. And"
+  ],
+  [
+   1745.9,
+   "again, the consistency is quite good."
+  ],
+  [
+   1748.0,
+   "And then, here are some examples of"
+  ],
+  [
+   1749.6,
+   "dress transfer. Here it says the code is"
+  ],
+  [
+   1752.1,
+   "coming soon, so hopefully they will"
+  ],
+  [
+   1754.0,
+   "stick to their word and open source"
+  ],
+  [
+   1755.7,
+   "this. If you're interested in reading"
+  ],
+  [
+   1757.5,
+   "further, I'll link to this page in the"
+  ],
+  [
+   1759.6,
+   "description below. Also this week, we"
+  ],
+  [
+   1761.7,
+   "have a new state-of-the-art image model"
+  ],
+  [
+   1763.6,
+   "for making anime images. So, Anima"
+  ],
+  [
+   1765.9,
+   "version 3 preview was just released, and"
+  ],
+  [
+   1768.6,
+   "if you're looking for a really"
+  ],
+  [
+   1770.0,
+   "lightweight and fast model to generate"
+  ],
+  [
+   1772.1,
+   "anime images, this is currently the best"
+  ],
+  [
+   1774.5,
+   "option to use. This is just a tiny 2"
+  ],
+  [
+   1777.1,
+   "billion parameter model, and it's"
+  ],
+  [
+   1778.9,
+   "trained to do really well in generating"
+  ],
+  [
+   1781.1,
+   "anime images and other"
+  ],
+  [
+   1782.9,
+   "non-photorealistic art styles. In fact,"
+  ],
+  [
+   1785.5,
+   "they trained this on like millions of"
+  ],
+  [
+   1787.5,
+   "anime images plus also 800,000 non-anime"
+  ],
+  [
+   1791.4,
+   "art images. And this understands"
+  ],
+  [
+   1793.4,
+   "Danbooru tags very well, like one girl,"
+  ],
+  [
+   1795.8,
+   "as well as common quality tags that are"
+  ],
+  [
+   1798.2,
+   "used in stable diffusion, like"
+  ],
+  [
+   1799.6,
+   "masterpiece, best quality, score nine,"
+  ],
+  [
+   1802.0,
+   "score eight, etc. So, if you're"
+  ],
+  [
+   1803.8,
+   "interested in generating anime images,"
+  ],
+  [
+   1806.1,
+   "this is one of the best and fastest"
+  ],
+  [
+   1807.8,
+   "models to use. It's already out on"
+  ],
+  [
+   1810.0,
+   "Civitai and ModelScope and other places."
+  ],
+  [
+   1812.9,
+   "And this already works very smoothly in"
+  ],
+  [
+   1815.0,
+   "ComfyUI. If you're interested, I'll link"
+  ],
+  [
+   1817.3,
+   "to this page in the description below,"
+  ],
+  [
+   1819.4,
+   "which contains all the instructions on"
+  ],
+  [
+   1821.3,
+   "how to download and set this up in"
+  ],
+  [
+   1822.9,
+   "ComfyUI, as well as some guidelines on"
+  ],
+  [
+   1825.4,
+   "the right settings to use. Also this"
+  ],
+  [
+   1827.5,
+   "week, Nvidia releases a really cool tool"
+  ],
+  [
+   1830.1,
+   "called Commodo, which stands for"
+  ],
+  [
+   1832.5,
+   "kinematic motion diffusion. You know,"
+  ],
+  [
+   1835.2,
+   "using this O here is a bit of a stretch,"
+  ],
+  [
+   1837.5,
+   "but anyways, this is a tool that"
+  ],
+  [
+   1839.0,
+   "generates 3D human and robot motions"
+  ],
+  [
+   1841.7,
+   "just with a text prompt. For example,"
+  ],
+  [
+   1843.6,
+   "here is a person running forward then"
+  ],
+  [
+   1845.6,
+   "leaps over an obstacle. Not just"
+  ],
+  [
+   1847.5,
+   "walking, but also like running, dancing,"
+  ],
+  [
+   1849.4,
+   "interacting with objects, all complete"
+  ],
+  [
+   1851.7,
+   "with proper weight balance and physics."
+  ],
+  [
+   1854.0,
+   "So, for example, here is the robot"
+  ],
+  [
+   1856.5,
+   "walking forward and then stumbling, but"
+  ],
+  [
+   1858.8,
+   "maintains their balance. Or here's a"
+  ],
+  [
+   1860.9,
+   "person casually walking forward then"
+  ],
+  [
+   1863.3,
+   "suddenly turns to the right and then"
+  ],
+  [
+   1865.0,
+   "walks away very scared. This can even"
+  ],
+  [
+   1867.3,
+   "kind of simulate object interaction. So,"
+  ],
+  [
+   1869.5,
+   "here's a robot sweeping the floor. And"
+  ],
+  [
+   1871.4,
+   "of course, it can also do dancing like"
+  ],
+  [
+   1874.0,
+   "this. It can also do various stunts and"
+  ],
+  [
+   1876.9,
+   "also various gestures and other stuff."
+  ],
+  [
+   1880.1,
+   "And each sample is different. So, for"
+  ],
+  [
+   1882.6,
+   "example, for a person putting an object"
+  ],
+  [
+   1885.0,
+   "down on the left, it can generate a"
+  ],
+  [
+   1886.9,
+   "variety of different ways to do so. This"
+  ],
+  [
+   1889.1,
+   "also gives you precise control. So, you"
+  ],
+  [
+   1891.6,
+   "can like drag this body's limbs around"
+  ],
+  [
+   1894.2,
+   "to control how exactly that body should"
+  ],
+  [
+   1896.8,
+   "move at that specific time frame and"
+  ],
+  [
+   1899.4,
+   "position. And so, you can generate a ton"
+  ],
+  [
+   1902.0,
+   "of really precise and custom animations"
+  ],
+  [
+   1904.4,
+   "like this. Now, of course, the value of"
+  ],
+  [
+   1906.6,
+   "this is these videos can then be used to"
+  ],
+  [
+   1908.9,
+   "train robots in a virtual simulation"
+  ],
+  [
+   1911.5,
+   "before deploying them into the real"
+  ],
+  [
+   1913.4,
+   "world. Instead of manually recording"
+  ],
+  [
+   1915.5,
+   "demonstrations from a human or a robot,"
+  ],
+  [
+   1918.1,
+   "you can now just generate all these"
+  ],
+  [
+   1919.9,
+   "animations synthetically. This can then"
+  ],
+  [
+   1922.0,
+   "be plugged through NVIDIA's Isaac Sim,"
+  ],
+  [
+   1924.5,
+   "which is like a virtual environment that"
+  ],
+  [
+   1926.5,
+   "simulates real-world physics, and then"
+  ],
+  [
+   1928.5,
+   "the robot can undergo like thousands of"
+  ],
+  [
+   1930.6,
+   "rounds of training before being deployed"
+  ],
+  [
+   1932.6,
+   "in the real world. The awesome thing is"
+  ],
+  [
+   1934.6,
+   "this is open source and they've released"
+  ],
+  [
+   1937.0,
+   "the model already. If you click on this"
+  ],
+  [
+   1938.8,
+   "code button and you scroll down a bit,"
+  ],
+  [
+   1940.6,
+   "notice that they just released the"
+  ],
+  [
+   1942.5,
+   "latest version 1.1 Komodo models. And"
+  ],
+  [
+   1945.6,
+   "then down here are all the instructions"
+  ],
+  [
+   1947.6,
+   "on how to download and run this locally"
+  ],
+  [
+   1949.7,
+   "on your computer. If you're interested"
+  ],
+  [
+   1951.6,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1953.4,
+   "page in the description below. Also this"
+  ],
+  [
+   1955.6,
+   "week, this AI is pretty useful. It's"
+  ],
+  [
+   1957.8,
+   "called Spatial Edit, and this allows you"
+  ],
+  [
+   1960.4,
+   "to move objects around and also change"
+  ],
+  [
+   1962.6,
+   "the view and perspective of a scene. So,"
+  ],
+  [
+   1965.2,
+   "here's what the interface looks like."
+  ],
+  [
+   1966.8,
+   "You can like adjust the exact position"
+  ],
+  [
+   1969.5,
+   "and angle of the object, such as this"
+  ],
+  [
+   1971.4,
+   "dog, plus you can also adjust the camera"
+  ],
+  [
+   1974.4,
+   "angle, including the yaw, pitch, and"
+  ],
+  [
+   1976.4,
+   "zoom, like this. So, this gives you"
+  ],
+  [
+   1978.6,
+   "precise control over the placement of"
+  ],
+  [
+   1981.2,
+   "the object and the camera of a photo."
+  ],
+  [
+   1983.7,
+   "Now, Quinn image edit already has a"
+  ],
+  [
+   1985.7,
+   "Laura that can do this, but apparently"
+  ],
+  [
+   1987.7,
+   "here it says that Spatial Edit"
+  ],
+  [
+   1989.4,
+   "outperforms all these other models,"
+  ],
+  [
+   1991.6,
+   "including Nano Banana and Seedream and"
+  ],
+  [
+   1994.2,
+   "Quinn image edit across all these"
+  ],
+  [
+   1996.2,
+   "different benchmarks in terms of like"
+  ],
+  [
+   1998.0,
+   "object and camera placement. So, here"
+  ],
+  [
+   2000.2,
+   "are some comparisons for reference, and"
+  ],
+  [
+   2002.6,
+   "basically on average, Spatial Edit was"
+  ],
+  [
+   2005.0,
+   "the only model that was able to handle"
+  ],
+  [
+   2007.0,
+   "the task. So, if you're looking for a"
+  ],
+  [
+   2009.2,
+   "tool that can precisely move objects or"
+  ],
+  [
+   2012.7,
+   "the camera angle, then this is currently"
+  ],
+  [
+   2014.5,
+   "the best open-source option to use. The"
+  ],
+  [
+   2016.9,
+   "nice thing is they've released"
+  ],
+  [
+   2018.1,
+   "everything already, so on this page, it"
+  ],
+  [
+   2020.5,
+   "includes all the instructions on how to"
+  ],
+  [
+   2022.9,
+   "download and run this on your computer,"
+  ],
+  [
+   2025.1,
+   "plus they even released the training"
+  ],
+  [
+   2027.0,
+   "data to this. So, this is fully"
+  ],
+  [
+   2028.8,
+   "open-source. If I click on the model"
+  ],
+  [
+   2031.1,
+   "weights, then this is like 32 GB in"
+  ],
+  [
+   2034.2,
+   "size, so you'll need a higher-end GPU to"
+  ],
+  [
+   2036.7,
+   "run this. If you're interested in"
+  ],
+  [
+   2038.4,
+   "reading further, I'll link to this page"
+  ],
+  [
+   2040.5,
+   "in the description below. Next up, this"
+  ],
+  [
+   2042.7,
+   "AI is huge. So, it's called LPM 1.0,"
+  ],
+  [
+   2046.6,
+   "and this can generate full"
+  ],
+  [
+   2048.3,
+   "conversational avatars in real time."
+  ],
+  [
+   2051.0,
+   "Here are some examples."
+  ],
+  [
+   2053.5,
+   ">> Hello, please introduce yourself."
+  ],
+  [
+   2055.9,
+   ">> Hey there, I'm Olivia Hart. I'm right"
+  ],
+  [
+   2058.5,
+   "here with you on this video call, and"
+  ],
+  [
+   2060.3,
+   "I'm so excited to chat. I'm all about"
+  ],
+  [
+   2062.6,
+   "keeping things warm, fun, and a little"
+  ],
+  [
+   2064.7,
+   "playful. Let's dive in and make this our"
+  ],
+  [
+   2067.2,
+   "own special moment."
+  ],
+  [
+   2070.5,
+   ">> Cool, let's do a high-five."
+  ],
+  [
+   2074.1,
+   "All right. Let's do it. Get ready. Here"
+  ],
+  [
+   2077.0,
+   "comes my hand up to the camera. And"
+  ],
+  [
+   2079.8,
+   "high-five. Nice and snappy."
+  ],
+  [
+   2083.1,
+   "Now, this can even do multiple"
+  ],
+  [
+   2085.3,
+   "languages. It can also handle singing"
+  ],
+  [
+   2087.6,
+   "and other emotions. So, here are some"
+  ],
+  [
+   2089.4,
+   "examples."
+  ],
+  [
+   2106.7,
+   "Okay, let's sing a song."
+  ],
+  [
+   2110.1,
+   ">> Amazing how the morning breaks"
+  ],
+  [
+   2113.9,
+   "through stained glass windows heaven"
+  ],
+  [
+   2116.3,
+   "waits."
+  ],
+  [
+   2117.7,
+   ">> So, this simply takes an audio and an"
+  ],
+  [
+   2120.2,
+   "image of the character plus some context"
+  ],
+  [
+   2123.0,
+   "and you can basically get that person to"
+  ],
+  [
+   2125.5,
+   "speak out that audio. What makes it"
+  ],
+  [
+   2127.1,
+   "different is it's not just lip-sync,"
+  ],
+  [
+   2129.0,
+   "it's everything. You get facial"
+  ],
+  [
+   2130.6,
+   "expressions, eye movements, pauses,"
+  ],
+  [
+   2132.8,
+   "hesitation, body language, all the"
+  ],
+  [
+   2135.0,
+   "subtle stuff that makes someone feel"
+  ],
+  [
+   2137.1,
+   "real in a natural conversation."
+  ],
+  [
+   2170.0,
+   ">> [clears throat]"
+  ],
+  [
+   2172.8,
+   ">> So, you can see she doesn't just stay"
+  ],
+  [
+   2174.3,
+   "still. She even adjusts the mic. She"
+  ],
+  [
+   2176.4,
+   "moves her hands around. This looks so"
+  ],
+  [
+   2178.7,
+   "natural and realistic. And this thing"
+  ],
+  [
+   2181.3,
+   "can keep going for a really long time."
+  ],
+  [
+   2183.6,
+   "You can even get them to keep talking"
+  ],
+  [
+   2185.3,
+   "for beyond 45 minutes. Here's a short"
+  ],
+  [
+   2188.0,
+   "example where we just generate a podcast"
+  ],
+  [
+   2190.4,
+   "using Notebook LM and then we get two of"
+  ],
+  [
+   2192.8,
+   "these characters. Let's get them to"
+  ],
+  [
+   2194.4,
+   "narrate this podcast."
+  ],
+  [
+   2195.9,
+   ">> Welcome to the deep dive."
+  ],
+  [
+   2198.1,
+   "So, think about your absolute favorite"
+  ],
+  [
+   2201.2,
+   "massive sci-fi blockbuster."
+  ],
+  [
+   2203.2,
+   ">> Oh, yeah. Like the really big one."
+  ],
+  [
+   2204.8,
+   ">> Right, exactly. When we picture, you"
+  ],
+  [
+   2207.5,
+   "know, the manufacturing of a dream on"
+  ],
+  [
+   2209.6,
+   "that kind of scale, we naturally picture"
+  ],
+  [
+   2212.2,
+   "an army."
+  ],
+  [
+   2213.2,
+   ">> Mhm."
+  ],
+  [
+   2213.6,
+   ">> Like hundreds of people swarming a set,"
+  ],
+  [
+   2216.6,
+   "these massive practical rigs, rendering"
+  ],
+  [
+   2219.7,
+   "farms just humming for months on end to"
+  ],
+  [
+   2222.8,
+   "process all the CGI."
+  ],
+  [
+   2224.3,
+   ">> Yeah, and an absolutely massive budget"
+  ],
+  [
+   2225.9,
+   "to go with."
+  ],
+  [
+   2226.5,
+   ">> Exactly. A budget of, say, 300 to 500"
+  ],
+  [
+   2229.2,
+   ">> All right, so this can keep going on and"
+  ],
+  [
+   2230.7,
+   "on, but as you can see, this is"
+  ],
+  [
+   2232.1,
+   "incredibly realistic, even during silent"
+  ],
+  [
+   2234.8,
+   "mode when the avatar is just listening,"
+  ],
+  [
+   2237.2,
+   "it doesn't just freeze. It keeps some"
+  ],
+  [
+   2239.3,
+   "subtle idle motion, just like a real"
+  ],
+  [
+   2241.4,
+   "person listening in a conversation."
+  ],
+  [
+   2243.6,
+   "Another huge feature here is the"
+  ],
+  [
+   2245.5,
+   "identity consistency over time. Even"
+  ],
+  [
+   2248.0,
+   "though this video is like half an hour"
+  ],
+  [
+   2250.0,
+   "long, notice that the faces and the"
+  ],
+  [
+   2252.4,
+   "appearance of both characters remain"
+  ],
+  [
+   2254.3,
+   "consistent the entire time. This is a"
+  ],
+  [
+   2256.7,
+   "huge improvement over other video"
+  ],
+  [
+   2258.4,
+   "generators where characters tend to warp"
+  ],
+  [
+   2260.7,
+   "as the video gets longer and longer."
+  ],
+  [
+   2262.6,
+   ">> You're frustrated and you're explaining"
+  ],
+  [
+   2264.8,
+   "the whole messy situation to the"
+  ],
+  [
+   2266.3,
+   "customer service agent on the screen."
+  ],
+  [
+   2267.9,
+   ">> Right, the absolute worst case scenario."
+  ],
+  [
+   2269.9,
+   ">> Yeah. And as you're talking,"
+  ],
+  [
+   2272.6,
+   "the agent, they sigh."
+  ],
+  [
+   2274.6,
+   ">> See your face and living paycheck to"
+  ],
+  [
+   2275.8,
+   "paycheck at this point."
+  ],
+  [
+   2277.0,
+   ">> Once I did this real life, this real"
+  ],
+  [
+   2278.3,
+   "life was"
+  ],
+  [
+   2279.6,
+   "it was a good good payday. So, I yeah, I"
+  ],
+  [
+   2282.5,
+   "had"
+  ],
+  [
+   2283.4,
+   ">> puts, calls, and CDS packaged in an"
+  ],
+  [
+   2285.5,
+   "elegant cheap suite."
+  ],
+  [
+   2287.0,
+   ">> No, I don't trade CDS."
+  ],
+  [
+   2290.0,
+   ">> Why?"
+  ],
+  [
+   2290.8,
+   ">> I don't trade products I don't"
+  ],
+  [
+   2292.0,
+   "understand."
+  ],
+  [
+   2293.6,
+   ">> Well, these are"
+  ],
+  [
+   2294.9,
+   "packaged in a digestible [music] way."
+  ],
+  [
+   2296.6,
+   "You don't need to understand the"
+  ],
+  [
+   2297.6,
+   "product, just the payout."
+  ],
+  [
+   2298.8,
+   ">> No, incorrect. From tulip bulbs to"
+  ],
+  [
+   2300.6,
+   "seeds."
+  ],
+  [
+   2301.1,
+   ">> Vintage or designer?"
+  ],
+  [
+   2302.4,
+   ">> Vintage designer."
+  ],
+  [
+   2303.6,
+   ">> That's a cheat answer. Sneakers or"
+  ],
+  [
+   2304.9,
+   "heels?"
+  ],
+  [
+   2305.4,
+   ">> Sneakers at the moment, but I I do love"
+  ],
+  [
+   2308.1,
+   "some heels."
+  ],
+  [
+   2308.8,
+   ">> What's the all-time greatest purchase"
+  ],
+  [
+   2309.8,
+   "you ever made?"
+  ],
+  [
+   2310.9,
+   ">> [clears throat]"
+  ],
+  [
+   2312.3,
+   ">> That's a tough question. I refuse to"
+  ],
+  [
+   2313.5,
+   "answer that one."
+  ],
+  [
+   2314.4,
+   ">> An outfit that maybe you would"
+  ],
+  [
+   2315.9,
+   ">> Now, this has got to be one of the most"
+  ],
+  [
+   2317.2,
+   "realistic and natural-looking avatar"
+  ],
+  [
+   2319.5,
+   "generators out there, plus it's"
+  ],
+  [
+   2321.1,
+   "real-time. So, that's even better. Soon,"
+  ],
+  [
+   2323.5,
+   "we're going to get interactive avatars"
+  ],
+  [
+   2325.2,
+   "that we can just talk to instead of just"
+  ],
+  [
+   2327.0,
+   "using, you know, a boring chat interface"
+  ],
+  [
+   2329.0,
+   "like this. For now, they've only"
+  ],
+  [
+   2330.7,
+   "released a technical report. There's no"
+  ],
+  [
+   2333.0,
+   "indication whether they will open source"
+  ],
+  [
+   2335.0,
+   "this, but if you are interested in"
+  ],
+  [
+   2336.8,
+   "reading further, I'll link to this page"
+  ],
+  [
+   2339.0,
+   "in the description below. Next up, this"
+  ],
+  [
+   2341.4,
+   "is an AI that can generate floor plans."
+  ],
+  [
+   2344.4,
+   "The project is called Unified Vector"
+  ],
+  [
+   2346.6,
+   "Floor Plan Generation, and they"
+  ],
+  [
+   2348.3,
+   "basically trained an AI to take a"
+  ],
+  [
+   2350.2,
+   "description of a room or building as"
+  ],
+  [
+   2352.2,
+   "input, and then it outputs a floor plan"
+  ],
+  [
+   2354.9,
+   "image. And it can create floor plans"
+  ],
+  [
+   2356.9,
+   "with variable numbers of rooms and"
+  ],
+  [
+   2358.9,
+   "doors, which is an improvement over"
+  ],
+  [
+   2360.8,
+   "previous methods. The reason they're"
+  ],
+  [
+   2362.5,
+   "able to train this is because of a"
+  ],
+  [
+   2364.5,
+   "special language called FML. Not this"
+  ],
+  [
+   2367.3,
+   "FML, it actually stands for Floor Plan"
+  ],
+  [
+   2370.0,
+   "Markup Language. So, think of this as"
+  ],
+  [
+   2372.4,
+   "like HTML, but for houses. Instead of"
+  ],
+  [
+   2375.2,
+   "pixels, you get structured tags that"
+  ],
+  [
+   2377.4,
+   "describe everything in the layout,"
+  ],
+  [
+   2379.2,
+   "including rooms, walls, doors,"
+  ],
+  [
+   2381.0,
+   "positions, all written in a sequence."
+  ],
+  [
+   2383.4,
+   "And once you represent a floor plan this"
+  ],
+  [
+   2385.2,
+   "way, then it becomes a language problem,"
+  ],
+  [
+   2387.1,
+   "right? You can easily train an AI to"
+  ],
+  [
+   2389.0,
+   "generate this type of output. So, that's"
+  ],
+  [
+   2391.4,
+   "what the researchers here did. Now,"
+  ],
+  [
+   2393.4,
+   "they've only released a technical paper"
+  ],
+  [
+   2395.0,
+   "on this right now. There's no GitHub or"
+  ],
+  [
+   2397.0,
+   "anything, so I'm not going to spend too"
+  ],
+  [
+   2398.1,
+   "much time on it. If you're interested in"
+  ],
+  [
+   2399.8,
+   "reading further, I'll link to this page"
+  ],
+  [
+   2402.0,
+   "in the description below. And that sums"
+  ],
+  [
+   2404.0,
+   "up all the highlights in AI this week."
+  ],
+  [
+   2407.1,
+   "Let me know in the comments what you"
+  ],
+  [
+   2408.4,
+   "think of all of this. Which piece of"
+  ],
+  [
+   2410.2,
+   "news was your favorite, and which tool"
+  ],
+  [
+   2412.5,
+   "are you most looking forward to trying"
+  ],
+  [
+   2414.6,
+   "out? As always, I will be on the lookout"
+  ],
+  [
+   2417.6,
+   "for the top AI news and tools to share"
+  ],
+  [
+   2420.3,
+   "with you. So, if you enjoyed this video,"
+  ],
+  [
+   2422.5,
+   "remember to like, share, subscribe, and"
+  ],
+  [
+   2424.5,
+   "stay tuned for more content. Also,"
+  ],
+  [
+   2426.9,
+   "there's just so much happening in the"
+  ],
+  [
+   2428.6,
+   "world of AI every week. I can't possibly"
+  ],
+  [
+   2430.9,
+   "cover everything on my YouTube channel."
+  ],
+  [
+   2433.1,
+   "So, to really stay up-to-date with all"
+  ],
+  [
+   2436.0,
+   "that's going on in AI, be sure to"
+  ],
+  [
+   2438.1,
+   "subscribe to my free weekly newsletter."
+  ],
+  [
+   2440.7,
+   "The link to that will be in the"
+  ],
+  [
+   2441.9,
+   "description below. Thanks for watching,"
+  ],
+  [
+   2444.0,
+   "and I'll see you in the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Mythos",
@@ -115,7 +4468,7 @@
    "start": 58,
    "end": 650,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It feels like one of those moments where AI quietly crossed a line and the world isn't really ready for it. You see, this new model is not just another incremental upgrade. Apparently, they built something so capable that they decided not to release it to the public because it's too dangerous. So what does this thing actually do? In simple terms, this is a model that has surpassed all but the most skilled humans at finding and exploiting software vulnerabilities. Basically, it's great at hacking and not just small bugs. We're talking deep hidden flaws inside operating systems and core infrastructure that have been there for decades but no human has ever noticed it. Here's the crazy thing. At least on their official blog, it says Mythos preview has already found thousands of high severity vulnerabilities in every major operating system and web browser. That's insane. Like the stuff that you're using is not safe including Windows, macOS, iOS, Android, Chrome, Safari, Firefox. It was able to hack and find exploits in all of these. So, of course, this has implications for like economies, public safety, and national security. You can just tell it to find it, and it will autonomously go off and do it without needing much guidance. One example is this 27-year-old vulnerability in OpenBSD, which has a reputation for being one of the most secure operating systems in the world. This is used to run like firewalls and other critical infrastructure, but Mythos found a vulnerability that allowed a hacker to remotely crash any machine running this operating system. It also discovered a 16-year-old vulnerability in FFmpeg, which is like used basically everywhere for video. It even found several vulnerabilities in the Linux kernel. This is software that runs most of the world's servers today, and this allows the hacker to escalate from just ordinary user access to complete control of the machine. And there's more. It also identified a number of weaknesses in the most popular cryptography libraries and algorithms like TLS, AES-GCM, and SSH. These are used for like viewing and logging into websites securely. But, I mean, if these are hackable, then this could cause widespread security implications. And it gets crazier. It can even chain multiple bugs together to combine them in a full attack. That's something takes highly skilled cybersecurity researchers days"
   },
   {
    "name": "GLM 5.1",
@@ -125,7 +4478,7 @@
    "start": 650,
    "end": 780,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Back then, it was available via their API, but this week, they actually released the model weights to this. This is currently by far the best open-source model you can use right now. I mean, check this out. For the SWE Bench Pro, which is a benchmark on agentic coding, this even beats the leading closed models out there, including GPT 5.4 and Opus 4.6. And then here's the average of these other benchmarks for your reference, SWE Bench Pro, Terminal Bench, and L2 Repo. And as you can see, GLM is among the best of the best models out there. It's not about chat anymore, but about building full-on AI agents that can handle long complex tasks from start to finish. And GLM 5.1 is specifically designed to do really well in these tasks. For reasoning, it achieves state-of-the-art results, same with agentic coding and other agentic benchmarks. Just to show you how capable this thing is, here they got GLM-5.1 to code up a Linux desktop with over 50 apps from scratch. And here they used a self-review loop, so it actually spent 8 hours autonomously refining features, styling, interactions to build like all these 50 apps. And all of these actually work. We have like a browser, we have an audio player. After 5 hours, you can see it even like was able to code up a Telegram-like app. And after 8 hours, you can see it able to code up all these different apps, each of which are functional. It has coded up a fully functional working Linux desktop from scratch. That's pretty impressive. Now, you could use this via their API, which is what I personally use to run Claude Code and my other agentic workflows, but if you do have enough VRAM to handle this locally, well, at the top is their Hugging Face folder. And if you click on files and versions, this is like 1.5 terabytes in size. Definitely a huge model, but I'm sure there's going to be like quantized versions of this in the future as well. If you are interested in running this locally, if you click on this GitHub repo and you scroll down a bit, here it contains all the instructions on how to download and run this on your computer. All the links are up here, so if you're interested in reading further, I'll link to this main page in the description below. Next up, this AI is pretty cool."
   },
   {
    "name": "Inspatio World",
@@ -135,17 +4488,17 @@
    "start": 780,
    "end": 891,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Inspace World, and this turns a regular video into a 3D world that you can explore and interact with. Normally, a video locks you into one camera angle, but here you can actually move around inside the scene. And as you can see, it remains consistent even if you look away and look back. You can even pause or rewind the scene or view it in slow motion. Now, the implications of this are huge. This can be used to train autonomous driving or to train robots, and of course, this can also be for video games or other interactive content. Now, most AI video models just generate frames one by one. They're predicting pixels, which is why you get glitches or objects behaving strangely, especially for high action scenes. But, this AI does something different. It builds a persistent world behind the video. In other words, it creates an internal simulation of the scene. So, when you move the camera, it's not just guessing. It already knows what should be there, and that's why you can explore new angles that weren't in the original video. You can replay moments from different perspectives and still get realistic motion and physics. And the really cool thing is, this can run real-time at 24 frames per second on H-series GPU and 10 frames per second on just a single 4090. I mean, an interactive world generator of this quality running real-time on a consumer RTX 4090 is really impressive. And here you can see that it has achieved one of the highest scores in this world score dynamic benchmark. And if you look at the parameters, this is also way smaller. So, this is by far the most efficient model. The awesome thing is, they've released the code to this already. So, if you click on this code button at the top and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Deepseek Expert",
    "links": [
     "https://chat.deepseek.com/"
    ],
-   "start": null,
-   "end": null,
+   "start": 17,
+   "end": 92,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Releases their new AI model after months of silence. DeepSeek also teases potentially their latest version 4 model. This AI makes incredibly realistic avatars that respond in real time. Z AI just open-sourced their latest model GLM 5.1. This is now the best open-source model you can use. We have a new state-of-the-art anime model which is incredibly fast and lightweight and flexible. This new compression method even beats Google's Turbo Quant and it's open-source. We have a new interactive video game generator that runs real-time on just a consumer GPU and a lot more. So let's jump right in. First up, Anthropic teases their most capable model called Claude Mythos preview. It feels like one of those moments where AI quietly crossed a line and the world isn't really ready for it. You see, this new model is not just another incremental upgrade. Apparently, they built something so capable that they decided not to release it to the public because it's too dangerous. So what does this thing actually do? In simple terms, this is a model that has surpassed all but the most skilled humans at finding and exploiting software vulnerabilities. Basically, it's great at hacking and not just small bugs. We're talking deep hidden flaws"
   },
   {
    "name": "Waypoint 1.5",
@@ -155,7 +4508,7 @@
    "start": 1040,
    "end": 1116,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Model designed to run interactively on consumer hardware. So, this is called Waypoint 1.5 by Overworld, and this generates real-time worlds which not only can you walk around, but you can also interact with it. So, this generates worlds at up to 720p and 60 frames per second on higher-end systems, but for lower-end hardware, you can also generate 360p video. You can just run this on Nvidia GPUs, eventually even Apple Silicon. Now, the quality isn't great because this is real-time, so there's some trade-off there, but as you can see, this can generate a variety of worlds and different actions. Now, we already have real-time interactive worlds, but what's remarkable here is that they're able to make this run on just consumer hardware. Whereas for other systems, it requires an insane amount of compute to actually generate a decent interactive world in real-time. The awesome thing is this is open source. So, you can download it right now using this link at the bottom of the page. It will take you here, and you do need to install this biome.exe file for whatever operating system you're using. Here it says that you do need at least an RTX 3070 GPU for this to run. If you're interested in reading further, I'll link to this page in the description below. Also this week, Meta"
   },
   {
    "name": "Muse Spark",
@@ -165,7 +4518,7 @@
    "start": 1116,
    "end": 1255,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Finally releases their new AI model called Muse Spark. Now, if you're not familiar with what Meta has been through over the past few months, well, basically their earlier a llama for model really sucked, and they fired the whole team, and Zuck also spent like billions of dollars poaching researchers from OpenAI and other places to form a new lab. Well, finally, after months of silence, the new team released this new model called Muse Spark. Now, if you scroll down a bit, here are the performance benchmarks. They just highlighted the entire column in blue, even though blue does not mean the best performer. In fact, here's a more accurate table. So, the cell highlighted in blue is the best performing model for that benchmark. And as you can see, Muse Spark isn't really that good. Muse Spark is only good for like archive reasoning. This is like understanding figures in scientific papers, and it's pretty good at math tasks in humanities last exam, and some open-ended health questions, and then also agentic research. But honestly, those are pretty non-standard benchmarks, and that's about it. So, not too impressive. Currently, Gemini 3.1 Pro and GPT-5.4 on average perform better across all these benchmarks. And here they say that this is going to be the foundation behind their AI chat platform meta.ai, which honestly, I don't really use. Let me know in the comments if you actually use meta AI. And anyways, this AI will also power chats across Facebook, Instagram, WhatsApp, and their smart glasses. The nice thing is this is multimodal, so it can also understand visual information like images and figures. Now, if you look at another independent leaderboard by artificial analysis, you can see that Muse Spark is ranked number four, tied with Sonnet 4.6, and just one point above the open-source GLM 5.1. Now, unfortunately, Muse Spark is closed source, unlike the previous Llama models, which were open source. So, if that's the case, I mean, if this is closed source, but if it's not state-of-the-art, then I don't really see reason to use this. Nevertheless, it's still moderately impressive that this new team, which was assembled from scratch just a few months ago, managed to pull off something that's close to state-of-the-art. If you're interested in reading further, I'll link to this page in the"
   },
   {
    "name": "Acestep XL tutorial",
@@ -175,7 +4528,7 @@
    "start": 1364,
    "end": 1415,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "New open-source music generator, which is incredibly good. It's called A Step 1.5 XL, and this is a huge upgrade from the previous A Step 1.5, which is already really good. This is basically an AI that can generate a full song. You just need to enter a prompt dictating the style of the song and then add in some lyrics. Now, according to their benchmarks, this even beats other closed models like Udio and Suno. Although, for my initial test, I would say it's like roughly the same level as Suno version 4, not really yet to the level of Suno version 5, but it's getting very close. Anyways, this can fit on consumer devices. It runs incredibly fast. I can generate a full song in less than a minute and it's quite easy to install. I already did a full installation tutorial here, so see this video which I'll link to in the description below if you're interested. All right, next up we have"
   },
   {
    "name": "Numina",
@@ -185,7 +4538,7 @@
    "start": 1415,
    "end": 1496,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This one is called Numina and this helps you generate videos. That's really good at following object counts in your prompt. For example, here if the prompt is two kids playing with a dog and a cat, well, for just the regular 1.2.1, you can see it generated three kids. But, after plugging it through Lumina, you can see that it actually follows the prompt a lot more. It only generates two kids. And then here's another example, four children making two snowmen. After plugging it through Numina, it's able to fix the object counts as specified in the prompt. Then here are some other examples. Now, this isn't just an issue with the older version of One. Even the top models out there like VEO 3.1 and Grok Imagine failed to generate the correct number of objects as specified in the prompt. For example, for VEO 3.1, you can see that it generates four cyclists and a lot more than just three mountain goats. The awesome thing is Numina is model agnostic, so you can plug it into any open source model including 1.2.1. So, here's an example of that as well as 1.2.2. The awesome thing is they've released the code to this already. So, if you scroll up to the top of the page and you click on this code button, here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this page in the description below. Now, around 2 weeks"
   },
   {
    "name": "Rotorquant",
@@ -195,7 +4548,7 @@
    "start": 1496,
    "end": 1626,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google announces a crazy thing called Turbo Quant, which is an AI memory compression algorithm that reduces the storage needed for large language models. So, that means you can fit huge models with smaller memory. It increases processing speeds by up to eight times without losing much accuracy. Now, that was already a huge deal, but this week, we have an open-source option that's even better than Turbo Quant. So, this is called Rotor Quant, and this is also a compression algorithm. Here it says it beats Google's Turbo Quant on every axis, including speed and quality and number of parameters. That's pretty insane. Now, this is quite technical, but I'll try to explain this in simple terms. You see, when a large language model generates text, it stores something called a KV cache, which basically remembers the key and value vectors for every token, so it can remember context. But, that memory grows fast. If your prompt becomes really long, if the context increases, then the KV cache can actually become the main thing eating up your GPU memory, not just the model itself. So, the key idea of Turbo Quant is what if we take these KV vectors and rotate them into a nicer shape, and then compress them? Well, it works really well, but there's one catch. This rotation step is also expensive. It uses a big matrix multiply, which costs a lot of compute. So, this new Rotor Quant asks, \"What if we do the same thing, but way cheaper?\" So, instead of one huge rotation across all dimensions, it breaks the vector into tiny chunks, just groups of three numbers, and rotates each chunk independently using something called these Clifford rotators. And that's the change that makes it so fast. We're talking about taking Turbo Quant, which requires like 16,000 operations per vector, down to around just 200. So, this gives you like over 10 times memory compression, making the decoding like 28% faster, the prefill to 5.3 times faster while using 44 times fewer parameters versus Google's Turbo Quant, which is already really good. So, this is a pretty insane compression algorithm. If you're interested in reading further, I'll link to this page in the description below. Also this"
   },
   {
    "name": "MMPhysVideo",
@@ -205,7 +4558,7 @@
    "start": 1626,
    "end": 1702,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new AI called MM-Fi video, and this is a framework which generates videos that are more physically realistic. The core idea here is simple. Instead of generating video purely from pixels, it teaches the model actual physical understanding of a scene like motion, structure, and how objects interact. Because right now, basically video models only predict the next frame using pixels, and that's why you sometimes get some weird physics. Objects tend to warp or behave in strange ways. But, this framework tries to fix it by adding more signals into the model. So, if you compare this with like other video models like 1-2-1, you can see that this new MM-Fi video does look a lot more physically consistent. So, here's how it works. Think of it as giving the model multiple layers of data or reality. One layer is appearance, another one is for geometry, another one for motion, and so on. And then it trains them together as one system. It converts all of this into one unified format so the diffusion model can actually learn it and get a better understanding of physics. Now, if you scroll up to the top of the page here, it says, \"The code and the data set are coming soon.\" So, it looks like they are planning to fully open source this, which is fantastic. If you're interested in reading further, I'll link to this page in the description below. Also this"
   },
   {
    "name": "Vanast",
@@ -215,7 +4568,7 @@
    "start": 1702,
    "end": 1762,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new virtual try-on tool called VTON, and here's how it works. Here, you can input an image of the person plus the new piece of clothing, and even a pose skeleton video, and it can reconstruct an animation of this person wearing this new clothing like this. Or here's another example. Again, we need to input an image of the person plus the new shirt plus a pose skeleton animation, and here is our final result. Here are some other examples. You can see it's quite good at retaining the facial features as well as the body shape. Now, instead of just upper body clothing, here are some examples of lower body clothing. So, for example, we can get the woman to wear the skirt or get this dude to wear these pants. And again, the consistency is quite good. And then, here are some examples of dress transfer. Here it says the code is coming soon, so hopefully they will stick to their word and open source this. If you're interested in reading further, I'll link to this page in the description below. Also this week, we have a new state-of-the-art image model"
   },
   {
    "name": "Anima v3",
@@ -225,7 +4578,7 @@
    "start": 1762,
    "end": 1826,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, Anima version 3 preview was just released, and if you're looking for a really lightweight and fast model to generate anime images, this is currently the best option to use. This is just a tiny 2 billion parameter model, and it's trained to do really well in generating anime images and other non-photorealistic art styles. In fact, they trained this on like millions of anime images plus also 800,000 non-anime art images. And this understands Danbooru tags very well, like one girl, as well as common quality tags that are used in stable diffusion, like masterpiece, best quality, score nine, score eight, etc. So, if you're interested in generating anime images, this is one of the best and fastest models to use. It's already out on Civitai and ModelScope and other places. And this already works very smoothly in ComfyUI. If you're interested, I'll link to this page in the description below, which contains all the instructions on how to download and set this up in ComfyUI, as well as some guidelines on the right settings to use. Also this"
   },
   {
    "name": "Kimodo",
@@ -235,7 +4588,7 @@
    "start": 1826,
    "end": 1954,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Nvidia releases a really cool tool called Commodo, which stands for kinematic motion diffusion. You know, using this O here is a bit of a stretch, but anyways, this is a tool that generates 3D human and robot motions just with a text prompt. For example, here is a person running forward then leaps over an obstacle. Not just walking, but also like running, dancing, interacting with objects, all complete with proper weight balance and physics. So, for example, here is the robot walking forward and then stumbling, but maintains their balance. Or here's a person casually walking forward then suddenly turns to the right and then walks away very scared. This can even kind of simulate object interaction. So, here's a robot sweeping the floor. And of course, it can also do dancing like this. It can also do various stunts and also various gestures and other stuff. And each sample is different. So, for example, for a person putting an object down on the left, it can generate a variety of different ways to do so. This also gives you precise control. So, you can like drag this body's limbs around to control how exactly that body should move at that specific time frame and position. And so, you can generate a ton of really precise and custom animations like this. Now, of course, the value of this is these videos can then be used to train robots in a virtual simulation before deploying them into the real world. Instead of manually recording demonstrations from a human or a robot, you can now just generate all these animations synthetically. This can then be plugged through NVIDIA's Isaac Sim, which is like a virtual environment that simulates real-world physics, and then the robot can undergo like thousands of rounds of training before being deployed in the real world. The awesome thing is this is open source and they've released the model already. If you click on this code button and you scroll down a bit, notice that they just released the latest version 1.1 Komodo models. And then down here are all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this page in the description below. Also this"
   },
   {
    "name": "SpatialEdit",
@@ -245,7 +4598,7 @@
    "start": 1954,
    "end": 2042,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Spatial Edit, and this allows you to move objects around and also change the view and perspective of a scene. So, here's what the interface looks like. You can like adjust the exact position and angle of the object, such as this dog, plus you can also adjust the camera angle, including the yaw, pitch, and zoom, like this. So, this gives you precise control over the placement of the object and the camera of a photo. Now, Quinn image edit already has a Laura that can do this, but apparently here it says that Spatial Edit outperforms all these other models, including Nano Banana and Seedream and Quinn image edit across all these different benchmarks in terms of like object and camera placement. So, here are some comparisons for reference, and basically on average, Spatial Edit was the only model that was able to handle the task. So, if you're looking for a tool that can precisely move objects or the camera angle, then this is currently the best open-source option to use. The nice thing is they've released everything already, so on this page, it includes all the instructions on how to download and run this on your computer, plus they even released the training data to this. So, this is fully open-source. If I click on the model weights, then this is like 32 GB in size, so you'll need a higher-end GPU to run this. If you're interested in reading further, I'll link to this page in the description below. Next up, this"
   },
   {
    "name": "LPM",
@@ -255,7 +4608,7 @@
    "start": 2042,
    "end": 2340,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, it's called LPM 1.0, and this can generate full conversational avatars in real time. Here are some examples. >> Hello, please introduce yourself. >> Hey there, I'm Olivia Hart. I'm right here with you on this video call, and I'm so excited to chat. I'm all about keeping things warm, fun, and a little playful. Let's dive in and make this our own special moment. >> Cool, let's do a high-five. All right. Let's do it. Get ready. Here comes my hand up to the camera. And high-five. Nice and snappy. Now, this can even do multiple languages. It can also handle singing and other emotions. So, here are some examples. Okay, let's sing a song. >> Amazing how the morning breaks through stained glass windows heaven waits. >> So, this simply takes an audio and an image of the character plus some context and you can basically get that person to speak out that audio. What makes it different is it's not just lip-sync, it's everything. You get facial expressions, eye movements, pauses, hesitation, body language, all the subtle stuff that makes someone feel real in a natural conversation. >> [clears throat] >> So, you can see she doesn't just stay still. She even adjusts the mic. She moves her hands around. This looks so natural and realistic. And this thing can keep going for a really long time. You can even get them to keep talking for beyond 45 minutes. Here's a short example where we just generate a podcast using Notebook LM and then we get two of these characters. Let's get them to narrate this podcast. >> Welcome to the deep dive. So, think about your absolute favorite massive sci-fi blockbuster. >> Oh, yeah. Like the really big one. >> Right, exactly. When we picture, you know, the manufacturing of a dream on that kind of scale, we naturally picture an army. >> Mhm. >> Like hundreds of people swarming a set, these massive practical rigs, rendering farms just humming for months on end to process all the CGI. >> Yeah, and an absolutely massive budget to go with. >> Exactly. A budget of, say, 300 to 500 >> All right, so this can keep going on and on, but as you can see, this is incredibly realistic, even during silent mode when the avatar is just listening, it doesn't just freeze. It keeps some subtle idle motion, just like a real person listening in a conversation. Another huge feature here is the identity consistency over time. Even though this video is like half an hour"
   },
   {
    "name": "FML",
@@ -265,7 +4618,7 @@
    "start": 2340,
    "end": 2446,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Is an AI that can generate floor plans. The project is called Unified Vector Floor Plan Generation, and they basically trained an AI to take a description of a room or building as input, and then it outputs a floor plan image. And it can create floor plans with variable numbers of rooms and doors, which is an improvement over previous methods. The reason they're able to train this is because of a special language called FML. Not this FML, it actually stands for Floor Plan Markup Language. So, think of this as like HTML, but for houses. Instead of pixels, you get structured tags that describe everything in the layout, including rooms, walls, doors, positions, all written in a sequence. And once you represent a floor plan this way, then it becomes a language problem, right? You can easily train an AI to generate this type of output. So, that's what the researchers here did. Now, they've only released a technical paper on this right now. There's no GitHub or anything, so I'm not going to spend too much time on it. If you're interested in reading further, I'll link to this page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
  ]
 }

@@ -5431,5 +5431,251 @@
    "chapter_matched": true,
    "excerpt": "Pretty interesting AI called Map to World. In simple terms, it can generate an entire explorable 3D world from a simple top-down segment map. For example, we could input some segment maps like this, where we can define each colored area with a text prompt. For example, the blue areas would be a spring village, the yellow areas would be a summer village, the green areas would be an autumn village, and pink would be winter. And afterwards, this AI would proceed to generate an entire 3D world given this map. And this is 3D, so you can rotate it like you see below. And indeed, it does segment and create a world based on what was described in the prompt. You can see that different areas on this map correspond to the different seasons. Or here's another example where the blue areas would be a contemporary city with glass skyscrapers, the yellow areas would be historic ancient Rome with yellow stone architecture, and then green would be a futuristic solar punk city. So after plugging it through this AI, again it's able to generate an entire 3D world based on the segment map. And here's what it looks like. Indeed, you can see it clearly segmented into an area that's contemporary city, another area that's ancient Rome, and the other area which is like solar punk futuristic city. You can also control the scale and also the size of the buildings for your generation. So a pretty interesting idea. Here it says the code is coming soon, so hopefully they will open source this. For now, if you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797780969,
+  "results": [
+   {
+    "does": "Reconstructs complete 3D multi-object scenes from sparse RGB-D images using generative priors.",
+    "said": "Shows it segments objects and generates full 3D shapes even when heavily occluded by other items.",
+    "category": "3D",
+    "tags": [
+     "3d-reconstruction",
+     "rgb-d",
+     "sparse-data",
+     "multi-object",
+     "scene-generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates high-resolution images with accurate text rendering and complex infographic layouts.",
+    "said": "Says it shines in text rendering and poster creation, producing photorealistic 2K images with accurate typography.",
+    "category": "Image",
+    "tags": [
+     "image-generation",
+     "text-rendering",
+     "infographic",
+     "photorealistic",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates videos with intrinsic features like albedo, irradiance, normals, and alpha channels.",
+    "said": "Shows it can output base color, lighting, surface orientation, and separate foreground from background.",
+    "category": "Video",
+    "tags": [
+     "video-generation",
+     "albedo",
+     "lighting",
+     "alpha-channel",
+     "multimodal"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Accelerates Gemma 4 inference by predicting multiple tokens simultaneously to reduce latency.",
+    "said": "Says MTP drafters solve memory bottlenecks by letting the GPU process multiple words at once instead of one by one.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "inference",
+     "multi-token",
+     "gemma",
+     "speed-up"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Evaluates if LLMs can rebuild entire programs from scratch given only a binary and documentation.",
+    "said": "Shows the benchmark forces agents to act as software architects without decompiling or using the internet.",
+    "category": "Coding",
+    "tags": [
+     "code-generation",
+     "benchmark",
+     "reverse-engineering",
+     "software-architecture",
+     "binary-analysis"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Provides open-source 3D action reasoning for real-world robot manipulation tasks.",
+    "said": "Says version 2 is 37x faster than the original, enabling bimanual tasks like folding towels in milliseconds.",
+    "category": "Robotics",
+    "tags": [
+     "robotics",
+     "3d-action",
+     "manipulation",
+     "open-source",
+     "bimanual"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates physics-grounded 3D assets with functional properties for virtual worlds and simulations.",
+    "said": "Shows it creates objects that know their parts and movement, unlike static geometry generators.",
+    "category": "3D",
+    "tags": [
+     "3d-generation",
+     "physics",
+     "virtual-worlds",
+     "simulation",
+     "interactive"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Enables real-time conversational voice, translation, and transcription via OpenAI API.",
+    "said": "Says GPT Realtime 2 offers enhanced reasoning and natural sound for live conversations.",
+    "category": "Voice & Speech",
+    "tags": [
+     "voice-model",
+     "realtime",
+     "translation",
+     "transcription",
+     "conversational"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Foundation model enabling human-level physical manipulation and complex robotic tasks.",
+    "said": "Shows demos of robots cooking meals, doing lab experiments, and playing the piano.",
+    "category": "Robotics",
+    "tags": [
+     "robotics",
+     "manipulation",
+     "foundation-model",
+     "physical-ai",
+     "complex-tasks"
+    ],
+    "access": "waitlist"
+   },
+   {
+    "does": "Coding agent that evolves algorithms to solve problems in genomics, physics, and infrastructure.",
+    "said": "Says it invented better algorithms for DNA sequencing, reducing variant detection errors by 30%.",
+    "category": "Coding",
+    "tags": [
+     "coding-agent",
+     "algorithm-evolution",
+     "genomics",
+     "deepmind",
+     "optimization"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates high-quality, consistent character videos up to 30 seconds with native sound.",
+    "said": "Shows strong character consistency and emotion conveyance in multi-shot 1080p video generation.",
+    "category": "Video",
+    "tags": [
+     "video-generation",
+     "character-consistency",
+     "emotion",
+     "native-sound",
+     "high-quality"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Small 8B MoE model trained on AMD hardware for complex reasoning and coding.",
+    "said": "Says it punches above its weight, performing nearly as well as models 40-80x larger in parameters.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "amd-training",
+     "reasoning",
+     "small-model",
+     "moe"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "An AI co-scientist system connecting reasoning with physical lab equipment and XR smart glasses.",
+    "said": "Shows how LabOS connects AI reasoning with physical lab equipment to guide experiments from idea to action. It pairs with XR smart glasses to understand lab protocols and visual input.",
+    "category": "Other",
+    "tags": [
+     "lab-automation",
+     "xr-glasses",
+     "scientific-ai",
+     "robotics",
+     "experiment-planning",
+     "hardware-integration"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A framework for creating photorealistic, relightable, and expressive full-body human avatars.",
+    "said": "Shows how D-Rex turns flat avatars into photorealistic humans with realistic lighting and free-viewpoint rendering. It handles complex geometry and material separation for animation.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "avatar-generation",
+     "relighting",
+     "full-body",
+     "photorealistic",
+     "3d-animation",
+     "virtual-actor"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Sparse data structures and GPU kernels to make LLMs faster and lighter without reducing model size.",
+    "said": "Says that modern GPUs waste compute on zero values, so TwELL computes only relevant parts. It works with NVIDIA to optimize inference and training efficiency.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm-optimization",
+     "sparse-computation",
+     "gpu-kernels",
+     "inference-speed",
+     "nvidia",
+     "model-efficiency"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An efficient image-to-video model generating high-resolution 2K video with minimal GPU time.",
+    "said": "Shows SwiftI2V turning a single image into an 81-frame 2K video on a single RTX 4090. It avoids upscaling artifacts by generating high resolution directly.",
+    "category": "Video",
+    "tags": [
+     "image-to-video",
+     "high-resolution",
+     "2k-video",
+     "efficiency",
+     "rtx-4090",
+     "segment-wise-generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A continuous-time diffusion distillation method enabling high-fidelity few-step text-to-image generation.",
+    "said": "Shows CDM reducing diffusion steps from 20-50 to just four while maintaining quality. It speeds up Stable Diffusion 3 by five times using Alibaba's research.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "diffusion",
+     "few-steps",
+     "image-generation",
+     "alibaba",
+     "stable-diffusion"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A system generating explorable 3D worlds conditioned on top-down segment maps and text prompts.",
+    "said": "Shows Map2World creating a full 3D world from colored segment maps representing different seasons. It allows rotating and exploring the generated environment.",
+    "category": "3D",
+    "tags": [
+     "3d-generation",
+     "segment-map",
+     "world-generation",
+     "text-to-3d",
+     "explorable-environment",
+     "simulation"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

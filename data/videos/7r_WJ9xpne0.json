@@ -5108,5 +5108,231 @@
    "chapter_matched": true,
    "excerpt": "Also this week, xAI quietly dropped their latest model, Grok 4.3 beta. Now, they designed this to be a general-purpose assistant with better reasoning, faster responses, and way more reliable outputs. It has access to a sandbox computer, so it can write and run code and work with multiple folders and files at once. For example, you can get it to create a PowerPoint presentation like this, or it can also work with PDFs or spreadsheets like this. So, a lot more agentic capabilities with different tool usage compared to the previous Grok. However, if you look at this leaderboard by Artificial Analysis, while it does outperform the previous Grok 4.2, it's not as performant as even the top open-source models out there like Kimiko 2.6 or Mimo by Xiaomi. And it's still quite behind the top closed models out there, with the leader being GPT 5.5. However, price-wise, it is quite competitive. It's around the same cost as the top open models out there and way cheaper than the top closed models out there. In terms of performance, quite a mediocre model, not really state-of-the-art, which is why I didn't do a full video on it. But, if you are interested in reading more, I will link to this main release page in the description below. Also this week,"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797781559,
+  "results": [
+   {
+    "does": "Detects cut points and transition types in videos using a transformer-based model.",
+    "said": "Shows it can identify hard cuts, dissolves, fades, and cross zooms with high precision. The YouTuber notes it processes 2.5 million raw videos and 300k synthetic ones for training, making it ideal for precise timestamp detection in long videos.",
+    "category": "Productivity",
+    "tags": [
+     "video-editing",
+     "shot-detection",
+     "transition-analysis",
+     "automated-cropping",
+     "timeline-marking",
+     "computer-vision"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates high-quality AI videos from text prompts or reference images.",
+    "said": "Says it ranks #1 on independent leaderboards for text-to-video but the YouTuber was disappointed with the actual output quality compared to expectations. Users get free credits upon signing up on the official website.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "image-to-video",
+     "video-generation",
+     "prompt-engineering",
+     "creative-content",
+     "advertising"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Converts regular videos into clean animation-ready skeletons for 3D character motion capture.",
+    "said": "Shows it works across different skeletons including humans, animals, and fictional creatures. The YouTuber explains it avoids the two-step process of older systems by directly outputting rotatable joint data.",
+    "category": "3D",
+    "tags": [
+     "motion-capture",
+     "skeleton-extraction",
+     "animation",
+     "video-to-3d",
+     "rigging",
+     "character-animation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A highly efficient large language model optimized for running on consumer hardware.",
+    "said": "Says it has 107B parameters but only activates 7.4B during inference, making it cheap and fast. The YouTuber notes it is competitive on benchmarks but the evaluation data appears cherry-picked.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "text-generation",
+     "efficient-model",
+     "inference-optimization",
+     "agentic-ai",
+     "alibaba"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates anime-style images with high consistency and range using a fine-tuned model.",
+    "said": "Shows examples of complex anime art generated with great consistency. The YouTuber highlights its small 6B parameter size and an even smaller 6GB FP8 version that fits on most consumer GPUs.",
+    "category": "Image",
+    "tags": [
+     "anime-generation",
+     "image-generation",
+     "style-transfer",
+     "open-source",
+     "text-to-image",
+     "consistency"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Collaborates AI agents in latent space to refine answers through recursive thought loops.",
+    "said": "Says it replaces inefficient text-based communication with direct latent space collaboration. The YouTuber explains this reduces token usage and speeds up collaboration by looping thoughts internally.",
+    "category": "Agents & Automation",
+    "tags": [
+     "multi-agent",
+     "recursive-thinking",
+     "collaboration",
+     "latent-space",
+     "automation",
+     "reasoning"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Reshoots videos by synthesizing dynamic scenes from novel camera trajectories using 4D point clouds.",
+    "said": "Shows it can reshoot a scene with any camera movement while maintaining character consistency. The YouTuber demonstrates zoom parallax effects and compares it favorably to other 4D generators.",
+    "category": "Video",
+    "tags": [
+     "video-reshooting",
+     "4d-scene",
+     "point-cloud",
+     "camera-tracing",
+     "scene-recomposition",
+     "dynamic-expansion"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates and edits images using native pixel embeddings without separate vision encoders.",
+    "said": "Shows it handles complex prompts and renders text well, but the YouTuber finds it less impressive than Nano Banana or GPT Image 2. It also supports style transfer like turning images into Lego or Van Gogh styles.",
+    "category": "Image",
+    "tags": [
+     "image-generation",
+     "image-editing",
+     "pixel-embedding",
+     "style-transfer",
+     "text-rendering",
+     "meta-ai"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Reconstructs high-quality 3D point clouds from sparse and inconsistent photo inputs.",
+    "said": "Shows it can handle casual, non-aligned photos to create coherent 3D models. The YouTuber emphasizes its ability to process over 200 frames and fix the sparsity issues that plague traditional methods.",
+    "category": "3D",
+    "tags": [
+     "3d-reconstruction",
+     "point-cloud",
+     "photogrammetry",
+     "sparse-view",
+     "video-diffusion",
+     "scene-scanning"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Transforms research papers into machine-executable structured knowledge packages for agents.",
+    "said": "Says it converts narrative PDFs into programmable artifacts, allowing AI to act on research. The YouTuber discusses the future of AI-written and AI-read papers, noting current research is flattened into clean stories.",
+    "category": "Research & Science",
+    "tags": [
+     "research-ai",
+     "paper-analysis",
+     "knowledge-graph",
+     "agent-action",
+     "scientific-computation",
+     "automation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A unified multimodal model that understands, reasons, and generates images end-to-end.",
+    "said": "Shows it can handle complex images with text and multiple panels seamlessly. The YouTuber praises its ability to render posters and Chinese text accurately, calling it a full paradigm shift.",
+    "category": "LLM & Chat",
+    "tags": [
+     "multimodal",
+     "image-generation",
+     "unified-model",
+     "reasoning",
+     "text-rendering",
+     "neo-unify"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A single efficient open model that processes video, audio, images, and text together.",
+    "said": "Shows it handles multi-modal inputs in one loop for consistent context. The YouTuber explains its 30B parameter mix-of-experts architecture where only 3B are active, making it fast and strong for agentic reasoning.",
+    "category": "LLM & Chat",
+    "tags": [
+     "multimodal",
+     "agent-reasoning",
+     "video-audio",
+     "efficient-model",
+     "nvidia",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Claude connectors allow the model to operate directly inside creative software like Adobe, Blender, and music tools.",
+    "said": "Shows how to prompt Claude to create designs within Adobe Creative Cloud and debug 3D scenes in Blender. Verdict: Enables direct workflow integration without switching apps.",
+    "category": "Productivity",
+    "tags": [
+     "llm",
+     "creative-workflow",
+     "software-integration",
+     "3d",
+     "design"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Moonlake's 3D agent acts inside Blender to build and modify scenes iteratively based on natural language goals.",
+    "said": "Shows an agent clicking around in Blender to add objects and adjust lighting. Verdict: Shifts AI from generating assets to performing complex tasks within real tools.",
+    "category": "3D",
+    "tags": [
+     "3d",
+     "blender",
+     "agent",
+     "world-model",
+     "robotics"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Talkie is a vintage language model trained only on historical data up to 1930, simulating pre-internet conversation.",
+    "said": "Shows a demo of talking to a model with no knowledge of modern tech. Verdict: Useful for historical research but lacks current information.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "vintage",
+     "history",
+     "language-model",
+     "chat"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Grok 4.3 is a general-purpose assistant with sandboxed code execution and improved reasoning capabilities.",
+    "said": "Shows the model creating PowerPoint presentations and working with PDFs. Verdict: Offers better agentic tool usage but lags behind top open-source models on benchmarks.",
+    "category": "Productivity",
+    "tags": [
+     "llm",
+     "code-execution",
+     "agent",
+     "presentation",
+     "reasoning"
+    ],
+    "access": "paid"
+   }
+  ]
+ }
 }

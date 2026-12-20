@@ -3423,5 +3423,39 @@
    "chapter_matched": false,
    "excerpt": "A new paper just dropped and it's about this new AI model called Mammal. And this can completely transform biosciences and medicine. It could potentially come up with a ton of new cures for diseases like cancer and this can make drug discovery way faster and cheaper and more accurate. This could also lead to personalized medicine and beyond. Now this paper is super technical and jam- packed with details. So in this video I'm going to break it down into simple terms so it's easy for anyone to understand. Let's jump right in. Now to understand why this paper is such a big deal, it's helpful to first start with the problems of medicine and drug design today. Imagine spending 10 years and a billion dollars building something and there's a 90% chance it just doesn't work. 90% That's the failure rate of new drugs. From the moment scientists come up with a promising new medicine to the moment it goes through clinical trials, roughly 90% don't make it through approval. That's kind of insane when you think about it. We've already sequenced the human genome, we have smartphones, we have AI that can predict protein structures or even understand DNA. We have so much amazing technology, yet when it comes to actually making new"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797780365,
+  "results": [
+   {
+    "does": "A YouTube channel newsletter subscription link for weekly AI news updates.",
+    "said": "Shows the video title and link for a related AI tools video. Says the YouTuber encourages viewers to subscribe to their free weekly newsletter to stay updated.",
+    "category": "Other",
+    "tags": [
+     "newsletter",
+     "ai-news",
+     "subscription",
+     "youtube",
+     "weekly-update",
+     "content-aggregation"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "A multimodal AI model for integrating biomedical data to accelerate drug discovery.",
+    "said": "Says the MAMMAL model can transform biosciences by making drug discovery faster, cheaper, and more accurate for diseases like cancer. Shows the Nature paper link and explains the model's ability to handle heterogeneous biological datasets.",
+    "category": "Research & Science",
+    "tags": [
+     "drug-discovery",
+     "biomedical-ai",
+     "multimodal",
+     "molecular-modeling",
+     "pharmacology",
+     "personalized-medicine"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

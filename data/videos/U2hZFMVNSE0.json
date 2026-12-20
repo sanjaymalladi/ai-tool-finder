@@ -79,18 +79,3543 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/U2hZFMVNSE0/hqdefault.jpg",
  "view_count": 342044,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "Today, AI can answer almost any question"
+  ],
+  [
+   2.6,
+   "you throw at it. It can write poems,"
+  ],
+  [
+   4.6,
+   "essays, or even generate a full research"
+  ],
+  [
+   7.0,
+   "report for you in seconds. This seems"
+  ],
+  [
+   9.3,
+   "way too good to be true. Have you ever"
+  ],
+  [
+   11.0,
+   "paused and wondered, how exactly does"
+  ],
+  [
+   13.0,
+   "this work? What crazy stuff is going on"
+  ],
+  [
+   15.3,
+   "under the hood to make this happen?"
+  ],
+  [
+   17.0,
+   "Today, we're going to break this all"
+  ],
+  [
+   18.5,
+   "down. We're going to go over how modern"
+  ],
+  [
+   20.5,
+   "AI models like GPT, Gemini, Deep Seek,"
+  ],
+  [
+   23.8,
+   "and others actually work. We're going to"
+  ],
+  [
+   25.7,
+   "go deep into the technical details, but"
+  ],
+  [
+   28.0,
+   "don't worry, I'm going to explain this"
+  ],
+  [
+   29.5,
+   "in simple terms so that anyone can"
+  ],
+  [
+   31.3,
+   "understand. You see, the foundation"
+  ],
+  [
+   33.2,
+   "behind all these models is the"
+  ],
+  [
+   34.8,
+   "Transformer architecture, which was"
+  ],
+  [
+   36.6,
+   "first introduced in this legendary paper"
+  ],
+  [
+   39.2,
+   "called Attention is All You Need by"
+  ],
+  [
+   41.6,
+   "Google DeepMind. And the architecture"
+  ],
+  [
+   43.5,
+   "used by most AI models today is nearly"
+  ],
+  [
+   45.8,
+   "identical to this original paper. Yes,"
+  ],
+  [
+   48.4,
+   "the models have gotten much larger,"
+  ],
+  [
+   49.8,
+   "they've been trained on way more data,"
+  ],
+  [
+   51.4,
+   "and researchers have made various"
+  ],
+  [
+   53.0,
+   "improvements along the way to make them"
+  ],
+  [
+   55.2,
+   "better, but the fundamental structure is"
+  ],
+  [
+   57.6,
+   "still the same. Note that for the"
+  ],
+  [
+   59.4,
+   "original Transformer model, it had two"
+  ],
+  [
+   62.2,
+   "halves, an encoder and a decoder. Think"
+  ],
+  [
+   65.3,
+   "of it like a translator sitting between"
+  ],
+  [
+   67.7,
+   "two people who speak different"
+  ],
+  [
+   69.2,
+   "languages. Now, this setup was"
+  ],
+  [
+   71.3,
+   "originally meant for translation, but it"
+  ],
+  [
+   73.1,
+   "turns out that for chatbots like GPT and"
+  ],
+  [
+   75.9,
+   "Gemini, we don't actually need this"
+  ],
+  [
+   78.1,
+   "encoder component. So, we can simplify"
+  ],
+  [
+   80.6,
+   "it to look like this. And that's what"
+  ],
+  [
+   82.6,
+   "we're going to go over in this video."
+  ],
+  [
+   84.4,
+   "We're going to go over how a"
+  ],
+  [
+   85.7,
+   "decoder-only Transformer works. First,"
+  ],
+  [
+   88.9,
+   "let me give you a high-level on how this"
+  ],
+  [
+   91.1,
+   "works. This Transformer is basically"
+  ],
+  [
+   93.6,
+   "given a sentence fragment, which is"
+  ],
+  [
+   95.3,
+   "broken down into data that flows through"
+  ],
+  [
+   97.7,
+   "the Transformer. At the end, it spits"
+  ],
+  [
+   99.4,
+   "out the next most probable word. This"
+  ],
+  [
+   101.6,
+   "word gets added back to the original"
+  ],
+  [
+   103.6,
+   "sentence, and then that process repeats"
+  ],
+  [
+   105.8,
+   "again and again. It spits out the next"
+  ],
+  [
+   108.0,
+   "most probable word one at a time until"
+  ],
+  [
+   110.2,
+   "it finishes its response. You might be"
+  ],
+  [
+   112.2,
+   "thinking, that's way too simple. How can"
+  ],
+  [
+   114.6,
+   "this model that just predicts the next"
+  ],
+  [
+   116.5,
+   "most likely word be able to write a full"
+  ],
+  [
+   119.3,
+   "detailed essay or a medical report for"
+  ],
+  [
+   122.2,
+   "me? But as crazy and bizarre as it"
+  ],
+  [
+   124.4,
+   "sounds, that's exactly how it works. All"
+  ],
+  [
+   126.9,
+   "right, let's get into the real stuff."
+  ],
+  [
+   128.7,
+   "I'm going to walk you through this"
+  ],
+  [
+   130.2,
+   "entire architecture piece by piece. It"
+  ],
+  [
+   133.3,
+   "sounds intimidating, but I promise each"
+  ],
+  [
+   135.1,
+   "part is surprisingly intuitive once you"
+  ],
+  [
+   137.7,
+   "understand it. Let's start from the"
+  ],
+  [
+   139.5,
+   "beginning. What happens if you feed the"
+  ],
+  [
+   141.8,
+   "sentence fragment I go to work by"
+  ],
+  [
+   144.1,
+   "through this Transformer model? First,"
+  ],
+  [
+   146.2,
+   "the model can't actually read English or"
+  ],
+  [
+   148.7,
+   "any language. It only understands"
+  ],
+  [
+   150.6,
+   "numbers. So, we need a way to turn the"
+  ],
+  [
+   153.0,
+   "text into numbers that the AI model"
+  ],
+  [
+   155.1,
+   "actually understands. And this process"
+  ],
+  [
+   157.3,
+   "is called tokenization. Now, if you"
+  ],
+  [
+   159.6,
+   "needed to think of a way to do this, how"
+  ],
+  [
+   161.5,
+   "would you do so? One way would be to"
+  ],
+  [
+   163.4,
+   "just take each word separately in your"
+  ],
+  [
+   165.6,
+   "vocabulary and give that a number. So,"
+  ],
+  [
+   167.7,
+   "for example, for the sentence he is"
+  ],
+  [
+   169.7,
+   "unhappy with the redesign, each unique"
+  ],
+  [
+   171.8,
+   "word would have a labeled number. Plus,"
+  ],
+  [
+   174.1,
+   "each space and each punctuation would"
+  ],
+  [
+   175.9,
+   "also have a number. However, the problem"
+  ],
+  [
+   178.0,
+   "with this is if we label each unique"
+  ],
+  [
+   180.4,
+   "word in the English language, including"
+  ],
+  [
+   182.4,
+   "conjugations, tenses, etc., it would be"
+  ],
+  [
+   185.4,
+   "enormous. That's a ridiculous amount of"
+  ],
+  [
+   188.1,
+   "labels needed, and it's very"
+  ],
+  [
+   189.9,
+   "inefficient. Now, conversely, you can"
+  ],
+  [
+   191.9,
+   "also take just each letter of the"
+  ],
+  [
+   194.0,
+   "alphabet and assign a token. In that"
+  ],
+  [
+   196.2,
+   "case, the data or vocabulary that we"
+  ],
+  [
+   198.2,
+   "need to work with is super small. It's"
+  ],
+  [
+   200.3,
+   "just 26 labels corresponding to the 26"
+  ],
+  [
+   203.2,
+   "letters, plus spaces and other"
+  ],
+  [
+   205.2,
+   "punctuation marks. However, the problem"
+  ],
+  [
+   207.2,
+   "with doing this is you lose the semantic"
+  ],
+  [
+   209.8,
+   "meaning of the words. Each letter by"
+  ],
+  [
+   212.0,
+   "itself doesn't really have any meaning."
+  ],
+  [
+   214.6,
+   "It's like if you tried to read a book,"
+  ],
+  [
+   216.0,
+   "but each letter at a time, it doesn't"
+  ],
+  [
+   218.1,
+   "make much sense. It's the combination of"
+  ],
+  [
+   220.2,
+   "letters, which become words, that give"
+  ],
+  [
+   222.2,
+   "meaning to a sentence. So, this method"
+  ],
+  [
+   224.6,
+   "of tokenizing each letter also doesn't"
+  ],
+  [
+   227.4,
+   "really work well. It turns out the ideal"
+  ],
+  [
+   229.9,
+   "approach is actually somewhere in"
+  ],
+  [
+   231.6,
+   "between, where we don't label all the"
+  ],
+  [
+   233.7,
+   "possible words in the English"
+  ],
+  [
+   235.1,
+   "vocabulary, nor do we separate each"
+  ],
+  [
+   237.2,
+   "individual letter. But instead, we"
+  ],
+  [
+   238.8,
+   "separate words into meaningful subparts."
+  ],
+  [
+   241.8,
+   "Going back to our sentence here, for"
+  ],
+  [
+   243.3,
+   "example, unhappy might get broken down"
+  ],
+  [
+   245.6,
+   "into un and happy, and redesign would be"
+  ],
+  [
+   248.0,
+   "separated into re and design. So, it"
+  ],
+  [
+   250.2,
+   "kind of learns common prefixes,"
+  ],
+  [
+   252.2,
+   "suffixes, and root parts of words. And"
+  ],
+  [
+   254.6,
+   "this actually does a couple of amazing"
+  ],
+  [
+   256.6,
+   "things. First, it keeps the vocabulary"
+  ],
+  [
+   258.5,
+   "size manageable, much smaller than"
+  ],
+  [
+   260.9,
+   "assigning a label to each unique word."
+  ],
+  [
+   263.2,
+   "Second, it handles unknown words really"
+  ],
+  [
+   265.9,
+   "gracefully. If the AI gets a brand new"
+  ],
+  [
+   268.0,
+   "word it has never seen before, say"
+  ],
+  [
+   270.2,
+   "webinarification, instead of just saying"
+  ],
+  [
+   272.8,
+   "I don't know, it would break this down"
+  ],
+  [
+   274.4,
+   "into webinar and ification. And it can"
+  ],
+  [
+   277.1,
+   "use its understanding of those parts to"
+  ],
+  [
+   279.7,
+   "guess the meaning. So, this way it can"
+  ],
+  [
+   281.7,
+   "sort of handle novelty and words it has"
+  ],
+  [
+   284.1,
+   "never seen before. This makes AI much"
+  ],
+  [
+   286.2,
+   "more adaptable to new words, slang, and"
+  ],
+  [
+   288.7,
+   "typos. And often, these subwords capture"
+  ],
+  [
+   291.7,
+   "meaning better than just the whole word"
+  ],
+  [
+   293.8,
+   "or single letters. For example, after"
+  ],
+  [
+   295.9,
+   "training, it would understand that un"
+  ],
+  [
+   297.8,
+   "often means negation, and re often means"
+  ],
+  [
+   300.5,
+   "doing something again. All right, so"
+  ],
+  [
+   302.4,
+   "after this tokenization step, the AI can"
+  ],
+  [
+   305.1,
+   "identify each word or subword by a"
+  ],
+  [
+   307.6,
+   "token, but it still doesn't know the"
+  ],
+  [
+   309.6,
+   "meaning of each word. How do we give"
+  ],
+  [
+   311.6,
+   "these numerical tokens a deeper meaning?"
+  ],
+  [
+   314.1,
+   "We need a way to represent these words"
+  ],
+  [
+   315.9,
+   "with numbers, but it needs to actually"
+  ],
+  [
+   318.2,
+   "capture meaning, semantic relationships,"
+  ],
+  [
+   320.8,
+   "and how words relate to each other."
+  ],
+  [
+   323.0,
+   "Well, this brings us to the input"
+  ],
+  [
+   325.3,
+   "embedding step here. The model converts"
+  ],
+  [
+   327.5,
+   "each token ID into a much bigger vector,"
+  ],
+  [
+   331.2,
+   "or basically a long list of numbers. In"
+  ],
+  [
+   333.5,
+   "my demo here, for simplicity, note that"
+  ],
+  [
+   335.4,
+   "I'm ignoring spaces just so it doesn't"
+  ],
+  [
+   337.5,
+   "become too messy. But in reality, you"
+  ],
+  [
+   339.4,
+   "also need to account for spaces and"
+  ],
+  [
+   341.0,
+   "punctuation as well. Now, in my demo"
+  ],
+  [
+   343.0,
+   "here, the vector length is 10. In other"
+  ],
+  [
+   345.3,
+   "words, there are 10 numbers in each"
+  ],
+  [
+   347.3,
+   "list. But in real AI models, these"
+  ],
+  [
+   349.4,
+   "vectors are crazy long. For example, for"
+  ],
+  [
+   351.7,
+   "GPT-3, there are 12,288"
+  ],
+  [
+   355.7,
+   "numbers for each vector. I'm sure the"
+  ],
+  [
+   357.9,
+   "later versions of GPT would have even"
+  ],
+  [
+   360.0,
+   "more numbers. You can think of each"
+  ],
+  [
+   361.7,
+   "vector as like giving each word"
+  ],
+  [
+   364.0,
+   "coordinates in a high-dimension space,"
+  ],
+  [
+   366.4,
+   "like a map with hundreds of dimensions"
+  ],
+  [
+   368.3,
+   "instead of just two or three. And the"
+  ],
+  [
+   370.0,
+   "key here is that words with similar"
+  ],
+  [
+   372.4,
+   "meanings end up being closer in this"
+  ],
+  [
+   374.6,
+   "multi-dimensional space. For example,"
+  ],
+  [
+   376.8,
+   "let's take the words man, woman, boy,"
+  ],
+  [
+   379.1,
+   "and girl. Let's say they have vectors"
+  ],
+  [
+   381.3,
+   "like this. You can think of each number"
+  ],
+  [
+   383.5,
+   "as one dimension that represents a"
+  ],
+  [
+   385.4,
+   "concept. For example, the first number"
+  ],
+  [
+   387.6,
+   "in the vector could represent gender."
+  ],
+  [
+   389.5,
+   "So, here you can see that man and boy"
+  ],
+  [
+   391.4,
+   "are close together, whereas woman and"
+  ],
+  [
+   393.4,
+   "girl are at the opposite end. Or, the"
+  ],
+  [
+   395.5,
+   "second number might represent the age"
+  ],
+  [
+   397.7,
+   "dimension, in which case man and woman"
+  ],
+  [
+   399.9,
+   "would be close together, and boy and"
+  ],
+  [
+   401.4,
+   "girl would be closer together at the"
+  ],
+  [
+   403.3,
+   "other end because they are younger. At"
+  ],
+  [
+   405.3,
+   "least conceptually, that's how you can"
+  ],
+  [
+   407.3,
+   "kind of think of this. Next, you might"
+  ],
+  [
+   408.8,
+   "be wondering, how do we figure these"
+  ],
+  [
+   410.4,
+   "numbers out? Well, actually, we don't."
+  ],
+  [
+   412.8,
+   "The model learns these values during"
+  ],
+  [
+   415.1,
+   "training. I'll talk more about training"
+  ],
+  [
+   417.0,
+   "later in the video. But now, let's"
+  ],
+  [
+   418.8,
+   "assume that we already have a fully"
+  ],
+  [
+   420.6,
+   "trained model where the numbers of these"
+  ],
+  [
+   423.0,
+   "vectors are already optimized. All"
+  ],
+  [
+   424.9,
+   "right, so going back to our input"
+  ],
+  [
+   426.7,
+   "sentence I go to work by, it gets"
+  ],
+  [
+   428.8,
+   "converted into these embedding vectors"
+  ],
+  [
+   431.1,
+   "that capture the meaning of each word."
+  ],
+  [
+   433.7,
+   "That's this part here. But that's not"
+  ],
+  [
+   436.1,
+   "enough. There's a subtle but crucial"
+  ],
+  [
+   437.8,
+   "problem. Unlike your brain, which"
+  ],
+  [
+   439.9,
+   "naturally reads words left to right, the"
+  ],
+  [
+   442.4,
+   "Transformer processes all words"
+  ],
+  [
+   444.7,
+   "simultaneously. It sees the whole"
+  ],
+  [
+   446.6,
+   "sentence at once, which is great for"
+  ],
+  [
+   448.4,
+   "speed, but it means the model has no"
+  ],
+  [
+   450.6,
+   "idea what order the words are in. For"
+  ],
+  [
+   453.0,
+   "the sentences The dog bit the cat and"
+  ],
+  [
+   455.4,
+   "The cat bit the dog, to us these are"
+  ],
+  [
+   457.5,
+   "obviously different things, but to the"
+  ],
+  [
+   459.7,
+   "Transformer, they would look identical"
+  ],
+  [
+   461.9,
+   "unless there's some way to give it the"
+  ],
+  [
+   464.0,
+   "position of each word. And this brings"
+  ],
+  [
+   466.1,
+   "us to the next step, which is positional"
+  ],
+  [
+   468.3,
+   "encoding. Going back to our sentence I"
+  ],
+  [
+   470.4,
+   "go to work by, we need a way to add the"
+  ],
+  [
+   472.8,
+   "position of each word, 0 1 2 3 4, to"
+  ],
+  [
+   476.3,
+   "each vector. But here's an important"
+  ],
+  [
+   478.3,
+   "thing you need to remember. We can't"
+  ],
+  [
+   479.8,
+   "just add a single number, 1 2 3 or 4, to"
+  ],
+  [
+   482.6,
+   "each vector. We need a way to represent"
+  ],
+  [
+   485.3,
+   "0 1 2 3 4 as a list of numbers of the"
+  ],
+  [
+   488.2,
+   "same size, in our case, 10 numbers, to"
+  ],
+  [
+   490.7,
+   "add them to our existing embeddings."
+  ],
+  [
+   493.0,
+   "Now, the original Transformer paper"
+  ],
+  [
+   495.2,
+   "solved this using sine and cosine waves,"
+  ],
+  [
+   498.0,
+   "which was quite genius. If you're"
+  ],
+  [
+   499.6,
+   "curious, here's the original formula."
+  ],
+  [
+   501.8,
+   "And I know it sounds random, but it"
+  ],
+  [
+   503.5,
+   "turns out that if you use alternating"
+  ],
+  [
+   505.2,
+   "sine and cosine functions at different"
+  ],
+  [
+   507.4,
+   "frequencies, you get a unique list of"
+  ],
+  [
+   509.7,
+   "numbers at every position. No two"
+  ],
+  [
+   511.9,
+   "positions ever produce the same"
+  ],
+  [
+   514.0,
+   "combination. So, zero would look like"
+  ],
+  [
+   516.1,
+   "this, one would look like this, two"
+  ],
+  [
+   518.2,
+   "would look like this, and so on. Each"
+  ],
+  [
+   520.0,
+   "number can be turned into a unique"
+  ],
+  [
+   521.9,
+   "pattern of numbers, just like a"
+  ],
+  [
+   523.7,
+   "fingerprint. Now, for our example, since"
+  ],
+  [
+   525.6,
+   "our vector length is only 10, we only"
+  ],
+  [
+   527.5,
+   "need to use the first 10 numbers here."
+  ],
+  [
+   529.4,
+   "So, after applying this positional"
+  ],
+  [
+   531.6,
+   "encoding formula, the positions of 0 1 2"
+  ],
+  [
+   534.2,
+   "3 4 would look like this. And we just"
+  ],
+  [
+   536.7,
+   "need to simply add these to our original"
+  ],
+  [
+   539.2,
+   "embeddings to get a new vector. Now,"
+  ],
+  [
+   541.8,
+   "these new numbers basically store"
+  ],
+  [
+   543.9,
+   "information about not only the meaning"
+  ],
+  [
+   546.0,
+   "of each word, but also its position in"
+  ],
+  [
+   548.3,
+   "the sentence. And that sums up the"
+  ],
+  [
+   550.2,
+   "positional encoding step here."
+  ],
+  [
+   552.5,
+   "Afterwards, we can finally plug the data"
+  ],
+  [
+   554.8,
+   "into this Transformer. All right, so the"
+  ],
+  [
+   557.5,
+   "next component is called masked"
+  ],
+  [
+   559.4,
+   "multi-head attention. The job of this is"
+  ],
+  [
+   562.0,
+   "to build a deeper understanding of the"
+  ],
+  [
+   564.3,
+   "sentence. This part is like the most"
+  ],
+  [
+   566.2,
+   "important idea in the entire Transformer"
+  ],
+  [
+   568.9,
+   "architecture. It figures out which words"
+  ],
+  [
+   571.0,
+   "in the sentence are most important to"
+  ],
+  [
+   572.9,
+   "each other. In other words, it tries to"
+  ],
+  [
+   574.3,
+   "understand context. For example, if you"
+  ],
+  [
+   576.6,
+   "take the sentence The cat didn't cross"
+  ],
+  [
+   578.8,
+   "the street because it was too tired, it"
+  ],
+  [
+   581.0,
+   "could refer to the street or the cat."
+  ],
+  [
+   583.4,
+   "But when we read it, we know that it's"
+  ],
+  [
+   585.2,
+   "referring to the cat. Now, before"
+  ],
+  [
+   587.0,
+   "Transformers, older AI models had a"
+  ],
+  [
+   589.2,
+   "really hard time understanding context"
+  ],
+  [
+   591.2,
+   "like this. That's because they mostly"
+  ],
+  [
+   592.8,
+   "processed text one word at a time. By"
+  ],
+  [
+   595.2,
+   "the time it reaches the word it, the"
+  ],
+  [
+   597.4,
+   "connection to earlier words could"
+  ],
+  [
+   599.0,
+   "already be weak or blurry. The"
+  ],
+  [
+   601.0,
+   "transformer approaches this differently."
+  ],
+  [
+   603.3,
+   "Instead of only looking at the previous"
+  ],
+  [
+   605.0,
+   "word, the model can look at all words in"
+  ],
+  [
+   607.5,
+   "the sentence at once. Think of this as"
+  ],
+  [
+   609.8,
+   "like for each word, it would look at all"
+  ],
+  [
+   611.8,
+   "the other words in the sentence before"
+  ],
+  [
+   613.5,
+   "it and also itself and try to figure out"
+  ],
+  [
+   615.6,
+   "which ones are the most important or"
+  ],
+  [
+   618.0,
+   "relevant. So, how does this work? Well,"
+  ],
+  [
+   620.7,
+   "it does this by using three special"
+  ],
+  [
+   622.8,
+   "vectors that are learned for each word."
+  ],
+  [
+   625.3,
+   "These are called the query, the key, and"
+  ],
+  [
+   627.6,
+   "the value vectors, or QKV for short."
+  ],
+  [
+   630.4,
+   "Think of it like this. The query is like"
+  ],
+  [
+   633.0,
+   "the current word asking the question,"
+  ],
+  [
+   635.2,
+   "\"What information out there is relevant"
+  ],
+  [
+   637.0,
+   "to me?\" And then the key, K, is like"
+  ],
+  [
+   639.4,
+   "every word in the sentence raising its"
+  ],
+  [
+   641.2,
+   "hand and saying, \"Here's what I"
+  ],
+  [
+   642.5,
+   "represent. Here's my label. See if I"
+  ],
+  [
+   644.7,
+   "match your query.\" So, K kind of offers"
+  ],
+  [
+   647.2,
+   "itself up and then the value, V, is"
+  ],
+  [
+   649.8,
+   "basically the value associated with each"
+  ],
+  [
+   652.2,
+   "word. It says, \"If you find my key"
+  ],
+  [
+   654.4,
+   "relevant to your query, here's the"
+  ],
+  [
+   656.2,
+   "actual substance. Here's the information"
+  ],
+  [
+   658.5,
+   "or meaning that I can provide you.\" So,"
+  ],
+  [
+   661.1,
+   "Q asks, K provides a label to check"
+  ],
+  [
+   663.7,
+   "against, and V provides the actual"
+  ],
+  [
+   665.8,
+   "content if there's a match. All right,"
+  ],
+  [
+   668.0,
+   "next you might be wondering, \"How are"
+  ],
+  [
+   669.8,
+   "these QKV vectors even created?\" Well,"
+  ],
+  [
+   672.8,
+   "for the Q vector, you basically take"
+  ],
+  [
+   675.4,
+   "your input embeddings for each word and"
+  ],
+  [
+   678.1,
+   "then you basically multiply that by a"
+  ],
+  [
+   679.9,
+   "matrix, or a grid of numbers, like this,"
+  ],
+  [
+   682.8,
+   "which we can call WQ by convention. And"
+  ],
+  [
+   685.7,
+   "then after multiplying it, it would spit"
+  ],
+  [
+   687.9,
+   "out your Q vectors like this. You might"
+  ],
+  [
+   690.5,
+   "be wondering, \"How do we figure out the"
+  ],
+  [
+   692.0,
+   "values of this matrix?\" Well, the nice"
+  ],
+  [
+   694.3,
+   "thing is, you don't. These values are"
+  ],
+  [
+   696.4,
+   "learned during training, which I'll talk"
+  ],
+  [
+   698.4,
+   "about later in the video. So, that's how"
+  ],
+  [
+   700.3,
+   "we get the Q vectors for the sentence."
+  ],
+  [
+   703.0,
+   "Next, to get the K vectors, it's the"
+  ],
+  [
+   704.9,
+   "same thing, but this time we multiply"
+  ],
+  [
+   707.1,
+   "our embeddings by another matrix, this"
+  ],
+  [
+   709.3,
+   "time it's called WK to get our K"
+  ],
+  [
+   711.6,
+   "vectors. And finally, it's the same"
+  ],
+  [
+   713.7,
+   "thing for the V vectors. This is"
+  ],
+  [
+   716.1,
+   "calculated by multiplying our embeddings"
+  ],
+  [
+   718.4,
+   "by another matrix called WV, and this"
+  ],
+  [
+   721.1,
+   "would give us all our V vectors. All"
+  ],
+  [
+   723.4,
+   "right, so we have all these Q, K, and V"
+  ],
+  [
+   726.2,
+   "vectors. What do we do next? Well,"
+  ],
+  [
+   728.6,
+   "here's the formula from the original"
+  ],
+  [
+   730.4,
+   "Transformer paper. In order to calculate"
+  ],
+  [
+   732.9,
+   "attention, we simply plug it through"
+  ],
+  [
+   735.0,
+   "this formula. So, over here, we start by"
+  ],
+  [
+   737.8,
+   "comparing the query vector for each word"
+  ],
+  [
+   740.4,
+   "against the key vector for each word,"
+  ],
+  [
+   742.5,
+   "including itself. You can imagine a"
+  ],
+  [
+   744.9,
+   "table where every key vector is"
+  ],
+  [
+   747.2,
+   "multiplied by every K vector of each"
+  ],
+  [
+   749.8,
+   "word. The result is a table of scores,"
+  ],
+  [
+   752.0,
+   "often called dot products, which is a"
+  ],
+  [
+   754.4,
+   "mathematical way of measuring"
+  ],
+  [
+   755.8,
+   "similarity. I'll talk about what this"
+  ],
+  [
+   757.6,
+   "means conceptually in a second, but"
+  ],
+  [
+   759.6,
+   "first let's go through the entire"
+  ],
+  [
+   761.3,
+   "formula. Now, there's one really"
+  ],
+  [
+   762.9,
+   "important thing we need to do. When the"
+  ],
+  [
+   764.8,
+   "model is generating text, it can't look"
+  ],
+  [
+   767.3,
+   "at future words, right? So, if it's"
+  ],
+  [
+   769.5,
+   "currently processing the word to, it can"
+  ],
+  [
+   772.0,
+   "only use information from I, go, and to."
+  ],
+  [
+   774.7,
+   "Words like work or buy or hidden. So,"
+  ],
+  [
+   777.5,
+   "that's why this component is called"
+  ],
+  [
+   779.2,
+   "masked attention. The mask prevents the"
+  ],
+  [
+   781.8,
+   "model from cheating and seeing the"
+  ],
+  [
+   783.3,
+   "future. So, going back to this grid, we"
+  ],
+  [
+   785.2,
+   "actually need to apply a mask to blank"
+  ],
+  [
+   787.9,
+   "out all the cells of future words. So,"
+  ],
+  [
+   790.7,
+   "the current word can only look at itself"
+  ],
+  [
+   792.9,
+   "and past words. All right, now going"
+  ],
+  [
+   794.7,
+   "back to the formula here, it turns out"
+  ],
+  [
+   796.4,
+   "that just multiplying Q by K isn't very"
+  ],
+  [
+   799.4,
+   "stable for training neural networks. So,"
+  ],
+  [
+   802.0,
+   "the authors also added this square root"
+  ],
+  [
+   804.6,
+   "plus the softmax function to basically"
+  ],
+  [
+   807.1,
+   "make the data cleaner and fit better."
+  ],
+  [
+   809.5,
+   "So, let's also apply the formula back to"
+  ],
+  [
+   811.9,
+   "our table, and finally let me explain"
+  ],
+  [
+   813.9,
+   "what exactly is going on conceptually so"
+  ],
+  [
+   816.3,
+   "you can understand this. You see, here"
+  ],
+  [
+   818.5,
+   "each value is basically answering a"
+  ],
+  [
+   820.8,
+   "simple question, \"How relevant is this"
+  ],
+  [
+   823.1,
+   "word to the one I'm currently"
+  ],
+  [
+   824.6,
+   "processing?\" Higher scores mean higher"
+  ],
+  [
+   826.8,
+   "relevance. So, just to make it more"
+  ],
+  [
+   828.3,
+   "intuitive, we can simplify this formula"
+  ],
+  [
+   830.5,
+   "down to just dots where bigger dots mean"
+  ],
+  [
+   833.4,
+   "higher relevance. And if we look at the"
+  ],
+  [
+   835.4,
+   "word go, it's probably important to"
+  ],
+  [
+   837.5,
+   "figure out who is going, so we can see"
+  ],
+  [
+   839.6,
+   "that the word I is quite relevant."
+  ],
+  [
+   841.9,
+   "Similarly, for the word work, it's"
+  ],
+  [
+   844.0,
+   "probably important to know who is doing"
+  ],
+  [
+   846.2,
+   "the work, in which case the word I would"
+  ],
+  [
+   848.3,
+   "have quite a strong relevance to the"
+  ],
+  [
+   850.5,
+   "word work. At least conceptually, that's"
+  ],
+  [
+   852.5,
+   "how you can think of it. Now, going back"
+  ],
+  [
+   854.4,
+   "to our original formula, finally we need"
+  ],
+  [
+   856.7,
+   "to multiply everything by the V vector"
+  ],
+  [
+   859.4,
+   "of each word. So, let's apply this"
+  ],
+  [
+   861.8,
+   "multiplication, and then all these"
+  ],
+  [
+   863.5,
+   "values are added to gether like this."
+  ],
+  [
+   866.4,
+   "The result is a new vector for each"
+  ],
+  [
+   868.4,
+   "word. But this new vector isn't just the"
+  ],
+  [
+   870.9,
+   "meaning of the word anymore. It's now"
+  ],
+  [
+   873.2,
+   "enriched with context. It's blended with"
+  ],
+  [
+   875.6,
+   "information from all the other words it"
+  ],
+  [
+   877.8,
+   "decided to pay attention to in the"
+  ],
+  [
+   879.5,
+   "sentence based on relevance. And that's"
+  ],
+  [
+   881.9,
+   "the core idea behind attention. That's"
+  ],
+  [
+   884.6,
+   "how large language models understand"
+  ],
+  [
+   886.6,
+   "context in a sentence. If you're looking"
+  ],
+  [
+   889.0,
+   "for an AI that can actually get work"
+  ],
+  [
+   891.2,
+   "done for you, you need to check out"
+  ],
+  [
+   892.8,
+   "GenSpark, the sponsor of this video."
+  ],
+  [
+   894.9,
+   "Think of it less like a basic chatbot"
+  ],
+  [
+   896.7,
+   "and more like your dedicated AI"
+  ],
+  [
+   898.5,
+   "employee. GenSpark is an all-in-one AI"
+  ],
+  [
+   901.2,
+   "workspace from Silicon Valley that"
+  ],
+  [
+   902.9,
+   "reached 200 million in annual revenue in"
+  ],
+  [
+   905.5,
+   "just 11 months. It integrates top-tier"
+  ],
+  [
+   908.1,
+   "AI models and delivers finished,"
+  ],
+  [
+   910.2,
+   "ready-to-use results, presentations,"
+  ],
+  [
+   912.6,
+   "websites, data analysis, automated"
+  ],
+  [
+   915.0,
+   "outreach, and more. Version 3 takes"
+  ],
+  [
+   917.4,
+   "automation to a whole new level. My"
+  ],
+  [
+   919.6,
+   "favorite new feature is GenSpark"
+  ],
+  [
+   921.4,
+   "workflows. It can fully automate your"
+  ],
+  [
+   923.5,
+   "repetitive daily tasks. You can set it"
+  ],
+  [
+   925.9,
+   "to scan news every morning, then deliver"
+  ],
+  [
+   929.1,
+   "a concise daily briefing straight to"
+  ],
+  [
+   931.4,
+   "your inbox. Or you can have it monitor"
+  ],
+  [
+   933.6,
+   "customer feedback around the clock and"
+  ],
+  [
+   935.4,
+   "share the highlights with your team. It"
+  ],
+  [
+   937.1,
+   "connects seamlessly to over 20 popular"
+  ],
+  [
+   939.8,
+   "tools, including Google Workspace,"
+  ],
+  [
+   941.8,
+   "Slack, Notion, Salesforce, and more. And"
+  ],
+  [
+   944.9,
+   "then there's GenSpark Claw, your"
+  ],
+  [
+   946.8,
+   "personal AI agent that runs entirely on"
+  ],
+  [
+   949.2,
+   "your own dedicated cloud computer. Each"
+  ],
+  [
+   951.4,
+   "user gets their own preconfigured,"
+  ],
+  [
+   953.5,
+   "always-on cloud server with Claw"
+  ],
+  [
+   955.6,
+   "preinstalled. Your data stays private in"
+  ],
+  [
+   957.9,
+   "an isolated cloud instance with full"
+  ],
+  [
+   960.0,
+   "access control. Simply deploy Claw to"
+  ],
+  [
+   963.0,
+   "your frequently used apps, and"
+  ],
+  [
+   964.6,
+   "afterwards you can talk directly to"
+  ],
+  [
+   966.4,
+   "GenSpark Claw within your messaging app."
+  ],
+  [
+   968.6,
+   "Plus, GenSpark includes a complete"
+  ],
+  [
+   970.1,
+   "productivity suite. Use AI slides for"
+  ],
+  [
+   972.8,
+   "stunning presentations, AI sheets for"
+  ],
+  [
+   975.1,
+   "automated data analysis, and AI docs to"
+  ],
+  [
+   977.9,
+   "write reports or scripts. Here's the"
+  ],
+  [
+   979.9,
+   "best part. Paid users get unlimited use"
+  ],
+  [
+   982.3,
+   "of top models like Nano Banana, GPT"
+  ],
+  [
+   984.6,
+   "image, Gemini 3.1 Pro, GPT 5.4, Opus"
+  ],
+  [
+   988.2,
+   "4.6, and more. If you want an entire AI"
+  ],
+  [
+   991.1,
+   "team working for you, click the link in"
+  ],
+  [
+   993.1,
+   "the description below and discover"
+  ],
+  [
+   994.5,
+   "GenSpark today. Now, all the"
+  ],
+  [
+   996.0,
+   "calculations we just went over from"
+  ],
+  [
+   998.0,
+   "calculating the QKV vectors to"
+  ],
+  [
+   1000.2,
+   "calculating this dot product table and"
+  ],
+  [
+   1002.2,
+   "summing everything up, that's what"
+  ],
+  [
+   1004.0,
+   "happens in one attention head. Now,"
+  ],
+  [
+   1006.6,
+   "going back to our diagram here, note"
+  ],
+  [
+   1008.8,
+   "that it says multi-head attention. So,"
+  ],
+  [
+   1011.4,
+   "instead of just one attention head, it's"
+  ],
+  [
+   1013.8,
+   "actually better if we have multiple"
+  ],
+  [
+   1016.0,
+   "attention heads. Now, why do we need"
+  ],
+  [
+   1018.1,
+   "multiple heads? You see, there could be"
+  ],
+  [
+   1020.4,
+   "many different ways to define context or"
+  ],
+  [
+   1022.8,
+   "relevance. For example, for the word"
+  ],
+  [
+   1024.6,
+   "work, one attention head might be"
+  ],
+  [
+   1026.8,
+   "focusing on what verbs are related, in"
+  ],
+  [
+   1029.3,
+   "which case the word go would have a"
+  ],
+  [
+   1031.2,
+   "higher relevance. For another attention"
+  ],
+  [
+   1033.5,
+   "head, maybe the context could be"
+  ],
+  [
+   1034.9,
+   "focusing on what nouns or subjects are"
+  ],
+  [
+   1037.2,
+   "most relevant to work, in which case the"
+  ],
+  [
+   1039.6,
+   "word I would be more relevant. So, one"
+  ],
+  [
+   1042.5,
+   "attention head is often not enough"
+  ],
+  [
+   1045.2,
+   "because there could be multiple ways to"
+  ],
+  [
+   1047.2,
+   "define context between different words."
+  ],
+  [
+   1049.6,
+   "And that's why in the original"
+  ],
+  [
+   1050.9,
+   "Transformer paper, they used multiple"
+  ],
+  [
+   1053.3,
+   "attention heads, as you can see from"
+  ],
+  [
+   1055.2,
+   "this diagram, each focusing on defining"
+  ],
+  [
+   1057.6,
+   "a different context. Each head performs"
+  ],
+  [
+   1059.7,
+   "its entire attention calculation"
+  ],
+  [
+   1061.8,
+   "independently. It gets its own QKV"
+  ],
+  [
+   1064.1,
+   "vectors. It goes through this dot"
+  ],
+  [
+   1065.9,
+   "product table, goes through this entire"
+  ],
+  [
+   1068.2,
+   "process, and sums up the values to give"
+  ],
+  [
+   1070.4,
+   "us its own results. You can think of"
+  ],
+  [
+   1072.8,
+   "this multi-head attention as like having"
+  ],
+  [
+   1075.4,
+   "different analysts looking at the"
+  ],
+  [
+   1077.2,
+   "sentence at once. Each head or analyst"
+  ],
+  [
+   1079.8,
+   "learns to focus on different types of"
+  ],
+  [
+   1081.7,
+   "relationships or different aspects of"
+  ],
+  [
+   1083.9,
+   "the sentence. For example, one head"
+  ],
+  [
+   1085.8,
+   "could look at subject-verb agreement,"
+  ],
+  [
+   1087.8,
+   "another one might track pronoun"
+  ],
+  [
+   1089.7,
+   "references, and so on. At least"
+  ],
+  [
+   1091.8,
+   "conceptually, that's how you can think"
+  ],
+  [
+   1093.7,
+   "about it. But at the end of the day,"
+  ],
+  [
+   1095.0,
+   "this is just a ton of math under the"
+  ],
+  [
+   1096.8,
+   "hood. So, going back to their original"
+  ],
+  [
+   1099.0,
+   "diagram, notice that after these"
+  ],
+  [
+   1101.4,
+   "multiple heads, there's this concat"
+  ],
+  [
+   1104.0,
+   "step. So, here's how it works. To"
+  ],
+  [
+   1106.0,
+   "simplify things for my illustration,"
+  ],
+  [
+   1108.1,
+   "let's just go with two attention heads."
+  ],
+  [
+   1110.3,
+   "They each calculate their own attention"
+  ],
+  [
+   1112.1,
+   "vectors, each representing different"
+  ],
+  [
+   1114.0,
+   "ways to look at context. And at the end,"
+  ],
+  [
+   1116.4,
+   "we get this. Next, the resulting vectors"
+  ],
+  [
+   1119.2,
+   "from each head would basically be"
+  ],
+  [
+   1121.0,
+   "concatenated or glued together into a"
+  ],
+  [
+   1123.5,
+   "single vector like this. So, that's the"
+  ],
+  [
+   1125.9,
+   "concat step in this diagram from the"
+  ],
+  [
+   1128.3,
+   "original Transformer paper. Next, this"
+  ],
+  [
+   1131.0,
+   "also needs to go through a linear step."
+  ],
+  [
+   1133.4,
+   "In other words, the vectors are then"
+  ],
+  [
+   1135.0,
+   "multiplied by another matrix, which we"
+  ],
+  [
+   1137.2,
+   "can call WO by convention. So, we take"
+  ],
+  [
+   1140.3,
+   "our concatenated vectors and we multiply"
+  ],
+  [
+   1142.5,
+   "them by this matrix in parallel. And"
+  ],
+  [
+   1145.1,
+   "finally, we are done with this"
+  ],
+  [
+   1147.1,
+   "multi-head attention component, which is"
+  ],
+  [
+   1149.5,
+   "basically this component here. We've"
+  ],
+  [
+   1151.6,
+   "done so many calculations. We calculated"
+  ],
+  [
+   1153.9,
+   "the QKV vectors, computed this dot"
+  ],
+  [
+   1156.2,
+   "product table, concatenated the results,"
+  ],
+  [
+   1158.3,
+   "then ran it through another matrix. To"
+  ],
+  [
+   1160.3,
+   "simplify things, let's just wrap this"
+  ],
+  [
+   1162.4,
+   "entire process into a block like this."
+  ],
+  [
+   1165.6,
+   "And after going through this, it spits"
+  ],
+  [
+   1167.0,
+   "out five vectors with the same"
+  ],
+  [
+   1168.9,
+   "dimensions as before. In our case, each"
+  ],
+  [
+   1171.2,
+   "vector should have 10 numbers. Now, if"
+  ],
+  [
+   1173.5,
+   "this is your first time learning about"
+  ],
+  [
+   1175.0,
+   "the Transformer architecture, by now"
+  ],
+  [
+   1176.9,
+   "your head is probably overwhelmed with"
+  ],
+  [
+   1179.0,
+   "numbers and calculations. Just from this"
+  ],
+  [
+   1181.2,
+   "one component, we've gone through so"
+  ],
+  [
+   1183.1,
+   "many steps, it has almost completely"
+  ],
+  [
+   1185.3,
+   "transformed the original vectors into"
+  ],
+  [
+   1187.6,
+   "something else. And that's not good. You"
+  ],
+  [
+   1189.6,
+   "see, the original vectors contain"
+  ],
+  [
+   1191.6,
+   "information about the meaning and the"
+  ],
+  [
+   1193.3,
+   "position of each word. After going"
+  ],
+  [
+   1195.6,
+   "through so many steps in this masked"
+  ],
+  [
+   1197.8,
+   "multi-head attention component, we risk"
+  ],
+  [
+   1200.2,
+   "losing that information. So, how do we"
+  ],
+  [
+   1202.1,
+   "prevent this? Well, what the researchers"
+  ],
+  [
+   1204.1,
+   "designed next was also quite genius."
+  ],
+  [
+   1207.2,
+   "Right after this multi-head attention"
+  ],
+  [
+   1209.6,
+   "block, they added this add and norm"
+  ],
+  [
+   1211.9,
+   "step. So, let's go over each of these"
+  ],
+  [
+   1214.0,
+   "really quickly. Let's go over the add"
+  ],
+  [
+   1216.0,
+   "step first. Like I said, after the"
+  ],
+  [
+   1218.0,
+   "original vectors go through this"
+  ],
+  [
+   1219.8,
+   "multi-head attention block, the"
+  ],
+  [
+   1221.6,
+   "resulting vectors can be very different."
+  ],
+  [
+   1224.0,
+   "Well, this add step basically takes the"
+  ],
+  [
+   1226.3,
+   "original vectors and adds them back in"
+  ],
+  [
+   1228.8,
+   "with these new vectors. This way, the"
+  ],
+  [
+   1231.0,
+   "original information of meaning and"
+  ],
+  [
+   1233.0,
+   "position are still kind of retained. You"
+  ],
+  [
+   1235.5,
+   "can think of this as like a shortcut for"
+  ],
+  [
+   1237.4,
+   "information to flow past or skip this"
+  ],
+  [
+   1240.0,
+   "multi-head attention step. In fact, this"
+  ],
+  [
+   1242.5,
+   "part is also called a skip connection or"
+  ],
+  [
+   1245.3,
+   "a residual connection. This is also one"
+  ],
+  [
+   1248.1,
+   "of the most important components of this"
+  ],
+  [
+   1250.2,
+   "transformer architecture. Without it,"
+  ],
+  [
+   1252.3,
+   "the model would keep transforming its"
+  ],
+  [
+   1254.3,
+   "data so much that it could forget what"
+  ],
+  [
+   1256.4,
+   "the sentence meant in the first place."
+  ],
+  [
+   1258.2,
+   "But, with these skip connections, we can"
+  ],
+  [
+   1260.3,
+   "stack many more layers, build much"
+  ],
+  [
+   1263.0,
+   "deeper models, and still keep the"
+  ],
+  [
+   1264.9,
+   "original signal intact. Now, that was"
+  ],
+  [
+   1267.6,
+   "just the add step. Next, we also have"
+  ],
+  [
+   1270.0,
+   "this norm step, which stands for"
+  ],
+  [
+   1272.0,
+   "normalization. Remember that AI models"
+  ],
+  [
+   1274.4,
+   "prefer data to be in a standard range."
+  ],
+  [
+   1277.2,
+   "So, this normalization step basically"
+  ],
+  [
+   1279.0,
+   "adjusts all the numbers from these"
+  ],
+  [
+   1280.7,
+   "vectors so that they have a mean of zero"
+  ],
+  [
+   1283.2,
+   "and a standard deviation of one."
+  ],
+  [
+   1285.2,
+   "Normalization prevents the values from"
+  ],
+  [
+   1287.2,
+   "becoming too large or too small, which"
+  ],
+  [
+   1289.4,
+   "can mess up the training. So, it"
+  ],
+  [
+   1290.8,
+   "basically helps the transformer learn"
+  ],
+  [
+   1292.8,
+   "more smoothly. All right, that was a ton"
+  ],
+  [
+   1295.1,
+   "of math and a ton of steps, but that"
+  ],
+  [
+   1297.0,
+   "covers these parts of the decoder. We've"
+  ],
+  [
+   1299.7,
+   "gone through this multi-head attention"
+  ],
+  [
+   1301.1,
+   "block, then this add and normalization"
+  ],
+  [
+   1303.4,
+   "step. We are almost done. Next, we plug"
+  ],
+  [
+   1306.1,
+   "the results into this feedforward neural"
+  ],
+  [
+   1308.5,
+   "network, which looks like this. If"
+  ],
+  [
+   1310.6,
+   "you're not familiar with a neural"
+  ],
+  [
+   1311.8,
+   "network, think of this as like a series"
+  ],
+  [
+   1314.0,
+   "of dials and knobs, which determine how"
+  ],
+  [
+   1316.1,
+   "much data flow through to the next"
+  ],
+  [
+   1318.0,
+   "layer. And specifically in this"
+  ],
+  [
+   1319.7,
+   "feedforward network, it contains an"
+  ],
+  [
+   1321.6,
+   "input layer, which has the same amount"
+  ],
+  [
+   1323.7,
+   "of dials and knobs as our vector size,"
+  ],
+  [
+   1326.0,
+   "which in our case is 10 numbers. And"
+  ],
+  [
+   1328.4,
+   "then it contains a middle layer, which"
+  ],
+  [
+   1330.3,
+   "has a lot more dials and knobs, often"
+  ],
+  [
+   1332.9,
+   "two to four times the input layer. And"
+  ],
+  [
+   1335.0,
+   "then afterwards, all of this is shrunk"
+  ],
+  [
+   1337.0,
+   "down to an output layer, which is the"
+  ],
+  [
+   1339.0,
+   "same size as our input layer. Which in"
+  ],
+  [
+   1341.4,
+   "our case is 10 outputs. So, this outputs"
+  ],
+  [
+   1344.3,
+   "some new vectors of the same size as our"
+  ],
+  [
+   1347.0,
+   "input vectors. Now, you might be"
+  ],
+  [
+   1348.5,
+   "wondering, why on earth would we do"
+  ],
+  [
+   1350.4,
+   "this? Why take our vectors and then"
+  ],
+  [
+   1352.6,
+   "expand them through this neural network"
+  ],
+  [
+   1354.6,
+   "and then contract them back down again"
+  ],
+  [
+   1356.6,
+   "to the same size? This seems like extra"
+  ],
+  [
+   1358.8,
+   "work, right? Well, conceptually, you can"
+  ],
+  [
+   1361.0,
+   "think of this step as attempting to"
+  ],
+  [
+   1363.1,
+   "capture deeper features or meaning from"
+  ],
+  [
+   1365.7,
+   "the sentence. After all, a neural"
+  ],
+  [
+   1367.5,
+   "network is great for capturing"
+  ],
+  [
+   1369.4,
+   "underlying patterns. So, think of this"
+  ],
+  [
+   1371.7,
+   "as like giving each word some extra"
+  ],
+  [
+   1373.7,
+   "thinking time or processing capacity"
+  ],
+  [
+   1376.5,
+   "based on the context it just gathered"
+  ],
+  [
+   1378.6,
+   "via attention. Now, after plugging the"
+  ],
+  [
+   1381.0,
+   "resulting vectors for each word through"
+  ],
+  [
+   1383.3,
+   "this neural network in parallel, we get"
+  ],
+  [
+   1385.6,
+   "some new vectors, which again might be a"
+  ],
+  [
+   1387.6,
+   "bit different from our inputs. So, we"
+  ],
+  [
+   1389.4,
+   "also have this add and normalization"
+  ],
+  [
+   1391.6,
+   "step. So, like before, we just add our"
+  ],
+  [
+   1394.3,
+   "inputs back into the outputs via a"
+  ],
+  [
+   1396.8,
+   "residual connection, so that some"
+  ],
+  [
+   1398.9,
+   "information from the input is preserved."
+  ],
+  [
+   1401.6,
+   "And then next, we also normalize this to"
+  ],
+  [
+   1403.5,
+   "make the data neat and tidy. All right,"
+  ],
+  [
+   1405.8,
+   "finally, that sums up one decoder block"
+  ],
+  [
+   1408.3,
+   "of the transformer model. Let's quickly"
+  ],
+  [
+   1410.4,
+   "summarize what we've gone through so"
+  ],
+  [
+   1412.1,
+   "far. We first convert our words into"
+  ],
+  [
+   1414.4,
+   "embeddings, which contain the meaning of"
+  ],
+  [
+   1416.4,
+   "each word. Then we apply positional"
+  ],
+  [
+   1418.6,
+   "encoding to also add in the order of the"
+  ],
+  [
+   1421.1,
+   "words. Then we plug them through this"
+  ],
+  [
+   1423.4,
+   "multi-head attention block, so that it"
+  ],
+  [
+   1425.4,
+   "can understand context of the entire"
+  ],
+  [
+   1427.6,
+   "sentence. Then we add the inputs back in"
+  ],
+  [
+   1430.5,
+   "with the results to preserve some of the"
+  ],
+  [
+   1432.4,
+   "original information. Plus, we normalize"
+  ],
+  [
+   1434.4,
+   "it to make the data neat and tidy. Then"
+  ],
+  [
+   1436.6,
+   "this goes through a neural network,"
+  ],
+  [
+   1438.3,
+   "which gives it more time to analyze the"
+  ],
+  [
+   1441.0,
+   "context of everything. And then again,"
+  ],
+  [
+   1442.8,
+   "we add the input back in with the"
+  ],
+  [
+   1444.3,
+   "outputs, and then we normalize it again."
+  ],
+  [
+   1446.3,
+   "So, that's just one decoder block. But,"
+  ],
+  [
+   1448.8,
+   "as you can see from this diagram, it"
+  ],
+  [
+   1450.2,
+   "turns out that you can link multiple"
+  ],
+  [
+   1452.0,
+   "decoder blocks together for even better"
+  ],
+  [
+   1454.6,
+   "results. You see, the point of doing"
+  ],
+  [
+   1456.8,
+   "multiple decoder blocks is you can think"
+  ],
+  [
+   1459.5,
+   "of each block as refining the meaning or"
+  ],
+  [
+   1462.0,
+   "representation of your input sentence a"
+  ],
+  [
+   1464.6,
+   "little more. For example, for your first"
+  ],
+  [
+   1466.8,
+   "decoder block, it might detect basic"
+  ],
+  [
+   1469.0,
+   "meanings and relationships between"
+  ],
+  [
+   1470.7,
+   "words. But, for the second block, it"
+  ],
+  [
+   1472.8,
+   "might be able to detect some deeper"
+  ],
+  [
+   1474.9,
+   "meaning within your sentence. And then"
+  ],
+  [
+   1476.9,
+   "for the third block, it might understand"
+  ],
+  [
+   1478.9,
+   "even deeper relationships, and so on and"
+  ],
+  [
+   1481.5,
+   "so forth. So, you kind of need more of"
+  ],
+  [
+   1483.9,
+   "these decoder blocks to build a full"
+  ],
+  [
+   1486.0,
+   "high-level understanding of your entire"
+  ],
+  [
+   1488.4,
+   "sentence. Now, after going through all"
+  ],
+  [
+   1490.6,
+   "the decoder blocks, the resulting"
+  ],
+  [
+   1492.3,
+   "vectors are then passed onto this linear"
+  ],
+  [
+   1495.2,
+   "layer, followed by this softmax"
+  ],
+  [
+   1497.3,
+   "function. What on earth are these? Think"
+  ],
+  [
+   1499.7,
+   "of this as like the final boss of the"
+  ],
+  [
+   1501.8,
+   "game. So, this is essentially another"
+  ],
+  [
+   1504.4,
+   "neural network, where the number of"
+  ],
+  [
+   1506.1,
+   "inputs is your vector size, in our case,"
+  ],
+  [
+   1508.5,
+   "10 numbers, and then the number of"
+  ],
+  [
+   1510.2,
+   "outputs corresponds to the total"
+  ],
+  [
+   1512.5,
+   "vocabulary size of the AI model. In"
+  ],
+  [
+   1515.1,
+   "other words, how many total words and"
+  ],
+  [
+   1517.4,
+   "subwords does it have in its vocabulary?"
+  ],
+  [
+   1520.2,
+   "The first note should be the first word"
+  ],
+  [
+   1522.1,
+   "or subword of its vocabulary, in our"
+  ],
+  [
+   1524.1,
+   "case, the letter A. And then the second"
+  ],
+  [
+   1526.1,
+   "word would be the next word in"
+  ],
+  [
+   1527.6,
+   "alphabetical order, all the way down to"
+  ],
+  [
+   1529.8,
+   "the last word, which in our case would"
+  ],
+  [
+   1531.8,
+   "be zygote. The goal of plugging our"
+  ],
+  [
+   1534.4,
+   "vectors through this step is to produce"
+  ],
+  [
+   1536.9,
+   "a probability distribution over all the"
+  ],
+  [
+   1539.4,
+   "possible words in its vocabulary. So,"
+  ],
+  [
+   1541.9,
+   "the output of each neuron in this neural"
+  ],
+  [
+   1544.2,
+   "network is basically how likely that"
+  ],
+  [
+   1547.4,
+   "word is to be the next word of your"
+  ],
+  [
+   1549.6,
+   "sentence. And this softmax function at"
+  ],
+  [
+   1552.3,
+   "the end here makes sure that all these"
+  ],
+  [
+   1554.2,
+   "probabilities add up to one. Next, the"
+  ],
+  [
+   1556.8,
+   "model just randomly samples from this"
+  ],
+  [
+   1558.9,
+   "distribution based on these"
+  ],
+  [
+   1560.5,
+   "probabilities to select the next word in"
+  ],
+  [
+   1563.1,
+   "the sequence. So, going back to our"
+  ],
+  [
+   1565.2,
+   "example, I go to work by, here's what"
+  ],
+  [
+   1567.8,
+   "happens. During inference, in other"
+  ],
+  [
+   1569.8,
+   "words, when you're using the model to"
+  ],
+  [
+   1571.5,
+   "generate an answer, well, we only care"
+  ],
+  [
+   1573.6,
+   "about predicting the next word. So, even"
+  ],
+  [
+   1575.8,
+   "though the transformer produces an"
+  ],
+  [
+   1577.6,
+   "output embedding for every word in the"
+  ],
+  [
+   1579.7,
+   "sequence, we only take the embedding of"
+  ],
+  [
+   1581.9,
+   "the last word, in our example, the word"
+  ],
+  [
+   1584.1,
+   "by, and pass that through the final"
+  ],
+  [
+   1586.5,
+   "linear layer and softmax to get the"
+  ],
+  [
+   1588.6,
+   "probability distribution for the next"
+  ],
+  [
+   1590.6,
+   "word. Let's say it randomly samples from"
+  ],
+  [
+   1592.6,
+   "this and it selects the word with the"
+  ],
+  [
+   1594.4,
+   "highest probability, bus. Well, that's"
+  ],
+  [
+   1597.0,
+   "the word that it outputs. But, its"
+  ],
+  [
+   1598.9,
+   "response might not be complete yet. So,"
+  ],
+  [
+   1601.5,
+   "the entire process, which I've explained"
+  ],
+  [
+   1603.7,
+   "in this video, basically loops again and"
+  ],
+  [
+   1606.1,
+   "again, outputting word after word until"
+  ],
+  [
+   1608.8,
+   "the AI model complete its response. And"
+  ],
+  [
+   1611.6,
+   "that's essentially how large language"
+  ],
+  [
+   1613.7,
+   "models like ChatGPT work. Now, so far,"
+  ],
+  [
+   1616.6,
+   "what I've gone over is what happens when"
+  ],
+  [
+   1618.8,
+   "you use the model, which is called"
+  ],
+  [
+   1620.8,
+   "inference. Next, let's also go over what"
+  ],
+  [
+   1623.3,
+   "happens when we train a model. After"
+  ],
+  [
+   1625.8,
+   "all, how does it know which values to"
+  ],
+  [
+   1628.0,
+   "use for all these calculations in the"
+  ],
+  [
+   1630.1,
+   "transformer? Well, let's go back to the"
+  ],
+  [
+   1632.1,
+   "very beginning. Let's assume we're"
+  ],
+  [
+   1634.2,
+   "training a model from scratch and it has"
+  ],
+  [
+   1636.2,
+   "no prior knowledge about the English"
+  ],
+  [
+   1638.5,
+   "language. Well, to train it, we"
+  ],
+  [
+   1640.3,
+   "basically feed it a ton of different"
+  ],
+  [
+   1642.7,
+   "examples of the English language, like"
+  ],
+  [
+   1645.1,
+   "all the data from the internet. For one"
+  ],
+  [
+   1647.2,
+   "round of training, just as a quick"
+  ],
+  [
+   1648.6,
+   "example, we can feed it the sentence, I"
+  ],
+  [
+   1651.1,
+   "go to work by, and it needs to guess the"
+  ],
+  [
+   1653.4,
+   "most probable word, which is bus. Now,"
+  ],
+  [
+   1656.0,
+   "because it has no prior knowledge about"
+  ],
+  [
+   1658.4,
+   "the language, it doesn't actually know"
+  ],
+  [
+   1660.0,
+   "the meaning of each word. So, actually,"
+  ],
+  [
+   1662.2,
+   "the initial embedding vectors, which are"
+  ],
+  [
+   1664.2,
+   "supposed to hold the meaning of each"
+  ],
+  [
+   1666.1,
+   "word, are just random values. It then"
+  ],
+  [
+   1668.3,
+   "gets plugged through this multi-head"
+  ],
+  [
+   1670.2,
+   "attention, like we've gone over before."
+  ],
+  [
+   1672.4,
+   "And remember, the first step is we need"
+  ],
+  [
+   1674.2,
+   "to calculate the QKV vectors by"
+  ],
+  [
+   1676.6,
+   "multiplying our input embeddings by"
+  ],
+  [
+   1679.1,
+   "these matrices called WQ, WK, and WV."
+  ],
+  [
+   1683.4,
+   "Well, at the start, the values of these"
+  ],
+  [
+   1685.5,
+   "matrices are also random. It doesn't"
+  ],
+  [
+   1687.8,
+   "know the best configuration of values to"
+  ],
+  [
+   1689.9,
+   "use yet. Now, after going through this"
+  ],
+  [
+   1692.4,
+   "multi-head attention, we also need to"
+  ],
+  [
+   1694.5,
+   "multiply the results by this WO matrix,"
+  ],
+  [
+   1697.3,
+   "and at the start, this matrix is also"
+  ],
+  [
+   1699.9,
+   "just random values. Next, after add and"
+  ],
+  [
+   1702.8,
+   "normalization, it goes through this"
+  ],
+  [
+   1704.7,
+   "feedforward neural network, and the"
+  ],
+  [
+   1706.9,
+   "values of these dials and knobs are also"
+  ],
+  [
+   1709.6,
+   "random at the start. And then after"
+  ],
+  [
+   1711.8,
+   "another add and normalization, and then"
+  ],
+  [
+   1713.9,
+   "after going through multiple decoder"
+  ],
+  [
+   1715.8,
+   "blocks, where the values of all of these"
+  ],
+  [
+   1717.9,
+   "are also random, we end up at the final"
+  ],
+  [
+   1720.9,
+   "linear layer. And the values of these"
+  ],
+  [
+   1723.0,
+   "dials and knobs are also random at the"
+  ],
+  [
+   1725.2,
+   "start. So, before you train it, you can"
+  ],
+  [
+   1727.5,
+   "think of this entire transformer as just"
+  ],
+  [
+   1729.8,
+   "a giant pile of random numbers. Now, at"
+  ],
+  [
+   1732.6,
+   "the end, here's what happens. If somehow"
+  ],
+  [
+   1735.0,
+   "it outputs the word bus, which is the"
+  ],
+  [
+   1737.0,
+   "correct answer, well, it might be that"
+  ],
+  [
+   1739.2,
+   "this configuration of values is actually"
+  ],
+  [
+   1741.2,
+   "pretty good. We don't actually need to"
+  ],
+  [
+   1743.2,
+   "change anything. But, chances are, at"
+  ],
+  [
+   1744.8,
+   "the start, it's probably going to output"
+  ],
+  [
+   1746.8,
+   "a random word like banana. Because"
+  ],
+  [
+   1749.3,
+   "that's not the correct answer, it incurs"
+  ],
+  [
+   1751.5,
+   "an error or a loss. But, knowing that it"
+  ],
+  [
+   1754.1,
+   "was wrong isn't enough. We also need to"
+  ],
+  [
+   1756.5,
+   "figure out what parts of the model"
+  ],
+  [
+   1758.3,
+   "caused this error. And this is where"
+  ],
+  [
+   1760.2,
+   "something called backpropagation comes"
+  ],
+  [
+   1762.3,
+   "in. Backpropagation works by sending the"
+  ],
+  [
+   1764.6,
+   "error backward through the entire"
+  ],
+  [
+   1766.8,
+   "network. It looks at every random value"
+  ],
+  [
+   1769.3,
+   "that was used in the calculation and"
+  ],
+  [
+   1771.2,
+   "determines how much each one contributed"
+  ],
+  [
+   1773.7,
+   "to the mistake. And once we know that,"
+  ],
+  [
+   1775.8,
+   "we use a method called gradient descent"
+  ],
+  [
+   1777.9,
+   "to update these values. Gradient descent"
+  ],
+  [
+   1780.3,
+   "simply nudges each weight slightly in"
+  ],
+  [
+   1782.5,
+   "the direction that reduces this error."
+  ],
+  [
+   1785.2,
+   "Not a huge change, just a tiny"
+  ],
+  [
+   1787.2,
+   "adjustment. Then we repeat the whole"
+  ],
+  [
+   1789.2,
+   "process again for the next round of"
+  ],
+  [
+   1791.6,
+   "training. If it gets the word right, we"
+  ],
+  [
+   1793.4,
+   "don't need to change the values of the"
+  ],
+  [
+   1795.0,
+   "model, but when it gets a word wrong,"
+  ],
+  [
+   1797.3,
+   "then it incurs a loss and the model's"
+  ],
+  [
+   1799.5,
+   "values are adjusted slightly to fix the"
+  ],
+  [
+   1802.1,
+   "mistake. And this loop basically happens"
+  ],
+  [
+   1804.4,
+   "again and again. We feed it sequence"
+  ],
+  [
+   1806.6,
+   "after sequence, we train it millions or"
+  ],
+  [
+   1808.8,
+   "even billions of times using different"
+  ],
+  [
+   1811.2,
+   "samples of natural language, and slowly"
+  ],
+  [
+   1813.6,
+   "but surely the model's dials and knobs"
+  ],
+  [
+   1816.1,
+   "get better and better at correctly"
+  ],
+  [
+   1818.0,
+   "predicting the next word in the"
+  ],
+  [
+   1819.7,
+   "sentence. The model begins to learn that"
+  ],
+  [
+   1822.0,
+   "certain words tend to follow other"
+  ],
+  [
+   1824.2,
+   "words. It starts to learn grammar, then"
+  ],
+  [
+   1826.8,
+   "sentence structure and meaning, and then"
+  ],
+  [
+   1829.0,
+   "even more subtle relationships across"
+  ],
+  [
+   1831.2,
+   "long pieces of text. Eventually, after"
+  ],
+  [
+   1834.0,
+   "enough training, these random numbers"
+  ],
+  [
+   1836.4,
+   "turn into a system that can actually"
+  ],
+  [
+   1838.7,
+   "correctly generate natural language. And"
+  ],
+  [
+   1841.3,
+   "that's how a transformer learns. All"
+  ],
+  [
+   1844.0,
+   "right, we've gone through a ton of math,"
+  ],
+  [
+   1845.8,
+   "a ton of calculations, and a ton of"
+  ],
+  [
+   1847.6,
+   "steps, but in essence, that is how large"
+  ],
+  [
+   1850.4,
+   "language models that you and I use today"
+  ],
+  [
+   1852.7,
+   "work. It's all based on the transformer"
+  ],
+  [
+   1855.0,
+   "model from this legendary paper,"
+  ],
+  [
+   1857.5,
+   "Attention is All You Need. Without this"
+  ],
+  [
+   1860.1,
+   "breakthrough, ChatGPT or any other large"
+  ],
+  [
+   1862.7,
+   "language model would not exist today."
+  ],
+  [
+   1865.4,
+   "And the reason that this paper changed"
+  ],
+  [
+   1867.3,
+   "everything comes down to one key idea."
+  ],
+  [
+   1870.4,
+   "This attention mechanism, which allows"
+  ],
+  [
+   1872.5,
+   "the model to look at every word in the"
+  ],
+  [
+   1874.2,
+   "sentence at the same time and figure out"
+  ],
+  [
+   1876.4,
+   "context and relationships between words."
+  ],
+  [
+   1879.0,
+   "Previous language processing models"
+  ],
+  [
+   1881.2,
+   "could not do this. So, it turns out that"
+  ],
+  [
+   1883.5,
+   "indeed, attention is all you need. I"
+  ],
+  [
+   1886.1,
+   "hope after watching this video, you have"
+  ],
+  [
+   1888.1,
+   "a deeper understanding of how large"
+  ],
+  [
+   1890.0,
+   "language models work. It's a ton of"
+  ],
+  [
+   1891.8,
+   "math, but hopefully I've made it easy"
+  ],
+  [
+   1893.5,
+   "enough for you to understand"
+  ],
+  [
+   1894.8,
+   "conceptually and visually. This video"
+  ],
+  [
+   1897.1,
+   "actually took way longer than I"
+  ],
+  [
+   1898.8,
+   "expected, so if you enjoyed it, please"
+  ],
+  [
+   1900.7,
+   "do share with as many people as possible"
+  ],
+  [
+   1903.1,
+   "to boost the algo. Shout out to the"
+  ],
+  [
+   1905.0,
+   "Google team for making such an insane"
+  ],
+  [
+   1907.5,
+   "breakthrough that changed the world. As"
+  ],
+  [
+   1909.9,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1912.2,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1915.0,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1917.1,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1919.1,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1921.4,
+   "just so much happening in the world of"
+  ],
+  [
+   1923.2,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1925.6,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1928.1,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1930.4,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1933.1,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1935.4,
+   "that will be in the description below."
+  ],
+  [
+   1937.3,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1939.4,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Attention is all you need",
    "links": [
     "https://arxiv.org/html/1706.03762v7"
    ],
-   "start": null,
-   "end": null,
+   "start": 36,
+   "end": 111,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "First introduced in this legendary paper called Attention is All You Need by Google DeepMind. And the architecture used by most AI models today is nearly identical to this original paper. Yes, the models have gotten much larger, they've been trained on way more data, and researchers have made various improvements along the way to make them better, but the fundamental structure is still the same. Note that for the original Transformer model, it had two halves, an encoder and a decoder. Think of it like a translator sitting between two people who speak different languages. Now, this setup was originally meant for translation, but it turns out that for chatbots like GPT and Gemini, we don't actually need this encoder component. So, we can simplify it to look like this. And that's what we're going to go over in this video. We're going to go over how a decoder-only Transformer works. First, let me give you a high-level on how this works. This Transformer is basically given a sentence fragment, which is broken down into data that flows through the Transformer. At the end, it spits out the next most probable word. This word gets added back to the original sentence, and then that process repeats again and again. It spits out the next most probable word one at a time until it finishes its response. You might be"
   }
  ]
 }

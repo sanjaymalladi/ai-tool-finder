@@ -89,8 +89,2633 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/A_nAU8h9YOY/hqdefault.jpg",
  "view_count": 180811,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "We have a new open-source image"
+  ],
+  [
+   2.1,
+   "generator that tops the charts. This is"
+  ],
+  [
+   4.8,
+   "incredibly good, especially in terms of"
+  ],
+  [
+   7.4,
+   "text rendering, prompt understanding,"
+  ],
+  [
+   9.7,
+   "and generating a ton of different"
+  ],
+  [
+   11.1,
+   "artistic styles. So, in this video, I'm"
+  ],
+  [
+   13.7,
+   "going to compare this head-to-head with"
+  ],
+  [
+   15.5,
+   "the existing best open-source image"
+  ],
+  [
+   17.7,
+   "generator, and also, of course, I'm"
+  ],
+  [
+   19.4,
+   "going to show you how to install this on"
+  ],
+  [
+   21.2,
+   "your computer so you can run it for free"
+  ],
+  [
+   23.2,
+   "and unlimited times offline. Let's jump"
+  ],
+  [
+   26.0,
+   "right in. All right, so this new model"
+  ],
+  [
+   27.9,
+   "is called Ernie Image, and this might be"
+  ],
+  [
+   30.4,
+   "the best open-source image generator you"
+  ],
+  [
+   33.2,
+   "can use right now. It's incredibly good"
+  ],
+  [
+   35.5,
+   "at understanding your prompt, even if"
+  ],
+  [
+   37.4,
+   "you add in a ton of details like"
+  ],
+  [
+   39.2,
+   "different text or different elements,"
+  ],
+  [
+   41.1,
+   "and this is also really good at"
+  ],
+  [
+   42.9,
+   "generating different artistic styles."
+  ],
+  [
+   44.9,
+   "So, here are some of their examples for"
+  ],
+  [
+   46.6,
+   "your reference. This can also generate"
+  ],
+  [
+   48.5,
+   "comics. You can specify like what you"
+  ],
+  [
+   50.3,
+   "want for each panel in the comic, and it"
+  ],
+  [
+   52.2,
+   "can follow everything you specify. And"
+  ],
+  [
+   54.2,
+   "this is also incredibly good for a ton"
+  ],
+  [
+   56.7,
+   "of different photo and artistic styles."
+  ],
+  [
+   58.9,
+   "So, here's one example. Here's another"
+  ],
+  [
+   61.2,
+   "example. Look how realistic this is."
+  ],
+  [
+   63.8,
+   "It's actually really good for like"
+  ],
+  [
+   65.5,
+   "photo-realistic images. So, here's"
+  ],
+  [
+   67.7,
+   "another example. I mean, it's really"
+  ],
+  [
+   69.3,
+   "hard to tell that this is generated with"
+  ],
+  [
+   71.6,
+   "AI. Again, here's another example of a"
+  ],
+  [
+   73.5,
+   "pretty photo-realistic image. It doesn't"
+  ],
+  [
+   75.7,
+   "contain like fake plasticky vibes that"
+  ],
+  [
+   77.8,
+   "you've seen with earlier image"
+  ],
+  [
+   79.6,
+   "generators like Flux, which looks"
+  ],
+  [
+   81.3,
+   "something like this. Ernie looks way"
+  ],
+  [
+   83.2,
+   "more realistic and natural and"
+  ],
+  [
+   85.2,
+   "imperfect. Here's another tricky example"
+  ],
+  [
+   87.1,
+   "where you can specify a grid of"
+  ],
+  [
+   88.9,
+   "emotions, and it's able to handle this"
+  ],
+  [
+   90.9,
+   "very well. Or here's another cool"
+  ],
+  [
+   92.5,
+   "example where we can generate a poster"
+  ],
+  [
+   94.5,
+   "of it breaking down this burger into"
+  ],
+  [
+   96.7,
+   "separate parts, each with its own label."
+  ],
+  [
+   99.0,
+   "Or here you can generate a grid of this"
+  ],
+  [
+   101.2,
+   "portrait with each cell having different"
+  ],
+  [
+   103.2,
+   "lighting conditions. It's great for"
+  ],
+  [
+   105.0,
+   "generating posters, so you can easily"
+  ],
+  [
+   107.1,
+   "get this to create marketing and"
+  ],
+  [
+   109.1,
+   "promotional content. And it's also great"
+  ],
+  [
+   111.4,
+   "at generating some fun and abstract"
+  ],
+  [
+   113.5,
+   "stuff. Now, these are just their"
+  ],
+  [
+   115.3,
+   "official demos, which might be"
+  ],
+  [
+   116.8,
+   "cherry-picked, so let's compare this"
+  ],
+  [
+   118.8,
+   "head-to-head with the current best"
+  ],
+  [
+   121.1,
+   "open-source image generator, Z Image."
+  ],
+  [
+   123.7,
+   "So, the prompt is below. Here, I'm"
+  ],
+  [
+   125.4,
+   "trying to see how good it is at"
+  ],
+  [
+   126.6,
+   "generating photorealistic images. And"
+  ],
+  [
+   128.8,
+   "honestly, both are pretty good, but"
+  ],
+  [
+   130.4,
+   "Ernie, in this case, has a bit more"
+  ],
+  [
+   131.9,
+   "artistic vibe. And then, here's another"
+  ],
+  [
+   134.0,
+   "really tricky example, an amateur"
+  ],
+  [
+   135.9,
+   "photograph from 1998. So, it has to look"
+  ],
+  [
+   138.9,
+   "a bit vintage, and then showing a"
+  ],
+  [
+   140.5,
+   "middle-aged artist using their hands to"
+  ],
+  [
+   142.8,
+   "copy an image from a computer screen on"
+  ],
+  [
+   145.1,
+   "to an oil painting on a stretched"
+  ],
+  [
+   147.0,
+   "canvas. But, the image itself is a photo"
+  ],
+  [
+   149.3,
+   "of this artist painting the recursive"
+  ],
+  [
+   151.3,
+   "image. So, this is like repeating"
+  ],
+  [
+   153.1,
+   "recursively. And as you can see, Ernie"
+  ],
+  [
+   155.0,
+   "handles this really well. For Z Image,"
+  ],
+  [
+   157.4,
+   "it's able to understand the idea, but"
+  ],
+  [
+   159.4,
+   "the quality and realism and amount of"
+  ],
+  [
+   161.7,
+   "details isn't as good as Ernie. All"
+  ],
+  [
+   164.1,
+   "right, here's another tricky example. We"
+  ],
+  [
+   165.9,
+   "have a street-style map of Kyoto placed"
+  ],
+  [
+   168.9,
+   "on a wooden table with photorealistic"
+  ],
+  [
+   171.3,
+   "miniature versions of Kyoto emerging"
+  ],
+  [
+   173.4,
+   "from it, like Kinkaku-ji, which is the"
+  ],
+  [
+   176.0,
+   "Golden Pavilion, and then the Fushimi"
+  ],
+  [
+   178.4,
+   "Inari torii gates, also maple and cherry"
+  ],
+  [
+   181.5,
+   "blossom trees, kimono-clad pedestrians,"
+  ],
+  [
+   184.3,
+   "also a traditional rickshaw, etc., etc."
+  ],
+  [
+   187.2,
+   "Both are pretty good, but Ernie is able"
+  ],
+  [
+   188.8,
+   "to capture all the details a bit more."
+  ],
+  [
+   191.4,
+   "It's able to generate the torii gates as"
+  ],
+  [
+   193.4,
+   "well as some maple trees. Whereas, for Z"
+  ],
+  [
+   196.0,
+   "Image, it wasn't able to generate an"
+  ],
+  [
+   197.9,
+   "entire row of torii gates, which is"
+  ],
+  [
+   200.3,
+   "characteristic of that attraction. And"
+  ],
+  [
+   202.2,
+   "then, the size of the pedestrians are"
+  ],
+  [
+   203.9,
+   "also really weird. We have this woman,"
+  ],
+  [
+   205.8,
+   "which is like way larger than all the"
+  ],
+  [
+   207.8,
+   "other people, so everything is not"
+  ],
+  [
+   209.4,
+   "really consistent. So, in this case, I"
+  ],
+  [
+   211.0,
+   "would have to give the point to Ernie."
+  ],
+  [
+   213.1,
+   "Here's another tricky prompt, a"
+  ],
+  [
+   214.7,
+   "ballerina in a tutu practices spins in a"
+  ],
+  [
+   217.3,
+   "sunlit studio with mirror walls and bar"
+  ],
+  [
+   219.8,
+   "equipment scattered with pointe shoes"
+  ],
+  [
+   222.2,
+   "and sheet music. A rabbit watches from"
+  ],
+  [
+   224.2,
+   "atop a grand piano. Outside the large"
+  ],
+  [
+   226.4,
+   "window, an elephant balances on a circus"
+  ],
+  [
+   228.6,
+   "ball. Now, Ernie was able to get most of"
+  ],
+  [
+   232.0,
+   "the scene correct. However, the floor"
+  ],
+  [
+   233.7,
+   "isn't scattered with pointe shoes and I"
+  ],
+  [
+   235.7,
+   "would say the mirror reflection isn't"
+  ],
+  [
+   237.6,
+   "completely correct. You can see her legs"
+  ],
+  [
+   240.0,
+   "are kind of messed up over here, but"
+  ],
+  [
+   242.2,
+   "overall pretty good. And then for Z"
+  ],
+  [
+   244.1,
+   "image, I guess the reflection of the"
+  ],
+  [
+   246.0,
+   "piano shouldn't really be there if we"
+  ],
+  [
+   248.6,
+   "are looking from this perspective. And"
+  ],
+  [
+   250.5,
+   "then the rabbit should be on top of the"
+  ],
+  [
+   252.2,
+   "piano instead of on the floor. So again,"
+  ],
+  [
+   254.6,
+   "in terms of detail and quality and"
+  ],
+  [
+   256.8,
+   "prompt adherence, I would have to give"
+  ],
+  [
+   258.2,
+   "the points to Ernie. All right, here is"
+  ],
+  [
+   260.4,
+   "a test on its text generation within"
+  ],
+  [
+   262.9,
+   "images. So here we have someone writing"
+  ],
+  [
+   265.2,
+   "in a diary. On the page, it says, \"This"
+  ],
+  [
+   267.6,
+   "is quite a long piece of text, much"
+  ],
+  [
+   269.3,
+   "longer than what typical AI models could"
+  ],
+  [
+   271.4,
+   "generate accurately. This is a test to"
+  ],
+  [
+   273.2,
+   "see if all the text will show up"
+  ],
+  [
+   274.6,
+   "correctly here. Also, remember to"
+  ],
+  [
+   276.5,
+   "subscribe to my channel.\" That's your"
+  ],
+  [
+   278.1,
+   "cue to subscribe, by the way. And as you"
+  ],
+  [
+   279.8,
+   "can see, for Ernie, it's able to get"
+  ],
+  [
+   282.4,
+   "most of the text correct, but it is"
+  ],
+  [
+   284.4,
+   "missing the word up, so it should be"
+  ],
+  [
+   286.1,
+   "show up correctly. And then subscribe is"
+  ],
+  [
+   289.0,
+   "also spelled incorrectly. So that's"
+  ],
+  [
+   290.9,
+   "about it. Not perfect, but if you"
+  ],
+  [
+   292.5,
+   "compare this to Z image, it just"
+  ],
+  [
+   294.7,
+   "contains a lot more errors. So again, in"
+  ],
+  [
+   297.3,
+   "this comparison, I would have to give"
+  ],
+  [
+   298.6,
+   "the point to Ernie. All right, next here"
+  ],
+  [
+   300.9,
+   "is another tricky example with a ton of"
+  ],
+  [
+   303.2,
+   "different elements in the prompt. We"
+  ],
+  [
+   304.7,
+   "have a bakery window with a wooden sign"
+  ],
+  [
+   306.7,
+   "reading freshly baked today in cursive"
+  ],
+  [
+   309.4,
+   "Pacifico font. A chalkboard lists"
+  ],
+  [
+   311.4,
+   "croissants $2.50, sourdough loaf $5,"
+  ],
+  [
+   315.0,
+   "cupcakes three bucks each. A poster"
+  ],
+  [
+   317.4,
+   "advertises baking workshop Sunday 10:00"
+  ],
+  [
+   319.8,
+   "a.m. with a rolling pin graphic. Display"
+  ],
+  [
+   322.6,
+   "includes four pastries, chocolate"
+  ],
+  [
+   324.7,
+   "eclair, blueberry muffin, cinnamon roll,"
+  ],
+  [
+   327.2,
+   "and almond croissant. Here's where there"
+  ],
+  [
+   330.0,
+   "are pros and cons of each. So in terms"
+  ],
+  [
+   332.1,
+   "of Ernie, you can see that it repeated"
+  ],
+  [
+   334.1,
+   "the word workshop twice. And then this"
+  ],
+  [
+   336.4,
+   "doesn't really look like a chocolate"
+  ],
+  [
+   338.3,
+   "eclair. Whereas for Z image, it actually"
+  ],
+  [
+   340.6,
+   "got all the details correct, but this"
+  ],
+  [
+   342.7,
+   "does look a bit plasticky. So in terms"
+  ],
+  [
+   345.0,
+   "of realism and detail, I would have to"
+  ],
+  [
+   347.0,
+   "prefer the generation from Ernie. All"
+  ],
+  [
+   349.2,
+   "right, next up, let's see how good it is"
+  ],
+  [
+   351.3,
+   "at generating posters. So, here is a"
+  ],
+  [
+   354.0,
+   "poster for holiday cookie swap and"
+  ],
+  [
+   356.4,
+   "bake-off with a large cookie tin"
+  ],
+  [
+   358.6,
+   "overflowing with cookies. The title"
+  ],
+  [
+   360.6,
+   "should be holiday cookie swap and"
+  ],
+  [
+   362.0,
+   "bake-off, Sunday, December 15th at this"
+  ],
+  [
+   364.8,
+   "time at this location. Footer featuring"
+  ],
+  [
+   367.2,
+   "sponsor logos. Now, for Ernie, you can"
+  ],
+  [
+   370.2,
+   "see it's missing some of the details"
+  ],
+  [
+   372.0,
+   "such as the sponsored logos at the"
+  ],
+  [
+   373.6,
+   "bottom, plus the tin isn't really"
+  ],
+  [
+   375.5,
+   "overflowing with cookies. So, in this"
+  ],
+  [
+   377.7,
+   "example, I would have to give the point"
+  ],
+  [
+   379.2,
+   "to Z image. All right, next, let's see"
+  ],
+  [
+   381.8,
+   "how good it is at generating"
+  ],
+  [
+   383.0,
+   "infographics. So, here we have a dark"
+  ],
+  [
+   385.6,
+   "UI. The title is machine learning"
+  ],
+  [
+   387.6,
+   "training pipeline, and it should list"
+  ],
+  [
+   389.6,
+   "all these stages. Now, the one from"
+  ],
+  [
+   391.7,
+   "Ernie looks very nice. The title is"
+  ],
+  [
+   394.1,
+   "correct, and the text and icons for all"
+  ],
+  [
+   396.5,
+   "these different sections also look"
+  ],
+  [
+   398.2,
+   "correct. This is actually very well"
+  ],
+  [
+   400.1,
+   "made. Whereas, if you look at Z image,"
+  ],
+  [
+   402.6,
+   "it kind of starts generating gibberish"
+  ],
+  [
+   404.5,
+   "over here, plus it misspells a ton of"
+  ],
+  [
+   407.2,
+   "things. This is also repeated twice. So,"
+  ],
+  [
+   409.8,
+   "here the clear winner is Ernie. All"
+  ],
+  [
+   411.9,
+   "right, next I wanted to see how good it"
+  ],
+  [
+   413.4,
+   "is at generating comics. So, here we"
+  ],
+  [
+   415.7,
+   "have a black and white manga page. From"
+  ],
+  [
+   418.2,
+   "right to left, in the top right, we have"
+  ],
+  [
+   420.1,
+   "a close-up of Anya Forger with sparkling"
+  ],
+  [
+   423.0,
+   "wide eyes and this speech bubble, and"
+  ],
+  [
+   425.6,
+   "then top left is this. Middle narrow"
+  ],
+  [
+   428.0,
+   "panel is this, and then bottom wide"
+  ],
+  [
+   430.3,
+   "panel is the entire family with this"
+  ],
+  [
+   432.8,
+   "large playful text across the bottom."
+  ],
+  [
+   435.4,
+   "Now, Ernie got all the text and the"
+  ],
+  [
+   437.2,
+   "panels correct, which is very"
+  ],
+  [
+   439.1,
+   "impressive. The only flaw is that her"
+  ],
+  [
+   441.6,
+   "eyes are kind of blue here, plus her pin"
+  ],
+  [
+   444.1,
+   "is yellow, so it's not completely black"
+  ],
+  [
+   446.6,
+   "and white. But, for everything else, it"
+  ],
+  [
+   448.2,
+   "does follow my prompt very well. Now,"
+  ],
+  [
+   450.3,
+   "here's what I got from Z image, and"
+  ],
+  [
+   452.5,
+   "actually a lot of the Chinese text is"
+  ],
+  [
+   454.5,
+   "messed up. Plus, it's missing some"
+  ],
+  [
+   456.2,
+   "details, so she doesn't really have"
+  ],
+  [
+   458.3,
+   "sparkly eyes here. And then, here the"
+  ],
+  [
+   460.4,
+   "characters look awful, plus there's an"
+  ],
+  [
+   462.3,
+   "extra Anya over here, and the text is"
+  ],
+  [
+   464.5,
+   "messed up. It also added an extra speech"
+  ],
+  [
+   466.6,
+   "bubble here for some reason. So, in"
+  ],
+  [
+   468.0,
+   "terms of consistency and prompt"
+  ],
+  [
+   469.8,
+   "following, again, in this case, the"
+  ],
+  [
+   471.5,
+   "point goes to Ernie. All right, here's"
+  ],
+  [
+   473.2,
+   "another tricky example. We have a"
+  ],
+  [
+   475.4,
+   "precise side-by-side comparison of the"
+  ],
+  [
+   477.4,
+   "Taj Mahal split horizontally into two"
+  ],
+  [
+   480.3,
+   "equal halves. The left side represents"
+  ],
+  [
+   482.4,
+   "an elegant, highly detailed"
+  ],
+  [
+   483.9,
+   "architectural sketch. The right side is"
+  ],
+  [
+   486.2,
+   "a realistic photo of it. So, they kind"
+  ],
+  [
+   488.6,
+   "of interpreted this differently. Ernie"
+  ],
+  [
+   491.0,
+   "rendered the left half of the building"
+  ],
+  [
+   493.2,
+   "like this, and the right half like this."
+  ],
+  [
+   495.9,
+   "Whereas for Z image, it rendered the"
+  ],
+  [
+   497.9,
+   "entire scene. Now, Ernie does have an"
+  ],
+  [
+   500.2,
+   "error in that this water part should be"
+  ],
+  [
+   502.3,
+   "centered with the building instead of on"
+  ],
+  [
+   504.8,
+   "the side. So, Z image actually got this"
+  ],
+  [
+   507.4,
+   "more correct. But, in terms of the"
+  ],
+  [
+   509.0,
+   "labels, Z image kind of generated"
+  ],
+  [
+   511.2,
+   "gibberish. Whereas for Ernie, it"
+  ],
+  [
+   512.9,
+   "includes a lot more details, and the"
+  ],
+  [
+   514.6,
+   "labels are actually legible. So, again,"
+  ],
+  [
+   516.8,
+   "it's a close call. Let me know in the"
+  ],
+  [
+   518.2,
+   "comments what you think. Next, here's"
+  ],
+  [
+   520.1,
+   "another tricky prompt testing its"
+  ],
+  [
+   522.3,
+   "understanding. So, here we have a modern"
+  ],
+  [
+   524.6,
+   "bathroom. A man is looking into the"
+  ],
+  [
+   526.4,
+   "mirror, but his reflection is a smeary,"
+  ],
+  [
+   528.5,
+   "data-mashed mess of colors and dragging"
+  ],
+  [
+   530.6,
+   "pixels, while the bathroom reflected"
+  ],
+  [
+   532.7,
+   "around him remains perfectly clear and"
+  ],
+  [
+   535.0,
+   "sharp. You can see that for Ernie, it"
+  ],
+  [
+   537.0,
+   "doesn't really render this well. So,"
+  ],
+  [
+   539.0,
+   "only his reflection should have this"
+  ],
+  [
+   541.2,
+   "smosh of pixels, but even the real"
+  ],
+  [
+   543.2,
+   "person is pixelated, which is not"
+  ],
+  [
+   545.4,
+   "correct. For Z image, it's able to"
+  ],
+  [
+   547.6,
+   "handle this very well. So, in this"
+  ],
+  [
+   550.2,
+   "instance, I would have to give the point"
+  ],
+  [
+   551.7,
+   "to Z image. Next, let's test its ability"
+  ],
+  [
+   554.5,
+   "to generate different art styles. So, we"
+  ],
+  [
+   556.5,
+   "have a Manet style impressionist"
+  ],
+  [
+   558.4,
+   "painting of a busy train station. So,"
+  ],
+  [
+   560.9,
+   "Manet style paintings have really thick"
+  ],
+  [
+   562.9,
+   "brush strokes like this, and you need to"
+  ],
+  [
+   565.2,
+   "kind of take a step back to actually see"
+  ],
+  [
+   567.4,
+   "the scene. So, here's another example"
+  ],
+  [
+   569.0,
+   "where, you know, nothing is truly"
+  ],
+  [
+   570.5,
+   "defined. It's just some really rough"
+  ],
+  [
+   572.3,
+   "brush strokes. Now, I would say the one"
+  ],
+  [
+   574.2,
+   "from Ernie image, for the people and the"
+  ],
+  [
+   576.1,
+   "train, it's still way too defined, but"
+  ],
+  [
+   578.4,
+   "you know, the strokes on the ground as"
+  ],
+  [
+   580.1,
+   "well as the background do look pretty"
+  ],
+  [
+   581.7,
+   "good. And then here is the example from"
+  ],
+  [
+   584.3,
+   "Z image. Also not bad. You can see that"
+  ],
+  [
+   587.4,
+   "it is made up of some rough brush"
+  ],
+  [
+   589.2,
+   "strokes, but I would say for both"
+  ],
+  [
+   590.8,
+   "instances, everyone is just way too much"
+  ],
+  [
+   593.0,
+   "defined for a Monet style painting."
+  ],
+  [
+   595.5,
+   "Next, we have a minimalist Chinese"
+  ],
+  [
+   597.2,
+   "watercolor painting of a tiger in a"
+  ],
+  [
+   598.8,
+   "forest, and honestly, both are pretty"
+  ],
+  [
+   600.7,
+   "good. What I'm really looking for are"
+  ],
+  [
+   602.5,
+   "these like really abstract brush strokes"
+  ],
+  [
+   605.3,
+   "that you can see especially with the"
+  ],
+  [
+   606.7,
+   "trees here and this ledge here. Both are"
+  ],
+  [
+   609.4,
+   "able to generate this very well. And"
+  ],
+  [
+   611.2,
+   "then here's another tricky test, a flat"
+  ],
+  [
+   613.2,
+   "illustration of a deer in a forest, but"
+  ],
+  [
+   614.9,
+   "everything is comprised of dots of"
+  ],
+  [
+   616.7,
+   "varying sizes on a white background. And"
+  ],
+  [
+   619.0,
+   "honestly, both are pretty good. They do"
+  ],
+  [
+   621.0,
+   "try to make everything out of these"
+  ],
+  [
+   623.0,
+   "dots. If you've ever had an idea for a"
+  ],
+  [
+   625.2,
+   "visual, but didn't want to go through"
+  ],
+  [
+   627.2,
+   "the whole design process, you need to"
+  ],
+  [
+   629.0,
+   "check out Gamma, the sponsor of this"
+  ],
+  [
+   631.0,
+   "video. They just launched Gamma Imagine."
+  ],
+  [
+   633.7,
+   "Think of this as an AI design partner"
+  ],
+  [
+   636.6,
+   "that turns your ideas into fully"
+  ],
+  [
+   638.6,
+   "designed visuals instantly. You can"
+  ],
+  [
+   640.6,
+   "create infographics, posters, social"
+  ],
+  [
+   642.9,
+   "media posts, diagrams without any design"
+  ],
+  [
+   645.7,
+   "skills and without switching between"
+  ],
+  [
+   647.4,
+   "tools. So for example, let's select"
+  ],
+  [
+   649.7,
+   "poster, and let's try event poster, and"
+  ],
+  [
+   652.5,
+   "let's create a poster for a housewarming"
+  ],
+  [
+   654.1,
+   "party with these details. I can also"
+  ],
+  [
+   656.9,
+   "select a theme, so let's select this"
+  ],
+  [
+   659.7,
+   "one, and then press generate. And within"
+  ],
+  [
+   662.0,
+   "seconds, it generates multiple fully"
+  ],
+  [
+   664.2,
+   "designed visuals with different styles,"
+  ],
+  [
+   666.3,
+   "layouts, and creative directions. The AI"
+  ],
+  [
+   668.8,
+   "actually suggests visual ideas and"
+  ],
+  [
+   670.9,
+   "styles I wouldn't have thought of"
+  ],
+  [
+   672.4,
+   "myself. It feels less like a tool and"
+  ],
+  [
+   674.6,
+   "more like collaborating with a designer."
+  ],
+  [
+   676.6,
+   "No more digging through templates, no"
+  ],
+  [
+   678.4,
+   "more spending hours formatting. Just"
+  ],
+  [
+   680.4,
+   "describe what you want, and it builds"
+  ],
+  [
+   682.2,
+   "it. So whether you're making marketing"
+  ],
+  [
+   684.1,
+   "content, educational visuals, or just"
+  ],
+  [
+   686.5,
+   "trying to bring an idea to life, Gamma"
+  ],
+  [
+   688.8,
+   "Imagine makes the entire process faster,"
+  ],
+  [
+   691.2,
+   "easier, and way more creative. Gamma"
+  ],
+  [
+   693.6,
+   "Imagine is available to all Gamma users"
+  ],
+  [
+   696.1,
+   "right now. So, definitely try it out via"
+  ],
+  [
+   698.5,
+   "the link in the description below."
+  ],
+  [
+   700.7,
+   "All right. Now, for research purposes,"
+  ],
+  [
+   702.4,
+   "of course, we also got to test out"
+  ],
+  [
+   704.0,
+   "anatomy. So, here the prompt is a woman"
+  ],
+  [
+   706.4,
+   "wearing a white bikini doing a king"
+  ],
+  [
+   708.2,
+   "pigeon yoga pose, which for your"
+  ],
+  [
+   710.0,
+   "reference looks like this. And we also"
+  ],
+  [
+   712.7,
+   "have explosions in the background. Now,"
+  ],
+  [
+   714.9,
+   "unfortunately, Ernie is not that good"
+  ],
+  [
+   717.0,
+   "with anatomy. So, here we can see some"
+  ],
+  [
+   719.1,
+   "pretty grotesque stuff, but at least the"
+  ],
+  [
+   721.3,
+   "explosion in the background looks pretty"
+  ],
+  [
+   723.1,
+   "epic. Now, for Z Image, it was able to"
+  ],
+  [
+   725.7,
+   "handle this king pigeon pose a lot"
+  ],
+  [
+   727.6,
+   "better. So, obviously, here the point"
+  ],
+  [
+   729.6,
+   "goes to Z Image. And then here we have"
+  ],
+  [
+   732.2,
+   "your other favorite prompt, a woman"
+  ],
+  [
+   734.1,
+   "sitting and showing her palms and soles"
+  ],
+  [
+   736.0,
+   "of feet. Both are pretty good, but"
+  ],
+  [
+   737.8,
+   "again, Ernie kind of has a hard time"
+  ],
+  [
+   739.6,
+   "understanding anatomy and physics. So,"
+  ],
+  [
+   741.7,
+   "for example, it's strange how this woman"
+  ],
+  [
+   744.2,
+   "is just kind of like floating on this"
+  ],
+  [
+   746.2,
+   "bathtub. She's not really sitting in the"
+  ],
+  [
+   748.4,
+   "bathtub. So, that's kind of strange. But"
+  ],
+  [
+   750.3,
+   "she is showing her palms and soles of"
+  ],
+  [
+   752.0,
+   "feet. Same with Z Image. So, both pass"
+  ],
+  [
+   755.0,
+   "this test. And then finally, the"
+  ],
+  [
+   757.2,
+   "trickiest prompt that not even the best"
+  ],
+  [
+   759.8,
+   "closed models like GPT Image or Nano"
+  ],
+  [
+   762.1,
+   "Banana could get correct. 11:15 on a"
+  ],
+  [
+   764.6,
+   "clock and a wine glass filled to the"
+  ],
+  [
+   766.8,
+   "top. Both Ernie and Z Image were not"
+  ],
+  [
+   769.1,
+   "able to generate 11:15. Plus, the wine"
+  ],
+  [
+   772.0,
+   "glass is not filled to the top. All"
+  ],
+  [
+   773.6,
+   "right. So, those are some of my quick"
+  ],
+  [
+   775.0,
+   "tests comparing Ernie Image head-to-head"
+  ],
+  [
+   777.3,
+   "with the leading open-source image model"
+  ],
+  [
+   779.8,
+   "Z Image. You can see that for some"
+  ],
+  [
+   781.9,
+   "things, Ernie does not do so well, such"
+  ],
+  [
+   783.9,
+   "as anatomy, but for other things like"
+  ],
+  [
+   785.9,
+   "detail and prompt adherence, as well as"
+  ],
+  [
+   788.4,
+   "generating text, and also the amount of"
+  ],
+  [
+   790.9,
+   "details and also artistic vibes, I"
+  ],
+  [
+   793.2,
+   "actually prefer Ernie's generation over"
+  ],
+  [
+   795.5,
+   "Z Image. In fact, here are some"
+  ],
+  [
+   797.3,
+   "benchmarks that they published comparing"
+  ],
+  [
+   799.1,
+   "it to some closed models like Nano"
+  ],
+  [
+   800.9,
+   "Banana 2 and C Dream, as well as Z Image"
+  ],
+  [
+   804.4,
+   "and Quint Image and Flux 2 Klein. In"
+  ],
+  [
+   807.4,
+   "terms of image generation, the nice"
+  ],
+  [
+   809.4,
+   "thing is they've already ordered this"
+  ],
+  [
+   811.0,
+   "based on overall score and you can see"
+  ],
+  [
+   813.1,
+   "that Ernie image is the best open-source"
+  ],
+  [
+   815.6,
+   "model, even beating Z image, Kwen image,"
+  ],
+  [
+   818.1,
+   "and flux to Klein, at least in terms of"
+  ],
+  [
+   819.9,
+   "image generation. And it's edging pretty"
+  ],
+  [
+   821.8,
+   "close to even the best overall model,"
+  ],
+  [
+   824.1,
+   "Nano banana 2. Note that currently Ernie"
+  ],
+  [
+   826.6,
+   "image is only for generating images"
+  ],
+  [
+   829.1,
+   "using a text prompt, but they are"
+  ],
+  [
+   830.7,
+   "planning to also roll out an image"
+  ],
+  [
+   832.6,
+   "editor later as well. So, stay tuned for"
+  ],
+  [
+   834.9,
+   "that. Note that PE stands for prompt"
+  ],
+  [
+   837.2,
+   "enhancement. That means running your"
+  ],
+  [
+   839.0,
+   "prompt through its built-in prompt"
+  ],
+  [
+   841.0,
+   "enhancer, which I'll show you later in"
+  ],
+  [
+   842.8,
+   "the video. And this basically formats"
+  ],
+  [
+   845.0,
+   "your prompt better before plugging it"
+  ],
+  [
+   846.8,
+   "through Ernie image. And then there's"
+  ],
+  [
+   848.6,
+   "also two different variants of Ernie"
+  ],
+  [
+   850.6,
+   "image. There's the base model and then"
+  ],
+  [
+   852.2,
+   "there's a turbo model. Now, the base"
+  ],
+  [
+   854.4,
+   "Ernie image performs slightly better"
+  ],
+  [
+   856.8,
+   "than Ernie image turbo, but it requires"
+  ],
+  [
+   859.0,
+   "a lot more steps. So, it takes like"
+  ],
+  [
+   860.6,
+   "three to five times longer to generate"
+  ],
+  [
+   862.6,
+   "an image. Whereas, for the turbo model,"
+  ],
+  [
+   864.8,
+   "it's designed for speed. So, you can"
+  ],
+  [
+   866.6,
+   "generate this way faster, but at the"
+  ],
+  [
+   868.4,
+   "sacrifice of some quality, which"
+  ],
+  [
+   870.4,
+   "honestly is barely noticeable, so I just"
+  ],
+  [
+   872.6,
+   "tend to use the turbo model. All right,"
+  ],
+  [
+   874.3,
+   "so those are some benchmark scores."
+  ],
+  [
+   876.2,
+   "Next, let's go over how to install this"
+  ],
+  [
+   878.6,
+   "so you can run it for free and unlimited"
+  ],
+  [
+   880.7,
+   "times on your computer. First of all,"
+  ],
+  [
+   883.0,
+   "note that for both the Ernie image and"
+  ],
+  [
+   885.3,
+   "Ernie image turbo models, they are the"
+  ],
+  [
+   887.4,
+   "same size and each model is roughly 16"
+  ],
+  [
+   890.2,
+   "GB. Plus, you'll also need to load in a"
+  ],
+  [
+   892.8,
+   "text encoder and a VAE to run this. So,"
+  ],
+  [
+   895.7,
+   "in total, at least for the original"
+  ],
+  [
+   898.1,
+   "models, you'll need around 20 GB to run"
+  ],
+  [
+   901.1,
+   "everything, but don't worry, later in"
+  ],
+  [
+   902.9,
+   "the video I'm also going to show you how"
+  ],
+  [
+   904.4,
+   "to run this with even lower VRAM. All"
+  ],
+  [
+   906.8,
+   "right, next I'm going to show you how to"
+  ],
+  [
+   908.8,
+   "run this using a platform called"
+  ],
+  [
+   910.6,
+   "ComfyUI. If you're not familiar with"
+  ],
+  [
+   912.6,
+   "ComfyUI, this is the most popular"
+  ],
+  [
+   914.8,
+   "interface for running open-source image"
+  ],
+  [
+   917.3,
+   "and video generators on your computer."
+  ],
+  [
+   919.8,
+   "In fact, if you don't have this"
+  ],
+  [
+   921.2,
+   "installed yet, see this video for a full"
+  ],
+  [
+   923.8,
+   "installation tutorial. Anyways, back to"
+  ],
+  [
+   926.5,
+   "this video, I'm going to assume you"
+  ],
+  [
+   928.0,
+   "already have ComfyUI installed. So, I'm"
+  ],
+  [
+   930.5,
+   "just opening up my folder which contains"
+  ],
+  [
+   932.9,
+   "Comfy, and first you'll need to update"
+  ],
+  [
+   935.2,
+   "to the latest version. So, simply double"
+  ],
+  [
+   937.4,
+   "click into this update folder, and then"
+  ],
+  [
+   939.2,
+   "I'm just going to double click on update"
+  ],
+  [
+   941.5,
+   "comfyui.bat, and this is going to"
+  ],
+  [
+   943.8,
+   "proceed to update to the latest version."
+  ],
+  [
+   946.5,
+   "All right, after that's done, let's"
+  ],
+  [
+   948.0,
+   "proceed to run ComfyUI. So, I'm going to"
+  ],
+  [
+   950.1,
+   "double click on this run.bat file. All"
+  ],
+  [
+   952.4,
+   "right, after opening up ComfyUI, simply"
+  ],
+  [
+   955.1,
+   "click on templates in the left side bar,"
+  ],
+  [
+   957.6,
+   "and then search for Ernie at the top."
+  ],
+  [
+   960.4,
+   "And you should see that we have these"
+  ],
+  [
+   962.6,
+   "two workflows. Now, both workflows are"
+  ],
+  [
+   964.6,
+   "the same, it's just they use different"
+  ],
+  [
+   966.4,
+   "models. Ernie image requires more steps,"
+  ],
+  [
+   968.6,
+   "Ernie image turbo requires fewer steps."
+  ],
+  [
+   970.8,
+   "So, for me, I'm going to choose this"
+  ],
+  [
+   973.1,
+   "Ernie image turbo. So, you're going to"
+  ],
+  [
+   974.8,
+   "get something like this, and you're"
+  ],
+  [
+   976.6,
+   "going to get some missing models. So, if"
+  ],
+  [
+   979.2,
+   "you click on see errors, the nice thing"
+  ],
+  [
+   981.2,
+   "about ComfyUI is you can see that right"
+  ],
+  [
+   983.2,
+   "now it has detected that we don't have"
+  ],
+  [
+   985.2,
+   "this Ernie image turbo model, but the"
+  ],
+  [
+   987.4,
+   "nice thing is you can just click on this"
+  ],
+  [
+   989.3,
+   "download button here, and it would"
+  ],
+  [
+   991.2,
+   "automatically download the model for"
+  ],
+  [
+   992.8,
+   "you. Or alternatively, if for whatever"
+  ],
+  [
+   995.2,
+   "reason you don't see this left side bar,"
+  ],
+  [
+   997.8,
+   "what you can do is just manually"
+  ],
+  [
+   999.8,
+   "download the models from this note. So,"
+  ],
+  [
+   1001.7,
+   "first we need to click on Ernie image"
+  ],
+  [
+   1003.6,
+   "turbo, and this goes in ComfyUI, and"
+  ],
+  [
+   1006.0,
+   "then models, and then diffusion models."
+  ],
+  [
+   1008.8,
+   "Let's click save. All right, afterwards,"
+  ],
+  [
+   1010.7,
+   "you also need to make sure that you have"
+  ],
+  [
+   1012.6,
+   "this Minestral 3B text encoder. So, if"
+  ],
+  [
+   1016.0,
+   "you don't, simply click on this, and"
+  ],
+  [
+   1018.0,
+   "this goes in ComfyUI, and then models,"
+  ],
+  [
+   1020.5,
+   "and then text encoders. Note that I"
+  ],
+  [
+   1022.8,
+   "already have this here, and this is 7.5"
+  ],
+  [
+   1025.7,
+   "GB in size. All right, afterwards, we"
+  ],
+  [
+   1028.0,
+   "also need this flux 2 VAE. So, if you"
+  ],
+  [
+   1030.6,
+   "don't have this, simply click on this"
+  ],
+  [
+   1032.4,
+   "link, and this goes in ComfyUI, in"
+  ],
+  [
+   1034.8,
+   "models, and then in VAE. This one is"
+  ],
+  [
+   1038.0,
+   "only 300 megabytes in size. All right,"
+  ],
+  [
+   1040.7,
+   "once you've downloaded everything,"
+  ],
+  [
+   1042.2,
+   "simply press R to refresh your model"
+  ],
+  [
+   1045.3,
+   "list. And then afterwards, down here, we"
+  ],
+  [
+   1047.8,
+   "can select our Ernie image turbo model."
+  ],
+  [
+   1050.6,
+   "And then for the clip name, yes, let's"
+  ],
+  [
+   1052.7,
+   "select Minstral 3B. For the VAE, yes,"
+  ],
+  [
+   1056.1,
+   "let's select Flex 2 VAE. All right. Now,"
+  ],
+  [
+   1059.2,
+   "after you've downloaded the models, this"
+  ],
+  [
+   1061.3,
+   "is already fully functional, even though"
+  ],
+  [
+   1062.9,
+   "this red outline is still here. And"
+  ],
+  [
+   1065.4,
+   "actually, what you can do is just"
+  ],
+  [
+   1066.5,
+   "refresh the page, and the red outline"
+  ],
+  [
+   1068.9,
+   "should disappear. So, this is pretty"
+  ],
+  [
+   1070.8,
+   "simple. Here is where you would enter"
+  ],
+  [
+   1073.1,
+   "your prompt, and then here is the width"
+  ],
+  [
+   1075.5,
+   "and the height. And that's pretty much"
+  ],
+  [
+   1077.0,
+   "it. Now, there's this additional toggle"
+  ],
+  [
+   1079.0,
+   "called prompt enhancement. And if you"
+  ],
+  [
+   1080.9,
+   "toggle this on, it's basically going to"
+  ],
+  [
+   1083.3,
+   "use an AI to rewrite your prompt to add"
+  ],
+  [
+   1086.0,
+   "more details and to make it better for"
+  ],
+  [
+   1088.2,
+   "Ernie image. However, that does take up"
+  ],
+  [
+   1090.4,
+   "more VRAM and more time. So, I just tend"
+  ],
+  [
+   1092.8,
+   "to turn this off. And then if you expand"
+  ],
+  [
+   1095.3,
+   "this node, you'll get something like"
+  ],
+  [
+   1097.2,
+   "this. So, there are some additional"
+  ],
+  [
+   1099.2,
+   "settings which you can play around with."
+  ],
+  [
+   1101.5,
+   "You can see here is the prompt"
+  ],
+  [
+   1103.2,
+   "enhancement, which if you turn it on,"
+  ],
+  [
+   1105.4,
+   "here are some additional settings which"
+  ],
+  [
+   1107.1,
+   "you can play around with. And then over"
+  ],
+  [
+   1108.6,
+   "here is the K sampler. So, here is the"
+  ],
+  [
+   1110.8,
+   "number of steps the AI model should go"
+  ],
+  [
+   1112.8,
+   "through to generate your image. Now, for"
+  ],
+  [
+   1114.8,
+   "the turbo model, it's recommended to use"
+  ],
+  [
+   1116.8,
+   "eight steps, whereas for the full model,"
+  ],
+  [
+   1118.8,
+   "it requires way more steps. So, that's"
+  ],
+  [
+   1120.8,
+   "why I prefer to use the turbo model"
+  ],
+  [
+   1122.4,
+   "because it's a lot faster. And then CFG"
+  ],
+  [
+   1124.6,
+   "is like how literally you want the AI to"
+  ],
+  [
+   1126.8,
+   "follow your prompt. The higher the"
+  ],
+  [
+   1128.4,
+   "value, the more literal it is. The lower"
+  ],
+  [
+   1130.8,
+   "the value, the more creative it can get."
+  ],
+  [
+   1133.1,
+   "I just tend to leave it at one, which is"
+  ],
+  [
+   1134.8,
+   "the optimum value, but you can try"
+  ],
+  [
+   1136.8,
+   "bumping it to like 1.2 or 0.8 and see"
+  ],
+  [
+   1140.1,
+   "what that does. And then the sampler is"
+  ],
+  [
+   1142.2,
+   "basically the algorithm that's used to"
+  ],
+  [
+   1144.8,
+   "generate the image. Again, I just tend"
+  ],
+  [
+   1146.8,
+   "to leave it at the default. And that's"
+  ],
+  [
+   1148.6,
+   "pretty much it. So, at the top here, I"
+  ],
+  [
+   1150.2,
+   "can click back to the original workflow,"
+  ],
+  [
+   1152.2,
+   "so collapse all those nodes and noodles,"
+  ],
+  [
+   1154.8,
+   "And and now we can proceed to start"
+  ],
+  [
+   1156.6,
+   "generating an image. So, let's press"
+  ],
+  [
+   1158.7,
+   "run, and right now it's loading all the"
+  ],
+  [
+   1160.8,
+   "models into my VRAM or RAM. And the nice"
+  ],
+  [
+   1163.1,
+   "thing about ComfyUI is it kind of"
+  ],
+  [
+   1164.9,
+   "dynamically allocates memory for me. So,"
+  ],
+  [
+   1167.8,
+   "even though I don't have that much VRAM,"
+  ],
+  [
+   1169.8,
+   "I can still run larger models due to its"
+  ],
+  [
+   1172.0,
+   "dynamic allocation. All right, so that"
+  ],
+  [
+   1173.8,
+   "was pretty quick. That took like less"
+  ],
+  [
+   1176.0,
+   "than 10 seconds, and here's our result."
+  ],
+  [
+   1178.7,
+   "Perfect. By the way, your image is"
+  ],
+  [
+   1180.8,
+   "automatically saved in your ComfyUI's"
+  ],
+  [
+   1183.4,
+   "output folder. So, that's how you can"
+  ],
+  [
+   1185.3,
+   "run Ernie image. Now, again, right now"
+  ],
+  [
+   1187.7,
+   "this requires like 16 to 20 GBs to run,"
+  ],
+  [
+   1191.9,
+   "and you might not have that much on your"
+  ],
+  [
+   1193.4,
+   "GPU. So, next let's also go over how to"
+  ],
+  [
+   1196.5,
+   "install this for low VRAM users."
+  ],
+  [
+   1199.0,
+   "Fortunately, this user called Unsloth"
+  ],
+  [
+   1201.4,
+   "already released some compressed or GGUF"
+  ],
+  [
+   1204.2,
+   "versions that can run on much lower"
+  ],
+  [
+   1206.2,
+   "VRAM. So, I'll link to this page in the"
+  ],
+  [
+   1208.3,
+   "description as well, and if you click on"
+  ],
+  [
+   1210.4,
+   "files and versions, notice that there"
+  ],
+  [
+   1212.2,
+   "are a ton of different compressed"
+  ],
+  [
+   1214.2,
+   "versions you can choose from. The"
+  ],
+  [
+   1215.8,
+   "smallest one is Q2K. This is only 3.18"
+  ],
+  [
+   1220.0,
+   "MBs, and then this goes all the way up"
+  ],
+  [
+   1222.2,
+   "to like 16 GBs. So, try to choose one"
+  ],
+  [
+   1225.5,
+   "that barely fits within your VRAM. For"
+  ],
+  [
+   1227.7,
+   "example, if you have 8 GBs, then perhaps"
+  ],
+  [
+   1230.4,
+   "this Q61 would work at 6.7 GBs. To show"
+  ],
+  [
+   1234.3,
+   "you a quick example, I'm going to just"
+  ],
+  [
+   1236.3,
+   "download the smallest version, Q2K. And"
+  ],
+  [
+   1239.2,
+   "note that the smaller it is, the more"
+  ],
+  [
+   1241.3,
+   "compressed it is, which means there"
+  ],
+  [
+   1242.8,
+   "might be some sacrifice in quality."
+  ],
+  [
+   1245.1,
+   "Anyways, let me press this button to"
+  ],
+  [
+   1247.1,
+   "download, and this goes in ComfyUI, and"
+  ],
+  [
+   1249.5,
+   "then models, and then U-Net. Let's click"
+  ],
+  [
+   1252.1,
+   "save. All right, going back into our"
+  ],
+  [
+   1253.8,
+   "ComfyUI workflow, what we're going to do"
+  ],
+  [
+   1255.6,
+   "is click on this button to expand this"
+  ],
+  [
+   1258.5,
+   "workflow further, and then over here,"
+  ],
+  [
+   1260.9,
+   "what we need to do is replace this"
+  ],
+  [
+   1263.5,
+   "diffusion model with a GGUF loader. Now,"
+  ],
+  [
+   1266.4,
+   "if this is your first time loading a"
+  ],
+  [
+   1268.4,
+   "GGUF, what you need to do is click on"
+  ],
+  [
+   1270.5,
+   "this extensions button and then over"
+  ],
+  [
+   1272.5,
+   "here type GGUF. And what you need to do"
+  ],
+  [
+   1276.1,
+   "is download this one, ComfyUI GGUF by"
+  ],
+  [
+   1279.6,
+   "City96. And even if you have this, it"
+  ],
+  [
+   1282.4,
+   "wouldn't hurt to update this as well."
+  ],
+  [
+   1284.0,
+   "So, let me click on try update to update"
+  ],
+  [
+   1286.6,
+   "to the latest version. All right, so"
+  ],
+  [
+   1288.4,
+   "after updating, it seems like I do need"
+  ],
+  [
+   1290.2,
+   "to restart ComfyUI. So, let's click on"
+  ],
+  [
+   1292.6,
+   "apply and then wait for it to restart."
+  ],
+  [
+   1294.8,
+   "All right, after restarting, again,"
+  ],
+  [
+   1296.4,
+   "let's click on this button to expand the"
+  ],
+  [
+   1299.5,
+   "workflow. And what we need to do is"
+  ],
+  [
+   1301.5,
+   "replace this load diffusion node with a"
+  ],
+  [
+   1304.5,
+   "GGUF loader. So, what I'm going to do is"
+  ],
+  [
+   1306.6,
+   "double click anywhere on the canvas and"
+  ],
+  [
+   1308.9,
+   "then type unit and you should see this"
+  ],
+  [
+   1311.4,
+   "one, unit loader GGUF. So, let's click"
+  ],
+  [
+   1314.2,
+   "on this and let's just put it somewhere"
+  ],
+  [
+   1316.3,
+   "here. And what we need to do is connect"
+  ],
+  [
+   1318.4,
+   "this with the model input of the K"
+  ],
+  [
+   1320.8,
+   "sampler. And this should automatically"
+  ],
+  [
+   1323.0,
+   "disconnect this one. In fact, what we"
+  ],
+  [
+   1324.9,
+   "can do is just click on it and hold"
+  ],
+  [
+   1326.6,
+   "control B to bypass or disable this node"
+  ],
+  [
+   1329.7,
+   "because we don't really need it anymore."
+  ],
+  [
+   1331.5,
+   "And then within this GGUF loader, in"
+  ],
+  [
+   1333.8,
+   "this model drop down, we can select this"
+  ],
+  [
+   1335.9,
+   "Ernie image turbo Q2 GGUF. And that's"
+  ],
+  [
+   1339.3,
+   "pretty much it. So, let's press run. And"
+  ],
+  [
+   1341.8,
+   "here's our results. Notice that this is"
+  ],
+  [
+   1344.1,
+   "lower in quality, but that's because I'm"
+  ],
+  [
+   1345.9,
+   "using like the smallest, the worst, and"
+  ],
+  [
+   1347.7,
+   "the most compressed GGUF. I'm sure with"
+  ],
+  [
+   1350.1,
+   "the larger GGUFs, this can look a bit"
+  ],
+  [
+   1352.3,
+   "better. So, anyways, that is how you can"
+  ],
+  [
+   1354.6,
+   "run Ernie image even if you have less"
+  ],
+  [
+   1356.9,
+   "than like 24 GB of VRAM. And that sums"
+  ],
+  [
+   1359.9,
+   "up my review and installation tutorial"
+  ],
+  [
+   1362.4,
+   "of Ernie image. Just for my initial"
+  ],
+  [
+   1365.1,
+   "tests in terms of visual aesthetics and"
+  ],
+  [
+   1367.7,
+   "detail and prompt following, it does"
+  ],
+  [
+   1370.2,
+   "perform a bit better than the leading"
+  ],
+  [
+   1372.5,
+   "open-source model Z image. It can also"
+  ],
+  [
+   1375.1,
+   "do some soft corn, but if you're looking"
+  ],
+  [
+   1377.5,
+   "for some more intense stuff, then we're"
+  ],
+  [
+   1380.1,
+   "going to have to wait for LoRAs to come"
+  ],
+  [
+   1382.0,
+   "out. Anyways, let me know in the"
+  ],
+  [
+   1383.6,
+   "comments what you think of this. If you"
+  ],
+  [
+   1385.7,
+   "run into any errors during the"
+  ],
+  [
+   1387.5,
+   "installation, welcome to copy and paste"
+  ],
+  [
+   1389.5,
+   "the exact error message in the comments"
+  ],
+  [
+   1391.5,
+   "below and I'll try to help you"
+  ],
+  [
+   1392.8,
+   "troubleshoot as much as possible. As"
+  ],
+  [
+   1395.5,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1397.8,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1400.6,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1402.7,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1404.6,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1407.0,
+   "just so much happening in the world of"
+  ],
+  [
+   1408.8,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1411.2,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1413.6,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1416.0,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1418.6,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1420.9,
+   "that will be in the description below."
+  ],
+  [
+   1422.9,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   1425.0,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "ComfyUI tutorial",
@@ -98,10 +2723,10 @@
     "https://youtu.be/g74Cq9Ip2ik",
     "https://huggingface.co/unsloth/ERNIE-Image-Turbo-GGUF"
    ],
-   "start": null,
-   "end": null,
+   "start": 920,
+   "end": 995,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Installed yet, see this video for a full installation tutorial. Anyways, back to this video, I'm going to assume you already have ComfyUI installed. So, I'm just opening up my folder which contains Comfy, and first you'll need to update to the latest version. So, simply double click into this update folder, and then I'm just going to double click on update comfyui.bat, and this is going to proceed to update to the latest version. All right, after that's done, let's proceed to run ComfyUI. So, I'm going to double click on this run.bat file. All right, after opening up ComfyUI, simply click on templates in the left side bar, and then search for Ernie at the top. And you should see that we have these two workflows. Now, both workflows are the same, it's just they use different models. Ernie image requires more steps, Ernie image turbo requires fewer steps. So, for me, I'm going to choose this Ernie image turbo. So, you're going to get something like this, and you're going to get some missing models. So, if you click on see errors, the nice thing about ComfyUI is you can see that right now it has detected that we don't have this Ernie image turbo model, but the nice thing is you can just click on this download button here, and it would automatically download the model for you. Or alternatively, if for whatever reason you don't see this left side bar,"
   }
  ]
 }

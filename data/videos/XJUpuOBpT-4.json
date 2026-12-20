@@ -3217,5 +3217,53 @@
    "chapter_matched": true,
    "excerpt": "Well, traditionally, developers have tried to solve this using residual connections, which act as bypass lanes that let the signal skip certain layers and keep the math stable. In fact, if you're interested in learning more about residual connections, I cover it in a bit more detail in this video. But, these residual connections are still not enough for, you know, a trillion parameters. So, more recently, the industry has moved toward hyperconnections, which now expand the width of these residual streams to give the signal even more lanes to travel in. But, the DeepSeek paper explicitly mentions that when you scale to over a trillion parameters, even standard hyperconnections start experiencing these catastrophic spikes. These traditional bypass lanes just aren't enough at that scale. So, the engineering team introduced a novel architecture called manifold constraint"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797781649,
+  "results": [
+   {
+    "does": "A large language model with 1 million context length and performance rivaling top closed-source models.",
+    "said": "Shows the model is open-sourced and cost-effective despite DeepSeek having far fewer resources and chips than OpenAI.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "open-source",
+     "context-window",
+     "deepseek",
+     "inference",
+     "params"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "An educational video explaining the fundamentals of large language models.",
+    "said": "Says this video breaks down how LLMs work for viewers who want to understand the underlying technology.",
+    "category": "Research & Science",
+    "tags": [
+     "llm",
+     "education",
+     "explained",
+     "basics",
+     "tutorial",
+     "ai"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A video explaining residual connections and hyperconnections in deep learning architectures.",
+    "said": "Shows how residual connections act as bypass lanes for signal stability, but notes they aren't enough for trillion-parameter models.",
+    "category": "Research & Science",
+    "tags": [
+     "neural-network",
+     "residual-connection",
+     "hyperconnection",
+     "deep-learning",
+     "architecture",
+     "scaling"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }
