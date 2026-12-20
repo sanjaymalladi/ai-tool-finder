@@ -99,8 +99,3093 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/XJUpuOBpT-4/hqdefault.jpg",
  "view_count": 599571,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "DeepSeek is built different. They just"
+  ],
+  [
+   2.9,
+   "dropped a new model, DeepSeek V4. But"
+  ],
+  [
+   5.8,
+   "here's the thing, unlike the top closed"
+  ],
+  [
+   7.9,
+   "[snorts]"
+  ],
+  [
+   8.4,
+   "AI labs out there that are spending"
+  ],
+  [
+   10.5,
+   "billions on data centers with unlimited"
+  ],
+  [
+   13.1,
+   "compute, DeepSeek is incredibly"
+  ],
+  [
+   15.7,
+   "constrained. They don't have nearly as"
+  ],
+  [
+   18.1,
+   "much compute, heck, they don't even have"
+  ],
+  [
+   19.9,
+   "the top Nvidia chips. And their team is"
+  ],
+  [
+   22.2,
+   "like 40 times smaller than OpenAI."
+  ],
+  [
+   24.8,
+   "They're incredibly resource limited, but"
+  ],
+  [
+   27.2,
+   "yet they managed to build a model that's"
+  ],
+  [
+   29.8,
+   "on par with the top closed models out"
+  ],
+  [
+   32.2,
+   "there. The ridiculous thing is, they"
+  ],
+  [
+   34.6,
+   "even open-sourced this, and they even"
+  ],
+  [
+   36.6,
+   "released a paper on how they built it."
+  ],
+  [
+   38.9,
+   "Now, I spent the past few days reading"
+  ],
+  [
+   41.0,
+   "this, and the design is absolutely"
+  ],
+  [
+   43.5,
+   "beautiful and ingenious. But here's the"
+  ],
+  [
+   46.0,
+   "thing, if you're not technical, all this"
+  ],
+  [
+   48.1,
+   "looks like alien language. So in this"
+  ],
+  [
+   50.2,
+   "video, I'm going to break down"
+  ],
+  [
+   51.6,
+   "everything in simple terms, so you can"
+  ],
+  [
+   53.8,
+   "understand how incredibly cracked this"
+  ],
+  [
+   56.4,
+   "model and the DeepSeek team is. Let's"
+  ],
+  [
+   58.9,
+   "jump right in. First, let's talk specs."
+  ],
+  [
+   61.7,
+   "So this latest V4 Pro model is massive."
+  ],
+  [
+   65.5,
+   "It has 1.6 trillion parameters. If"
+  ],
+  [
+   69.0,
+   "you're not technical, parameters are"
+  ],
+  [
+   70.4,
+   "basically the dials and knobs inside the"
+  ],
+  [
+   72.6,
+   "model's brain that stores everything it"
+  ],
+  [
+   75.1,
+   "knows. In theory, the more parameters,"
+  ],
+  [
+   77.4,
+   "the smarter and more capable the model"
+  ],
+  [
+   79.4,
+   "is. And 1.6 trillion parameters is among"
+  ],
+  [
+   82.4,
+   "the best models out there. But this"
+  ],
+  [
+   84.5,
+   "comes with a catch. It's way harder to"
+  ],
+  [
+   87.0,
+   "build and train a model of that size,"
+  ],
+  [
+   89.3,
+   "which we'll talk more about in a second."
+  ],
+  [
+   91.4,
+   "Now this new V4 also has a context"
+  ],
+  [
+   94.3,
+   "length of 1 million tokens. This is"
+  ],
+  [
+   96.8,
+   "basically the model's short-term memory,"
+  ],
+  [
+   98.8,
+   "or how much info you can stuff into your"
+  ],
+  [
+   100.7,
+   "prompt for it to remember all at once. 1"
+  ],
+  [
+   103.6,
+   "million tokens is roughly 750,000"
+  ],
+  [
+   106.8,
+   "words, which is huge. It's like feeding"
+  ],
+  [
+   109.3,
+   "it the entire Harry Potter series and"
+  ],
+  [
+   111.8,
+   "asking it about a very specific detail"
+  ],
+  [
+   114.2,
+   "on a page, and it'll actually remember"
+  ],
+  [
+   116.2,
+   "it. Or for agents, it means the model"
+  ],
+  [
+   118.7,
+   "can run for hours on long tasks without"
+  ],
+  [
+   121.2,
+   "losing track of what it's doing. But"
+  ],
+  [
+   123.1,
+   "again, a 1 million token context window"
+  ],
+  [
+   125.5,
+   "is insanely hard to actually build"
+  ],
+  [
+   127.7,
+   "correctly. So, the DeepSeek team had to"
+  ],
+  [
+   129.7,
+   "come up with some ingenious solutions to"
+  ],
+  [
+   132.1,
+   "all of this. In fact, let's dig deeper"
+  ],
+  [
+   134.4,
+   "into why having a 1 million token"
+  ],
+  [
+   136.5,
+   "context window is so hard. You see,"
+  ],
+  [
+   138.7,
+   "modern AI models don't read text the way"
+  ],
+  [
+   141.8,
+   "we do. Every time it reads a new word,"
+  ],
+  [
+   143.8,
+   "or what's technically called a token, it"
+  ],
+  [
+   146.2,
+   "asks, \"How does this word relate to all"
+  ],
+  [
+   148.6,
+   "the other words before it?\" Take a"
+  ],
+  [
+   150.3,
+   "simple example. The cat didn't cross the"
+  ],
+  [
+   152.7,
+   "street because it was too tired. When it"
+  ],
+  [
+   155.0,
+   "processes each word, it looks at all the"
+  ],
+  [
+   157.2,
+   "words before it to see which ones are"
+  ],
+  [
+   159.4,
+   "most relevant to the current word. In"
+  ],
+  [
+   161.5,
+   "fact, this is the attention part first"
+  ],
+  [
+   163.8,
+   "introduced by the legendary paper"
+  ],
+  [
+   166.1,
+   "Attention Is All You Need by Google. And"
+  ],
+  [
+   168.7,
+   "this is the foundation behind all large"
+  ],
+  [
+   170.9,
+   "language models that we know of today."
+  ],
+  [
+   173.2,
+   "In fact, if you're interested in"
+  ],
+  [
+   174.5,
+   "learning more, definitely see this video"
+  ],
+  [
+   176.9,
+   "for a full explainer. Now, for a short"
+  ],
+  [
+   179.5,
+   "sentence like this, it's fine. If you're"
+  ],
+  [
+   181.8,
+   "at the 10th word, that's just 10"
+  ],
+  [
+   183.5,
+   "comparisons. No big deal. But if you're"
+  ],
+  [
+   185.6,
+   "at the 100,000th word, that's 100,000"
+  ],
+  [
+   189.0,
+   "comparisons. And this is the fundamental"
+  ],
+  [
+   191.3,
+   "bottleneck of every large language"
+  ],
+  [
+   193.2,
+   "model. Imagine pushing this to a million"
+  ],
+  [
+   195.8,
+   "tokens. At that scale, the number of"
+  ],
+  [
+   198.0,
+   "comparisons becomes astronomical. So"
+  ],
+  [
+   201.0,
+   "large that even high-end hardware starts"
+  ],
+  [
+   203.6,
+   "to choke just trying to keep up. And"
+  ],
+  [
+   205.8,
+   "it's not just the compute that suffers."
+  ],
+  [
+   208.2,
+   "To make this all work, the model has to"
+  ],
+  [
+   209.7,
+   "store intermediate results, basically a"
+  ],
+  [
+   212.1,
+   "running memory of everything it has seen"
+  ],
+  [
+   214.0,
+   "so far. This is called the key-value"
+  ],
+  [
+   217.0,
+   "cache, or KV cache. You can think of it"
+  ],
+  [
+   219.6,
+   "as like a massive lookup table. For"
+  ],
+  [
+   222.1,
+   "every past word, it stores information"
+  ],
+  [
+   224.0,
+   "about what that word meant in context."
+  ],
+  [
+   226.7,
+   "Now, at small scales, like for a short"
+  ],
+  [
+   228.9,
+   "paragraph, this is pretty manageable."
+  ],
+  [
+   230.9,
+   "But at a million tokens, it becomes"
+  ],
+  [
+   233.0,
+   "absurd. You're now storing a ton of data"
+  ],
+  [
+   236.0,
+   "just to maintain context for a single"
+  ],
+  [
+   238.6,
+   "conversation. These are like gigabytes"
+  ],
+  [
+   240.8,
+   "sitting in expensive GPU memory just so"
+  ],
+  [
+   243.6,
+   "the model doesn't forget what it read"
+  ],
+  [
+   245.4,
+   "earlier. And if you put these two things"
+  ],
+  [
+   247.3,
+   "together, the insane compute required"
+  ],
+  [
+   249.7,
+   "and this exploding memory issue, you hit"
+  ],
+  [
+   252.6,
+   "a wall. So, how did DeepSeek solve this?"
+  ],
+  [
+   255.9,
+   "Looking at the paper, what's interesting"
+  ],
+  [
+   257.8,
+   "is that the team didn't just throw more"
+  ],
+  [
+   259.7,
+   "brute force compute at the problem"
+  ],
+  [
+   261.5,
+   "because, well, they didn't have a lot of"
+  ],
+  [
+   263.2,
+   "compute. Instead, they asked a much more"
+  ],
+  [
+   265.6,
+   "elegant question. What if the model"
+  ],
+  [
+   267.4,
+   "didn't have to look at everything in the"
+  ],
+  [
+   269.4,
+   "first place? The key idea behind"
+  ],
+  [
+   271.2,
+   "DeepSeek V4 is deceptively simple. Don't"
+  ],
+  [
+   274.5,
+   "treat all past information as equally"
+  ],
+  [
+   276.9,
+   "important because, in reality, it isn't."
+  ],
+  [
+   279.6,
+   "When you're reading a book, you don't"
+  ],
+  [
+   281.0,
+   "constantly reread every page you've ever"
+  ],
+  [
+   283.3,
+   "seen. You skim, you summarize, and you"
+  ],
+  [
+   285.5,
+   "jump back only when something is"
+  ],
+  [
+   287.4,
+   "relevant. Your brain is selective, and"
+  ],
+  [
+   289.7,
+   "DeepSeek tries to do the same thing."
+  ],
+  [
+   291.8,
+   "They call this a hybrid attention"
+  ],
+  [
+   293.7,
+   "architecture, and at its core are two"
+  ],
+  [
+   295.6,
+   "complementary strategies called CSA and"
+  ],
+  [
+   298.3,
+   "HCA. Basically, compress the past and"
+  ],
+  [
+   301.3,
+   "then ignore most of it. Let's start with"
+  ],
+  [
+   303.6,
+   "the compression. So, in a traditional"
+  ],
+  [
+   305.9,
+   "model, every token is stored"
+  ],
+  [
+   307.8,
+   "individually. One word, one entry, no"
+  ],
+  [
+   310.3,
+   "shortcuts. What DeepSeek did instead is"
+  ],
+  [
+   313.3,
+   "group them. So, one part of the system"
+  ],
+  [
+   315.2,
+   "is called Compressed Sparse Attention,"
+  ],
+  [
+   317.8,
+   "or CSA for short. It takes small chunks"
+  ],
+  [
+   320.8,
+   "of tokens, say four at a time, and"
+  ],
+  [
+   323.4,
+   "merges their information into a single"
+  ],
+  [
+   325.6,
+   "denser representation. So, instead of"
+  ],
+  [
+   327.6,
+   "remembering individual tokens, it stores"
+  ],
+  [
+   330.1,
+   "a compact summary of all four. So, right"
+  ],
+  [
+   332.6,
+   "away, you've reduced the sequence length"
+  ],
+  [
+   334.8,
+   "by a factor of four, which means fewer"
+  ],
+  [
+   337.0,
+   "comparisons and less memory, and"
+  ],
+  [
+   339.4,
+   "therefore less compute. But, that alone"
+  ],
+  [
+   341.6,
+   "isn't enough. Even after compressing,"
+  ],
+  [
+   343.9,
+   "you're still left with hundreds of"
+  ],
+  [
+   345.4,
+   "thousands of these blocks at large"
+  ],
+  [
+   346.9,
+   "scales. Still too many to process"
+  ],
+  [
+   349.2,
+   "efficiently. Compression helps, but it"
+  ],
+  [
+   351.3,
+   "doesn't solve the core problem. The real"
+  ],
+  [
+   353.4,
+   "breakthrough comes from the next step,"
+  ],
+  [
+   355.7,
+   "which is sparsity. Once the past is"
+  ],
+  [
+   358.5,
+   "compressed, the model doesn't treat all"
+  ],
+  [
+   360.8,
+   "of it equally relevant. Instead, it uses"
+  ],
+  [
+   363.6,
+   "a fast internal mechanism, kind of like"
+  ],
+  [
+   365.8,
+   "a built-in search engine, to pick out"
+  ],
+  [
+   368.0,
+   "only the most useful pieces. They call"
+  ],
+  [
+   370.4,
+   "this the lightning indexer for sparse"
+  ],
+  [
+   372.7,
+   "selection. When the model processes a"
+  ],
+  [
+   374.5,
+   "new token, it doesn't scan the entire"
+  ],
+  [
+   376.5,
+   "history. It rapidly scores all those"
+  ],
+  [
+   378.8,
+   "compressed blocks and selects only a"
+  ],
+  [
+   380.8,
+   "small subset, the ones that most likely"
+  ],
+  [
+   383.2,
+   "matter for the current context."
+  ],
+  [
+   385.2,
+   "Everything else is ignored, just skipped"
+  ],
+  [
+   387.8,
+   "entirely. And this is a subtle but"
+  ],
+  [
+   389.8,
+   "profound shift. The model isn't trying"
+  ],
+  [
+   392.0,
+   "to remember everything perfectly. It's"
+  ],
+  [
+   393.9,
+   "trying to remember the right things at"
+  ],
+  [
+   395.7,
+   "the right time. And that changes things"
+  ],
+  [
+   397.8,
+   "completely. Instead of doing massive"
+  ],
+  [
+   399.8,
+   "computations over the entire past, it"
+  ],
+  [
+   402.6,
+   "focuses compute only where it actually"
+  ],
+  [
+   405.5,
+   "matters. And this drastically reduces"
+  ],
+  [
+   407.5,
+   "the workload without losing meaningful"
+  ],
+  [
+   409.7,
+   "context. But DeepSeek didn't stop there,"
+  ],
+  [
+   412.4,
+   "because sometimes you do want a broad"
+  ],
+  [
+   414.8,
+   "high-level understanding of everything"
+  ],
+  [
+   416.9,
+   "that came before, even if you don't need"
+  ],
+  [
+   418.8,
+   "the fine details. That's where the"
+  ],
+  [
+   420.5,
+   "second system comes in. So, this is"
+  ],
+  [
+   422.6,
+   "called heavily compressed attention, or"
+  ],
+  [
+   425.0,
+   "HCA for short. Here, the compression is"
+  ],
+  [
+   427.9,
+   "far more aggressive. Instead of grouping"
+  ],
+  [
+   430.2,
+   "four tokens, it groups something like"
+  ],
+  [
+   432.2,
+   "128 tokens, or like an entire paragraph"
+  ],
+  [
+   435.6,
+   "into a single representation. Now,"
+  ],
+  [
+   437.8,
+   "you're shrinking the sequence length by"
+  ],
+  [
+   439.5,
+   "orders of magnitude. And at that point,"
+  ],
+  [
+   441.9,
+   "something interesting happens. The"
+  ],
+  [
+   443.6,
+   "sequence becomes so short that the model"
+  ],
+  [
+   446.1,
+   "can afford to look at everything at"
+  ],
+  [
+   448.2,
+   "once, because everything is now small"
+  ],
+  [
+   450.6,
+   "enough to handle. So, you end up with a"
+  ],
+  [
+   452.9,
+   "layered strategy. One pathway keeps"
+  ],
+  [
+   455.3,
+   "moderately detailed chunks and"
+  ],
+  [
+   457.2,
+   "selectively retrieves the most relevant"
+  ],
+  [
+   459.2,
+   "ones. Another one keeps extremely"
+  ],
+  [
+   461.4,
+   "compressed summaries of the entire"
+  ],
+  [
+   463.3,
+   "history, and both are used together"
+  ],
+  [
+   466.0,
+   "interleaved through the network. So,"
+  ],
+  [
+   468.1,
+   "this is a balance between precision and"
+  ],
+  [
+   470.5,
+   "efficiency, between remembering"
+  ],
+  [
+   472.2,
+   "everything and remembering just enough."
+  ],
+  [
+   474.6,
+   "Instead of asking, \"How do we process"
+  ],
+  [
+   476.4,
+   "all of this?\" now DeepSeek flipped the"
+  ],
+  [
+   478.7,
+   "question to \"How little can we process"
+  ],
+  [
+   481.1,
+   "and still understand everything?\" But,"
+  ],
+  [
+   483.2,
+   "there's an obvious problem with this"
+  ],
+  [
+   485.1,
+   "approach. If you compress 128 tokens or"
+  ],
+  [
+   488.1,
+   "an entire paragraph into a single"
+  ],
+  [
+   490.1,
+   "mathematical representation, you're"
+  ],
+  [
+   492.2,
+   "throwing information away. There's no"
+  ],
+  [
+   494.3,
+   "way around that. You're trading detail"
+  ],
+  [
+   496.3,
+   "for efficiency. But, what happens when"
+  ],
+  [
+   498.4,
+   "you actually need a specific detail"
+  ],
+  [
+   500.7,
+   "back? What if you ask the model about a"
+  ],
+  [
+   502.7,
+   "very specific sentence buried half a"
+  ],
+  [
+   504.8,
+   "million tokens ago? Not the general"
+  ],
+  [
+   506.8,
+   "idea, but the exact phrasing or a"
+  ],
+  [
+   509.3,
+   "specific number. If that entire"
+  ],
+  [
+   511.5,
+   "paragraph had been compressed into a"
+  ],
+  [
+   513.4,
+   "single block, wouldn't that information"
+  ],
+  [
+   515.3,
+   "be gone? So, this is the fundamental"
+  ],
+  [
+   517.3,
+   "problem in every compression system. The"
+  ],
+  [
+   519.8,
+   "more you shrink something, the more you"
+  ],
+  [
+   521.7,
+   "risk losing what made it precise. But,"
+  ],
+  [
+   524.3,
+   "the cracked team at DeepSeek also solved"
+  ],
+  [
+   527.0,
+   "this issue. So, their solution wasn't to"
+  ],
+  [
+   529.4,
+   "avoid compression, it was to balance it."
+  ],
+  [
+   532.3,
+   "They introduced a third pathway that"
+  ],
+  [
+   534.4,
+   "does the opposite. It keeps information"
+  ],
+  [
+   537.0,
+   "completely uncompressed. So, this is"
+  ],
+  [
+   539.2,
+   "called the sliding window attention."
+  ],
+  [
+   541.5,
+   "While the model aggressively compresses"
+  ],
+  [
+   544.0,
+   "the distant past, the sliding window"
+  ],
+  [
+   546.1,
+   "continuously tracks the most recent"
+  ],
+  [
+   548.4,
+   "tokens, let's say the last 128 words,"
+  ],
+  [
+   551.2,
+   "with full exact fidelity. Word for word,"
+  ],
+  [
+   554.4,
+   "no compression. So, now you have three"
+  ],
+  [
+   557.0,
+   "parallel views of the same document. One"
+  ],
+  [
+   559.6,
+   "that's highly compressed, capturing the"
+  ],
+  [
+   561.6,
+   "broad detail of everything that came"
+  ],
+  [
+   563.5,
+   "before it. One that's moderately"
+  ],
+  [
+   565.2,
+   "compressed, selectively retrieving"
+  ],
+  [
+   567.2,
+   "relevant chunks when needed. And one"
+  ],
+  [
+   569.4,
+   "that's completely uncompressed,"
+  ],
+  [
+   571.6,
+   "preserving the immediate context in"
+  ],
+  [
+   574.0,
+   "perfect detail. To understand how these"
+  ],
+  [
+   576.6,
+   "work together, it helps to think of a"
+  ],
+  [
+   578.7,
+   "student studying for an exam. You don't"
+  ],
+  [
+   581.4,
+   "reread the entire textbook every time"
+  ],
+  [
+   583.5,
+   "you answer a question, right? Instead,"
+  ],
+  [
+   585.4,
+   "you operate on multiple levels at once."
+  ],
+  [
+   588.2,
+   "You keep the last few pages open in"
+  ],
+  [
+   590.0,
+   "front of you because they're immediately"
+  ],
+  [
+   592.0,
+   "relevant. That's your sliding window."
+  ],
+  [
+   594.4,
+   "You rely on summaries of earlier"
+  ],
+  [
+   596.3,
+   "chapters to keep the big picture in"
+  ],
+  [
+   598.2,
+   "mind. So, that's the heavily compressed"
+  ],
+  [
+   600.4,
+   "attention. And when you need something"
+  ],
+  [
+   602.1,
+   "specific, you look through your"
+  ],
+  [
+   603.8,
+   "highlighted sections. That's the"
+  ],
+  [
+   605.6,
+   "lightning indexer for sparse retrieval."
+  ],
+  [
+   608.0,
+   "What DeepSeek does is turn that"
+  ],
+  [
+   610.0,
+   "intuitive human strategy into a precise"
+  ],
+  [
+   612.7,
+   "mathematical system by interleaving"
+  ],
+  [
+   614.8,
+   "these three distinct attention"
+  ],
+  [
+   616.8,
+   "strategies layer by layer through the"
+  ],
+  [
+   619.3,
+   "neural network, DeepSeek V4 manages to"
+  ],
+  [
+   621.8,
+   "capture the best of all possible worlds."
+  ],
+  [
+   624.5,
+   "It gets deep, long-range retrieval, and"
+  ],
+  [
+   627.0,
+   "also broad understanding, and also"
+  ],
+  [
+   629.1,
+   "sharp, immediate focus. It's able to"
+  ],
+  [
+   631.9,
+   "achieve a 1 million token context window"
+  ],
+  [
+   634.9,
+   "while side-stepping the devastating"
+  ],
+  [
+   637.2,
+   "compute cost of traditional attention."
+  ],
+  [
+   639.8,
+   "And the efficiency payoff they document"
+  ],
+  [
+   642.6,
+   "in the paper is pretty insane. So, they"
+  ],
+  [
+   644.9,
+   "benchmarked this new V4 version against"
+  ],
+  [
+   647.9,
+   "the previous DeepSeek V3.2, which for"
+  ],
+  [
+   651.0,
+   "context was already considered one of"
+  ],
+  [
+   652.6,
+   "the most efficient large language models"
+  ],
+  [
+   655.1,
+   "in the industry. But even for V4, which"
+  ],
+  [
+   658.3,
+   "has a huge 1.6 trillion parameters with"
+  ],
+  [
+   661.7,
+   "a massive 1 million token context"
+  ],
+  [
+   664.8,
+   "you can see that DeepSeek V4 Pro"
+  ],
+  [
+   667.7,
+   "requires 3.7 times lower flops, or you"
+  ],
+  [
+   671.3,
+   "can think of this as compute, compared"
+  ],
+  [
+   673.7,
+   "to the previous DeepSeek version 3.2."
+  ],
+  [
+   676.8,
+   "Version 4 runs on roughly 27%"
+  ],
+  [
+   680.4,
+   "of the compute that was required for the"
+  ],
+  [
+   682.4,
+   "previous version. That's an insane"
+  ],
+  [
+   684.7,
+   "improvement in efficiency. Here's"
+  ],
+  [
+   686.8,
+   "another crazy chart. This is the KV"
+  ],
+  [
+   689.0,
+   "cache. Again, this is like the"
+  ],
+  [
+   690.4,
+   "short-term memory of the AI model, and"
+  ],
+  [
+   692.8,
+   "here you can see that DeepSeek version 4"
+  ],
+  [
+   695.6,
+   "Pro is like almost 10 times smaller than"
+  ],
+  [
+   698.8,
+   "the previous DeepSeek version. It only"
+  ],
+  [
+   701.0,
+   "requires 10% of the KV cache memory. So,"
+  ],
+  [
+   704.5,
+   "in other words, they reduced the memory"
+  ],
+  [
+   706.0,
+   "footprint of the model's short-term"
+  ],
+  [
+   708.2,
+   "memory by 90%. That alone completely"
+  ],
+  [
+   711.7,
+   "changes the hardware requirements for"
+  ],
+  [
+   714.2,
+   "deploying these huge models. It makes"
+  ],
+  [
+   716.5,
+   "them ultra-efficient. But, here's the"
+  ],
+  [
+   718.9,
+   "question. Does solving attention"
+  ],
+  [
+   720.7,
+   "actually solve the whole problem? Not"
+  ],
+  [
+   723.1,
+   "even close, because the challenge isn't"
+  ],
+  [
+   725.4,
+   "just memory, it's also scale. Now,"
+  ],
+  [
+   727.8,
+   "again, this new V4 Pro has a whopping"
+  ],
+  [
+   730.8,
+   "1.6 trillion parameters. Again, these"
+  ],
+  [
+   733.7,
+   "are the dials and knobs that make up the"
+  ],
+  [
+   735.7,
+   "model's intelligence. And this is"
+  ],
+  [
+   737.6,
+   "massive. This is like one of the biggest"
+  ],
+  [
+   739.8,
+   "models in the industry. And all these"
+  ],
+  [
+   741.8,
+   "parameters means the model is huge with"
+  ],
+  [
+   744.3,
+   "many, many layers. When you stack dozens"
+  ],
+  [
+   747.2,
+   "of these layers together at a trillion"
+  ],
+  [
+   749.5,
+   "parameter scale, the system can become"
+  ],
+  [
+   751.6,
+   "very unstable. The signals flowing"
+  ],
+  [
+   754.1,
+   "through the network start to amplify"
+  ],
+  [
+   756.2,
+   "like crazy, and just as a simple side"
+  ],
+  [
+   758.2,
+   "effect of all this math. Think of it"
+  ],
+  [
+   760.2,
+   "like a microphone placed too close to a"
+  ],
+  [
+   762.6,
+   "speaker. You know that high-pitched"
+  ],
+  [
+   764.3,
+   "screech feedback? That's exactly the"
+  ],
+  [
+   766.9,
+   "same feedback loop in neural networks,"
+  ],
+  [
+   769.1,
+   "but instead of sound, it's numbers. The"
+  ],
+  [
+   770.9,
+   "values explode, the loss function"
+  ],
+  [
+   773.0,
+   "diverges, and it's really easy to crash"
+  ],
+  [
+   775.6,
+   "a training run. This is called a signal"
+  ],
+  [
+   777.8,
+   "explosion. So, how do you stop"
+  ],
+  [
+   780.4,
+   "parameter network from crashing? Well,"
+  ],
+  [
+   782.6,
+   "traditionally, developers have tried to"
+  ],
+  [
+   784.7,
+   "solve this using residual connections,"
+  ],
+  [
+   786.9,
+   "which act as bypass lanes that let the"
+  ],
+  [
+   789.2,
+   "signal skip certain layers and keep the"
+  ],
+  [
+   791.4,
+   "math stable. In fact, if you're"
+  ],
+  [
+   792.9,
+   "interested in learning more about"
+  ],
+  [
+   794.8,
+   "residual connections, I cover it in a"
+  ],
+  [
+   796.9,
+   "bit more detail in this video. But,"
+  ],
+  [
+   799.1,
+   "these residual connections are still not"
+  ],
+  [
+   801.0,
+   "enough for, you know, a trillion"
+  ],
+  [
+   802.7,
+   "parameters. So, more recently, the"
+  ],
+  [
+   804.7,
+   "industry has moved toward"
+  ],
+  [
+   806.2,
+   "hyperconnections, which now expand the"
+  ],
+  [
+   809.1,
+   "width of these residual streams to give"
+  ],
+  [
+   811.0,
+   "the signal even more lanes to travel in."
+  ],
+  [
+   813.9,
+   "But, the DeepSeek paper explicitly"
+  ],
+  [
+   816.1,
+   "mentions that when you scale to over a"
+  ],
+  [
+   818.4,
+   "trillion parameters, even standard"
+  ],
+  [
+   820.7,
+   "hyperconnections start experiencing"
+  ],
+  [
+   822.6,
+   "these catastrophic spikes. These"
+  ],
+  [
+   824.6,
+   "traditional bypass lanes just aren't"
+  ],
+  [
+   827.1,
+   "enough at that scale. So, the"
+  ],
+  [
+   828.6,
+   "engineering team introduced a novel"
+  ],
+  [
+   831.0,
+   "architecture called manifold constraint"
+  ],
+  [
+   833.7,
+   "hyperconnections, or MHC for short. In"
+  ],
+  [
+   836.6,
+   "fact, they published a full paper on it"
+  ],
+  [
+   838.4,
+   "back in January of this year. And this"
+  ],
+  [
+   840.8,
+   "is where the math in the paper gets"
+  ],
+  [
+   842.4,
+   "genuinely beautiful. The core idea is to"
+  ],
+  [
+   845.0,
+   "take these residual connections and"
+  ],
+  [
+   846.8,
+   "constrain it onto something called a"
+  ],
+  [
+   849.2,
+   "manifold of doubly stochastic matrices."
+  ],
+  [
+   852.5,
+   "Now, what on earth does that mean? It"
+  ],
+  [
+   854.6,
+   "probably sounds like pure alien"
+  ],
+  [
+   856.4,
+   "language, so let's break it down. On my"
+  ],
+  [
+   858.3,
+   "channel, I featured so many different AI"
+  ],
+  [
+   860.4,
+   "models and tools, it can be very"
+  ],
+  [
+   862.5,
+   "overwhelming. What if you can use all of"
+  ],
+  [
+   864.6,
+   "these models all in one platform? And"
+  ],
+  [
+   867.0,
+   "that brings us to Chat LLM by Abacus AI,"
+  ],
+  [
+   870.3,
+   "the sponsor of this video. Chat LLM is"
+  ],
+  [
+   872.7,
+   "an all-in-one platform for you to use"
+  ],
+  [
+   874.8,
+   "the best AI models out there. You can"
+  ],
+  [
+   877.1,
+   "seamlessly switch between different"
+  ],
+  [
+   878.8,
+   "models in your chats. Plus, you can also"
+  ],
+  [
+   881.1,
+   "use all the top image generators out"
+  ],
+  [
+   883.4,
+   "there, as well as the top video models"
+  ],
+  [
+   885.6,
+   "out there, all in one integrated"
+  ],
+  [
+   887.3,
+   "platform. And they're usually very quick"
+  ],
+  [
+   889.2,
+   "to add a model to their site once it"
+  ],
+  [
+   890.7,
+   "comes out. Plus, if you're coding"
+  ],
+  [
+   892.3,
+   "something, they have a really useful"
+  ],
+  [
+   894.3,
+   "artifact feature so that you can preview"
+  ],
+  [
+   896.7,
+   "your generation side by side. Plus, they"
+  ],
+  [
+   899.3,
+   "have a deep agent feature, which can do"
+  ],
+  [
+   901.6,
+   "some really complex tasks all"
+  ],
+  [
+   903.5,
+   "autonomously, like creating PowerPoints,"
+  ],
+  [
+   905.6,
+   "websites, and research reports. It's"
+  ],
+  [
+   908.0,
+   "going to supercharge your productivity."
+  ],
+  [
+   910.3,
+   "Best of all, you can access all these AI"
+  ],
+  [
+   912.7,
+   "models and image and video generators"
+  ],
+  [
+   914.6,
+   "and deep agent for only $10 a month."
+  ],
+  [
+   917.4,
+   "This is way cheaper than if you paid for"
+  ],
+  [
+   919.6,
+   "each tool separately. Definitely check"
+  ],
+  [
+   921.8,
+   "out chat.llm that comes with deep agent"
+  ],
+  [
+   924.1,
+   "in the description below. You can think"
+  ],
+  [
+   926.1,
+   "of the residual connections not as a"
+  ],
+  [
+   928.0,
+   "simple pipe carrying the signal forward,"
+  ],
+  [
+   930.4,
+   "but as a distribution grid. In a normal"
+  ],
+  [
+   933.1,
+   "unconstrained network, as the signal"
+  ],
+  [
+   935.4,
+   "flows through layer after layer, the"
+  ],
+  [
+   937.5,
+   "pressure in that grid can accidentally"
+  ],
+  [
+   939.3,
+   "build up. And when it does, it feeds on"
+  ],
+  [
+   941.2,
+   "itself and it creates a massive feedback"
+  ],
+  [
+   943.7,
+   "loop just like a microphone near a"
+  ],
+  [
+   945.8,
+   "speaker, which causes the signal"
+  ],
+  [
+   947.5,
+   "explosion. Well, here's the key idea."
+  ],
+  [
+   950.2,
+   "Instead of trying to dampen that"
+  ],
+  [
+   952.0,
+   "explosion after it happens, DeepSeek"
+  ],
+  [
+   954.8,
+   "enforces a hard rule before it can ever"
+  ],
+  [
+   957.6,
+   "occur. It forces the residuals to behave"
+  ],
+  [
+   961.1,
+   "like what is called a doubly stochastic"
+  ],
+  [
+   963.2,
+   "matrix. In other words, every row must"
+  ],
+  [
+   965.5,
+   "sum up to one and every column must also"
+  ],
+  [
+   968.0,
+   "sum up to one. In plain terms, that"
+  ],
+  [
+   970.0,
+   "means the total signal is always"
+  ],
+  [
+   971.9,
+   "conserved. It will never amplify. The"
+  ],
+  [
+   974.6,
+   "signal can literally not blow up because"
+  ],
+  [
+   977.0,
+   "of these constraints, because the math"
+  ],
+  [
+   978.7,
+   "forbids it. But here's the real"
+  ],
+  [
+   980.3,
+   "challenge. Defining that rule is easy,"
+  ],
+  [
+   982.9,
+   "but applying it at the trillion"
+  ],
+  [
+   984.6,
+   "parameter scale is not. So, to make it"
+  ],
+  [
+   987.1,
+   "work, they used something called the"
+  ],
+  [
+   989.1,
+   "Sinkhorn algorithm. Basically, before"
+  ],
+  [
+   991.8,
+   "each layer processes the signal, the"
+  ],
+  [
+   993.9,
+   "model runs a rapid sequence of row and"
+  ],
+  [
+   996.8,
+   "column normalizations, around 20"
+  ],
+  [
+   999.4,
+   "iterations, until the matrix perfectly"
+  ],
+  [
+   1002.4,
+   "satisfies those constraints. At a first"
+  ],
+  [
+   1004.8,
+   "glance, this sounds terrible. We just"
+  ],
+  [
+   1006.8,
+   "spent all this time optimizing compute,"
+  ],
+  [
+   1009.0,
+   "and now you're saying we need to insert"
+  ],
+  [
+   1011.0,
+   "a 20-step loop for every layer in a 1.6"
+  ],
+  [
+   1014.5,
+   "trillion parameter model? That would"
+  ],
+  [
+   1016.3,
+   "require way too much compute and kill"
+  ],
+  [
+   1018.4,
+   "performance. But here's where the genius"
+  ],
+  [
+   1020.7,
+   "engineering of DeepSeek kicks in. They"
+  ],
+  [
+   1023.0,
+   "used very aggressive low-level"
+  ],
+  [
+   1025.3,
+   "optimization. So, these are like"
+  ],
+  [
+   1026.9,
+   "programs that control how the GPU"
+  ],
+  [
+   1029.2,
+   "actually runs computations. Really"
+  ],
+  [
+   1031.4,
+   "complex stuff like fused GPU kernels,"
+  ],
+  [
+   1034.1,
+   "selective recomputation, etc. This is"
+  ],
+  [
+   1036.9,
+   "really deep and niche. Basically, think"
+  ],
+  [
+   1039.1,
+   "of this as like custom tweaking the GPU"
+  ],
+  [
+   1042.0,
+   "to be even more optimized. And"
+  ],
+  [
+   1044.0,
+   "basically, they were able to shrink the"
+  ],
+  [
+   1047.4,
+   "overhead of this entire process to only"
+  ],
+  [
+   1050.5,
+   "6.7%"
+  ],
+  [
+   1052.5,
+   "of runtime. So, yes, there's a cost to"
+  ],
+  [
+   1054.9,
+   "adding a 20-step loop to each layer, but"
+  ],
+  [
+   1057.0,
+   "it's only 6.7% more time. A relatively"
+  ],
+  [
+   1060.2,
+   "small price to pay compared to having a"
+  ],
+  [
+   1062.7,
+   "training run crash due to a signal"
+  ],
+  [
+   1064.8,
+   "explosion. So, it's a very worthy"
+  ],
+  [
+   1067.0,
+   "insurance policy. This is how they were"
+  ],
+  [
+   1069.1,
+   "able to keep the signal of a trillion"
+  ],
+  [
+   1071.2,
+   "parameter model from exploding. But they"
+  ],
+  [
+   1073.6,
+   "didn't stop there. You see, to train a"
+  ],
+  [
+   1076.0,
+   "massive model, you need an optimizer"
+  ],
+  [
+   1078.2,
+   "function. This is the algorithm that"
+  ],
+  [
+   1079.9,
+   "decides how the model learns from its"
+  ],
+  [
+   1082.0,
+   "mistakes. How should its dials and knobs"
+  ],
+  [
+   1084.1,
+   "be changed if its response is wrong? If"
+  ],
+  [
+   1087.0,
+   "you want to learn more about how a model"
+  ],
+  [
+   1088.8,
+   "is trained, again, see this explainer"
+  ],
+  [
+   1091.2,
+   "video for more details. For now, just"
+  ],
+  [
+   1093.5,
+   "think of this algorithm as deciding how"
+  ],
+  [
+   1095.7,
+   "the model should adjust its dials and"
+  ],
+  [
+   1097.6,
+   "knobs if its response is wrong. Now, for"
+  ],
+  [
+   1100.3,
+   "years, the industry standard has been an"
+  ],
+  [
+   1102.2,
+   "algorithm called AdamW, but DeepSeek"
+  ],
+  [
+   1104.8,
+   "also replaced this with a custom"
+  ],
+  [
+   1107.1,
+   "optimizer called Muon. Here's how Muon"
+  ],
+  [
+   1110.1,
+   "works in simple terms. Instead of"
+  ],
+  [
+   1112.0,
+   "applying updates directly, you can think"
+  ],
+  [
+   1114.1,
+   "of Muon as like reshaping them using a"
+  ],
+  [
+   1116.2,
+   "two-phase process. First, aggressively"
+  ],
+  [
+   1119.1,
+   "pushing the system toward convergence,"
+  ],
+  [
+   1121.1,
+   "and then carefully stabilizing it. You"
+  ],
+  [
+   1123.3,
+   "can think of this as like tuning"
+  ],
+  [
+   1125.6,
+   "First, you make big rough adjustments to"
+  ],
+  [
+   1127.9,
+   "get the strings close to the right"
+  ],
+  [
+   1129.4,
+   "pitch. Then you switch to tiny precise"
+  ],
+  [
+   1131.7,
+   "tweaks to adjust things into the perfect"
+  ],
+  [
+   1134.3,
+   "pitch. Rough and fast at first, then"
+  ],
+  [
+   1136.6,
+   "switch to subtle precise adjustments."
+  ],
+  [
+   1139.1,
+   "That combination lets the model learn"
+  ],
+  [
+   1140.8,
+   "faster and also stay stable. So, at this"
+  ],
+  [
+   1143.7,
+   "point, the picture is coming together."
+  ],
+  [
+   1145.8,
+   "You've got a hybrid attention system"
+  ],
+  [
+   1147.9,
+   "solving the memory problem, a"
+  ],
+  [
+   1149.4,
+   "mathematically constrained architecture"
+  ],
+  [
+   1151.3,
+   "preventing signal explosions and a"
+  ],
+  [
+   1153.6,
+   "highly optimized algorithm that"
+  ],
+  [
+   1155.5,
+   "accelerates learning. On paper, it's"
+  ],
+  [
+   1157.9,
+   "beautiful, but here's the reality check."
+  ],
+  [
+   1160.4,
+   "There's a huge gap between elegant"
+  ],
+  [
+   1162.5,
+   "equations and getting thousands of GPUs"
+  ],
+  [
+   1165.2,
+   "in a data center to actually execute"
+  ],
+  [
+   1167.3,
+   "them efficiently. And at the scale of"
+  ],
+  [
+   1169.6,
+   "DeepSeek V4 at 1.6 trillion parameters,"
+  ],
+  [
+   1173.0,
+   "the biggest bottleneck isn't even"
+  ],
+  [
+   1174.6,
+   "computation anymore. It's communication."
+  ],
+  [
+   1177.2,
+   "This model is so huge that it can't just"
+  ],
+  [
+   1179.7,
+   "live on one chip or even one rack. The"
+  ],
+  [
+   1182.2,
+   "layers of a model have to be scattered"
+  ],
+  [
+   1184.0,
+   "across different racks in a data center."
+  ],
+  [
+   1186.4,
+   "Now, while a GPU or even a rack of GPUs"
+  ],
+  [
+   1189.2,
+   "can process stuff really quickly, the"
+  ],
+  [
+   1191.4,
+   "problem now is that as the model"
+  ],
+  [
+   1193.7,
+   "processes data, that data needs to flow"
+  ],
+  [
+   1196.3,
+   "from rack to rack to rack. If GPUs need"
+  ],
+  [
+   1199.2,
+   "to wait for data to be sent to it, well,"
+  ],
+  [
+   1201.5,
+   "every millisecond of waiting is wasted"
+  ],
+  [
+   1203.7,
+   "money. Ideally, you want nothing in the"
+  ],
+  [
+   1206.2,
+   "data center to ever be idle. Of course,"
+  ],
+  [
+   1208.8,
+   "the cracked DeepSeek team was also aware"
+  ],
+  [
+   1211.5,
+   "of this issue, and here's how they"
+  ],
+  [
+   1213.2,
+   "solved it. Instead of waiting for a"
+  ],
+  [
+   1214.7,
+   "massive batch of data to arrive before"
+  ],
+  [
+   1217.6,
+   "kicking off computation, they basically"
+  ],
+  [
+   1220.0,
+   "choreographed the data transfer. In"
+  ],
+  [
+   1222.2,
+   "simple terms, they broke it down into"
+  ],
+  [
+   1223.9,
+   "smaller sequential waves. As soon as the"
+  ],
+  [
+   1226.7,
+   "data required for the first wave"
+  ],
+  [
+   1228.9,
+   "arrives, the GPUs immediately spin up"
+  ],
+  [
+   1231.5,
+   "and start crunching the numbers. And"
+  ],
+  [
+   1233.2,
+   "while those GPUs are working on wave"
+  ],
+  [
+   1235.2,
+   "one, the data for wave two is already"
+  ],
+  [
+   1237.8,
+   "actively traveling over the network"
+  ],
+  [
+   1239.8,
+   "cables in the background. Then wave"
+  ],
+  [
+   1241.8,
+   "three and wave four and so on."
+  ],
+  [
+   1244.0,
+   "Computation and communication are"
+  ],
+  [
+   1245.9,
+   "perfectly overlapped. So, the network"
+  ],
+  [
+   1248.3,
+   "latency essentially disappears. The"
+  ],
+  [
+   1250.6,
+   "network cables stay saturated with data,"
+  ],
+  [
+   1253.2,
+   "the compute cores stay busy crunching"
+  ],
+  [
+   1255.3,
+   "numbers, and the whole system runs on"
+  ],
+  [
+   1257.4,
+   "one continuously beautifully optimized"
+  ],
+  [
+   1260.0,
+   "pipeline. But to choreograph something"
+  ],
+  [
+   1262.1,
+   "this complex at the microscopic level of"
+  ],
+  [
+   1264.6,
+   "GPU computing is really hard. You can't"
+  ],
+  [
+   1267.8,
+   "just use standard coding languages. So,"
+  ],
+  [
+   1270.5,
+   "the paper mentioned how they used a"
+  ],
+  [
+   1271.9,
+   "specific language called Tile Lang to"
+  ],
+  [
+   1275.0,
+   "develop what are known as fused kernels."
+  ],
+  [
+   1277.8,
+   "A fused kernel is basically taking"
+  ],
+  [
+   1279.7,
+   "multiple separate math operations and"
+  ],
+  [
+   1281.8,
+   "merging them into one single command, so"
+  ],
+  [
+   1284.2,
+   "the GPU doesn't have to keep wasting"
+  ],
+  [
+   1286.1,
+   "time reading and writing intermediate"
+  ],
+  [
+   1288.1,
+   "results back to its main memory. It"
+  ],
+  [
+   1290.4,
+   "saves an enormous amount of time, but"
+  ],
+  [
+   1292.6,
+   "writing fused kernels by hand is"
+  ],
+  [
+   1294.7,
+   "notoriously error-prone and"
+  ],
+  [
+   1296.7,
+   "exponentially harder when you're working"
+  ],
+  [
+   1298.7,
+   "with over a trillion moving parts. The"
+  ],
+  [
+   1301.2,
+   "awesome thing is they've even published"
+  ],
+  [
+   1302.9,
+   "a GitHub repo where they open source how"
+  ],
+  [
+   1304.8,
+   "exactly they did this, but basically"
+  ],
+  [
+   1306.9,
+   "they used something called a Z3 SMT"
+  ],
+  [
+   1310.0,
+   "solver to 100% prove that their fused"
+  ],
+  [
+   1314.2,
+   "kernel code was indeed correct."
+  ],
+  [
+   1316.4,
+   "Remember, at the scale, even a one in a"
+  ],
+  [
+   1318.6,
+   "billion error could happen constantly"
+  ],
+  [
+   1320.7,
+   "and silently corrupt the model. Instead"
+  ],
+  [
+   1323.1,
+   "of hoping the code works, they need to"
+  ],
+  [
+   1324.8,
+   "mathematically guarantee it. And the"
+  ],
+  [
+   1327.0,
+   "remarkable thing is they were able to do"
+  ],
+  [
+   1329.3,
+   "this using some incredibly clever and"
+  ],
+  [
+   1331.4,
+   "complex math. All right, up to now we've"
+  ],
+  [
+   1333.9,
+   "already covered a ton of pieces. If we"
+  ],
+  [
+   1336.0,
+   "zoom out, we have the parallel attention"
+  ],
+  [
+   1337.9,
+   "compression, we have the manifold"
+  ],
+  [
+   1339.6,
+   "constrained hyperconnections, we have"
+  ],
+  [
+   1341.6,
+   "the Muon optimizer, we even fine-tune"
+  ],
+  [
+   1344.0,
+   "how a data center should fit and run the"
+  ],
+  [
+   1346.6,
+   "model. All of this is just the"
+  ],
+  [
+   1348.5,
+   "architecture design. Next, we also need"
+  ],
+  [
+   1350.9,
+   "to feed it data to train the model, so"
+  ],
+  [
+   1353.6,
+   "it actually becomes intelligent and"
+  ],
+  [
+   1355.4,
+   "performant. Well, here it says DeepSeek"
+  ],
+  [
+   1358.1,
+   "V4 Probe was trained on 33 trillion"
+  ],
+  [
+   1361.2,
+   "tokens. It's hard to imagine how huge"
+  ],
+  [
+   1363.6,
+   "this is, but it's basically like more"
+  ],
+  [
+   1365.8,
+   "text than any human could process in"
+  ],
+  [
+   1368.1,
+   "many lifetimes of reading. If you just"
+  ],
+  [
+   1370.4,
+   "throw all this data at the model,"
+  ],
+  [
+   1372.5,
+   "there's a risk of it just drowning in"
+  ],
+  [
+   1374.2,
+   "it. It's like if you give a complete"
+  ],
+  [
+   1375.8,
+   "noob a very advanced textbook on quantum"
+  ],
+  [
+   1378.2,
+   "physics, he'll just get very overwhelmed"
+  ],
+  [
+   1380.4,
+   "and likely fail to learn anything. So,"
+  ],
+  [
+   1382.7,
+   "for DeepSeek, they didn't throw the"
+  ],
+  [
+   1384.4,
+   "entire data set at it at once. Instead,"
+  ],
+  [
+   1387.5,
+   "they used a curriculum. At the start,"
+  ],
+  [
+   1389.6,
+   "the model only sees short sequences,"
+  ],
+  [
+   1392.0,
+   "around 4,000 tokens, just enough to"
+  ],
+  [
+   1394.3,
+   "learn local structure like grammar,"
+  ],
+  [
+   1396.3,
+   "syntax, and basic patterns. Then, as the"
+  ],
+  [
+   1398.7,
+   "training stabilizes, they gradually"
+  ],
+  [
+   1400.9,
+   "stretch the context from 16K, and then"
+  ],
+  [
+   1404.0,
+   "after that, they increase it further to"
+  ],
+  [
+   1405.6,
+   "64K, all the way up to the full 1"
+  ],
+  [
+   1409.1,
+   "million token window. It's like slowly"
+  ],
+  [
+   1411.5,
+   "extending the working memory of a brain"
+  ],
+  [
+   1414.1,
+   "while it's still learning how to think."
+  ],
+  [
+   1416.1,
+   "But again, here's where things get"
+  ],
+  [
+   1417.5,
+   "messy. At this scale, with 1.6 trillion"
+  ],
+  [
+   1420.6,
+   "parameters and feeding it stuff with a"
+  ],
+  [
+   1423.1,
+   "million tokens, training can become very"
+  ],
+  [
+   1425.7,
+   "unstable. One of the biggest threats is"
+  ],
+  [
+   1427.8,
+   "something called a loss spike. In simple"
+  ],
+  [
+   1430.0,
+   "terms, the math basically blows up, and"
+  ],
+  [
+   1432.4,
+   "the whole training run crashes. The"
+  ],
+  [
+   1434.4,
+   "usual industry fix is not really ideal."
+  ],
+  [
+   1437.4,
+   "You just stop and roll back to an"
+  ],
+  [
+   1439.0,
+   "earlier save and try again. It's"
+  ],
+  [
+   1441.2,
+   "expensive, and it doesn't actually fix"
+  ],
+  [
+   1443.3,
+   "anything. Now, DeepSeek did something"
+  ],
+  [
+   1445.4,
+   "weird. They introduced something called"
+  ],
+  [
+   1448.0,
+   "anticipatory routing. It doesn't look at"
+  ],
+  [
+   1450.5,
+   "now, but instead, it looks at slightly"
+  ],
+  [
+   1452.5,
+   "earlier versions of now, historical"
+  ],
+  [
+   1454.6,
+   "snapshots of the model's parameters, and"
+  ],
+  [
+   1456.8,
+   "uses those to make decisions. And you"
+  ],
+  [
+   1459.2,
+   "might be thinking, that sounds"
+  ],
+  [
+   1460.6,
+   "counterintuitive, right? Why"
+  ],
+  [
+   1462.2,
+   "deliberately use outdated information"
+  ],
+  [
+   1464.7,
+   "when you're training the system? And"
+  ],
+  [
+   1466.1,
+   "that's because the instability is in the"
+  ],
+  [
+   1468.3,
+   "noise, the sharp, chaotic fluctuations"
+  ],
+  [
+   1470.7,
+   "that happen step by step. The real trend"
+  ],
+  [
+   1473.4,
+   "underneath moves slowly. It's like when"
+  ],
+  [
+   1476.0,
+   "you're looking at a stock chart, the"
+  ],
+  [
+   1477.7,
+   "daily movements can be quite chaotic,"
+  ],
+  [
+   1480.2,
+   "but if you look at a moving average,"
+  ],
+  [
+   1481.9,
+   "then you can see the overall trend more"
+  ],
+  [
+   1484.2,
+   "clearly. By using a slightly older"
+  ],
+  [
+   1486.7,
+   "snapshot, the system effectively ignores"
+  ],
+  [
+   1489.5,
+   "the noise and locks onto the underlying"
+  ],
+  [
+   1491.8,
+   "trend. And to make this practical, they"
+  ],
+  [
+   1493.5,
+   "don't even run it constantly. The system"
+  ],
+  [
+   1495.9,
+   "monitors its internal statistics, and"
+  ],
+  [
+   1498.2,
+   "the moment it detects early signs of a"
+  ],
+  [
+   1500.2,
+   "loss spike, it activates this"
+  ],
+  [
+   1502.6,
+   "anticipatory routing to stabilize the"
+  ],
+  [
+   1505.2,
+   "signal and then gradually hands control"
+  ],
+  [
+   1507.4,
+   "back to real-time routing once the"
+  ],
+  [
+   1509.7,
+   "danger passes. So, the model is like"
+  ],
+  [
+   1511.7,
+   "self-stabilizing during training and"
+  ],
+  [
+   1514.1,
+   "combined with the earlier constraint"
+  ],
+  [
+   1515.9,
+   "systems, they built something genuinely"
+  ],
+  [
+   1518.8,
+   "remarkable. A massive model that's built"
+  ],
+  [
+   1521.0,
+   "by a really small team that's"
+  ],
+  [
+   1522.4,
+   "constrained in resources and compute."
+  ],
+  [
+   1525.0,
+   "But, it's even able to match the"
+  ],
+  [
+   1526.4,
+   "performance of the top models out there."
+  ],
+  [
+   1529.3,
+   "You can see across all these different"
+  ],
+  [
+   1531.1,
+   "benchmarks for knowledge and reasoning"
+  ],
+  [
+   1533.0,
+   "as well as agentic capabilities, it's"
+  ],
+  [
+   1535.3,
+   "pretty much on par with some of the top"
+  ],
+  [
+   1537.4,
+   "closed models out there including Opus"
+  ],
+  [
+   1539.9,
+   "4.6 Max and Gemini 3.1 Pro. And if you"
+  ],
+  [
+   1543.6,
+   "look at the win rate between DeepSeek"
+  ],
+  [
+   1546.2,
+   "and Opus 4.6 Max, this was Claude's"
+  ],
+  [
+   1549.3,
+   "previous best model, you can see that"
+  ],
+  [
+   1551.6,
+   "DeepSeek version 4 on average has a"
+  ],
+  [
+   1554.1,
+   "higher win rate than Opus 4.6. It also"
+  ],
+  [
+   1557.4,
+   "outcompetes Opus 4.6 across all these"
+  ],
+  [
+   1559.9,
+   "tasks. Here's another crazy achievement."
+  ],
+  [
+   1562.7,
+   "In the realm of frontier mathematics, we"
+  ],
+  [
+   1565.0,
+   "have this benchmark called the Putnam"
+  ],
+  [
+   1566.9,
+   "2025 and this is like famously known as"
+  ],
+  [
+   1570.0,
+   "one of the most difficult undergraduate"
+  ],
+  [
+   1571.9,
+   "math competitions in the world. But get"
+  ],
+  [
+   1574.4,
+   "this, DeepSeek V4 achieved a perfect"
+  ],
+  [
+   1577.4,
+   "score, 120 out of 120. And remember it's"
+  ],
+  [
+   1581.0,
+   "1 million token context window. This is"
+  ],
+  [
+   1583.4,
+   "like its short-term memory or how much"
+  ],
+  [
+   1585.6,
+   "info you stuff into your prompt at once"
+  ],
+  [
+   1588.4,
+   "for it to remember. When pushed to the"
+  ],
+  [
+   1590.7,
+   "absolute extreme limit of 1 million"
+  ],
+  [
+   1593.5,
+   "tokens, its retrieval accuracy even"
+  ],
+  [
+   1596.1,
+   "beats Google's latest Gemini 3.1 Pro,"
+  ],
+  [
+   1599.6,
+   "which also has million tokens. And if"
+  ],
+  [
+   1601.6,
+   "you look at this independent leaderboard"
+  ],
+  [
+   1603.6,
+   "from artificial analysis, you can see"
+  ],
+  [
+   1605.6,
+   "that DeepSeek V4 Pro is like the second"
+  ],
+  [
+   1609.0,
+   "best open-source model out there just"
+  ],
+  [
+   1611.1,
+   "below Kim and K 2.6 and it's edging very"
+  ],
+  [
+   1613.7,
+   "close to the top closed models out there"
+  ],
+  [
+   1615.8,
+   "from Google and Anthropic and OpenAI."
+  ],
+  [
+   1618.5,
+   "And that sums up my deep dive on"
+  ],
+  [
+   1620.8,
+   "DeepSeek V4. Just to summarize, here's"
+  ],
+  [
+   1623.5,
+   "the cracked design of this model. This"
+  ],
+  [
+   1625.8,
+   "is incredibly tricky to build because it"
+  ],
+  [
+   1628.5,
+   "has a massive 1.6 trillion parameters"
+  ],
+  [
+   1631.1,
+   "with a context window of a million"
+  ],
+  [
+   1633.2,
+   "tokens. You've got an interleaved"
+  ],
+  [
+   1634.9,
+   "attention system solving the memory"
+  ],
+  [
+   1636.8,
+   "problem, a constraint architecture"
+  ],
+  [
+   1638.8,
+   "preventing signal explosions, a highly"
+  ],
+  [
+   1641.3,
+   "optimized algorithm that accelerates"
+  ],
+  [
+   1643.2,
+   "learning, some beautiful low-level code"
+  ],
+  [
+   1645.7,
+   "that makes sure it runs efficiently in a"
+  ],
+  [
+   1647.6,
+   "data center, and some really clever"
+  ],
+  [
+   1650.1,
+   "self-stabilizing training, plus a ton of"
+  ],
+  [
+   1652.8,
+   "other technical details I didn't even"
+  ],
+  [
+   1654.8,
+   "cover, otherwise the video would be way"
+  ],
+  [
+   1657.0,
+   "too long. But in the end, you get a"
+  ],
+  [
+   1659.5,
+   "beast of a model that's on par with the"
+  ],
+  [
+   1662.4,
+   "top closed models out there. And that's"
+  ],
+  [
+   1664.6,
+   "really the theme behind this entire"
+  ],
+  [
+   1667.0,
+   "video. It's not just one breakthrough,"
+  ],
+  [
+   1669.4,
+   "it's dozens of cleverly engineered"
+  ],
+  [
+   1671.6,
+   "solutions all working together that"
+  ],
+  [
+   1673.9,
+   "turns something pretty much impossible"
+  ],
+  [
+   1676.3,
+   "possible. And remember that the DeepSeek"
+  ],
+  [
+   1678.2,
+   "team is very constrained in resources."
+  ],
+  [
+   1680.8,
+   "They don't have a huge data center, they"
+  ],
+  [
+   1683.2,
+   "don't even have the top Nvidia GPUs."
+  ],
+  [
+   1685.6,
+   "Their team is way smaller than OpenAI or"
+  ],
+  [
+   1687.8,
+   "Google, yet they were able to optimize"
+  ],
+  [
+   1690.4,
+   "everything so efficiently and still"
+  ],
+  [
+   1692.9,
+   "achieve top-tier performance. And the"
+  ],
+  [
+   1695.4,
+   "ridiculous thing is, instead of just"
+  ],
+  [
+   1697.3,
+   "keeping it closed and behind a paywall,"
+  ],
+  [
+   1699.7,
+   "they actually open-sourced the model."
+  ],
+  [
+   1702.3,
+   "So, it's out on Hugging Face, you can"
+  ],
+  [
+   1704.4,
+   "download this for free and run it"
+  ],
+  [
+   1706.1,
+   "offline if you have the right hardware."
+  ],
+  [
+   1708.1,
+   "And they even released this paper"
+  ],
+  [
+   1710.1,
+   "spilling all the info on how it was"
+  ],
+  [
+   1712.3,
+   "designed and how they trained it,"
+  ],
+  [
+   1714.1,
+   "including this infrastructure stuff,"
+  ],
+  [
+   1716.0,
+   "which is like top secret for the closed"
+  ],
+  [
+   1718.4,
+   "AI labs. This is info that they never"
+  ],
+  [
+   1720.8,
+   "share. There are so many gold nuggets in"
+  ],
+  [
+   1722.9,
+   "this paper, it's hard to believe that"
+  ],
+  [
+   1724.8,
+   "they're for all of this for free. What a"
+  ],
+  [
+   1727.4,
+   "cracked team. Anyways, that sums up my"
+  ],
+  [
+   1729.4,
+   "explainer on the new Deep Seek V4. I"
+  ],
+  [
+   1731.9,
+   "dove way deeper this time with a ton of"
+  ],
+  [
+   1734.1,
+   "technical stuff, so hopefully it was"
+  ],
+  [
+   1736.2,
+   "easy to understand. Let me know in the"
+  ],
+  [
+   1738.1,
+   "comments what you think of this. As"
+  ],
+  [
+   1739.9,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1742.2,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1745.0,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1747.1,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1749.0,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1751.4,
+   "just so much happening in the world of"
+  ],
+  [
+   1753.2,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1755.6,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1758.0,
+   "really stay up to date with all that's"
+  ],
+  [
+   1760.4,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1763.0,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1765.3,
+   "that will be in the description below."
+  ],
+  [
+   1767.2,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1769.3,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Deepseek v4",
@@ -110,7 +3195,7 @@
    "start": 0,
    "end": 60,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "DeepSeek is built different. They just dropped a new model, DeepSeek V4. But here's the thing, unlike the top closed [snorts] AI labs out there that are spending billions on data centers with unlimited compute, DeepSeek is incredibly constrained. They don't have nearly as much compute, heck, they don't even have the top Nvidia chips. And their team is like 40 times smaller than OpenAI. They're incredibly resource limited, but yet they managed to build a model that's on par with the top closed models out there. The ridiculous thing is, they even open-sourced this, and they even released a paper on how they built it. Now, I spent the past few days reading this, and the design is absolutely beautiful and ingenious. But here's the thing, if you're not technical, all this looks like alien language. So in this video, I'm going to break down everything in simple terms, so you can understand how incredibly cracked this model and the DeepSeek team is. Let's jump right in. First, let's talk specs."
   },
   {
    "name": "LLMs explained",
@@ -130,7 +3215,7 @@
    "start": 780,
    "end": 832,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Well, traditionally, developers have tried to solve this using residual connections, which act as bypass lanes that let the signal skip certain layers and keep the math stable. In fact, if you're interested in learning more about residual connections, I cover it in a bit more detail in this video. But, these residual connections are still not enough for, you know, a trillion parameters. So, more recently, the industry has moved toward hyperconnections, which now expand the width of these residual streams to give the signal even more lanes to travel in. But, the DeepSeek paper explicitly mentions that when you scale to over a trillion parameters, even standard hyperconnections start experiencing these catastrophic spikes. These traditional bypass lanes just aren't enough at that scale. So, the engineering team introduced a novel architecture called manifold constraint"
   }
  ]
 }

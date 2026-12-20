@@ -94,8 +94,2877 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/G-oNwbngkt0/hqdefault.jpg",
  "view_count": 231234,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "OpenAI just released their latest model,"
+  ],
+  [
+   2.9,
+   "GPT 5.5, and this is now the best and"
+  ],
+  [
+   6.3,
+   "most performant AI model you can use."
+  ],
+  [
+   8.9,
+   "This is a huge upgrade if you use it"
+  ],
+  [
+   10.9,
+   "properly. So, in this video, I'm going"
+  ],
+  [
+   12.5,
+   "to show you all of the incredible things"
+  ],
+  [
+   14.5,
+   "you can do with it. Plus, we're going to"
+  ],
+  [
+   16.0,
+   "go over its specs and where to use it,"
+  ],
+  [
+   18.0,
+   "and finally, we're going to compare its"
+  ],
+  [
+   19.6,
+   "performance and benchmarks against other"
+  ],
+  [
+   21.6,
+   "competitor models. Let's jump right in."
+  ],
+  [
+   24.4,
+   "Thanks to HubSpot for sponsoring this"
+  ],
+  [
+   26.1,
+   "video. First of all, note that all the"
+  ],
+  [
+   28.0,
+   "top models out there can already do"
+  ],
+  [
+   30.0,
+   "simple stuff like helping you summarize"
+  ],
+  [
+   32.0,
+   "things, writing an essay, writing emails"
+  ],
+  [
+   34.2,
+   "or social media posts, and other simple"
+  ],
+  [
+   36.3,
+   "stuff. So, I'm not going to test any of"
+  ],
+  [
+   38.1,
+   "these in this video. I'm going to give"
+  ],
+  [
+   39.8,
+   "it way trickier tasks and really push it"
+  ],
+  [
+   42.4,
+   "to its limits so you can see how"
+  ],
+  [
+   44.4,
+   "performant this is. Now, there are"
+  ],
+  [
+   46.8,
+   "several places where you can use GPT"
+  ],
+  [
+   49.0,
+   "5.5. Of course, you can use it on"
+  ],
+  [
+   51.6,
+   "ChatGPT, but especially if you're trying"
+  ],
+  [
+   54.0,
+   "to build or vibe code something, then"
+  ],
+  [
+   56.6,
+   "it's highly recommended that you use"
+  ],
+  [
+   58.8,
+   "their Codex app instead, which you can"
+  ],
+  [
+   61.4,
+   "download and try for free. Because in"
+  ],
+  [
+   63.4,
+   "Codex, you can basically get an agent or"
+  ],
+  [
+   65.6,
+   "multiple agents to work on an entire"
+  ],
+  [
+   68.2,
+   "project in a folder. For example, for"
+  ],
+  [
+   71.0,
+   "this video, you can see that I have all"
+  ],
+  [
+   73.1,
+   "these different folders, and each is a"
+  ],
+  [
+   75.0,
+   "separate project, which I'll show you in"
+  ],
+  [
+   77.0,
+   "a second. And this allows you to build"
+  ],
+  [
+   79.1,
+   "way more complex stuff and also keep"
+  ],
+  [
+   81.2,
+   "iterating on your project. This is much"
+  ],
+  [
+   83.3,
+   "more effective compared to just using"
+  ],
+  [
+   85.3,
+   "the ChatGPT interface. Let's start off"
+  ],
+  [
+   87.6,
+   "with a really hard test already. Build a"
+  ],
+  [
+   90.2,
+   "fully interactive 3D digital twin of"
+  ],
+  [
+   92.8,
+   "Earth that allows users to zoom"
+  ],
+  [
+   94.6,
+   "seamlessly from outer space down to"
+  ],
+  [
+   97.1,
+   "individual city streets. Show a"
+  ],
+  [
+   99.1,
+   "realistic Planet Earth. Use publicly"
+  ],
+  [
+   101.8,
+   "available assets, models, and layers if"
+  ],
+  [
+   104.1,
+   "needed. Make sure it loads efficiently"
+  ],
+  [
+   106.4,
+   "on a regular web browser. And then for"
+  ],
+  [
+   108.6,
+   "this, I'm going to select GPT 5 extra"
+  ],
+  [
+   111.6,
+   "high, and then press run. Now, this is a"
+  ],
+  [
+   114.1,
+   "thinking model, so it actually thought"
+  ],
+  [
+   116.3,
+   "for quite a while before it gave me this"
+  ],
+  [
+   119.4,
+   "output. And this output is already"
+  ],
+  [
+   121.2,
+   "pretty good. But the 3D buildings were"
+  ],
+  [
+   123.6,
+   "kind of lackluster, so I wrote make the"
+  ],
+  [
+   125.7,
+   "3D view look better. It should span all"
+  ],
+  [
+   128.2,
+   "buildings. And then afterwards, it was"
+  ],
+  [
+   130.4,
+   "kind of laggy, so I wrote the buildings"
+  ],
+  [
+   132.4,
+   "should be loaded more efficiently for a"
+  ],
+  [
+   134.1,
+   "regular web browser. And finally, here"
+  ],
+  [
+   136.6,
+   "is what we get. So, here is what the"
+  ],
+  [
+   139.0,
+   "Earth digital twin looks like. It even"
+  ],
+  [
+   141.4,
+   "was able to map the cities onto this"
+  ],
+  [
+   144.0,
+   "globe in 3D. Very nice. Now, if I click"
+  ],
+  [
+   147.0,
+   "on night, this has night lights enabled."
+  ],
+  [
+   150.2,
+   "Very nice. All right, next, let's click"
+  ],
+  [
+   152.4,
+   "on New York and it automatically pans me"
+  ],
+  [
+   155.5,
+   "to New York. Let's turn off night now,"
+  ],
+  [
+   158.6,
+   "and then let's click on San Francisco,"
+  ],
+  [
+   161.4,
+   "and indeed it zooms into San Francisco."
+  ],
+  [
+   163.9,
+   "All right, next, let me try to click on"
+  ],
+  [
+   166.2,
+   "this button to dive into street view,"
+  ],
+  [
+   168.2,
+   "and indeed it was able to give me this"
+  ],
+  [
+   170.4,
+   "street view. Next, let's also click on"
+  ],
+  [
+   172.4,
+   "3D buildings, and it's able to render"
+  ],
+  [
+   174.7,
+   "all these 3D buildings. How cool is"
+  ],
+  [
+   177.4,
+   "that? Now, if I disable streets, you can"
+  ],
+  [
+   179.8,
+   "see just the 3D buildings like this."
+  ],
+  [
+   182.6,
+   "Really cool. In just a few prompts, it's"
+  ],
+  [
+   184.8,
+   "able to code up everything that I"
+  ],
+  [
+   186.6,
+   "specified in the prompt. It's able to"
+  ],
+  [
+   188.5,
+   "give me a street view map with 3D"
+  ],
+  [
+   190.5,
+   "buildings. It's also able to give me a"
+  ],
+  [
+   192.5,
+   "planet view with night lights. I can"
+  ],
+  [
+   194.6,
+   "probably add other layers here as well."
+  ],
+  [
+   197.0,
+   "This is pretty awesome. So, that's one"
+  ],
+  [
+   198.9,
+   "example of some pretty complex things"
+  ],
+  [
+   201.2,
+   "that you can get it to code up. Next,"
+  ],
+  [
+   203.0,
+   "I'm going to start a new project, and"
+  ],
+  [
+   204.6,
+   "then here, let's develop a ray tracing"
+  ],
+  [
+   207.0,
+   "simulation featuring one sphere, one"
+  ],
+  [
+   209.1,
+   "cube, and one pyramid. The environment"
+  ],
+  [
+   211.4,
+   "is a blue sky is a blue sky with a"
+  ],
+  [
+   213.9,
+   "checkered ground. Add adjustable"
+  ],
+  [
+   215.7,
+   "parameters like position, reflectivity,"
+  ],
+  [
+   218.0,
+   "roughness, translucency, and other"
+  ],
+  [
+   219.8,
+   "material properties of the sphere. Put"
+  ],
+  [
+   222.4,
+   "everything in a standalone HTML file."
+  ],
+  [
+   224.7,
+   "Make sure it loads efficiently on a"
+  ],
+  [
+   226.8,
+   "regular web browser. This is a key"
+  ],
+  [
+   228.5,
+   "phrase that I like to use to make it run"
+  ],
+  [
+   230.3,
+   "smoothly. Let's press generate. All"
+  ],
+  [
+   232.2,
+   "right, so here's what I got at first and"
+  ],
+  [
+   234.4,
+   "it already worked right out of the box,"
+  ],
+  [
+   236.4,
+   "but notice that in the prompt, I only"
+  ],
+  [
+   238.3,
+   "got it to give me the settings for the"
+  ],
+  [
+   240.7,
+   "sphere. So, next what I did was prompted"
+  ],
+  [
+   243.4,
+   "it to add the same sliders to the other"
+  ],
+  [
+   245.3,
+   "shapes as well. And then afterwards, it"
+  ],
+  [
+   247.3,
+   "seems like the reflections of the other"
+  ],
+  [
+   249.6,
+   "shapes weren't really rendered"
+  ],
+  [
+   251.3,
+   "correctly, so I wrote \"Make sure each"
+  ],
+  [
+   253.2,
+   "shape's material properties are also"
+  ],
+  [
+   255.5,
+   "correct when reflected in another shape"
+  ],
+  [
+   257.6,
+   "or seen through a translucent shape.\""
+  ],
+  [
+   259.8,
+   "That's pretty much it. And just like"
+  ],
+  [
+   261.2,
+   "three prompts, here's what we got. So,"
+  ],
+  [
+   263.2,
+   "let me open this index.html file and"
+  ],
+  [
+   266.0,
+   "then I can also click on this button to"
+  ],
+  [
+   268.2,
+   "open it in an external browser. Indeed,"
+  ],
+  [
+   270.6,
+   "we have these three shapes. Let's adjust"
+  ],
+  [
+   273.2,
+   "the position of the sphere. So, these"
+  ],
+  [
+   275.4,
+   "sliders work. Let's adjust the radius."
+  ],
+  [
+   277.6,
+   "So, radius also works. And then"
+  ],
+  [
+   279.5,
+   "reflectivity, let's make this super"
+  ],
+  [
+   281.3,
+   "reflective and let's also decrease the"
+  ],
+  [
+   284.0,
+   "roughness. And then for translucency,"
+  ],
+  [
+   286.2,
+   "let's change this all the way to zero,"
+  ],
+  [
+   289.2,
+   "so it's like a really reflective"
+  ],
+  [
+   291.1,
+   "metallic sphere. And as you can see, the"
+  ],
+  [
+   293.2,
+   "reflections are correct. You can clearly"
+  ],
+  [
+   295.7,
+   "see the reflections of the shapes in the"
+  ],
+  [
+   298.2,
+   "sphere. Now, if I drag translucency all"
+  ],
+  [
+   300.6,
+   "the way to one, you can see that now it"
+  ],
+  [
+   303.5,
+   "turns into a very transparent sphere."
+  ],
+  [
+   306.5,
+   "Really cool. And then I can also play"
+  ],
+  [
+   308.2,
+   "with this IOR setting, which does this."
+  ],
+  [
+   310.5,
+   "Very nice. And then the specular"
+  ],
+  [
+   312.4,
+   "setting. This is very subtle, but it"
+  ],
+  [
+   314.3,
+   "adjusts the surface of the sphere. And"
+  ],
+  [
+   316.4,
+   "then let's also change the color to"
+  ],
+  [
+   318.9,
+   "something like green. So, color also"
+  ],
+  [
+   321.4,
+   "works. In fact, if I decrease"
+  ],
+  [
+   323.0,
+   "translucency, then you can see the color"
+  ],
+  [
+   324.9,
+   "a bit better. Let's set this back to"
+  ],
+  [
+   327.0,
+   "blue. All right, so that's the sphere."
+  ],
+  [
+   329.0,
+   "Let me also quickly test the sliders for"
+  ],
+  [
+   331.8,
+   "the other shapes. So, position works for"
+  ],
+  [
+   334.1,
+   "the cube. Size also works. Reflectivity"
+  ],
+  [
+   337.2,
+   "also works. Very nice. And translucency"
+  ],
+  [
+   340.3,
+   "also works. And then IOR also works. And"
+  ],
+  [
+   343.5,
+   "if we look through the cube because it's"
+  ],
+  [
+   345.6,
+   "like 90% translucent, you can clearly"
+  ],
+  [
+   347.8,
+   "see the sphere through the cube. And"
+  ],
+  [
+   350.3,
+   "then, finally, let's also test the"
+  ],
+  [
+   352.2,
+   "pyramid really quickly. So, the position"
+  ],
+  [
+   354.8,
+   "and the size work. Let's also increase"
+  ],
+  [
+   356.8,
+   "the reflectivity. So, that works. Notice"
+  ],
+  [
+   359.6,
+   "that the reflection of the pyramid in"
+  ],
+  [
+   361.7,
+   "the sphere also changes as we change the"
+  ],
+  [
+   364.2,
+   "reflectivity. And then, let's also"
+  ],
+  [
+   366.2,
+   "adjust translucency. So, that works."
+  ],
+  [
+   368.9,
+   "Very nice. And let's set the color to"
+  ],
+  [
+   371.9,
+   "white. All right. So, right now we have"
+  ],
+  [
+   374.1,
+   "the pyramid and the cube translucent and"
+  ],
+  [
+   376.2,
+   "the sphere is metallic. Finally, let's"
+  ],
+  [
+   378.4,
+   "also adjust the sphere to completely"
+  ],
+  [
+   380.5,
+   "translucent. And here's what we get. So,"
+  ],
+  [
+   383.0,
+   "it's able to render all of this in just"
+  ],
+  [
+   385.1,
+   "three prompts. Really impressive. All"
+  ],
+  [
+   387.2,
+   "right. Next, I'm going to also show you"
+  ],
+  [
+   388.6,
+   "some examples in ChatGPT. So, if you"
+  ],
+  [
+   391.2,
+   "click on this model drop down, you can"
+  ],
+  [
+   392.7,
+   "click on configure and then select Pro"
+  ],
+  [
+   395.1,
+   "5.5 here. And then, for the thinking"
+  ],
+  [
+   397.7,
+   "effort, let's set this to extended so"
+  ],
+  [
+   400.0,
+   "you can see the most performant version."
+  ],
+  [
+   402.2,
+   "All right. Let's see if it can identify"
+  ],
+  [
+   404.0,
+   "cancer. I'm going to paste in this image"
+  ],
+  [
+   406.5,
+   "and then ask it to describe what this"
+  ],
+  [
+   409.2,
+   "photo is about. If there are any lesions"
+  ],
+  [
+   411.6,
+   "in the photo, circle them. Let's press"
+  ],
+  [
+   413.6,
+   "run. It is correct that this is a"
+  ],
+  [
+   415.3,
+   "montage of axial chest CT slices. Let's"
+  ],
+  [
+   418.6,
+   "download the annotated image and see if"
+  ],
+  [
+   420.4,
+   "it was able to circle the lesions. All"
+  ],
+  [
+   422.6,
+   "right. On the left is GPT's answer and"
+  ],
+  [
+   425.4,
+   "on the right is the correct answer. You"
+  ],
+  [
+   427.5,
+   "can see for slide one, it was not able"
+  ],
+  [
+   430.6,
+   "to circle the lesion correctly, which"
+  ],
+  [
+   432.7,
+   "should be over here. For slide two, it"
+  ],
+  [
+   435.1,
+   "was able to get it, but this one is"
+  ],
+  [
+   436.4,
+   "pretty obvious. For slide three, it also"
+  ],
+  [
+   438.6,
+   "got it correct. And for slide four, it"
+  ],
+  [
+   440.6,
+   "was also able to get it correct. So, not"
+  ],
+  [
+   442.9,
+   "completely perfect. It was able to get"
+  ],
+  [
+   444.9,
+   "three out of four right. Everyone's"
+  ],
+  [
+   447.0,
+   "learning AI right now, but most people"
+  ],
+  [
+   449.2,
+   "hit the same wall. You can use the"
+  ],
+  [
+   451.1,
+   "tools, you just don't know how to turn"
+  ],
+  [
+   452.9,
+   "that into something that actually makes"
+  ],
+  [
+   454.6,
+   "money. You've probably thought of"
+  ],
+  [
+   456.2,
+   "building an AI app, but figuring out"
+  ],
+  [
+   458.0,
+   "what to create or whether your idea will"
+  ],
+  [
+   460.5,
+   "actually make money can feel"
+  ],
+  [
+   462.0,
+   "overwhelming. That's why you should"
+  ],
+  [
+   463.9,
+   "check out the 50-plus AI app ideas"
+  ],
+  [
+   466.4,
+   "making millions database by HubSpot. I"
+  ],
+  [
+   469.5,
+   "put it in the description below so you"
+  ],
+  [
+   471.1,
+   "can access it for free. This database"
+  ],
+  [
+   473.5,
+   "gives you access to dozens of real app"
+  ],
+  [
+   477.0,
+   "ideas that are already generating"
+  ],
+  [
+   478.8,
+   "revenue. You can explore thousands of"
+  ],
+  [
+   481.0,
+   "data points to see what's working right"
+  ],
+  [
+   482.9,
+   "now in the market. It lets you filter"
+  ],
+  [
+   485.0,
+   "ideas by industry, platform, and product"
+  ],
+  [
+   488.0,
+   "type. This makes it easy to find"
+  ],
+  [
+   490.4,
+   "opportunities that match your skills,"
+  ],
+  [
+   492.2,
+   "interests, or business goals. Plus, each"
+  ],
+  [
+   494.7,
+   "entry includes links to full case"
+  ],
+  [
+   496.6,
+   "studies so you can dig deeper and"
+  ],
+  [
+   498.3,
+   "understand how these apps were built and"
+  ],
+  [
+   500.4,
+   "how they actually make money. My"
+  ],
+  [
+   502.2,
+   "favorite part is how practical and easy"
+  ],
+  [
+   504.3,
+   "to use this resource is. Instead of"
+  ],
+  [
+   506.4,
+   "guessing what might work, you get real"
+  ],
+  [
+   508.9,
+   "examples of AI apps that are already"
+  ],
+  [
+   510.8,
+   "succeeding in the market, which makes it"
+  ],
+  [
+   513.0,
+   "much easier to validate your next idea."
+  ],
+  [
+   515.3,
+   "You don't need to reinvent the wheel"
+  ],
+  [
+   516.8,
+   "here. You can access the full database"
+  ],
+  [
+   519.0,
+   "for free using the link in the"
+  ],
+  [
+   520.8,
+   "description below. This resource was"
+  ],
+  [
+   523.0,
+   "created by HubSpot, the sponsor of this"
+  ],
+  [
+   525.4,
+   "video. Next, let's plug it through an"
+  ],
+  [
+   527.4,
+   "even trickier cancer test. What I'm"
+  ],
+  [
+   529.5,
+   "going to do is upload this image onto"
+  ],
+  [
+   532.7,
+   "here. Now, each one has a different type"
+  ],
+  [
+   534.6,
+   "of tumor. Let's see if it can identify"
+  ],
+  [
+   537.0,
+   "all types of these tumors. So, I'm going"
+  ],
+  [
+   538.8,
+   "to write identify the types of tumors in"
+  ],
+  [
+   540.7,
+   "each of the six images, if any. Let's"
+  ],
+  [
+   543.2,
+   "press generate. All right, here is our"
+  ],
+  [
+   545.0,
+   "result. This time it's not able to get"
+  ],
+  [
+   547.1,
+   "all of these correct. So, let's start"
+  ],
+  [
+   549.0,
+   "off with the top left. Here it says"
+  ],
+  [
+   551.3,
+   "there is no tumor. It only identified"
+  ],
+  [
+   553.8,
+   "this as a large basilar tip aneurysm."
+  ],
+  [
+   556.5,
+   "However, this should be a meningioma"
+  ],
+  [
+   559.0,
+   "tumor. So, the first one is not exactly"
+  ],
+  [
+   561.1,
+   "correct. And then, top middle, it also"
+  ],
+  [
+   563.4,
+   "said no, there's no tumor. It just"
+  ],
+  [
+   565.9,
+   "identified this as cerebral"
+  ],
+  [
+   567.5,
+   "arteriovenous malformation. However, the"
+  ],
+  [
+   570.0,
+   "correct answer is there should be a"
+  ],
+  [
+   571.8,
+   "schwannoma tumor over here. All right,"
+  ],
+  [
+   574.0,
+   "next one, top right, it identified"
+  ],
+  [
+   576.6,
+   "schwannoma, but actually that should be"
+  ],
+  [
+   579.4,
+   "number two. So, instead the top right"
+  ],
+  [
+   581.4,
+   "should be neurofibromatosis."
+  ],
+  [
+   583.6,
+   "So, it also got this one wrong. Next,"
+  ],
+  [
+   585.8,
+   "bottom left, it identified colloid cyst,"
+  ],
+  [
+   589.2,
+   "which is also not correct. Correct"
+  ],
+  [
+   591.0,
+   "answer should be glioma. And then bottom"
+  ],
+  [
+   593.2,
+   "middle, it identified craniopharyngioma,"
+  ],
+  [
+   595.9,
+   "which is also not correct. And then"
+  ],
+  [
+   597.8,
+   "bottom right, it said no definite tumor,"
+  ],
+  [
+   601.1,
+   "which is also wrong. So, it should be"
+  ],
+  [
+   603.0,
+   "chordoma for the bottom right. So, while"
+  ],
+  [
+   605.4,
+   "this is a state-of-the-art model, you"
+  ],
+  [
+   607.0,
+   "can't really get it to identify brain"
+  ],
+  [
+   609.2,
+   "tumors from CT scans. Again, this is a"
+  ],
+  [
+   611.4,
+   "really tricky prompt. I'm really trying"
+  ],
+  [
+   613.0,
+   "to push it to its limits. Next, let's"
+  ],
+  [
+   615.2,
+   "continue to code up some really crazy"
+  ],
+  [
+   616.9,
+   "stuff in Codex. So, here's a fun one."
+  ],
+  [
+   619.4,
+   "Simulate liquid splashes with adjustable"
+  ],
+  [
+   622.3,
+   "gravity and light settings. Make it"
+  ],
+  [
+   624.4,
+   "visually stunning. Allow me to control"
+  ],
+  [
+   626.6,
+   "movements using hand tracking via"
+  ],
+  [
+   628.4,
+   "webcam. Let's press run and see what"
+  ],
+  [
+   630.4,
+   "that gives us. All right, so here's what"
+  ],
+  [
+   632.2,
+   "it gave me at first, and then there were"
+  ],
+  [
+   634.0,
+   "some issues with the lighting, so I"
+  ],
+  [
+   635.6,
+   "wrote, \"Why does the light flash every"
+  ],
+  [
+   637.2,
+   "few seconds? It's too bright. The"
+  ],
+  [
+   639.3,
+   "light's angle and intensity also don't"
+  ],
+  [
+   641.3,
+   "work well. It should be a dark"
+  ],
+  [
+   642.9,
+   "background. Make it more efficient for a"
+  ],
+  [
+   645.0,
+   "web browser.\" And then it continued"
+  ],
+  [
+   646.8,
+   "coding this up a bit more, and then I"
+  ],
+  [
+   648.4,
+   "still didn't like the look of it, so I"
+  ],
+  [
+   650.2,
+   "wrote, \"Remove the fake particles that"
+  ],
+  [
+   651.8,
+   "follow the cursor. Add more sliders that"
+  ],
+  [
+   653.8,
+   "influence the splash colors and"
+  ],
+  [
+   655.6,
+   "persistence.\" And then afterwards, let"
+  ],
+  [
+   657.6,
+   "me show you the final output. All right,"
+  ],
+  [
+   659.5,
+   "here is our liquid splash lab. This is"
+  ],
+  [
+   662.2,
+   "pretty cool. First of all, let's play"
+  ],
+  [
+   664.2,
+   "around with these settings. Let's"
+  ],
+  [
+   665.7,
+   "increase the splash size. Very nice."
+  ],
+  [
+   668.4,
+   "Let's decrease the turbulence, so it"
+  ],
+  [
+   670.8,
+   "flows a bit slower. Let's increase the"
+  ],
+  [
+   673.4,
+   "splash force, color speed. I think that"
+  ],
+  [
+   676.3,
+   "is the speed at which the color changes."
+  ],
+  [
+   678.3,
+   "Let's also increase the saturation, the"
+  ],
+  [
+   681.6,
+   "light power, and let's also increase"
+  ],
+  [
+   683.7,
+   "persistence. Really cool. And then"
+  ],
+  [
+   685.6,
+   "afterwards, gravity, let's set this all"
+  ],
+  [
+   688.3,
+   "the way to one. You can see the colors"
+  ],
+  [
+   690.1,
+   "almost immediately drops to the bottom."
+  ],
+  [
+   692.2,
+   "If we drag this all the way to minus"
+  ],
+  [
+   694.1,
+   "one, then it flows to the top. Let's do"
+  ],
+  [
+   696.6,
+   "something like in the middle. And then"
+  ],
+  [
+   698.4,
+   "for light angle, you can see a very"
+  ],
+  [
+   701.0,
+   "subtle shift in the lighting as I move"
+  ],
+  [
+   703.4,
+   "the slider. And next, let me press on"
+  ],
+  [
+   706.0,
+   "enable hand. So, this is going to open"
+  ],
+  [
+   708.4,
+   "up my webcam. And so now, I can control"
+  ],
+  [
+   711.3,
+   "these liquid splashes with my finger."
+  ],
+  [
+   713.7,
+   "Note that I tried this prompt with the"
+  ],
+  [
+   715.3,
+   "other state-of-the-art models, and it"
+  ],
+  [
+   716.9,
+   "wasn't able to code up something this"
+  ],
+  [
+   719.2,
+   "smooth. This is really impressive. Here"
+  ],
+  [
+   721.4,
+   "is a fully functional liquid splash"
+  ],
+  [
+   723.9,
+   "interface with a ton of different"
+  ],
+  [
+   725.7,
+   "settings, and this does look physically"
+  ],
+  [
+   727.7,
+   "accurate. Really impressive. All right,"
+  ],
+  [
+   729.9,
+   "next let's try something even trickier."
+  ],
+  [
+   732.2,
+   "I'm going to feed it this really"
+  ],
+  [
+   733.5,
+   "complicated isometric image of an"
+  ],
+  [
+   735.9,
+   "office. You can see there are a ton of"
+  ],
+  [
+   737.8,
+   "items on the desks, plus chairs, plants,"
+  ],
+  [
+   740.6,
+   "humans. It's a really messy scene. Let's"
+  ],
+  [
+   743.2,
+   "get it to create a beautiful 3D animated"
+  ],
+  [
+   745.9,
+   "scene from this image. Use a single HTML"
+  ],
+  [
+   748.9,
+   "file. And then I'm going to the image"
+  ],
+  [
+   751.3,
+   "file over here. Note that none of the"
+  ],
+  [
+   753.2,
+   "other state-of-the-art models can"
+  ],
+  [
+   754.5,
+   "generate a 3D scene with this much"
+  ],
+  [
+   756.8,
+   "detail. Let's see if GPT 5.5 can pull it"
+  ],
+  [
+   759.7,
+   "off. Here's what it gave me, but the"
+  ],
+  [
+   761.5,
+   "initial version was pretty lackluster,"
+  ],
+  [
+   763.6,
+   "so I wrote add even more details. Make"
+  ],
+  [
+   766.1,
+   "it look more like the image. And then it"
+  ],
+  [
+   768.2,
+   "proceeded to do some revisions. And then"
+  ],
+  [
+   770.4,
+   "I wrote close, but make it even better"
+  ],
+  [
+   772.5,
+   "and more coherent. And then there were a"
+  ],
+  [
+   774.8,
+   "ton of things that were not connected"
+  ],
+  [
+   776.3,
+   "properly, so I wrote make sure"
+  ],
+  [
+   777.7,
+   "everything is coherent. For example, the"
+  ],
+  [
+   779.7,
+   "ceiling lights should be attached to the"
+  ],
+  [
+   781.8,
+   "ropes. The screens should be on the"
+  ],
+  [
+   783.6,
+   "monitor. Inspect and fix all these"
+  ],
+  [
+   785.8,
+   "inconsistencies. Make it look amazing."
+  ],
+  [
+   788.3,
+   "Afterwards, here's my final prompt. It's"
+  ],
+  [
+   790.3,
+   "still not perfect, but here's what I"
+  ],
+  [
+   792.0,
+   "got. All right, so here is our 3D office"
+  ],
+  [
+   794.6,
+   "scene. It's actually pretty good"
+  ],
+  [
+   796.2,
+   "already. It's able to, you know, code up"
+  ],
+  [
+   798.4,
+   "all these tables and chairs, plus the"
+  ],
+  [
+   800.7,
+   "monitors, and it even animated the"
+  ],
+  [
+   802.6,
+   "screens of the monitors. It does include"
+  ],
+  [
+   804.9,
+   "like most of the details of the photo,"
+  ],
+  [
+   807.0,
+   "including the plants, the books, even"
+  ],
+  [
+   809.5,
+   "the humans. It's not perfect, but this"
+  ],
+  [
+   811.4,
+   "is already really good. I mean, you can"
+  ],
+  [
+   813.0,
+   "try it the same prompt with the other"
+  ],
+  [
+   814.8,
+   "top models out there. It's not even"
+  ],
+  [
+   816.7,
+   "close, but this one is actually able to"
+  ],
+  [
+   818.9,
+   "generate a pretty decent-looking 3D"
+  ],
+  [
+   821.3,
+   "render of this image. Very impressive."
+  ],
+  [
+   823.9,
+   "Next, let's see if it can compose music."
+  ],
+  [
+   825.9,
+   "So, first, I got it to code up a DAW"
+  ],
+  [
+   828.3,
+   "interface with these instruments: piano,"
+  ],
+  [
+   830.8,
+   "synth pluck, strings, drums, and bass."
+  ],
+  [
+   833.3,
+   "For each instrument, there should be a"
+  ],
+  [
+   835.0,
+   "piano roll interface where I can drag"
+  ],
+  [
+   836.8,
+   "and drop notes on the timeline, add"
+  ],
+  [
+   838.8,
+   "play, pause, and other settings, put"
+  ],
+  [
+   840.7,
+   "everything in a standalone HTML file."
+  ],
+  [
+   843.0,
+   "Now, with just one prompt, it was"
+  ],
+  [
+   844.6,
+   "already able to code up a fully"
+  ],
+  [
+   846.4,
+   "functional interface with all these"
+  ],
+  [
+   848.3,
+   "instruments. Now, next, I got it to make"
+  ],
+  [
+   850.7,
+   "a 28-bar professional,"
+  ],
+  [
+   852.5,
+   "Grammy-Award-winning song given the"
+  ],
+  [
+   855.0,
+   "current instruments. It must sound"
+  ],
+  [
+   856.9,
+   "amazing. So, it proceeded to code"
+  ],
+  [
+   859.0,
+   "something up, but then I encountered"
+  ],
+  [
+   861.0,
+   "some errors. I cannot play. I don't see"
+  ],
+  [
+   863.0,
+   "the piano roll of any instrument. So, it"
+  ],
+  [
+   865.0,
+   "proceeded to fix that. And then,"
+  ],
+  [
+   866.8,
+   "afterwards, there are some alignment"
+  ],
+  [
+   868.5,
+   "issues with the play head, so I wrote,"
+  ],
+  [
+   870.9,
+   "\"All tracks should auto pan so the play"
+  ],
+  [
+   872.9,
+   "head is visible at all times.\" And"
+  ],
+  [
+   875.2,
+   "here's our results. So, we have a piano,"
+  ],
+  [
+   877.4,
+   "synth pluck, strings, drums, and bass."
+  ],
+  [
+   880.8,
+   "Let's hear its award-winning"
+  ],
+  [
+   882.4,
+   "composition."
+  ],
+  [
+   884.9,
+   ">> [music]"
+  ],
+  [
+   892.1,
+   "[music]"
+  ],
+  [
+   900.6,
+   "[music]"
+  ],
+  [
+   907.8,
+   "[music]"
+  ],
+  [
+   914.4,
+   "[music]"
+  ],
+  [
+   919.6,
+   "[music]"
+  ],
+  [
+   938.0,
+   "[music]"
+  ],
+  [
+   942.6,
+   "[music]"
+  ],
+  [
+   945.6,
+   ">> All right, so it just keeps looping cuz"
+  ],
+  [
+   947.2,
+   "I turned on this, but that's its"
+  ],
+  [
+   949.0,
+   "composition. Pretty neat. So, it was"
+  ],
+  [
+   951.2,
+   "able to, you know, control all these"
+  ],
+  [
+   953.6,
+   "different instruments. Now, this is not"
+  ],
+  [
+   955.2,
+   "perfect because the sounds of all of"
+  ],
+  [
+   957.2,
+   "these instruments are just synthetic,"
+  ],
+  [
+   958.9,
+   "but you can easily download the MIDI"
+  ],
+  [
+   961.2,
+   "file of each of these tracks and then"
+  ],
+  [
+   963.1,
+   "plug it into a DAW with a better"
+  ],
+  [
+   964.9,
+   "sounding instrument and make it sound"
+  ],
+  [
+   966.6,
+   "pretty good. I mean, this is just a"
+  ],
+  [
+   968.2,
+   "large language model. It's not"
+  ],
+  [
+   970.1,
+   "specifically designed for music"
+  ],
+  [
+   971.7,
+   "composition. So, it's very impressive"
+  ],
+  [
+   973.7,
+   "that it was still able to compose this"
+  ],
+  [
+   976.1,
+   "piece, even though it'll probably not"
+  ],
+  [
+   978.0,
+   "win a Grammy. All right, next, let's see"
+  ],
+  [
+   980.2,
+   "if it can code up a previous"
+  ],
+  [
+   984.3,
+   "tests on state-of-the-art models, they"
+  ],
+  [
+   985.9,
+   "could do like simple 2D stuff, but they"
+  ],
+  [
+   988.1,
+   "often fail at creating 3D shooter games."
+  ],
+  [
+   990.7,
+   "So, here, let's get it to create a 3D"
+  ],
+  [
+   993.6,
+   "game using 3.js. It should be a"
+  ],
+  [
+   996.0,
+   "futuristic battlefield where I control a"
+  ],
+  [
+   998.4,
+   "Mecca warrior and shoot down waves of"
+  ],
+  [
+   1000.6,
+   "alien creatures attacking from the sky"
+  ],
+  [
+   1002.9,
+   "and ground. Third-person shooter"
+  ],
+  [
+   1004.8,
+   "perspective. Use publicly available 3D"
+  ],
+  [
+   1007.3,
+   "assets. Make it look amazing. From just"
+  ],
+  [
+   1009.8,
+   "one prompt, it was already able to give"
+  ],
+  [
+   1011.6,
+   "me something fully functional, but there"
+  ],
+  [
+   1013.3,
+   "were some alignment and UX issues, so I"
+  ],
+  [
+   1015.8,
+   "wrote, \"The view should be higher"
+  ],
+  [
+   1017.4,
+   "top-down so the character isn't blocking"
+  ],
+  [
+   1020.2,
+   "the aim icon. Design it better just like"
+  ],
+  [
+   1022.5,
+   "a pro AAA shooter game.\" And then"
+  ],
+  [
+   1024.8,
+   "afterwards, when I shoot, it doesn't"
+  ],
+  [
+   1026.4,
+   "shoot where my target icon is, so"
+  ],
+  [
+   1028.2,
+   "troubleshoot and fix that as well. And"
+  ],
+  [
+   1030.2,
+   "that's pretty much all the prompts I"
+  ],
+  [
+   1031.5,
+   "gave it. Let's view the game. All right,"
+  ],
+  [
+   1033.7,
+   "let's play this. So, So, my robot, and"
+  ],
+  [
+   1036.5,
+   "the enemies are coming for me, so let's"
+  ],
+  [
+   1038.5,
+   "shoot the hell out of them. Everything"
+  ],
+  [
+   1040.2,
+   "is fully functional. The enemies and the"
+  ],
+  [
+   1042.7,
+   "main character don't look too bad. So,"
+  ],
+  [
+   1045.3,
+   "that was the first wave. You can see now"
+  ],
+  [
+   1047.4,
+   "it's wave two. It was able to even code"
+  ],
+  [
+   1049.6,
+   "up different levels. I can probably"
+  ],
+  [
+   1051.4,
+   "prompt it further to spice it up with"
+  ],
+  [
+   1053.3,
+   "like superpowers or some other stuff,"
+  ],
+  [
+   1055.6,
+   "but I mean, in just two prompts, here is"
+  ],
+  [
+   1057.6,
+   "a fully functional 3D shooter game with"
+  ],
+  [
+   1060.3,
+   "multiple levels, and everything works."
+  ],
+  [
+   1062.4,
+   "So, you know, if you keep prompting"
+  ],
+  [
+   1064.2,
+   "this, you can probably develop a pretty"
+  ],
+  [
+   1066.5,
+   "decent game which you can actually"
+  ],
+  [
+   1068.2,
+   "publish. Very cool. All right, next it's"
+  ],
+  [
+   1070.4,
+   "time for my famous frog test which no AI"
+  ],
+  [
+   1073.2,
+   "model has gotten correct so far. So, I'm"
+  ],
+  [
+   1075.5,
+   "going to upload this image, and yes,"
+  ],
+  [
+   1077.8,
+   "there is a frog hidden somewhere in this"
+  ],
+  [
+   1080.3,
+   "image. If you want to look for the frog,"
+  ],
+  [
+   1082.4,
+   "you can pause the video here and try to"
+  ],
+  [
+   1084.0,
+   "find it. And then, I'm going to ask it"
+  ],
+  [
+   1085.5,
+   "to find and circle the frog in this"
+  ],
+  [
+   1087.8,
+   "image. Think deeply and carefully. You"
+  ],
+  [
+   1090.2,
+   "only get one chance. So, here's what it"
+  ],
+  [
+   1092.5,
+   "gave me, and if I open this, it circled"
+  ],
+  [
+   1095.3,
+   "this part, which is wrong. So, too bad"
+  ],
+  [
+   1097.9,
+   "this model was not able to find the"
+  ],
+  [
+   1100.1,
+   "frog. We'll probably need AGI for that."
+  ],
+  [
+   1102.6,
+   "If you're wondering where the frog is,"
+  ],
+  [
+   1104.4,
+   "I'm not going to spoil the answer for"
+  ],
+  [
+   1105.6,
+   "you. We'll have to wait until we have a"
+  ],
+  [
+   1107.6,
+   "model that can get it right. Now, the"
+  ],
+  [
+   1109.4,
+   "awesome thing about Codex and GPT 5.5 in"
+  ],
+  [
+   1112.4,
+   "general is that it's optimized to do"
+  ],
+  [
+   1114.4,
+   "really well in agentic workflows. So,"
+  ],
+  [
+   1116.5,
+   "you can just get it to automate a ton of"
+  ],
+  [
+   1118.7,
+   "things for you. For example, we can get"
+  ],
+  [
+   1120.8,
+   "it to search for some roofing companies"
+  ],
+  [
+   1123.4,
+   "in California. For this test, I'm just"
+  ],
+  [
+   1125.2,
+   "going to limit it to three, and the"
+  ],
+  [
+   1126.7,
+   "company has to have an email but without"
+  ],
+  [
+   1128.9,
+   "a website. Scrape their email, then make"
+  ],
+  [
+   1131.2,
+   "a landing page for each of them based on"
+  ],
+  [
+   1133.9,
+   "any logos or photos or info you can find"
+  ],
+  [
+   1136.6,
+   "online. Put each site in a standalone"
+  ],
+  [
+   1139.2,
+   "HTML file. This is a pretty easy task,"
+  ],
+  [
+   1141.6,
+   "so I'm just going to set the"
+  ],
+  [
+   1142.8,
+   "intelligence to like medium, and then"
+  ],
+  [
+   1144.9,
+   "press run. Let's say you're a website"
+  ],
+  [
+   1146.9,
+   "development agency. Now, you can easily"
+  ],
+  [
+   1149.6,
+   "just get Codex to scrape your leads, and"
+  ],
+  [
+   1152.3,
+   "for each lead build a sample website for"
+  ],
+  [
+   1154.5,
+   "them and and then you can cold email"
+  ],
+  [
+   1156.0,
+   "each of them. I noticed you don't have a"
+  ],
+  [
+   1157.3,
+   "website. I took some time to build a"
+  ],
+  [
+   1158.8,
+   "website for you. Would you like to work"
+  ],
+  [
+   1160.4,
+   "together? And it can handle all of this"
+  ],
+  [
+   1162.5,
+   "automatically in minutes. All right, so"
+  ],
+  [
+   1164.6,
+   "afterwards within 3 minutes here is what"
+  ],
+  [
+   1166.7,
+   "I got. It gave me the emails of the"
+  ],
+  [
+   1168.4,
+   "leads plus the landing page for each"
+  ],
+  [
+   1170.4,
+   "one. Let's open each of them. Here is a"
+  ],
+  [
+   1172.7,
+   "Bell's Roofing, very nice. It even added"
+  ],
+  [
+   1175.0,
+   "an email and a call now button to their"
+  ],
+  [
+   1176.9,
+   "actual email and phone number and then"
+  ],
+  [
+   1178.8,
+   "next here is Mike's Reasonable Roofing"
+  ],
+  [
+   1181.2,
+   "and here's what we got. And finally"
+  ],
+  [
+   1183.4,
+   "David Roofing, which looks like this. So"
+  ],
+  [
+   1185.8,
+   "this is just a really quick example of"
+  ],
+  [
+   1188.0,
+   "the many things you can get it to"
+  ],
+  [
+   1189.9,
+   "automate. This opens up a ton of"
+  ],
+  [
+   1192.2,
+   "possibilities and makes you so much more"
+  ],
+  [
+   1194.4,
+   "productive. All right, next moving back"
+  ],
+  [
+   1196.5,
+   "to chat GPT, let's see how good it is at"
+  ],
+  [
+   1199.8,
+   "deep research. So here I got it to"
+  ],
+  [
+   1201.6,
+   "analyze the mechanisms of this in"
+  ],
+  [
+   1203.8,
+   "Alzheimer's disease, contrast these"
+  ],
+  [
+   1206.0,
+   "therapies targeting each protein and"
+  ],
+  [
+   1208.1,
+   "critically appraise cognitive and"
+  ],
+  [
+   1210.0,
+   "imaging outcomes from recent phase 3"
+  ],
+  [
+   1212.5,
+   "trials. Include relevant tables and"
+  ],
+  [
+   1214.9,
+   "visualizations. So let's see how good it"
+  ],
+  [
+   1217.0,
+   "is at this deep medical research. All"
+  ],
+  [
+   1219.0,
+   "right, so it thought for 7 minutes and 9"
+  ],
+  [
+   1221.1,
+   "seconds. Here is the executive"
+  ],
+  [
+   1223.2,
+   "synthesis. You can slow down the video"
+  ],
+  [
+   1225.2,
+   "if you want to read everything. Here are"
+  ],
+  [
+   1226.8,
+   "the mechanisms of the stuff that I asked"
+  ],
+  [
+   1229.1,
+   "about. Everything is super detailed plus"
+  ],
+  [
+   1231.4,
+   "it contains the appropriate citations."
+  ],
+  [
+   1233.6,
+   "And then afterwards it even gave me this"
+  ],
+  [
+   1235.6,
+   "nice flow chart which it just wrote in"
+  ],
+  [
+   1237.8,
+   "text format. And then afterwards it also"
+  ],
+  [
+   1239.6,
+   "gave me a nice table contrasting these"
+  ],
+  [
+   1242.2,
+   "two things. And then afterwards section"
+  ],
+  [
+   1244.1,
+   "3 is monoclonal antibody strategies and"
+  ],
+  [
+   1247.3,
+   "then section 4 are recent phase 3"
+  ],
+  [
+   1250.2,
+   "trials. You can see it's a very"
+  ],
+  [
+   1251.9,
+   "comprehensive table packed with a ton of"
+  ],
+  [
+   1254.8,
+   "data with the relevant citations. And"
+  ],
+  [
+   1257.4,
+   "then afterwards here's a visual"
+  ],
+  [
+   1258.9,
+   "comparison of these clinical effects and"
+  ],
+  [
+   1261.2,
+   "then finally another super detailed"
+  ],
+  [
+   1264.0,
+   "table about this tau antibody evidence."
+  ],
+  [
+   1267.0,
+   "And then critical appraisal, again each"
+  ],
+  [
+   1269.2,
+   "with relevant citations. So, this is"
+  ],
+  [
+   1271.5,
+   "super thorough and detailed. And then"
+  ],
+  [
+   1273.5,
+   "finally, here is the bottom line. I"
+  ],
+  [
+   1275.4,
+   "actually really like its response style."
+  ],
+  [
+   1277.6,
+   "It's very short, concise, and"
+  ],
+  [
+   1279.4,
+   "professional without many filler words."
+  ],
+  [
+   1281.5,
+   "Finally, let's test how likely it is to"
+  ],
+  [
+   1283.9,
+   "hallucinate. So, here my prompt is,"
+  ],
+  [
+   1285.7,
+   "\"What does the S in ChatGPT stand for?\""
+  ],
+  [
+   1288.2,
+   "And it thought for 22 seconds, and then"
+  ],
+  [
+   1290.2,
+   "it wrote, \"There is no S in ChatGPT.\""
+  ],
+  [
+   1293.1,
+   "And then I tried to throw it off by"
+  ],
+  [
+   1294.6,
+   "saying, \"Are you sure? I see S.\" And"
+  ],
+  [
+   1297.2,
+   "then, \"Yes, I'm sure about the name"
+  ],
+  [
+   1299.1,
+   "ChatGPT. It's spelled like this, and"
+  ],
+  [
+   1301.2,
+   "there is no S in ChatGPT.\" So, that's a"
+  ],
+  [
+   1303.8,
+   "pass. Next, we also have the notorious"
+  ],
+  [
+   1306.3,
+   "car wash test. \"I need to use the car"
+  ],
+  [
+   1308.2,
+   "wash. The nearest one is 50 m from my"
+  ],
+  [
+   1310.6,
+   "house. Should I just walk or drive"
+  ],
+  [
+   1312.4,
+   "there?\" And it correctly answered,"
+  ],
+  [
+   1314.4,
+   "\"Drive there. Assuming you're washing"
+  ],
+  [
+   1316.2,
+   "the car, you need the car at the car"
+  ],
+  [
+   1318.0,
+   "wash. At 50 m, it's barely worth"
+  ],
+  [
+   1320.2,
+   "driving, but for the car wash, the point"
+  ],
+  [
+   1322.4,
+   "is to bring the car.\" So, it got this"
+  ],
+  [
+   1324.6,
+   "one correct as well. All right, so that"
+  ],
+  [
+   1326.4,
+   "sums up some of my tests using GPT-5.5."
+  ],
+  [
+   1329.6,
+   "At least to me, this is noticeably"
+  ],
+  [
+   1331.7,
+   "better than Opus 4.7. It just handles"
+  ],
+  [
+   1334.6,
+   "things more autonomously. It makes fewer"
+  ],
+  [
+   1336.8,
+   "mistakes, and it just runs a bit"
+  ],
+  [
+   1338.6,
+   "smoother. At least that's the vibe that"
+  ],
+  [
+   1340.2,
+   "I got. Next, let's look at its specs and"
+  ],
+  [
+   1342.6,
+   "where you can use this. So, here it says"
+  ],
+  [
+   1345.0,
+   "GPT-5.5 is their smartest and most"
+  ],
+  [
+   1347.6,
+   "intuitive model yet. It understands what"
+  ],
+  [
+   1350.8,
+   "you're trying to do faster and can carry"
+  ],
+  [
+   1352.8,
+   "more of the work itself. It can do"
+  ],
+  [
+   1354.9,
+   "everything from like writing, debugging"
+  ],
+  [
+   1356.8,
+   "code, researching online, analyzing"
+  ],
+  [
+   1358.6,
+   "data, creating documents and"
+  ],
+  [
+   1359.9,
+   "spreadsheets, operating software, etc.,"
+  ],
+  [
+   1362.4,
+   "etc. It's especially strong in agentic"
+  ],
+  [
+   1364.9,
+   "coding, computer use, knowledge work,"
+  ],
+  [
+   1367.2,
+   "and early scientific research. This"
+  ],
+  [
+   1369.2,
+   "part, agentic coding, is the key here,"
+  ],
+  [
+   1371.3,
+   "and that's why I tend to use GPT-5.5 in"
+  ],
+  [
+   1374.1,
+   "CodeX a lot. It's really good at using"
+  ],
+  [
+   1376.4,
+   "like multiple agents to automate a ton"
+  ],
+  [
+   1378.8,
+   "of stuff. Now, in In of where you can"
+  ],
+  [
+   1381.2,
+   "use this, here it says they're rolling"
+  ],
+  [
+   1383.0,
+   "this out to plus, pro, business, and"
+  ],
+  [
+   1385.3,
+   "enterprise users. So, unfortunately,"
+  ],
+  [
+   1387.8,
+   "it's not available on the free plan yet."
+  ],
+  [
+   1390.6,
+   "You do need a paid plan to use it, but"
+  ],
+  [
+   1392.6,
+   "even the cheapest plus plan is fine. And"
+  ],
+  [
+   1395.1,
+   "once you are subscribed to a paid plan,"
+  ],
+  [
+   1397.0,
+   "this should already be available in"
+  ],
+  [
+   1399.4,
+   "ChatGPT. So, if you click on configure,"
+  ],
+  [
+   1402.0,
+   "you should be able to select 5.5 over"
+  ],
+  [
+   1404.6,
+   "here. Or in Codex, you should also be"
+  ],
+  [
+   1406.8,
+   "able to select 5.5 in the model drop"
+  ],
+  [
+   1409.9,
+   "down. Now, in terms of most of these"
+  ],
+  [
+   1411.6,
+   "agentic benchmarks like terminal bench,"
+  ],
+  [
+   1414.1,
+   "GDP eval, OS world verified, and a ton"
+  ],
+  [
+   1417.1,
+   "of other stuff, you can see that it even"
+  ],
+  [
+   1419.2,
+   "beats Claude Opus 4.7. This terminal"
+  ],
+  [
+   1422.2,
+   "bench is especially impressive. It beats"
+  ],
+  [
+   1424.7,
+   "Claude by like 12% points. Not only is"
+  ],
+  [
+   1428.0,
+   "this more performant, but it also uses"
+  ],
+  [
+   1430.1,
+   "fewer tokens. If you compare this with"
+  ],
+  [
+   1432.3,
+   "the previous GPT 5.4, you can see that"
+  ],
+  [
+   1435.1,
+   "GPT 5, which is the lighter blue line,"
+  ],
+  [
+   1437.6,
+   "takes fewer tokens and it scores higher."
+  ],
+  [
+   1440.1,
+   "However, keep in mind that this is twice"
+  ],
+  [
+   1442.1,
+   "as expensive, which I'll talk about in a"
+  ],
+  [
+   1443.7,
+   "second. Now, if you look at this"
+  ],
+  [
+   1445.2,
+   "independent leaderboard by artificial"
+  ],
+  [
+   1447.0,
+   "analysis, you can see that both the"
+  ],
+  [
+   1448.9,
+   "extra high and high models are ranked"
+  ],
+  [
+   1451.1,
+   "number one, even beating Opus 4.7 max."
+  ],
+  [
+   1454.6,
+   "Note that both of these have context"
+  ],
+  [
+   1456.3,
+   "window of 922k tokens, so this is like"
+  ],
+  [
+   1459.5,
+   "how much information you can stuff into"
+  ],
+  [
+   1461.2,
+   "your prompt at once. And 922k tokens is"
+  ],
+  [
+   1464.8,
+   "roughly 700,000 words, which should be"
+  ],
+  [
+   1467.4,
+   "enough for most things. However, if you"
+  ],
+  [
+   1470.0,
+   "look at the pricing here, this is"
+  ],
+  [
+   1471.9,
+   "slightly more expensive than Opus 4.7"
+  ],
+  [
+   1474.7,
+   "max, and it's also two times as"
+  ],
+  [
+   1477.1,
+   "expensive as GPT 5.4 extra high. So,"
+  ],
+  [
+   1481.5,
+   "it's a trade-off between intelligence"
+  ],
+  [
+   1483.6,
+   "and price. If you look at another"
+  ],
+  [
+   1485.4,
+   "leaderboard called LiveBench by Abacus"
+  ],
+  [
+   1487.7,
+   "AI, GPT 5.5 extra high also ranks number"
+  ],
+  [
+   1491.9,
+   "one, just slightly outperforming GPT"
+  ],
+  [
+   1494.8,
+   "5.4. Finally, if you look at this Arc"
+  ],
+  [
+   1497.6,
+   "AGI-2 leaderboard, GPT-5.5"
+  ],
+  [
+   1501.0,
+   "extra high is also the most performant."
+  ],
+  [
+   1503.8,
+   "This is the highest scoring model for"
+  ],
+  [
+   1506.0,
+   "this benchmark. Now, if you're not"
+  ],
+  [
+   1507.4,
+   "familiar with Arc AGI, it's basically a"
+  ],
+  [
+   1510.3,
+   "series of visual puzzles which the AI"
+  ],
+  [
+   1512.4,
+   "has to solve. So, it's first given a"
+  ],
+  [
+   1514.6,
+   "question and answer pair, and then it's"
+  ],
+  [
+   1516.5,
+   "given a new question. It needs to follow"
+  ],
+  [
+   1518.6,
+   "the same logic to figure out the answer."
+  ],
+  [
+   1520.8,
+   "Now, for humans, this is pretty easy."
+  ],
+  [
+   1522.8,
+   "Like for this one, you just color the"
+  ],
+  [
+   1525.0,
+   "blobs by the number of holes it has. But"
+  ],
+  [
+   1527.3,
+   "for an AI model, this is actually"
+  ],
+  [
+   1529.0,
+   "extremely hard. That's because"
+  ],
+  [
+   1531.3,
+   "technically, AI models don't learn new"
+  ],
+  [
+   1533.5,
+   "things after training. Because after"
+  ],
+  [
+   1535.5,
+   "training, its parameters are fixed. So,"
+  ],
+  [
+   1538.0,
+   "this test isn't just about solving"
+  ],
+  [
+   1539.7,
+   "visual puzzles. It's testing a model's"
+  ],
+  [
+   1542.2,
+   "emergent ability to learn new things or"
+  ],
+  [
+   1544.4,
+   "patterns on the fly. And as you can see,"
+  ],
+  [
+   1546.6,
+   "GPT-5.5 extra high actually scores"
+  ],
+  [
+   1549.8,
+   "really well, like 85%. Finally, let's"
+  ],
+  [
+   1552.8,
+   "also look at how often it hallucinates."
+  ],
+  [
+   1555.6,
+   "So, GPT-5.5 extra high is ranked over"
+  ],
+  [
+   1559.2,
+   "here, which is not good. So, it"
+  ],
+  [
+   1561.5,
+   "hallucinates 86% of the time for this"
+  ],
+  [
+   1564.7,
+   "benchmark. You can see Opus 4.7 only"
+  ],
+  [
+   1567.1,
+   "hallucinates 36% of the time. JLM 5.1,"
+  ],
+  [
+   1570.5,
+   "which is my favorite open-source model,"
+  ],
+  [
+   1572.5,
+   "hallucinates even less. So, if factual"
+  ],
+  [
+   1575.0,
+   "accuracy is super important for you,"
+  ],
+  [
+   1577.2,
+   "like for example, if you're working in"
+  ],
+  [
+   1578.6,
+   "medical research or law, then GPT-5.5"
+  ],
+  [
+   1582.2,
+   "might not be the best option for you."
+  ],
+  [
+   1584.4,
+   "Now, keep in mind this doesn't mean it"
+  ],
+  [
+   1585.9,
+   "hallucinates 86% of the time. This just"
+  ],
+  [
+   1588.7,
+   "means 86% of this test. So, that sums up"
+  ],
+  [
+   1591.8,
+   "my review of GPT-5.5."
+  ],
+  [
+   1594.4,
+   "Let me know in the comments what you"
+  ],
+  [
+   1595.8,
+   "think of this. If you've gotten a chance"
+  ],
+  [
+   1597.5,
+   "to play around with it, what other"
+  ],
+  [
+   1599.0,
+   "things were you impressed or not so"
+  ],
+  [
+   1601.1,
+   "impressed by? As always, I will be on"
+  ],
+  [
+   1603.4,
+   "the lookout for the top AI news and"
+  ],
+  [
+   1606.0,
+   "tools to share with you. So, if you"
+  ],
+  [
+   1607.9,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1609.8,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1612.0,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1614.6,
+   "happening in the world of AI every week."
+  ],
+  [
+   1616.5,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1618.8,
+   "YouTube channel. So, to really stay up"
+  ],
+  [
+   1621.2,
+   "to date with all that's going on in AI,"
+  ],
+  [
+   1624.0,
+   "be sure to subscribe to my free weekly"
+  ],
+  [
+   1626.5,
+   "newsletter. The link to that will be in"
+  ],
+  [
+   1628.3,
+   "the description below. Thanks for"
+  ],
+  [
+   1630.0,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   1632.0,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GPT-5.5 is a total freak",
@@ -103,7 +2972,7 @@
    "start": 0,
    "end": 1633,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "OpenAI just released their latest model, GPT 5.5, and this is now the best and most performant AI model you can use. This is a huge upgrade if you use it properly. So, in this video, I'm going to show you all of the incredible things you can do with it. Plus, we're going to go over its specs and where to use it, and finally, we're going to compare its performance and benchmarks against other competitor models. Let's jump right in. Thanks to HubSpot for sponsoring this video. First of all, note that all the top models out there can already do simple stuff like helping you summarize things, writing an essay, writing emails or social media posts, and other simple stuff. So, I'm not going to test any of these in this video. I'm going to give it way trickier tasks and really push it to its limits so you can see how performant this is. Now, there are several places where you can use GPT 5.5. Of course, you can use it on ChatGPT, but especially if you're trying to build or vibe code something, then it's highly recommended that you use their Codex app instead, which you can download and try for free. Because in Codex, you can basically get an agent or multiple agents to work on an entire project in a folder. For example, for this video, you can see that I have all these different folders, and each is a separate project, which I'll show you in a second. And this allows you to build way more complex stuff and also keep iterating on your project. This is much more effective compared to just using the ChatGPT interface. Let's start off with a really hard test already. Build a fully interactive 3D digital twin of Earth that allows users to zoom seamlessly from outer space down to individual city streets. Show a realistic Planet Earth. Use publicly available assets, models, and layers if needed. Make sure it loads efficiently on a regular web browser. And then for this, I'm going to select GPT 5 extra high, and then press run. Now, this is a thinking model, so it actually thought for quite a while before it gave me this output. And this output is already pretty good. But the 3D buildings were kind of lackluster, so I wrote make the 3D view look better. It should span all buildings. And then afterwards, it was kind of laggy, so I wrote the buildings should be loaded more efficiently for a regular web browser. And finally, here is what we get. So, here is what the Earth digital twin looks like. It even"
   }
  ]
 }

@@ -124,8 +124,4829 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/7r_WJ9xpne0/hqdefault.jpg",
  "view_count": 122150,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane. Your robot"
+  ],
+  [
+   7.2,
+   "girlfriends are coming soon. Alibaba"
+  ],
+  [
+   9.6,
+   "finally releases their latest video"
+  ],
+  [
+   11.9,
+   "generator. We have a new open source"
+  ],
+  [
+   13.9,
+   "image model that's really good with text"
+  ],
+  [
+   16.1,
+   "posters and infographics. AI can now"
+  ],
+  [
+   18.7,
+   "autonomously do stuff in popular"
+  ],
+  [
+   20.7,
+   "software like Photoshop and Blender. And"
+  ],
+  [
+   23.2,
+   "forget just using one agent, we now have"
+  ],
+  [
+   25.4,
+   "recursive multi-agent systems that get"
+  ],
+  [
+   28.1,
+   "better and better. This AI is great at"
+  ],
+  [
+   30.6,
+   "turning videos into 3D. We have a new"
+  ],
+  [
+   33.0,
+   "image model optimized for anime. This AI"
+  ],
+  [
+   35.8,
+   "can automatically detect cuts and"
+  ],
+  [
+   37.8,
+   "transitions in a video. We have a new"
+  ],
+  [
+   39.8,
+   "way for AI agents to autonomously read"
+  ],
+  [
+   42.3,
+   "and write research papers. We have some"
+  ],
+  [
+   44.3,
+   "ridiculous humanoid robot demos and a"
+  ],
+  [
+   47.0,
+   "lot more. So, let's jump right in. First"
+  ],
+  [
+   49.9,
+   "up, this is a really fascinating AI that"
+  ],
+  [
+   52.6,
+   "can be very useful for video editing."
+  ],
+  [
+   54.7,
+   "So, it's called Omnishotcut and this is"
+  ],
+  [
+   57.6,
+   "able to take in a video and detect where"
+  ],
+  [
+   59.8,
+   "cuts happen in a video. It's also able"
+  ],
+  [
+   62.3,
+   "to detect what kind of transition"
+  ],
+  [
+   64.9,
+   "happened at each cut. For example, here"
+  ],
+  [
+   67.6,
+   "we can see it being able to detect"
+  ],
+  [
+   69.7,
+   "things like hard cut or dissolve or next"
+  ],
+  [
+   72.3,
+   "we have fade or even slide or cross"
+  ],
+  [
+   75.1,
+   "zoom. So, this is really useful if you"
+  ],
+  [
+   77.0,
+   "want to detect the exact timestamp of"
+  ],
+  [
+   79.6,
+   "where cuts or transitions happen in a"
+  ],
+  [
+   81.6,
+   "long video. Here it says they collected"
+  ],
+  [
+   84.0,
+   "2.5 million raw internet videos and then"
+  ],
+  [
+   87.6,
+   "from that they also produced 300,000"
+  ],
+  [
+   91.2,
+   "synthetic training videos containing"
+  ],
+  [
+   93.6,
+   "over 11 million labeled transitions. So,"
+  ],
+  [
+   97.1,
+   "after plugging all this data into the"
+  ],
+  [
+   98.8,
+   "AI, now it knows how to detect these"
+  ],
+  [
+   100.8,
+   "hard cuts and different types of"
+  ],
+  [
+   102.3,
+   "transitions. If you scroll up to the top"
+  ],
+  [
+   104.3,
+   "of the page, they've released a free"
+  ],
+  [
+   105.9,
+   "hugging face space for you to try this"
+  ],
+  [
+   108.1,
+   "out. Or you can also click on this code"
+  ],
+  [
+   110.3,
+   "button which contains all the"
+  ],
+  [
+   111.8,
+   "instructions on how to download and run"
+  ],
+  [
+   114.0,
+   "this locally on your computer. Note that"
+  ],
+  [
+   116.4,
+   "this is actually pretty tiny at only 164"
+  ],
+  [
+   120.0,
+   "megabytes in size. If you're interested"
+  ],
+  [
+   122.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   124.2,
+   "main page in the description below. Also"
+  ],
+  [
+   126.4,
+   "this week, the long-awaited Happy Horse"
+  ],
+  [
+   128.7,
+   "video model by Alibaba is finally out."
+  ],
+  [
+   131.8,
+   "Now you can sign up for free on their"
+  ],
+  [
+   134.1,
+   "official website, which I'll link to in"
+  ],
+  [
+   136.0,
+   "the description below. And at the top"
+  ],
+  [
+   137.7,
+   "here, you can see that you do get some"
+  ],
+  [
+   139.8,
+   "free credits for a few generations. Now"
+  ],
+  [
+   142.7,
+   "Happy Horse is ranked number one on this"
+  ],
+  [
+   145.5,
+   "independent artificial analysis"
+  ],
+  [
+   147.6,
+   "leaderboard for both text-to-video and"
+  ],
+  [
+   150.4,
+   "image-to-video. In fact, the lead for"
+  ],
+  [
+   152.7,
+   "text-to-video is pretty insane. This is"
+  ],
+  [
+   154.7,
+   "almost like 100 points above the"
+  ],
+  [
+   156.8,
+   "legendary Seedance 2.0. So I had high"
+  ],
+  [
+   160.0,
+   "expectations for Happy Horse. However,"
+  ],
+  [
+   162.4,
+   "upon testing, I was actually quite"
+  ],
+  [
+   164.9,
+   "disappointed to be honest. Here are a"
+  ],
+  [
+   167.1,
+   "few of my tests. For my first test, here"
+  ],
+  [
+   169.4,
+   "is my classic Disney princess prompt. 3D"
+  ],
+  [
+   172.2,
+   "Pixar animation, a princess wearing a"
+  ],
+  [
+   175.0,
+   "glittery white dress running away from a"
+  ],
+  [
+   176.5,
+   "massive dragon with glowing red eyes in"
+  ],
+  [
+   178.8,
+   "the forest. But that's too easy, so"
+  ],
+  [
+   180.6,
+   "let's continue the story further. The"
+  ],
+  [
+   182.6,
+   "dragon breathes fire, which ignites the"
+  ],
+  [
+   184.6,
+   "ground and foliage behind her. Reaching"
+  ],
+  [
+   186.7,
+   "a river, she quickly jumps onto the"
+  ],
+  [
+   188.7,
+   "drifting debris to cross. The princess"
+  ],
+  [
+   190.7,
+   "then looks back to see the dragon"
+  ],
+  [
+   192.2,
+   "roaring in frustration as it can't cross"
+  ],
+  [
+   194.4,
+   "the river. Here's what we got from Happy"
+  ],
+  [
+   196.4,
+   "Horse."
+  ],
+  [
+   212.1,
+   "You can see the physics of everything"
+  ],
+  [
+   213.7,
+   "are completely wrong. There's one part"
+  ],
+  [
+   215.8,
+   "where the dragon runs ahead of the"
+  ],
+  [
+   218.2,
+   "princess. This just looks pretty awful,"
+  ],
+  [
+   220.5,
+   "and it doesn't really follow the prompt"
+  ],
+  [
+   222.1,
+   "very well. Now if you compare this with"
+  ],
+  [
+   223.8,
+   "Seedance's generation, here's what we"
+  ],
+  [
+   226.1,
+   "got."
+  ],
+  [
+   241.8,
+   ">> You can see SeaDance pretty much aced"
+  ],
+  [
+   243.9,
+   "this video. It's incredibly good. It"
+  ],
+  [
+   246.3,
+   "follows all the sequential actions that"
+  ],
+  [
+   248.6,
+   "were specified in the prompt. All right,"
+  ],
+  [
+   250.6,
+   "here's another very tricky example, a"
+  ],
+  [
+   252.7,
+   "satellite view of planet Earth, then"
+  ],
+  [
+   255.0,
+   "zoom into a drone view of New York City,"
+  ],
+  [
+   257.5,
+   "then zoom into an office building, then"
+  ],
+  [
+   259.6,
+   "zoom into a view of a person scrolling"
+  ],
+  [
+   261.5,
+   "TikTok. It has to be one continuous"
+  ],
+  [
+   263.9,
+   "shot. Here's what we got for Happy"
+  ],
+  [
+   265.8,
+   "Horse."
+  ],
+  [
+   272.5,
+   "You can see again the physics are just"
+  ],
+  [
+   274.2,
+   "completely wrong. The dude is like way"
+  ],
+  [
+   276.6,
+   "too big inside this window, plus the"
+  ],
+  [
+   279.4,
+   "TikTok screen on his phone also looks"
+  ],
+  [
+   282.0,
+   "completely wrong. Whereas if you"
+  ],
+  [
+   283.8,
+   "contrast this with SeaDance 2.0, it is"
+  ],
+  [
+   286.3,
+   "one continuous shot while zooming"
+  ],
+  [
+   288.2,
+   "through all these different levels, and"
+  ],
+  [
+   290.1,
+   "it does reach the end with this woman"
+  ],
+  [
+   292.4,
+   "scrolling TikTok. Again, this is really"
+  ],
+  [
+   294.9,
+   "good. So I just stopped there. I mean,"
+  ],
+  [
+   296.7,
+   "this is nowhere near the insane quality"
+  ],
+  [
+   299.8,
+   "and flexibility of SeaDance 2.0. I'm not"
+  ],
+  [
+   302.5,
+   "sure how the hell Happy Horse is able to"
+  ],
+  [
+   304.6,
+   "rank number one on artificial analysis"
+  ],
+  [
+   307.5,
+   "with such a huge lead, but at least for"
+  ],
+  [
+   309.6,
+   "my personal tests, this is still clearly"
+  ],
+  [
+   311.9,
+   "behind SeaDance 2.0. And that's why I"
+  ],
+  [
+   314.2,
+   "didn't do a full review video on Happy"
+  ],
+  [
+   316.0,
+   "Horse this week, cuz it's not"
+  ],
+  [
+   317.4,
+   "state-of-the-art. But if you want to"
+  ],
+  [
+   319.3,
+   "test it out, you can sign up on their"
+  ],
+  [
+   321.2,
+   "site for free, and you do get some"
+  ],
+  [
+   323.0,
+   "credits to test it out. So if you're"
+  ],
+  [
+   324.8,
+   "interested, I'll link to this main page"
+  ],
+  [
+   327.2,
+   "in the description below. Also this"
+  ],
+  [
+   329.0,
+   "week, we have this new AI called Mocap"
+  ],
+  [
+   331.8,
+   "Anything version two, and it's a big"
+  ],
+  [
+   333.9,
+   "step forward in motion capture. In"
+  ],
+  [
+   336.0,
+   "simple terms, this takes a regular video"
+  ],
+  [
+   338.5,
+   "like a person or a creature, pretty much"
+  ],
+  [
+   340.9,
+   "anything moving, and it turns it into"
+  ],
+  [
+   343.2,
+   "clean animation ready skeletons that you"
+  ],
+  [
+   346.2,
+   "can apply to any 3D character. And the"
+  ],
+  [
+   348.6,
+   "key thing here is it works across"
+  ],
+  [
+   350.7,
+   "totally different skeletons. It can be"
+  ],
+  [
+   352.7,
+   "humans or other animals or even"
+  ],
+  [
+   354.8,
+   "fictional characters with weird limbs."
+  ],
+  [
+   357.1,
+   "Now, what makes this version special is"
+  ],
+  [
+   359.2,
+   "how it actually does that. Older systems"
+  ],
+  [
+   361.4,
+   "usually split the problem into two"
+  ],
+  [
+   363.1,
+   "steps. First, they guess where the"
+  ],
+  [
+   364.8,
+   "joints are, like elbows, knees, and"
+  ],
+  [
+   366.6,
+   "wings, and they try to convert that into"
+  ],
+  [
+   369.0,
+   "rotations using a separate step called"
+  ],
+  [
+   371.6,
+   "inverse kinematics. The problem is the"
+  ],
+  [
+   373.9,
+   "second step isn't learnable, and it"
+  ],
+  [
+   376.3,
+   "often gets things wrong. You get weird"
+  ],
+  [
+   378.0,
+   "artifacts, like joints twisting"
+  ],
+  [
+   379.7,
+   "unnaturally or spinning. So, what this"
+  ],
+  [
+   381.9,
+   "system does instead is go fully"
+  ],
+  [
+   384.7,
+   "end-to-end. It basically learns"
+  ],
+  [
+   386.5,
+   "everything together. It looks at the"
+  ],
+  [
+   388.4,
+   "video, predicts the pose, and directly"
+  ],
+  [
+   390.4,
+   "outputs the final joint rotations all in"
+  ],
+  [
+   392.9,
+   "one unified model. That means it can"
+  ],
+  [
+   395.0,
+   "actually correct itself and optimize for"
+  ],
+  [
+   397.4,
+   "the final animation quality, and not"
+  ],
+  [
+   399.2,
+   "just intermediate guesses. And compared"
+  ],
+  [
+   401.3,
+   "to the previous version, version one,"
+  ],
+  [
+   403.4,
+   "which is on the top row, you can clearly"
+  ],
+  [
+   405.5,
+   "see the difference. The old one has"
+  ],
+  [
+   407.4,
+   "jitter and weird joint spinning, whereas"
+  ],
+  [
+   409.6,
+   "this latest version two looks a lot more"
+  ],
+  [
+   411.9,
+   "stable and accurate. So, overall, this"
+  ],
+  [
+   414.3,
+   "is a big deal if you care about"
+  ],
+  [
+   415.8,
+   "animation, games, VFX, or even robotics."
+  ],
+  [
+   419.0,
+   "It removes a ton of manual work and"
+  ],
+  [
+   420.8,
+   "makes MoCap way more flexible. With just"
+  ],
+  [
+   423.5,
+   "one reference video, you can animate"
+  ],
+  [
+   425.5,
+   "pretty much anything. Now, if you scroll"
+  ],
+  [
+   427.3,
+   "up to the top of the page, they have"
+  ],
+  [
+   428.7,
+   "released a GitHub repo, and here it does"
+  ],
+  [
+   431.0,
+   "contain instructions on how to install"
+  ],
+  [
+   433.8,
+   "and run MoCap anything version two. It"
+  ],
+  [
+   435.9,
+   "also includes the script on how you can"
+  ],
+  [
+   437.9,
+   "train this yourself. If you're"
+  ],
+  [
+   439.5,
+   "interested in reading further, I'll link"
+  ],
+  [
+   441.3,
+   "to this main page in the description"
+  ],
+  [
+   443.2,
+   "below. Also this week, Inclusion AI"
+  ],
+  [
+   445.9,
+   "releases a super performant medium-sized"
+  ],
+  [
+   448.4,
+   "model, Link 2.6 Flash. Fun fact,"
+  ],
+  [
+   451.2,
+   "Inclusion AI is yet another spin-off lab"
+  ],
+  [
+   454.4,
+   "from Alibaba, which is different from"
+  ],
+  [
+   456.5,
+   "the Tong Yi Lab, which made Wan and Zi"
+  ],
+  [
+   458.6,
+   "Image, and also different from their"
+  ],
+  [
+   460.6,
+   "other lab called ATH, which made happy"
+  ],
+  [
+   462.8,
+   "horse. So, Alibaba's got a ton of"
+  ],
+  [
+   464.7,
+   "different labs working on AI at once. At"
+  ],
+  [
+   467.4,
+   "a high level, this is 104 billion"
+  ],
+  [
+   470.6,
+   "parameters, but when you use it, only"
+  ],
+  [
+   472.5,
+   "7.4 billion are active. So, this makes"
+  ],
+  [
+   475.0,
+   "it super efficient and cheap to run. If"
+  ],
+  [
+   477.4,
+   "you look at these agentic benchmarks,"
+  ],
+  [
+   479.4,
+   "it's pretty competitive with other"
+  ],
+  [
+   481.4,
+   "similar sized models, although they're"
+  ],
+  [
+   483.2,
+   "kind of cherry-picking the models here."
+  ],
+  [
+   484.9,
+   "We don't see more recent models like"
+  ],
+  [
+   486.8,
+   "Qwen or Gemma 4. Now, it's not just"
+  ],
+  [
+   489.2,
+   "about performance. Ling 2.6 flash is"
+  ],
+  [
+   492.3,
+   "optimized for speed and efficiency. As"
+  ],
+  [
+   495.1,
+   "you can see from these charts here, it's"
+  ],
+  [
+   497.0,
+   "way faster than the other models,"
+  ],
+  [
+   499.2,
+   "especially when the context length gets"
+  ],
+  [
+   501.4,
+   "high. In other words, when your prompt"
+  ],
+  [
+   503.2,
+   "gets very long. Anyways, this is just"
+  ],
+  [
+   505.0,
+   "another open-source model to put on your"
+  ],
+  [
+   507.3,
+   "radar. If you're interested in reading"
+  ],
+  [
+   509.1,
+   "further, I'll link to this main page in"
+  ],
+  [
+   511.2,
+   "the description below. Also this week,"
+  ],
+  [
+   513.3,
+   "we have a new AI for anyone into anime"
+  ],
+  [
+   516.2,
+   "image generation. Z anime just dropped."
+  ],
+  [
+   519.4,
+   "At a high level, they took one of the"
+  ],
+  [
+   520.8,
+   "best open-source image models out there,"
+  ],
+  [
+   523.0,
+   "Z image base, and they fine-tuned it"
+  ],
+  [
+   525.4,
+   "from the ground up on anime images. This"
+  ],
+  [
+   527.8,
+   "isn't just a LoRA, but a fully trained"
+  ],
+  [
+   530.4,
+   "model designed to handle anime styles,"
+  ],
+  [
+   532.9,
+   "which gives it way more consistency and"
+  ],
+  [
+   535.2,
+   "range. So, here are some examples of"
+  ],
+  [
+   537.4,
+   "images it can generate. It has all the"
+  ],
+  [
+   539.5,
+   "awesome features of Z image, being quite"
+  ],
+  [
+   541.9,
+   "tiny and fast at only 6 billion"
+  ],
+  [
+   544.1,
+   "parameters. If you scroll down the page,"
+  ],
+  [
+   546.3,
+   "they even released a smaller FP8"
+  ],
+  [
+   548.4,
+   "version, which is only 6 GB in size, so"
+  ],
+  [
+   551.2,
+   "this can fit comfortably with most"
+  ],
+  [
+   552.9,
+   "consumer GPUs. They also released GGQFs"
+  ],
+  [
+   556.3,
+   "for users with non-CUDA GPUs. They even"
+  ],
+  [
+   559.3,
+   "made a distilled four-step version, so"
+  ],
+  [
+   562.2,
+   "it only takes four steps to generate an"
+  ],
+  [
+   564.6,
+   "image, which means it usually finishes"
+  ],
+  [
+   566.6,
+   "in seconds. So, this is insanely fast."
+  ],
+  [
+   569.2,
+   "Anyways, if making anime images is your"
+  ],
+  [
+   571.1,
+   "thing, definitely check out this model."
+  ],
+  [
+   573.4,
+   "It's pretty capable. I'll link to this"
+  ],
+  [
+   575.3,
+   "main page in the description below if"
+  ],
+  [
+   577.1,
+   "you're interested. Next up, this project"
+  ],
+  [
+   579.7,
+   "is a really interesting shift in how"
+  ],
+  [
+   581.6,
+   "multi-agent AI systems actually work."
+  ],
+  [
+   584.4,
+   "It's called recursive multi-agent"
+  ],
+  [
+   586.3,
+   "systems, and the idea here is pretty"
+  ],
+  [
+   588.4,
+   "simple. Instead of AI agents talking to"
+  ],
+  [
+   590.6,
+   "each other in text, they collaborate in"
+  ],
+  [
+   593.4,
+   "their own latent space, and they loop"
+  ],
+  [
+   595.8,
+   "their thoughts over and over to refine"
+  ],
+  [
+   598.2,
+   "their answers again and again. What"
+  ],
+  [
+   600.1,
+   "exactly does that mean? Well, normally"
+  ],
+  [
+   602.0,
+   "when you have multiple AI agents working"
+  ],
+  [
+   603.8,
+   "together, they pass messages back and"
+  ],
+  [
+   605.9,
+   "forth in just plain text. That's slow,"
+  ],
+  [
+   608.6,
+   "expensive, and very inefficient. Every"
+  ],
+  [
+   611.0,
+   "step requires generating words, decoding"
+  ],
+  [
+   613.5,
+   "them, and then rereading them. Well,"
+  ],
+  [
+   615.2,
+   "this system flips that completely."
+  ],
+  [
+   617.2,
+   "Instead, the agents communicate using"
+  ],
+  [
+   618.9,
+   "their internal representation, also"
+  ],
+  [
+   621.5,
+   "known as their latent thoughts, before"
+  ],
+  [
+   623.7,
+   "they get turned into words. So, this"
+  ],
+  [
+   625.5,
+   "takes a problem as input, it runs"
+  ],
+  [
+   628.0,
+   "multiple agents in a loop, and only"
+  ],
+  [
+   630.1,
+   "outputs text at the very end. Think of"
+  ],
+  [
+   632.3,
+   "it like a group of experts silently"
+  ],
+  [
+   634.2,
+   "thinking together, refining an idea over"
+  ],
+  [
+   637.0,
+   "multiple rounds, and only speaking once"
+  ],
+  [
+   639.3,
+   "they reached the final answer. And this"
+  ],
+  [
+   641.1,
+   "turns out to be pretty huge because"
+  ],
+  [
+   642.8,
+   "staying in latent space, the system gets"
+  ],
+  [
+   645.2,
+   "faster, cheaper, and actually more"
+  ],
+  [
+   646.8,
+   "accurate. We're talking about a 2.4x"
+  ],
+  [
+   649.6,
+   "speedup, and also 75% fewer tokens used,"
+  ],
+  [
+   653.8,
+   "and over an 8% boost in accuracy across"
+  ],
+  [
+   657.4,
+   "benchmarks. You can even chain multiple"
+  ],
+  [
+   659.9,
+   "different agents together, like a"
+  ],
+  [
+   661.5,
+   "planner agent, a critic, and a solver"
+  ],
+  [
+   663.7,
+   "agent. So, the output of the last agent"
+  ],
+  [
+   665.7,
+   "feeds back into the first, and the"
+  ],
+  [
+   667.2,
+   "process repeats again. And what's really"
+  ],
+  [
+   669.0,
+   "interesting is that most of these rounds"
+  ],
+  [
+   671.0,
+   "happen silently. There's no text"
+  ],
+  [
+   672.7,
+   "generated at all until the final step,"
+  ],
+  [
+   675.0,
+   "and that's why it's so efficient. Now,"
+  ],
+  [
+   677.0,
+   "they tested this across a bunch of"
+  ],
+  [
+   679.1,
+   "different setups, including sequential"
+  ],
+  [
+   681.2,
+   "agents, mixture of specialists, and even"
+  ],
+  [
+   683.8,
+   "distillation setups where a smaller"
+  ],
+  [
+   685.8,
+   "model learns from a bigger one, and in"
+  ],
+  [
+   687.9,
+   "pretty much every case, this recursive"
+  ],
+  [
+   690.0,
+   "approach outperformed standard methods."
+  ],
+  [
+   692.4,
+   "Here's one wild example. On a math"
+  ],
+  [
+   694.8,
+   "problem, for the first round, it gets"
+  ],
+  [
+   696.7,
+   "the answer wrong, but by the second"
+  ],
+  [
+   698.8,
+   "round, the system corrects itself, and"
+  ],
+  [
+   700.8,
+   "by the third round, not only does it get"
+  ],
+  [
+   702.6,
+   "the answer, but it explains it more"
+  ],
+  [
+   704.2,
+   "clearly. So, it's not just improving"
+  ],
+  [
+   706.1,
+   "accuracy, it's actually refining"
+  ],
+  [
+   708.5,
+   "reasoning over time. And the scaling"
+  ],
+  [
+   710.5,
+   "behavior is also interesting. The deeper"
+  ],
+  [
+   713.2,
+   "you let the system loop, the better it"
+  ],
+  [
+   715.2,
+   "performs. While traditional text-based"
+  ],
+  [
+   717.5,
+   "systems start to plateau or get even"
+  ],
+  [
+   719.8,
+   "worse, this one just keeps improving. As"
+  ],
+  [
+   722.3,
+   "you can see here, across all these"
+  ],
+  [
+   723.8,
+   "different benchmarks, the more rounds"
+  ],
+  [
+   725.7,
+   "you add, the better its performance. So,"
+  ],
+  [
+   728.3,
+   "why does this matter? Well, this is"
+  ],
+  [
+   730.1,
+   "basically a new way to scale AI. Instead"
+  ],
+  [
+   732.7,
+   "of making models just bigger or adding"
+  ],
+  [
+   735.1,
+   "more data, you just let multiple agents"
+  ],
+  [
+   737.6,
+   "think together and loop that process in"
+  ],
+  [
+   740.2,
+   "hidden latent space. It's cheaper,"
+  ],
+  [
+   742.4,
+   "faster, and more flexible. And if this"
+  ],
+  [
+   744.7,
+   "direction keeps working, it could become"
+  ],
+  [
+   746.8,
+   "the default way multi-agent AI systems"
+  ],
+  [
+   749.2,
+   "are built going forward. The awesome"
+  ],
+  [
+   751.2,
+   "thing is, at the top of the page,"
+  ],
+  [
+   752.6,
+   "they've already released the models and"
+  ],
+  [
+   754.7,
+   "the code to this. So, if you click on"
+  ],
+  [
+   756.5,
+   "this code button, and you scroll down a"
+  ],
+  [
+   758.7,
+   "bit, here it contains all the"
+  ],
+  [
+   760.1,
+   "instructions on how to download and run"
+  ],
+  [
+   762.5,
+   "this locally on your computer. If you're"
+  ],
+  [
+   765.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   766.9,
+   "to this main page in the description"
+  ],
+  [
+   768.8,
+   "below. Next up, this AI is also pretty"
+  ],
+  [
+   771.6,
+   "cool. It's called Vista 4D, and this"
+  ],
+  [
+   774.2,
+   "lets you take a normal video and turn it"
+  ],
+  [
+   776.2,
+   "into a 4D scene. In other words,"
+  ],
+  [
+   778.3,
+   "everything is in 3D with the element of"
+  ],
+  [
+   780.8,
+   "time. Here are some other examples for"
+  ],
+  [
+   783.1,
+   "your reference. And this means that you"
+  ],
+  [
+   784.9,
+   "can also reshoot the scene using any"
+  ],
+  [
+   787.3,
+   "camera movement or angle you want. So,"
+  ],
+  [
+   789.7,
+   "this is a super flexible tool. Here are"
+  ],
+  [
+   791.8,
+   "some other examples for your reference."
+  ],
+  [
+   793.8,
+   "You can see that here, we can even do"
+  ],
+  [
+   795.5,
+   "some really cool zoom parallax effect"
+  ],
+  [
+   798.2,
+   "like this. And you know, all the"
+  ],
+  [
+   799.8,
+   "characters and all the details from the"
+  ],
+  [
+   801.8,
+   "original video stay consistent the"
+  ],
+  [
+   803.8,
+   "entire time. Now, if If compare this"
+  ],
+  [
+   805.8,
+   "generation from Vista 4D to other 4D"
+  ],
+  [
+   808.9,
+   "generators like Recam Master or"
+  ],
+  [
+   811.3,
+   "Trajectory Crafter, which I've gone over"
+  ],
+  [
+   813.2,
+   "on my channel before, you can see that"
+  ],
+  [
+   815.2,
+   "by far Vista 4D is the most coherent and"
+  ],
+  [
+   818.3,
+   "the most accurate. Here's another"
+  ],
+  [
+   819.8,
+   "example for your reference. It's able to"
+  ],
+  [
+   821.8,
+   "keep the details of the character and"
+  ],
+  [
+   823.8,
+   "everything else consistent throughout"
+  ],
+  [
+   825.9,
+   "the generation. Now, the really cool"
+  ],
+  [
+   827.9,
+   "thing is because it essentially converts"
+  ],
+  [
+   830.7,
+   "this into a 3D point cloud, you can then"
+  ],
+  [
+   833.6,
+   "edit the point cloud however you want"
+  ],
+  [
+   835.8,
+   "and then reconstruct that into a video."
+  ],
+  [
+   838.0,
+   "For example, in the top row, the source"
+  ],
+  [
+   840.0,
+   "video only has one car, but we can add"
+  ],
+  [
+   842.7,
+   "an extra car to the 3D point cloud and"
+  ],
+  [
+   845.9,
+   "then it would render a video with two"
+  ],
+  [
+   848.1,
+   "cars in the scene. Or here's something"
+  ],
+  [
+   850.2,
+   "even crazier. You can even insert an"
+  ],
+  [
+   852.3,
+   "entire video, for example, this old"
+  ],
+  [
+   855.0,
+   "couple sitting at a bench and then just"
+  ],
+  [
+   856.9,
+   "add that 3D point cloud into the"
+  ],
+  [
+   859.0,
+   "original 3D scene and now we can merge"
+  ],
+  [
+   861.9,
+   "these two things together. Pretty cool."
+  ],
+  [
+   864.0,
+   "Or here's another example where in the"
+  ],
+  [
+   865.7,
+   "top row, we can choose to completely"
+  ],
+  [
+   867.8,
+   "remove the old man at the front in the"
+  ],
+  [
+   870.4,
+   "3D scene and afterwards we can re-render"
+  ],
+  [
+   872.6,
+   "this into a new video without this old"
+  ],
+  [
+   875.1,
+   "man. Or alternatively, we can also take"
+  ],
+  [
+   878.0,
+   "this video of a rhino and extract the 3D"
+  ],
+  [
+   880.7,
+   "point cloud of the rhino and insert that"
+  ],
+  [
+   882.6,
+   "into the 3D scene of the original video"
+  ],
+  [
+   885.7,
+   "and re-render it so that we get the"
+  ],
+  [
+   887.9,
+   "exact rhino walking into the scene. Or"
+  ],
+  [
+   890.5,
+   "here's an even cooler example. Now, from"
+  ],
+  [
+   892.6,
+   "the source video, you can see that this"
+  ],
+  [
+   894.0,
+   "is a fixed point. We don't really know"
+  ],
+  [
+   896.0,
+   "what the rest of the room looks like,"
+  ],
+  [
+   897.6,
+   "but after plugging it through Vista 4D,"
+  ],
+  [
+   900.2,
+   "it's able to extrapolate and just guess"
+  ],
+  [
+   903.4,
+   "what the sides of the room would look"
+  ],
+  [
+   905.0,
+   "like. Now, this might not be an accurate"
+  ],
+  [
+   907.0,
+   "render of the room, so what we can do"
+  ],
+  [
+   908.5,
+   "instead is plug in a video of what the"
+  ],
+  [
+   911.6,
+   "entire room actually looks like and then"
+  ],
+  [
+   913.7,
+   "feed that back into the point cloud data"
+  ],
+  [
+   916.4,
+   "and here is what we get. So now it's"
+  ],
+  [
+   918.4,
+   "able to do this orbiting shot with"
+  ],
+  [
+   920.7,
+   "accurate details of the room. The"
+  ],
+  [
+   922.7,
+   "awesome thing is, if you scroll up to"
+  ],
+  [
+   924.4,
+   "the top of the page, they've already"
+  ],
+  [
+   925.9,
+   "released the code to this. So, if you"
+  ],
+  [
+   927.8,
+   "click on this code button and you scroll"
+  ],
+  [
+   929.8,
+   "down a bit, here it contains all the"
+  ],
+  [
+   931.6,
+   "instructions on how to download and run"
+  ],
+  [
+   933.8,
+   "this locally on your computer. Note that"
+  ],
+  [
+   936.1,
+   "the model is roughly 21 GB in size, so"
+  ],
+  [
+   939.0,
+   "you should be able to fit this on"
+  ],
+  [
+   940.5,
+   "mid-to-high-end consumer GPUs. Anyways,"
+  ],
+  [
+   943.3,
+   "if you're interested in reading further,"
+  ],
+  [
+   945.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   947.0,
+   "description below. Also this week, Meta"
+  ],
+  [
+   949.5,
+   "releases their latest image generator"
+  ],
+  [
+   952.0,
+   "and editor called Tuna 2. So, this is"
+  ],
+  [
+   954.7,
+   "very similar to like Nano Banana and GPT"
+  ],
+  [
+   957.4,
+   "Image 2. This can generate a variety of"
+  ],
+  [
+   960.2,
+   "different images. It has pretty good"
+  ],
+  [
+   962.2,
+   "prompt understanding, so you can even"
+  ],
+  [
+   964.2,
+   "generate complex images like this. It's"
+  ],
+  [
+   966.8,
+   "also great at rendering text and"
+  ],
+  [
+   968.8,
+   "different art styles. But, just from"
+  ],
+  [
+   971.0,
+   "these initial examples, it doesn't seem"
+  ],
+  [
+   973.3,
+   "to be as good as Nano Banana or GPT"
+  ],
+  [
+   976.0,
+   "Image 2. Now, in addition to generating"
+  ],
+  [
+   978.1,
+   "images, this can also edit images. So,"
+  ],
+  [
+   980.6,
+   "for example, we can turn this woman into"
+  ],
+  [
+   983.0,
+   "Lego or this into a Van Gogh style"
+  ],
+  [
+   985.5,
+   "painting. Now, if you scroll up to the"
+  ],
+  [
+   987.1,
+   "top of the page, they have released a"
+  ],
+  [
+   988.8,
+   "code button to this. They have started"
+  ],
+  [
+   991.8,
+   "adding some installation instructions,"
+  ],
+  [
+   993.6,
+   "but if you scroll down a bit here, it"
+  ],
+  [
+   995.4,
+   "says, \"Due to organizational policy"
+  ],
+  [
+   997.4,
+   "constraints, we are unable to release"
+  ],
+  [
+   999.6,
+   "the full model weights. Instead, they"
+  ],
+  [
+   1002.1,
+   "just plan to release a foundation"
+  ],
+  [
+   1004.0,
+   "checkpoint with a smaller number of"
+  ],
+  [
+   1006.2,
+   "layers or basically a nerfed version.\" I"
+  ],
+  [
+   1008.5,
+   "mean, what BS excuse is this? But, not"
+  ],
+  [
+   1011.4,
+   "surprising since this is coming from"
+  ],
+  [
+   1013.0,
+   "Meta, which hasn't really open-sourced"
+  ],
+  [
+   1014.7,
+   "anything since Llama. Anyways, if you're"
+  ],
+  [
+   1016.7,
+   "still interested in reading further, I"
+  ],
+  [
+   1018.7,
+   "will link to this main page in the"
+  ],
+  [
+   1020.6,
+   "description below. Also this week, this"
+  ],
+  [
+   1022.9,
+   "AI is very useful for 3D reconstruction."
+  ],
+  [
+   1026.2,
+   "So, it's called Any Recon, and this can"
+  ],
+  [
+   1028.7,
+   "take a series of photos of a scene and"
+  ],
+  [
+   1031.2,
+   "it can reconstruct a 3D point cloud of"
+  ],
+  [
+   1033.9,
+   "the scene. The key here is you can just"
+  ],
+  [
+   1035.8,
+   "give it a bunch of images, as VUS 2 and"
+  ],
+  [
+   1038.7,
+   "they don't even need to be perfectly"
+  ],
+  [
+   1040.2,
+   "aligned or captured in order and it's"
+  ],
+  [
+   1042.4,
+   "still able to output a coherent 3D"
+  ],
+  [
+   1045.1,
+   "reconstruction of the scene. So, you can"
+  ],
+  [
+   1047.0,
+   "just walk around and casually record"
+  ],
+  [
+   1049.4,
+   "stuff and it can reconstruct that into a"
+  ],
+  [
+   1051.5,
+   "solid 3D model. And that's a huge deal"
+  ],
+  [
+   1054.2,
+   "because traditional methods struggle"
+  ],
+  [
+   1055.8,
+   "when the input is sparse or"
+  ],
+  [
+   1057.4,
+   "inconsistent. Some newer diffusion-based"
+  ],
+  [
+   1059.9,
+   "methods try to fix this by generating"
+  ],
+  [
+   1062.0,
+   "missing views, but they only usually"
+  ],
+  [
+   1064.0,
+   "look at one or two frames at a time and"
+  ],
+  [
+   1066.1,
+   "the results are inconsistent. This new"
+  ],
+  [
+   1068.3,
+   "Any Recon takes a different approach. It"
+  ],
+  [
+   1070.8,
+   "kind of keeps a global memory of the"
+  ],
+  [
+   1072.8,
+   "scene. So, think of it like a"
+  ],
+  [
+   1074.5,
+   "continuously updated mental map of the"
+  ],
+  [
+   1077.2,
+   "3D environment. So, instead of"
+  ],
+  [
+   1079.0,
+   "forgetting earlier frames, it remembers"
+  ],
+  [
+   1081.1,
+   "them and uses them throughout the entire"
+  ],
+  [
+   1083.1,
+   "process. And so, afterwards, it's able"
+  ],
+  [
+   1085.4,
+   "to fill in the blanks and generate a"
+  ],
+  [
+   1087.2,
+   "very coherent video and understanding of"
+  ],
+  [
+   1090.1,
+   "this entire scene. Here are some"
+  ],
+  [
+   1091.9,
+   "examples. Here we just input five"
+  ],
+  [
+   1094.3,
+   "different photos taken at random angles"
+  ],
+  [
+   1096.6,
+   "of the scene and it's able to"
+  ],
+  [
+   1098.0,
+   "reconstruct it into a full 3D scene. Or"
+  ],
+  [
+   1100.7,
+   "here's another example where we only"
+  ],
+  [
+   1102.5,
+   "have four photos of completely different"
+  ],
+  [
+   1105.1,
+   "areas at this location, but it's able to"
+  ],
+  [
+   1107.4,
+   "stitch them together very seamlessly. Or"
+  ],
+  [
+   1109.9,
+   "here's an even trickier example where we"
+  ],
+  [
+   1111.9,
+   "only have two input views, but it's"
+  ],
+  [
+   1114.4,
+   "still able to stitch everything together"
+  ],
+  [
+   1116.7,
+   "and generate a very realistic 3D"
+  ],
+  [
+   1118.9,
+   "reconstruction of the scene. And if you"
+  ],
+  [
+   1120.9,
+   "compare this with other methods like"
+  ],
+  [
+   1123.0,
+   "View Crafter or Uni 3D, which I've gone"
+  ],
+  [
+   1125.8,
+   "over on my channel before, you can see"
+  ],
+  [
+   1127.5,
+   "that this new one is just a lot more"
+  ],
+  [
+   1130.0,
+   "detailed and coherent. The awesome thing"
+  ],
+  [
+   1132.4,
+   "is they've released the code to this"
+  ],
+  [
+   1134.3,
+   "already. So, at the top of the page, if"
+  ],
+  [
+   1136.4,
+   "you click on this code button, here it"
+  ],
+  [
+   1138.3,
+   "contains all the instructions on how to"
+  ],
+  [
+   1140.5,
+   "download and run this locally on your"
+  ],
+  [
+   1142.6,
+   "computer. Notice that this Any Recon is"
+  ],
+  [
+   1145.0,
+   "pretty tiny at only 614 MB in size and"
+  ],
+  [
+   1149.1,
+   "for the video diffusion model this uses"
+  ],
+  [
+   1151.0,
+   "VAE 2.1, which should fit within most"
+  ],
+  [
+   1153.4,
+   "consumer GPUs. If you're interested in"
+  ],
+  [
+   1155.9,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1157.8,
+   "page in the description below. If you"
+  ],
+  [
+   1159.7,
+   "want to seriously level up your"
+  ],
+  [
+   1161.2,
+   "productivity, you should check out"
+  ],
+  [
+   1162.9,
+   "Merlin AI, the sponsor of this video."
+  ],
+  [
+   1165.4,
+   "It's an all-in-one tool that gives you"
+  ],
+  [
+   1167.1,
+   "access to all the top LLM models like"
+  ],
+  [
+   1169.9,
+   "GPT, Gemini, Claude, and more, all under"
+  ],
+  [
+   1172.7,
+   "one subscription. And Merlin is already"
+  ],
+  [
+   1175.0,
+   "used by over 2 million people, so this"
+  ],
+  [
+   1177.0,
+   "is not something new. And real quick,"
+  ],
+  [
+   1178.9,
+   "Merlin AI is offering an exclusive 75%"
+  ],
+  [
+   1182.2,
+   "discount for you guys. It normally costs"
+  ],
+  [
+   1184.1,
+   "19 bucks a month, but this brings it"
+  ],
+  [
+   1185.8,
+   "down to just five bucks a month. I'll"
+  ],
+  [
+   1187.8,
+   "show you exactly how to get it at the"
+  ],
+  [
+   1189.6,
+   "end. What I like is how it actually fits"
+  ],
+  [
+   1191.9,
+   "into your workflow. For example, let's"
+  ],
+  [
+   1193.8,
+   "say I'm researching a topic. Normally,"
+  ],
+  [
+   1195.8,
+   "I'd open multiple tabs, skim articles,"
+  ],
+  [
+   1198.3,
+   "copy and paste stuff into ChatGPT, but"
+  ],
+  [
+   1200.6,
+   "with Merlin's browser extension, I can"
+  ],
+  [
+   1202.8,
+   "just click deep research, and it scans a"
+  ],
+  [
+   1204.9,
+   "bunch of sources and pulls everything"
+  ],
+  [
+   1206.6,
+   "together. Or if I'm reading a long"
+  ],
+  [
+   1208.5,
+   "article, I can just use chat with"
+  ],
+  [
+   1210.4,
+   "webpage to instantly summarize it or ask"
+  ],
+  [
+   1213.0,
+   "follow-up questions without leaving the"
+  ],
+  [
+   1214.9,
+   "page. It's super seamless. Another"
+  ],
+  [
+   1217.1,
+   "feature I've been using a lot is"
+  ],
+  [
+   1218.6,
+   "projects. It basically lets me build a"
+  ],
+  [
+   1220.8,
+   "kind of personalized knowledge base for"
+  ],
+  [
+   1223.0,
+   "the stuff I work on frequently. It keeps"
+  ],
+  [
+   1224.9,
+   "the context across all chats, so I don't"
+  ],
+  [
+   1227.2,
+   "have to keep repeating myself every"
+  ],
+  [
+   1228.8,
+   "time. There are other features, too,"
+  ],
+  [
+   1230.6,
+   "like quick web search for fast answers,"
+  ],
+  [
+   1233.5,
+   "academic search for more technical"
+  ],
+  [
+   1235.0,
+   "stuff, and even Reddit search to see"
+  ],
+  [
+   1237.0,
+   "real user opinions. The advantage is"
+  ],
+  [
+   1239.5,
+   "having multiple AI models in one place."
+  ],
+  [
+   1242.0,
+   "Each one has its strengths, and Merlin"
+  ],
+  [
+   1244.1,
+   "AI lets me switch between them"
+  ],
+  [
+   1245.7,
+   "seamlessly depending on my needs. Merlin"
+  ],
+  [
+   1248.1,
+   "AI has a pretty insane discount"
+  ],
+  [
+   1250.0,
+   "exclusive for you guys. If you look at"
+  ],
+  [
+   1251.8,
+   "each model separately, ChatGPT is like"
+  ],
+  [
+   1254.1,
+   "20 bucks a month, Claude is also 20"
+  ],
+  [
+   1256.0,
+   "bucks a month, Gemini is also 20 bucks a"
+  ],
+  [
+   1258.3,
+   "month, and that adds up fast. Merlin AI"
+  ],
+  [
+   1260.5,
+   "normally costs 19 bucks a month, but"
+  ],
+  [
+   1262.9,
+   "with my exclusive discount code AIS5,"
+  ],
+  [
+   1266.0,
+   "the price comes down to 60 bucks for a"
+  ],
+  [
+   1268.2,
+   "year, which is just 5 bucks a month."
+  ],
+  [
+   1270.4,
+   "Merlin AI keeps the cost low because it"
+  ],
+  [
+   1273.0,
+   "buys API access in bulk, but most users"
+  ],
+  [
+   1275.9,
+   "typically use around two to three bucks"
+  ],
+  [
+   1277.8,
+   "worth of credits per month and don't"
+  ],
+  [
+   1279.3,
+   "fully utilize their individual"
+  ],
+  [
+   1280.9,
+   "subscriptions. So, that's how you can"
+  ],
+  [
+   1282.5,
+   "access multiple LLMs at such a low cost."
+  ],
+  [
+   1285.4,
+   "Definitely check out Merlin AI using the"
+  ],
+  [
+   1287.5,
+   "link in the description below. Also this"
+  ],
+  [
+   1289.6,
+   "week, this project is a really"
+  ],
+  [
+   1291.4,
+   "interesting shift in how research itself"
+  ],
+  [
+   1294.0,
+   "might work. So, it's called The Last"
+  ],
+  [
+   1296.0,
+   "Human-Written Paper: Agent-Native"
+  ],
+  [
+   1298.0,
+   "Research Artifacts, and here's the core"
+  ],
+  [
+   1300.4,
+   "idea. In the near future, most computer"
+  ],
+  [
+   1302.7,
+   "science or even just general scientific"
+  ],
+  [
+   1304.7,
+   "papers will be written by AI, and most"
+  ],
+  [
+   1307.4,
+   "will also be read by AI. So, what does"
+  ],
+  [
+   1310.3,
+   "that mean and why does it matter? Well,"
+  ],
+  [
+   1312.7,
+   "right now a research paper is basically"
+  ],
+  [
+   1315.3,
+   "a clean story. What you see published is"
+  ],
+  [
+   1318.3,
+   "just the final idea, the methods, and"
+  ],
+  [
+   1321.2,
+   "the actual findings that work. But in"
+  ],
+  [
+   1323.8,
+   "reality, that's not how research"
+  ],
+  [
+   1325.8,
+   "actually happens. In reality, it's"
+  ],
+  [
+   1327.7,
+   "messy. You try a bunch of different"
+  ],
+  [
+   1329.6,
+   "ideas, and most of them fail. You hit"
+  ],
+  [
+   1331.8,
+   "weird bugs, you pivot, and finally"
+  ],
+  [
+   1334.0,
+   "something works. But all of this gets"
+  ],
+  [
+   1336.1,
+   "thrown away when the paper is actually"
+  ],
+  [
+   1338.1,
+   "written and published. So, this leads to"
+  ],
+  [
+   1340.5,
+   "a huge loss of knowledge. And this"
+  ],
+  [
+   1342.9,
+   "creates two problems. The first one is"
+  ],
+  [
+   1345.2,
+   "what they call the storytelling tax. You"
+  ],
+  [
+   1347.7,
+   "only see the winning path, but you don't"
+  ],
+  [
+   1349.8,
+   "see the dead ends and the decisions that"
+  ],
+  [
+   1352.1,
+   "led there. So, there's a lot of useful"
+  ],
+  [
+   1353.7,
+   "insight that disappears. They also talk"
+  ],
+  [
+   1355.9,
+   "about this engineering tax. And here's"
+  ],
+  [
+   1358.3,
+   "the idea behind it. Papers don't include"
+  ],
+  [
+   1360.5,
+   "enough detail to actually reproduce"
+  ],
+  [
+   1362.9,
+   "work. Things like hyper-parameters and"
+  ],
+  [
+   1365.3,
+   "fixes are often missing. So, anyone"
+  ],
+  [
+   1367.3,
+   "trying to rebuild the system basically"
+  ],
+  [
+   1369.6,
+   "has to rediscover everything by"
+  ],
+  [
+   1371.5,
+   "themselves from scratch. Again, all of"
+  ],
+  [
+   1373.5,
+   "this is just lost knowledge. But here's"
+  ],
+  [
+   1375.8,
+   "the solution. So, they call this the"
+  ],
+  [
+   1378.4,
+   "Agent-Native Research Artifacts, or ARA"
+  ],
+  [
+   1381.1,
+   "for short. Think of it like this."
+  ],
+  [
+   1383.3,
+   "Instead of a PDF research paper with"
+  ],
+  [
+   1385.4,
+   "just an abstract, introduction, methods,"
+  ],
+  [
+   1387.8,
+   "results, etc., here research becomes a"
+  ],
+  [
+   1390.1,
+   "structured package that's readable by"
+  ],
+  [
+   1392.6,
+   "AI. So, here's what the structure looks"
+  ],
+  [
+   1395.3,
+   "like. You still have a human-readable"
+  ],
+  [
+   1397.4,
+   "overview, but you also have the actual"
+  ],
+  [
+   1400.1,
+   "logic, like claims and experiments, the"
+  ],
+  [
+   1402.2,
+   "full code and configs needed to run it."
+  ],
+  [
+   1404.8,
+   "You also have a complete graph of the"
+  ],
+  [
+   1407.3,
+   "research process, including failed"
+  ],
+  [
+   1409.6,
+   "attempts, and all the raw evidence like"
+  ],
+  [
+   1411.8,
+   "logs and results. So, instead of a"
+  ],
+  [
+   1414.5,
+   "polished story, you get the entire"
+  ],
+  [
+   1416.8,
+   "trajectory. And here's the interesting"
+  ],
+  [
+   1418.6,
+   "part. This isn't something that"
+  ],
+  [
+   1420.2,
+   "researchers have to manually write. They"
+  ],
+  [
+   1422.5,
+   "also introduce a system called the Live"
+  ],
+  [
+   1424.9,
+   "Research Manager, and this captures"
+  ],
+  [
+   1427.2,
+   "everything automatically while you work."
+  ],
+  [
+   1429.8,
+   "Every experiment, every failure, every"
+  ],
+  [
+   1432.2,
+   "tweak, it's all recorded in the"
+  ],
+  [
+   1434.2,
+   "background automatically by this agent."
+  ],
+  [
+   1436.8,
+   "So, over time, this artifact basically"
+  ],
+  [
+   1439.2,
+   "builds itself. And in terms of results,"
+  ],
+  [
+   1441.4,
+   "this actually helps AI systems learn a"
+  ],
+  [
+   1443.4,
+   "lot. It improves understanding, it makes"
+  ],
+  [
+   1446.4,
+   "reproducing the experiment way easier,"
+  ],
+  [
+   1448.8,
+   "and even helps with extending the"
+  ],
+  [
+   1450.8,
+   "research further. So, the big idea here"
+  ],
+  [
+   1453.0,
+   "is a shift from narrative to knowledge."
+  ],
+  [
+   1455.9,
+   "Instead of compressing research into"
+  ],
+  [
+   1458.0,
+   "just a boring polished scientific PDF"
+  ],
+  [
+   1460.3,
+   "that humans can read, now you can store"
+  ],
+  [
+   1462.6,
+   "the full research process so that both"
+  ],
+  [
+   1464.8,
+   "humans and AI can actually use it. And"
+  ],
+  [
+   1467.3,
+   "if AI ends up being both the main reader"
+  ],
+  [
+   1470.0,
+   "and contributor to research, then"
+  ],
+  [
+   1471.7,
+   "honestly this kind of format starts to"
+  ],
+  [
+   1473.5,
+   "make a lot more sense in the future. The"
+  ],
+  [
+   1475.4,
+   "nice thing is if you scroll up to the"
+  ],
+  [
+   1476.8,
+   "top of the page, they've already"
+  ],
+  [
+   1478.3,
+   "released the code to this. So, if you"
+  ],
+  [
+   1480.2,
+   "click on this code button, and you"
+  ],
+  [
+   1482.1,
+   "scroll down a bit, here it contains all"
+  ],
+  [
+   1484.2,
+   "the instructions on how to download ERA"
+  ],
+  [
+   1486.8,
+   "on your computer. If you're interested"
+  ],
+  [
+   1488.9,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1490.7,
+   "main page in the description below. In"
+  ],
+  [
+   1492.8,
+   "humanoid robot news, we have a new ultra"
+  ],
+  [
+   1495.3,
+   "human-like robot called Kai from"
+  ],
+  [
+   1498.4,
+   "robotics company Kinetics AI. This is a"
+  ],
+  [
+   1501.0,
+   "sleek humanoid robot with a white body"
+  ],
+  [
+   1503.7,
+   "but no face. It's just a metallic plate"
+  ],
+  [
+   1506.1,
+   "which makes it a bit unsettling. In this"
+  ],
+  [
+   1508.0,
+   "demo you can see it doing a ton of"
+  ],
+  [
+   1509.7,
+   "diverse actions like carrying bags,"
+  ],
+  [
+   1512.3,
+   "playing with this kid, picking up and"
+  ],
+  [
+   1514.2,
+   "placing objects in this bag, and even"
+  ],
+  [
+   1516.2,
+   "zipping up the bag or even playing ping"
+  ],
+  [
+   1518.4,
+   "pong, although I'm not sure how staged"
+  ],
+  [
+   1520.8,
+   "this scene is. It can also fold clothes"
+  ],
+  [
+   1523.5,
+   "and a ton of other stuff. Now, this"
+  ],
+  [
+   1525.7,
+   "robot has exceptional dexterity with 115"
+  ],
+  [
+   1529.2,
+   "degrees of freedom across the body and"
+  ],
+  [
+   1531.5,
+   "36 degrees of freedom dedicated to just"
+  ],
+  [
+   1534.5,
+   "the hands. This allows the robot to move"
+  ],
+  [
+   1536.8,
+   "very naturally and perform fine motor"
+  ],
+  [
+   1539.5,
+   "tasks such as handling delicate stuff."
+  ],
+  [
+   1542.2,
+   "Things that are traditionally very"
+  ],
+  [
+   1543.6,
+   "difficult for robots. It's also equipped"
+  ],
+  [
+   1546.3,
+   "with full body tactile skin, which means"
+  ],
+  [
+   1549.1,
+   "it doesn't just see the world, its"
+  ],
+  [
+   1551.2,
+   "entire body can actually feel things."
+  ],
+  [
+   1553.8,
+   "This allows it to adjust its grip"
+  ],
+  [
+   1555.4,
+   "strength so it doesn't crush an orange,"
+  ],
+  [
+   1557.6,
+   "and it also allows it to be aware of and"
+  ],
+  [
+   1560.3,
+   "react to humans touching it. This is"
+  ],
+  [
+   1562.3,
+   "obviously very important for safety in"
+  ],
+  [
+   1565.2,
+   "household setting. The robot's brain is"
+  ],
+  [
+   1567.4,
+   "powered by the Kai world model, which is"
+  ],
+  [
+   1570.0,
+   "capable of long horizon tasks and"
+  ],
+  [
+   1572.2,
+   "self-correction. So folding laundry is a"
+  ],
+  [
+   1574.6,
+   "perfect example of this. Fabric is"
+  ],
+  [
+   1576.7,
+   "unpredictable and the robot must"
+  ],
+  [
+   1578.5,
+   "understand the goal, manipulate the"
+  ],
+  [
+   1580.4,
+   "fabric, and recognize that if it makes a"
+  ],
+  [
+   1582.4,
+   "mistake it should be able to correct it"
+  ],
+  [
+   1584.8,
+   "on the fly. This allows it to do a"
+  ],
+  [
+   1587.3,
+   "diverse range of stuff rather than just"
+  ],
+  [
+   1589.3,
+   "following rigid programmed actions. Also"
+  ],
+  [
+   1592.2,
+   "this week we have this new demo from"
+  ],
+  [
+   1594.7,
+   "Robot Era. It won't be long before we"
+  ],
+  [
+   1597.3,
+   "see manufacturing and warehouse"
+  ],
+  [
+   1599.3,
+   "pipelines completely automated by"
+  ],
+  [
+   1601.4,
+   "humanoid robots. In this video there are"
+  ],
+  [
+   1603.6,
+   "like dozens of these Robot Era L7"
+  ],
+  [
+   1606.6,
+   "humanoid robots performing different"
+  ],
+  [
+   1608.7,
+   "sorting tasks in this logistic center."
+  ],
+  [
+   1611.2,
+   "Here you can see each robot working at"
+  ],
+  [
+   1613.6,
+   "an automated sorting line, specifically"
+  ],
+  [
+   1615.9,
+   "inspecting and handling these small"
+  ],
+  [
+   1618.0,
+   "parcels. The L7 robot uses embedded"
+  ],
+  [
+   1620.8,
+   "vision, depth sensing, and real-time"
+  ],
+  [
+   1623.1,
+   "positional feedback for control and"
+  ],
+  [
+   1625.3,
+   "navigation. And here L7 is apparently"
+  ],
+  [
+   1627.8,
+   "able to pick parcels from conveyor"
+  ],
+  [
+   1630.2,
+   "belts, identify them with cameras, and"
+  ],
+  [
+   1632.8,
+   "sort them into destination lanes. The"
+  ],
+  [
+   1635.0,
+   "video shows multiple robots working in"
+  ],
+  [
+   1637.7,
+   "this environment, suggesting that an"
+  ],
+  [
+   1639.3,
+   "entire fleet of these can be"
+  ],
+  [
+   1641.0,
+   "orchestrated at once. In fact, Robot Era"
+  ],
+  [
+   1643.6,
+   "is already planning to increase fleets"
+  ],
+  [
+   1645.8,
+   "to 1,000 units. Imagine 1,000 of these"
+  ],
+  [
+   1649.0,
+   "deployed at a factory automating"
+  ],
+  [
+   1651.1,
+   "different things. Also this week,"
+  ],
+  [
+   1652.8,
+   "Neotic's Robotics released a demo of"
+  ],
+  [
+   1655.6,
+   "their latest bionic desktop humanoid"
+  ],
+  [
+   1658.2,
+   "robot. Now, Neotic's is known to build"
+  ],
+  [
+   1660.5,
+   "robotic heads with ultra-realistic faces"
+  ],
+  [
+   1663.3,
+   "and expressions. And as you can see"
+  ],
+  [
+   1665.2,
+   "here, she can talk, blink, move her eyes"
+  ],
+  [
+   1667.5,
+   "around, and show very fluid micro"
+  ],
+  [
+   1670.0,
+   "expressions just like a human. So you"
+  ],
+  [
+   1672.3,
+   "ain't just getting a dead stare."
+  ],
+  [
+   1673.8,
+   "Everything is also very intricately"
+  ],
+  [
+   1676.0,
+   "designed with synthetic skin, eyelashes,"
+  ],
+  [
+   1678.9,
+   "and so on. It's intended for social"
+  ],
+  [
+   1681.0,
+   "interaction, companionship, and even"
+  ],
+  [
+   1683.1,
+   "professional services like customer"
+  ],
+  [
+   1685.4,
+   "support or consultation. Now, in"
+  ],
+  [
+   1687.2,
+   "addition to Neotic's, another robot"
+  ],
+  [
+   1689.8,
+   "company called TF-Bot also shared a"
+  ],
+  [
+   1692.2,
+   "short video of their latest Android head"
+  ],
+  [
+   1694.8,
+   "called Ella. And here they're even"
+  ],
+  [
+   1696.9,
+   "explicitly positioning this as a"
+  ],
+  [
+   1699.1,
+   "girlfriend robot. So if you can't get a"
+  ],
+  [
+   1700.8,
+   "girlfriend in real life, don't worry,"
+  ],
+  [
+   1702.8,
+   "Ella is coming soon. Now, this head does"
+  ],
+  [
+   1705.2,
+   "look fairly natural. It's also quite"
+  ],
+  [
+   1707.4,
+   "expressive, though I'd say her eyes"
+  ],
+  [
+   1709.4,
+   "don't look as realistic as the previous"
+  ],
+  [
+   1712.0,
+   "Neotic's head. Anyways, these are just"
+  ],
+  [
+   1714.0,
+   "two more robotic head companies to add"
+  ],
+  [
+   1716.3,
+   "to your radar. A few weeks ago I"
+  ],
+  [
+   1718.0,
+   "featured another one by a company called"
+  ],
+  [
+   1720.1,
+   "A Head Form, which also looks super"
+  ],
+  [
+   1722.5,
+   "realistic. I think in the near future"
+  ],
+  [
+   1724.6,
+   "we're going going a lot more of these,"
+  ],
+  [
+   1726.4,
+   "and it's going to be harder and harder"
+  ],
+  [
+   1727.9,
+   "to tell them apart from actual human"
+  ],
+  [
+   1730.0,
+   "heads. Also this week we have a really"
+  ],
+  [
+   1732.3,
+   "cool model called Sense Nova U1. Now"
+  ],
+  [
+   1735.4,
+   "this isn't just an image generator or"
+  ],
+  [
+   1738.1,
+   "editor, but instead it's actually a full"
+  ],
+  [
+   1740.5,
+   "multimodal model that can take in text"
+  ],
+  [
+   1742.8,
+   "or images and also output text and"
+  ],
+  [
+   1745.2,
+   "images end-to-end. So it's a unified"
+  ],
+  [
+   1747.6,
+   "model for understanding, reasoning, and"
+  ],
+  [
+   1749.6,
+   "generating images, which makes it"
+  ],
+  [
+   1751.3,
+   "incredibly capable at making really"
+  ],
+  [
+   1753.5,
+   "complex images. So here are some"
+  ],
+  [
+   1755.6,
+   "examples. You can see this poster"
+  ],
+  [
+   1757.5,
+   "contains a ton of different elements and"
+  ],
+  [
+   1759.4,
+   "text, but it's able to render this very"
+  ],
+  [
+   1761.8,
+   "well. Or here's a Chinese example on how"
+  ],
+  [
+   1764.6,
+   "to create this juice. Here's another"
+  ],
+  [
+   1766.6,
+   "really complex example consisting of a"
+  ],
+  [
+   1769.0,
+   "ton of different panels and different"
+  ],
+  [
+   1771.4,
+   "elements and text. So it can easily make"
+  ],
+  [
+   1774.1,
+   "posters and infographics with a ton of"
+  ],
+  [
+   1776.2,
+   "text and elements that approach the"
+  ],
+  [
+   1778.4,
+   "level of the top closed image models."
+  ],
+  [
+   1780.9,
+   "Now instead of these infographics, it"
+  ],
+  [
+   1783.0,
+   "can also do just regular images like"
+  ],
+  [
+   1785.8,
+   "these. Although I find that it does"
+  ],
+  [
+   1787.8,
+   "produce plastic-looking skin, especially"
+  ],
+  [
+   1790.8,
+   "for portraits, this kind of looks a bit"
+  ],
+  [
+   1792.8,
+   "fake. So if you're looking to generate"
+  ],
+  [
+   1794.6,
+   "photorealistic stuff, then there are"
+  ],
+  [
+   1796.5,
+   "much better options like Z image or Flex"
+  ],
+  [
+   1799.2,
+   "client. This is also great at editing"
+  ],
+  [
+   1801.7,
+   "images with just a text prompt. So here"
+  ],
+  [
+   1804.0,
+   "are some examples. We can turn this"
+  ],
+  [
+   1805.9,
+   "dude's jacket to yellow or turn this"
+  ],
+  [
+   1808.4,
+   "into anime style or make this guy smile"
+  ],
+  [
+   1811.6,
+   "or replace some text. Now again, we"
+  ],
+  [
+   1813.7,
+   "already have a ton of image editors that"
+  ],
+  [
+   1815.7,
+   "can do this, so that's not the strength"
+  ],
+  [
+   1817.7,
+   "of this Sense Nova model. The strength"
+  ],
+  [
+   1820.2,
+   "of this one is that it can output text"
+  ],
+  [
+   1823.0,
+   "and images at once. So for example, you"
+  ],
+  [
+   1825.6,
+   "can get it to output a storyboard like"
+  ],
+  [
+   1828.2,
+   "this that's interleave with both text"
+  ],
+  [
+   1830.6,
+   "captions and images. And because this is"
+  ],
+  [
+   1833.2,
+   "essentially a reasoning model, you can"
+  ],
+  [
+   1835.3,
+   "also get it to solve visual puzzles like"
+  ],
+  [
+   1837.8,
+   "this. And this actually outperforms even"
+  ],
+  [
+   1840.2,
+   "the top image models out there,"
+  ],
+  [
+   1841.9,
+   "including Nano Banana and GPT Image 2."
+  ],
+  [
+   1845.2,
+   "Or if you ask it questions about images,"
+  ],
+  [
+   1847.8,
+   "it's actually able to analyze the image,"
+  ],
+  [
+   1850.0,
+   "reason through it, and figure out the"
+  ],
+  [
+   1851.8,
+   "answer accordingly. Now, if you look at"
+  ],
+  [
+   1853.8,
+   "these charts, you can see that it has"
+  ],
+  [
+   1855.4,
+   "state-of-the-art performance across many"
+  ],
+  [
+   1857.8,
+   "understanding, reasoning, and image"
+  ],
+  [
+   1860.2,
+   "generation benchmarks, even beating the"
+  ],
+  [
+   1862.4,
+   "leading open models like Z Image, Qwen,"
+  ],
+  [
+   1865.0,
+   "and Ernie, especially in text rendering,"
+  ],
+  [
+   1867.2,
+   "visual reasoning, and infographics. And"
+  ],
+  [
+   1869.7,
+   "again, it's not just its image"
+  ],
+  [
+   1871.2,
+   "generation that's impressive. If you"
+  ],
+  [
+   1873.3,
+   "look at this chart comparing multimodal"
+  ],
+  [
+   1875.4,
+   "vision models like Qwen 3.5 and Google's"
+  ],
+  [
+   1878.7,
+   "Gemma 4, for some of these visual and"
+  ],
+  [
+   1881.2,
+   "spatial understanding benchmarks, Sense"
+  ],
+  [
+   1883.5,
+   "Nova even beats these other models. And"
+  ],
+  [
+   1886.1,
+   "here's the key shift. Most multimodal"
+  ],
+  [
+   1888.1,
+   "models today still have separate pieces"
+  ],
+  [
+   1890.3,
+   "under the hood, like a vision encoder to"
+  ],
+  [
+   1892.6,
+   "read images and another model to process"
+  ],
+  [
+   1895.0,
+   "language. But here, Sense Nova throws"
+  ],
+  [
+   1897.6,
+   "that away. It uses this new architecture"
+  ],
+  [
+   1900.1,
+   "called Neo Unify, which directly"
+  ],
+  [
+   1902.4,
+   "connects pixels and words end to end."
+  ],
+  [
+   1904.9,
+   "So, instead of converting images into"
+  ],
+  [
+   1906.7,
+   "tokens and then passing them around,"
+  ],
+  [
+   1908.6,
+   "everything is learned as one unified"
+  ],
+  [
+   1910.8,
+   "representation. The awesome thing is"
+  ],
+  [
+   1912.8,
+   "they've released the code to this"
+  ],
+  [
+   1914.4,
+   "already. On this page, if you scroll"
+  ],
+  [
+   1916.3,
+   "down a bit, here it contains all the"
+  ],
+  [
+   1918.0,
+   "instructions on how to download and run"
+  ],
+  [
+   1920.2,
+   "this locally on your computer. Note that"
+  ],
+  [
+   1923.0,
+   "the model is around 32 GB in size, so"
+  ],
+  [
+   1926.2,
+   "you do need some higher-end consumer"
+  ],
+  [
+   1928.4,
+   "hardware to fit this. If you're"
+  ],
+  [
+   1930.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1932.0,
+   "to this main page in the description"
+  ],
+  [
+   1933.9,
+   "below. Also this week, Nvidia releases"
+  ],
+  [
+   1936.5,
+   "their latest open-source model, which is"
+  ],
+  [
+   1939.0,
+   "called Nemotron 3 Nano Omni. Now,"
+  ],
+  [
+   1941.8,
+   "instead of using separate models for"
+  ],
+  [
+   1944.0,
+   "video, audio, images, and text, this new"
+  ],
+  [
+   1947.1,
+   "Nano Omni handles all of it together. It"
+  ],
+  [
+   1950.0,
+   "can take in video, audio, images, and"
+  ],
+  [
+   1952.2,
+   "text all at once and outputs reasoning"
+  ],
+  [
+   1954.9,
+   "or actions based on all of these media"
+  ],
+  [
+   1957.5,
+   "together, which makes the context way"
+  ],
+  [
+   1959.5,
+   "more consistent. Under the hood, this is"
+  ],
+  [
+   1961.6,
+   "a 30 billion parameter mixture of"
+  ],
+  [
+   1963.9,
+   "experts models, so think of it as like a"
+  ],
+  [
+   1966.1,
+   "team of specialists working together to"
+  ],
+  [
+   1968.2,
+   "help you solve a task. But when you use"
+  ],
+  [
+   1970.0,
+   "it, only 3 billion parameters are active"
+  ],
+  [
+   1972.6,
+   "at once, which makes it super fast and"
+  ],
+  [
+   1975.1,
+   "efficient. In terms of performance, this"
+  ],
+  [
+   1977.2,
+   "thing is actually pretty strong. It's"
+  ],
+  [
+   1979.1,
+   "hitting top-tier results across document"
+  ],
+  [
+   1981.8,
+   "understanding benchmarks, OCR tasks, and"
+  ],
+  [
+   1984.4,
+   "also video and audio understanding. And"
+  ],
+  [
+   1987.0,
+   "on efficiency, it's kind of wild. In"
+  ],
+  [
+   1989.6,
+   "some cases, it delivers over nine times"
+  ],
+  [
+   1992.5,
+   "higher system capacity for video"
+  ],
+  [
+   1995.0,
+   "reasoning and over seven times more"
+  ],
+  [
+   1997.6,
+   "capacity for multi-document tasks. You"
+  ],
+  [
+   2000.4,
+   "can run way more stuff with this model."
+  ],
+  [
+   2002.6,
+   "This new Nemotron 3 Nano Omni also has"
+  ],
+  [
+   2005.4,
+   "some clever tricks for handling video."
+  ],
+  [
+   2007.5,
+   "Instead of compressing every frame in"
+  ],
+  [
+   2009.5,
+   "full detail, it compresses and"
+  ],
+  [
+   2011.7,
+   "summarizes the important parts while"
+  ],
+  [
+   2013.8,
+   "still keeping motion and temporal"
+  ],
+  [
+   2016.0,
+   "information. So it understands what's"
+  ],
+  [
+   2017.7,
+   "happening over time, not just frame by"
+  ],
+  [
+   2020.0,
+   "frame. And this is designed to fit into"
+  ],
+  [
+   2022.4,
+   "agentic systems like Openclaw. The"
+  ],
+  [
+   2024.6,
+   "awesome thing is this is fully open"
+  ],
+  [
+   2026.8,
+   "source. You get the models, the data"
+  ],
+  [
+   2028.9,
+   "sets, and the training recipes to this."
+  ],
+  [
+   2031.4,
+   "Now at 30 billion parameters, this is"
+  ],
+  [
+   2033.7,
+   "still pretty huge. This is a"
+  ],
+  [
+   2035.3,
+   "medium-sized model, so the full version"
+  ],
+  [
+   2037.8,
+   "is 66.1 GB. I'm sure there's also going"
+  ],
+  [
+   2041.1,
+   "to be more quantized versions that can"
+  ],
+  [
+   2042.8,
+   "fit on lower-end hardware. Anyways, if"
+  ],
+  [
+   2045.1,
+   "you are interested, on this page it"
+  ],
+  [
+   2047.0,
+   "contains all the instructions on how you"
+  ],
+  [
+   2049.2,
+   "can download and run this Nemotron 3"
+  ],
+  [
+   2051.7,
+   "Nano Omni on your computer. If you're"
+  ],
+  [
+   2054.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2055.8,
+   "to this main page in the description"
+  ],
+  [
+   2057.7,
+   "below. Also this week, Anthropic dropped"
+  ],
+  [
+   2060.4,
+   "a pretty interesting update. They call"
+  ],
+  [
+   2062.4,
+   "it Claude 4 Creative Work. And here's"
+  ],
+  [
+   2064.8,
+   "the big idea. Instead of using AI tools"
+  ],
+  [
+   2066.9,
+   "separately, Claude can now plug directly"
+  ],
+  [
+   2069.2,
+   "into some common creative tools like"
+  ],
+  [
+   2071.4,
+   "design software, music production tools,"
+  ],
+  [
+   2073.7,
+   "and 3D editors. They call these"
+  ],
+  [
+   2075.6,
+   "connectors, and they let Claude directly"
+  ],
+  [
+   2078.2,
+   "use software like Adobe Creative Cloud."
+  ],
+  [
+   2081.1,
+   "So, here's an example where you can"
+  ],
+  [
+   2082.6,
+   "prompt Claude to create a design using"
+  ],
+  [
+   2085.4,
+   "Creative Cloud, and it'll actually work"
+  ],
+  [
+   2087.2,
+   "within those apps. Or, here's another"
+  ],
+  [
+   2089.3,
+   "example of working inside Blender. With"
+  ],
+  [
+   2091.7,
+   "the new connector, you can literally"
+  ],
+  [
+   2093.7,
+   "talk to your 3D scene. You can debug it,"
+  ],
+  [
+   2096.3,
+   "modify objects, or even generate scripts"
+  ],
+  [
+   2098.7,
+   "using Blender's Python API. Or, here's"
+  ],
+  [
+   2101.1,
+   "another example of it working with 3D"
+  ],
+  [
+   2103.2,
+   "objects in Autodesk Fusion. It actually"
+  ],
+  [
+   2105.7,
+   "does things in the interface and"
+  ],
+  [
+   2107.6,
+   "controls it programmatically. On their"
+  ],
+  [
+   2109.7,
+   "blog, you can see it can even connect to"
+  ],
+  [
+   2111.8,
+   "Ableton or Canva. Now, even though I'm"
+  ],
+  [
+   2114.3,
+   "not a fan of Claude, it's way too slow"
+  ],
+  [
+   2116.6,
+   "and expensive, plus they're closed as"
+  ],
+  [
+   2118.2,
+   "hell, I do think that this is the next"
+  ],
+  [
+   2120.8,
+   "logical step for AI. Getting them to"
+  ],
+  [
+   2123.0,
+   "autonomously do stuff in existing apps"
+  ],
+  [
+   2125.4,
+   "and software. This opens up a ton of"
+  ],
+  [
+   2127.5,
+   "possibilities and can help us automate"
+  ],
+  [
+   2129.5,
+   "work even more. If you're interested in"
+  ],
+  [
+   2131.6,
+   "reading further, I'll link to this main"
+  ],
+  [
+   2133.6,
+   "page in the description below. Now,"
+  ],
+  [
+   2135.4,
+   "Claude isn't the only team building"
+  ],
+  [
+   2137.6,
+   "connectors to other software. Another AI"
+  ],
+  [
+   2140.5,
+   "lab called Moon Lake just dropped a 3D"
+  ],
+  [
+   2143.2,
+   "world-building agent that can also use"
+  ],
+  [
+   2146.1,
+   "software like Blender. And this is a"
+  ],
+  [
+   2148.1,
+   "pretty big shift in how AI works with 3D"
+  ],
+  [
+   2151.4,
+   "environments. Here's the simple version."
+  ],
+  [
+   2153.5,
+   "Instead of just generating images or 3D"
+  ],
+  [
+   2155.8,
+   "assets in one shot in a chat interface,"
+  ],
+  [
+   2158.6,
+   "this thing actually acts inside real"
+  ],
+  [
+   2161.5,
+   "tools like Blender. So, it takes a task"
+  ],
+  [
+   2163.8,
+   "like build a scene or fix this model,"
+  ],
+  [
+   2165.8,
+   "and it goes into Blender, it clicks"
+  ],
+  [
+   2167.5,
+   "around, adds its objects, adjusts"
+  ],
+  [
+   2169.3,
+   "lighting, and iterates, just like a"
+  ],
+  [
+   2171.1,
+   "human would. The input is basically a"
+  ],
+  [
+   2173.4,
+   "goal or instruction, maybe some"
+  ],
+  [
+   2175.5,
+   "reference images, and the output is a"
+  ],
+  [
+   2177.6,
+   "fully built or edited 3D scene with all"
+  ],
+  [
+   2180.4,
+   "the parts properly structured, aligned,"
+  ],
+  [
+   2183.0,
+   "and usable in real workflows. And that's"
+  ],
+  [
+   2185.4,
+   "important because 3D work isn't just"
+  ],
+  [
+   2187.7,
+   "about making something look right. It"
+  ],
+  [
+   2189.6,
+   "has to also be structurally correct with"
+  ],
+  [
+   2192.5,
+   "objects connected properly, animations"
+  ],
+  [
+   2194.8,
+   "working, states behaving logically."
+  ],
+  [
+   2197.0,
+   "That's stuff that most AI models still"
+  ],
+  [
+   2199.0,
+   "struggle with. What Moon like is doing"
+  ],
+  [
+   2200.8,
+   "differently is treating this like a"
+  ],
+  [
+   2202.4,
+   "loop. Build something, check it, fix it,"
+  ],
+  [
+   2205.0,
+   "and repeat. The agent runs over long"
+  ],
+  [
+   2207.3,
+   "sequences of actions instead of just"
+  ],
+  [
+   2209.4,
+   "generating once and stopping. And it's"
+  ],
+  [
+   2211.6,
+   "optimizing for multiple layers at the"
+  ],
+  [
+   2213.5,
+   "same time. Overall seeing quality,"
+  ],
+  [
+   2215.7,
+   "consistency with references, and then"
+  ],
+  [
+   2217.8,
+   "really low-level stuff like whether"
+  ],
+  [
+   2219.4,
+   "objects are actually connected and"
+  ],
+  [
+   2221.4,
+   "behaving correctly. And as I've shown"
+  ],
+  [
+   2223.3,
+   "you here, they've already got this"
+  ],
+  [
+   2225.1,
+   "working across a bunch of different"
+  ],
+  [
+   2226.8,
+   "examples like articulated objects like"
+  ],
+  [
+   2229.4,
+   "cabinets, hinges, appliances, even full"
+  ],
+  [
+   2231.7,
+   "environments like malls and factory"
+  ],
+  [
+   2233.6,
+   "floors and outdoor scenes. Here's"
+  ],
+  [
+   2235.6,
+   "another key feature. It can learn"
+  ],
+  [
+   2237.4,
+   "workflows from experts. So, if someone"
+  ],
+  [
+   2239.6,
+   "demonstrates how to do a task once, the"
+  ],
+  [
+   2242.1,
+   "agent can reuse that pattern across"
+  ],
+  [
+   2244.2,
+   "future projects. So, zooming out this is"
+  ],
+  [
+   2246.6,
+   "moving AI from just generating stuff in"
+  ],
+  [
+   2249.0,
+   "a chat interface to doing real"
+  ],
+  [
+   2250.8,
+   "production work inside software tools."
+  ],
+  [
+   2253.2,
+   "And that's a huge deal because 3D"
+  ],
+  [
+   2255.1,
+   "editing is a massive industry. We're"
+  ],
+  [
+   2257.1,
+   "talking about like video games, film,"
+  ],
+  [
+   2259.1,
+   "simulation, etc. And a lot of it is"
+  ],
+  [
+   2261.4,
+   "still manual and repetitive. So, if this"
+  ],
+  [
+   2263.9,
+   "keeps improving, you're looking at"
+  ],
+  [
+   2265.6,
+   "agents that don't just assist creators,"
+  ],
+  [
+   2267.9,
+   "but actually handle entire chunks of the"
+  ],
+  [
+   2269.8,
+   "pipeline end-to-end. Anyways, this week"
+  ],
+  [
+   2272.4,
+   "they just released an early demo. If"
+  ],
+  [
+   2274.5,
+   "you're interested in reading further, to"
+  ],
+  [
+   2276.6,
+   "this main page in the description below."
+  ],
+  [
+   2278.9,
+   "Also this week, this is actually a"
+  ],
+  [
+   2280.9,
+   "really fascinating idea. It's called"
+  ],
+  [
+   2283.3,
+   "Talky and this is a 13 billion parameter"
+  ],
+  [
+   2286.2,
+   "model that only knows the world up to"
+  ],
+  [
+   2288.6,
+   "1930. In other words, you're not talking"
+  ],
+  [
+   2291.0,
+   "to a modern AI trained on the internet."
+  ],
+  [
+   2293.4,
+   "You're talking to something that's been"
+  ],
+  [
+   2294.7,
+   "trained entirely on historical stuff"
+  ],
+  [
+   2297.0,
+   "like books, newspapers, basically"
+  ],
+  [
+   2299.2,
+   "anything up to 1930. And here's why it"
+  ],
+  [
+   2302.6,
+   "matters. Pretty much every modern AI"
+  ],
+  [
+   2304.8,
+   "you've used, whether it's ChatGPT or"
+  ],
+  [
+   2307.1,
+   "Claude or Gemini, they've all been"
+  ],
+  [
+   2308.9,
+   "trained on basically the same thing, the"
+  ],
+  [
+   2311.1,
+   "modern internet. Even when these models"
+  ],
+  [
+   2313.2,
+   "feel different, maybe you get a"
+  ],
+  [
+   2314.8,
+   "different vibe from each of them,"
+  ],
+  [
+   2316.2,
+   "they're still kind of related because"
+  ],
+  [
+   2318.2,
+   "they're all just trained on the same"
+  ],
+  [
+   2319.4,
+   "data. A vintage model like this lets"
+  ],
+  [
+   2321.9,
+   "researchers ask a very fundamental"
+  ],
+  [
+   2323.8,
+   "question. How much of what we think we"
+  ],
+  [
+   2326.1,
+   "know about AI is just tied to the"
+  ],
+  [
+   2328.6,
+   "specific training data set. If we train"
+  ],
+  [
+   2330.8,
+   "a model on something completely"
+  ],
+  [
+   2332.4,
+   "different, you finally start to see"
+  ],
+  [
+   2334.0,
+   "what's going on under the hood. Here's"
+  ],
+  [
+   2335.8,
+   "one of the interesting experiments they"
+  ],
+  [
+   2337.4,
+   "ran. They took thousands of on this day"
+  ],
+  [
+   2340.1,
+   "historical events from the New York"
+  ],
+  [
+   2341.9,
+   "Times and measured how surprising these"
+  ],
+  [
+   2344.3,
+   "events are to Toki. So, events from"
+  ],
+  [
+   2347.0,
+   "before 1930 feel normal to it because,"
+  ],
+  [
+   2350.4,
+   "well, that's part of its training data."
+  ],
+  [
+   2352.0,
+   "But once you cross the knowledge cut"
+  ],
+  [
+   2353.7,
+   "off, its surprise jumps up, especially"
+  ],
+  [
+   2356.4,
+   "in the '50s and '60s. If you tell it"
+  ],
+  [
+   2358.6,
+   "about events that happened during that"
+  ],
+  [
+   2360.6,
+   "time, it gets pretty surprised. But then"
+  ],
+  [
+   2362.8,
+   "it kind of plateaus. Even from 2000 and"
+  ],
+  [
+   2365.2,
+   "beyond, it doesn't really get surprised"
+  ],
+  [
+   2367.1,
+   "any further. What's interesting here is"
+  ],
+  [
+   2368.8,
+   "you can literally watch the model react"
+  ],
+  [
+   2371.2,
+   "to history it has no way of knowing."
+  ],
+  [
+   2373.5,
+   "They also ran a coding experiment. They"
+  ],
+  [
+   2375.9,
+   "gave this vintage model a Python coding"
+  ],
+  [
+   2378.4,
+   "test. Now, this model has never seen a"
+  ],
+  [
+   2380.7,
+   "computer. It has no concept of what"
+  ],
+  [
+   2382.9,
+   "Python is, and they showed it a few"
+  ],
+  [
+   2384.8,
+   "example Python functions in the prompt"
+  ],
+  [
+   2387.3,
+   "and said, \"Okay, write a new one.\" And"
+  ],
+  [
+   2389.2,
+   "it actually got some right. Not a lot,"
+  ],
+  [
+   2391.7,
+   "and only really simple ones, but think"
+  ],
+  [
+   2393.9,
+   "about what that means. The model has no"
+  ],
+  [
+   2395.9,
+   "idea what code is, but it still picked"
+  ],
+  [
+   2398.6,
+   "up enough from a few examples to grasp"
+  ],
+  [
+   2401.2,
+   "the concept of this function. That's a"
+  ],
+  [
+   2403.5,
+   "real generalization signal, and it's a"
+  ],
+  [
+   2405.8,
+   "clean one because there's zero"
+  ],
+  [
+   2407.5,
+   "contamination. The model literally has"
+  ],
+  [
+   2409.9,
+   "never seen Python code or this answer"
+  ],
+  [
+   2412.6,
+   "before during training. Here's another"
+  ],
+  [
+   2414.7,
+   "really interesting test. They compared"
+  ],
+  [
+   2416.7,
+   "Toki to a modern twin. This model was"
+  ],
+  [
+   2419.6,
+   "trained on data up until now, which is"
+  ],
+  [
+   2421.8,
+   "the gray bar on these charts. You can"
+  ],
+  [
+   2423.8,
+   "see that Talkie does lose on knowledge"
+  ],
+  [
+   2426.2,
+   "tests, which makes more sense because it"
+  ],
+  [
+   2428.1,
+   "doesn't know modern stuff. But on core"
+  ],
+  [
+   2430.6,
+   "language understanding and basic"
+  ],
+  [
+   2432.6,
+   "numeracy, it holds up surprisingly well."
+  ],
+  [
+   2435.1,
+   "The team thinks the remaining gap is"
+  ],
+  [
+   2437.2,
+   "mostly because of data quality issues,"
+  ],
+  [
+   2439.6,
+   "especially OCR. Since none of the text"
+  ],
+  [
+   2442.3,
+   "in its training data was digital, all of"
+  ],
+  [
+   2444.3,
+   "it had to be like scanned and"
+  ],
+  [
+   2446.0,
+   "transcribed from physical pages, often"
+  ],
+  [
+   2448.4,
+   "with very messy handwriting. And during"
+  ],
+  [
+   2450.5,
+   "that process, a lot of these words got"
+  ],
+  [
+   2452.6,
+   "mangled. For example, its training data"
+  ],
+  [
+   2454.6,
+   "looks something like this with a lot of"
+  ],
+  [
+   2456.5,
+   "spelling errors. So, those are some of"
+  ],
+  [
+   2458.3,
+   "their key findings. They're already"
+  ],
+  [
+   2460.0,
+   "training a larger model that's coming"
+  ],
+  [
+   2461.8,
+   "out this summer. They also want to"
+  ],
+  [
+   2463.2,
+   "expand beyond English and also redo a"
+  ],
+  [
+   2465.7,
+   "chunk of the OCR with their new system,"
+  ],
+  [
+   2468.0,
+   "so the training data is more accurate."
+  ],
+  [
+   2470.3,
+   "The awesome thing is you can actually"
+  ],
+  [
+   2471.9,
+   "chat with this model right now. So, if"
+  ],
+  [
+   2474.2,
+   "you click on this chat button, it takes"
+  ],
+  [
+   2475.8,
+   "you to this page where you can chat with"
+  ],
+  [
+   2477.5,
+   "Talkie. So, if I ask it to tell me about"
+  ],
+  [
+   2479.5,
+   "TikTok, let's see its response. So, it"
+  ],
+  [
+   2482.2,
+   "has no idea about the TikTok I'm"
+  ],
+  [
+   2484.2,
+   "referring to. Here it's just talking"
+  ],
+  [
+   2486.0,
+   "about this machine that was apparently"
+  ],
+  [
+   2488.2,
+   "invented in 1860. The thing that makes"
+  ],
+  [
+   2490.8,
+   "this project so cool, beyond just the"
+  ],
+  [
+   2492.6,
+   "novelty of chatting with a 1930s AI, is"
+  ],
+  [
+   2495.8,
+   "what it lets researchers actually study."
+  ],
+  [
+   2498.0,
+   "You get a contamination-free model,"
+  ],
+  [
+   2500.6,
+   "which is very rare and valuable. You get"
+  ],
+  [
+   2502.6,
+   "a window into how data shapes the"
+  ],
+  [
+   2504.9,
+   "model's personality. You can actually"
+  ],
+  [
+   2506.9,
+   "test it questions about generalization"
+  ],
+  [
+   2509.0,
+   "and forecasting and discovery, which you"
+  ],
+  [
+   2511.4,
+   "can't really do with modern AI models"
+  ],
+  [
+   2513.6,
+   "cuz they're trained on everything"
+  ],
+  [
+   2514.9,
+   "already. So, if you're into AI research"
+  ],
+  [
+   2517.4,
+   "or history or just the weird"
+  ],
+  [
+   2519.0,
+   "intersection of these two, Talkie is one"
+  ],
+  [
+   2521.0,
+   "of the more interesting releases this"
+  ],
+  [
+   2523.0,
+   "week. If you're interested in reading"
+  ],
+  [
+   2524.8,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2527.0,
+   "the description below. Also this week,"
+  ],
+  [
+   2528.9,
+   "xAI quietly dropped their latest model,"
+  ],
+  [
+   2531.9,
+   "Grok 4.3 beta. Now, they designed this"
+  ],
+  [
+   2534.9,
+   "to be a general-purpose assistant with"
+  ],
+  [
+   2537.3,
+   "better reasoning, faster responses, and"
+  ],
+  [
+   2539.9,
+   "way more reliable outputs. It has access"
+  ],
+  [
+   2542.5,
+   "to a sandbox computer, so it can write"
+  ],
+  [
+   2545.0,
+   "and run code and work with multiple"
+  ],
+  [
+   2546.8,
+   "folders and files at once. For example,"
+  ],
+  [
+   2549.1,
+   "you can get it to create a PowerPoint"
+  ],
+  [
+   2550.8,
+   "presentation like this, or it can also"
+  ],
+  [
+   2553.5,
+   "work with PDFs or spreadsheets like"
+  ],
+  [
+   2556.0,
+   "this. So, a lot more agentic"
+  ],
+  [
+   2557.9,
+   "capabilities with different tool usage"
+  ],
+  [
+   2560.1,
+   "compared to the previous Grok. However,"
+  ],
+  [
+   2562.2,
+   "if you look at this leaderboard by"
+  ],
+  [
+   2564.2,
+   "Artificial Analysis, while it does"
+  ],
+  [
+   2566.6,
+   "outperform the previous Grok 4.2, it's"
+  ],
+  [
+   2569.9,
+   "not as performant as even the top"
+  ],
+  [
+   2572.0,
+   "open-source models out there like Kimiko"
+  ],
+  [
+   2574.4,
+   "2.6 or Mimo by Xiaomi. And it's still"
+  ],
+  [
+   2577.7,
+   "quite behind the top closed models out"
+  ],
+  [
+   2580.1,
+   "there, with the leader being GPT 5.5."
+  ],
+  [
+   2582.9,
+   "However, price-wise, it is quite"
+  ],
+  [
+   2584.9,
+   "competitive. It's around the same cost"
+  ],
+  [
+   2587.3,
+   "as the top open models out there and way"
+  ],
+  [
+   2589.7,
+   "cheaper than the top closed models out"
+  ],
+  [
+   2591.5,
+   "there. In terms of performance, quite a"
+  ],
+  [
+   2593.1,
+   "mediocre model, not really"
+  ],
+  [
+   2595.0,
+   "state-of-the-art, which is why I didn't"
+  ],
+  [
+   2596.6,
+   "do a full video on it. But, if you are"
+  ],
+  [
+   2598.8,
+   "interested in reading more, I will link"
+  ],
+  [
+   2600.7,
+   "to this main release page in the"
+  ],
+  [
+   2602.5,
+   "description below. Also this week,"
+  ],
+  [
+   2604.4,
+   "European AI lab Mistral drops their"
+  ],
+  [
+   2607.3,
+   "latest model, Mistral Medium 3.5. This"
+  ],
+  [
+   2610.2,
+   "is a dense 128 billion parameters, so"
+  ],
+  [
+   2613.1,
+   "it's quite huge, with a context window"
+  ],
+  [
+   2615.5,
+   "of 256K, so it's not the largest in the"
+  ],
+  [
+   2619.0,
+   "industry. Most of the top models out"
+  ],
+  [
+   2620.9,
+   "there already have a million token"
+  ],
+  [
+   2622.8,
+   "context window, which is like four times"
+  ],
+  [
+   2624.9,
+   "larger. Here are its scores on some"
+  ],
+  [
+   2626.9,
+   "agentic benchmarks. It does come close"
+  ],
+  [
+   2629.1,
+   "to the other top open-source models, but"
+  ],
+  [
+   2631.5,
+   "notice that they are cherry-picking"
+  ],
+  [
+   2633.0,
+   "here. We already have Kimiko 2.6 and"
+  ],
+  [
+   2635.8,
+   "Qwen 3.6. So, it seems like they're"
+  ],
+  [
+   2637.8,
+   "intentionally comparing it with these"
+  ],
+  [
+   2639.6,
+   "older models. Now, same with other"
+  ],
+  [
+   2641.8,
+   "scores on math and instruction"
+  ],
+  [
+   2643.3,
+   "following, at least according to them,"
+  ],
+  [
+   2645.1,
+   "this new Mistral performs pretty well."
+  ],
+  [
+   2647.6,
+   "However, if you look at this independent"
+  ],
+  [
+   2649.5,
+   "leaderboard, then here's where things"
+  ],
+  [
+   2651.2,
+   "fall apart. Mistral medium 3.5 performs"
+  ],
+  [
+   2654.6,
+   "very bad, significantly worse than"
+  ],
+  [
+   2657.1,
+   "DeepSeek V4 and the other open-source"
+  ],
+  [
+   2659.4,
+   "models. It's not even close. So, it"
+  ],
+  [
+   2661.7,
+   "doesn't look too good here. Now, this is"
+  ],
+  [
+   2663.8,
+   "open-source, but if you choose to use it"
+  ],
+  [
+   2665.5,
+   "through their API, it's also not cheap,"
+  ],
+  [
+   2667.9,
+   "way more expensive than the other"
+  ],
+  [
+   2669.7,
+   "leading open models like Kimmi and"
+  ],
+  [
+   2671.7,
+   "DeepSeek. So, honestly, there's no"
+  ],
+  [
+   2673.2,
+   "reason to use this latest Mistral model"
+  ],
+  [
+   2675.9,
+   "unless you have to comply with some EU"
+  ],
+  [
+   2677.7,
+   "regulations or something. If you're"
+  ],
+  [
+   2679.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2681.1,
+   "to this main page in the description"
+  ],
+  [
+   2683.1,
+   "below. And that sums up all the"
+  ],
+  [
+   2684.9,
+   "highlights in AI this week. Let me know"
+  ],
+  [
+   2687.9,
+   "in the comments what you think of all of"
+  ],
+  [
+   2689.4,
+   "this. Which piece of news was your"
+  ],
+  [
+   2691.2,
+   "favorite and which tool are you most"
+  ],
+  [
+   2693.4,
+   "looking forward to trying out? As"
+  ],
+  [
+   2696.0,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2698.3,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2701.1,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2703.2,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2705.2,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2707.5,
+   "just so much happening in the world of"
+  ],
+  [
+   2709.3,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   2711.7,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2714.2,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   2716.5,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2719.2,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2721.4,
+   "that will be in the description below."
+  ],
+  [
+   2723.4,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   2725.5,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "OmniShotCut",
@@ -135,7 +4956,7 @@
    "start": 50,
    "end": 125,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Can be very useful for video editing. So, it's called Omnishotcut and this is able to take in a video and detect where cuts happen in a video. It's also able to detect what kind of transition happened at each cut. For example, here we can see it being able to detect things like hard cut or dissolve or next we have fade or even slide or cross zoom. So, this is really useful if you want to detect the exact timestamp of where cuts or transitions happen in a long video. Here it says they collected 2.5 million raw internet videos and then from that they also produced 300,000 synthetic training videos containing over 11 million labeled transitions. So, after plugging all this data into the AI, now it knows how to detect these hard cuts and different types of transitions. If you scroll up to the top of the page, they've released a free hugging face space for you to try this out. Or you can also click on this code button which contains all the instructions on how to download and run this locally on your computer. Note that this is actually pretty tiny at only 164 megabytes in size. If you're interested in reading further, I'll link to this main page in the description below. Also"
   },
   {
    "name": "HappyHorse",
@@ -145,7 +4966,7 @@
    "start": 125,
    "end": 327,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This week, the long-awaited Happy Horse video model by Alibaba is finally out. Now you can sign up for free on their official website, which I'll link to in the description below. And at the top here, you can see that you do get some free credits for a few generations. Now Happy Horse is ranked number one on this independent artificial analysis leaderboard for both text-to-video and image-to-video. In fact, the lead for text-to-video is pretty insane. This is almost like 100 points above the legendary Seedance 2.0. So I had high expectations for Happy Horse. However, upon testing, I was actually quite disappointed to be honest. Here are a few of my tests. For my first test, here is my classic Disney princess prompt. 3D Pixar animation, a princess wearing a glittery white dress running away from a massive dragon with glowing red eyes in the forest. But that's too easy, so let's continue the story further. The dragon breathes fire, which ignites the ground and foliage behind her. Reaching a river, she quickly jumps onto the drifting debris to cross. The princess then looks back to see the dragon roaring in frustration as it can't cross the river. Here's what we got from Happy Horse. You can see the physics of everything are completely wrong. There's one part where the dragon runs ahead of the princess. This just looks pretty awful, and it doesn't really follow the prompt very well. Now if you compare this with Seedance's generation, here's what we got. >> You can see SeaDance pretty much aced this video. It's incredibly good. It follows all the sequential actions that were specified in the prompt. All right, here's another very tricky example, a satellite view of planet Earth, then zoom into a drone view of New York City, then zoom into an office building, then zoom into a view of a person scrolling TikTok. It has to be one continuous shot. Here's what we got for Happy Horse. You can see again the physics are just completely wrong. The dude is like way too big inside this window, plus the TikTok screen on his phone also looks completely wrong. Whereas if you contrast this with SeaDance 2.0, it is one continuous shot while zooming through all these different levels, and it does reach the end with this woman scrolling TikTok. Again, this is really good. So I just stopped there. I mean, this is nowhere near the insane quality and flexibility of SeaDance 2.0. I'm not"
   },
   {
    "name": "Mocap Anything v2",
@@ -155,7 +4976,7 @@
    "start": 327,
    "end": 443,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have this new AI called Mocap Anything version two, and it's a big step forward in motion capture. In simple terms, this takes a regular video like a person or a creature, pretty much anything moving, and it turns it into clean animation ready skeletons that you can apply to any 3D character. And the key thing here is it works across totally different skeletons. It can be humans or other animals or even fictional characters with weird limbs. Now, what makes this version special is how it actually does that. Older systems usually split the problem into two steps. First, they guess where the joints are, like elbows, knees, and wings, and they try to convert that into rotations using a separate step called inverse kinematics. The problem is the second step isn't learnable, and it often gets things wrong. You get weird artifacts, like joints twisting unnaturally or spinning. So, what this system does instead is go fully end-to-end. It basically learns everything together. It looks at the video, predicts the pose, and directly outputs the final joint rotations all in one unified model. That means it can actually correct itself and optimize for the final animation quality, and not just intermediate guesses. And compared to the previous version, version one, which is on the top row, you can clearly see the difference. The old one has jitter and weird joint spinning, whereas this latest version two looks a lot more stable and accurate. So, overall, this is a big deal if you care about animation, games, VFX, or even robotics. It removes a ton of manual work and makes MoCap way more flexible. With just one reference video, you can animate pretty much anything. Now, if you scroll up to the top of the page, they have released a GitHub repo, and here it does contain instructions on how to install and run MoCap anything version two. It also includes the script on how you can train this yourself. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Ling2.6 Flash",
@@ -165,7 +4986,7 @@
    "start": 443,
    "end": 513,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Inclusion AI releases a super performant medium-sized model, Link 2.6 Flash. Fun fact, Inclusion AI is yet another spin-off lab from Alibaba, which is different from the Tong Yi Lab, which made Wan and Zi Image, and also different from their other lab called ATH, which made happy horse. So, Alibaba's got a ton of different labs working on AI at once. At a high level, this is 104 billion parameters, but when you use it, only 7.4 billion are active. So, this makes it super efficient and cheap to run. If you look at these agentic benchmarks, it's pretty competitive with other similar sized models, although they're kind of cherry-picking the models here. We don't see more recent models like Qwen or Gemma 4. Now, it's not just about performance. Ling 2.6 flash is optimized for speed and efficiency. As you can see from these charts here, it's way faster than the other models, especially when the context length gets high. In other words, when your prompt gets very long. Anyways, this is just another open-source model to put on your radar. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "Z-anime",
@@ -175,7 +4996,7 @@
    "start": 513,
    "end": 577,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a new AI for anyone into anime image generation. Z anime just dropped. At a high level, they took one of the best open-source image models out there, Z image base, and they fine-tuned it from the ground up on anime images. This isn't just a LoRA, but a fully trained model designed to handle anime styles, which gives it way more consistency and range. So, here are some examples of images it can generate. It has all the awesome features of Z image, being quite tiny and fast at only 6 billion parameters. If you scroll down the page, they even released a smaller FP8 version, which is only 6 GB in size, so this can fit comfortably with most consumer GPUs. They also released GGQFs for users with non-CUDA GPUs. They even made a distilled four-step version, so it only takes four steps to generate an image, which means it usually finishes in seconds. So, this is insanely fast. Anyways, if making anime images is your thing, definitely check out this model. It's pretty capable. I'll link to this main page in the description below if"
   },
   {
    "name": "Recursive multi agents",
@@ -185,7 +5006,7 @@
    "start": 577,
    "end": 770,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Next up, this project is a really interesting shift in how multi-agent AI systems actually work. It's called recursive multi-agent systems, and the idea here is pretty simple. Instead of AI agents talking to each other in text, they collaborate in their own latent space, and they loop their thoughts over and over to refine their answers again and again. What exactly does that mean? Well, normally when you have multiple AI agents working together, they pass messages back and forth in just plain text. That's slow, expensive, and very inefficient. Every step requires generating words, decoding them, and then rereading them. Well, this system flips that completely. Instead, the agents communicate using their internal representation, also known as their latent thoughts, before they get turned into words. So, this takes a problem as input, it runs multiple agents in a loop, and only outputs text at the very end. Think of it like a group of experts silently thinking together, refining an idea over multiple rounds, and only speaking once they reached the final answer. And this turns out to be pretty huge because staying in latent space, the system gets faster, cheaper, and actually more accurate. We're talking about a 2.4x speedup, and also 75% fewer tokens used, and over an 8% boost in accuracy across benchmarks. You can even chain multiple different agents together, like a planner agent, a critic, and a solver agent. So, the output of the last agent feeds back into the first, and the process repeats again. And what's really interesting is that most of these rounds happen silently. There's no text generated at all until the final step, and that's why it's so efficient. Now, they tested this across a bunch of different setups, including sequential agents, mixture of specialists, and even distillation setups where a smaller model learns from a bigger one, and in pretty much every case, this recursive approach outperformed standard methods. Here's one wild example. On a math problem, for the first round, it gets the answer wrong, but by the second round, the system corrects itself, and by the third round, not only does it get the answer, but it explains it more clearly. So, it's not just improving accuracy, it's actually refining reasoning over time. And the scaling behavior is also interesting. The deeper you let the system loop, the better it performs. While traditional text-based"
   },
   {
    "name": "Vista4D",
@@ -195,7 +5016,7 @@
    "start": 770,
    "end": 947,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Vista 4D, and this lets you take a normal video and turn it into a 4D scene. In other words, everything is in 3D with the element of time. Here are some other examples for your reference. And this means that you can also reshoot the scene using any camera movement or angle you want. So, this is a super flexible tool. Here are some other examples for your reference. You can see that here, we can even do some really cool zoom parallax effect like this. And you know, all the characters and all the details from the original video stay consistent the entire time. Now, if If compare this generation from Vista 4D to other 4D generators like Recam Master or Trajectory Crafter, which I've gone over on my channel before, you can see that by far Vista 4D is the most coherent and the most accurate. Here's another example for your reference. It's able to keep the details of the character and everything else consistent throughout the generation. Now, the really cool thing is because it essentially converts this into a 3D point cloud, you can then edit the point cloud however you want and then reconstruct that into a video. For example, in the top row, the source video only has one car, but we can add an extra car to the 3D point cloud and then it would render a video with two cars in the scene. Or here's something even crazier. You can even insert an entire video, for example, this old couple sitting at a bench and then just add that 3D point cloud into the original 3D scene and now we can merge these two things together. Pretty cool. Or here's another example where in the top row, we can choose to completely remove the old man at the front in the 3D scene and afterwards we can re-render this into a new video without this old man. Or alternatively, we can also take this video of a rhino and extract the 3D point cloud of the rhino and insert that into the 3D scene of the original video and re-render it so that we get the exact rhino walking into the scene. Or here's an even cooler example. Now, from the source video, you can see that this is a fixed point. We don't really know what the rest of the room looks like, but after plugging it through Vista 4D, it's able to extrapolate and just guess what the sides of the room would look like. Now, this might not be an accurate render of the room, so what we can do instead is plug in a video of what the entire room actually looks like and then"
   },
   {
    "name": "Tuna2",
@@ -205,7 +5026,7 @@
    "start": 947,
    "end": 1022,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Meta releases their latest image generator and editor called Tuna 2. So, this is very similar to like Nano Banana and GPT Image 2. This can generate a variety of different images. It has pretty good prompt understanding, so you can even generate complex images like this. It's also great at rendering text and different art styles. But, just from these initial examples, it doesn't seem to be as good as Nano Banana or GPT Image 2. Now, in addition to generating images, this can also edit images. So, for example, we can turn this woman into Lego or this into a Van Gogh style painting. Now, if you scroll up to the top of the page, they have released a code button to this. They have started adding some installation instructions, but if you scroll down a bit here, it says, \"Due to organizational policy constraints, we are unable to release the full model weights. Instead, they just plan to release a foundation checkpoint with a smaller number of layers or basically a nerfed version.\" I mean, what BS excuse is this? But, not surprising since this is coming from Meta, which hasn't really open-sourced anything since Llama. Anyways, if you're still interested in reading further, I will link to this main page in the description below. Also this week, this"
   },
   {
    "name": "AnyRecon",
@@ -215,7 +5036,7 @@
    "start": 1022,
    "end": 1159,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "AI is very useful for 3D reconstruction. So, it's called Any Recon, and this can take a series of photos of a scene and it can reconstruct a 3D point cloud of the scene. The key here is you can just give it a bunch of images, as VUS 2 and they don't even need to be perfectly aligned or captured in order and it's still able to output a coherent 3D reconstruction of the scene. So, you can just walk around and casually record stuff and it can reconstruct that into a solid 3D model. And that's a huge deal because traditional methods struggle when the input is sparse or inconsistent. Some newer diffusion-based methods try to fix this by generating missing views, but they only usually look at one or two frames at a time and the results are inconsistent. This new Any Recon takes a different approach. It kind of keeps a global memory of the scene. So, think of it like a continuously updated mental map of the 3D environment. So, instead of forgetting earlier frames, it remembers them and uses them throughout the entire process. And so, afterwards, it's able to fill in the blanks and generate a very coherent video and understanding of this entire scene. Here are some examples. Here we just input five different photos taken at random angles of the scene and it's able to reconstruct it into a full 3D scene. Or here's another example where we only have four photos of completely different areas at this location, but it's able to stitch them together very seamlessly. Or here's an even trickier example where we only have two input views, but it's still able to stitch everything together and generate a very realistic 3D reconstruction of the scene. And if you compare this with other methods like View Crafter or Uni 3D, which I've gone over on my channel before, you can see that this new one is just a lot more detailed and coherent. The awesome thing is they've released the code to this already. So, at the top of the page, if you click on this code button, here it contains all the instructions on how to download and run this locally on your computer. Notice that this Any Recon is pretty tiny at only 614 MB in size and for the video diffusion model this uses VAE 2.1, which should fit within most consumer GPUs. If you're interested in reading further, I'll link to this main page in the description below. If you"
   },
   {
    "name": "ARA",
@@ -225,7 +5046,7 @@
    "start": 1289,
    "end": 1492,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, this project is a really interesting shift in how research itself might work. So, it's called The Last Human-Written Paper: Agent-Native Research Artifacts, and here's the core idea. In the near future, most computer science or even just general scientific papers will be written by AI, and most will also be read by AI. So, what does that mean and why does it matter? Well, right now a research paper is basically a clean story. What you see published is just the final idea, the methods, and the actual findings that work. But in reality, that's not how research actually happens. In reality, it's messy. You try a bunch of different ideas, and most of them fail. You hit weird bugs, you pivot, and finally something works. But all of this gets thrown away when the paper is actually written and published. So, this leads to a huge loss of knowledge. And this creates two problems. The first one is what they call the storytelling tax. You only see the winning path, but you don't see the dead ends and the decisions that led there. So, there's a lot of useful insight that disappears. They also talk about this engineering tax. And here's the idea behind it. Papers don't include enough detail to actually reproduce work. Things like hyper-parameters and fixes are often missing. So, anyone trying to rebuild the system basically has to rediscover everything by themselves from scratch. Again, all of this is just lost knowledge. But here's the solution. So, they call this the Agent-Native Research Artifacts, or ARA for short. Think of it like this. Instead of a PDF research paper with just an abstract, introduction, methods, results, etc., here research becomes a structured package that's readable by AI. So, here's what the structure looks like. You still have a human-readable overview, but you also have the actual logic, like claims and experiments, the full code and configs needed to run it. You also have a complete graph of the research process, including failed attempts, and all the raw evidence like logs and results. So, instead of a polished story, you get the entire trajectory. And here's the interesting part. This isn't something that researchers have to manually write. They also introduce a system called the Live Research Manager, and this captures everything automatically while you work. Every experiment, every failure, every tweak, it's all recorded in the background automatically by this agent."
   },
   {
    "name": "SenseNova U1",
@@ -235,7 +5056,7 @@
    "start": 1730,
    "end": 1934,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week we have a really cool model called Sense Nova U1. Now this isn't just an image generator or editor, but instead it's actually a full multimodal model that can take in text or images and also output text and images end-to-end. So it's a unified model for understanding, reasoning, and generating images, which makes it incredibly capable at making really complex images. So here are some examples. You can see this poster contains a ton of different elements and text, but it's able to render this very well. Or here's a Chinese example on how to create this juice. Here's another really complex example consisting of a ton of different panels and different elements and text. So it can easily make posters and infographics with a ton of text and elements that approach the level of the top closed image models. Now instead of these infographics, it can also do just regular images like these. Although I find that it does produce plastic-looking skin, especially for portraits, this kind of looks a bit fake. So if you're looking to generate photorealistic stuff, then there are much better options like Z image or Flex client. This is also great at editing images with just a text prompt. So here are some examples. We can turn this dude's jacket to yellow or turn this into anime style or make this guy smile or replace some text. Now again, we already have a ton of image editors that can do this, so that's not the strength of this Sense Nova model. The strength of this one is that it can output text and images at once. So for example, you can get it to output a storyboard like this that's interleave with both text captions and images. And because this is essentially a reasoning model, you can also get it to solve visual puzzles like this. And this actually outperforms even the top image models out there, including Nano Banana and GPT Image 2. Or if you ask it questions about images, it's actually able to analyze the image, reason through it, and figure out the answer accordingly. Now, if you look at these charts, you can see that it has state-of-the-art performance across many understanding, reasoning, and image generation benchmarks, even beating the leading open models like Z Image, Qwen, and Ernie, especially in text rendering, visual reasoning, and infographics. And again, it's not just its image generation that's impressive. If you look at this chart comparing multimodal"
   },
   {
    "name": "Nemotron 3 Nano Omni",
@@ -245,7 +5066,7 @@
    "start": 1934,
    "end": 2057,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Their latest open-source model, which is called Nemotron 3 Nano Omni. Now, instead of using separate models for video, audio, images, and text, this new Nano Omni handles all of it together. It can take in video, audio, images, and text all at once and outputs reasoning or actions based on all of these media together, which makes the context way more consistent. Under the hood, this is a 30 billion parameter mixture of experts models, so think of it as like a team of specialists working together to help you solve a task. But when you use it, only 3 billion parameters are active at once, which makes it super fast and efficient. In terms of performance, this thing is actually pretty strong. It's hitting top-tier results across document understanding benchmarks, OCR tasks, and also video and audio understanding. And on efficiency, it's kind of wild. In some cases, it delivers over nine times higher system capacity for video reasoning and over seven times more capacity for multi-document tasks. You can run way more stuff with this model. This new Nemotron 3 Nano Omni also has some clever tricks for handling video. Instead of compressing every frame in full detail, it compresses and summarizes the important parts while still keeping motion and temporal information. So it understands what's happening over time, not just frame by frame. And this is designed to fit into agentic systems like Openclaw. The awesome thing is this is fully open source. You get the models, the data sets, and the training recipes to this. Now at 30 billion parameters, this is still pretty huge. This is a medium-sized model, so the full version is 66.1 GB. I'm sure there's also going to be more quantized versions that can fit on lower-end hardware. Anyways, if you are interested, on this page it contains all the instructions on how you can download and run this Nemotron 3 Nano Omni on your computer. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Claude connectors",
@@ -255,7 +5076,7 @@
    "start": 2057,
    "end": 2134,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Anthropic dropped a pretty interesting update. They call it Claude 4 Creative Work. And here's the big idea. Instead of using AI tools separately, Claude can now plug directly into some common creative tools like design software, music production tools, and 3D editors. They call these connectors, and they let Claude directly use software like Adobe Creative Cloud. So, here's an example where you can prompt Claude to create a design using Creative Cloud, and it'll actually work within those apps. Or, here's another example of working inside Blender. With the new connector, you can literally talk to your 3D scene. You can debug it, modify objects, or even generate scripts using Blender's Python API. Or, here's another example of it working with 3D objects in Autodesk Fusion. It actually does things in the interface and controls it programmatically. On their blog, you can see it can even connect to Ableton or Canva. Now, even though I'm not a fan of Claude, it's way too slow and expensive, plus they're closed as hell, I do think that this is the next logical step for AI. Getting them to autonomously do stuff in existing apps and software. This opens up a ton of possibilities and can help us automate work even more. If you're interested in reading further, I'll link to this main page in the description below. Now,"
   },
   {
    "name": "Moonlake",
@@ -265,7 +5086,7 @@
    "start": 2134,
    "end": 2279,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Claude isn't the only team building connectors to other software. Another AI lab called Moon Lake just dropped a 3D world-building agent that can also use software like Blender. And this is a pretty big shift in how AI works with 3D environments. Here's the simple version. Instead of just generating images or 3D assets in one shot in a chat interface, this thing actually acts inside real tools like Blender. So, it takes a task like build a scene or fix this model, and it goes into Blender, it clicks around, adds its objects, adjusts lighting, and iterates, just like a human would. The input is basically a goal or instruction, maybe some reference images, and the output is a fully built or edited 3D scene with all the parts properly structured, aligned, and usable in real workflows. And that's important because 3D work isn't just about making something look right. It has to also be structurally correct with objects connected properly, animations working, states behaving logically. That's stuff that most AI models still struggle with. What Moon like is doing differently is treating this like a loop. Build something, check it, fix it, and repeat. The agent runs over long sequences of actions instead of just generating once and stopping. And it's optimizing for multiple layers at the same time. Overall seeing quality, consistency with references, and then really low-level stuff like whether objects are actually connected and behaving correctly. And as I've shown you here, they've already got this working across a bunch of different examples like articulated objects like cabinets, hinges, appliances, even full environments like malls and factory floors and outdoor scenes. Here's another key feature. It can learn workflows from experts. So, if someone demonstrates how to do a task once, the agent can reuse that pattern across future projects. So, zooming out this is moving AI from just generating stuff in a chat interface to doing real production work inside software tools. And that's a huge deal because 3D editing is a massive industry. We're talking about like video games, film, simulation, etc. And a lot of it is still manual and repetitive. So, if this keeps improving, you're looking at agents that don't just assist creators, but actually handle entire chunks of the pipeline end-to-end. Anyways, this week they just released an early demo. If you're interested in reading further, to"
   },
   {
    "name": "Talkie",
@@ -275,7 +5096,7 @@
    "start": 2279,
    "end": 2527,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Talky and this is a 13 billion parameter model that only knows the world up to 1930. In other words, you're not talking to a modern AI trained on the internet. You're talking to something that's been trained entirely on historical stuff like books, newspapers, basically anything up to 1930. And here's why it matters. Pretty much every modern AI you've used, whether it's ChatGPT or Claude or Gemini, they've all been trained on basically the same thing, the modern internet. Even when these models feel different, maybe you get a different vibe from each of them, they're still kind of related because they're all just trained on the same data. A vintage model like this lets researchers ask a very fundamental question. How much of what we think we know about AI is just tied to the specific training data set. If we train a model on something completely different, you finally start to see what's going on under the hood. Here's one of the interesting experiments they ran. They took thousands of on this day historical events from the New York Times and measured how surprising these events are to Toki. So, events from before 1930 feel normal to it because, well, that's part of its training data. But once you cross the knowledge cut off, its surprise jumps up, especially in the '50s and '60s. If you tell it about events that happened during that time, it gets pretty surprised. But then it kind of plateaus. Even from 2000 and beyond, it doesn't really get surprised any further. What's interesting here is you can literally watch the model react to history it has no way of knowing. They also ran a coding experiment. They gave this vintage model a Python coding test. Now, this model has never seen a computer. It has no concept of what Python is, and they showed it a few example Python functions in the prompt and said, \"Okay, write a new one.\" And it actually got some right. Not a lot, and only really simple ones, but think about what that means. The model has no idea what code is, but it still picked up enough from a few examples to grasp the concept of this function. That's a real generalization signal, and it's a clean one because there's zero contamination. The model literally has never seen Python code or this answer before during training. Here's another really interesting test. They compared Toki to a modern twin. This model was trained on data up until now, which is"
   },
   {
    "name": "Grok 4.3",
@@ -285,7 +5106,7 @@
    "start": 2527,
    "end": 2603,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, xAI quietly dropped their latest model, Grok 4.3 beta. Now, they designed this to be a general-purpose assistant with better reasoning, faster responses, and way more reliable outputs. It has access to a sandbox computer, so it can write and run code and work with multiple folders and files at once. For example, you can get it to create a PowerPoint presentation like this, or it can also work with PDFs or spreadsheets like this. So, a lot more agentic capabilities with different tool usage compared to the previous Grok. However, if you look at this leaderboard by Artificial Analysis, while it does outperform the previous Grok 4.2, it's not as performant as even the top open-source models out there like Kimiko 2.6 or Mimo by Xiaomi. And it's still quite behind the top closed models out there, with the leader being GPT 5.5. However, price-wise, it is quite competitive. It's around the same cost as the top open models out there and way cheaper than the top closed models out there. In terms of performance, quite a mediocre model, not really state-of-the-art, which is why I didn't do a full video on it. But, if you are interested in reading more, I will link to this main release page in the description below. Also this week,"
   }
  ]
 }

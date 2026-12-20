@@ -99,28 +99,3329 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/s3rNDndvav0/hqdefault.jpg",
  "view_count": 125137,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "This might genuinely be one of the"
+  ],
+  [
+   2.1,
+   "biggest breakthroughs in medicine and"
+  ],
+  [
+   4.2,
+   "drug discovery we've seen in decades. A"
+  ],
+  [
+   6.8,
+   "new paper just dropped and it's about"
+  ],
+  [
+   9.2,
+   "this new AI model called Mammal. And"
+  ],
+  [
+   11.9,
+   "this can completely transform"
+  ],
+  [
+   13.6,
+   "biosciences and medicine. It could"
+  ],
+  [
+   15.7,
+   "potentially come up with a ton of new"
+  ],
+  [
+   17.5,
+   "cures for diseases like cancer and this"
+  ],
+  [
+   19.9,
+   "can make drug discovery way faster and"
+  ],
+  [
+   22.3,
+   "cheaper and more accurate. This could"
+  ],
+  [
+   24.5,
+   "also lead to personalized medicine and"
+  ],
+  [
+   27.0,
+   "beyond. Now this paper is super"
+  ],
+  [
+   29.0,
+   "technical and jam- packed with details."
+  ],
+  [
+   31.2,
+   "So in this video I'm going to break it"
+  ],
+  [
+   32.8,
+   "down into simple terms so it's easy for"
+  ],
+  [
+   35.2,
+   "anyone to understand. Let's jump right"
+  ],
+  [
+   37.7,
+   "in. Now to understand why this paper is"
+  ],
+  [
+   40.0,
+   "such a big deal, it's helpful to first"
+  ],
+  [
+   42.0,
+   "start with the problems of medicine and"
+  ],
+  [
+   44.4,
+   "drug design today. Imagine spending 10"
+  ],
+  [
+   47.4,
+   "years and a billion dollars building"
+  ],
+  [
+   49.4,
+   "something and there's a 90% chance it"
+  ],
+  [
+   52.0,
+   "just doesn't work. 90% That's the"
+  ],
+  [
+   55.0,
+   "failure rate of new drugs. From the"
+  ],
+  [
+   57.1,
+   "moment scientists come up with a"
+  ],
+  [
+   58.7,
+   "promising new medicine to the moment it"
+  ],
+  [
+   60.4,
+   "goes through clinical trials, roughly"
+  ],
+  [
+   62.7,
+   "90% don't make it through approval."
+  ],
+  [
+   65.4,
+   "That's kind of insane when you think"
+  ],
+  [
+   67.0,
+   "about it. We've already sequenced the"
+  ],
+  [
+   69.0,
+   "human genome, we have smartphones, we"
+  ],
+  [
+   71.4,
+   "have AI that can predict protein"
+  ],
+  [
+   73.0,
+   "structures or even understand DNA. We"
+  ],
+  [
+   75.7,
+   "have so much amazing technology, yet"
+  ],
+  [
+   78.2,
+   "when it comes to actually making new"
+  ],
+  [
+   79.9,
+   "medicine, we're still wrong most of the"
+  ],
+  [
+   82.2,
+   "time. Think about this. If I built"
+  ],
+  [
+   84.4,
+   "bridges and nine out of 10 of them"
+  ],
+  [
+   86.5,
+   "collapsed, that would be horrible. I"
+  ],
+  [
+   88.4,
+   "would be out of business. So why is"
+  ],
+  [
+   90.5,
+   "modern medicine, even with all our"
+  ],
+  [
+   92.4,
+   "insane modern technology, still hitting"
+  ],
+  [
+   94.8,
+   "this wall? To understand this, we first"
+  ],
+  [
+   97.1,
+   "need to understand some basic biology"
+  ],
+  [
+   99.2,
+   "and how drug design works. You see,"
+  ],
+  [
+   101.6,
+   "every living thing has DNA. This is the"
+  ],
+  [
+   104.3,
+   "code for living things to function and"
+  ],
+  [
+   106.8,
+   "stay alive. And within DNA, there are"
+  ],
+  [
+   109.1,
+   "sections called genes. These are"
+  ],
+  [
+   111.2,
+   "basically instruction manuals. They"
+  ],
+  [
+   113.4,
+   "contain the code for making proteins."
+  ],
+  [
+   115.5,
+   "And proteins are the tiny machines that"
+  ],
+  [
+   118.1,
+   "actually do most of the work inside your"
+  ],
+  [
+   120.0,
+   "body. They send signals, build"
+  ],
+  [
+   121.8,
+   "structures, speed up chemical reactions,"
+  ],
+  [
+   124.0,
+   "control immune responses, keep cells"
+  ],
+  [
+   126.6,
+   "alive, and a ton of other stuff. But,"
+  ],
+  [
+   128.9,
+   "genes aren't always active. Some genes"
+  ],
+  [
+   131.5,
+   "can be turned up, some turned down, or"
+  ],
+  [
+   133.9,
+   "mutated. Scientists call this gene"
+  ],
+  [
+   136.2,
+   "expression. Basically, a measurement of"
+  ],
+  [
+   138.5,
+   "which genes are active and how active"
+  ],
+  [
+   141.0,
+   "they are. And this controls how many"
+  ],
+  [
+   142.6,
+   "proteins are made. So, we have DNA which"
+  ],
+  [
+   145.7,
+   "contains genes, which code up proteins,"
+  ],
+  [
+   148.3,
+   "which are essential for the function of"
+  ],
+  [
+   150.7,
+   "all living things. I'm oversimplifying"
+  ],
+  [
+   153.1,
+   "here, but that's essentially the mini"
+  ],
+  [
+   155.0,
+   "lesson on how life works. Now, there are"
+  ],
+  [
+   157.8,
+   "a few possible ways for this pathway to"
+  ],
+  [
+   160.1,
+   "go wrong, which could cause disease. The"
+  ],
+  [
+   162.5,
+   "DNA might get mutations, which would"
+  ],
+  [
+   165.0,
+   "mess things up. This could cause"
+  ],
+  [
+   166.7,
+   "proteins to be made incorrectly or not"
+  ],
+  [
+   169.0,
+   "at all. Or the gene expression might be"
+  ],
+  [
+   171.3,
+   "too high or too low, which also affects"
+  ],
+  [
+   173.8,
+   "how proteins are made. Even subtle"
+  ],
+  [
+   175.8,
+   "errors in this pathway could cause some"
+  ],
+  [
+   177.6,
+   "catastrophic diseases that you and I are"
+  ],
+  [
+   180.0,
+   "familiar with, like cancer. In fact, in"
+  ],
+  [
+   182.3,
+   "really simple terms, how cancer works is"
+  ],
+  [
+   184.8,
+   "there might be a mutation that damages a"
+  ],
+  [
+   187.2,
+   "gene in the DNA, which controls for cell"
+  ],
+  [
+   190.0,
+   "division. This changes gene expression"
+  ],
+  [
+   192.8,
+   "or protein function. And subsequently,"
+  ],
+  [
+   194.8,
+   "these proteins then tell the cell to"
+  ],
+  [
+   196.9,
+   "grow, to ignore stop signals, and spread"
+  ],
+  [
+   199.5,
+   "into a tumor. That's essentially cancer."
+  ],
+  [
+   202.0,
+   "Now, here's how drugs are currently"
+  ],
+  [
+   204.0,
+   "designed around this process. Scientists"
+  ],
+  [
+   206.8,
+   "usually start by trying to find the"
+  ],
+  [
+   208.7,
+   "specific part of the disease pathway"
+  ],
+  [
+   211.2,
+   "that has gone wrong. In other words,"
+  ],
+  [
+   212.8,
+   "they look for the bad guy. Maybe there's"
+  ],
+  [
+   215.0,
+   "a protein telling cancer cells to keep"
+  ],
+  [
+   217.3,
+   "dividing. Maybe there's an enzyme"
+  ],
+  [
+   219.1,
+   "helping a virus copy itself. Anyways,"
+  ],
+  [
+   221.4,
+   "once the researchers find that target,"
+  ],
+  [
+   224.0,
+   "the goal is to design a drug that can"
+  ],
+  [
+   226.2,
+   "interact with it. Think of the target"
+  ],
+  [
+   228.2,
+   "like a lock and the drug like a key. If"
+  ],
+  [
+   231.2,
+   "the key fits within the lock, it can"
+  ],
+  [
+   233.3,
+   "either block the protein or change what"
+  ],
+  [
+   235.5,
+   "it does. Now, there are two main types"
+  ],
+  [
+   237.8,
+   "of drugs that are relevant to this"
+  ],
+  [
+   239.8,
+   "paper. Some drugs are small molecules"
+  ],
+  [
+   242.8,
+   "like Tylenol. They're tiny, stable, and"
+  ],
+  [
+   245.5,
+   "often easy to manufacture as pills. And"
+  ],
+  [
+   248.0,
+   "because they're so small, they can"
+  ],
+  [
+   249.9,
+   "sometimes just slip inside cells and"
+  ],
+  [
+   252.2,
+   "bind to proteins there. Another type of"
+  ],
+  [
+   254.6,
+   "drug is called an antibody, which is"
+  ],
+  [
+   257.0,
+   "much larger. You can think of them as"
+  ],
+  [
+   258.8,
+   "highly precise biological clamps."
+  ],
+  [
+   261.6,
+   "They're designed to stick to the bad guy"
+  ],
+  [
+   263.7,
+   "with extreme accuracy. Because of their"
+  ],
+  [
+   266.1,
+   "size, they usually work outside cells or"
+  ],
+  [
+   269.1,
+   "on the surface of cells. The hope is"
+  ],
+  [
+   271.1,
+   "that if you shut down the bad guy, the"
+  ],
+  [
+   273.1,
+   "disease, such as cancer, would also stop"
+  ],
+  [
+   275.4,
+   "growing and die. But this is where it"
+  ],
+  [
+   278.0,
+   "gets incredibly difficult because the"
+  ],
+  [
+   280.2,
+   "body is not just one simple machine."
+  ],
+  [
+   282.8,
+   "It's made of a billion moving parts."
+  ],
+  [
+   285.2,
+   "Even though the designed drug could"
+  ],
+  [
+   287.2,
+   "successfully bind to the bad guy, it"
+  ],
+  [
+   289.5,
+   "might affect other parts of the body as"
+  ],
+  [
+   291.4,
+   "well and have some side effects. So,"
+  ],
+  [
+   293.3,
+   "it's not as simple as the analogy of a"
+  ],
+  [
+   295.6,
+   "key and a lock. Maybe that key can also"
+  ],
+  [
+   298.6,
+   "open other locks in the body, which"
+  ],
+  [
+   300.4,
+   "could cause harmful effects. So, drug"
+  ],
+  [
+   302.9,
+   "design is basically an attempt to find"
+  ],
+  [
+   305.1,
+   "the perfect molecular tool. Strong"
+  ],
+  [
+   307.7,
+   "enough to stop the disease, but precise"
+  ],
+  [
+   310.2,
+   "enough so that it doesn't also harm the"
+  ],
+  [
+   312.2,
+   "rest of the body, and safe enough to"
+  ],
+  [
+   314.2,
+   "give to a real human. You also have to"
+  ],
+  [
+   316.6,
+   "prove the drug actually works at safe"
+  ],
+  [
+   319.1,
+   "doses and it doesn't accidentally kill"
+  ],
+  [
+   321.0,
+   "the patient. That's the real challenge"
+  ],
+  [
+   323.1,
+   "of drug design. And this is where modern"
+  ],
+  [
+   325.4,
+   "technology runs into a weird problem."
+  ],
+  [
+   328.2,
+   "You see, we have incredibly powerful"
+  ],
+  [
+   330.3,
+   "tools today, but most of them only"
+  ],
+  [
+   332.9,
+   "understand one slice of the puzzle. One"
+  ],
+  [
+   335.6,
+   "AI model might predict protein"
+  ],
+  [
+   337.3,
+   "structures. In fact, that's exactly what"
+  ],
+  [
+   339.7,
+   "Google's AlphaFold does. Another AI"
+  ],
+  [
+   342.2,
+   "might be great at reading and generating"
+  ],
+  [
+   344.2,
+   "DNA. One One is called Evo 2, and in"
+  ],
+  [
+   347.0,
+   "fact, I covered this in a previous"
+  ],
+  [
+   348.8,
+   "video, so see this if you want to learn"
+  ],
+  [
+   351.0,
+   "more. And we have other tools that can"
+  ],
+  [
+   353.0,
+   "screen chemical compounds, others that"
+  ],
+  [
+   355.2,
+   "can analyze clinical trial data, and so"
+  ],
+  [
+   357.6,
+   "on and so forth. But, here's the thing,"
+  ],
+  [
+   359.4,
+   "disease does not happen in separate"
+  ],
+  [
+   361.5,
+   "folders. It flows through the entire"
+  ],
+  [
+   363.8,
+   "system, from DNA to gene activity, to"
+  ],
+  [
+   366.8,
+   "proteins, to cells, and then to entire"
+  ],
+  [
+   369.4,
+   "bodies. The problem is that all these"
+  ],
+  [
+   371.6,
+   "tools are often siloed. They're trained"
+  ],
+  [
+   374.0,
+   "on different data sets, built by"
+  ],
+  [
+   375.6,
+   "different teams, optimized for different"
+  ],
+  [
+   378.0,
+   "tasks. So, instead of one system that"
+  ],
+  [
+   380.1,
+   "understands the full chain of biology,"
+  ],
+  [
+   382.6,
+   "we have a bunch of specialized tools"
+  ],
+  [
+   384.8,
+   "looking at disconnected snapshots. It's"
+  ],
+  [
+   387.1,
+   "like trying to solve a crime scene where"
+  ],
+  [
+   389.0,
+   "one detective only has the fingerprints,"
+  ],
+  [
+   391.4,
+   "another detective only has the security"
+  ],
+  [
+   393.8,
+   "footage, another one only has the final"
+  ],
+  [
+   396.3,
+   "autopsy report. Each clue matters, but"
+  ],
+  [
+   399.0,
+   "they don't really talk to each other, so"
+  ],
+  [
+   400.9,
+   "they can't connect everything into one"
+  ],
+  [
+   402.8,
+   "story. Well, that's exactly what Mammal"
+  ],
+  [
+   405.2,
+   "is trying to solve. They've built an AI"
+  ],
+  [
+   407.4,
+   "model that understands everything at"
+  ],
+  [
+   410.0,
+   "once, chemistry, genetics, and protein"
+  ],
+  [
+   412.7,
+   "structure simultaneously. And the scale"
+  ],
+  [
+   415.2,
+   "of what they did is honestly insane."
+  ],
+  [
+   418.2,
+   "Mammal was pre-trained on 2 billion"
+  ],
+  [
+   420.8,
+   "samples. They scraped basically every"
+  ],
+  [
+   423.1,
+   "major biological database out there."
+  ],
+  [
+   425.5,
+   "They observed antibody space, which"
+  ],
+  [
+   427.4,
+   "contains billions of antibody sequences,"
+  ],
+  [
+   430.3,
+   "UniProt, which contains almost every"
+  ],
+  [
+   432.6,
+   "protein we know. And then we also have"
+  ],
+  [
+   434.7,
+   "Zinc and PubChem, which contains"
+  ],
+  [
+   436.8,
+   "millions of small molecule structures,"
+  ],
+  [
+   439.1,
+   "Cell X Gene, which contains a ton of"
+  ],
+  [
+   441.4,
+   "gene expression data. So, the model was"
+  ],
+  [
+   443.5,
+   "trained on everything to do with"
+  ],
+  [
+   445.1,
+   "chemistry, genetics, and proteins. But,"
+  ],
+  [
+   447.7,
+   "how does the AI actually read all of"
+  ],
+  [
+   450.0,
+   "this? These are in different formats,"
+  ],
+  [
+   452.0,
+   "right? A small molecule like aspirin"
+  ],
+  [
+   454.6,
+   "looks nothing like a gene, which also"
+  ],
+  [
+   456.9,
+   "looks nothing like an antibody. So, the"
+  ],
+  [
+   459.3,
+   "researchers did something clever. They"
+  ],
+  [
+   461.5,
+   "forced everything into a single unified"
+  ],
+  [
+   464.1,
+   "format, sequences of characters, but"
+  ],
+  [
+   466.5,
+   "each domain has its own grammar. For"
+  ],
+  [
+   469.3,
+   "molecules, they used something called a"
+  ],
+  [
+   471.6,
+   "SMILES string. This is basically a way"
+  ],
+  [
+   474.1,
+   "to flatten a 3D chemical structure into"
+  ],
+  [
+   476.8,
+   "just one line of text. For example, the"
+  ],
+  [
+   479.8,
+   "SMILES for Tylenol becomes this, where"
+  ],
+  [
+   483.0,
+   "every letter is an atom and every"
+  ],
+  [
+   485.0,
+   "symbol, like the equal sign, is a"
+  ],
+  [
+   487.0,
+   "chemical bond. The AI learns chemistry"
+  ],
+  [
+   489.8,
+   "just by tracking patterns across"
+  ],
+  [
+   491.6,
+   "millions of these text strings. Now, for"
+  ],
+  [
+   494.8,
+   "genes, it's totally different. The model"
+  ],
+  [
+   497.0,
+   "takes every gene in a cell and ranks"
+  ],
+  [
+   499.2,
+   "them by how active they are. In other"
+  ],
+  [
+   501.8,
+   "words, how much they are expressed. The"
+  ],
+  [
+   504.4,
+   "genes screaming the loudest go first."
+  ],
+  [
+   507.1,
+   "The silent ones go last. So, the model"
+  ],
+  [
+   509.4,
+   "reads a cell as a priority list of which"
+  ],
+  [
+   511.9,
+   "genes are doing the most work right now."
+  ],
+  [
+   514.5,
+   "And then for proteins and antibodies,"
+  ],
+  [
+   517.0,
+   "which are also proteins, it just reads"
+  ],
+  [
+   518.8,
+   "the chain of amino acids. These are the"
+  ],
+  [
+   521.2,
+   "building blocks of proteins. But, right"
+  ],
+  [
+   523.7,
+   "now everything is in different formats."
+  ],
+  [
+   526.0,
+   "It's like you're reading a book, but the"
+  ],
+  [
+   527.7,
+   "first paragraph is in English, the"
+  ],
+  [
+   529.4,
+   "second paragraph is in sheet music, and"
+  ],
+  [
+   531.7,
+   "the third paragraph is in JavaScript. It"
+  ],
+  [
+   534.0,
+   "gets really confusing, right? This"
+  ],
+  [
+   535.8,
+   "doesn't make sense at all. And if you"
+  ],
+  [
+   537.6,
+   "throw all this raw data to train a"
+  ],
+  [
+   539.7,
+   "neural network, it also gets super"
+  ],
+  [
+   541.7,
+   "confused. Well, this is where the"
+  ],
+  [
+   543.4,
+   "engineering gets super clever. Mammal"
+  ],
+  [
+   545.9,
+   "uses what's called a modular tokenizer."
+  ],
+  [
+   548.4,
+   "Think of a tokenizer as a dictionary the"
+  ],
+  [
+   550.7,
+   "AI uses to translate this raw data into"
+  ],
+  [
+   553.7,
+   "consistent language that the AI"
+  ],
+  [
+   555.9,
+   "understands. But, Mammal doesn't just"
+  ],
+  [
+   558.2,
+   "use one dictionary. It uses an umbrella"
+  ],
+  [
+   560.7,
+   "tokenizer with specialized sub"
+  ],
+  [
+   563.1,
+   "dictionaries underneath. So, there's one"
+  ],
+  [
+   565.0,
+   "dictionary for chemistry, one dictionary"
+  ],
+  [
+   567.2,
+   "for genetics, and another dictionary for"
+  ],
+  [
+   569.6,
+   "proteins. If it sees a small molecule,"
+  ],
+  [
+   572.5,
+   "it uses the small molecule dictionary to"
+  ],
+  [
+   574.9,
+   "convert that into tokens and embeddings."
+  ],
+  [
+   577.6,
+   "If it gets a protein, it uses the"
+  ],
+  [
+   579.8,
+   "protein dictionary to convert that into"
+  ],
+  [
+   582.2,
+   "embeddings. And the same logic applies"
+  ],
+  [
+   584.2,
+   "to genes. And here's the magic part."
+  ],
+  [
+   586.4,
+   "Once everything is translated and"
+  ],
+  [
+   588.4,
+   "converted into these embeddings, they"
+  ],
+  [
+   590.8,
+   "all get mixed together into a shared"
+  ],
+  [
+   593.0,
+   "multi-dimensional space. So, the model"
+  ],
+  [
+   595.4,
+   "learns chemistry, proteins, and genetic"
+  ],
+  [
+   598.2,
+   "expression all in one unified space."
+  ],
+  [
+   601.4,
+   "Because it merges all these domains"
+  ],
+  [
+   603.0,
+   "together, it can learn the relationships"
+  ],
+  [
+   605.2,
+   "between all these different things. Now,"
+  ],
+  [
+   607.2,
+   "this design sounds great, but how well"
+  ],
+  [
+   609.5,
+   "does it actually perform in the real"
+  ],
+  [
+   611.3,
+   "world? For example, can it actually"
+  ],
+  [
+   613.0,
+   "predict drug behavior? Well, the"
+  ],
+  [
+   615.2,
+   "researchers put Mammoth through some"
+  ],
+  [
+   617.2,
+   "pretty intense tests. Specifically, they"
+  ],
+  [
+   620.1,
+   "evaluated it across 11 distinct, highly"
+  ],
+  [
+   623.8,
+   "rigorous benchmarks that span the entire"
+  ],
+  [
+   627.0,
+   "drug discovery pipeline. They threw"
+  ],
+  [
+   629.0,
+   "everything at it, and it turns out the"
+  ],
+  [
+   631.1,
+   "results across the board were"
+  ],
+  [
+   633.0,
+   "phenomenal. So, here's the table of"
+  ],
+  [
+   635.2,
+   "results, and across these 11 benchmarks,"
+  ],
+  [
+   637.7,
+   "Mammoth achieved state-of-the-art"
+  ],
+  [
+   639.7,
+   "performance. It outright beat the"
+  ],
+  [
+   642.0,
+   "previous best models in the world on all"
+  ],
+  [
+   645.0,
+   "of these tasks. Let's dig into some"
+  ],
+  [
+   647.2,
+   "specific benchmarks. Earlier, we"
+  ],
+  [
+   649.1,
+   "discussed the nightmare of designing a"
+  ],
+  [
+   651.2,
+   "drug that actually works. It's able to"
+  ],
+  [
+   653.3,
+   "reduce the disease, but it also ends up"
+  ],
+  [
+   655.2,
+   "being toxic to the human. So, is Mammoth"
+  ],
+  [
+   657.7,
+   "able to predict these scenarios? They"
+  ],
+  [
+   660.0,
+   "evaluated Mammoth on two critical safety"
+  ],
+  [
+   663.6,
+   "benchmarks. One is called BBBP, which"
+  ],
+  [
+   666.6,
+   "stands for blood-brain barrier"
+  ],
+  [
+   668.6,
+   "penetration. Another one is ClinTox,"
+  ],
+  [
+   671.5,
+   "which is a data set used to predict"
+  ],
+  [
+   673.5,
+   "clinical toxicity and FDA approval."
+  ],
+  [
+   676.3,
+   "Let's pause on this blood-brain barrier"
+  ],
+  [
+   678.7,
+   "for a second. This is actually a massive"
+  ],
+  [
+   680.9,
+   "hurdle in pharmacology. You see, the"
+  ],
+  [
+   683.0,
+   "brain has this incredibly tight security"
+  ],
+  [
+   685.4,
+   "system. Of course, it doesn't want any"
+  ],
+  [
+   687.2,
+   "external stuff flowing into the brain."
+  ],
+  [
+   689.3,
+   "But if you're designing a therapeutic"
+  ],
+  [
+   691.2,
+   "for something like Alzheimer's or"
+  ],
+  [
+   693.2,
+   "Parkinson's, your drug must be able to"
+  ],
+  [
+   695.7,
+   "penetrate this barrier to reach the"
+  ],
+  [
+   697.6,
+   "brain. Or conversely, if you're"
+  ],
+  [
+   699.2,
+   "designing a really heavy chemotherapy"
+  ],
+  [
+   701.4,
+   "drug for the liver, you absolutely do"
+  ],
+  [
+   704.0,
+   "not want it crossing this barrier and"
+  ],
+  [
+   706.8,
+   "getting into the brain. So predicting"
+  ],
+  [
+   708.7,
+   "that penetration is super important."
+  ],
+  [
+   711.2,
+   "Now, for this benchmark, the reigning"
+  ],
+  [
+   713.4,
+   "champion for predicting this was a model"
+  ],
+  [
+   715.8,
+   "called MoleFormer. This is a highly"
+  ],
+  [
+   718.4,
+   "specialized model. It was trained"
+  ],
+  [
+   720.2,
+   "exclusively on over a billion small"
+  ],
+  [
+   723.0,
+   "molecule sequences. So think of it as"
+  ],
+  [
+   725.0,
+   "like a hyper-focused master of small"
+  ],
+  [
+   727.5,
+   "molecule chemistry. On the other hand,"
+  ],
+  [
+   729.4,
+   "this new Mammal is a generalist. But the"
+  ],
+  [
+   732.2,
+   "insane thing is, on this blood-brain"
+  ],
+  [
+   735.0,
+   "barrier penetration test, while the"
+  ],
+  [
+   737.0,
+   "hyper-specialized MoleFormer achieved a"
+  ],
+  [
+   739.8,
+   "very good score, Mammal was able to beat"
+  ],
+  [
+   742.7,
+   "it. And then same for this ClinTox"
+  ],
+  [
+   744.6,
+   "safety benchmark, which predicts FDA"
+  ],
+  [
+   746.7,
+   "approval. Mammal also beat MoleFormer by"
+  ],
+  [
+   749.6,
+   "a few percentage points. Let's take a"
+  ],
+  [
+   751.8,
+   "second to highlight why this is so"
+  ],
+  [
+   753.7,
+   "impressive. In almost every field, a"
+  ],
+  [
+   756.3,
+   "specialist will beat a generalist in"
+  ],
+  [
+   758.6,
+   "their specific domain, right? For"
+  ],
+  [
+   760.6,
+   "example, if a decathlete races a"
+  ],
+  [
+   762.8,
+   "professional swimmer, the decathlete"
+  ],
+  [
+   764.8,
+   "will likely lose since he's not really"
+  ],
+  [
+   766.5,
+   "specialized in swimming. Well, in this"
+  ],
+  [
+   768.9,
+   "case, Mammal is the decathlete. It"
+  ],
+  [
+   771.2,
+   "spreads its knowledge across chemistry,"
+  ],
+  [
+   773.5,
+   "genetics, and proteins. It's not just"
+  ],
+  [
+   775.7,
+   "specialized in small molecule sequences,"
+  ],
+  [
+   778.3,
+   "but yet it was able to beat the"
+  ],
+  [
+   779.9,
+   "specialist pro swimmer. It beats"
+  ],
+  [
+   782.1,
+   "MoleFormer that was highly specialized"
+  ],
+  [
+   784.6,
+   "in chemistry. That's actually very"
+  ],
+  [
+   786.9,
+   "insightful. Why does knowing about genes"
+  ],
+  [
+   789.4,
+   "and proteins also make it better at"
+  ],
+  [
+   791.2,
+   "chemistry? Well, that's because"
+  ],
+  [
+   792.7,
+   "everything is interconnected in biology."
+  ],
+  [
+   795.4,
+   "There's a billion moving parts, and this"
+  ],
+  [
+   798.0,
+   "proves that being multimodal, being able"
+  ],
+  [
+   800.2,
+   "to understand all these different"
+  ],
+  [
+   802.0,
+   "domains, is not a distraction, but"
+  ],
+  [
+   804.1,
+   "instead an advantage. Small molecules"
+  ],
+  [
+   806.7,
+   "exist to interact with proteins and"
+  ],
+  [
+   808.9,
+   "alter gene expression. Because mammal"
+  ],
+  [
+   811.5,
+   "was forced to learn the relationships"
+  ],
+  [
+   813.7,
+   "between all these different modalities"
+  ],
+  [
+   816.1,
+   "during training, it developed a much"
+  ],
+  [
+   818.2,
+   "deeper understanding of the overall"
+  ],
+  [
+   820.4,
+   "biology of the molecules. And this makes"
+  ],
+  [
+   822.7,
+   "it much better at predicting outcomes"
+  ],
+  [
+   824.9,
+   "compared to a specialized model. But the"
+  ],
+  [
+   827.4,
+   "researchers didn't stop there. If you"
+  ],
+  [
+   829.5,
+   "make videos or content online, you"
+  ],
+  [
+   832.0,
+   "should definitely check out Runway, the"
+  ],
+  [
+   834.0,
+   "sponsor of this video. They just"
+  ],
+  [
+   836.1,
+   "released Runway Agent. Think of it as"
+  ],
+  [
+   838.4,
+   "like your creative partner that can"
+  ],
+  [
+   839.9,
+   "autonomously turn your idea into a"
+  ],
+  [
+   842.0,
+   "publish-ready video. I mean, full"
+  ],
+  [
+   844.3,
+   "multi-shot videos with voice-over,"
+  ],
+  [
+   846.6,
+   "music, scene transitions, and actual"
+  ],
+  [
+   849.0,
+   "narrative structure already assembled"
+  ],
+  [
+   851.2,
+   "for you. You start by simply describing"
+  ],
+  [
+   853.2,
+   "what you want. Maybe it's a product"
+  ],
+  [
+   855.0,
+   "launch, an ad campaign, a YouTube intro,"
+  ],
+  [
+   857.6,
+   "or even just a vague idea in your head."
+  ],
+  [
+   860.0,
+   "So, instead of staring at a blank"
+  ],
+  [
+   861.5,
+   "timeline in editing software for hours,"
+  ],
+  [
+   864.1,
+   "you're basically working with an AI"
+  ],
+  [
+   866.1,
+   "creative partner that helps shape the"
+  ],
+  [
+   868.2,
+   "idea with you. And here's the crazy"
+  ],
+  [
+   870.0,
+   "part. Before the video is generated, you"
+  ],
+  [
+   872.4,
+   "can see the entire plan first. Every"
+  ],
+  [
+   874.6,
+   "scene, the visual direction, the flow of"
+  ],
+  [
+   876.9,
+   "the story, and you can tweak it,"
+  ],
+  [
+   878.6,
+   "redirect it, or completely reshape it"
+  ],
+  [
+   880.4,
+   "before it gets rendered. It doesn't feel"
+  ],
+  [
+   882.5,
+   "like gambling on prompts anymore. And"
+  ],
+  [
+   884.8,
+   "once everything looks right, Runway"
+  ],
+  [
+   886.5,
+   "Agent builds the actual finished video"
+  ],
+  [
+   888.6,
+   "for you. Multiple scenes, voice-over,"
+  ],
+  [
+   891.2,
+   "music, editing, all assembled and ready"
+  ],
+  [
+   893.7,
+   "to publish. Most AI video tools still"
+  ],
+  [
+   896.5,
+   "you fragments, but this feels much"
+  ],
+  [
+   898.6,
+   "closer to an actual end-to-end workflow."
+  ],
+  [
+   900.9,
+   "That means more videos, faster"
+  ],
+  [
+   902.7,
+   "campaigns, smaller teams producing"
+  ],
+  [
+   904.6,
+   "bigger content, and way less time stuck"
+  ],
+  [
+   907.1,
+   "in post-production. Try Runway Agent"
+  ],
+  [
+   909.5,
+   "today using the link in the description"
+  ],
+  [
+   911.4,
+   "below or the QR code on the screen, and"
+  ],
+  [
+   913.6,
+   "get 50% off your first 3 months with the"
+  ],
+  [
+   916.4,
+   "code agent50. Next, they tested it on"
+  ],
+  [
+   919.8,
+   "labeling cell types using the Zang 68K"
+  ],
+  [
+   923.5,
+   "data set. This consists of thousands of"
+  ],
+  [
+   926.0,
+   "gene activity data from a ton of"
+  ],
+  [
+   928.0,
+   "different immune cell types in the"
+  ],
+  [
+   930.2,
+   "blood. The AI's job is to look at the"
+  ],
+  [
+   932.5,
+   "genetic activity of the cell and"
+  ],
+  [
+   934.6,
+   "correctly label it. For example, this is"
+  ],
+  [
+   936.9,
+   "the CD4+ T cell or this is the NK cell,"
+  ],
+  [
+   940.3,
+   "etc. etc. Basically, label the cell"
+  ],
+  [
+   942.8,
+   "given its genetic activity. And this is"
+  ],
+  [
+   945.2,
+   "incredibly important for figuring out"
+  ],
+  [
+   947.3,
+   "how a patient's immune system is"
+  ],
+  [
+   949.4,
+   "responding to a disease or treatment."
+  ],
+  [
+   951.8,
+   "It's a fundamental classification task."
+  ],
+  [
+   954.2,
+   "And on this highly complex task, MAML"
+  ],
+  [
+   956.4,
+   "achieved a 7.5% improvement over the"
+  ],
+  [
+   960.0,
+   "state-of-the-art model. Again, this is a"
+  ],
+  [
+   962.0,
+   "huge leap. And it gets even more"
+  ],
+  [
+   964.4,
+   "impressive. I think the highlight of"
+  ],
+  [
+   966.2,
+   "this paper is this cancer drug response"
+  ],
+  [
+   968.8,
+   "section. This is proof of a genuine"
+  ],
+  [
+   971.4,
+   "biomedical breakthrough. So, here's the"
+  ],
+  [
+   973.3,
+   "setup for this test. The researchers"
+  ],
+  [
+   975.2,
+   "wanted to prove that MAML wasn't just"
+  ],
+  [
+   977.1,
+   "regurgitating information it had"
+  ],
+  [
+   979.0,
+   "memorized from training. They wanted to"
+  ],
+  [
+   980.8,
+   "see if it could predict how completely"
+  ],
+  [
+   982.7,
+   "new and unseen drugs would perform"
+  ],
+  [
+   985.3,
+   "against human cancer cells. So, they"
+  ],
+  [
+   987.7,
+   "selected four drugs that were definitely"
+  ],
+  [
+   990.2,
+   "not included in its training data. So,"
+  ],
+  [
+   992.8,
+   "this includes carfilzomib, nintedanib,"
+  ],
+  [
+   995.9,
+   "infigratinib, and vemurafenib."
+  ],
+  [
+   999.1,
+   "What a mouthful. Anyway, they took the"
+  ],
+  [
+   1001.6,
+   "chemical strings for these four drugs"
+  ],
+  [
+   1003.9,
+   "and they gave them to MAML in addition"
+  ],
+  [
+   1006.2,
+   "to the genetic profiles of over 800"
+  ],
+  [
+   1008.9,
+   "different types of cancer tumor cells."
+  ],
+  [
+   1011.5,
+   "This includes like lung cancer, breast"
+  ],
+  [
+   1013.2,
+   "cancer, colon cancer, and so on. A huge"
+  ],
+  [
+   1015.8,
+   "diversity of human cancer cells. And"
+  ],
+  [
+   1018.1,
+   "they asked MAML one question. How"
+  ],
+  [
+   1020.2,
+   "effective are these four new drugs"
+  ],
+  [
+   1022.9,
+   "across these 800 tumor cell types? Rank"
+  ],
+  [
+   1025.9,
+   "them from the most deadly down to the"
+  ],
+  [
+   1027.7,
+   "least deadly to the cancer. Now, you"
+  ],
+  [
+   1030.0,
+   "might be wondering if these drugs"
+  ],
+  [
+   1031.6,
+   "weren't in the training data, what if"
+  ],
+  [
+   1033.4,
+   "they still looked very similar to"
+  ],
+  [
+   1035.2,
+   "something in the training data that the"
+  ],
+  [
+   1037.3,
+   "AI memorized. That's a very valid"
+  ],
+  [
+   1039.4,
+   "concern. So, to prove these drugs were"
+  ],
+  [
+   1041.5,
+   "truly new to the model, to prove that it"
+  ],
+  [
+   1043.7,
+   "has never seen these types of drugs"
+  ],
+  [
+   1045.9,
+   "before, the researchers calculated"
+  ],
+  [
+   1048.2,
+   "something called the Tanimoto"
+  ],
+  [
+   1049.8,
+   "similarity. This is basically used to"
+  ],
+  [
+   1052.3,
+   "measure how structurally similar two"
+  ],
+  [
+   1054.6,
+   "molecules are based on their chemical"
+  ],
+  [
+   1057.0,
+   "structure. And the researchers confirmed"
+  ],
+  [
+   1059.3,
+   "that three out of the four drugs had a"
+  ],
+  [
+   1061.8,
+   "maximum Tanimoto value of less than .7"
+  ],
+  [
+   1065.9,
+   "when compared to anything Mammal had"
+  ],
+  [
+   1068.2,
+   "ever seen. And in the rigorous world of"
+  ],
+  [
+   1070.4,
+   "chemistry, a score below .7 means that"
+  ],
+  [
+   1074.0,
+   "these drugs are basically structurally"
+  ],
+  [
+   1076.2,
+   "different. So, these drugs are like"
+  ],
+  [
+   1078.7,
+   "strangers to the AI. They look"
+  ],
+  [
+   1080.4,
+   "completely new to the AI and like"
+  ],
+  [
+   1082.8,
+   "nothing it has seen before. Now, back to"
+  ],
+  [
+   1085.2,
+   "the task. It needs to rank how potent"
+  ],
+  [
+   1087.7,
+   "each drug will be against 805 different"
+  ],
+  [
+   1090.8,
+   "variations of cancer tumors. And here's"
+  ],
+  [
+   1093.2,
+   "its prediction. Mammal returned a very"
+  ],
+  [
+   1095.5,
+   "confident and specific ranking. It"
+  ],
+  [
+   1097.9,
+   "predicted that carfilzomib is the most"
+  ],
+  [
+   1100.4,
+   "potent across the majority of tumors. It"
+  ],
+  [
+   1103.2,
+   "then ranked nintedanib second, and then"
+  ],
+  [
+   1106.0,
+   "this one third, and this one fourth, the"
+  ],
+  [
+   1108.8,
+   "least potent of the four. Now, here's"
+  ],
+  [
+   1111.0,
+   "the plot twist. If you actually look up"
+  ],
+  [
+   1113.2,
+   "carfilzomib, it's a real FDA-approved"
+  ],
+  [
+   1115.9,
+   "drug. But it's currently approved and"
+  ],
+  [
+   1117.9,
+   "only used for blood cancers. All this"
+  ],
+  [
+   1121.1,
+   "time, doctors believed that carfilzomib"
+  ],
+  [
+   1123.8,
+   "was useless against solid tumors. They"
+  ],
+  [
+   1126.7,
+   "just thought it didn't work. That's the"
+  ],
+  [
+   1128.2,
+   "currently accepted view from expert"
+  ],
+  [
+   1130.8,
+   "oncologists. But here, the AI put this"
+  ],
+  [
+   1133.3,
+   "as the number one strongest drug against"
+  ],
+  [
+   1136.3,
+   "solid cancer types. Remember, we don't"
+  ],
+  [
+   1138.8,
+   "have this knowledge before. Experts"
+  ],
+  [
+   1140.8,
+   "never thought this would be the case. If"
+  ],
+  [
+   1142.7,
+   "we put this to the test in real life, we"
+  ],
+  [
+   1144.8,
+   "would expect it to fail miserably,"
+  ],
+  [
+   1147.0,
+   "right? But here, Mammal seems so"
+  ],
+  [
+   1148.8,
+   "confident. It looked at the structure of"
+  ],
+  [
+   1151.0,
+   "this drug and confidently said that this"
+  ],
+  [
+   1153.2,
+   "would be very strong against solid tumor"
+  ],
+  [
+   1156.3,
+   "cells, completely contrary to what"
+  ],
+  [
+   1158.5,
+   "doctors think. So, the researchers put"
+  ],
+  [
+   1160.5,
+   "this to the test. They conducted a"
+  ],
+  [
+   1162.8,
+   "real-life physical experiment where they"
+  ],
+  [
+   1165.0,
+   "tested these drugs against solid cancer"
+  ],
+  [
+   1168.4,
+   "cells, and what they found was shocking."
+  ],
+  [
+   1171.3,
+   "The results perfectly matched mammals'"
+  ],
+  [
+   1173.4,
+   "predictions. It got the precise potency"
+  ],
+  [
+   1176.3,
+   "ranking exactly right. Carfilzomib was"
+  ],
+  [
+   1179.5,
+   "the most potent, cascading down to"
+  ],
+  [
+   1181.7,
+   "vemurafenib as the least potent. Mammals"
+  ],
+  [
+   1184.7,
+   "successfully preserved this relative"
+  ],
+  [
+   1187.4,
+   "order across approximately 95% of all"
+  ],
+  [
+   1190.8,
+   "805 cancer cell types. Let's take a"
+  ],
+  [
+   1194.0,
+   "second to process how insane this is. An"
+  ],
+  [
+   1197.3,
+   "AI that merely reads text strings looked"
+  ],
+  [
+   1200.3,
+   "at a blood cancer drug it had never seen"
+  ],
+  [
+   1203.4,
+   "before. It looked at the genetics of"
+  ],
+  [
+   1205.6,
+   "hundreds of solid tumors, which is a"
+  ],
+  [
+   1208.0,
+   "different thing, and it correctly"
+  ],
+  [
+   1210.0,
+   "deduced that this drug would be"
+  ],
+  [
+   1211.8,
+   "effective against these solid tumors,"
+  ],
+  [
+   1214.8,
+   "even though for decades human experts"
+  ],
+  [
+   1216.8,
+   "assumed these drugs would not work. The"
+  ],
+  [
+   1219.0,
+   "implications of this are massive. What"
+  ],
+  [
+   1221.6,
+   "we're witnessing is an AI that can"
+  ],
+  [
+   1223.2,
+   "generalize to entirely new chemical"
+  ],
+  [
+   1225.7,
+   "compounds and accurately predict their"
+  ],
+  [
+   1227.9,
+   "uses for treating diseases, which is the"
+  ],
+  [
+   1230.4,
+   "entire field of drug discovery, and"
+  ],
+  [
+   1232.8,
+   "especially for drug repurposing. If"
+  ],
+  [
+   1234.9,
+   "you're not familiar with drug"
+  ],
+  [
+   1236.3,
+   "repurposing, it means taking a drug that"
+  ],
+  [
+   1238.4,
+   "already exists and testing whether it"
+  ],
+  [
+   1240.8,
+   "can treat a different disease. Instead"
+  ],
+  [
+   1243.0,
+   "of starting from zero and designing a"
+  ],
+  [
+   1244.8,
+   "brand new molecule, scientists look at"
+  ],
+  [
+   1247.2,
+   "approved drugs or failed drug candidates"
+  ],
+  [
+   1250.2,
+   "and ask, \"Could this work somewhere"
+  ],
+  [
+   1251.5,
+   "else?\" And this is really important"
+  ],
+  [
+   1253.2,
+   "because discovering or inventing a new"
+  ],
+  [
+   1255.7,
+   "drug from scratch takes like 10 to 15"
+  ],
+  [
+   1258.2,
+   "years and billions of dollars. But if"
+  ],
+  [
+   1260.4,
+   "you have an AI that can scan the entire"
+  ],
+  [
+   1262.6,
+   "library of existing drug candidates and"
+  ],
+  [
+   1265.7,
+   "see if it can treat another disease,"
+  ],
+  [
+   1267.5,
+   "that opens up massive opportunities. But"
+  ],
+  [
+   1270.3,
+   "as incredible as this cancer drug story"
+  ],
+  [
+   1272.9,
+   "is, remember that small molecules are"
+  ],
+  [
+   1275.2,
+   "just one type of drug. Another type is"
+  ],
+  [
+   1278.1,
+   "the antibody. These are larger proteins"
+  ],
+  [
+   1280.5,
+   "that clamp onto the problematic protein"
+  ],
+  [
+   1283.0,
+   "very precisely. And predicting the"
+  ],
+  [
+   1284.8,
+   "structure and application of this is"
+  ],
+  [
+   1286.9,
+   "super complicated. You see, a protein is"
+  ],
+  [
+   1289.1,
+   "just a long chain of amino acids that"
+  ],
+  [
+   1291.6,
+   "fold into complex 3D shapes. That shape"
+  ],
+  [
+   1294.5,
+   "determines what they stick to and what"
+  ],
+  [
+   1296.6,
+   "effect they will have in the body. But"
+  ],
+  [
+   1298.4,
+   "in theory, a protein has a ginormous"
+  ],
+  [
+   1301.0,
+   "number of possible ways it could fold."
+  ],
+  [
+   1303.4,
+   "If it tried every possible shape"
+  ],
+  [
+   1305.4,
+   "randomly, it could take longer than the"
+  ],
+  [
+   1307.4,
+   "age of the universe to find the correct"
+  ],
+  [
+   1309.8,
+   "one. But in real life, of course,"
+  ],
+  [
+   1311.3,
+   "proteins fold almost instantly because"
+  ],
+  [
+   1313.6,
+   "physics guide them towards the most"
+  ],
+  [
+   1315.4,
+   "stable shape. So, to create a"
+  ],
+  [
+   1317.5,
+   "protein-based drug, like an antibody,"
+  ],
+  [
+   1320.1,
+   "scientists need to understand not just"
+  ],
+  [
+   1322.0,
+   "the protein sequence, but how it folds."
+  ],
+  [
+   1324.8,
+   "How does it move and what does it bind"
+  ],
+  [
+   1326.9,
+   "to? Now, at least in terms of predicting"
+  ],
+  [
+   1328.9,
+   "how proteins fold, that's exactly what"
+  ],
+  [
+   1331.3,
+   "Google's legendary AlphaFold does. But"
+  ],
+  [
+   1334.1,
+   "since Mammal was also trained on"
+  ],
+  [
+   1335.8,
+   "proteins, what happens if we compare"
+  ],
+  [
+   1337.8,
+   "Mammal with the latest AlphaFold 3"
+  ],
+  [
+   1340.3,
+   "head-to-head? Keep in mind, AlphaFold is"
+  ],
+  [
+   1342.8,
+   "super accurate. It's like the industry"
+  ],
+  [
+   1344.7,
+   "standard for predicting proteins. It's"
+  ],
+  [
+   1347.0,
+   "considered like one of the greatest"
+  ],
+  [
+   1348.5,
+   "modern scientific achievements, and the"
+  ],
+  [
+   1350.7,
+   "team even won a Nobel Prize in chemistry"
+  ],
+  [
+   1353.4,
+   "for this. Now, we just established that"
+  ],
+  [
+   1355.7,
+   "Mammal is just a sequence model, right?"
+  ],
+  [
+   1358.4,
+   "It reads text in one dimension. How can"
+  ],
+  [
+   1360.6,
+   "it possibly beat AlphaFold, which is"
+  ],
+  [
+   1362.8,
+   "specialized at predicting the 3D"
+  ],
+  [
+   1364.8,
+   "structure of proteins? Well, the"
+  ],
+  [
+   1366.8,
+   "researchers put this to the test. They"
+  ],
+  [
+   1369.0,
+   "showed both Mammal and AlphaFold an"
+  ],
+  [
+   1371.5,
+   "antibody and a disease target. And they"
+  ],
+  [
+   1374.1,
+   "asked, will these two stick together?"
+  ],
+  [
+   1376.4,
+   "Yes or no. They tested both models"
+  ],
+  [
+   1378.8,
+   "across seven different well-documented"
+  ],
+  [
+   1381.1,
+   "targets, and again, the results were"
+  ],
+  [
+   1383.2,
+   "shocking. Mammal actually beat AlphaFold"
+  ],
+  [
+   1386.0,
+   "3 on five of those seven targets. Again,"
+  ],
+  [
+   1389.3,
+   "this is pretty crazy. AlphaFold 3 can"
+  ],
+  [
+   1391.7,
+   "literally see 3D shapes of these"
+  ],
+  [
+   1394.1,
+   "proteins. So, shouldn't it easily see if"
+  ],
+  [
+   1396.9,
+   "it fits with the target disease? How on"
+  ],
+  [
+   1399.2,
+   "Earth could a one-dimensional text"
+  ],
+  [
+   1401.0,
+   "reader like Mammal actually win? To"
+  ],
+  [
+   1403.4,
+   "understand why, we have to understand a"
+  ],
+  [
+   1405.2,
+   "very flawed assumption about how"
+  ],
+  [
+   1407.3,
+   "proteins work at the microscopic level."
+  ],
+  [
+   1409.7,
+   "You see, in textbooks or in other"
+  ],
+  [
+   1411.9,
+   "content, they often describe proteins as"
+  ],
+  [
+   1414.4,
+   "just rigid, static structures. Every"
+  ],
+  [
+   1417.0,
+   "textbook illustration shows proteins as"
+  ],
+  [
+   1419.4,
+   "these solid interlocking shapes,"
+  ],
+  [
+   1421.5,
+   "because, well, that's the only way we"
+  ],
+  [
+   1422.9,
+   "could historically draw them or"
+  ],
+  [
+   1424.9,
+   "photograph them. But, in reality, at"
+  ],
+  [
+   1427.0,
+   "least for human proteins, around 30 to"
+  ],
+  [
+   1429.5,
+   "40% of the sequence consists of"
+  ],
+  [
+   1432.6,
+   "intrinsically disordered regions, or"
+  ],
+  [
+   1435.2,
+   "IDRs for short. Now, what on Earth are"
+  ],
+  [
+   1437.9,
+   "these? These sections of the protein"
+  ],
+  [
+   1440.4,
+   "actually don't have a stable 3D shape."
+  ],
+  [
+   1443.5,
+   "Instead, they're floppy and highly"
+  ],
+  [
+   1445.7,
+   "flexible. An IDR kind of looks and"
+  ],
+  [
+   1447.9,
+   "behaves like a piece of wet spaghetti,"
+  ],
+  [
+   1450.3,
+   "constantly wiggling, folding, and"
+  ],
+  [
+   1452.3,
+   "shifting around. So, actually, protein"
+  ],
+  [
+   1454.5,
+   "structures are quite dynamic, not"
+  ],
+  [
+   1456.8,
+   "static. They're not just solid blocks,"
+  ],
+  [
+   1459.1,
+   "but they're actually fluid, and they can"
+  ],
+  [
+   1461.4,
+   "change shapes or move around. And, this"
+  ],
+  [
+   1463.5,
+   "is crucial because some of the most"
+  ],
+  [
+   1465.2,
+   "important protein targets, like EGFR and"
+  ],
+  [
+   1468.7,
+   "HER2, which are notoriously aggressive"
+  ],
+  [
+   1471.8,
+   "drivers of breast cancer and stomach"
+  ],
+  [
+   1474.0,
+   "cancer, have a ton of these floppy"
+  ],
+  [
+   1476.3,
+   "intrinsically disordered regions. If you"
+  ],
+  [
+   1478.7,
+   "give these floppy regions to AlphaFold"
+  ],
+  [
+   1481.4,
+   "3, well, it struggles to actually"
+  ],
+  [
+   1483.4,
+   "predict the structure of this because"
+  ],
+  [
+   1486.0,
+   "it's trained on predicting static and"
+  ],
+  [
+   1488.2,
+   "solid 3D structures. AlphaFold only"
+  ],
+  [
+   1490.9,
+   "learned from those frozen snapshots of"
+  ],
+  [
+   1493.6,
+   "proteins during training. So, if you"
+  ],
+  [
+   1495.8,
+   "give AlphaFold 3 the sequence of these"
+  ],
+  [
+   1498.8,
+   "highly flexible and chaotic targets and"
+  ],
+  [
+   1501.4,
+   "ask if a specific antibody will bind to"
+  ],
+  [
+   1503.6,
+   "it, it actually does not answer this"
+  ],
+  [
+   1505.3,
+   "well. But, if you give the same question"
+  ],
+  [
+   1507.5,
+   "to Mammal, it had much better"
+  ],
+  [
+   1509.8,
+   "predictions. Mammal actually wins on the"
+  ],
+  [
+   1512.2,
+   "floppy proteins because it isn't trying"
+  ],
+  [
+   1514.9,
+   "to draw a static picture of them."
+  ],
+  [
+   1516.9,
+   "Because Mammal is a large language model"
+  ],
+  [
+   1519.3,
+   "operating on sequences, it doesn't try"
+  ],
+  [
+   1521.5,
+   "to force the protein into any specific"
+  ],
+  [
+   1524.2,
+   "shape. Instead, it seems to understand"
+  ],
+  [
+   1526.4,
+   "the underlying grammar or the rules of"
+  ],
+  [
+   1529.1,
+   "proteins, including floppy parts. It"
+  ],
+  [
+   1531.9,
+   "relies on the math of the sequence and"
+  ],
+  [
+   1534.0,
+   "not just a snapshot of the structure."
+  ],
+  [
+   1536.0,
+   "And this is a brilliant distinction."
+  ],
+  [
+   1538.4,
+   "It's far more robust at predicting"
+  ],
+  [
+   1540.7,
+   "whether an antibody will bind to a"
+  ],
+  [
+   1543.2,
+   "disease target. And again, this"
+  ],
+  [
+   1545.1,
+   "unleashes some insane possibilities. We"
+  ],
+  [
+   1548.0,
+   "can now plug all antibody candidates"
+  ],
+  [
+   1550.4,
+   "through this AI and ask if it can bind"
+  ],
+  [
+   1553.0,
+   "to certain diseases. And this could lead"
+  ],
+  [
+   1555.1,
+   "to a ton of huge discoveries and new"
+  ],
+  [
+   1557.7,
+   "drugs. Now, so far we've only asked"
+  ],
+  [
+   1560.0,
+   "Mammal questions about existing"
+  ],
+  [
+   1561.8,
+   "candidates and whether they respond to"
+  ],
+  [
+   1564.1,
+   "certain diseases. What if we want to"
+  ],
+  [
+   1566.4,
+   "generate a completely new drug from"
+  ],
+  [
+   1568.8,
+   "scratch? The crazy thing is they"
+  ],
+  [
+   1571.2,
+   "actually designed Mammal to be able to"
+  ],
+  [
+   1573.6,
+   "do this. It's not just an analyst, but"
+  ],
+  [
+   1576.2,
+   "it can also act as the inventor. So,"
+  ],
+  [
+   1578.7,
+   "next the researchers tested its ability"
+  ],
+  [
+   1581.2,
+   "to design new antibodies from scratch."
+  ],
+  [
+   1584.2,
+   "To understand the significance of this,"
+  ],
+  [
+   1586.3,
+   "we first need to understand how"
+  ],
+  [
+   1587.9,
+   "antibodies work. An antibody is"
+  ],
+  [
+   1589.9,
+   "basically a massive Y-shaped protein"
+  ],
+  [
+   1592.7,
+   "used by our immune system to identify"
+  ],
+  [
+   1595.2,
+   "and deactivate things like viruses or"
+  ],
+  [
+   1597.4,
+   "cancer cells. Picture it as a giant"
+  ],
+  [
+   1600.0,
+   "microscopic claw floating through the"
+  ],
+  [
+   1602.2,
+   "bloodstream. Now, the main body of that"
+  ],
+  [
+   1604.5,
+   "Y-shaped claw is quite stable and"
+  ],
+  [
+   1607.0,
+   "consistent. But, the very tips of the"
+  ],
+  [
+   1609.0,
+   "claw, the parts that actually reach out"
+  ],
+  [
+   1611.3,
+   "and physically grab the disease antigen,"
+  ],
+  [
+   1613.9,
+   "these are highly variable. These tips"
+  ],
+  [
+   1616.4,
+   "are called CDRs or complementarity"
+  ],
+  [
+   1619.0,
+   "determining regions. And the CDRs are"
+  ],
+  [
+   1621.4,
+   "kind of like the fingers at the end of"
+  ],
+  [
+   1623.3,
+   "the claw. These fingers are the most"
+  ],
+  [
+   1625.2,
+   "important part of the antibody because"
+  ],
+  [
+   1627.4,
+   "they are highly specific. The sequence"
+  ],
+  [
+   1630.2,
+   "of amino acids that code up these"
+  ],
+  [
+   1632.1,
+   "fingers determine exactly what disease"
+  ],
+  [
+   1635.0,
+   "the antibody can grab onto. In fact, the"
+  ],
+  [
+   1637.3,
+   "entire field of modern antibody design"
+  ],
+  [
+   1640.1,
+   "involves trying to engineer new and"
+  ],
+  [
+   1641.9,
+   "better fingers to grab a specific"
+  ],
+  [
+   1644.5,
+   "target. So, how did they set up this"
+  ],
+  [
+   1646.5,
+   "test for Mammal? They used a huge"
+  ],
+  [
+   1649.2,
+   "dataset called SabDab, which has a ton"
+  ],
+  [
+   1652.4,
+   "of different antibodies. They took"
+  ],
+  [
+   1654.4,
+   "thousands of known and successful"
+  ],
+  [
+   1656.4,
+   "antibodies, but they artificially erased"
+  ],
+  [
+   1659.2,
+   "the CDRs or the fingers so that the AI"
+  ],
+  [
+   1662.1,
+   "couldn't see it. They then fed Mammal"
+  ],
+  [
+   1664.2,
+   "the disease it needed to target, and"
+  ],
+  [
+   1666.5,
+   "essentially they gave it a"
+  ],
+  [
+   1667.7,
+   "fill-in-the-blank test. Based on this"
+  ],
+  [
+   1670.2,
+   "target disease, predict the exact"
+  ],
+  [
+   1672.5,
+   "sequence of amino acids the fingers"
+  ],
+  [
+   1674.7,
+   "should have to bind onto this disease."
+  ],
+  [
+   1677.5,
+   "Remember, Mammal only reads"
+  ],
+  [
+   1679.2,
+   "one-dimensional text sequences. It's"
+  ],
+  [
+   1681.5,
+   "just a language model. It wasn't allowed"
+  ],
+  [
+   1683.7,
+   "to look at any 3D structural maps of the"
+  ],
+  [
+   1686.2,
+   "antibody or the disease. It had to infer"
+  ],
+  [
+   1689.4,
+   "the physical shape of both of these just"
+  ],
+  [
+   1692.2,
+   "by understanding the grammar or the"
+  ],
+  [
+   1694.0,
+   "rules of proteins. And guess what? The"
+  ],
+  [
+   1696.6,
+   "results were shocking. Mammal was able"
+  ],
+  [
+   1699.2,
+   "to generate the correct sequences of all"
+  ],
+  [
+   1701.4,
+   "these fingers even better than other"
+  ],
+  [
+   1704.0,
+   "state-of-the-art methods that were"
+  ],
+  [
+   1705.5,
+   "specialized at this. But, here's where"
+  ],
+  [
+   1707.8,
+   "it gets even crazier. There's one"
+  ],
+  [
+   1710.3,
+   "specific region where it completely blew"
+  ],
+  [
+   1712.8,
+   "away the competition, and that's the"
+  ],
+  [
+   1714.7,
+   "CDRH3 region. Now, what makes this"
+  ],
+  [
+   1717.8,
+   "specific finger so special? You see,"
+  ],
+  [
+   1720.2,
+   "this CDRH3 region is notoriously the"
+  ],
+  [
+   1723.8,
+   "longest and most complex and chaotic and"
+  ],
+  [
+   1726.6,
+   "variable region of the entire antibody."
+  ],
+  [
+   1729.7,
+   "Because of its length and flexibility,"
+  ],
+  [
+   1731.7,
+   "it's almost entirely responsible for"
+  ],
+  [
+   1734.1,
+   "determining what the antibody can bind"
+  ],
+  [
+   1736.4,
+   "to. And consequently, it's also the"
+  ],
+  [
+   1738.2,
+   "hardest piece for any AI to predict. And"
+  ],
+  [
+   1741.4,
+   "for this region, Mammal absolutely"
+  ],
+  [
+   1743.4,
+   "crushed the competition. It achieved a"
+  ],
+  [
+   1746.0,
+   "massive 19% improvement compared to the"
+  ],
+  [
+   1749.3,
+   "previous leading models. A 19% leap in"
+  ],
+  [
+   1752.7,
+   "predicting the hardest, most variable"
+  ],
+  [
+   1754.6,
+   "part of the antibody using nothing but"
+  ],
+  [
+   1756.9,
+   "its underlying understanding of the"
+  ],
+  [
+   1758.9,
+   "grammar of proteins. That's pretty"
+  ],
+  [
+   1760.9,
+   "astonishing. It means the model isn't"
+  ],
+  [
+   1762.8,
+   "just memorizing common patterns, it"
+  ],
+  [
+   1764.8,
+   "truly understands the rules of biology."
+  ],
+  [
+   1767.5,
+   "So, as we zoom out, what does this all"
+  ],
+  [
+   1769.7,
+   "mean? We potentially have the first true"
+  ],
+  [
+   1772.0,
+   "foundation model for biology. One that"
+  ],
+  [
+   1774.4,
+   "doesn't just read papers or just look at"
+  ],
+  [
+   1776.6,
+   "molecules or analyze genes, but it does"
+  ],
+  [
+   1779.0,
+   "all of it at once. It's one unified"
+  ],
+  [
+   1781.6,
+   "model that understands everything. If"
+  ],
+  [
+   1783.7,
+   "Mammal actually works the way the paper"
+  ],
+  [
+   1785.8,
+   "claims, we could be looking at a future"
+  ],
+  [
+   1788.4,
+   "where drug discovery isn't a 10-year,"
+  ],
+  [
+   1790.8,
+   "billion-dollar gamble that fails 90% of"
+  ],
+  [
+   1793.5,
+   "the time. Instead, we can now design"
+  ],
+  [
+   1795.8,
+   "drugs way faster and cheaper and more"
+  ],
+  [
+   1798.8,
+   "accurately. We can also explore existing"
+  ],
+  [
+   1801.4,
+   "known drug candidates and see if they"
+  ],
+  [
+   1803.5,
+   "can target any other disease. I mean, we"
+  ],
+  [
+   1805.9,
+   "can expect a massive acceleration in new"
+  ],
+  [
+   1808.3,
+   "drugs in the coming months if this is"
+  ],
+  [
+   1810.2,
+   "true. And because this model also"
+  ],
+  [
+   1812.2,
+   "understands DNA and gene expression,"
+  ],
+  [
+   1814.6,
+   "personalized medicine could become"
+  ],
+  [
+   1816.4,
+   "mainstream. We can just take a DNA and"
+  ],
+  [
+   1818.5,
+   "blood sample from the patient and plug"
+  ],
+  [
+   1820.9,
+   "it through this AI to figure out what's"
+  ],
+  [
+   1822.8,
+   "causing their specific disease, what's"
+  ],
+  [
+   1825.4,
+   "wrong with their DNA, or which proteins"
+  ],
+  [
+   1828.0,
+   "in their body are messed up. And then"
+  ],
+  [
+   1829.8,
+   "this AI can also figure out what are the"
+  ],
+  [
+   1832.0,
+   "best drugs to prescribe to this specific"
+  ],
+  [
+   1834.8,
+   "person. Or it can even custom design a"
+  ],
+  [
+   1836.8,
+   "new antibody just for this patient. And"
+  ],
+  [
+   1839.8,
+   "this This bold prediction, but in the"
+  ],
+  [
+   1841.5,
+   "paper, they've already shown that it's"
+  ],
+  [
+   1843.5,
+   "really good at predicting how drug"
+  ],
+  [
+   1845.2,
+   "candidates bind to cancer cells. It"
+  ],
+  [
+   1847.8,
+   "already found a new genuine"
+  ],
+  [
+   1849.9,
+   "breakthrough. So, you know, if we keep"
+  ],
+  [
+   1851.8,
+   "using this model, or if we keep"
+  ],
+  [
+   1853.6,
+   "improving this model even further, we"
+  ],
+  [
+   1855.6,
+   "could potentially see some new cures for"
+  ],
+  [
+   1857.4,
+   "cancer very soon, in addition to other"
+  ],
+  [
+   1860.2,
+   "diseases. This is definitely one of the"
+  ],
+  [
+   1861.9,
+   "most impactful papers this year so far."
+  ],
+  [
+   1864.4,
+   "It's going to have huge impacts across"
+  ],
+  [
+   1866.6,
+   "medicine, biosciences, and drug"
+  ],
+  [
+   1868.7,
+   "discovery if what they claim is indeed"
+  ],
+  [
+   1870.9,
+   "true. Anyways, that sums up my deep dive"
+  ],
+  [
+   1873.4,
+   "on this paper. It's very technical."
+  ],
+  [
+   1875.5,
+   "There's a ton of complex biology stuff"
+  ],
+  [
+   1878.0,
+   "here, so I hope I simplified it enough"
+  ],
+  [
+   1879.8,
+   "for you to understand. Let me know in"
+  ],
+  [
+   1881.8,
+   "the comments what you think of this. As"
+  ],
+  [
+   1883.7,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   1886.0,
+   "top AI news and tools to share with you."
+  ],
+  [
+   1888.8,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   1890.8,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   1892.8,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   1895.2,
+   "just so much happening in the world of"
+  ],
+  [
+   1897.0,
+   "AI every week. I can't possibly cover"
+  ],
+  [
+   1899.4,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   1901.8,
+   "really stay up-to-date with all that's"
+  ],
+  [
+   1904.2,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   1906.8,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   1909.1,
+   "that will be in the description below."
+  ],
+  [
+   1911.0,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   1913.1,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "If you enjoyed this video, you will also like",
    "links": [
     "https://youtu.be/QvN6Tu6dHYM"
    ],
-   "start": null,
-   "end": null,
+   "start": 1885,
+   "end": 1914,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay up-to-date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching, and I'll see you in the next one."
   },
   {
    "name": "Full paper",
    "links": [
     "https://www.nature.com/articles/s44386-026-00047-4"
    ],
-   "start": null,
-   "end": null,
+   "start": 3,
+   "end": 78,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "A new paper just dropped and it's about this new AI model called Mammal. And this can completely transform biosciences and medicine. It could potentially come up with a ton of new cures for diseases like cancer and this can make drug discovery way faster and cheaper and more accurate. This could also lead to personalized medicine and beyond. Now this paper is super technical and jam- packed with details. So in this video I'm going to break it down into simple terms so it's easy for anyone to understand. Let's jump right in. Now to understand why this paper is such a big deal, it's helpful to first start with the problems of medicine and drug design today. Imagine spending 10 years and a billion dollars building something and there's a 90% chance it just doesn't work. 90% That's the failure rate of new drugs. From the moment scientists come up with a promising new medicine to the moment it goes through clinical trials, roughly 90% don't make it through approval. That's kind of insane when you think about it. We've already sequenced the human genome, we have smartphones, we have AI that can predict protein structures or even understand DNA. We have so much amazing technology, yet when it comes to actually making new"
   }
  ]
 }

@@ -119,8 +119,3981 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/ZKfd9S9lOtc/hqdefault.jpg",
  "view_count": 114061,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.6,
+   "absolutely exhausting. Deep Seek"
+  ],
+  [
+   6.4,
+   "releases their long-awaited version 4,"
+  ],
+  [
+   9.0,
+   "and it's a beast. OpenAI drops the best"
+  ],
+  [
+   12.1,
+   "model you can use, GPT-5.5."
+  ],
+  [
+   14.9,
+   "In the same week, we have not one, but"
+  ],
+  [
+   16.8,
+   "two new open-source models, which are"
+  ],
+  [
+   19.0,
+   "tied at number one. The best image"
+  ],
+  [
+   21.5,
+   "generator by far also dropped this week."
+  ],
+  [
+   24.5,
+   "We also have an open-source agent that"
+  ],
+  [
+   26.7,
+   "can create video games end-to-end. This"
+  ],
+  [
+   29.4,
+   "AI agent can autonomously do machine"
+  ],
+  [
+   31.7,
+   "learning research on your computer. We"
+  ],
+  [
+   34.0,
+   "have an open-source AI that turns videos"
+  ],
+  [
+   36.4,
+   "into HDR with much better dynamic range."
+  ],
+  [
+   39.6,
+   "This AI can edit images at up to 4K in"
+  ],
+  [
+   42.8,
+   "resolution. We have some ridiculous"
+  ],
+  [
+   45.0,
+   "humanoid robot demos and a lot more. So,"
+  ],
+  [
+   47.9,
+   "let's jump right in. First up, this AI"
+  ],
+  [
+   50.8,
+   "is really cool. It's called MultiWorld,"
+  ],
+  [
+   53.7,
+   "and this can generate video worlds with"
+  ],
+  [
+   56.0,
+   "multiple agents and multiple camera"
+  ],
+  [
+   58.1,
+   "angles at once. Hence, the name"
+  ],
+  [
+   60.1,
+   "MultiWorld. Here are some examples. The"
+  ],
+  [
+   62.5,
+   "framework is able to handle multiplayer"
+  ],
+  [
+   64.6,
+   "game environments like this. So, you can"
+  ],
+  [
+   66.6,
+   "see two characters within each scene."
+  ],
+  [
+   69.0,
+   "Plus, it's able to pretty consistently"
+  ],
+  [
+   71.2,
+   "generate different views of the scene."
+  ],
+  [
+   73.5,
+   "So, you can see for each example, there"
+  ],
+  [
+   75.8,
+   "are two different views. This can"
+  ],
+  [
+   77.6,
+   "generate a variety of different game"
+  ],
+  [
+   79.7,
+   "environments, as you can see here, each"
+  ],
+  [
+   81.7,
+   "with multiple agents interacting in the"
+  ],
+  [
+   84.3,
+   "scene while cameras capture the scene"
+  ],
+  [
+   86.4,
+   "from different positions. Now, in"
+  ],
+  [
+   88.0,
+   "addition to just generating these video"
+  ],
+  [
+   90.1,
+   "game worlds, this can also generate"
+  ],
+  [
+   92.5,
+   "videos of robots working together at"
+  ],
+  [
+   95.0,
+   "different angles. For example, here you"
+  ],
+  [
+   96.9,
+   "can see its generations involving two"
+  ],
+  [
+   99.6,
+   "robotic hands working together, all"
+  ],
+  [
+   101.7,
+   "viewed from different perspectives. And"
+  ],
+  [
+   103.6,
+   "this is actually great for creating"
+  ],
+  [
+   105.6,
+   "training data for robots. So, how does"
+  ],
+  [
+   108.2,
+   "it keep everything coherent? The core is"
+  ],
+  [
+   110.8,
+   "this multi-agent condition module. It"
+  ],
+  [
+   113.4,
+   "uses this agent identity embedding to"
+  ],
+  [
+   116.3,
+   "inject distinct agent identities into"
+  ],
+  [
+   119.3,
+   "action tokens, which are then fed"
+  ],
+  [
+   121.5,
+   "through the video generator. And then"
+  ],
+  [
+   123.3,
+   "for multi-view consistency, we also have"
+  ],
+  [
+   126.0,
+   "this global state encoder, which is able"
+  ],
+  [
+   128.2,
+   "to reconstruct the scene just from a few"
+  ],
+  [
+   130.4,
+   "partial observations. And this is also"
+  ],
+  [
+   132.8,
+   "injected into the video generator to"
+  ],
+  [
+   135.4,
+   "generate a coherent scene. In simple"
+  ],
+  [
+   137.6,
+   "terms, it's like having a director who"
+  ],
+  [
+   139.6,
+   "knows exactly where every actor and"
+  ],
+  [
+   141.8,
+   "every camera is in 3D space at all"
+  ],
+  [
+   144.1,
+   "times. The awesome thing is, they"
+  ],
+  [
+   145.8,
+   "released to this already. So if you"
+  ],
+  [
+   148.0,
+   "click on this code button and you scroll"
+  ],
+  [
+   150.3,
+   "down a bit, here it contains all the"
+  ],
+  [
+   152.0,
+   "instructions on how to download and run"
+  ],
+  [
+   154.1,
+   "this locally on your computer. Plus they"
+  ],
+  [
+   156.5,
+   "also released the data sets to this as"
+  ],
+  [
+   158.9,
+   "well. So this is completely open source,"
+  ],
+  [
+   161.0,
+   "which is fantastic. If you're interested"
+  ],
+  [
+   163.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   165.4,
+   "main page in the description below. Next"
+  ],
+  [
+   167.8,
+   "up, this AI is pretty awesome. It's"
+  ],
+  [
+   170.0,
+   "called Open Game and this is an AI"
+  ],
+  [
+   172.4,
+   "coding agent that can automatically"
+  ],
+  [
+   174.5,
+   "build and test and fix video games. They"
+  ],
+  [
+   177.6,
+   "call this the first open-source agentic"
+  ],
+  [
+   179.9,
+   "framework for end-to-end video game"
+  ],
+  [
+   182.2,
+   "creation. Here are a ton of different"
+  ],
+  [
+   184.2,
+   "games that it has coded up, which you"
+  ],
+  [
+   185.9,
+   "can actually play. I'll link to this in"
+  ],
+  [
+   187.7,
+   "the description below if you want to"
+  ],
+  [
+   189.1,
+   "check this out further. Here's the"
+  ],
+  [
+   190.6,
+   "methodology behind it. So this system is"
+  ],
+  [
+   193.5,
+   "broken down into three parts. So this"
+  ],
+  [
+   195.9,
+   "first component is where the model is"
+  ],
+  [
+   197.8,
+   "trained and then afterwards it goes"
+  ],
+  [
+   199.5,
+   "through this autonomous agent workflow,"
+  ],
+  [
+   201.8,
+   "which runs through things like"
+  ],
+  [
+   203.4,
+   "classification, scaffolding, design,"
+  ],
+  [
+   206.0,
+   "asset synthesis, implementation and"
+  ],
+  [
+   208.4,
+   "verification. And this is like a"
+  ],
+  [
+   209.7,
+   "self-correction loop. And it's kind of"
+  ],
+  [
+   211.5,
+   "designed just like a game developer. And"
+  ],
+  [
+   213.6,
+   "then next we also have this game skill"
+  ],
+  [
+   215.8,
+   "component and this is continuously"
+  ],
+  [
+   217.8,
+   "evolving. So it keeps an ever-growing"
+  ],
+  [
+   220.4,
+   "library of successful tasks and projects"
+  ],
+  [
+   223.7,
+   "so it can reuse these templates in the"
+  ],
+  [
+   225.4,
+   "future. It also contains this debug"
+  ],
+  [
+   227.6,
+   "skill that also keeps track of errors"
+  ],
+  [
+   230.1,
+   "that it has encountered and verified"
+  ],
+  [
+   232.2,
+   "fixes. Now, as you can see from these"
+  ],
+  [
+   234.6,
+   "game demos, it's incredibly good. It's"
+  ],
+  [
+   237.4,
+   "able to generate all these assets very"
+  ],
+  [
+   239.9,
+   "well, plus the game design and mechanics"
+  ],
+  [
+   241.9,
+   "are also designed very well. Definitely"
+  ],
+  [
+   244.2,
+   "better than if you just prompted a"
+  ],
+  [
+   246.3,
+   "state-of-the-art LLM zero-shot. Now, if"
+  ],
+  [
+   248.7,
+   "you scroll up to the top of the page,"
+  ],
+  [
+   250.0,
+   "they have released the code to this. If"
+  ],
+  [
+   252.2,
+   "you click on this code button and you"
+  ],
+  [
+   253.9,
+   "scroll down a bit, here it contains all"
+  ],
+  [
+   255.9,
+   "the instructions on how to download and"
+  ],
+  [
+   258.0,
+   "run this locally on your computer. If"
+  ],
+  [
+   260.7,
+   "you're interested in reading further,"
+  ],
+  [
+   262.3,
+   "I'll link to this main page in the"
+  ],
+  [
+   264.3,
+   "description below. Next up, this AI is"
+  ],
+  [
+   266.8,
+   "pretty interesting. It's called"
+  ],
+  [
+   268.1,
+   "UniGenDet, and this is an AI system that"
+  ],
+  [
+   271.1,
+   "gets better at making realistic images"
+  ],
+  [
+   274.3,
+   "and spotting fake images at the same"
+  ],
+  [
+   276.8,
+   "time. So, here are some examples of it"
+  ],
+  [
+   278.6,
+   "detecting fake or AI-generated images."
+  ],
+  [
+   281.7,
+   "If we give it this image, UniGenDet is"
+  ],
+  [
+   284.3,
+   "able to determine that this is a fake"
+  ],
+  [
+   286.5,
+   "image. There are some details that don't"
+  ],
+  [
+   288.5,
+   "look realistic. This is another example."
+  ],
+  [
+   291.1,
+   "UniGenDet was able to determine that"
+  ],
+  [
+   293.6,
+   "this was a fake image due to"
+  ],
+  [
+   295.7,
+   "disproportionate textures and odd"
+  ],
+  [
+   297.8,
+   "lighting, hinting that this was"
+  ],
+  [
+   299.4,
+   "generated by AI. And conversely, if you"
+  ],
+  [
+   302.0,
+   "give it a real image, UniGenDet is able"
+  ],
+  [
+   304.4,
+   "to correctly determine that it's a real"
+  ],
+  [
+   306.7,
+   "image given its visual details. Now,"
+  ],
+  [
+   309.6,
+   "because this model is trained to spot"
+  ],
+  [
+   312.7,
+   "fake images so well, then the reverse is"
+  ],
+  [
+   315.2,
+   "also true. It can also generate images"
+  ],
+  [
+   317.8,
+   "that look a lot more realistic. For"
+  ],
+  [
+   319.6,
+   "example, here is an elegant woman in"
+  ],
+  [
+   322.0,
+   "feather-trimmed hat, timeless profile."
+  ],
+  [
+   324.4,
+   "You can see UniGenDet looks a lot more"
+  ],
+  [
+   326.4,
+   "realistic than a competitor called"
+  ],
+  [
+   328.2,
+   "Bagel. Or if we generate a pagoda and"
+  ],
+  [
+   330.6,
+   "Mount Fuji scene, UniGenDet is able to"
+  ],
+  [
+   333.4,
+   "generate this a lot more accurately."
+  ],
+  [
+   335.4,
+   "Same with these other examples. And as"
+  ],
+  [
+   337.6,
+   "you can see here across these fake image"
+  ],
+  [
+   340.1,
+   "detection benchmarks, on average,"
+  ],
+  [
+   342.3,
+   "UniGenDet outperforms the other"
+  ],
+  [
+   344.2,
+   "competitors. So, how this works is it"
+  ],
+  [
+   346.5,
+   "uses a unified model with symbiotic"
+  ],
+  [
+   349.1,
+   "self-attention, which basically means"
+  ],
+  [
+   351.2,
+   "the generation and detection help each"
+  ],
+  [
+   353.5,
+   "other in a loop. And this helps it"
+  ],
+  [
+   355.4,
+   "generate a lot more realistic-looking"
+  ],
+  [
+   357.7,
+   "images. A pretty interesting concept."
+  ],
+  [
+   360.1,
+   "Now, if you scroll up to the top of the"
+  ],
+  [
+   361.3,
+   "page, they have released the code to"
+  ],
+  [
+   363.3,
+   "this. If you click on this code button,"
+  ],
+  [
+   365.2,
+   "and you scroll down a bit, here it"
+  ],
+  [
+   366.8,
+   "contains all the instructions on how to"
+  ],
+  [
+   369.0,
+   "download and run this locally on your"
+  ],
+  [
+   371.4,
+   "computer. If you're interested in"
+  ],
+  [
+   373.2,
+   "reading further, I'll link to this main"
+  ],
+  [
+   375.3,
+   "page in the description below. Also this"
+  ],
+  [
+   377.6,
+   "week, we have a new number one"
+  ],
+  [
+   379.3,
+   "open-source model. So, Kimmy just"
+  ],
+  [
+   382.0,
+   "released Kimmy K 2.6. This is an"
+  ],
+  [
+   385.2,
+   "incredibly powerful and capable model."
+  ],
+  [
+   387.9,
+   "If you look at these agentic benchmark"
+  ],
+  [
+   389.9,
+   "scores, then it's pretty much on par"
+  ],
+  [
+   392.0,
+   "with the leading models, including"
+  ],
+  [
+   394.0,
+   "GPT-5.4 High, Opus-4.6, and Gemini-3.1"
+  ],
+  [
+   398.0,
+   "Pro, all with the highest or max"
+  ],
+  [
+   400.3,
+   "thinking. Same with coding and also"
+  ],
+  [
+   402.9,
+   "visual benchmarks, it's really good."
+  ],
+  [
+   405.6,
+   "Here are some of its impressive"
+  ],
+  [
+   407.4,
+   "achievements. So, here it says Kimmy was"
+  ],
+  [
+   409.9,
+   "able to autonomously download and deploy"
+  ],
+  [
+   412.6,
+   "Qwen 3.5 locally on a Mac. It also then"
+  ],
+  [
+   416.6,
+   "implemented and optimized the model in"
+  ],
+  [
+   419.8,
+   "Zig, which is a highly niche programming"
+  ],
+  [
+   422.0,
+   "language. So, it kind of wrote some"
+  ],
+  [
+   423.6,
+   "custom code to make this model run even"
+  ],
+  [
+   426.0,
+   "faster. So, after 4,000 tool calls and"
+  ],
+  [
+   428.6,
+   "over 12 hours of continuous execution"
+  ],
+  [
+   431.6,
+   "and 14 iterations, Kimmy was able to"
+  ],
+  [
+   434.2,
+   "improve the throughput from this Qwen"
+  ],
+  [
+   436.8,
+   "model from just 15 tokens per second to"
+  ],
+  [
+   439.4,
+   "193 tokens per second. So, that's pretty"
+  ],
+  [
+   443.4,
+   "insane. It's also insanely good at"
+  ],
+  [
+   446.1,
+   "front-end design. So, here are just some"
+  ],
+  [
+   448.2,
+   "examples of websites it has created. And"
+  ],
+  [
+   451.1,
+   "like the previous K 2.5, this new K 2.6"
+  ],
+  [
+   455.4,
+   "also is able to use agent swarms. Now,"
+  ],
+  [
+   457.9,
+   "instead of just controlling 100 agents"
+  ],
+  [
+   460.4,
+   "for the previous model, this 2.6 can"
+  ],
+  [
+   462.8,
+   "simultaneously orchestrate up to 300 sub"
+  ],
+  [
+   466.5,
+   "agents across 4,000 coordinated steps."
+  ],
+  [
+   470.1,
+   "That's pretty insane. Imagine like an"
+  ],
+  [
+   472.2,
+   "entire army of AI agents working for you"
+  ],
+  [
+   474.8,
+   "all at once. And this can help you"
+  ],
+  [
+   476.8,
+   "automate a ton of stuff really quickly."
+  ],
+  [
+   479.0,
+   "For example, you can design and execute"
+  ],
+  [
+   481.4,
+   "quantitative strategies across 100"
+  ],
+  [
+   483.8,
+   "global semiconductor assets, or you can"
+  ],
+  [
+   486.4,
+   "get it to write an astrophysics paper"
+  ],
+  [
+   488.8,
+   "with over 20,000 data points and 14"
+  ],
+  [
+   492.0,
+   "charts. Or you can scrape 100 jobs and"
+  ],
+  [
+   495.2,
+   "generate 100 tailored resumes for each"
+  ],
+  [
+   497.8,
+   "job. Or if you're like a web dev agency,"
+  ],
+  [
+   500.5,
+   "you can get it to script the web and"
+  ],
+  [
+   502.0,
+   "find 30 stores without websites and then"
+  ],
+  [
+   504.0,
+   "generate 30 landing pages for them in"
+  ],
+  [
+   506.5,
+   "minutes. Then you can just cold email"
+  ],
+  [
+   508.4,
+   "each of them again automatically through"
+  ],
+  [
+   509.9,
+   "this agent and say, \"I noticed you don't"
+  ],
+  [
+   511.5,
+   "have a website. I just helped you build"
+  ],
+  [
+   513.0,
+   "a website. Would you like to work with"
+  ],
+  [
+   514.3,
+   "us?\" The awesome thing is this is open"
+  ],
+  [
+   516.6,
+   "source and you can plug and play this"
+  ],
+  [
+   518.2,
+   "through any agentic system, including"
+  ],
+  [
+   520.6,
+   "Open Claw or Claude Code. Next, here's"
+  ],
+  [
+   522.8,
+   "an independent leaderboard from"
+  ],
+  [
+   524.4,
+   "Artificial Analysis. If you look at"
+  ],
+  [
+   526.6,
+   "their intelligence index, you can see"
+  ],
+  [
+   528.6,
+   "that Kimi is currently the best open"
+  ],
+  [
+   530.8,
+   "source model out there, beating GLM 5.1,"
+  ],
+  [
+   533.8,
+   "which was the previous king. It's also"
+  ],
+  [
+   536.0,
+   "edging really close to the top closed"
+  ],
+  [
+   538.1,
+   "models out there. And in terms of cost,"
+  ],
+  [
+   540.2,
+   "if you choose to use it via their API,"
+  ],
+  [
+   542.4,
+   "this is insanely cheap, even cheaper"
+  ],
+  [
+   544.8,
+   "than GLM 5.1 and way cheaper than the"
+  ],
+  [
+   547.4,
+   "closed AI labs. Now, of course, because"
+  ],
+  [
+   550.0,
+   "this is open source, you can also just"
+  ],
+  [
+   551.8,
+   "download the entire model to run locally"
+  ],
+  [
+   554.2,
+   "on your computer. Now, as the best open"
+  ],
+  [
+   556.8,
+   "source model out there, this is quite"
+  ],
+  [
+   558.9,
+   "huge at 1.1 trillion parameters. So, the"
+  ],
+  [
+   562.3,
+   "total size of the model is just under"
+  ],
+  [
+   564.5,
+   "600 GB. So, you'll need to link multiple"
+  ],
+  [
+   567.5,
+   "GPU devices in order to fit this model."
+  ],
+  [
+   570.2,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   571.9,
+   "further, I'll link to this main page in"
+  ],
+  [
+   574.4,
+   "the description below. Next up, this AI"
+  ],
+  [
+   576.8,
+   "is super useful. It's called Open"
+  ],
+  [
+   579.1,
+   "Co-design, and this is an open-source AI"
+  ],
+  [
+   582.1,
+   "design system. You can plug and play"
+  ],
+  [
+   584.1,
+   "your own model, and this is like a"
+  ],
+  [
+   585.6,
+   "self-hosted alternative to Claude"
+  ],
+  [
+   588.3,
+   "Co-design or Lovable or Figma AI. So,"
+  ],
+  [
+   591.8,
+   "this can take in a text description of"
+  ],
+  [
+   594.3,
+   "what you want to design, or you can also"
+  ],
+  [
+   596.5,
+   "add in reference images and assets, and"
+  ],
+  [
+   598.8,
+   "it can autonomously build it out for"
+  ],
+  [
+   600.6,
+   "you. It can build beautiful user"
+  ],
+  [
+   602.7,
+   "interfaces or slide decks or PDFs or"
+  ],
+  [
+   605.6,
+   "posters or other designs. So, here's an"
+  ],
+  [
+   608.1,
+   "example of the interface. Here, we're"
+  ],
+  [
+   610.0,
+   "getting it to design a product change"
+  ],
+  [
+   611.9,
+   "log page presented as a vertical"
+  ],
+  [
+   614.0,
+   "timeline, and you can see this agent is"
+  ],
+  [
+   615.7,
+   "able to autonomously create the page on"
+  ],
+  [
+   618.6,
+   "this right preview. The awesome thing is"
+  ],
+  [
+   620.6,
+   "this is open-source already. Plus, it's"
+  ],
+  [
+   623.2,
+   "relatively easy to install. So, it's"
+  ],
+  [
+   625.2,
+   "just a simple EXE file. If you're"
+  ],
+  [
+   627.2,
+   "interested in reading further, I'll link"
+  ],
+  [
+   629.1,
+   "to this main page in the description"
+  ],
+  [
+   631.2,
+   "below. Also this week, Xiaomi continues"
+  ],
+  [
+   633.8,
+   "to cook some really strong stuff. This"
+  ],
+  [
+   636.0,
+   "week, they released two new models. One"
+  ],
+  [
+   638.6,
+   "is called MiMo version 2.5 Pro. This is"
+  ],
+  [
+   642.4,
+   "their strongest model yet. As you can"
+  ],
+  [
+   644.5,
+   "see, for agentic coding benchmarks, it's"
+  ],
+  [
+   647.4,
+   "on par with the top closed models out"
+  ],
+  [
+   650.0,
+   "there, including Opus 4.6, Gemini 3.1"
+  ],
+  [
+   653.0,
+   "Pro, and GPT 5.4. Same with these"
+  ],
+  [
+   656.2,
+   "general agentic benchmarks. Here, you"
+  ],
+  [
+   658.3,
+   "can see that MiMo was able to even code"
+  ],
+  [
+   660.4,
+   "up a full-featured video editor. This is"
+  ],
+  [
+   662.6,
+   "a desktop app with multiple tracks, clip"
+  ],
+  [
+   665.3,
+   "trimming, cross fades, audio mixing, and"
+  ],
+  [
+   667.9,
+   "export. It built all of this with over"
+  ],
+  [
+   670.3,
+   "8,000 lines of code and over 1,800 tool"
+  ],
+  [
+   673.2,
+   "calls and 11.5 hours of autonomous work."
+  ],
+  [
+   676.9,
+   "And if you look at this chart from"
+  ],
+  [
+   678.6,
+   "Artificial Analysis, you can see that"
+  ],
+  [
+   680.7,
+   "MiMo 2.5 Pro is actually tied with"
+  ],
+  [
+   684.2,
+   "Kimiko 2.6. So, both of them are"
+  ],
+  [
+   687.1,
+   "currently the number one open-source"
+  ],
+  [
+   689.1,
+   "models. This is also incredibly"
+  ],
+  [
+   691.5,
+   "efficient. The x-axis is the number of"
+  ],
+  [
+   694.0,
+   "tokens per trajectory and the y-axis is"
+  ],
+  [
+   696.6,
+   "performance. So, ideally you want to be"
+  ],
+  [
+   699.0,
+   "in the upper left corner and as you can"
+  ],
+  [
+   701.5,
+   "see both Mimo models are way more"
+  ],
+  [
+   704.0,
+   "efficient compared with the other top"
+  ],
+  [
+   706.2,
+   "models. And the awesome thing is here"
+  ],
+  [
+   708.3,
+   "they say that the Mimo 2.5 series will"
+  ],
+  [
+   711.0,
+   "be open-sourced soon. So, stay tuned for"
+  ],
+  [
+   713.7,
+   "that. For now, you can try it via their"
+  ],
+  [
+   716.7,
+   "online chat interface, which looks like"
+  ],
+  [
+   719.0,
+   "this or you can also link it via their"
+  ],
+  [
+   721.4,
+   "API. Now, this is text only, but this is"
+  ],
+  [
+   723.9,
+   "designed for agentic workflows, so it"
+  ],
+  [
+   726.3,
+   "can access and use a variety of"
+  ],
+  [
+   728.1,
+   "different tools. But in addition to Mimo"
+  ],
+  [
+   730.5,
+   "Pro, Xiaomi also released this version"
+  ],
+  [
+   733.5,
+   "2.5, which is a multimodal model. So,"
+  ],
+  [
+   736.8,
+   "this can also understand images and"
+  ],
+  [
+   739.2,
+   "audio in addition to just a text prompt."
+  ],
+  [
+   741.8,
+   "If you look at these multimodal agentic"
+  ],
+  [
+   744.2,
+   "and understanding benchmarks, then as"
+  ],
+  [
+   746.0,
+   "you can see again, it's on par with the"
+  ],
+  [
+   748.1,
+   "top closed models out there including"
+  ],
+  [
+   750.3,
+   "Opus 4.6 and GPT-5.4. And again, they"
+  ],
+  [
+   753.6,
+   "are planning to open source this, but"
+  ],
+  [
+   755.5,
+   "it's not out yet. So, right now you can"
+  ],
+  [
+   757.5,
+   "try this in their online chat interface"
+  ],
+  [
+   759.7,
+   "called AI Studio, which looks like this."
+  ],
+  [
+   761.9,
+   "And then at the top here is where you"
+  ],
+  [
+   763.6,
+   "can select both version 2.5 Pro and"
+  ],
+  [
+   766.7,
+   "version 2.5, which is their multimodal"
+  ],
+  [
+   769.2,
+   "model. If you're interested in reading"
+  ],
+  [
+   771.1,
+   "further, I'll link to both these pages"
+  ],
+  [
+   773.9,
+   "in the description below. Next up, this"
+  ],
+  [
+   776.3,
+   "AI from Hugging Face is pretty damn"
+  ],
+  [
+   779.1,
+   "impressive. It's called ML Intern and"
+  ],
+  [
+   781.7,
+   "like the name implies, think of this as"
+  ],
+  [
+   783.6,
+   "like a machine learning intern, which"
+  ],
+  [
+   785.4,
+   "can autonomously read research papers,"
+  ],
+  [
+   787.8,
+   "train models and write AI code. So, this"
+  ],
+  [
+   790.6,
+   "is essentially an agent that can take in"
+  ],
+  [
+   793.0,
+   "a plain text prompt like fine-tune this"
+  ],
+  [
+   795.4,
+   "model on my data set and from that it"
+  ],
+  [
+   797.5,
+   "would autonomously proceed to well,"
+  ],
+  [
+   799.8,
+   "carry out the task. And it did some"
+  ],
+  [
+   802.0,
+   "crazy stuff. For example, if you get it"
+  ],
+  [
+   804.6,
+   "to train the best model for scientific"
+  ],
+  [
+   807.2,
+   "reasoning, it actually went through some"
+  ],
+  [
+   809.3,
+   "research papers and then found a"
+  ],
+  [
+   811.3,
+   "benchmark for scientific reasoning and"
+  ],
+  [
+   813.6,
+   "then it fine-tuned Qwen 3 to do well on"
+  ],
+  [
+   816.9,
+   "this benchmark. After 10 hours, it was"
+  ],
+  [
+   819.2,
+   "able to achieve 39% on GPQA, which is"
+  ],
+  [
+   822.8,
+   "like graduate level science questions"
+  ],
+  [
+   824.6,
+   "versus the original 10%. So, on the"
+  ],
+  [
+   826.9,
+   "GitHub repo, you can see how this"
+  ],
+  [
+   828.6,
+   "agentic framework works. We have an"
+  ],
+  [
+   830.9,
+   "agentic loop which can use multiple"
+  ],
+  [
+   833.2,
+   "tools and this is designed to function"
+  ],
+  [
+   835.5,
+   "just like a machine learning researcher."
+  ],
+  [
+   837.7,
+   "And the reason it's so good is it makes"
+  ],
+  [
+   839.7,
+   "full use of the Hugging Face ecosystem."
+  ],
+  [
+   842.2,
+   "It's able to find papers on Hugging Face"
+  ],
+  [
+   844.7,
+   "papers and then also pull in relevant"
+  ],
+  [
+   846.9,
+   "data sets from Hugging Face data sets."
+  ],
+  [
+   849.1,
+   "It's also able to browse all the models"
+  ],
+  [
+   851.1,
+   "that are posted on Hugging Face and this"
+  ],
+  [
+   853.2,
+   "agent is also able to emit events so you"
+  ],
+  [
+   855.7,
+   "can stream or monitor everything in real"
+  ],
+  [
+   857.8,
+   "time. This is like having a machine"
+  ],
+  [
+   860.2,
+   "learning researcher that lives on your"
+  ],
+  [
+   861.8,
+   "computer which can read papers, search"
+  ],
+  [
+   864.5,
+   "GitHub, spin up training jobs, write the"
+  ],
+  [
+   866.6,
+   "code, all within the Hugging Face"
+  ],
+  [
+   868.8,
+   "ecosystem. And the awesome thing is this"
+  ],
+  [
+   870.8,
+   "is completely open source so you can"
+  ],
+  [
+   872.7,
+   "download this and try it right now on"
+  ],
+  [
+   874.7,
+   "your computer. If you're interested,"
+  ],
+  [
+   876.3,
+   "I'll link to this main GitHub page in"
+  ],
+  [
+   878.6,
+   "the description below. In humanoid robot"
+  ],
+  [
+   880.7,
+   "news, we had the second ever humanoid"
+  ],
+  [
+   883.4,
+   "robot marathon successfully held in"
+  ],
+  [
+   886.0,
+   "Beijing. And we actually had some"
+  ],
+  [
+   887.9,
+   "shocking results. So, last year the"
+  ],
+  [
+   890.6,
+   "Unitree H1 pretty much dominated most of"
+  ],
+  [
+   893.5,
+   "the races. It was by far the fastest"
+  ],
+  [
+   895.8,
+   "runner, but this year a spin-off lab"
+  ],
+  [
+   898.5,
+   "from Huawei called Honor, which also"
+  ],
+  [
+   901.2,
+   "makes really awesome phones by the way,"
+  ],
+  [
+   903.1,
+   "they dominated the podium. Their"
+  ],
+  [
+   905.2,
+   "autonomous humanoid robot, which is"
+  ],
+  [
+   906.9,
+   "called Lightning if you translate it"
+  ],
+  [
+   908.5,
+   "from Chinese, it won the autonomous"
+  ],
+  [
+   910.7,
+   "category. In fact, it completed the"
+  ],
+  [
+   913.0,
+   "course which was over 21 km in just 15"
+  ],
+  [
+   916.6,
+   "minutes and 26 seconds. This is a huge"
+  ],
+  [
+   919.8,
+   "achievement because this actually beats"
+  ],
+  [
+   921.8,
+   "the men's world record of 57 minutes and"
+  ],
+  [
+   925.6,
+   "20 seconds set by Uganda's Jacob Kiplimo"
+  ],
+  [
+   929.0,
+   "by nearly 7 minutes. So, this is an"
+  ],
+  [
+   931.4,
+   "insane feat. We already have humanoid"
+  ],
+  [
+   933.7,
+   "robots being able to outrun the best of"
+  ],
+  [
+   936.4,
+   "the best human runners in the world. Not"
+  ],
+  [
+   938.8,
+   "only that, but we also saw massive"
+  ],
+  [
+   941.0,
+   "growth in the number of labs and robots"
+  ],
+  [
+   943.0,
+   "competing compared to last year. There"
+  ],
+  [
+   945.4,
+   "were over 100 humanoid robots, which is"
+  ],
+  [
+   947.9,
+   "like five times as much as last year."
+  ],
+  [
+   950.2,
+   "And about 40% of them ran fully"
+  ],
+  [
+   952.9,
+   "autonomously using AI, sensors, and"
+  ],
+  [
+   955.5,
+   "navigation without any remote control or"
+  ],
+  [
+   958.4,
+   "teleoperation. This is a huge jump"
+  ],
+  [
+   961.1,
+   "compared to last year's marathon, where"
+  ],
+  [
+   963.6,
+   "most were remote controlled. Most of"
+  ],
+  [
+   965.6,
+   "them were really clumsy, and only a few"
+  ],
+  [
+   967.8,
+   "of them ever finished the race. So, in"
+  ],
+  [
+   970.1,
+   "just a span of a year, you can see how"
+  ],
+  [
+   972.6,
+   "much this technology has accelerated."
+  ],
+  [
+   975.0,
+   "Pretty exciting stuff. In other humanoid"
+  ],
+  [
+   977.6,
+   "robot news, we have a new demo from"
+  ],
+  [
+   980.0,
+   "Unitree. Now, the Unitree robot is known"
+  ],
+  [
+   982.7,
+   "to do really well in acrobatic stuff"
+  ],
+  [
+   984.7,
+   "like flips and kung fu and dancing, but"
+  ],
+  [
+   987.7,
+   "here we see a new demo of it"
+  ],
+  [
+   989.8,
+   "demonstrating incredible balance and"
+  ],
+  [
+   992.2,
+   "agility using wheels on its feet. So, we"
+  ],
+  [
+   995.6,
+   "first see a scene of it with a single"
+  ],
+  [
+   997.7,
+   "wheel attached to each foot, and it's"
+  ],
+  [
+   1000.0,
+   "able to glide smoothly around this"
+  ],
+  [
+   1002.5,
+   "outdoor paved area and even perform"
+  ],
+  [
+   1004.9,
+   "dance-like maneuvers. It's able to spin"
+  ],
+  [
+   1007.2,
+   "in tight circles or balance on a single"
+  ],
+  [
+   1010.0,
+   "moving wheel while extending its other"
+  ],
+  [
+   1012.1,
+   "leg into the air. So, pretty acrobatic"
+  ],
+  [
+   1014.6,
+   "already. But then, we can also switch"
+  ],
+  [
+   1016.8,
+   "that single wheel with a rollerblade"
+  ],
+  [
+   1019.2,
+   "like this. And so, here you can see it"
+  ],
+  [
+   1021.7,
+   "wearing these roller skates, and it's"
+  ],
+  [
+   1023.3,
+   "able to navigate this urban environment"
+  ],
+  [
+   1025.9,
+   "with realistic side-to-side skating"
+  ],
+  [
+   1028.4,
+   "motions. And here, it's even able to"
+  ],
+  [
+   1030.4,
+   "skate backwards while doing crossovers."
+  ],
+  [
+   1032.9,
+   "Very impressive. And then finally,"
+  ],
+  [
+   1034.9,
+   "instead of wheels, they even put these"
+  ],
+  [
+   1037.3,
+   "ice skate blades on the robot and it's"
+  ],
+  [
+   1039.7,
+   "able to skate beautifully on this ice"
+  ],
+  [
+   1042.7,
+   "rink. Notice that the way it glides is"
+  ],
+  [
+   1045.2,
+   "very similar to like how humans skate."
+  ],
+  [
+   1048.0,
+   "Now, this demo is actually super"
+  ],
+  [
+   1049.9,
+   "impressive because bipedal or basically"
+  ],
+  [
+   1052.7,
+   "two-legged robots are inherently"
+  ],
+  [
+   1055.1,
+   "top-heavy and very unstable while"
+  ],
+  [
+   1057.6,
+   "walking. So, it's already tough to get"
+  ],
+  [
+   1059.8,
+   "them to balance on just two legs, but if"
+  ],
+  [
+   1062.1,
+   "you put them on wheels or blades, then"
+  ],
+  [
+   1064.5,
+   "this drastically increases the"
+  ],
+  [
+   1066.2,
+   "complexity of keeping them upright and"
+  ],
+  [
+   1068.7,
+   "balanced. So, it's to perform these"
+  ],
+  [
+   1070.3,
+   "actions, the robot's control system has"
+  ],
+  [
+   1072.6,
+   "to make like thousands of"
+  ],
+  [
+   1074.0,
+   "micro-adjustments per second in"
+  ],
+  [
+   1076.0,
+   "real-time. It needs to coordinate its"
+  ],
+  [
+   1078.4,
+   "legs, torso, arms, and everything else"
+  ],
+  [
+   1080.6,
+   "continuously to manage its center of"
+  ],
+  [
+   1082.9,
+   "gravity and balance. Not only that, but"
+  ],
+  [
+   1085.6,
+   "here they even got it to perform these"
+  ],
+  [
+   1087.6,
+   "dynamic movements like spinning or"
+  ],
+  [
+   1089.8,
+   "skating backwards, which makes it even"
+  ],
+  [
+   1092.0,
+   "more impressive. If you want to level up"
+  ],
+  [
+   1093.8,
+   "your content creation, definitely check"
+  ],
+  [
+   1096.1,
+   "out Higgsfield, the sponsor of this"
+  ],
+  [
+   1098.0,
+   "video. They just launched a powerful new"
+  ],
+  [
+   1100.3,
+   "workflow combining the legendary GPT"
+  ],
+  [
+   1103.0,
+   "Image 2 and Seed Dance 2.0. It's"
+  ],
+  [
+   1106.0,
+   "basically a full creative pipeline from"
+  ],
+  [
+   1108.1,
+   "prompt to final video, all in one place."
+  ],
+  [
+   1111.1,
+   "Here's how it works. First, you generate"
+  ],
+  [
+   1113.1,
+   "your visuals using the best image model"
+  ],
+  [
+   1115.3,
+   "out there, GPT Image 2. Just type in a"
+  ],
+  [
+   1118.0,
+   "prompt and it creates high-quality"
+  ],
+  [
+   1120.3,
+   "photorealistic images with insanely"
+  ],
+  [
+   1123.0,
+   "accurate details, lighting, textures,"
+  ],
+  [
+   1125.5,
+   "even text rendering is super clean. You"
+  ],
+  [
+   1127.6,
+   "can generate multiple consistent images"
+  ],
+  [
+   1129.4,
+   "at once. So, your characters and scenes"
+  ],
+  [
+   1132.0,
+   "actually stay coherent across shots."
+  ],
+  [
+   1134.6,
+   "Then, step two, you take those images"
+  ],
+  [
+   1136.8,
+   "and bring them to life using the best"
+  ],
+  [
+   1138.4,
+   "video model out there, Seed Dance 2.0."
+  ],
+  [
+   1141.3,
+   "This is where things get crazy. It turns"
+  ],
+  [
+   1143.6,
+   "your static images into full 1080p"
+  ],
+  [
+   1145.9,
+   "videos with cinematic motion, realistic"
+  ],
+  [
+   1148.2,
+   "physics, and even native audio generated"
+  ],
+  [
+   1150.6,
+   "in sync. You're not just getting"
+  ],
+  [
+   1152.6,
+   "visuals, you're getting a complete scene"
+  ],
+  [
+   1155.0,
+   "with sound, movement, and storytelling"
+  ],
+  [
+   1157.1,
+   "baked in. What's really impressive is"
+  ],
+  [
+   1158.8,
+   "how controllable everything is. You can"
+  ],
+  [
+   1161.2,
+   "guide camera angles, motion, pacing,"
+  ],
+  [
+   1163.9,
+   "even reference specific styles using"
+  ],
+  [
+   1166.0,
+   "images or clips, and the character"
+  ],
+  [
+   1167.8,
+   "consistency holds across multiple shots."
+  ],
+  [
+   1170.6,
+   "So, you can actually build real"
+  ],
+  [
+   1172.7,
+   "narratives instead of random clips. The"
+  ],
+  [
+   1175.1,
+   "use cases here are massive. If you're a"
+  ],
+  [
+   1177.4,
+   "creator, you can go from idea to"
+  ],
+  [
+   1179.6,
+   "finished video without filming anything."
+  ],
+  [
+   1181.9,
+   "If you're running ads or building a"
+  ],
+  [
+   1183.4,
+   "brand, you can generate entire campaigns"
+  ],
+  [
+   1185.7,
+   "visually before ever touching a camera."
+  ],
+  [
+   1188.3,
+   "And for agencies or content teams, this"
+  ],
+  [
+   1190.9,
+   "cuts production time down from days to"
+  ],
+  [
+   1193.3,
+   "minutes. Whether you're making ads,"
+  ],
+  [
+   1195.4,
+   "short films, or social content, this"
+  ],
+  [
+   1197.6,
+   "combo of GPT-4 image 2 and C Dance 2.0"
+  ],
+  [
+   1201.1,
+   "is easily one of the most powerful AI"
+  ],
+  [
+   1203.4,
+   "creative workflows available right now."
+  ],
+  [
+   1206.2,
+   "Try it using the link in the description"
+  ],
+  [
+   1208.1,
+   "below. Also this week, OpenAI releases"
+  ],
+  [
+   1211.2,
+   "the best AI model you can use right now,"
+  ],
+  [
+   1213.8,
+   "GPT-5.5."
+  ],
+  [
+   1215.6,
+   "And at least to me, this is noticeably"
+  ],
+  [
+   1217.9,
+   "more performant and less error-prone"
+  ],
+  [
+   1220.2,
+   "compared to Claude Opus and other top"
+  ],
+  [
+   1223.1,
+   "competitors. I was able to get this to"
+  ],
+  [
+   1225.5,
+   "autonomously code a ton of things"
+  ],
+  [
+   1227.6,
+   "without a lot of back and forth. Now, I"
+  ],
+  [
+   1229.9,
+   "already did a full review video on this,"
+  ],
+  [
+   1232.3,
+   "so I'm not going to repeat too much"
+  ],
+  [
+   1233.9,
+   "here. Definitely see this video to get a"
+  ],
+  [
+   1236.6,
+   "sense of all the insane things that it"
+  ],
+  [
+   1238.6,
+   "can do. I'll link to it in the"
+  ],
+  [
+   1240.1,
+   "description below. Also this week, we"
+  ],
+  [
+   1242.1,
+   "have a new AI called Uni Geo. This is an"
+  ],
+  [
+   1245.2,
+   "image editing tool that lets you control"
+  ],
+  [
+   1247.5,
+   "the camera position precisely. Here are"
+  ],
+  [
+   1250.0,
+   "some examples. So, let's say this is"
+  ],
+  [
+   1252.3,
+   "your original image on the left. Well,"
+  ],
+  [
+   1254.7,
+   "you can prompt the camera to move by a"
+  ],
+  [
+   1257.3,
+   "certain amount of degrees, and it's able"
+  ],
+  [
+   1259.4,
+   "to edit the image by this precise"
+  ],
+  [
+   1261.8,
+   "amount. Or here are some other examples"
+  ],
+  [
+   1264.2,
+   "where you can specify the camera to any"
+  ],
+  [
+   1266.6,
+   "other position in 3D by specifying the"
+  ],
+  [
+   1269.0,
+   "degrees and it's able to handle this"
+  ],
+  [
+   1271.3,
+   "very well. It doesn't have to be fixed"
+  ],
+  [
+   1273.4,
+   "to the center. You can also get it to"
+  ],
+  [
+   1275.2,
+   "pan and tilt. And of course, you can"
+  ],
+  [
+   1277.0,
+   "string multiple movements together. For"
+  ],
+  [
+   1279.1,
+   "example, for the first prompt, you can"
+  ],
+  [
+   1280.9,
+   "get it to pan left by 16° first and then"
+  ],
+  [
+   1284.0,
+   "tilt up by 7° and then here are some"
+  ],
+  [
+   1286.9,
+   "additional examples for your reference."
+  ],
+  [
+   1289.2,
+   "Now, if you use one of the standard"
+  ],
+  [
+   1291.0,
+   "image editors out there like Nano Banana"
+  ],
+  [
+   1293.2,
+   "or GPT image tool, you're not going to"
+  ],
+  [
+   1295.5,
+   "get this level of precision. You can't"
+  ],
+  [
+   1297.8,
+   "actually control exactly where the"
+  ],
+  [
+   1299.9,
+   "camera moves or how many degrees to tilt"
+  ],
+  [
+   1302.2,
+   "the camera. But with this method, it"
+  ],
+  [
+   1304.4,
+   "gives you precise control. So, how this"
+  ],
+  [
+   1306.6,
+   "works is it takes your input image and"
+  ],
+  [
+   1309.3,
+   "it actually reconstructs the scene into"
+  ],
+  [
+   1311.5,
+   "a 3D point cloud like this. That way,"
+  ],
+  [
+   1314.2,
+   "when it takes in your prompt, it's able"
+  ],
+  [
+   1316.4,
+   "to control exactly where the camera"
+  ],
+  [
+   1319.2,
+   "should move within this 3D scene and"
+  ],
+  [
+   1321.4,
+   "then re-render the scene accordingly."
+  ],
+  [
+   1323.4,
+   "Now, if you scroll up to the top of the"
+  ],
+  [
+   1324.7,
+   "page, here it says the model is coming"
+  ],
+  [
+   1327.0,
+   "soon, so it does look like they're going"
+  ],
+  [
+   1328.8,
+   "to open source this. For now, if you're"
+  ],
+  [
+   1330.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1332.6,
+   "to this main page in the description"
+  ],
+  [
+   1334.8,
+   "below. Next up, this AI is super useful."
+  ],
+  [
+   1338.0,
+   "It's called Edit Crafter and this can"
+  ],
+  [
+   1340.2,
+   "edit images of up to 4K in resolution."
+  ],
+  [
+   1343.5,
+   "So, here are some examples for your"
+  ],
+  [
+   1345.8,
+   "reference. As you can see, it's able to"
+  ],
+  [
+   1348.0,
+   "edit high-resolution images while"
+  ],
+  [
+   1350.0,
+   "preserving the details. Let's say on the"
+  ],
+  [
+   1352.6,
+   "left is the original image, but we can"
+  ],
+  [
+   1354.5,
+   "turn this into a desert setting at"
+  ],
+  [
+   1356.6,
+   "sunset and here's what we get. Or we can"
+  ],
+  [
+   1359.2,
+   "change the moon to Earth and here's our"
+  ],
+  [
+   1361.4,
+   "result. Now, here's an example where the"
+  ],
+  [
+   1363.8,
+   "image is a lot larger at over 4,000 by"
+  ],
+  [
+   1367.2,
+   "2,000 pixels. And as you can see, we can"
+  ],
+  [
+   1369.8,
+   "convert this cherry blossom into maple"
+  ],
+  [
+   1372.0,
+   "like this. However, note that the colors"
+  ],
+  [
+   1374.2,
+   "aren't exactly the same as the original"
+  ],
+  [
+   1376.2,
+   "image. It does tend to add some contrast"
+  ],
+  [
+   1378.4,
+   "and saturation to the image. And then"
+  ],
+  [
+   1380.7,
+   "here we have a true 4K image, 4096 by"
+  ],
+  [
+   1383.7,
+   "4096. Here we can turn this forest into"
+  ],
+  [
+   1386.8,
+   "a burning forest, and here's our result."
+  ],
+  [
+   1389.0,
+   "Or we can turn this into Stonehenge, and"
+  ],
+  [
+   1391.9,
+   "here's what we get. Again, not the best"
+  ],
+  [
+   1394.2,
+   "image editor. It tends to oversaturate"
+  ],
+  [
+   1396.3,
+   "the colors. Now, at the top of the page,"
+  ],
+  [
+   1398.4,
+   "they have released a code button, so if"
+  ],
+  [
+   1400.6,
+   "you click into this and you scroll down"
+  ],
+  [
+   1402.5,
+   "a bit, here it contains all the"
+  ],
+  [
+   1403.9,
+   "instructions on how to download and run"
+  ],
+  [
+   1406.1,
+   "this locally on your computer. Note that"
+  ],
+  [
+   1409.0,
+   "here, if you are planning to edit 4K"
+  ],
+  [
+   1411.8,
+   "images, then it does require 24 GB of"
+  ],
+  [
+   1414.5,
+   "VRAM. If you're interested in reading"
+  ],
+  [
+   1416.5,
+   "further, I'll link to this main page in"
+  ],
+  [
+   1418.8,
+   "the description below. Also this week,"
+  ],
+  [
+   1420.8,
+   "as you probably know, OpenAI releases by"
+  ],
+  [
+   1424.0,
+   "far the best image generator you can use"
+  ],
+  [
+   1426.9,
+   "right now. It's called GPT image 2, or"
+  ],
+  [
+   1429.6,
+   "ChatGPT images 2. And this is an"
+  ],
+  [
+   1432.7,
+   "insanely performant model that can"
+  ],
+  [
+   1435.4,
+   "generate full diagrams and infographics"
+  ],
+  [
+   1438.0,
+   "and other visuals. It can also generate"
+  ],
+  [
+   1440.1,
+   "super realistic images. It has a lot"
+  ],
+  [
+   1442.9,
+   "fewer errors than the previous leader,"
+  ],
+  [
+   1445.4,
+   "Nano Banana. For example, I got it to"
+  ],
+  [
+   1447.5,
+   "generate a grid of 100 posters of anime"
+  ],
+  [
+   1450.0,
+   "shows or movies, and here's what I got"
+  ],
+  [
+   1451.9,
+   "from GPT image 2. Notice the insane"
+  ],
+  [
+   1454.9,
+   "detail and accuracy of its generation."
+  ],
+  [
+   1457.6,
+   "And then here is a screenshot of a"
+  ],
+  [
+   1459.4,
+   "Windows 11 desktop with a ton of"
+  ],
+  [
+   1461.4,
+   "different windows, and everything"
+  ],
+  [
+   1463.0,
+   "actually looks good. All the text in the"
+  ],
+  [
+   1464.9,
+   "Slack chat, plus even this financial"
+  ],
+  [
+   1467.2,
+   "spreadsheet in this Excel window is"
+  ],
+  [
+   1469.3,
+   "actually accurate. Like all these"
+  ],
+  [
+   1471.1,
+   "columns actually make sense. Anyways, I"
+  ],
+  [
+   1473.3,
+   "already did a full review of GPT image"
+  ],
+  [
+   1476.1,
+   "2, so I'm not going to repeat too much"
+  ],
+  [
+   1478.0,
+   "here. See this video if you want to"
+  ],
+  [
+   1480.2,
+   "learn more. Also this week, LTX releases"
+  ],
+  [
+   1483.3,
+   "a super useful video tool. If you"
+  ],
+  [
+   1485.9,
+   "haven't heard of LTX, they are behind"
+  ],
+  [
+   1488.3,
+   "the best open-source video generator"
+  ],
+  [
+   1490.9,
+   "with sound. Now, previously all of these"
+  ],
+  [
+   1494.3,
+   "LTX generations are just 8-bit SDR, so"
+  ],
+  [
+   1498.5,
+   "the colors and dynamic range were very"
+  ],
+  [
+   1501.0,
+   "limited. But now with this new Laura,"
+  ],
+  [
+   1503.6,
+   "which you can just add on top of any LTX"
+  ],
+  [
+   1506.2,
+   "workflow, you can turn the video into"
+  ],
+  [
+   1508.5,
+   "full HDR. This increases the dynamic"
+  ],
+  [
+   1511.6,
+   "range by a lot and makes the colors look"
+  ],
+  [
+   1514.2,
+   "a lot better. You can see that the"
+  ],
+  [
+   1516.3,
+   "details of everything and the colors are"
+  ],
+  [
+   1518.5,
+   "a lot more balanced, which makes it way"
+  ],
+  [
+   1520.4,
+   "better for post-processing. You can plug"
+  ],
+  [
+   1522.6,
+   "this through a video editor and this"
+  ],
+  [
+   1524.2,
+   "gives you more room to adjust the colors"
+  ],
+  [
+   1526.3,
+   "to however you want. So it's pretty"
+  ],
+  [
+   1528.2,
+   "lightweight. This Laura is only like 340"
+  ],
+  [
+   1532.1,
+   "megabytes in size and you can just add"
+  ],
+  [
+   1534.2,
+   "this on top of your existing workflow,"
+  ],
+  [
+   1536.2,
+   "which is fantastic. If you're interested"
+  ],
+  [
+   1538.7,
+   "in reading further, I will link to this"
+  ],
+  [
+   1541.3,
+   "page in the description below. Now in"
+  ],
+  [
+   1543.2,
+   "addition to OpenAI's GPT image too,"
+  ],
+  [
+   1546.6,
+   "Google also released a beast of an image"
+  ],
+  [
+   1549.4,
+   "generator. This is slightly different"
+  ],
+  [
+   1551.3,
+   "from NanoBanana. So this is called"
+  ],
+  [
+   1553.5,
+   "VisionBanana and here they call it a"
+  ],
+  [
+   1556.0,
+   "understanding"
+  ],
+  [
+   1559.4,
+   "and generation. VisionBanana is"
+  ],
+  [
+   1561.4,
+   "basically able to take an image and"
+  ],
+  [
+   1564.0,
+   "break it down into all these different"
+  ],
+  [
+   1566.2,
+   "maps. We have a segmentation map,"
+  ],
+  [
+   1568.2,
+   "instance segmentation, expression"
+  ],
+  [
+   1570.6,
+   "segmentation, depth estimation, and"
+  ],
+  [
+   1573.0,
+   "surface normal estimation. This is like"
+  ],
+  [
+   1575.1,
+   "the orientation of surfaces in the"
+  ],
+  [
+   1577.6,
+   "image. So here are some examples of"
+  ],
+  [
+   1579.5,
+   "semantic segmentation. We can enter a"
+  ],
+  [
+   1581.8,
+   "prompt to get it to segment certain"
+  ],
+  [
+   1584.1,
+   "elements of an image and here's our"
+  ],
+  [
+   1585.9,
+   "result. Or here's another example where"
+  ],
+  [
+   1588.2,
+   "we only get it to segment cat ears and"
+  ],
+  [
+   1591.1,
+   "the exit sign and the background. And"
+  ],
+  [
+   1593.1,
+   "here's what we get. So it's able to"
+  ],
+  [
+   1594.8,
+   "understand exactly what to segment"
+  ],
+  [
+   1597.2,
+   "within the image. Or instead of cat"
+  ],
+  [
+   1599.2,
+   "ears, we can get it to segment the"
+  ],
+  [
+   1601.2,
+   "entire cat as well as the lock and the"
+  ],
+  [
+   1603.7,
+   "exit sign and the background. And here's"
+  ],
+  [
+   1606.1,
+   "our results. We can even specify like"
+  ],
+  [
+   1608.2,
+   "what color we want each segment to be."
+  ],
+  [
+   1610.6,
+   "Or here's another example where we can"
+  ],
+  [
+   1612.6,
+   "get it to segment certain things in the"
+  ],
+  [
+   1614.4,
+   "image, and here's our result. Notice"
+  ],
+  [
+   1616.5,
+   "that it's super accurate. Or, instead,"
+  ],
+  [
+   1618.8,
+   "here's another segmentation where we get"
+  ],
+  [
+   1620.8,
+   "it to segment the menu and the dessert"
+  ],
+  [
+   1623.4,
+   "and the patterns on the wall. And here's"
+  ],
+  [
+   1625.5,
+   "our result. Here's an even trickier one."
+  ],
+  [
+   1627.5,
+   "So, if we get it to segment each price"
+  ],
+  [
+   1630.4,
+   "tag, but make it colored differently,"
+  ],
+  [
+   1632.7,
+   "it's able to handle this very well. Or,"
+  ],
+  [
+   1635.2,
+   "we can also get it to segment each"
+  ],
+  [
+   1637.7,
+   "croissant, but each one with a unique"
+  ],
+  [
+   1640.3,
+   "color. And here's what we get. Here's an"
+  ],
+  [
+   1642.4,
+   "even trickier one. Segment and color"
+  ],
+  [
+   1644.4,
+   "each piece of garlic differently, and"
+  ],
+  [
+   1646.3,
+   "it's able to detect the garlic and"
+  ],
+  [
+   1648.7,
+   "segment each one very well. Or, here,"
+  ],
+  [
+   1651.0,
+   "it's even able to segment all the prices"
+  ],
+  [
+   1654.2,
+   "on the price tags and color them"
+  ],
+  [
+   1655.8,
+   "differently, and here's our result. Now,"
+  ],
+  [
+   1658.0,
+   "this is also incredible at detecting"
+  ],
+  [
+   1660.4,
+   "depth in an image. So, we can turn this"
+  ],
+  [
+   1662.8,
+   "image into a depth map like this. Notice"
+  ],
+  [
+   1665.7,
+   "the amount of details. This is really"
+  ],
+  [
+   1667.8,
+   "good. Here's an even trickier example"
+  ],
+  [
+   1670.3,
+   "where we have a ton of foliage"
+  ],
+  [
+   1671.6,
+   "everywhere, but it's able to generate"
+  ],
+  [
+   1674.2,
+   "the depth of this extremely well. Here's"
+  ],
+  [
+   1676.5,
+   "another example. And this can also"
+  ],
+  [
+   1678.6,
+   "predict the normal or basically the"
+  ],
+  [
+   1680.5,
+   "orientation of all the surfaces of an"
+  ],
+  [
+   1682.7,
+   "image. So, here's an example of that."
+  ],
+  [
+   1684.8,
+   "Even though this is a super messy scene,"
+  ],
+  [
+   1686.7,
+   "it's able to predict everything very"
+  ],
+  [
+   1689.1,
+   "accurately. And here's another example."
+  ],
+  [
+   1691.8,
+   "Really cool. So, in terms of all these"
+  ],
+  [
+   1693.9,
+   "image understanding metrics, you can see"
+  ],
+  [
+   1696.0,
+   "that Vision Banana is even better than"
+  ],
+  [
+   1698.8,
+   "some of the top competitors like Meta's"
+  ],
+  [
+   1701.2,
+   "SAM 3, which I've gone over on my"
+  ],
+  [
+   1702.8,
+   "channel before. In terms of 3D"
+  ],
+  [
+   1704.6,
+   "understanding, this is also"
+  ],
+  [
+   1706.0,
+   "state-of-the-art. Much better than Depth"
+  ],
+  [
+   1708.4,
+   "Anything or Moji, which I featured"
+  ],
+  [
+   1710.5,
+   "before. Now, for now, they've only"
+  ],
+  [
+   1712.0,
+   "released a technical report. There's no"
+  ],
+  [
+   1714.0,
+   "indication whether they will open source"
+  ],
+  [
+   1715.8,
+   "this or not, but if you're interested in"
+  ],
+  [
+   1717.8,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1720.0,
+   "page in the description below. And we're"
+  ],
+  [
+   1721.9,
+   "not done yet with model releases. So,"
+  ],
+  [
+   1724.4,
+   "Tencent Hunyuan also releases HiP"
+  ],
+  [
+   1727.8,
+   "preview. This is their latest and best"
+  ],
+  [
+   1731.0,
+   "language model. So, here are some specs."
+  ],
+  [
+   1733.7,
+   "I think there are misspellings here, but"
+  ],
+  [
+   1735.5,
+   "it has 295 billion parameters. So, it's"
+  ],
+  [
+   1738.9,
+   "quite a large model, but not like the"
+  ],
+  [
+   1740.8,
+   "largest, which are over a trillion"
+  ],
+  [
+   1742.8,
+   "parameters. And then this is a hybrid"
+  ],
+  [
+   1744.8,
+   "expert model. So, when you use it, only"
+  ],
+  [
+   1746.8,
+   "21 billion parameters are active, making"
+  ],
+  [
+   1749.5,
+   "it pretty efficient. And then it has a"
+  ],
+  [
+   1751.4,
+   "context length of 256K."
+  ],
+  [
+   1754.6,
+   "Now, again, this is not among the"
+  ],
+  [
+   1756.1,
+   "state-of-the-art models, which are over"
+  ],
+  [
+   1757.6,
+   "a trillion parameters. This is like five"
+  ],
+  [
+   1760.1,
+   "times smaller, but it's able to punch"
+  ],
+  [
+   1762.3,
+   "above its weight. So, if you compare"
+  ],
+  [
+   1764.1,
+   "this with other competitor models, one"
+  ],
+  [
+   1766.2,
+   "thing to note is these are older"
+  ],
+  [
+   1767.5,
+   "generations. So, like JLM-5, we already"
+  ],
+  [
+   1770.0,
+   "have 5.1. Kimiko 2.5, we already have"
+  ],
+  [
+   1773.0,
+   "2.6 this week. And GPT-5.4,"
+  ],
+  [
+   1776.2,
+   "although we have 5.5 this week. But,"
+  ],
+  [
+   1778.2,
+   "nevertheless, given a model that's like"
+  ],
+  [
+   1780.2,
+   "five times smaller, it's still able to"
+  ],
+  [
+   1782.9,
+   "achieve roughly the same performance as"
+  ],
+  [
+   1785.5,
+   "these competitor models, which is really"
+  ],
+  [
+   1787.6,
+   "impressive. So, this is among the best"
+  ],
+  [
+   1790.1,
+   "model in terms of reasoning and agentic"
+  ],
+  [
+   1792.2,
+   "use, given its size and efficiency. Here"
+  ],
+  [
+   1794.8,
+   "are some other benchmarks in terms of"
+  ],
+  [
+   1796.6,
+   "context learning and instruction"
+  ],
+  [
+   1798.3,
+   "following. And again, it's really close"
+  ],
+  [
+   1800.8,
+   "to the top models, which are like five"
+  ],
+  [
+   1802.8,
+   "times larger. Now, in the AI space,"
+  ],
+  [
+   1804.6,
+   "Tencent is known to release some pretty"
+  ],
+  [
+   1806.7,
+   "cool 3D model generators, like Hunyuan"
+  ],
+  [
+   1809.1,
+   "3D. And of course, they're also famous"
+  ],
+  [
+   1811.6,
+   "for their video generator called"
+  ],
+  [
+   1813.3,
+   "Hunyuan. But, it's really cool that"
+  ],
+  [
+   1815.0,
+   "they're also focusing on developing"
+  ],
+  [
+   1817.3,
+   "these language models as well. The"
+  ],
+  [
+   1819.5,
+   "awesome thing is this model is already"
+  ],
+  [
+   1822.1,
+   "open-sourced. So, if you scroll down"
+  ],
+  [
+   1824.1,
+   "here, here's a link to the GitHub,"
+  ],
+  [
+   1825.8,
+   "Hugging Face, etc. Note that the total"
+  ],
+  [
+   1828.0,
+   "size of this is like 600 GB. You'll"
+  ],
+  [
+   1831.0,
+   "still need to combine multiple GPUs in"
+  ],
+  [
+   1833.9,
+   "order to fit everything. But, if you do"
+  ],
+  [
+   1835.9,
+   "have this, then if you click on this"
+  ],
+  [
+   1837.2,
+   "GitHub repo, and you scroll down a bit,"
+  ],
+  [
+   1839.1,
+   "here it contains all the instructions on"
+  ],
+  [
+   1841.4,
+   "how to download and run this locally on"
+  ],
+  [
+   1843.7,
+   "your computer. They also give you the"
+  ],
+  [
+   1845.8,
+   "script on how you can fine-tune this"
+  ],
+  [
+   1847.6,
+   "further. If you're interested in reading"
+  ],
+  [
+   1849.9,
+   "further, I will link to this page in the"
+  ],
+  [
+   1852.5,
+   "description below. Also this week, the"
+  ],
+  [
+   1854.8,
+   "long-awaited DeepSeek version 4 is"
+  ],
+  [
+   1857.5,
+   "finally out. Note that this is just the"
+  ],
+  [
+   1859.8,
+   "preview version, so the main version is"
+  ],
+  [
+   1862.2,
+   "still coming soon. First of all, if you"
+  ],
+  [
+   1864.0,
+   "look at some of these benchmarks, it's"
+  ],
+  [
+   1865.5,
+   "pretty much on par with the leading"
+  ],
+  [
+   1867.4,
+   "closed models out there, including Opus"
+  ],
+  [
+   1869.8,
+   "4 .6 max and GPT 4.4 extra hard. And the"
+  ],
+  [
+   1873.6,
+   "thing is, the cost of this is like way"
+  ],
+  [
+   1875.6,
+   "lower than the closed models, which I'll"
+  ],
+  [
+   1877.4,
+   "talk about in a second. Now, they"
+  ],
+  [
+   1878.9,
+   "actually released two different models."
+  ],
+  [
+   1881.1,
+   "There's the pro version, which is a lot"
+  ],
+  [
+   1882.8,
+   "larger at 1.6 trillion parameters. When"
+  ],
+  [
+   1885.9,
+   "you use it, 49 billion of those"
+  ],
+  [
+   1887.9,
+   "parameters are active. And of course,"
+  ],
+  [
+   1889.6,
+   "this one is a lot more performant. And"
+  ],
+  [
+   1891.6,
+   "then we have a smaller flash model,"
+  ],
+  [
+   1893.6,
+   "which is 284 billion parameters. Both of"
+  ],
+  [
+   1897.0,
+   "them have a context window of a million"
+  ],
+  [
+   1899.2,
+   "tokens. So, you can fit roughly 700,000"
+  ],
+  [
+   1902.2,
+   "words into your prompt at once or a"
+  ],
+  [
+   1903.8,
+   "medium-sized codebase. More than enough"
+  ],
+  [
+   1906.0,
+   "for regular stuff. Now, if you look at"
+  ],
+  [
+   1908.5,
+   "this leaderboard by Artificial Analysis,"
+  ],
+  [
+   1910.9,
+   "then DeepSeek V4, unfortunately, is not"
+  ],
+  [
+   1913.8,
+   "the number one open-source model out"
+  ],
+  [
+   1915.9,
+   "there. It scores two points below"
+  ],
+  [
+   1918.5,
+   "Kimikaze 2.6 and Mimo 2.5, which were"
+  ],
+  [
+   1921.4,
+   "also released this week. So, it's a"
+  ],
+  [
+   1923.4,
+   "super competitive space right now. And"
+  ],
+  [
+   1925.5,
+   "in terms of the pricing, it's also not"
+  ],
+  [
+   1927.5,
+   "as competitive as Kimikaze 2.6 or Mimo"
+  ],
+  [
+   1930.4,
+   "version 2.5, but still way cheaper than"
+  ],
+  [
+   1933.6,
+   "the top closed models out there. If you"
+  ],
+  [
+   1935.6,
+   "look at another top leaderboard called"
+  ],
+  [
+   1937.8,
+   "Arena, where people can blind test"
+  ],
+  [
+   1939.6,
+   "different models side by side, then we"
+  ],
+  [
+   1941.4,
+   "get the same thing. So, in terms of"
+  ],
+  [
+   1943.2,
+   "open-source models, DeepSeek version 4"
+  ],
+  [
+   1945.6,
+   "is ranked number three. Still behind"
+  ],
+  [
+   1947.8,
+   "Kimikaze 2.6 and my personal favorite"
+  ],
+  [
+   1950.3,
+   "JLM 5.1, which was released a few weeks"
+  ],
+  [
+   1953.3,
+   "ago. So, not the most performant"
+  ],
+  [
+   1955.4,
+   "open-source model you can use right now."
+  ],
+  [
+   1957.4,
+   "Now, interestingly, in terms of this"
+  ],
+  [
+   1959.2,
+   "Vibe Code Bench, then DeepSeek version 4"
+  ],
+  [
+   1962.1,
+   "does score number one, beating Kim GLM"
+  ],
+  [
+   1965.2,
+   "and MiniMax. Now, the awesome thing is,"
+  ],
+  [
+   1967.6,
+   "as before, they've open-sourced this"
+  ],
+  [
+   1969.8,
+   "DeepSeek model already. So, here are the"
+  ],
+  [
+   1972.2,
+   "weights to both models. Notice that the"
+  ],
+  [
+   1974.6,
+   "base version is used for fine-tuning,"
+  ],
+  [
+   1977.1,
+   "but if you just want to use it, and you"
+  ],
+  [
+   1978.6,
+   "don't want to train it further, then you"
+  ],
+  [
+   1979.9,
+   "can just use the non-base version. So,"
+  ],
+  [
+   1981.5,
+   "if I click on this flash model, you can"
+  ],
+  [
+   1983.3,
+   "see that this is pretty small. This is"
+  ],
+  [
+   1985.8,
+   "160 GB in size, while the pro model is"
+  ],
+  [
+   1989.9,
+   "865"
+  ],
+  [
+   1991.5,
+   "GB in size. So, if you do want to run"
+  ],
+  [
+   1993.9,
+   "this locally, you'll need to link like"
+  ],
+  [
+   1995.9,
+   "multiple compute devices together in"
+  ],
+  [
+   1997.8,
+   "order to fit the model. Anyways, that is"
+  ],
+  [
+   1999.8,
+   "DeepSeek version 4. I know a lot of"
+  ],
+  [
+   2001.8,
+   "people have been waiting for its release"
+  ],
+  [
+   2003.6,
+   "for a long time, so it kind of built up"
+  ],
+  [
+   2005.6,
+   "a lot of hype. Just from the performance"
+  ],
+  [
+   2007.6,
+   "benchmarks so far, it doesn't seem to be"
+  ],
+  [
+   2009.8,
+   "the best of the best open-source models."
+  ],
+  [
+   2012.2,
+   "If you're interested in reading further,"
+  ],
+  [
+   2014.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   2016.1,
+   "description below. Also this week, we"
+  ],
+  [
+   2018.2,
+   "have a new AI called Co-Interact. And"
+  ],
+  [
+   2020.8,
+   "this generates really realistic UGC or"
+  ],
+  [
+   2023.8,
+   "influencer style videos introducing"
+  ],
+  [
+   2025.8,
+   "products. It's really simple to use."
+  ],
+  [
+   2028.2,
+   "This just takes in two images, a photo"
+  ],
+  [
+   2030.4,
+   "of the product, and a photo of the"
+  ],
+  [
+   2031.8,
+   "person, plus the prompt. And it's able"
+  ],
+  [
+   2034.1,
+   "to generate a video of that person"
+  ],
+  [
+   2036.6,
+   "introducing the product. Now, the really"
+  ],
+  [
+   2038.6,
+   "cool thing is, for the prompt, you can"
+  ],
+  [
+   2040.8,
+   "even specify instructions step by step,"
+  ],
+  [
+   2044.1,
+   "as you can see in these examples. And"
+  ],
+  [
+   2046.1,
+   "it's able to generate a video following"
+  ],
+  [
+   2048.2,
+   "each step sequentially. The key"
+  ],
+  [
+   2050.3,
+   "innovation here is this dual-stream code"
+  ],
+  [
+   2052.8,
+   "generation, which you can think of as"
+  ],
+  [
+   2054.5,
+   "like one stream handling pixels, while"
+  ],
+  [
+   2056.9,
+   "the other stream handles the physical"
+  ],
+  [
+   2058.6,
+   "relationship between the human and the"
+  ],
+  [
+   2060.6,
+   "object, ensuring that the interaction"
+  ],
+  [
+   2062.5,
+   "makes physical sense. And this is a"
+  ],
+  [
+   2064.4,
+   "pretty huge deal for e-commerce and"
+  ],
+  [
+   2066.7,
+   "content creation. And probably bad news"
+  ],
+  [
+   2068.9,
+   "for influencers, because now, instead of"
+  ],
+  [
+   2071.2,
+   "hiring influencers to make these videos,"
+  ],
+  [
+   2073.6,
+   "if you're a company, you can just plug"
+  ],
+  [
+   2076.0,
+   "your product and a photo of any person's"
+  ],
+  [
+   2078.2,
+   "through this AI to mass produce a ton of"
+  ],
+  [
+   2080.6,
+   "content in just minutes. Now at the top,"
+  ],
+  [
+   2083.0,
+   "they have released a GitHub repo and"
+  ],
+  [
+   2085.4,
+   "here it says they are planning to"
+  ],
+  [
+   2087.5,
+   "release the inference code and the model"
+  ],
+  [
+   2089.6,
+   "within a week. Plus they're also going"
+  ],
+  [
+   2091.7,
+   "to release the training code to this. So"
+  ],
+  [
+   2093.4,
+   "this is like 100% open source, which is"
+  ],
+  [
+   2096.2,
+   "fantastic. For now, if you're interested"
+  ],
+  [
+   2098.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   2100.5,
+   "main page in the description below. And"
+  ],
+  [
+   2102.6,
+   "we're not done yet with state-of-the-art"
+  ],
+  [
+   2104.4,
+   "model releases. So this week Alibaba"
+  ],
+  [
+   2107.0,
+   "also drops Qwen 3.6 27B. This is their"
+  ],
+  [
+   2111.3,
+   "latest dense open-source model"
+  ],
+  [
+   2113.7,
+   "jam-packed with intelligence and"
+  ],
+  [
+   2115.6,
+   "performance. Note that this is different"
+  ],
+  [
+   2117.5,
+   "from their mixture of experts model"
+  ],
+  [
+   2119.9,
+   "which I featured last week, which is"
+  ],
+  [
+   2121.8,
+   "called Qwen 3.6 35B A3B. All right, this"
+  ],
+  [
+   2125.6,
+   "one is a lot more efficient because only"
+  ],
+  [
+   2127.7,
+   "3 billion parameters are active when you"
+  ],
+  [
+   2129.8,
+   "use it. But this new one that was"
+  ],
+  [
+   2131.7,
+   "released this week is just a jam-packed"
+  ],
+  [
+   2134.2,
+   "27 billion parameter dense model. All 27"
+  ],
+  [
+   2137.6,
+   "billion parameters are used. This does"
+  ],
+  [
+   2140.2,
+   "require more compute, but it's way more"
+  ],
+  [
+   2142.2,
+   "performant. As you can see from these"
+  ],
+  [
+   2144.1,
+   "benchmarks comparing this new Qwen 3.6"
+  ],
+  [
+   2147.0,
+   "against the open-source Gemma 4 which"
+  ],
+  [
+   2149.8,
+   "was released a few weeks ago and is a"
+  ],
+  [
+   2152.0,
+   "lot larger, Qwen 3.6 performs a lot"
+  ],
+  [
+   2154.7,
+   "better. This is currently the best"
+  ],
+  [
+   2156.6,
+   "medium-sized open-source model you can"
+  ],
+  [
+   2159.0,
+   "use right now. It's designed to have"
+  ],
+  [
+   2161.0,
+   "outstanding agentic coding abilities as"
+  ],
+  [
+   2163.5,
+   "you can see from these benchmark scores."
+  ],
+  [
+   2165.4,
+   "It also has strong reasoning across text"
+  ],
+  [
+   2168.1,
+   "and multimodal tasks. In fact, this is"
+  ],
+  [
+   2170.4,
+   "natively multimodal so it can also"
+  ],
+  [
+   2172.6,
+   "analyze images and video. The awesome"
+  ],
+  [
+   2175.1,
+   "thing is as with the other Qwen models,"
+  ],
+  [
+   2177.7,
+   "this is already out for you to download"
+  ],
+  [
+   2179.8,
+   "on your computer. So if you click on"
+  ],
+  [
+   2181.8,
+   "this hugging face link, note that this"
+  ],
+  [
+   2183.9,
+   "is just 55.6"
+  ],
+  [
+   2185.9,
+   "GB in size. So this could potentially"
+  ],
+  [
+   2188.2,
+   "fit in just a high-end GPU. So, if"
+  ],
+  [
+   2190.6,
+   "you're looking for the best medium-sized"
+  ],
+  [
+   2193.1,
+   "open-source model you can use right now,"
+  ],
+  [
+   2195.2,
+   "this is definitely it. Don't sleep on"
+  ],
+  [
+   2197.6,
+   "Qwen 3.6 27B. I'll link to this in the"
+  ],
+  [
+   2200.3,
+   "description below if you're interested"
+  ],
+  [
+   2201.9,
+   "in reading further. All right, next up"
+  ],
+  [
+   2203.9,
+   "we have a new AI called Unimesh, and"
+  ],
+  [
+   2206.7,
+   "this can both generate and edit 3D"
+  ],
+  [
+   2209.7,
+   "models. Here are some examples. Given"
+  ],
+  [
+   2212.0,
+   "just a text prompt or an image, it's"
+  ],
+  [
+   2214.5,
+   "able to generate a full 3D model like"
+  ],
+  [
+   2217.6,
+   "what you see on the left, but you can"
+  ],
+  [
+   2219.5,
+   "also edit it further with a text prompt."
+  ],
+  [
+   2222.0,
+   "For example, you can get the astronaut"
+  ],
+  [
+   2223.8,
+   "to hold the moon, or make this air"
+  ],
+  [
+   2225.7,
+   "balloon made of grapes, or add wheels to"
+  ],
+  [
+   2228.7,
+   "this bulldozer, or change the color of"
+  ],
+  [
+   2231.2,
+   "this motorcycle, and so on and so forth."
+  ],
+  [
+   2233.8,
+   "Now, because it has such a good"
+  ],
+  [
+   2235.1,
+   "understanding of, you know, 3D objects,"
+  ],
+  [
+   2237.5,
+   "you can also do the reverse. You can"
+  ],
+  [
+   2239.6,
+   "also plug in a 3D object and get it to"
+  ],
+  [
+   2241.8,
+   "describe it. This is called option"
+  ],
+  [
+   2243.5,
+   "captioning, and here are some examples"
+  ],
+  [
+   2245.5,
+   "of its descriptions based on the above"
+  ],
+  [
+   2248.1,
+   "3D object. Now, at the top, they have"
+  ],
+  [
+   2250.6,
+   "released a GitHub repo, and here it says"
+  ],
+  [
+   2253.4,
+   "they are planning to release the model"
+  ],
+  [
+   2255.6,
+   "by late May of 2026. So, stay tuned for"
+  ],
+  [
+   2259.2,
+   "that. If you're interested in reading"
+  ],
+  [
+   2261.2,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2263.5,
+   "the description below. And that sums up"
+  ],
+  [
+   2265.6,
+   "all the highlights in AI this week. Let"
+  ],
+  [
+   2268.7,
+   "me know in the comments what you think"
+  ],
+  [
+   2270.1,
+   "of all of this. Which piece of news was"
+  ],
+  [
+   2272.1,
+   "your favorite, and which tool are you"
+  ],
+  [
+   2274.2,
+   "most looking forward to trying out? As"
+  ],
+  [
+   2277.0,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2279.3,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2282.2,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2284.2,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2286.2,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2288.6,
+   "just so much happening in the world of"
+  ],
+  [
+   2290.4,
+   "AI every week, I can't possibly cover"
+  ],
+  [
+   2292.8,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2295.2,
+   "really stay up to date with all that's"
+  ],
+  [
+   2297.6,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2300.2,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2302.6,
+   "that will be in the description below."
+  ],
+  [
+   2304.5,
+   "Thanks for watching and I'll see you in"
+  ],
+  [
+   2306.6,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Multiworld",
@@ -130,7 +4103,7 @@
    "start": 48,
    "end": 166,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called MultiWorld, and this can generate video worlds with multiple agents and multiple camera angles at once. Hence, the name MultiWorld. Here are some examples. The framework is able to handle multiplayer game environments like this. So, you can see two characters within each scene. Plus, it's able to pretty consistently generate different views of the scene. So, you can see for each example, there are two different views. This can generate a variety of different game environments, as you can see here, each with multiple agents interacting in the scene while cameras capture the scene from different positions. Now, in addition to just generating these video game worlds, this can also generate videos of robots working together at different angles. For example, here you can see its generations involving two robotic hands working together, all viewed from different perspectives. And this is actually great for creating training data for robots. So, how does it keep everything coherent? The core is this multi-agent condition module. It uses this agent identity embedding to inject distinct agent identities into action tokens, which are then fed through the video generator. And then for multi-view consistency, we also have this global state encoder, which is able to reconstruct the scene just from a few partial observations. And this is also injected into the video generator to generate a coherent scene. In simple terms, it's like having a director who knows exactly where every actor and every camera is in 3D space at all times. The awesome thing is, they released to this already. So if you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Plus they also released the data sets to this as well. So this is completely open source, which is fantastic. If you're interested in reading further, I'll link to this main page in the description below. Next"
   },
   {
    "name": "OpenGame",
@@ -140,7 +4113,7 @@
    "start": 166,
    "end": 265,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Open Game and this is an AI coding agent that can automatically build and test and fix video games. They call this the first open-source agentic framework for end-to-end video game creation. Here are a ton of different games that it has coded up, which you can actually play. I'll link to this in the description below if you want to check this out further. Here's the methodology behind it. So this system is broken down into three parts. So this first component is where the model is trained and then afterwards it goes through this autonomous agent workflow, which runs through things like classification, scaffolding, design, asset synthesis, implementation and verification. And this is like a self-correction loop. And it's kind of designed just like a game developer. And then next we also have this game skill component and this is continuously evolving. So it keeps an ever-growing library of successful tasks and projects so it can reuse these templates in the future. It also contains this debug skill that also keeps track of errors that it has encountered and verified fixes. Now, as you can see from these game demos, it's incredibly good. It's able to generate all these assets very well, plus the game design and mechanics are also designed very well. Definitely better than if you just prompted a state-of-the-art LLM zero-shot. Now, if you scroll up to the top of the page, they have released the code to this. If you click on this code button and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Next up, this AI is"
   },
   {
    "name": "UniGenDet",
@@ -150,7 +4123,7 @@
    "start": 265,
    "end": 376,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called UniGenDet, and this is an AI system that gets better at making realistic images and spotting fake images at the same time. So, here are some examples of it detecting fake or AI-generated images. If we give it this image, UniGenDet is able to determine that this is a fake image. There are some details that don't look realistic. This is another example. UniGenDet was able to determine that this was a fake image due to disproportionate textures and odd lighting, hinting that this was generated by AI. And conversely, if you give it a real image, UniGenDet is able to correctly determine that it's a real image given its visual details. Now, because this model is trained to spot fake images so well, then the reverse is also true. It can also generate images that look a lot more realistic. For example, here is an elegant woman in feather-trimmed hat, timeless profile. You can see UniGenDet looks a lot more realistic than a competitor called Bagel. Or if we generate a pagoda and Mount Fuji scene, UniGenDet is able to generate this a lot more accurately. Same with these other examples. And as you can see here across these fake image detection benchmarks, on average, UniGenDet outperforms the other competitors. So, how this works is it uses a unified model with symbiotic self-attention, which basically means the generation and detection help each other in a loop. And this helps it generate a lot more realistic-looking images. A pretty interesting concept. Now, if you scroll up to the top of the page, they have released the code to this. If you click on this code button, and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also this"
   },
   {
    "name": "Kimi K2.6",
@@ -160,7 +4133,7 @@
    "start": 376,
    "end": 575,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Week, we have a new number one open-source model. So, Kimmy just released Kimmy K 2.6. This is an incredibly powerful and capable model. If you look at these agentic benchmark scores, then it's pretty much on par with the leading models, including GPT-5.4 High, Opus-4.6, and Gemini-3.1 Pro, all with the highest or max thinking. Same with coding and also visual benchmarks, it's really good. Here are some of its impressive achievements. So, here it says Kimmy was able to autonomously download and deploy Qwen 3.5 locally on a Mac. It also then implemented and optimized the model in Zig, which is a highly niche programming language. So, it kind of wrote some custom code to make this model run even faster. So, after 4,000 tool calls and over 12 hours of continuous execution and 14 iterations, Kimmy was able to improve the throughput from this Qwen model from just 15 tokens per second to 193 tokens per second. So, that's pretty insane. It's also insanely good at front-end design. So, here are just some examples of websites it has created. And like the previous K 2.5, this new K 2.6 also is able to use agent swarms. Now, instead of just controlling 100 agents for the previous model, this 2.6 can simultaneously orchestrate up to 300 sub agents across 4,000 coordinated steps. That's pretty insane. Imagine like an entire army of AI agents working for you all at once. And this can help you automate a ton of stuff really quickly. For example, you can design and execute quantitative strategies across 100 global semiconductor assets, or you can get it to write an astrophysics paper with over 20,000 data points and 14 charts. Or you can scrape 100 jobs and generate 100 tailored resumes for each job. Or if you're like a web dev agency, you can get it to script the web and find 30 stores without websites and then generate 30 landing pages for them in minutes. Then you can just cold email each of them again automatically through this agent and say, \"I noticed you don't have a website. I just helped you build a website. Would you like to work with us?\" The awesome thing is this is open source and you can plug and play this through any agentic system, including Open Claw or Claude Code. Next, here's an independent leaderboard from Artificial Analysis. If you look at their intelligence index, you can see that Kimi is currently the best open source model out there, beating GLM 5.1,"
   },
   {
    "name": "Open CoDesign",
@@ -170,7 +4143,7 @@
    "start": 575,
    "end": 630,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Open Co-design, and this is an open-source AI design system. You can plug and play your own model, and this is like a self-hosted alternative to Claude Co-design or Lovable or Figma AI. So, this can take in a text description of what you want to design, or you can also add in reference images and assets, and it can autonomously build it out for you. It can build beautiful user interfaces or slide decks or PDFs or posters or other designs. So, here's an example of the interface. Here, we're getting it to design a product change log page presented as a vertical timeline, and you can see this agent is able to autonomously create the page on this right preview. The awesome thing is this is open-source already. Plus, it's relatively easy to install. So, it's just a simple EXE file. If you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "Mimo v2.5 pro",
@@ -180,7 +4153,7 @@
    "start": 630,
    "end": 775,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Xiaomi continues to cook some really strong stuff. This week, they released two new models. One is called MiMo version 2.5 Pro. This is their strongest model yet. As you can see, for agentic coding benchmarks, it's on par with the top closed models out there, including Opus 4.6, Gemini 3.1 Pro, and GPT 5.4. Same with these general agentic benchmarks. Here, you can see that MiMo was able to even code up a full-featured video editor. This is a desktop app with multiple tracks, clip trimming, cross fades, audio mixing, and export. It built all of this with over 8,000 lines of code and over 1,800 tool calls and 11.5 hours of autonomous work. And if you look at this chart from Artificial Analysis, you can see that MiMo 2.5 Pro is actually tied with Kimiko 2.6. So, both of them are currently the number one open-source models. This is also incredibly efficient. The x-axis is the number of tokens per trajectory and the y-axis is performance. So, ideally you want to be in the upper left corner and as you can see both Mimo models are way more efficient compared with the other top models. And the awesome thing is here they say that the Mimo 2.5 series will be open-sourced soon. So, stay tuned for that. For now, you can try it via their online chat interface, which looks like this or you can also link it via their API. Now, this is text only, but this is designed for agentic workflows, so it can access and use a variety of different tools. But in addition to Mimo Pro, Xiaomi also released this version 2.5, which is a multimodal model. So, this can also understand images and audio in addition to just a text prompt. If you look at these multimodal agentic and understanding benchmarks, then as you can see again, it's on par with the top closed models out there including Opus 4.6 and GPT-5.4. And again, they are planning to open source this, but it's not out yet. So, right now you can try this in their online chat interface called AI Studio, which looks like this. And then at the top here is where you can select both version 2.5 Pro and version 2.5, which is their multimodal model. If you're interested in reading further, I'll link to both these pages in the description below. Next up, this"
   },
   {
    "name": "ML Intern",
@@ -190,7 +4163,7 @@
    "start": 775,
    "end": 879,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "AI from Hugging Face is pretty damn impressive. It's called ML Intern and like the name implies, think of this as like a machine learning intern, which can autonomously read research papers, train models and write AI code. So, this is essentially an agent that can take in a plain text prompt like fine-tune this model on my data set and from that it would autonomously proceed to well, carry out the task. And it did some crazy stuff. For example, if you get it to train the best model for scientific reasoning, it actually went through some research papers and then found a benchmark for scientific reasoning and then it fine-tuned Qwen 3 to do well on this benchmark. After 10 hours, it was able to achieve 39% on GPQA, which is like graduate level science questions versus the original 10%. So, on the GitHub repo, you can see how this agentic framework works. We have an agentic loop which can use multiple tools and this is designed to function just like a machine learning researcher. And the reason it's so good is it makes full use of the Hugging Face ecosystem. It's able to find papers on Hugging Face papers and then also pull in relevant data sets from Hugging Face data sets. It's also able to browse all the models that are posted on Hugging Face and this agent is also able to emit events so you can stream or monitor everything in real time. This is like having a machine learning researcher that lives on your computer which can read papers, search GitHub, spin up training jobs, write the code, all within the Hugging Face ecosystem. And the awesome thing is this is completely open source so you can download this and try it right now on your computer. If you're interested, I'll link to this main GitHub page in the description below. In humanoid robot"
   },
   {
    "name": "GPT 5.5 review",
@@ -200,7 +4173,7 @@
    "start": 1208,
    "end": 1242,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, OpenAI releases the best AI model you can use right now, GPT-5.5. And at least to me, this is noticeably more performant and less error-prone compared to Claude Opus and other top competitors. I was able to get this to autonomously code a ton of things without a lot of back and forth. Now, I already did a full review video on this, so I'm not going to repeat too much here. Definitely see this video to get a sense of all the insane things that it can do. I'll link to it in the description below. Also this week, we"
   },
   {
    "name": "UniGeo",
@@ -210,7 +4183,7 @@
    "start": 1242,
    "end": 1335,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new AI called Uni Geo. This is an image editing tool that lets you control the camera position precisely. Here are some examples. So, let's say this is your original image on the left. Well, you can prompt the camera to move by a certain amount of degrees, and it's able to edit the image by this precise amount. Or here are some other examples where you can specify the camera to any other position in 3D by specifying the degrees and it's able to handle this very well. It doesn't have to be fixed to the center. You can also get it to pan and tilt. And of course, you can string multiple movements together. For example, for the first prompt, you can get it to pan left by 16° first and then tilt up by 7° and then here are some additional examples for your reference. Now, if you use one of the standard image editors out there like Nano Banana or GPT image tool, you're not going to get this level of precision. You can't actually control exactly where the camera moves or how many degrees to tilt the camera. But with this method, it gives you precise control. So, how this works is it takes your input image and it actually reconstructs the scene into a 3D point cloud like this. That way, when it takes in your prompt, it's able to control exactly where the camera should move within this 3D scene and then re-render the scene accordingly. Now, if you scroll up to the top of the page, here it says the model is coming soon, so it does look like they're going to open source this. For now, if you're interested in reading further, I'll link to this main page in the description below. Next up, this AI is super useful."
   },
   {
    "name": "EditCrafter",
@@ -220,7 +4193,7 @@
    "start": 1335,
    "end": 1420,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Edit Crafter and this can edit images of up to 4K in resolution. So, here are some examples for your reference. As you can see, it's able to edit high-resolution images while preserving the details. Let's say on the left is the original image, but we can turn this into a desert setting at sunset and here's what we get. Or we can change the moon to Earth and here's our result. Now, here's an example where the image is a lot larger at over 4,000 by 2,000 pixels. And as you can see, we can convert this cherry blossom into maple like this. However, note that the colors aren't exactly the same as the original image. It does tend to add some contrast and saturation to the image. And then here we have a true 4K image, 4096 by 4096. Here we can turn this forest into a burning forest, and here's our result. Or we can turn this into Stonehenge, and here's what we get. Again, not the best image editor. It tends to oversaturate the colors. Now, at the top of the page, they have released a code button, so if you click into this and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Note that here, if you are planning to edit 4K images, then it does require 24 GB of VRAM. If you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "GPT Image 2 review",
@@ -230,7 +4203,7 @@
    "start": 1420,
    "end": 1481,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "As you probably know, OpenAI releases by far the best image generator you can use right now. It's called GPT image 2, or ChatGPT images 2. And this is an insanely performant model that can generate full diagrams and infographics and other visuals. It can also generate super realistic images. It has a lot fewer errors than the previous leader, Nano Banana. For example, I got it to generate a grid of 100 posters of anime shows or movies, and here's what I got from GPT image 2. Notice the insane detail and accuracy of its generation. And then here is a screenshot of a Windows 11 desktop with a ton of different windows, and everything actually looks good. All the text in the Slack chat, plus even this financial spreadsheet in this Excel window is actually accurate. Like all these columns actually make sense. Anyways, I already did a full review of GPT image 2, so I'm not going to repeat too much here. See this video if you want to learn more. Also this week, LTX releases"
   },
   {
    "name": "VisionBanana",
@@ -240,7 +4213,7 @@
    "start": 1543,
    "end": 1721,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Addition to OpenAI's GPT image too, Google also released a beast of an image generator. This is slightly different from NanoBanana. So this is called VisionBanana and here they call it a understanding and generation. VisionBanana is basically able to take an image and break it down into all these different maps. We have a segmentation map, instance segmentation, expression segmentation, depth estimation, and surface normal estimation. This is like the orientation of surfaces in the image. So here are some examples of semantic segmentation. We can enter a prompt to get it to segment certain elements of an image and here's our result. Or here's another example where we only get it to segment cat ears and the exit sign and the background. And here's what we get. So it's able to understand exactly what to segment within the image. Or instead of cat ears, we can get it to segment the entire cat as well as the lock and the exit sign and the background. And here's our results. We can even specify like what color we want each segment to be. Or here's another example where we can get it to segment certain things in the image, and here's our result. Notice that it's super accurate. Or, instead, here's another segmentation where we get it to segment the menu and the dessert and the patterns on the wall. And here's our result. Here's an even trickier one. So, if we get it to segment each price tag, but make it colored differently, it's able to handle this very well. Or, we can also get it to segment each croissant, but each one with a unique color. And here's what we get. Here's an even trickier one. Segment and color each piece of garlic differently, and it's able to detect the garlic and segment each one very well. Or, here, it's even able to segment all the prices on the price tags and color them differently, and here's our result. Now, this is also incredible at detecting depth in an image. So, we can turn this image into a depth map like this. Notice the amount of details. This is really good. Here's an even trickier example where we have a ton of foliage everywhere, but it's able to generate the depth of this extremely well. Here's another example. And this can also predict the normal or basically the orientation of all the surfaces of an image. So, here's an example of that. Even though this is a super messy scene, it's able to predict everything very accurately. And here's another example."
   },
   {
    "name": "HY3",
@@ -250,7 +4223,7 @@
    "start": 1721,
    "end": 1853,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, Tencent Hunyuan also releases HiP preview. This is their latest and best language model. So, here are some specs. I think there are misspellings here, but it has 295 billion parameters. So, it's quite a large model, but not like the largest, which are over a trillion parameters. And then this is a hybrid expert model. So, when you use it, only 21 billion parameters are active, making it pretty efficient. And then it has a context length of 256K. Now, again, this is not among the state-of-the-art models, which are over a trillion parameters. This is like five times smaller, but it's able to punch above its weight. So, if you compare this with other competitor models, one thing to note is these are older generations. So, like JLM-5, we already have 5.1. Kimiko 2.5, we already have 2.6 this week. And GPT-5.4, although we have 5.5 this week. But, nevertheless, given a model that's like five times smaller, it's still able to achieve roughly the same performance as these competitor models, which is really impressive. So, this is among the best model in terms of reasoning and agentic use, given its size and efficiency. Here are some other benchmarks in terms of context learning and instruction following. And again, it's really close to the top models, which are like five times larger. Now, in the AI space, Tencent is known to release some pretty cool 3D model generators, like Hunyuan 3D. And of course, they're also famous for their video generator called Hunyuan. But, it's really cool that they're also focusing on developing these language models as well. The awesome thing is this model is already open-sourced. So, if you scroll down here, here's a link to the GitHub, Hugging Face, etc. Note that the total size of this is like 600 GB. You'll still need to combine multiple GPUs in order to fit everything. But, if you do have this, then if you click on this GitHub repo, and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. They also give you the script on how you can fine-tune this further. If you're interested in reading further, I will link to this page in the description below. Also this week, the"
   },
   {
    "name": "DeepSeek V4",
@@ -260,7 +4233,7 @@
    "start": 1853,
    "end": 2015,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Long-awaited DeepSeek version 4 is finally out. Note that this is just the preview version, so the main version is still coming soon. First of all, if you look at some of these benchmarks, it's pretty much on par with the leading closed models out there, including Opus 4 .6 max and GPT 4.4 extra hard. And the thing is, the cost of this is like way lower than the closed models, which I'll talk about in a second. Now, they actually released two different models. There's the pro version, which is a lot larger at 1.6 trillion parameters. When you use it, 49 billion of those parameters are active. And of course, this one is a lot more performant. And then we have a smaller flash model, which is 284 billion parameters. Both of them have a context window of a million tokens. So, you can fit roughly 700,000 words into your prompt at once or a medium-sized codebase. More than enough for regular stuff. Now, if you look at this leaderboard by Artificial Analysis, then DeepSeek V4, unfortunately, is not the number one open-source model out there. It scores two points below Kimikaze 2.6 and Mimo 2.5, which were also released this week. So, it's a super competitive space right now. And in terms of the pricing, it's also not as competitive as Kimikaze 2.6 or Mimo version 2.5, but still way cheaper than the top closed models out there. If you look at another top leaderboard called Arena, where people can blind test different models side by side, then we get the same thing. So, in terms of open-source models, DeepSeek version 4 is ranked number three. Still behind Kimikaze 2.6 and my personal favorite JLM 5.1, which was released a few weeks ago. So, not the most performant open-source model you can use right now. Now, interestingly, in terms of this Vibe Code Bench, then DeepSeek version 4 does score number one, beating Kim GLM and MiniMax. Now, the awesome thing is, as before, they've open-sourced this DeepSeek model already. So, here are the weights to both models. Notice that the base version is used for fine-tuning, but if you just want to use it, and you don't want to train it further, then you can just use the non-base version. So, if I click on this flash model, you can see that this is pretty small. This is 160 GB in size, while the pro model is 865 GB in size. So, if you do want to run this locally, you'll need to link like multiple compute devices together in order to fit the model. Anyways, that is"
   },
   {
    "name": "CoInteract",
@@ -270,7 +4243,7 @@
    "start": 2015,
    "end": 2101,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have a new AI called Co-Interact. And this generates really realistic UGC or influencer style videos introducing products. It's really simple to use. This just takes in two images, a photo of the product, and a photo of the person, plus the prompt. And it's able to generate a video of that person introducing the product. Now, the really cool thing is, for the prompt, you can even specify instructions step by step, as you can see in these examples. And it's able to generate a video following each step sequentially. The key innovation here is this dual-stream code generation, which you can think of as like one stream handling pixels, while the other stream handles the physical relationship between the human and the object, ensuring that the interaction makes physical sense. And this is a pretty huge deal for e-commerce and content creation. And probably bad news for influencers, because now, instead of hiring influencers to make these videos, if you're a company, you can just plug your product and a photo of any person's through this AI to mass produce a ton of content in just minutes. Now at the top, they have released a GitHub repo and here it says they are planning to release the inference code and the model within a week. Plus they're also going to release the training code to this. So this is like 100% open source, which is fantastic. For now, if you're interested in reading further, I'll link to this main page in the description below. And"
   },
   {
    "name": "Qwen 3.6 27B",
@@ -280,7 +4253,7 @@
    "start": 2101,
    "end": 2202,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We're not done yet with state-of-the-art model releases. So this week Alibaba also drops Qwen 3.6 27B. This is their latest dense open-source model jam-packed with intelligence and performance. Note that this is different from their mixture of experts model which I featured last week, which is called Qwen 3.6 35B A3B. All right, this one is a lot more efficient because only 3 billion parameters are active when you use it. But this new one that was released this week is just a jam-packed 27 billion parameter dense model. All 27 billion parameters are used. This does require more compute, but it's way more performant. As you can see from these benchmarks comparing this new Qwen 3.6 against the open-source Gemma 4 which was released a few weeks ago and is a lot larger, Qwen 3.6 performs a lot better. This is currently the best medium-sized open-source model you can use right now. It's designed to have outstanding agentic coding abilities as you can see from these benchmark scores. It also has strong reasoning across text and multimodal tasks. In fact, this is natively multimodal so it can also analyze images and video. The awesome thing is as with the other Qwen models, this is already out for you to download on your computer. So if you click on this hugging face link, note that this is just 55.6 GB in size. So this could potentially fit in just a high-end GPU. So, if you're looking for the best medium-sized open-source model you can use right now, this is definitely it. Don't sleep on Qwen 3.6 27B. I'll link to this in the description below if you're interested in reading further. All right, next up"
   },
   {
    "name": "UniMesh",
@@ -290,7 +4263,7 @@
    "start": 2202,
    "end": 2308,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a new AI called Unimesh, and this can both generate and edit 3D models. Here are some examples. Given just a text prompt or an image, it's able to generate a full 3D model like what you see on the left, but you can also edit it further with a text prompt. For example, you can get the astronaut to hold the moon, or make this air balloon made of grapes, or add wheels to this bulldozer, or change the color of this motorcycle, and so on and so forth. Now, because it has such a good understanding of, you know, 3D objects, you can also do the reverse. You can also plug in a 3D object and get it to describe it. This is called option captioning, and here are some examples of its descriptions based on the above 3D object. Now, at the top, they have released a GitHub repo, and here it says they are planning to release the model by late May of 2026. So, stay tuned for that. If you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite, and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything on my YouTube channel. So, to really stay up to date with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
  ]
 }
