@@ -3081,5 +3081,25 @@
    "chapter_matched": false,
    "excerpt": "And then, we also have Kimikatsu Agent, which autonomously helps you analyze or create assets such as websites or slides, reports, etc. And then, we also have this crazy agent swarm, which I'll talk about in a second. Let's try a quick one first with Kimikatsu Thinking, and because it has multimodal abilities, I'm going to upload this image. Now, if you have no idea what this is, it's basically a visual puzzle. If you stare at it for long enough, you'll need to cross your eyes or basically blur your vision, eventually, you'll see another object pop up. If you don't want me to spoil the answer, pause the video now and stare at it till you figure this out. I'm going to drag and drop this image onto Kimikatsu, and then, let's write, \"This is a stereogram. Identify the hidden object.\" Let's press run. All right, so it's proceeding to extract the hidden object. You can expand its thinking process over here. So, it needs to either try to view it stereoscopically if vision capabilities allow. If not, then it's going to use some image processing techniques to extract the stereo disparity and reconstruct the depth map. Or, this is pretty sneaky, but if that doesn't work, it'll proceed to actually search for the specific stereogram on the web. Let's hope it doesn't get to this step cuz"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797882058,
+  "results": [
+   {
+    "does": "Kimi K3.1 Pro is an open-source AI model with upgraded coding, 3D modeling, and financial research capabilities.",
+    "said": "Shows Kimikatsu Agent autonomously analyzing or creating assets like websites and slides. Demonstrates the agent swarm's ability to handle complex tasks efficiently.",
+    "category": "Agents & Automation",
+    "tags": [
+     "agent",
+     "swarm",
+     "coding",
+     "3d",
+     "multimodal",
+     "automation"
+    ],
+    "access": "freemium"
+   }
+  ]
+ }
 }

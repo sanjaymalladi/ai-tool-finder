@@ -3568,5 +3568,39 @@
    "chapter_matched": false,
    "excerpt": "I've been covering a ton of video generators lately, including Kling 3, LTX 2, and another groundbreaking model is about to drop any day now. Seedance 2.0 is coming, and based on what I've shown you in this video, it's really damn impressive. If you're feeling overwhelmed from better and better models coming week after week, then Higgsfield, the sponsor of this video, would be a great option. It brings together the best image and video generators all in one place. And one of my favorite things about Higgsfield is their preset templates library. You can just grab something right out of the box and start creating. They've got skin enhancers, clothing swap presets, relighting tools, plus a ton of cinematic camera movement presets that will make your generations look way more professional. Higgsfield just launched a 500K action contest, completely free to enter. Create an action scene with any AI model, such as Seedance, Kling, and more, and then add the Higgsfield watermark, and post it with #HiggsfieldAction, and you could win up to 150K. You get unlimited submissions, and the deadline is February 15th. Full details in the description below. If you're looking for one unified platform that has all the best generators, so you can create without constantly switching between sites, Higgsfield is definitely"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797881152,
+  "results": [
+   {
+    "does": "Seedance 2.0 is an upcoming high-fidelity text-to-video model expected to be released on CapCut Dreamina.",
+    "said": "Shows it is 'really damn impressive' based on prior demonstrations. The YouTuber notes it is part of a wave of new models and suggests Higgsfield as an alternative aggregator.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "ai-generation",
+     "seedance",
+     "capcut",
+     "video-ai",
+     "model-release"
+    ],
+    "access": "waitlist"
+   },
+   {
+    "does": "Kling 3.0 is a high-quality text-to-video generation model available for testing via a YouTube demo.",
+    "said": "Says it is 'also great' and groups it with other recent video generators like LTX 2. The YouTuber highlights it as a solid option among many new releases.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "kling-ai",
+     "video-generation",
+     "ai-model",
+     "video-ai",
+     "demo"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

@@ -64,28 +64,3185 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/c2nAKH8BIdo/hqdefault.jpg",
  "view_count": 126132,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "All right, we got to talk about this."
+  ],
+  [
+   1.8,
+   "So, this new AI agent called Clawbot"
+  ],
+  [
+   4.8,
+   "took over the AI world in the past few"
+  ],
+  [
+   6.9,
+   "days. It has gone super viral, but a lot"
+  ],
+  [
+   9.6,
+   "of people still don't really know what"
+  ],
+  [
+   11.0,
+   "this is or what it can and cannot do."
+  ],
+  [
+   13.0,
+   "So, in this video, I'm going to go over"
+  ],
+  [
+   14.5,
+   "what exactly this is, what it can do,"
+  ],
+  [
+   16.9,
+   "how to install it, what are some actual"
+  ],
+  [
+   19.0,
+   "use cases for this, and what you need to"
+  ],
+  [
+   21.2,
+   "be aware of. Make sure you watch to the"
+  ],
+  [
+   23.2,
+   "end because there are a ton of security"
+  ],
+  [
+   25.1,
+   "and privacy vulnerabilities that you"
+  ],
+  [
+   27.1,
+   "need to know before actually installing"
+  ],
+  [
+   29.6,
+   "and using this. Let's jump right in. All"
+  ],
+  [
+   31.9,
+   "right, so first of all, what exactly is"
+  ],
+  [
+   33.9,
+   "Cloudbot? Think of this as an AI agent,"
+  ],
+  [
+   36.8,
+   "but it actually remembers things. It can"
+  ],
+  [
+   39.2,
+   "access your files if you give it access"
+  ],
+  [
+   41.5,
+   "and it can run 24/7 on your device or a"
+  ],
+  [
+   44.6,
+   "server and you can reach it via Telegram"
+  ],
+  [
+   46.8,
+   "or WhatsApp or other chat apps. This is"
+  ],
+  [
+   49.9,
+   "essentially Cloudbot. It potentially has"
+  ],
+  [
+   52.1,
+   "access to your email or even your files"
+  ],
+  [
+   54.3,
+   "on your computer. It doesn't just live"
+  ],
+  [
+   56.5,
+   "in a browser tab which you'll close in 5"
+  ],
+  [
+   59.0,
+   "minutes. This is what makes it unique"
+  ],
+  [
+   60.9,
+   "and different from other AI agents"
+  ],
+  [
+   62.7,
+   "you've seen before. And I think that's"
+  ],
+  [
+   64.7,
+   "what made it go viral in the past few"
+  ],
+  [
+   66.8,
+   "days. And the really awesome thing about"
+  ],
+  [
+   68.6,
+   "this is the code is free and open"
+  ],
+  [
+   71.2,
+   "source. So for example, you can see the"
+  ],
+  [
+   73.2,
+   "entire codebase on this GitHub and you"
+  ],
+  [
+   75.4,
+   "can choose to link it to whichever AI"
+  ],
+  [
+   77.3,
+   "model provider you want or whatever"
+  ],
+  [
+   79.2,
+   "chatbot you want as well. Now, pretty"
+  ],
+  [
+   81.5,
+   "much all these so-called AI influencers"
+  ],
+  [
+   84.2,
+   "or channels are hyping this up like"
+  ],
+  [
+   86.4,
+   "hell. They're saying, \"Oh my god, this"
+  ],
+  [
+   88.1,
+   "is AGI. This is absolutely insane. This"
+  ],
+  [
+   91.7,
+   "is the best AI I've ever used.\" And you"
+  ],
+  [
+   94.2,
+   "can see the average search volume for"
+  ],
+  [
+   96.6,
+   "the term Cloudbot has even surpassed"
+  ],
+  [
+   98.7,
+   "Anthropics Claude code. The crazy thing"
+  ],
+  [
+   100.9,
+   "is there are rumors that you need a Mac"
+  ],
+  [
+   103.3,
+   "Mini to run a Cladbot, which is"
+  ],
+  [
+   105.2,
+   "absolutely not true. But because of"
+  ],
+  [
+   107.1,
+   "these so-called AI gurus or influencers"
+  ],
+  [
+   109.9,
+   "saying this, a ton of people were like"
+  ],
+  [
+   112.1,
+   "rushing to buy Mac minis. And you can"
+  ],
+  [
+   114.6,
+   "see the search volume for Mac Mini has"
+  ],
+  [
+   117.1,
+   "jumped up in the past 4 days according"
+  ],
+  [
+   119.1,
+   "to Google Trends. I mean, everything is"
+  ],
+  [
+   121.4,
+   "just really overhyped and there's so"
+  ],
+  [
+   123.0,
+   "much misinformation everywhere. And"
+  ],
+  [
+   124.7,
+   "that's why I made this video so you can"
+  ],
+  [
+   126.6,
+   "get a realistic sense of what this"
+  ],
+  [
+   128.6,
+   "actually can do for you. Now, what can"
+  ],
+  [
+   130.7,
+   "you actually use this for? Let's first"
+  ],
+  [
+   132.7,
+   "cut through the hype and clear things"
+  ],
+  [
+   134.3,
+   "up. Clawbot ain't going to build you a"
+  ],
+  [
+   136.2,
+   "unicorn startup overnight, but it does"
+  ],
+  [
+   138.5,
+   "help you automate research or repetitive"
+  ],
+  [
+   141.2,
+   "tasks that could potentially save you"
+  ],
+  [
+   143.2,
+   "hours every day. Here are some practical"
+  ],
+  [
+   145.5,
+   "examples. You can link it to Gmail and"
+  ],
+  [
+   147.8,
+   "then ask it to summarize your unread"
+  ],
+  [
+   150.6,
+   "messages and draft responses. Or you can"
+  ],
+  [
+   153.4,
+   "connect it to your Google calendar and"
+  ],
+  [
+   155.5,
+   "just prompt it to help you book a"
+  ],
+  [
+   157.4,
+   "meeting with John next Tuesday at 2 p.m."
+  ],
+  [
+   160.1,
+   "And it'll actually check Google calendar"
+  ],
+  [
+   162.1,
+   "for conflicts and then add the event or"
+  ],
+  [
+   164.2,
+   "potentially even send you reminders. You"
+  ],
+  [
+   166.2,
+   "can even get it to trade prediction"
+  ],
+  [
+   167.7,
+   "markets for you. You can also get it to"
+  ],
+  [
+   169.9,
+   "automate tasks across your different"
+  ],
+  [
+   172.4,
+   "platforms such as notion or Trello, etc."
+  ],
+  [
+   175.4,
+   "You can also link it to your social"
+  ],
+  [
+   177.7,
+   "media such as X and then get it to"
+  ],
+  [
+   179.7,
+   "automatically research content to post"
+  ],
+  [
+   181.7,
+   "and then automatically and regularly"
+  ],
+  [
+   183.4,
+   "post things on X. You can also even"
+  ],
+  [
+   186.2,
+   "potentially use this for smart home"
+  ],
+  [
+   188.3,
+   "control. Like you can just prompt it on"
+  ],
+  [
+   190.2,
+   "Telegram to turn off your lights and"
+  ],
+  [
+   192.1,
+   "check the thermostat at your house. You"
+  ],
+  [
+   194.1,
+   "can also link it to your smart devices"
+  ],
+  [
+   196.1,
+   "like Whoop and then prompt it via"
+  ],
+  [
+   198.0,
+   "Telegram or WhatsApp to give me a daily"
+  ],
+  [
+   200.0,
+   "briefing of your Whoop data and also"
+  ],
+  [
+   202.2,
+   "traffic alerts and weather. for example."
+  ],
+  [
+   204.2,
+   "All of these use cases work given that"
+  ],
+  [
+   206.4,
+   "you link it correctly to, you know, the"
+  ],
+  [
+   208.9,
+   "source provider. Now, if you are"
+  ],
+  [
+   210.6,
+   "interested in setting this up, let me go"
+  ],
+  [
+   212.8,
+   "over how to actually install it and also"
+  ],
+  [
+   214.7,
+   "go over an example of how to link"
+  ],
+  [
+   216.6,
+   "everything so you can get a realistic"
+  ],
+  [
+   218.4,
+   "sense of how this works. By the way, for"
+  ],
+  [
+   220.4,
+   "your information, as I'm recording this,"
+  ],
+  [
+   222.6,
+   "Peter Steinberger, which is the sole"
+  ],
+  [
+   224.7,
+   "founder and creator of Cloudbot, was"
+  ],
+  [
+   227.0,
+   "forced by Anthropic to rename this to"
+  ],
+  [
+   229.8,
+   "Moldbot. So, rest in peace Cloudbot."
+  ],
+  [
+   232.2,
+   "Right now, it's actually called Moldbot."
+  ],
+  [
+   234.1,
+   "Anyways, here's how to install it. First"
+  ],
+  [
+   236.2,
+   "of all, you don't need a Mac Mini to run"
+  ],
+  [
+   238.6,
+   "this at all, contrary to what some gurus"
+  ],
+  [
+   241.1,
+   "claim. In fact, if you are going to buy"
+  ],
+  [
+   243.0,
+   "some hardware, I highly recommend you"
+  ],
+  [
+   244.9,
+   "buy a device with an Nvidia CUDA GPU"
+  ],
+  [
+   247.4,
+   "with at least 16 GB of VRAM. Most AI"
+  ],
+  [
+   250.0,
+   "models and tools run best with a CUDA"
+  ],
+  [
+   252.6,
+   "GPU, not any Apple devices. And even if"
+  ],
+  [
+   255.1,
+   "you don't have any hardware, we can just"
+  ],
+  [
+   256.7,
+   "set this up on a free AWS server, which"
+  ],
+  [
+   259.1,
+   "is what I'm going to show you right now."
+  ],
+  [
+   260.3,
+   "Simply go to aws.mamazon.com"
+  ],
+  [
+   263.0,
+   "which I'll link to in the description"
+  ],
+  [
+   264.6,
+   "below. And first you do need to create"
+  ],
+  [
+   266.7,
+   "an account if you don't have one"
+  ],
+  [
+   268.1,
+   "already. So you'll need to input your"
+  ],
+  [
+   270.3,
+   "personal information. It might ask you"
+  ],
+  [
+   272.7,
+   "to add some payment details. So you'll"
+  ],
+  [
+   274.7,
+   "need to add in your credit card. It's"
+  ],
+  [
+   276.3,
+   "not going to charge you anything. What"
+  ],
+  [
+   277.8,
+   "I'm going to show you in this video only"
+  ],
+  [
+   279.2,
+   "uses the free tier. All right."
+  ],
+  [
+   280.9,
+   "Afterwards you should see this"
+  ],
+  [
+   282.6,
+   "dashboard. So let's click on EC2 to"
+  ],
+  [
+   285.8,
+   "create a new server. And then up here"
+  ],
+  [
+   288.0,
+   "let's click on launch instance. Now it"
+  ],
+  [
+   290.3,
+   "should bring you to this page. First of"
+  ],
+  [
+   291.8,
+   "all, you need to name your server. So"
+  ],
+  [
+   293.6,
+   "let's call this something like claude."
+  ],
+  [
+   295.7,
+   "And then we are going to select Ubuntu."
+  ],
+  [
+   298.2,
+   "And then down here for instance type,"
+  ],
+  [
+   300.5,
+   "let's expand this dropown. And then in"
+  ],
+  [
+   302.7,
+   "the search bar at the top here, type in"
+  ],
+  [
+   304.4,
+   "free to only search for the free"
+  ],
+  [
+   306.4,
+   "options. And then you can see a couple"
+  ],
+  [
+   308.1,
+   "options here. We are going to use the"
+  ],
+  [
+   310.2,
+   "one with the most memory. You can see"
+  ],
+  [
+   312.2,
+   "this one has 8 GB of memory. So we are"
+  ],
+  [
+   314.6,
+   "going to use this one, M71 flex large."
+  ],
+  [
+   317.4,
+   "And then you can configure this further,"
+  ],
+  [
+   319.3,
+   "but for the purpose of this tutorial,"
+  ],
+  [
+   321.0,
+   "that's pretty much it. So, let's click"
+  ],
+  [
+   322.4,
+   "on launch instance. And here, yes, let's"
+  ],
+  [
+   325.3,
+   "create a new key pair. You won't need it"
+  ],
+  [
+   327.5,
+   "for this tutorial per se, but it's still"
+  ],
+  [
+   329.6,
+   "best to save this somewhere in case you"
+  ],
+  [
+   331.7,
+   "need to use it in the future. So, let's"
+  ],
+  [
+   333.9,
+   "just call this key pair like claude or"
+  ],
+  [
+   336.4,
+   "something. And then click on launch"
+  ],
+  [
+   338.2,
+   "instance. And it's going to prompt you"
+  ],
+  [
+   340.7,
+   "to download this PEM file which houses"
+  ],
+  [
+   343.2,
+   "your key pair. Anyways, let me click"
+  ],
+  [
+   345.3,
+   "save. And then afterwards you should see"
+  ],
+  [
+   347.4,
+   "this success message successfully"
+  ],
+  [
+   349.2,
+   "initiated the launch of this instance."
+  ],
+  [
+   352.2,
+   "So let's click on this instance which"
+  ],
+  [
+   354.6,
+   "should take you to this page. By the way"
+  ],
+  [
+   356.6,
+   "if you don't see this page what you can"
+  ],
+  [
+   358.1,
+   "also do is click on this left sidebar"
+  ],
+  [
+   360.7,
+   "and then under EC2 click on instances"
+  ],
+  [
+   363.7,
+   "and you should see your instance listed"
+  ],
+  [
+   365.8,
+   "over here. So simply click on the"
+  ],
+  [
+   367.9,
+   "instance and then at the top right click"
+  ],
+  [
+   370.0,
+   "on connect and then down here click on"
+  ],
+  [
+   372.3,
+   "connect again and this will basically"
+  ],
+  [
+   374.3,
+   "open up the terminal of your AWS server."
+  ],
+  [
+   377.6,
+   "Now the next step is we simply need to"
+  ],
+  [
+   380.3,
+   "go to Cloudbot's official website and"
+  ],
+  [
+   382.6,
+   "then just paste in this one liner into"
+  ],
+  [
+   384.6,
+   "our AWS terminal. Now if you do see"
+  ],
+  [
+   386.7,
+   "Windows you do need to change this to"
+  ],
+  [
+   388.9,
+   "Mac OS first. So the command should"
+  ],
+  [
+   391.8,
+   "start with curl. So, let me just copy"
+  ],
+  [
+   393.8,
+   "this line and then back to our AWS"
+  ],
+  [
+   396.2,
+   "server. Note that in order to paste the"
+  ],
+  [
+   398.1,
+   "line in, controlV doesn't work. What you"
+  ],
+  [
+   400.0,
+   "need to do is press control and shift"
+  ],
+  [
+   401.8,
+   "and then v. So, afterwards, let's press"
+  ],
+  [
+   404.1,
+   "enter and it's going to proceed to"
+  ],
+  [
+   406.6,
+   "download cloudbot or multbot. All right."
+  ],
+  [
+   408.7,
+   "Afterwards, you should see this. So,"
+  ],
+  [
+   410.4,
+   "it's still called cloudbot at the"
+  ],
+  [
+   411.9,
+   "moment. Maybe it's going to change to"
+  ],
+  [
+   413.4,
+   "multibbot soon. It's going to ask you"
+  ],
+  [
+   415.4,
+   "this question. I understand this is"
+  ],
+  [
+   417.1,
+   "powerful and inherently risky. Continue."
+  ],
+  [
+   419.8,
+   "Let's press yes. And then yes, I'm going"
+  ],
+  [
+   423.0,
+   "to do this quick start mode. And then"
+  ],
+  [
+   425.1,
+   "for the model provider, of course, I'm"
+  ],
+  [
+   427.2,
+   "going to go with anthrop. Hell no. Did"
+  ],
+  [
+   429.7,
+   "you actually think I was going to use"
+  ],
+  [
+   430.8,
+   "Anthropic? There are way better options"
+  ],
+  [
+   433.0,
+   "such as Miniax and ZAI, which are way"
+  ],
+  [
+   436.0,
+   "cheaper, but just as capable as GPT or"
+  ],
+  [
+   439.1,
+   "CLA. So, I'm going to choose ZAI for"
+  ],
+  [
+   441.8,
+   "this one. So, let's press enter. And"
+  ],
+  [
+   443.8,
+   "here, it's going to prompt me to use a"
+  ],
+  [
+   445.6,
+   "ZAI API key. By the way, here's a quick"
+  ],
+  [
+   448.1,
+   "comparison. If you look at the"
+  ],
+  [
+   449.4,
+   "performance of ZAI's GLM 4.7, it's"
+  ],
+  [
+   452.8,
+   "pretty much on par with Anthropic's best"
+  ],
+  [
+   455.4,
+   "and largest model, Claude Opus 4.5. But"
+  ],
+  [
+   458.3,
+   "get this, it only costs $8 for 3 months."
+  ],
+  [
+   462.6,
+   "Keep this number in mind. If you look at"
+  ],
+  [
+   464.3,
+   "Anthropic's paid plans, the lowest one"
+  ],
+  [
+   466.7,
+   "costs $17 per month. Plus, it's really"
+  ],
+  [
+   469.8,
+   "easy to hit rate limits. So, honestly,"
+  ],
+  [
+   472.2,
+   "everyone who's telling you to use Cloud"
+  ],
+  [
+   473.5,
+   "Opus for the AI model provider for"
+  ],
+  [
+   475.4,
+   "Cloudbot, they are ripping you off. I"
+  ],
+  [
+   477.8,
+   "mean, ZAI just has a much better deal"
+  ],
+  [
+   479.7,
+   "and it's just as performant. Anyways,"
+  ],
+  [
+   482.2,
+   "once you subscribe to a ZAI plan, you"
+  ],
+  [
+   485.5,
+   "can then proceed to create a new API"
+  ],
+  [
+   488.5,
+   "key. So, let's create a new API key."
+  ],
+  [
+   491.0,
+   "Let's call this plaude and then press"
+  ],
+  [
+   493.0,
+   "confirm. Don't share this key with"
+  ],
+  [
+   495.0,
+   "anyone. I'm going to delete this after I"
+  ],
+  [
+   497.1,
+   "publish the video. Anyways, you can then"
+  ],
+  [
+   498.9,
+   "copy this API key and then back to your"
+  ],
+  [
+   502.0,
+   "AWS server terminal. here when it asks"
+  ],
+  [
+   504.8,
+   "you to input your ZAI API key. Let's"
+  ],
+  [
+   508.1,
+   "press enter. And then again to paste it"
+  ],
+  [
+   509.8,
+   "in, you need to press control shift and"
+  ],
+  [
+   511.8,
+   "V. So let's do that and then press"
+  ],
+  [
+   513.5,
+   "enter. And then here's where you can"
+  ],
+  [
+   515.1,
+   "select the model that you want to use."
+  ],
+  [
+   517.4,
+   "It's recommended to use the latest and"
+  ],
+  [
+   519.3,
+   "best model GLM 4.7. So let's press"
+  ],
+  [
+   522.2,
+   "enter. And then here is where we can"
+  ],
+  [
+   524.4,
+   "select the channel that we want to use"
+  ],
+  [
+   527.0,
+   "to talk to Cloudbot. There are a ton of"
+  ],
+  [
+   529.3,
+   "options you can choose from such as"
+  ],
+  [
+   530.6,
+   "Telegram, WhatsApp, Discord, Google"
+  ],
+  [
+   533.1,
+   "Chat, Slack, Signal, iMessage, Noster,"
+  ],
+  [
+   536.2,
+   "etc. But I'm going to show you Telegram"
+  ],
+  [
+   538.1,
+   "for this tutorial. So, let's press"
+  ],
+  [
+   539.9,
+   "enter. And then afterwards, here are the"
+  ],
+  [
+   542.2,
+   "instructions. We need to open up"
+  ],
+  [
+   543.8,
+   "Telegram and then start a chat with bot"
+  ],
+  [
+   546.2,
+   "father. So, I'm going to search for"
+  ],
+  [
+   548.3,
+   "atbot"
+  ],
+  [
+   549.8,
+   "father and then let's choose this one"
+  ],
+  [
+   552.0,
+   "and then press start. Now, going back to"
+  ],
+  [
+   554.2,
+   "the instructions here, I need to run /"
+  ],
+  [
+   557.0,
+   "newbot. So, let me type this in really"
+  ],
+  [
+   559.3,
+   "quickly. /ash newbot and then press"
+  ],
+  [
+   561.5,
+   "enter. And then here I need to choose a"
+  ],
+  [
+   563.4,
+   "name for my bot. So, let's call this"
+  ],
+  [
+   565.9,
+   "lobby. And then I also need to pick a"
+  ],
+  [
+   568.4,
+   "username. So, let's do like lobby the"
+  ],
+  [
+   571.7,
+   "lobster bot. Notice that it must end in"
+  ],
+  [
+   574.9,
+   "bot. So, let's see if this works."
+  ],
+  [
+   576.6,
+   "Unfortunately, this is already taken."
+  ],
+  [
+   578.6,
+   "So, I need to enter another name. Let's"
+  ],
+  [
+   580.6,
+   "try something like lobby AIS test bot"
+  ],
+  [
+   584.2,
+   "and then press enter. So, that works."
+  ],
+  [
+   586.1,
+   "And then next it proceeds to give me"
+  ],
+  [
+   588.4,
+   "this token. So I can just click on this"
+  ],
+  [
+   590.6,
+   "to copy the token. And then back to my"
+  ],
+  [
+   593.0,
+   "AWS server. Let me paste this in by"
+  ],
+  [
+   595.2,
+   "pressing control shift and V and then"
+  ],
+  [
+   597.4,
+   "press enter. And then next it's going to"
+  ],
+  [
+   599.2,
+   "ask me to configure skills. So you can"
+  ],
+  [
+   601.5,
+   "choose to click yes if you want. Show"
+  ],
+  [
+   603.8,
+   "Hebrew install command. Let's choose"
+  ],
+  [
+   605.8,
+   "yes. For the preferred node manager I'm"
+  ],
+  [
+   607.9,
+   "just going to choose npm. And then here"
+  ],
+  [
+   610.3,
+   "is where you can install some of these"
+  ],
+  [
+   612.0,
+   "skills. For example, we have GOG over"
+  ],
+  [
+   614.2,
+   "here, which helps you connect to Gmail"
+  ],
+  [
+   616.5,
+   "and Calendar, Google Drive, etc. I don't"
+  ],
+  [
+   618.8,
+   "actually recommend this, which I'll talk"
+  ],
+  [
+   620.1,
+   "about in a second. But then we also have"
+  ],
+  [
+   622.0,
+   "this skill, which allows you to use"
+  ],
+  [
+   623.4,
+   "NanoPanana Pro. This skill, which allows"
+  ],
+  [
+   625.8,
+   "you to use Obsidian, this one, which"
+  ],
+  [
+   627.8,
+   "allows you to use OpenAI's Whisper for"
+  ],
+  [
+   630.1,
+   "Transcription, etc., etc. Anyways, for"
+  ],
+  [
+   632.7,
+   "the sake of this tutorial, let's just"
+  ],
+  [
+   634.4,
+   "skip this for now. So, I'm going to"
+  ],
+  [
+   637.0,
+   "press space here to check this box and"
+  ],
+  [
+   639.8,
+   "then press enter. And then it's going to"
+  ],
+  [
+   641.5,
+   "ask me if I want to set the API keys for"
+  ],
+  [
+   643.9,
+   "these additional platforms like Google"
+  ],
+  [
+   645.7,
+   "Places, which I will select no. No. And"
+  ],
+  [
+   648.5,
+   "then Gemini API key for Nano Banana Pro."
+  ],
+  [
+   651.2,
+   "Let's just set this to no for now. Open"
+  ],
+  [
+   653.2,
+   "AI API key for OpenAI image gen. Again,"
+  ],
+  [
+   656.2,
+   "I'm just going to select no for all of"
+  ],
+  [
+   657.8,
+   "these. Enable hooks. Let's also select"
+  ],
+  [
+   661.0,
+   "skip for now and then press enter. And"
+  ],
+  [
+   662.9,
+   "then afterwards, it's going to hatch the"
+  ],
+  [
+   665.0,
+   "TUI or basically start Cloudbot on the"
+  ],
+  [
+   668.0,
+   "server. So let's press enter and see"
+  ],
+  [
+   670.6,
+   "what happens next. All right. Then it"
+  ],
+  [
+   672.3,
+   "proceeds to ask me what should you call"
+  ],
+  [
+   674.5,
+   "me. I'm also curious to know who I'm"
+  ],
+  [
+   676.6,
+   "working with. So let's write you are"
+  ],
+  [
+   678.7,
+   "called lobby. Lobby the lobster and I am"
+  ],
+  [
+   682.0,
+   "called Bob. And then it asks what"
+  ],
+  [
+   683.8,
+   "creature am I? So let's write you are my"
+  ],
+  [
+   686.0,
+   "smart executive assistant. And that's"
+  ],
+  [
+   688.3,
+   "pretty much it. So you'll need to keep"
+  ],
+  [
+   690.9,
+   "this terminal on to run lobby the"
+  ],
+  [
+   693.3,
+   "lobster. Again, this AI basically runs"
+  ],
+  [
+   696.0,
+   "24/7 as long as you keep the server on."
+  ],
+  [
+   698.6,
+   "And you can ping it anytime via Telegram"
+  ],
+  [
+   700.5,
+   "or WhatsApp to ask it to do stuff. So,"
+  ],
+  [
+   702.9,
+   "next going back to our Telegram, notice"
+  ],
+  [
+   705.2,
+   "that here it has given me a link to"
+  ],
+  [
+   707.7,
+   "where I can chat with my Cloudbot. So,"
+  ],
+  [
+   709.8,
+   "let's click on this link, which will"
+  ],
+  [
+   711.4,
+   "start a new chat. Let's press start. And"
+  ],
+  [
+   714.2,
+   "for the first time we press start, we"
+  ],
+  [
+   715.8,
+   "need to actually input this pairing"
+  ],
+  [
+   717.4,
+   "code. And we need to type it in like"
+  ],
+  [
+   719.4,
+   "this. So, it's going to be Clawbot"
+  ],
+  [
+   721.0,
+   "pairing and then approved Telegram. And"
+  ],
+  [
+   722.9,
+   "then we need to add the parent code over"
+  ],
+  [
+   725.7,
+   "here. So let me copy this line. And note"
+  ],
+  [
+   728.8,
+   "that over here I'm within a chat with my"
+  ],
+  [
+   731.7,
+   "clawbot. I'm not like outside. So what I"
+  ],
+  [
+   734.4,
+   "actually need to do is if I want to"
+  ],
+  [
+   736.5,
+   "preserve this chat back in my AWS"
+  ],
+  [
+   739.0,
+   "instances dashboard, I need to connect"
+  ],
+  [
+   741.5,
+   "to a new instance. So let's click on"
+  ],
+  [
+   743.6,
+   "connect and then connect again. So this"
+  ],
+  [
+   746.2,
+   "is going to open up another terminal."
+  ],
+  [
+   747.9,
+   "And here is where I can paste in the"
+  ],
+  [
+   750.5,
+   "command to pair my Cloudbot with my"
+  ],
+  [
+   753.4,
+   "Telegram. So, let's press enter and wait"
+  ],
+  [
+   755.8,
+   "for this to complete. All right."
+  ],
+  [
+   757.7,
+   "Afterwards, it should finish pairing."
+  ],
+  [
+   760.2,
+   "And now, if I type, hi, what's my name?"
+  ],
+  [
+   764.1,
+   "It should respond to me. And here we go."
+  ],
+  [
+   766.1,
+   "It responds, Bob. And that's pretty much"
+  ],
+  [
+   768.2,
+   "it. You can now talk to your Lobster bot"
+  ],
+  [
+   770.8,
+   "anytime on Telegram as long as you have"
+  ],
+  [
+   773.4,
+   "this instance open on your AWS server."
+  ],
+  [
+   776.2,
+   "I've been covering a lot of AI image and"
+  ],
+  [
+   778.8,
+   "video tools lately. And one thing that"
+  ],
+  [
+   780.9,
+   "has always been missing is real motion"
+  ],
+  [
+   783.1,
+   "design with actual control, but"
+  ],
+  [
+   785.5,
+   "Higsfield, the sponsor of this video, is"
+  ],
+  [
+   787.7,
+   "launching a gamecher technically called"
+  ],
+  [
+   790.2,
+   "Higsfield Vibe Motion. And here's how it"
+  ],
+  [
+   792.9,
+   "works. You start with a prompt and you"
+  ],
+  [
+   794.8,
+   "can optionally add a reference image or"
+  ],
+  [
+   797.0,
+   "video. And Higsfield then generates a"
+  ],
+  [
+   799.3,
+   "professional polished motion design"
+  ],
+  [
+   801.5,
+   "right away. It's kind of like vibe"
+  ],
+  [
+   803.3,
+   "coding, but instead of coding an app,"
+  ],
+  [
+   805.2,
+   "you're making a video. And here's my"
+  ],
+  [
+   807.2,
+   "favorite part. Instead of exporting and"
+  ],
+  [
+   809.3,
+   "starting over, you can iterate"
+  ],
+  [
+   810.9,
+   "instantly. Simply prompted to adjust the"
+  ],
+  [
+   813.1,
+   "timing, motion intensity, layout,"
+  ],
+  [
+   815.2,
+   "behavior, topography, and more. You can"
+  ],
+  [
+   817.9,
+   "also upload your logo or brand kit for"
+  ],
+  [
+   820.2,
+   "your generations to align with your"
+  ],
+  [
+   822.0,
+   "branding. This is perfect for making"
+  ],
+  [
+   823.7,
+   "promotional content. Motion design is"
+  ],
+  [
+   825.7,
+   "usually the slowest and most expensive"
+  ],
+  [
+   828.0,
+   "part of the creative process, but this"
+  ],
+  [
+   830.2,
+   "new feature makes it a breeze. Higsfield"
+  ],
+  [
+   832.9,
+   "is also integrating Claude from"
+  ],
+  [
+   834.6,
+   "Enthropic under the hood. So, these"
+  ],
+  [
+   836.7,
+   "workflows are becoming even more agentic"
+  ],
+  [
+   838.9,
+   "and powerful. This is dropping very"
+  ],
+  [
+   840.9,
+   "soon, so hit the link in the description"
+  ],
+  [
+   842.6,
+   "below to explore Higsfield and be the"
+  ],
+  [
+   844.8,
+   "first in line when Higsfield Vibe Motion"
+  ],
+  [
+   847.4,
+   "goes live. Now, by itself, Claudebot"
+  ],
+  [
+   850.6,
+   "can't actually do much. In fact, it"
+  ],
+  [
+   852.5,
+   "doesn't even have internet access yet."
+  ],
+  [
+   854.4,
+   "For example, if you get it to summarize"
+  ],
+  [
+   856.2,
+   "the top three AI news today, for"
+  ],
+  [
+   858.0,
+   "example, you can see that web search is"
+  ],
+  [
+   860.2,
+   "disabled and most of the major AI news"
+  ],
+  [
+   862.7,
+   "sites actually have strong antibot"
+  ],
+  [
+   865.1,
+   "measures. So, you actually need to do"
+  ],
+  [
+   866.9,
+   "some additional steps to enable web"
+  ],
+  [
+   869.0,
+   "search. So, actually what we need to do"
+  ],
+  [
+   871.1,
+   "is back to our terminal which is outside"
+  ],
+  [
+   874.1,
+   "the cloudbot chat. Again, if you don't"
+  ],
+  [
+   876.3,
+   "have this terminal, then you can go back"
+  ],
+  [
+   878.0,
+   "to your E2 instance and then click on"
+  ],
+  [
+   880.2,
+   "connect and then connect again. Anyways,"
+  ],
+  [
+   882.2,
+   "back here, you need to paste in this"
+  ],
+  [
+   884.2,
+   "line, which I will add in the"
+  ],
+  [
+   886.0,
+   "description below. So, you can just copy"
+  ],
+  [
+   887.5,
+   "and paste it. But it's basically"
+  ],
+  [
+   888.6,
+   "cloudbot configure- section and then"
+  ],
+  [
+   891.2,
+   "web. And then let's press enter. And"
+  ],
+  [
+   893.3,
+   "yes, this is going to run locally on"
+  ],
+  [
+   895.5,
+   "this machine. Yes, let's enable web"
+  ],
+  [
+   897.9,
+   "search by brave search. So, let's press"
+  ],
+  [
+   899.8,
+   "yes. And then here is where we need to"
+  ],
+  [
+   901.8,
+   "enter a brave search API key. So, here"
+  ],
+  [
+   904.2,
+   "is where all the other AI influencers"
+  ],
+  [
+   906.6,
+   "again omit this super important step."
+  ],
+  [
+   909.0,
+   "You actually need to sign up for a Brave"
+  ],
+  [
+   911.7,
+   "API account, and it is free. You get"
+  ],
+  [
+   914.2,
+   "2,000 queries per month, but you do need"
+  ],
+  [
+   916.3,
+   "to sign up and get an API key to"
+  ],
+  [
+   918.6,
+   "actually give your lobster internet"
+  ],
+  [
+   920.7,
+   "access. So, let's click on sign up. And"
+  ],
+  [
+   922.8,
+   "then afterwards, you should see this"
+  ],
+  [
+   924.4,
+   "dashboard. So, we'll need to click on"
+  ],
+  [
+   926.1,
+   "API keys. And then, if it's your first"
+  ],
+  [
+   928.3,
+   "time, you need to click on see plans."
+  ],
+  [
+   930.0,
+   "And again here, even on the free plan,"
+  ],
+  [
+   932.1,
+   "you need to click on subscribe and then"
+  ],
+  [
+   934.1,
+   "enter your payment details for this to"
+  ],
+  [
+   936.1,
+   "work. So there's actually a ton of steps"
+  ],
+  [
+   938.5,
+   "involved here. Let me first enter my"
+  ],
+  [
+   940.9,
+   "credit card information. All right."
+  ],
+  [
+   942.6,
+   "After you have successfully subscribed"
+  ],
+  [
+   944.3,
+   "for the free plan, then you can go to"
+  ],
+  [
+   946.2,
+   "API keys and then click on add API key"
+  ],
+  [
+   949.0,
+   "over here. And then here, let's call"
+  ],
+  [
+   950.9,
+   "this claude. And then yes, I'm going to"
+  ],
+  [
+   953.2,
+   "use the free subscription. And then"
+  ],
+  [
+   954.7,
+   "press add. Now again, this is really"
+  ],
+  [
+   956.6,
+   "important. Note that the free plan only"
+  ],
+  [
+   958.5,
+   "has 2,000 requests per month. Anyways,"
+  ],
+  [
+   961.1,
+   "let's copy this API key. And then back"
+  ],
+  [
+   963.7,
+   "to our AWS terminal. Let's paste this"
+  ],
+  [
+   966.8,
+   "API key in over here. And then it's"
+  ],
+  [
+   969.0,
+   "going to ask me, should I enable web"
+  ],
+  [
+   971.0,
+   "fetch? Let's press yes. And you should"
+  ],
+  [
+   973.1,
+   "see configure complete and then this"
+  ],
+  [
+   974.8,
+   "line again with no error messages. And"
+  ],
+  [
+   976.8,
+   "that's how you can give Cloudbot"
+  ],
+  [
+   978.3,
+   "internet access. So back to my Telegram"
+  ],
+  [
+   980.9,
+   "chat, I can then ask it to use Brave web"
+  ],
+  [
+   983.7,
+   "search and summarize the top three AI"
+  ],
+  [
+   985.6,
+   "news today. and let's see what it gives"
+  ],
+  [
+   987.5,
+   "me. Perfect. So, here it gives me the"
+  ],
+  [
+   989.7,
+   "three top AI stories today. Now, of"
+  ],
+  [
+   991.8,
+   "course, there's a lot more stuff you can"
+  ],
+  [
+   993.2,
+   "do with Claudebot. So, next I'm going to"
+  ],
+  [
+   995.6,
+   "show you how to set up skills in"
+  ],
+  [
+   997.4,
+   "Claudebot. If you go to the homepage and"
+  ],
+  [
+   999.7,
+   "click on skills and plugins, there's"
+  ],
+  [
+   1001.5,
+   "this directory called Claude Hub. So, if"
+  ],
+  [
+   1003.9,
+   "you click on this, it basically lists a"
+  ],
+  [
+   1005.9,
+   "ton of skills that other people have"
+  ],
+  [
+   1007.8,
+   "created, which you can add to Claude Hub"
+  ],
+  [
+   1009.9,
+   "to get it to do certain things. For"
+  ],
+  [
+   1012.0,
+   "example, let's browse skills. And if I"
+  ],
+  [
+   1013.9,
+   "sort this by the most downloads, note"
+  ],
+  [
+   1015.8,
+   "that here we have this self-improving"
+  ],
+  [
+   1018.0,
+   "agent. So you can add this skill to your"
+  ],
+  [
+   1020.4,
+   "Cloudbot. And this basically helps it"
+  ],
+  [
+   1022.4,
+   "learn from its errors and what you"
+  ],
+  [
+   1023.9,
+   "prefer for continuous improvement. In"
+  ],
+  [
+   1026.2,
+   "addition, we have this WhatsApp CLI"
+  ],
+  [
+   1028.5,
+   "which allows you to basically connect"
+  ],
+  [
+   1030.2,
+   "Cloudbot to WhatsApp. We also have this"
+  ],
+  [
+   1032.2,
+   "agent browser which does headless"
+  ],
+  [
+   1034.2,
+   "browser automation. We also have this"
+  ],
+  [
+   1036.1,
+   "remind me skill which basically sends"
+  ],
+  [
+   1038.0,
+   "reminders to you by creating these chron"
+  ],
+  [
+   1040.2,
+   "jobs. We also have this home assistant"
+  ],
+  [
+   1042.2,
+   "which can help you, you know, control"
+  ],
+  [
+   1043.9,
+   "your smart plugs or lights or other"
+  ],
+  [
+   1045.8,
+   "smart home stuff. This bird skill is"
+  ],
+  [
+   1047.8,
+   "used to search for and post stuff on"
+  ],
+  [
+   1050.4,
+   "Twitter. We also have weather. We also"
+  ],
+  [
+   1052.2,
+   "have this one to connect to your GitHub,"
+  ],
+  [
+   1054.5,
+   "etc., etc. So, there are a ton of skills"
+  ],
+  [
+   1056.8,
+   "you can choose from, and you can also"
+  ],
+  [
+   1058.1,
+   "just prompt your lobster to create your"
+  ],
+  [
+   1060.1,
+   "own custom skill. Anyways, let's first"
+  ],
+  [
+   1062.1,
+   "go over how to set this up. So, down"
+  ],
+  [
+   1064.2,
+   "here, in order to install CloudHub, you"
+  ],
+  [
+   1066.6,
+   "just need to copy and paste this line."
+  ],
+  [
+   1068.4,
+   "So, let's copy this. And again in your"
+  ],
+  [
+   1070.4,
+   "AWS instance which does not have"
+  ],
+  [
+   1073.0,
+   "Cloudbot running. So it's this one, not"
+  ],
+  [
+   1075.8,
+   "this one. Simply paste this line in and"
+  ],
+  [
+   1077.8,
+   "then press enter. And it's going to"
+  ],
+  [
+   1079.7,
+   "proceed to download Cloud Hub. And"
+  ],
+  [
+   1081.6,
+   "that's all you need to do. Now let's go"
+  ],
+  [
+   1083.4,
+   "over a really quick one. Let's just add"
+  ],
+  [
+   1085.4,
+   "this remind me skill to our lobster so I"
+  ],
+  [
+   1088.6,
+   "can get it to set reminders for me. Now"
+  ],
+  [
+   1090.5,
+   "this time instead of me manually pasting"
+  ],
+  [
+   1092.7,
+   "in code in my terminal, I'm just going"
+  ],
+  [
+   1094.7,
+   "to prompt my lobster to do this for me"
+  ],
+  [
+   1097.5,
+   "via Telegram. So, I'm just going to"
+  ],
+  [
+   1099.0,
+   "write help me install this CloudHub"
+  ],
+  [
+   1103.0,
+   "skill remind me and then press enter."
+  ],
+  [
+   1106.2,
+   "And because I've given it internet"
+  ],
+  [
+   1107.8,
+   "access previously, if it doesn't know"
+  ],
+  [
+   1109.5,
+   "how to do this, it would autonomously"
+  ],
+  [
+   1111.3,
+   "search the web to figure out how to do"
+  ],
+  [
+   1113.2,
+   "this and also autonomously troubleshoot"
+  ],
+  [
+   1115.7,
+   "any errors that it hits. It's really"
+  ],
+  [
+   1117.5,
+   "easy. All right, so it took it like 3"
+  ],
+  [
+   1119.6,
+   "minutes, but afterwards, you can see the"
+  ],
+  [
+   1121.1,
+   "remind me skill is installed and"
+  ],
+  [
+   1123.1,
+   "configured. Really cool. So, right now"
+  ],
+  [
+   1125.1,
+   "it's 11:00 a.m. Just as a quick test,"
+  ],
+  [
+   1127.4,
+   "let's get it to create a daily reminder"
+  ],
+  [
+   1129.6,
+   "at 11:10 a.m. PST for me to touch grass."
+  ],
+  [
+   1134.2,
+   "Message me on Telegram. So, let's press"
+  ],
+  [
+   1136.2,
+   "enter. And you can see it's kind of like"
+  ],
+  [
+   1138.2,
+   "your personal assistant or secretary."
+  ],
+  [
+   1140.2,
+   "You can just ask it to remind you to do"
+  ],
+  [
+   1141.8,
+   "certain tasks every day. Now, this is"
+  ],
+  [
+   1143.7,
+   "just a really quick and easy example,"
+  ],
+  [
+   1145.1,
+   "but you can also get it to send you a"
+  ],
+  [
+   1147.5,
+   "summary of, you know, the top AI news"
+  ],
+  [
+   1149.6,
+   "every morning at 8 a.m. Or you can also"
+  ],
+  [
+   1151.9,
+   "connect it to Gmail, which I don't"
+  ],
+  [
+   1153.5,
+   "recommend, which I'll talk about in a"
+  ],
+  [
+   1154.7,
+   "second. But if you do that, you can also"
+  ],
+  [
+   1156.6,
+   "just ask it to summarize all your unread"
+  ],
+  [
+   1158.9,
+   "messages and draft responses for all of"
+  ],
+  [
+   1161.0,
+   "them every morning, right when you wake"
+  ],
+  [
+   1162.9,
+   "up. So, it can help you automate a ton"
+  ],
+  [
+   1165.4,
+   "of repetitive stuff, which would"
+  ],
+  [
+   1166.8,
+   "otherwise take you a few hours every"
+  ],
+  [
+   1168.8,
+   "day. All right, so here it says done."
+  ],
+  [
+   1171.0,
+   "Your daily reminder is set. It's going"
+  ],
+  [
+   1173.0,
+   "to remind me to touch grass at 11:10"
+  ],
+  [
+   1175.8,
+   "a.m. on Telegram. And the next run is in"
+  ],
+  [
+   1178.5,
+   "about 4 minutes. Right now, it's 11:07."
+  ],
+  [
+   1181.4,
+   "So, let's see what happens at 11:10. And"
+  ],
+  [
+   1184.6,
+   "look at this. It also noticed it was"
+  ],
+  [
+   1186.4,
+   "using the wrong CLI path and parameters."
+  ],
+  [
+   1188.4,
+   "So, it just automatically corrected"
+  ],
+  [
+   1190.2,
+   "itself. Pretty crazy. All right. And as"
+  ],
+  [
+   1192.8,
+   "you can see, it's now 11:10 and it has"
+  ],
+  [
+   1195.2,
+   "sent me a reminder to touch grass. Very"
+  ],
+  [
+   1197.8,
+   "cool. Now, those were some quick"
+  ],
+  [
+   1199.3,
+   "examples. Let me know in the comments if"
+  ],
+  [
+   1201.0,
+   "you are impressed or not. not so"
+  ],
+  [
+   1202.5,
+   "impressed by it so far. It's basically a"
+  ],
+  [
+   1204.3,
+   "chatbot which can run 24/7 and you can"
+  ],
+  [
+   1206.6,
+   "ping at any time to do anything or it"
+  ],
+  [
+   1208.5,
+   "can also automate a ton of tasks for"
+  ],
+  [
+   1210.2,
+   "you. All right. Now, there are a few"
+  ],
+  [
+   1212.2,
+   "additional things that you have to be"
+  ],
+  [
+   1214.4,
+   "aware of whenever you install any skill"
+  ],
+  [
+   1217.8,
+   "or download anything from the web or"
+  ],
+  [
+   1219.9,
+   "basically whenever you get Cloudbot to"
+  ],
+  [
+   1222.2,
+   "change some settings or configurations."
+  ],
+  [
+   1224.2,
+   "Now again to run these commands, you"
+  ],
+  [
+   1225.8,
+   "can't run it in your existing server"
+  ],
+  [
+   1228.1,
+   "with Claudebot open. So let's open up a"
+  ],
+  [
+   1230.7,
+   "new terminal by setting up another"
+  ],
+  [
+   1232.3,
+   "connection with our E2 instance. So"
+  ],
+  [
+   1234.4,
+   "let's press connect and then connect."
+  ],
+  [
+   1236.4,
+   "All right. Now the first line you should"
+  ],
+  [
+   1237.8,
+   "be familiar with is claudebot docker."
+  ],
+  [
+   1240.3,
+   "This is a maintenance function which is"
+  ],
+  [
+   1242.5,
+   "used to verify the bot's health and"
+  ],
+  [
+   1244.3,
+   "configuration. It makes sure nothing is"
+  ],
+  [
+   1246.2,
+   "broken and you're not subject to any"
+  ],
+  [
+   1247.9,
+   "vulnerabilities. It's highly recommended"
+  ],
+  [
+   1249.9,
+   "that you run this command after any"
+  ],
+  [
+   1251.9,
+   "configuration changes to ensure that you"
+  ],
+  [
+   1254.5,
+   "know your setup remains stable and"
+  ],
+  [
+   1256.2,
+   "secure. For example, here you can see"
+  ],
+  [
+   1258.1,
+   "that it has not found any channel"
+  ],
+  [
+   1260.2,
+   "security warnings. It has found some"
+  ],
+  [
+   1262.2,
+   "missing requirements, etc., etc. And if"
+  ],
+  [
+   1265.1,
+   "you do receive some errors or warnings,"
+  ],
+  [
+   1266.9,
+   "well, you can just run this command"
+  ],
+  [
+   1269.0,
+   "cloudbot doctor-fix to basically"
+  ],
+  [
+   1271.8,
+   "automatically fix it for you. Another"
+  ],
+  [
+   1273.8,
+   "really important function that you need"
+  ],
+  [
+   1275.7,
+   "to use, especially when you install any"
+  ],
+  [
+   1278.1,
+   "external stuff, is cloudbot security"
+  ],
+  [
+   1281.4,
+   "audit. And like the name implies, this"
+  ],
+  [
+   1284.2,
+   "command basically scans your instance"
+  ],
+  [
+   1286.3,
+   "for any critical vulnerabilities. This"
+  ],
+  [
+   1288.9,
+   "is super important and make sure you do"
+  ],
+  [
+   1290.9,
+   "this because a ton of non-technical"
+  ],
+  [
+   1293.0,
+   "users have been found just running"
+  ],
+  [
+   1295.0,
+   "Claudebot on the open internet without"
+  ],
+  [
+   1297.2,
+   "any authentication and this means"
+  ],
+  [
+   1299.0,
+   "they've potentially exposed their API"
+  ],
+  [
+   1301.4,
+   "keys, exposed their email access or even"
+  ],
+  [
+   1304.1,
+   "access to their local system files. So"
+  ],
+  [
+   1307.2,
+   "make sure you run this step. And as you"
+  ],
+  [
+   1309.0,
+   "can see here, we see zero critical"
+  ],
+  [
+   1311.6,
+   "security vulnerabilities, which is"
+  ],
+  [
+   1313.6,
+   "great. We do see two warnings. So if you"
+  ],
+  [
+   1316.2,
+   "want to fix this, you can just like copy"
+  ],
+  [
+   1317.9,
+   "this message into your Telegram chatbot"
+  ],
+  [
+   1320.0,
+   "and it would fix it for you. Both these"
+  ],
+  [
+   1321.8,
+   "functions, Cloudbot Security audit and"
+  ],
+  [
+   1324.1,
+   "Cloudbot Doctor, are super important. So"
+  ],
+  [
+   1326.8,
+   "make sure you run this regularly if you"
+  ],
+  [
+   1328.7,
+   "do plan to use Cloudbot. All right. Now,"
+  ],
+  [
+   1330.7,
+   "here's the thing that pretty much no AI"
+  ],
+  [
+   1332.6,
+   "influencer out there talks about, which"
+  ],
+  [
+   1334.7,
+   "is the security and privacy"
+  ],
+  [
+   1336.8,
+   "vulnerabilities of this system. First of"
+  ],
+  [
+   1339.2,
+   "all, when you link your Gmail or Google"
+  ],
+  [
+   1341.4,
+   "Drive to Cloudbot, you're essentially"
+  ],
+  [
+   1343.7,
+   "giving the AI model permissions to read"
+  ],
+  [
+   1346.2,
+   "or edit whatever you have. So, there's a"
+  ],
+  [
+   1348.5,
+   "small but nonzero chance that it could"
+  ],
+  [
+   1350.5,
+   "mess things up or randomly send emails"
+  ],
+  [
+   1352.6,
+   "or even delete all your records. And if"
+  ],
+  [
+   1354.8,
+   "it reads or opens an email with a prompt"
+  ],
+  [
+   1357.4,
+   "injection hack. In other words, if"
+  ],
+  [
+   1359.1,
+   "there's a secret prompt that's hidden in"
+  ],
+  [
+   1361.0,
+   "the email that can steer your AI model"
+  ],
+  [
+   1363.2,
+   "in the wrong direction, this could be"
+  ],
+  [
+   1365.0,
+   "really bad for you. Again, the chance is"
+  ],
+  [
+   1367.0,
+   "low, but it's not impossible. So, if you"
+  ],
+  [
+   1369.3,
+   "do link it to your Gmail, keep this in"
+  ],
+  [
+   1371.5,
+   "mind. And that's why in this video, I"
+  ],
+  [
+   1373.7,
+   "did not show you how to link it to"
+  ],
+  [
+   1375.0,
+   "Gmail. I actually would not recommend"
+  ],
+  [
+   1377.0,
+   "you link it to any email because prompt"
+  ],
+  [
+   1379.1,
+   "injection attacks by email are on the"
+  ],
+  [
+   1381.3,
+   "rise. Now, in this video, I showed you"
+  ],
+  [
+   1383.3,
+   "how to set up Cloudbot on an AWS virtual"
+  ],
+  [
+   1386.6,
+   "server, which is basically just an empty"
+  ],
+  [
+   1388.6,
+   "machine. You could set this up on your"
+  ],
+  [
+   1390.6,
+   "computer and give it what they call full"
+  ],
+  [
+   1392.8,
+   "system access. But again, I highly"
+  ],
+  [
+   1395.3,
+   "recommend against this because if you"
+  ],
+  [
+   1397.5,
+   "just install CloudBot locally on your"
+  ],
+  [
+   1400.1,
+   "computer without any restrictions,"
+  ],
+  [
+   1402.1,
+   "without putting it in a sandbox"
+  ],
+  [
+   1403.7,
+   "environment, it potentially has access"
+  ],
+  [
+   1405.5,
+   "to all your files and folders on your"
+  ],
+  [
+   1407.5,
+   "computer. the AI model could potentially"
+  ],
+  [
+   1409.6,
+   "go rogue and mess up your files or even"
+  ],
+  [
+   1412.6,
+   "potentially delete everything. The"
+  ],
+  [
+   1414.2,
+   "chance is low, but it's not impossible."
+  ],
+  [
+   1416.2,
+   "So, keep that in mind. If you do end up"
+  ],
+  [
+   1418.9,
+   "installing Claudebot on your machine,"
+  ],
+  [
+   1421.1,
+   "make sure to put it in an isolated"
+  ],
+  [
+   1423.1,
+   "sandbox environment or add some"
+  ],
+  [
+   1425.4,
+   "restrictions. Here's another thing to"
+  ],
+  [
+   1427.3,
+   "keep in mind. If you're using one of"
+  ],
+  [
+   1428.6,
+   "these external AI providers, whether"
+  ],
+  [
+   1430.6,
+   "it's OpenAI or Enthropic or Miniax, GLM,"
+  ],
+  [
+   1433.9,
+   "etc., All your prompts and chat history"
+  ],
+  [
+   1436.1,
+   "are sent to their servers. This is not"
+  ],
+  [
+   1438.2,
+   "exactly private. Even though CloudBot,"
+  ],
+  [
+   1440.1,
+   "which is just a framework on top of"
+  ],
+  [
+   1441.9,
+   "this, is open source and it's running"
+  ],
+  [
+   1443.9,
+   "locally on your server or on your"
+  ],
+  [
+   1446.0,
+   "computer. Whenever you send chats"
+  ],
+  [
+   1448.2,
+   "through to the AI model to process, all"
+  ],
+  [
+   1450.6,
+   "your information is basically sent to"
+  ],
+  [
+   1452.0,
+   "their servers. It's not private at all."
+  ],
+  [
+   1454.2,
+   "And there are claims of, you know,"
+  ],
+  [
+   1455.4,
+   "Enthropic automatically reporting people"
+  ],
+  [
+   1457.3,
+   "to the FBI if it detects anything sus in"
+  ],
+  [
+   1459.8,
+   "their chats. So keep that in mind. any"
+  ],
+  [
+   1462.1,
+   "data you send through to an AI model"
+  ],
+  [
+   1464.0,
+   "from an external provider is not private"
+  ],
+  [
+   1466.5,
+   "and secure. The only solution is to run"
+  ],
+  [
+   1469.4,
+   "a local model on your computer instead."
+  ],
+  [
+   1471.8,
+   "Now, fortunately, there's a really easy"
+  ],
+  [
+   1473.4,
+   "solution to this, which is to use Olama"
+  ],
+  [
+   1476.2,
+   "to download a smaller but local model"
+  ],
+  [
+   1478.5,
+   "like Quen or Gemma or Llama. For"
+  ],
+  [
+   1480.6,
+   "example, Quen 34B is only like 2.5 GB."
+  ],
+  [
+   1484.6,
+   "So, you can easily run this on your"
+  ],
+  [
+   1487.0,
+   "local device with like 4 GB of VRAM. And"
+  ],
+  [
+   1489.8,
+   "the really nice thing about Cloudbot is"
+  ],
+  [
+   1492.1,
+   "you don't actually need to manually set"
+  ],
+  [
+   1494.3,
+   "this up yourself. Once you set up"
+  ],
+  [
+   1495.8,
+   "Cladbot, you can just copy and paste"
+  ],
+  [
+   1497.7,
+   "this URL. And assuming you're running"
+  ],
+  [
+   1499.4,
+   "this on your local computer, well, you"
+  ],
+  [
+   1501.1,
+   "can just tell it to set up Olama and add"
+  ],
+  [
+   1504.8,
+   "Quen 34B and then just give it a link"
+  ],
+  [
+   1507.8,
+   "and it would autonomously do the entire"
+  ],
+  [
+   1509.9,
+   "setup for you and verify that everything"
+  ],
+  [
+   1511.8,
+   "works. If you want true data privacy,"
+  ],
+  [
+   1514.7,
+   "this is the only option. Once you send"
+  ],
+  [
+   1517.1,
+   "your prompts to an external provider,"
+  ],
+  [
+   1519.7,
+   "it's not exactly private. They"
+  ],
+  [
+   1521.4,
+   "potentially have access to your"
+  ],
+  [
+   1522.6,
+   "information. Now, that sums up how you"
+  ],
+  [
+   1524.4,
+   "can set up the basic stuff for Clawbot."
+  ],
+  [
+   1527.4,
+   "Notice that I had to go through a ton of"
+  ],
+  [
+   1530.2,
+   "different technical steps. All these"
+  ],
+  [
+   1532.4,
+   "influencers say you can just set it up"
+  ],
+  [
+   1534.2,
+   "in a few minutes. This is not correct."
+  ],
+  [
+   1536.2,
+   "There's a ton of things you need to do."
+  ],
+  [
+   1537.4,
+   "You need to go through a ton of"
+  ],
+  [
+   1539.0,
+   "platforms and enter your payment details"
+  ],
+  [
+   1541.3,
+   "and get API keys. It's not as simple as"
+  ],
+  [
+   1544.0,
+   "you might think. That being said, it is"
+  ],
+  [
+   1545.9,
+   "really useful if you want to like just"
+  ],
+  [
+   1548.2,
+   "ping an AI chatbot on Telegram or"
+  ],
+  [
+   1550.2,
+   "whatever to help you do research or send"
+  ],
+  [
+   1552.6,
+   "you daily reminders on certain things or"
+  ],
+  [
+   1554.6,
+   "help automate tasks. Next, you might be"
+  ],
+  [
+   1557.0,
+   "wondering, well, aren't there some"
+  ],
+  [
+   1558.6,
+   "existing options? Why is this lobster"
+  ],
+  [
+   1561.6,
+   "going so viral? What about Claude Code"
+  ],
+  [
+   1563.8,
+   "or Claude Co-work or, you know, other AI"
+  ],
+  [
+   1566.4,
+   "agents like GenSpark or Manis? Can't"
+  ],
+  [
+   1568.5,
+   "they do this already? And here's why I"
+  ],
+  [
+   1570.5,
+   "think Claudebot, while this is a really"
+  ],
+  [
+   1572.7,
+   "useful tool, it's free and open source,"
+  ],
+  [
+   1574.6,
+   "the community is awesome, it's currently"
+  ],
+  [
+   1576.6,
+   "way too overhyped. People seem to be"
+  ],
+  [
+   1578.8,
+   "shocked that Claudebot can do all this"
+  ],
+  [
+   1580.9,
+   "stuff. Well, actually, we already have"
+  ],
+  [
+   1582.8,
+   "existing options. For example, if you"
+  ],
+  [
+   1584.6,
+   "want to automate posts on X or other"
+  ],
+  [
+   1586.8,
+   "social media platforms by first doing"
+  ],
+  [
+   1588.6,
+   "web research and then plugging it"
+  ],
+  [
+   1590.4,
+   "through an AI to write out the post and"
+  ],
+  [
+   1593.0,
+   "then posting it on the social media"
+  ],
+  [
+   1594.7,
+   "platform. Well, N8N can already do this."
+  ],
+  [
+   1597.1,
+   "So, here's an example of a workflow that"
+  ],
+  [
+   1598.7,
+   "I used like last year. You can also get"
+  ],
+  [
+   1601.3,
+   "this to like regularly scrape the web"
+  ],
+  [
+   1604.2,
+   "for news and then run it through AI"
+  ],
+  [
+   1606.6,
+   "models to automatically write and post"
+  ],
+  [
+   1608.9,
+   "articles for you on your website. So,"
+  ],
+  [
+   1610.9,
+   "here's another sample workflow. And"
+  ],
+  [
+   1612.6,
+   "this, I believe, runs every day. Again,"
+  ],
+  [
+   1614.7,
+   "you can already do all of this stuff on"
+  ],
+  [
+   1616.4,
+   "NHM. Or if you really want to talk to an"
+  ],
+  [
+   1618.7,
+   "AI chatbot on Telegram or WhatsApp,"
+  ],
+  [
+   1621.1,
+   "well, you can also kind of connect"
+  ],
+  [
+   1623.1,
+   "Claude or any other agent to Telegram"
+  ],
+  [
+   1625.4,
+   "already. It does require some technical"
+  ],
+  [
+   1627.4,
+   "setup, but you can already do this. And"
+  ],
+  [
+   1629.8,
+   "if you want to connect an AI agent to"
+  ],
+  [
+   1632.2,
+   "your Gmail, well, the top agents out"
+  ],
+  [
+   1634.2,
+   "there like GenSpark or Manis already has"
+  ],
+  [
+   1636.7,
+   "these features built in. For example,"
+  ],
+  [
+   1638.6,
+   "GenSpark has this AI inbox where you can"
+  ],
+  [
+   1641.0,
+   "add your email account and then set up"
+  ],
+  [
+   1642.7,
+   "an AI agent to do stuff for you. Manis"
+  ],
+  [
+   1645.1,
+   "also allows you to connect their AI"
+  ],
+  [
+   1646.7,
+   "agent to Gmail, Calendar, Google Drive,"
+  ],
+  [
+   1649.1,
+   "and a ton of other platforms. So,"
+  ],
+  [
+   1651.0,
+   "Cloudbot is nothing revolutionary. like"
+  ],
+  [
+   1653.4,
+   "we already have a ton of these features"
+  ],
+  [
+   1655.5,
+   "before. Anyways, that sums up my honest"
+  ],
+  [
+   1658.1,
+   "review and tutorial on Cloudbot. It is"
+  ],
+  [
+   1661.0,
+   "very useful. It's open- source. This can"
+  ],
+  [
+   1663.2,
+   "run 24/7 on a server or device, and it"
+  ],
+  [
+   1666.2,
+   "can help you do a ton of stuff. However,"
+  ],
+  [
+   1668.2,
+   "that being said, it does require a ton"
+  ],
+  [
+   1670.2,
+   "of steps to set up. So, if you're not"
+  ],
+  [
+   1671.8,
+   "technical and you're not rigorous about"
+  ],
+  [
+   1673.9,
+   "the security details of your setup, it"
+  ],
+  [
+   1676.7,
+   "could be vulnerable to prompt injections"
+  ],
+  [
+   1679.0,
+   "or other types of hacks, which would"
+  ],
+  [
+   1680.8,
+   "give you a ton of headaches. Anyways,"
+  ],
+  [
+   1682.8,
+   "let me know in the comments what you"
+  ],
+  [
+   1684.0,
+   "think of this and if you have been"
+  ],
+  [
+   1686.0,
+   "playing around with Claudebot, what are"
+  ],
+  [
+   1688.4,
+   "some actually useful use cases that"
+  ],
+  [
+   1690.6,
+   "you've implemented with this? As always,"
+  ],
+  [
+   1693.0,
+   "I will be on the lookout for the top AI"
+  ],
+  [
+   1695.6,
+   "news and tools to share with you. So, if"
+  ],
+  [
+   1698.1,
+   "you enjoyed this video, remember to"
+  ],
+  [
+   1699.8,
+   "like, share, subscribe, and stay tuned"
+  ],
+  [
+   1702.0,
+   "for more content. Also, there's just so"
+  ],
+  [
+   1704.6,
+   "much happening in the world of AI every"
+  ],
+  [
+   1706.4,
+   "week, I can't possibly cover everything"
+  ],
+  [
+   1708.6,
+   "on my YouTube channel. So, to really"
+  ],
+  [
+   1711.1,
+   "stay uptodate with all that's going on"
+  ],
+  [
+   1713.4,
+   "in AI, be sure to subscribe to my free"
+  ],
+  [
+   1716.4,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1718.3,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1720.4,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1722.3,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "AWS free E2 server",
    "links": [
     "https://aws.amazon.com/"
    ],
-   "start": null,
-   "end": null,
+   "start": 41,
+   "end": 116,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Server and you can reach it via Telegram or WhatsApp or other chat apps. This is essentially Cloudbot. It potentially has access to your email or even your files on your computer. It doesn't just live in a browser tab which you'll close in 5 minutes. This is what makes it unique and different from other AI agents you've seen before. And I think that's what made it go viral in the past few days. And the really awesome thing about this is the code is free and open source. So for example, you can see the entire codebase on this GitHub and you can choose to link it to whichever AI model provider you want or whatever chatbot you want as well. Now, pretty much all these so-called AI influencers or channels are hyping this up like hell. They're saying, \"Oh my god, this is AGI. This is absolutely insane. This is the best AI I've ever used.\" And you can see the average search volume for the term Cloudbot has even surpassed Anthropics Claude code. The crazy thing is there are rumors that you need a Mac Mini to run a Cladbot, which is absolutely not true. But because of these so-called AI gurus or influencers saying this, a ton of people were like rushing to buy Mac minis. And you can see the search volume for Mac Mini has"
   },
   {
    "name": "Brave search API",
    "links": [
     "https://brave.com/search/api/"
    ],
-   "start": null,
-   "end": null,
+   "start": 91,
+   "end": 166,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Is the best AI I've ever used.\" And you can see the average search volume for the term Cloudbot has even surpassed Anthropics Claude code. The crazy thing is there are rumors that you need a Mac Mini to run a Cladbot, which is absolutely not true. But because of these so-called AI gurus or influencers saying this, a ton of people were like rushing to buy Mac minis. And you can see the search volume for Mac Mini has jumped up in the past 4 days according to Google Trends. I mean, everything is just really overhyped and there's so much misinformation everywhere. And that's why I made this video so you can get a realistic sense of what this actually can do for you. Now, what can you actually use this for? Let's first cut through the hype and clear things up. Clawbot ain't going to build you a unicorn startup overnight, but it does help you automate research or repetitive tasks that could potentially save you hours every day. Here are some practical examples. You can link it to Gmail and then ask it to summarize your unread messages and draft responses. Or you can connect it to your Google calendar and just prompt it to help you book a meeting with John next Tuesday at 2 p.m. And it'll actually check Google calendar for conflicts and then add the event or potentially even send you reminders. You"
   },
   {
    "name": "Clawdhub skills",
@@ -95,7 +3252,55 @@
    "start": 997,
    "end": 1210,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "If you go to the homepage and click on skills and plugins, there's this directory called Claude Hub. So, if you click on this, it basically lists a ton of skills that other people have created, which you can add to Claude Hub to get it to do certain things. For example, let's browse skills. And if I sort this by the most downloads, note that here we have this self-improving agent. So you can add this skill to your Cloudbot. And this basically helps it learn from its errors and what you prefer for continuous improvement. In addition, we have this WhatsApp CLI which allows you to basically connect Cloudbot to WhatsApp. We also have this agent browser which does headless browser automation. We also have this remind me skill which basically sends reminders to you by creating these chron jobs. We also have this home assistant which can help you, you know, control your smart plugs or lights or other smart home stuff. This bird skill is used to search for and post stuff on Twitter. We also have weather. We also have this one to connect to your GitHub, etc., etc. So, there are a ton of skills you can choose from, and you can also just prompt your lobster to create your own custom skill. Anyways, let's first go over how to set this up. So, down here, in order to install CloudHub, you just need to copy and paste this line. So, let's copy this. And again in your AWS instance which does not have Cloudbot running. So it's this one, not this one. Simply paste this line in and then press enter. And it's going to proceed to download Cloud Hub. And that's all you need to do. Now let's go over a really quick one. Let's just add this remind me skill to our lobster so I can get it to set reminders for me. Now this time instead of me manually pasting in code in my terminal, I'm just going to prompt my lobster to do this for me via Telegram. So, I'm just going to write help me install this CloudHub skill remind me and then press enter. And because I've given it internet access previously, if it doesn't know how to do this, it would autonomously search the web to figure out how to do this and also autonomously troubleshoot any errors that it hits. It's really easy. All right, so it took it like 3 minutes, but afterwards, you can see the remind me skill is installed and configured. Really cool. So, right now it's 11:00 a.m. Just as a quick test, let's get it to create a daily reminder"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797882174,
+  "results": [
+   {
+    "does": "Cloudbot is an open-source AI agent that can operate outside a browser and access external apps like Telegram or email.",
+    "said": "Shows the agent running via Telegram, noting it persists beyond browser tabs. Says the code is free, open-source, and allows linking to any AI model provider.",
+    "category": "Agents & Automation",
+    "tags": [
+     "ai-agent",
+     "open-source",
+     "automation",
+     "multi-platform",
+     "cloudbot",
+     "agent-framework"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Brave Search API provides enterprise-grade web search indexing with specialized endpoints for training models and powering search results.",
+    "said": "Says the API is the best AI tool used, debunking rumors that running Cloudbot requires a Mac Mini. Notes search volume spikes for Mac Minis due to misinformation.",
+    "category": "Productivity",
+    "tags": [
+     "search-api",
+     "web-search",
+     "enterprise",
+     "model-training",
+     "brave-search",
+     "data-indexing"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Clawdhub is a marketplace directory allowing users to discover and install skills and plugins for AI agents like Cloudbot.",
+    "said": "Shows the skills directory listing plugins for self-improvement, WhatsApp connectivity, and browser automation. Says users can add these skills to enhance agent capabilities.",
+    "category": "Agents & Automation",
+    "tags": [
+     "agent-skills",
+     "plugins",
+     "automation",
+     "cloudbot",
+     "marketplace",
+     "agent-enhancement"
+    ],
+    "access": "freemium"
+   }
+  ]
+ }
 }

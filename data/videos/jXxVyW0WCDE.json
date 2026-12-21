@@ -1352,5 +1352,50 @@
    "chapter_matched": false,
    "excerpt": ""
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797880866,
+  "results": [
+   {
+    "does": "Nano Banana 2 is a fast image generation model combining Pro capabilities with Flash speed.",
+    "said": "Shows seamless integration in the Gemini app and AI Studio. The YouTuber demonstrates generating images from specific topics and notes it is free across Google platforms.",
+    "category": "Image",
+    "tags": [
+     "image-generation",
+     "google",
+     "flash-speed",
+     "text-to-image",
+     "subject-consistency"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Gemini is Google's AI assistant offering help with writing, planning, and brainstorming.",
+    "said": "Says the video uses Gemini 3.1 Flash for Nano Banana 2, noting it matches Pro quality but is faster. Mentions new aspect ratios for panoramic photos.",
+    "category": "LLM & Chat",
+    "tags": [
+     "ai-assistant",
+     "google",
+     "generative-ai",
+     "planning",
+     "writing"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Google AI Studio is a platform for testing and producing prompts with Gemini models.",
+    "said": "Shows the URL for accessing Nano Banana 2 via the AI Studio platform. The YouTuber indicates it is the fastest path from prompt to production.",
+    "category": "Productivity",
+    "tags": [
+     "ai-studio",
+     "google",
+     "prompt-testing",
+     "development",
+     "gemini"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

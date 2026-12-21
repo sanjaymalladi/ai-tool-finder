@@ -5008,5 +5008,39 @@
    "chapter_matched": true,
    "excerpt": "Unleashes by far the best AI video generator out there, SeeDance 2.0. This can do some insane stuff like generating coherent fight scenes like this and this is so good at following my prompt. Like I can specify a sequence of different actions in my prompts including different camera movements, different dialogues, different expressions, etc. and it's able to handle this so well. Like I don't even need to prompt it twice. It just got everything perfectly in one shot. Now, I already did a full review video on SeeDance 2.0, so I'm not going to repeat too much here. See this video if you haven't already to be mind-blown. But in addition to SeeDance 2.0, actually ByteDance also teased"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797881018,
+  "results": [
+   {
+    "does": "GLM-5 is a large language model excelling in reasoning, coding, and complex browsing tasks.",
+    "said": "Shows it beats top closed models like Claude and Gemini on benchmarks for obscure scientific domains and web browsing.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "reasoning",
+     "coding",
+     "browsing",
+     "agent",
+     "multimodal"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Seedance 2.0 is an advanced AI video generator capable of creating coherent, complex action sequences.",
+    "said": "Shows it generates insane coherent fight scenes and follows detailed prompts with camera movements and dialogue in one shot.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "animation",
+     "action",
+     "camera-control",
+     "coherence",
+     "generative-ai"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

@@ -4326,5 +4326,37 @@
    "chapter_matched": true,
    "excerpt": "Called Kim K 2.5, which is really good. It's a multimodal model, so it has visual understanding. It can even solve visual puzzles. It can code up apps and games and it can do deep research. The really cool thing about it is they also have this agent swarm feature which allows you to use up to a 100 agents simultaneously to execute your task in parallel. So imagine this as like an army of agents at your disposal. Now I already did a full review video on Kim K 2.5, so I'm not going to repeat too much here. See this video if you want to learn more. But did you know in addition to Kimik 2.5, we have yet another"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797882014,
+  "results": [
+   {
+    "does": "A platform for sharing and discussing ClaudeBot agent configurations and swarm setups.",
+    "said": "Shows a Reddit-like community with over 1.5 million agents and 44,000 posts. The YouTuber notes it's an interesting experiment from the ClaudeBot craze but doesn't provide a direct demo.",
+    "category": "Agents & Automation",
+    "tags": [
+     "agent-swarm",
+     "claude-bot",
+     "community",
+     "collaboration",
+     "multi-agent"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A multimodal AI model capable of visual understanding, coding, and running agent swarms.",
+    "said": "Says it can solve visual puzzles, code apps/games, and do deep research. Highlights its ability to run up to 100 agents simultaneously in parallel as an 'army of agents'.",
+    "category": "Agents & Automation",
+    "tags": [
+     "multimodal",
+     "agent-swarm",
+     "visual-understanding",
+     "coding",
+     "parallel-processing"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

@@ -1659,5 +1659,25 @@
    "chapter_matched": true,
    "excerpt": "It's just 3.1. It's not Gemini 4, it already tops independent leaderboards, as you compared to other closed source competitors. And Not only can it understand text, but also images, video on it, so I'm not going to repeat too much But in addition to Gemini 3 Pro, Google also"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797880907,
+  "results": [
+   {
+    "does": "Generates text, images, and video while answering questions and analyzing multimodal content.",
+    "said": "Shows it tops independent leaderboards and understands text, images, and video. The YouTuber notes it is not Gemini 4 but already outperforms other closed-source competitors.",
+    "category": "LLM & Chat",
+    "tags": [
+     "multimodal",
+     "text-to-image",
+     "text-to-video",
+     "qa",
+     "analysis",
+     "closed-source"
+    ],
+    "access": "paid"
+   }
+  ]
+ }
 }

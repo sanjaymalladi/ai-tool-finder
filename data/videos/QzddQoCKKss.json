@@ -3512,5 +3512,76 @@
    "chapter_matched": false,
    "excerpt": "Now, this is beyond the scope of this tutorial. There are a ton of things you need to do in order to prepare the data set and train the Laura. But let me know in the comments below if you want me to do another tutorial on how exactly to train an Astep Laura. Now, in addition to this graphical interface, note that there's already a workflow available in Comfy UI. However, the problem with this is currently this only supports text to music and the other features like cover and repaint aren't supported in Comfy UI yet. And that's why for this tutorial, I showed you how to install this gradio interface instead. This has a lot more features, and that's currently what I recommend for now. The installation instructions are pretty simple. It's just a few lines of code, plus it automatically downloads the models for you, so it's not too bad. Anyways, that sums up my tutorial on a step 1.5. This is hands down the best open-source music generator you can use right now, and it's very good quality. I mean, some of these generations are as good as Sunno version 5. Let me know in the comments what you think of this. And if you run into any errors during the installation, please paste the exact error message in the comments below and I'll try to help you troubleshoot as much as possible. As always, I will be on the lookout for the top AI news and tools to share with you."
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797881941,
+  "results": [
+   {
+    "does": "A tutorial reference for training an Astep Laura model.",
+    "said": "Shows the YouTuber notes that training requires extensive data preparation. Recommends using the Gradio interface over Comfy UI for better feature support.",
+    "category": "Audio & Music",
+    "tags": [
+     "training",
+     "music-generation",
+     "gradio",
+     "tutorial",
+     "open-source"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source AI model for generating high-quality local music.",
+    "said": "Says it works on low VRAM and even CPU, generating full songs in seconds. Highlights its clean audio quality and inpaint feature.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-music",
+     "open-source",
+     "music-generation",
+     "local-ai",
+     "inpainting"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A version control system for managing files and code repositories.",
+    "said": "Shows the YouTuber demonstrating the Windows installer download and setup process. Explains default installation steps for 64-bit systems.",
+    "category": "Coding",
+    "tags": [
+     "version-control",
+     "git",
+     "windows",
+     "installer",
+     "software"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "A workflow node for running the ACE-Step 1.5 music model in ComfyUI.",
+    "said": "Shows the YouTuber explaining that Comfy UI currently lacks cover and repaint features. Recommends the Gradio interface for full functionality.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-music",
+     "comfyui",
+     "workflow",
+     "music-generation",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A tutorial reference for training a Laura model.",
+    "said": "Shows the YouTuber noting that dataset preparation is complex. Recommends the Gradio interface over Comfy UI for better feature support.",
+    "category": "Audio & Music",
+    "tags": [
+     "training",
+     "music-generation",
+     "gradio",
+     "tutorial",
+     "open-source"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

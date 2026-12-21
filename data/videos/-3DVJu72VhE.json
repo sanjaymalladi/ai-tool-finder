@@ -59,28 +59,2569 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/-3DVJu72VhE/hqdefault.jpg",
  "view_count": 220594,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.4,
+   "Finally, we have an AI that can generate"
+  ],
+  [
+   3.0,
+   "long videos that are actually consistent"
+  ],
+  [
+   5.7,
+   "and coherent. This is free and open-"
+  ],
+  [
+   8.0,
+   "source and uncensored, and this can run"
+  ],
+  [
+   10.4,
+   "with low VRAM. The tool is called Stable"
+  ],
+  [
+   13.3,
+   "Video Infinity, and they just released"
+  ],
+  [
+   15.9,
+   "version 2 Pro, which is actually really"
+  ],
+  [
+   18.6,
+   "good and seamless. So, in this video,"
+  ],
+  [
+   20.9,
+   "I'm going to show you how to install"
+  ],
+  [
+   22.6,
+   "this so you can run it offline for free"
+  ],
+  [
+   25.4,
+   "and unlimited times. And don't worry,"
+  ],
+  [
+   27.5,
+   "I'm going to show you how to run this"
+  ],
+  [
+   29.4,
+   "even if you have low VRAM. Let's jump"
+  ],
+  [
+   31.8,
+   "right in. Note that Stable Video"
+  ],
+  [
+   33.9,
+   "Infinity isn't new. In fact, I covered"
+  ],
+  [
+   36.5,
+   "them way back when version 1 was"
+  ],
+  [
+   38.5,
+   "released. But back then, the quality"
+  ],
+  [
+   40.3,
+   "wasn't great, so I didn't really do a"
+  ],
+  [
+   42.6,
+   "full tutorial on version one. However,"
+  ],
+  [
+   45.8,
+   "this new version 2 Pro that was just"
+  ],
+  [
+   48.4,
+   "released is actually really good, as you"
+  ],
+  [
+   51.0,
+   "can see from some of these demos. Now,"
+  ],
+  [
+   52.9,
+   "here's how it works. It actually uses"
+  ],
+  [
+   55.3,
+   "Alibaba's one 2.2, which is currently"
+  ],
+  [
+   58.5,
+   "the best open-source video model. It's"
+  ],
+  [
+   61.1,
+   "also the most uncensored, and it uses it"
+  ],
+  [
+   63.4,
+   "to generate multiple clips of 4 to 5"
+  ],
+  [
+   66.5,
+   "seconds each, which is the optimum"
+  ],
+  [
+   68.4,
+   "duration, and then it would glue all"
+  ],
+  [
+   70.1,
+   "these clips together to create your"
+  ],
+  [
+   72.1,
+   "final long video. The trick here is that"
+  ],
+  [
+   74.6,
+   "each clip has to continue seamlessly"
+  ],
+  [
+   76.8,
+   "from the previous clip. And SVI version"
+  ],
+  [
+   79.5,
+   "two is able to do this very well. Note"
+  ],
+  [
+   82.1,
+   "that if you try to use one by itself,"
+  ],
+  [
+   84.8,
+   "you could set the duration to longer"
+  ],
+  [
+   87.7,
+   "like 20 or 30 seconds. But after like"
+  ],
+  [
+   90.5,
+   "four to five seconds, the video starts"
+  ],
+  [
+   92.4,
+   "to deteriorate quite significantly. Now,"
+  ],
+  [
+   95.0,
+   "in the past, there are various tools"
+  ],
+  [
+   97.0,
+   "that can use the last frame of one clip"
+  ],
+  [
+   99.4,
+   "as the first frame of the next clip and"
+  ],
+  [
+   101.4,
+   "so on and so forth. And then it can also"
+  ],
+  [
+   103.6,
+   "stitch them together just like stable"
+  ],
+  [
+   105.6,
+   "video infinity. However, in the past,"
+  ],
+  [
+   107.6,
+   "you would often run into two main flaws."
+  ],
+  [
+   110.2,
+   "The first one is that the transition"
+  ],
+  [
+   112.0,
+   "isn't very seamless. So, you can easily"
+  ],
+  [
+   114.3,
+   "tell when one clip switches to the next"
+  ],
+  [
+   116.8,
+   "clip. Another major issue is that the"
+  ],
+  [
+   119.4,
+   "longer the video, the more errors and"
+  ],
+  [
+   122.0,
+   "noise and distortions you get, like by"
+  ],
+  [
+   124.7,
+   "20 or 30 seconds, the quality just"
+  ],
+  [
+   127.6,
+   "starts to degrade considerably and the"
+  ],
+  [
+   129.8,
+   "consistency just goes out the window."
+  ],
+  [
+   131.8,
+   "And that's why you need stable video"
+  ],
+  [
+   133.8,
+   "infinity. This new version solves all"
+  ],
+  [
+   135.9,
+   "these problems that I just mentioned."
+  ],
+  [
+   138.2,
+   "You can see as I play some of these"
+  ],
+  [
+   140.1,
+   "videos, it's really hard to tell when we"
+  ],
+  [
+   142.2,
+   "actually switch from one clip to the"
+  ],
+  [
+   144.3,
+   "next clip. The transition is very"
+  ],
+  [
+   146.8,
+   "seamless. Note that here it says, \"This"
+  ],
+  [
+   149.4,
+   "new version 2 Pro produces more dynamic"
+  ],
+  [
+   152.8,
+   "and natural motion. Plus, it kind of has"
+  ],
+  [
+   155.1,
+   "a memory of all the characters and"
+  ],
+  [
+   157.3,
+   "things in the scene.\" So, even if you"
+  ],
+  [
+   159.0,
+   "pan away or cut to another scene and"
+  ],
+  [
+   161.0,
+   "then you cut back, the characters and"
+  ],
+  [
+   163.5,
+   "everything else in the scene have the"
+  ],
+  [
+   165.5,
+   "same appearance. Everything is just a"
+  ],
+  [
+   167.4,
+   "lot more visually consistent as you can"
+  ],
+  [
+   169.8,
+   "see from some of these examples. Here's"
+  ],
+  [
+   172.0,
+   "another great example of this where we"
+  ],
+  [
+   174.6,
+   "can hard cut from clip to clip, but the"
+  ],
+  [
+   177.8,
+   "character and the scene remains the same"
+  ],
+  [
+   180.3,
+   "across the entire video. All right, so"
+  ],
+  [
+   182.7,
+   "those were some quick demos of Stable"
+  ],
+  [
+   185.0,
+   "Video Infinity version 2 Pro. Next, let"
+  ],
+  [
+   188.0,
+   "me show you step-by-step how to install"
+  ],
+  [
+   190.0,
+   "and run this on your computer. It's free"
+  ],
+  [
+   192.2,
+   "and open source, and this even works"
+  ],
+  [
+   193.9,
+   "with as low as 6 GB of VRAM. Also note"
+  ],
+  [
+   197.3,
+   "that I'm going to show you how to run"
+  ],
+  [
+   198.9,
+   "this using Comfy UI, which is like the"
+  ],
+  [
+   202.4,
+   "most popular platform for running"
+  ],
+  [
+   204.4,
+   "open-source image and video models. If"
+  ],
+  [
+   207.0,
+   "you're not familiar with Comfy UI or if"
+  ],
+  [
+   209.2,
+   "you don't have it installed yet,"
+  ],
+  [
+   211.0,
+   "definitely see this installation"
+  ],
+  [
+   213.0,
+   "tutorial first. I'll link to it in the"
+  ],
+  [
+   215.3,
+   "description below. Anyways, from here"
+  ],
+  [
+   217.4,
+   "onwards, I'm going to assume you already"
+  ],
+  [
+   219.4,
+   "have Comfy UI. Now the first step is we"
+  ],
+  [
+   222.2,
+   "need to install these KJ nodes by KI. If"
+  ],
+  [
+   225.9,
+   "you already have KJ nodes installed"
+  ],
+  [
+   227.9,
+   "previously, feel free to skip to the"
+  ],
+  [
+   229.8,
+   "next section. I'll link to this page in"
+  ],
+  [
+   231.7,
+   "the description below. And here are all"
+  ],
+  [
+   233.8,
+   "the installation instructions. So first"
+  ],
+  [
+   236.2,
+   "in Comfy UI, notice that I'm using the"
+  ],
+  [
+   238.4,
+   "Windows portable version, which is the"
+  ],
+  [
+   240.2,
+   "recommended version to install. We need"
+  ],
+  [
+   242.6,
+   "to head over to Comfy UI and then custom"
+  ],
+  [
+   245.4,
+   "nodes. And then at the top here, simply"
+  ],
+  [
+   247.9,
+   "type in cmd to open this folder up in"
+  ],
+  [
+   251.4,
+   "command prompt. And then afterwards, we"
+  ],
+  [
+   253.4,
+   "just need to clone this repo. So at the"
+  ],
+  [
+   256.0,
+   "top of this page, simply click on this"
+  ],
+  [
+   258.2,
+   "green code button and then copy this"
+  ],
+  [
+   261.2,
+   "URL. And then back in my command prompt,"
+  ],
+  [
+   263.9,
+   "I'm going to type get clone and then"
+  ],
+  [
+   266.6,
+   "paste the URL in here. Now, if this is"
+  ],
+  [
+   268.6,
+   "your first time installing this, then"
+  ],
+  [
+   270.8,
+   "basically what this function does is it"
+  ],
+  [
+   273.0,
+   "will automatically download this KJ"
+  ],
+  [
+   275.4,
+   "nodes folder in your custom nodes"
+  ],
+  [
+   277.1,
+   "folder. And if you open this up, it's"
+  ],
+  [
+   278.9,
+   "going to contain all the files and"
+  ],
+  [
+   281.0,
+   "folders that you see in this GitHub"
+  ],
+  [
+   282.9,
+   "repo. Now, if you're like me and you"
+  ],
+  [
+   285.0,
+   "already have this installed previously,"
+  ],
+  [
+   287.1,
+   "then you don't need to do this step"
+  ],
+  [
+   288.7,
+   "because it's just going to say this"
+  ],
+  [
+   290.3,
+   "folder already exists. Now, the next"
+  ],
+  [
+   292.4,
+   "step is to also install all the"
+  ],
+  [
+   294.8,
+   "dependencies that these nodes require."
+  ],
+  [
+   297.1,
+   "So I can exit out of this command"
+  ],
+  [
+   298.8,
+   "prompt. And next, let me head back to"
+  ],
+  [
+   300.8,
+   "the root Windows portable folder. And"
+  ],
+  [
+   303.2,
+   "then again at the top here, simply type"
+  ],
+  [
+   305.2,
+   "in cmd to open this folder up in command"
+  ],
+  [
+   308.5,
+   "prompt. And then I just need to copy and"
+  ],
+  [
+   310.9,
+   "paste this line over here like this. And"
+  ],
+  [
+   314.0,
+   "it should proceed to install all these"
+  ],
+  [
+   316.6,
+   "requirements if you don't have them"
+  ],
+  [
+   318.5,
+   "already. And then afterwards, you should"
+  ],
+  [
+   320.3,
+   "see this line again with no error"
+  ],
+  [
+   322.2,
+   "messages. And that's basically how you"
+  ],
+  [
+   324.2,
+   "can install KJ nodes. Next, we can"
+  ],
+  [
+   326.6,
+   "proceed to open up Comfy UI. So, let me"
+  ],
+  [
+   328.9,
+   "open that up really quickly. All right."
+  ],
+  [
+   330.6,
+   "After opening up Comfy UI, the first"
+  ],
+  [
+   332.5,
+   "step is to actually click on manager and"
+  ],
+  [
+   334.9,
+   "then click update Comfy UI to well make"
+  ],
+  [
+   337.4,
+   "sure your Comfy UI is up to date. So,"
+  ],
+  [
+   339.9,
+   "let's click on update and then click"
+  ],
+  [
+   341.9,
+   "restart. All right, after restarting,"
+  ],
+  [
+   343.9,
+   "the next step is to download the stable"
+  ],
+  [
+   346.9,
+   "video infinity workflow. Now, currently"
+  ],
+  [
+   349.2,
+   "the workflow is quite hidden. So, in"
+  ],
+  [
+   352.2,
+   "fact, I'll just link to the workflow"
+  ],
+  [
+   354.5,
+   "file in the description below where you"
+  ],
+  [
+   356.3,
+   "can download it directly. But basically,"
+  ],
+  [
+   358.5,
+   "I'm going to use this link over here."
+  ],
+  [
+   361.1,
+   "So, once I click on it, it's going to"
+  ],
+  [
+   363.0,
+   "prompt me to download this JSON file,"
+  ],
+  [
+   366.0,
+   "which you can save wherever you want."
+  ],
+  [
+   368.0,
+   "I'm just going to save it in my root"
+  ],
+  [
+   369.5,
+   "comi folder. All right. Now, the nice"
+  ],
+  [
+   372.0,
+   "thing about Comfy UI is you don't"
+  ],
+  [
+   373.6,
+   "actually need to build any nodes and"
+  ],
+  [
+   375.4,
+   "noodles yourself from scratch. You can"
+  ],
+  [
+   377.4,
+   "just drag and drop a pre-built workflow"
+  ],
+  [
+   379.5,
+   "onto your interface. So, I'm going to"
+  ],
+  [
+   381.5,
+   "take the JSON file that I just"
+  ],
+  [
+   383.5,
+   "downloaded and drag and drop it onto"
+  ],
+  [
+   385.6,
+   "here like this. And here's what we get."
+  ],
+  [
+   387.9,
+   "Now, this might look super complicated"
+  ],
+  [
+   389.6,
+   "to you, but don't worry. I'm going to go"
+  ],
+  [
+   391.1,
+   "over everything step by step. Before we"
+  ],
+  [
+   393.6,
+   "start even running this, we need to"
+  ],
+  [
+   395.4,
+   "download some additional models for this"
+  ],
+  [
+   397.7,
+   "to work. So, basically, in this blue"
+  ],
+  [
+   400.1,
+   "section, we need to make sure we have"
+  ],
+  [
+   402.1,
+   "all these models downloaded. So, let's"
+  ],
+  [
+   404.0,
+   "go over each one. First, we need to"
+  ],
+  [
+   406.1,
+   "download one 2.2. And note that you need"
+  ],
+  [
+   408.5,
+   "to download two different variants for"
+  ],
+  [
+   410.5,
+   "this to work. There's going to be a high"
+  ],
+  [
+   412.3,
+   "variant and a low variant. And at least"
+  ],
+  [
+   414.7,
+   "for this workflow, you do need the"
+  ],
+  [
+   416.5,
+   "imagetovideo version. So I'm going to"
+  ],
+  [
+   418.9,
+   "link to this page in the description"
+  ],
+  [
+   421.0,
+   "below where we have some slightly"
+  ],
+  [
+   423.0,
+   "compressed FP8 versions of one 2.2. So"
+  ],
+  [
+   426.6,
+   "in this folder, you just need to look"
+  ],
+  [
+   428.6,
+   "for one 2.2 and then image to video. And"
+  ],
+  [
+   431.9,
+   "then for me, I'm going to go with this"
+  ],
+  [
+   434.2,
+   "E4 one. So note that I need to download"
+  ],
+  [
+   436.5,
+   "this high one and this low one. Note"
+  ],
+  [
+   439.0,
+   "that each of these is 15 GB in size. So"
+  ],
+  [
+   442.2,
+   "if you want to use this FP8 version,"
+  ],
+  [
+   444.6,
+   "then you need like 16 GB to run this."
+  ],
+  [
+   447.2,
+   "But don't worry, I'm also going to show"
+  ],
+  [
+   448.4,
+   "you later in the video how to run this"
+  ],
+  [
+   450.2,
+   "even if you have lower VRAM. Anyways,"
+  ],
+  [
+   452.2,
+   "for me, I'm going to click download. And"
+  ],
+  [
+   454.5,
+   "this goes in comfy UI in models and then"
+  ],
+  [
+   457.2,
+   "in diffusion models. And then I'm also"
+  ],
+  [
+   460.1,
+   "going to select this low one and then"
+  ],
+  [
+   462.9,
+   "click download. And this also goes in"
+  ],
+  [
+   464.8,
+   "comfy UI in models and then diffusion"
+  ],
+  [
+   467.4,
+   "models. Let's click save. All right. So"
+  ],
+  [
+   469.6,
+   "after I downloaded that, let me press R"
+  ],
+  [
+   472.0,
+   "to refresh my model list. And then over"
+  ],
+  [
+   474.6,
+   "here I can select the dropown and select"
+  ],
+  [
+   477.5,
+   "the one that I just downloaded which is"
+  ],
+  [
+   479.8,
+   "one 2.2 I2V high over here. So the top"
+  ],
+  [
+   483.8,
+   "section is for the high models and then"
+  ],
+  [
+   485.9,
+   "the bottom section is for the low"
+  ],
+  [
+   487.4,
+   "models. So again I'm going to click on"
+  ],
+  [
+   489.3,
+   "this dropown and select 12.2 to ITV low"
+  ],
+  [
+   492.9,
+   "for this one. Now, the next step is"
+  ],
+  [
+   494.9,
+   "optional, but it's very recommended that"
+  ],
+  [
+   497.2,
+   "you download this light X2V Laura, which"
+  ],
+  [
+   501.1,
+   "basically speeds up your video"
+  ],
+  [
+   503.0,
+   "generation by like four to five times."
+  ],
+  [
+   505.7,
+   "So, I'm going to link to this other page"
+  ],
+  [
+   507.8,
+   "where you can download these light XTV"
+  ],
+  [
+   510.4,
+   "Loras. So, on this page again, we look"
+  ],
+  [
+   512.7,
+   "for 12.2 I2V and there's going to be a"
+  ],
+  [
+   515.8,
+   "high version and a low version. So,"
+  ],
+  [
+   518.1,
+   "let's download both of these. Note the"
+  ],
+  [
+   520.1,
+   "size of them over here. So I'm going to"
+  ],
+  [
+   521.9,
+   "download the high one first. And this"
+  ],
+  [
+   523.7,
+   "one goes in Comfy UI in models and then"
+  ],
+  [
+   526.4,
+   "in Loras. And then I'm going to do the"
+  ],
+  [
+   529.0,
+   "same for the low-noise one. So let me"
+  ],
+  [
+   531.1,
+   "click download. And this also goes in"
+  ],
+  [
+   533.0,
+   "Comfy UI in models and then in Loras."
+  ],
+  [
+   535.8,
+   "Let's click save. All right. Afterwards,"
+  ],
+  [
+   537.6,
+   "let me refresh my model list again. And"
+  ],
+  [
+   540.2,
+   "then down here I can select the one that"
+  ],
+  [
+   542.5,
+   "I just downloaded which is over here."
+  ],
+  [
+   544.6,
+   "High noise light XTOV. And then down"
+  ],
+  [
+   547.2,
+   "here, I'm also going to select the"
+  ],
+  [
+   549.5,
+   "low-noise version, which is this one."
+  ],
+  [
+   551.8,
+   "All right. Now, the final step is to"
+  ],
+  [
+   554.3,
+   "download the stable video infinity"
+  ],
+  [
+   556.8,
+   "version 2 pro models. And again, these"
+  ],
+  [
+   559.4,
+   "are broken down into a high version and"
+  ],
+  [
+   561.6,
+   "a low version. And you do need to"
+  ],
+  [
+   563.4,
+   "download both. So, I'm going to link to"
+  ],
+  [
+   565.6,
+   "this page in the description below. And"
+  ],
+  [
+   567.8,
+   "here is where you can download both the"
+  ],
+  [
+   570.1,
+   "high and the low models for version 2"
+  ],
+  [
+   572.6,
+   "Pro. Notice that the size of each of"
+  ],
+  [
+   574.5,
+   "these is 1.23 2 3 GB. So, let me press"
+  ],
+  [
+   578.1,
+   "download. And this goes in Comfy UI in"
+  ],
+  [
+   580.7,
+   "models and then in Loras. Let me do the"
+  ],
+  [
+   583.7,
+   "same for the low versions. So, I'm going"
+  ],
+  [
+   586.2,
+   "to click download. And this also goes in"
+  ],
+  [
+   588.8,
+   "models and then Loras. Let's click save."
+  ],
+  [
+   591.4,
+   "All right. Afterwards, let me press R to"
+  ],
+  [
+   593.8,
+   "refresh my model list again. And then"
+  ],
+  [
+   595.7,
+   "over here, I can select this SVI version"
+  ],
+  [
+   599.1,
+   "2 Pro high. And down here, I'm going to"
+  ],
+  [
+   602.3,
+   "select this SVI version 2 Pro Low. And"
+  ],
+  [
+   605.4,
+   "then afterwards, we need to download two"
+  ],
+  [
+   607.8,
+   "additional things. If you've been"
+  ],
+  [
+   609.6,
+   "playing around with one, then you should"
+  ],
+  [
+   611.6,
+   "already have these files. But if you"
+  ],
+  [
+   613.7,
+   "don't, let me show you where to find"
+  ],
+  [
+   615.8,
+   "this clip file. So, we need to download"
+  ],
+  [
+   618.1,
+   "this UMT5 XXL FP8. And this is located"
+  ],
+  [
+   622.8,
+   "in KI's one video company folder. If I"
+  ],
+  [
+   625.8,
+   "scroll all the way down and click on"
+  ],
+  [
+   627.8,
+   "load more files, you can see that this"
+  ],
+  [
+   630.6,
+   "clip model is all the way down here. And"
+  ],
+  [
+   633.3,
+   "this is 6.7 GB in size. Let's click"
+  ],
+  [
+   636.6,
+   "download. And this goes in Comfy UI in"
+  ],
+  [
+   639.3,
+   "models and then in text encoders. And"
+  ],
+  [
+   641.9,
+   "then afterwards, we also need to"
+  ],
+  [
+   644.2,
+   "download the VAE if you don't have this"
+  ],
+  [
+   646.5,
+   "already. Note that this uses 1 12.1"
+  ],
+  [
+   649.4,
+   "instead of 12.2. Anyways, this is also"
+  ],
+  [
+   652.2,
+   "located in the same folder. So you can"
+  ],
+  [
+   654.6,
+   "download one of these two. This one is"
+  ],
+  [
+   656.8,
+   "slightly more compressed at half the"
+  ],
+  [
+   658.6,
+   "size. So I'm going to select this one."
+  ],
+  [
+   660.4,
+   "So let's click download. And this goes"
+  ],
+  [
+   662.5,
+   "in comfy UI in models. And then in VAE."
+  ],
+  [
+   665.7,
+   "Let's click save. All right. Afterwards,"
+  ],
+  [
+   667.6,
+   "let me refresh my model list again. And"
+  ],
+  [
+   670.0,
+   "then for this clip text encoder, I'm"
+  ],
+  [
+   672.8,
+   "going to select the one that we just"
+  ],
+  [
+   675.1,
+   "downloaded. And then for VAE, I'm going"
+  ],
+  [
+   677.5,
+   "to select this one which we just"
+  ],
+  [
+   679.4,
+   "downloaded. And that's pretty much it."
+  ],
+  [
+   681.4,
+   "We've now loaded up all the models that"
+  ],
+  [
+   683.5,
+   "are required to run this workflow. I've"
+  ],
+  [
+   685.8,
+   "been exploring a ton of different AI"
+  ],
+  [
+   687.5,
+   "tools, but one of the most powerful"
+  ],
+  [
+   689.3,
+   "platforms you can use is definitely"
+  ],
+  [
+   691.5,
+   "GenSpark, the sponsor of this video."
+  ],
+  [
+   693.9,
+   "This is becoming the all-in-one AI"
+  ],
+  [
+   695.9,
+   "workspace unicorn. Capable of handling"
+  ],
+  [
+   698.6,
+   "research, reports, slide decks, full"
+  ],
+  [
+   701.2,
+   "website builds, automations, and even"
+  ],
+  [
+   703.4,
+   "phone calls. Here are a few wild things"
+  ],
+  [
+   706.0,
+   "I've had it generate. You can use this"
+  ],
+  [
+   707.8,
+   "AI developer agent to even create full"
+  ],
+  [
+   710.6,
+   "stack apps or websites. For me, I'm just"
+  ],
+  [
+   712.9,
+   "going to go with a simple one and then"
+  ],
+  [
+   714.5,
+   "prompt it to create a beautiful"
+  ],
+  [
+   716.1,
+   "interactive CRM dashboard that offers"
+  ],
+  [
+   718.6,
+   "insights into sales, customer"
+  ],
+  [
+   720.2,
+   "engagement, and marketing campaigns."
+  ],
+  [
+   722.5,
+   "Look how beautiful this is. Everything"
+  ],
+  [
+   725.0,
+   "is interactive and everything just"
+  ],
+  [
+   727.1,
+   "works. Or instead, I can use this AI"
+  ],
+  [
+   729.6,
+   "designer agent to easily create"
+  ],
+  [
+   731.8,
+   "marketing assets. For example, I can"
+  ],
+  [
+   734.2,
+   "drag and drop these product images onto"
+  ],
+  [
+   736.6,
+   "here and get it to make flash sale"
+  ],
+  [
+   738.6,
+   "posters like this. It's able to really"
+  ],
+  [
+   741.0,
+   "quickly create a ton of different"
+  ],
+  [
+   743.2,
+   "posters without me having to manually"
+  ],
+  [
+   745.4,
+   "design anything. Or I can use this AI"
+  ],
+  [
+   747.6,
+   "slides agent and get it to create a"
+  ],
+  [
+   749.8,
+   "slideshow on the top tourist"
+  ],
+  [
+   751.4,
+   "destinations in Thailand. And here's the"
+  ],
+  [
+   753.8,
+   "slideshow. Everything looks beautiful"
+  ],
+  [
+   755.8,
+   "and it's factually accurate. Plus, they"
+  ],
+  [
+   758.2,
+   "just added some new features, including"
+  ],
+  [
+   760.3,
+   "an AI inbox where you can get AI to"
+  ],
+  [
+   763.3,
+   "manage your email. For example, I can"
+  ],
+  [
+   765.2,
+   "easily get AI to reply to vendors using"
+  ],
+  [
+   767.9,
+   "natural language, or I can create AI"
+  ],
+  [
+   770.4,
+   "agents to run scheduled tasks"
+  ],
+  [
+   772.2,
+   "automatically. They also added an AI"
+  ],
+  [
+   774.5,
+   "teams feature, so you can easily invite"
+  ],
+  [
+   777.0,
+   "team members to chat and work on"
+  ],
+  [
+   778.7,
+   "projects together. This is the most"
+  ],
+  [
+   780.6,
+   "powerful agentic AI platform you can"
+  ],
+  [
+   783.4,
+   "use. Definitely give GenSpark a try."
+  ],
+  [
+   785.8,
+   "It's free to sign up and you get free"
+  ],
+  [
+   787.5,
+   "credits to start. Plus, you get"
+  ],
+  [
+   789.5,
+   "unlimited AI chat and AI image features"
+  ],
+  [
+   792.8,
+   "for Pro and Plus users. The link will be"
+  ],
+  [
+   795.3,
+   "in the description below. All right,"
+  ],
+  [
+   797.1,
+   "afterwards, let's go over how to run"
+  ],
+  [
+   799.4,
+   "this workflow. So, here is where you"
+  ],
+  [
+   801.4,
+   "would upload an initial image to use as"
+  ],
+  [
+   804.2,
+   "the first frame. For example, I'm going"
+  ],
+  [
+   806.4,
+   "to upload this image of a girl studying."
+  ],
+  [
+   809.4,
+   "Next, it goes through this node where we"
+  ],
+  [
+   811.8,
+   "set the width and height of your final"
+  ],
+  [
+   813.8,
+   "video. So note that even if my original"
+  ],
+  [
+   816.2,
+   "image is this size, if I leave it at"
+  ],
+  [
+   819.0,
+   "640x 640 and I set this to crop, then"
+  ],
+  [
+   822.4,
+   "it's basically going to crop this into a"
+  ],
+  [
+   825.2,
+   "square, as you'll see in a second. And"
+  ],
+  [
+   827.1,
+   "then afterwards, it gets plugged through"
+  ],
+  [
+   829.6,
+   "this first component to generate the"
+  ],
+  [
+   832.0,
+   "first video, which is roughly 4 to 5"
+  ],
+  [
+   834.4,
+   "seconds. And here is where we can enter"
+  ],
+  [
+   836.7,
+   "a prompt. So for example, let's get her"
+  ],
+  [
+   839.9,
+   "to look at the camera and smile. In"
+  ],
+  [
+   842.8,
+   "fact, each block here is just a"
+  ],
+  [
+   844.8,
+   "compressed loop to generate a video with"
+  ],
+  [
+   847.4,
+   "one. I can click on this button to"
+  ],
+  [
+   849.7,
+   "actually expand that workflow. And if I"
+  ],
+  [
+   852.1,
+   "zoom in a bit, here is the basic, you"
+  ],
+  [
+   854.2,
+   "know, imagetovideo workflow using one."
+  ],
+  [
+   856.6,
+   "Anyways, here are some additional"
+  ],
+  [
+   858.3,
+   "settings you can play with such as the"
+  ],
+  [
+   860.2,
+   "length of the video. So, right now this"
+  ],
+  [
+   862.4,
+   "is 81 frames. You can also play with the"
+  ],
+  [
+   865.1,
+   "CFG, which determines how creative or"
+  ],
+  [
+   867.8,
+   "how literally the AI should follow your"
+  ],
+  [
+   870.3,
+   "prompt. Now to go back to the parent"
+  ],
+  [
+   872.6,
+   "workflow, all we need to do is click up"
+  ],
+  [
+   874.6,
+   "here. So basically this uses one to"
+  ],
+  [
+   877.0,
+   "generate like a four to 5second clip and"
+  ],
+  [
+   879.4,
+   "then this gets passed on to the next"
+  ],
+  [
+   881.8,
+   "block which again uses one to generate"
+  ],
+  [
+   884.7,
+   "the next clip. So next let's get her to"
+  ],
+  [
+   888.1,
+   "drink a glass of water. And by the way,"
+  ],
+  [
+   890.2,
+   "note that these two outputs are"
+  ],
+  [
+   891.8,
+   "connected to these two inputs. So,"
+  ],
+  [
+   894.0,
+   "what's going on is it's basically taking"
+  ],
+  [
+   896.2,
+   "some samples from the last clip to guide"
+  ],
+  [
+   899.1,
+   "how the next clip should generate the"
+  ],
+  [
+   901.1,
+   "video. Anyways, this is the second clip."
+  ],
+  [
+   903.6,
+   "Next, we can just repeat this again to"
+  ],
+  [
+   905.9,
+   "generate the third clip. And here, let's"
+  ],
+  [
+   908.0,
+   "get her to stand up and then walk away."
+  ],
+  [
+   911.3,
+   "And then afterwards, it's basically"
+  ],
+  [
+   912.9,
+   "going to glue these three videos"
+  ],
+  [
+   915.1,
+   "together to generate your final video."
+  ],
+  [
+   917.6,
+   "Note that we need to break this up"
+  ],
+  [
+   919.2,
+   "instead of just generating a 15-second"
+  ],
+  [
+   921.5,
+   "clip at once because that's going to"
+  ],
+  [
+   923.2,
+   "take way longer and way more compute. If"
+  ],
+  [
+   925.8,
+   "we break this down separately into just"
+  ],
+  [
+   928.0,
+   "clips of 5 seconds each, then it's"
+  ],
+  [
+   930.3,
+   "actually a lot more efficient. Anyways,"
+  ],
+  [
+   932.2,
+   "let's press run. All right, here's what"
+  ],
+  [
+   934.6,
+   "we get. So, notice that first she does"
+  ],
+  [
+   937.3,
+   "look at the camera and then she smiles"
+  ],
+  [
+   939.8,
+   "and then next she drinks this glass of"
+  ],
+  [
+   942.3,
+   "water and then she stands up and walks"
+  ],
+  [
+   945.0,
+   "away. Notice that it's very seamless."
+  ],
+  [
+   947.7,
+   "Like, it's really hard to tell when it"
+  ],
+  [
+   949.5,
+   "transitions from one clip to the next."
+  ],
+  [
+   951.8,
+   "And that's the beauty of this new SVI"
+  ],
+  [
+   954.2,
+   "version 2 Pro. Everything is just a lot"
+  ],
+  [
+   956.8,
+   "more natural and seamless. Now, if I"
+  ],
+  [
+   959.0,
+   "drag this output node over here, note"
+  ],
+  [
+   961.8,
+   "that again, because I set this to 640x"
+  ],
+  [
+   964.3,
+   "640, it's basically going to crop this"
+  ],
+  [
+   967.1,
+   "original image into a square. And the"
+  ],
+  [
+   969.6,
+   "output of this video is 640x 640. If you"
+  ],
+  [
+   972.6,
+   "want to keep the same dimensions, then"
+  ],
+  [
+   974.2,
+   "you can enter the dimensions down here,"
+  ],
+  [
+   976.2,
+   "which is like 1365"
+  ],
+  [
+   979.1,
+   "by 768. Now, one thing to mention is"
+  ],
+  [
+   982.2,
+   "that the default workflow only has these"
+  ],
+  [
+   984.6,
+   "three modules. So, it basically"
+  ],
+  [
+   986.5,
+   "generates three clips and then glues"
+  ],
+  [
+   988.3,
+   "them together. What if you want to"
+  ],
+  [
+   990.0,
+   "generate more? Well, you can absolutely"
+  ],
+  [
+   992.3,
+   "do that. And here's how. First, let's"
+  ],
+  [
+   994.2,
+   "disconnect this last node. And then,"
+  ],
+  [
+   996.2,
+   "let's just move this all the way over"
+  ],
+  [
+   997.9,
+   "here. And you can basically copy and"
+  ],
+  [
+   999.9,
+   "paste as many of these as you want and"
+  ],
+  [
+   1002.2,
+   "string them together. So for example,"
+  ],
+  [
+   1004.6,
+   "I'm going to hold down control and then"
+  ],
+  [
+   1007.4,
+   "drag across these nodes and then press"
+  ],
+  [
+   1010.2,
+   "Ctrl + C and CtrlV to paste these over"
+  ],
+  [
+   1013.9,
+   "here. And let me drag this over here."
+  ],
+  [
+   1016.3,
+   "And then next I just need to connect the"
+  ],
+  [
+   1018.9,
+   "samples output from the previous block"
+  ],
+  [
+   1021.0,
+   "to this new block. And then do the same"
+  ],
+  [
+   1023.3,
+   "for this extended images output. And"
+  ],
+  [
+   1025.8,
+   "that's pretty much it. So you can"
+  ],
+  [
+   1027.4,
+   "continue stringing as many of these"
+  ],
+  [
+   1029.4,
+   "blocks as you want, but after you're"
+  ],
+  [
+   1031.3,
+   "done, make sure you string this extended"
+  ],
+  [
+   1035.0,
+   "images output to this video combined"
+  ],
+  [
+   1037.3,
+   "node like this. And in theory, I mean,"
+  ],
+  [
+   1039.8,
+   "you can create videos that are over a"
+  ],
+  [
+   1041.9,
+   "minute long, and that would take like 12"
+  ],
+  [
+   1043.8,
+   "of these blocks. But again, stable video"
+  ],
+  [
+   1046.0,
+   "infinity can handle this very well. It's"
+  ],
+  [
+   1048.5,
+   "able to preserve the consistency of the"
+  ],
+  [
+   1050.7,
+   "scene, and this new version 2 pro makes"
+  ],
+  [
+   1053.1,
+   "the transitions very seamless. All"
+  ],
+  [
+   1055.1,
+   "right, next let's go over some"
+  ],
+  [
+   1057.4,
+   "additional things that you need to be"
+  ],
+  [
+   1059.1,
+   "aware of when you use this workflow."
+  ],
+  [
+   1060.9,
+   "First of all, let me cover some common"
+  ],
+  [
+   1062.7,
+   "errors that you might encounter. Now,"
+  ],
+  [
+   1064.8,
+   "here for these two nodes, notice that"
+  ],
+  [
+   1067.8,
+   "for this sage attention setting, it's"
+  ],
+  [
+   1070.4,
+   "set to auto. So, if you don't have this"
+  ],
+  [
+   1073.3,
+   "acceleration method called sage"
+  ],
+  [
+   1075.0,
+   "attention set up, it should just"
+  ],
+  [
+   1076.7,
+   "automatically not use it. But in case"
+  ],
+  [
+   1079.3,
+   "you do see some error about sage"
+  ],
+  [
+   1081.4,
+   "attention or triton, then you can"
+  ],
+  [
+   1083.7,
+   "explicitly set this to disabled like"
+  ],
+  [
+   1086.4,
+   "this. Make sure you do the same for both"
+  ],
+  [
+   1088.8,
+   "the high and the low nodes. Another"
+  ],
+  [
+   1091.3,
+   "common error that you might see is that"
+  ],
+  [
+   1093.6,
+   "it's missing this one imagetovideo SVI"
+  ],
+  [
+   1096.7,
+   "pro node from KJ nodes. That means that"
+  ],
+  [
+   1100.0,
+   "either you have not installed KJ nodes,"
+  ],
+  [
+   1102.5,
+   "in which case you can refer back to an"
+  ],
+  [
+   1105.0,
+   "earlier section of this video where I go"
+  ],
+  [
+   1107.0,
+   "over how to install KJ Nodes, or this"
+  ],
+  [
+   1109.3,
+   "might mean you have an older version of"
+  ],
+  [
+   1111.3,
+   "KJ Nodes, in which case you would need"
+  ],
+  [
+   1113.2,
+   "to update it. And it's really easy to do"
+  ],
+  [
+   1115.4,
+   "so. All you need to do is click on"
+  ],
+  [
+   1117.0,
+   "manager and then click on custom nodes"
+  ],
+  [
+   1119.6,
+   "manager and then search for KJ Nodes up"
+  ],
+  [
+   1122.0,
+   "here. And you'll need to update or"
+  ],
+  [
+   1124.1,
+   "install this one. So after installing or"
+  ],
+  [
+   1127.0,
+   "updating KJ nodes, once you restart or"
+  ],
+  [
+   1129.8,
+   "refresh your page, you should no longer"
+  ],
+  [
+   1131.8,
+   "see a missing node message. And then"
+  ],
+  [
+   1134.0,
+   "another common error you might get is"
+  ],
+  [
+   1136.4,
+   "something about not installing PyTorch"
+  ],
+  [
+   1138.9,
+   "2.7.1 and then not being able to use"
+  ],
+  [
+   1142.1,
+   "FP16 accumulation. I'm guilty of this."
+  ],
+  [
+   1145.0,
+   "I've been procrastinating and I haven't"
+  ],
+  [
+   1147.1,
+   "installed PyTorch 2.7.1."
+  ],
+  [
+   1150.1,
+   "So in that case I would need to set this"
+  ],
+  [
+   1152.6,
+   "setting to false like this. And make"
+  ],
+  [
+   1155.4,
+   "sure you do the same for this low node"
+  ],
+  [
+   1157.8,
+   "as well. And this should help you bypass"
+  ],
+  [
+   1160.2,
+   "that error message. Now next because"
+  ],
+  [
+   1162.4,
+   "this workflow is using one which is the"
+  ],
+  [
+   1165.4,
+   "best open- source video generator you"
+  ],
+  [
+   1167.4,
+   "can use right now. That means you can"
+  ],
+  [
+   1169.6,
+   "leverage all the awesome Loras and"
+  ],
+  [
+   1171.9,
+   "plugins built for one. For example, you"
+  ],
+  [
+   1174.7,
+   "can go to Civot AI and search for loras"
+  ],
+  [
+   1178.1,
+   "that are compatible with 1 2.2. And as"
+  ],
+  [
+   1180.9,
+   "you can see here, there are a ton of"
+  ],
+  [
+   1182.6,
+   "different Loras you can choose from for"
+  ],
+  [
+   1184.5,
+   "whatever effect or camera motion or"
+  ],
+  [
+   1186.7,
+   "character or artistic style you can"
+  ],
+  [
+   1189.0,
+   "think of. For example, there's one that"
+  ],
+  [
+   1191.0,
+   "can help you create retro anime. Another"
+  ],
+  [
+   1193.4,
+   "one that can create furry videos."
+  ],
+  [
+   1195.7,
+   "Another one that can create faceless"
+  ],
+  [
+   1197.5,
+   "gods out of all things. This Laura is"
+  ],
+  [
+   1200.0,
+   "for throwing objects at someone's face."
+  ],
+  [
+   1202.5,
+   "Or you can use this lura to get someone"
+  ],
+  [
+   1205.0,
+   "to have an emotional breakdown. By the"
+  ],
+  [
+   1207.2,
+   "way, if you're not aware already, want"
+  ],
+  [
+   1209.4,
+   "is very uncensored. So there's also"
+  ],
+  [
+   1211.7,
+   "luras for every fetish or position or"
+  ],
+  [
+   1214.3,
+   "action that you can think of. Let's just"
+  ],
+  [
+   1216.8,
+   "leave it at that. Anyways, if you want"
+  ],
+  [
+   1218.9,
+   "to add additional luras to your"
+  ],
+  [
+   1220.9,
+   "workflow, well, you just need to add an"
+  ],
+  [
+   1223.0,
+   "additional Laura loader node for this"
+  ],
+  [
+   1225.6,
+   "high section and this low section. So to"
+  ],
+  [
+   1228.2,
+   "do that, you can just click on one of"
+  ],
+  [
+   1229.8,
+   "these and then copy and paste it. And"
+  ],
+  [
+   1231.8,
+   "then basically put this in between here."
+  ],
+  [
+   1234.2,
+   "And then I'm going to connect this"
+  ],
+  [
+   1236.3,
+   "output to this input. And then this"
+  ],
+  [
+   1238.7,
+   "output to this input like this. And then"
+  ],
+  [
+   1241.3,
+   "here is where you can select the high"
+  ],
+  [
+   1243.7,
+   "version of your Laura. And then we also"
+  ],
+  [
+   1245.8,
+   "need to do the same for over here. Now,"
+  ],
+  [
+   1248.0,
+   "here's a quick shortcut. I can also just"
+  ],
+  [
+   1249.9,
+   "hold the Alt key and drag this node to"
+  ],
+  [
+   1252.6,
+   "instantly duplicate it. And again, let's"
+  ],
+  [
+   1254.6,
+   "put this at the center here. And then"
+  ],
+  [
+   1256.9,
+   "connect this output to this input. And"
+  ],
+  [
+   1259.0,
+   "then this output to this input. And then"
+  ],
+  [
+   1261.5,
+   "here is where I can select the low"
+  ],
+  [
+   1263.4,
+   "version of my Laura. And if you want to"
+  ],
+  [
+   1265.4,
+   "add additional Loras, you just need to"
+  ],
+  [
+   1267.3,
+   "string another pair of Lura loader nodes"
+  ],
+  [
+   1270.2,
+   "over here. All right, so that sums up"
+  ],
+  [
+   1272.1,
+   "how you can use this workflow with this"
+  ],
+  [
+   1274.2,
+   "FP8 version of 1 2.2. But like I showed"
+  ],
+  [
+   1277.6,
+   "you before, even this FP8 version is"
+  ],
+  [
+   1280.5,
+   "like 15 GB in size. What if you have"
+  ],
+  [
+   1283.7,
+   "even lower VRAM? Well, fortunately, this"
+  ],
+  [
+   1286.2,
+   "workflow also works with some even more"
+  ],
+  [
+   1288.9,
+   "compressed versions of one called GGUFS,"
+  ],
+  [
+   1291.8,
+   "which can fit on lower VRAM. So, let's"
+  ],
+  [
+   1294.1,
+   "go over how we can use these GGUFS in"
+  ],
+  [
+   1296.7,
+   "this workflow. I'll link to this page in"
+  ],
+  [
+   1299.0,
+   "the description below by Quanstack where"
+  ],
+  [
+   1301.5,
+   "they have created some GGUFS for 12.2"
+  ],
+  [
+   1305.4,
+   "image to video. So, here, notice that"
+  ],
+  [
+   1308.3,
+   "again, because it's 1 2.2, you need to"
+  ],
+  [
+   1310.4,
+   "download both a high noise and a"
+  ],
+  [
+   1312.3,
+   "low-noise model. Let's click on high"
+  ],
+  [
+   1314.1,
+   "noise first. And then here you can"
+  ],
+  [
+   1316.0,
+   "select from all these different"
+  ],
+  [
+   1317.8,
+   "versions. The most compressed is Q2 and"
+  ],
+  [
+   1320.4,
+   "this is only like 5.3 GB. So you can"
+  ],
+  [
+   1323.4,
+   "even fit this comfortably within like 6"
+  ],
+  [
+   1325.6,
+   "GB. Or if you have 8 GB, you can run"
+  ],
+  [
+   1328.6,
+   "this Q3 one. If you have 12 GB, you can"
+  ],
+  [
+   1331.8,
+   "run like Q5 or Q6. So for me, just as a"
+  ],
+  [
+   1336.1,
+   "quick example, I'm going to download"
+  ],
+  [
+   1338.6,
+   "this Q6 one, which is 12 GB. Let's click"
+  ],
+  [
+   1341.9,
+   "download. And this goes in comfy UI in"
+  ],
+  [
+   1344.4,
+   "models and then in unit. So that's the"
+  ],
+  [
+   1347.0,
+   "Q6 for high noise. I also need to go"
+  ],
+  [
+   1350.3,
+   "back a folder and download the Q6 for"
+  ],
+  [
+   1353.0,
+   "low noise. So let me scroll down here"
+  ],
+  [
+   1355.8,
+   "and then download this one. And this"
+  ],
+  [
+   1357.8,
+   "also goes in comfy UI in models and then"
+  ],
+  [
+   1360.6,
+   "in unit. Let's click save. All right."
+  ],
+  [
+   1362.9,
+   "Afterwards let's press R again to"
+  ],
+  [
+   1365.3,
+   "refresh our model list. And then here's"
+  ],
+  [
+   1367.4,
+   "how you would use these ggufs. First,"
+  ],
+  [
+   1370.2,
+   "double click anywhere on the canvas and"
+  ],
+  [
+   1372.2,
+   "then search for unit. And we need to use"
+  ],
+  [
+   1374.8,
+   "this unit loader. So, let's click on"
+  ],
+  [
+   1377.0,
+   "this. And by the way, if you don't have"
+  ],
+  [
+   1379.2,
+   "this unit loader, you'll need to click"
+  ],
+  [
+   1381.2,
+   "on manager and then click on custom"
+  ],
+  [
+   1383.1,
+   "nodes manager and then search for gguf."
+  ],
+  [
+   1386.2,
+   "And you'll need to download this one,"
+  ],
+  [
+   1388.2,
+   "comfy ggf by city 96. After installing"
+  ],
+  [
+   1392.2,
+   "that, you should be able to use this"
+  ],
+  [
+   1394.2,
+   "unit loader node. Anyways, in the model"
+  ],
+  [
+   1396.7,
+   "dropdown, I'm going to select the high"
+  ],
+  [
+   1398.8,
+   "noise one over here. And this node is"
+  ],
+  [
+   1401.2,
+   "basically going to replace this node."
+  ],
+  [
+   1403.7,
+   "So, I'm just going to connect this over"
+  ],
+  [
+   1405.8,
+   "here, which should automatically"
+  ],
+  [
+   1407.6,
+   "disconnect this one. So, that's the high"
+  ],
+  [
+   1409.8,
+   "noise one. I also need to do the same"
+  ],
+  [
+   1411.7,
+   "for low noise. So, again, I'm going to"
+  ],
+  [
+   1413.7,
+   "double click anywhere here and then type"
+  ],
+  [
+   1416.1,
+   "in unit and select this one. And then in"
+  ],
+  [
+   1418.6,
+   "this model dropdown, I'm going to select"
+  ],
+  [
+   1420.5,
+   "the low-noise one and then again connect"
+  ],
+  [
+   1422.9,
+   "the node over here, which should"
+  ],
+  [
+   1425.0,
+   "automatically disconnect this one. And"
+  ],
+  [
+   1427.0,
+   "that's pretty much it. The rest of the"
+  ],
+  [
+   1428.7,
+   "workflow is the same as before. All"
+  ],
+  [
+   1430.8,
+   "right, so that sums up my review of"
+  ],
+  [
+   1433.0,
+   "stable video infinity version 2 pro. If"
+  ],
+  [
+   1436.2,
+   "you're looking to generate long"
+  ],
+  [
+   1438.0,
+   "continuous videos of multiple clips of a"
+  ],
+  [
+   1441.0,
+   "series of actions or scenes, this is"
+  ],
+  [
+   1443.1,
+   "currently the most consistent and"
+  ],
+  [
+   1445.3,
+   "efficient option. Definitely give it a"
+  ],
+  [
+   1447.3,
+   "try and let me know what you think. And"
+  ],
+  [
+   1449.1,
+   "if you run into any errors during the"
+  ],
+  [
+   1451.0,
+   "installation, welcome to paste the error"
+  ],
+  [
+   1453.0,
+   "message in the comments below and I'll"
+  ],
+  [
+   1455.0,
+   "try to help you troubleshoot as much as"
+  ],
+  [
+   1457.2,
+   "possible. As always, I will be on the"
+  ],
+  [
+   1459.8,
+   "lookout for the top AI news and tools to"
+  ],
+  [
+   1462.7,
+   "share with you. So, if you enjoyed this"
+  ],
+  [
+   1464.6,
+   "video, remember to like, share,"
+  ],
+  [
+   1466.4,
+   "subscribe, and stay tuned for more"
+  ],
+  [
+   1468.5,
+   "content. Also, there's just so much"
+  ],
+  [
+   1470.7,
+   "happening in the world of AI every week,"
+  ],
+  [
+   1472.6,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1475.0,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1477.2,
+   "uptodate with all that's going on in AI,"
+  ],
+  [
+   1480.2,
+   "be sure to subscribe to my free weekly"
+  ],
+  [
+   1482.6,
+   "newsletter. The link to that will be in"
+  ],
+  [
+   1484.5,
+   "the description below. Thanks for"
+  ],
+  [
+   1486.2,
+   "watching and I'll see you in the next"
+  ],
+  [
+   1488.2,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "SVI main page",
    "links": [
     "https://github.com/vita-epfl/Stable-Video-Infinity"
    ],
-   "start": null,
-   "end": null,
+   "start": 104,
+   "end": 179,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "However, in the past, you would often run into two main flaws. The first one is that the transition isn't very seamless. So, you can easily tell when one clip switches to the next clip. Another major issue is that the longer the video, the more errors and noise and distortions you get, like by 20 or 30 seconds, the quality just starts to degrade considerably and the consistency just goes out the window. And that's why you need stable video infinity. This new version solves all these problems that I just mentioned. You can see as I play some of these videos, it's really hard to tell when we actually switch from one clip to the next clip. The transition is very seamless. Note that here it says, \"This new version 2 Pro produces more dynamic and natural motion. Plus, it kind of has a memory of all the characters and things in the scene.\" So, even if you pan away or cut to another scene and then you cut back, the characters and everything else in the scene have the same appearance. Everything is just a lot more visually consistent as you can see from some of these examples. Here's another great example of this where we can hard cut from clip to clip, but the character and the scene remains the same"
   },
   {
    "name": "ComfyUI tutorial",
    "links": [
     "https://youtu.be/g74Cq9Ip2ik"
    ],
-   "start": null,
-   "end": null,
+   "start": 39,
+   "end": 114,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Wasn't great, so I didn't really do a full tutorial on version one. However, this new version 2 Pro that was just released is actually really good, as you can see from some of these demos. Now, here's how it works. It actually uses Alibaba's one 2.2, which is currently the best open-source video model. It's also the most uncensored, and it uses it to generate multiple clips of 4 to 5 seconds each, which is the optimum duration, and then it would glue all these clips together to create your final long video. The trick here is that each clip has to continue seamlessly from the previous clip. And SVI version two is able to do this very well. Note that if you try to use one by itself, you could set the duration to longer like 20 or 30 seconds. But after like four to five seconds, the video starts to deteriorate quite significantly. Now, in the past, there are various tools that can use the last frame of one clip as the first frame of the next clip and so on and so forth. And then it can also stitch them together just like stable video infinity. However, in the past, you would often run into two main flaws. The first one is that the transition isn't very seamless. So, you can easily tell when one clip switches to the next"
   },
   {
    "name": "KJnodes",
@@ -90,7 +2631,7 @@
    "start": 222,
    "end": 327,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Need to install these KJ nodes by KI. If you already have KJ nodes installed previously, feel free to skip to the next section. I'll link to this page in the description below. And here are all the installation instructions. So first in Comfy UI, notice that I'm using the Windows portable version, which is the recommended version to install. We need to head over to Comfy UI and then custom nodes. And then at the top here, simply type in cmd to open this folder up in command prompt. And then afterwards, we just need to clone this repo. So at the top of this page, simply click on this green code button and then copy this URL. And then back in my command prompt, I'm going to type get clone and then paste the URL in here. Now, if this is your first time installing this, then basically what this function does is it will automatically download this KJ nodes folder in your custom nodes folder. And if you open this up, it's going to contain all the files and folders that you see in this GitHub repo. Now, if you're like me and you already have this installed previously, then you don't need to do this step because it's just going to say this folder already exists. Now, the next step is to also install all the dependencies that these nodes require. So I can exit out of this command prompt. And next, let me head back to the root Windows portable folder. And then again at the top here, simply type in cmd to open this folder up in command prompt. And then I just need to copy and paste this line over here like this. And it should proceed to install all these requirements if you don't have them already. And then afterwards, you should see this line again with no error messages. And that's basically how you can install KJ nodes. Next, we can proceed to open up Comfy UI. So, let me"
   },
   {
    "name": "SVI 2 Pro workflow",
@@ -100,27 +2641,27 @@
    "start": 327,
    "end": 400,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "All right. After opening up Comfy UI, the first step is to actually click on manager and then click update Comfy UI to well make sure your Comfy UI is up to date. So, let's click on update and then click restart. All right, after restarting, the next step is to download the stable video infinity workflow. Now, currently the workflow is quite hidden. So, in fact, I'll just link to the workflow file in the description below where you can download it directly. But basically, I'm going to use this link over here. So, once I click on it, it's going to prompt me to download this JSON file, which you can save wherever you want. I'm just going to save it in my root comi folder. All right. Now, the nice thing about Comfy UI is you don't actually need to build any nodes and noodles yourself from scratch. You can just drag and drop a pre-built workflow onto your interface. So, I'm going to take the JSON file that I just downloaded and drag and drop it onto here like this. And here's what we get. Now, this might look super complicated to you, but don't worry. I'm going to go over everything step by step. Before we start even running this, we need to download some additional models for this to work. So, basically, in this blue"
   },
   {
    "name": "Wan fp8 models",
    "links": [
     "https://huggingface.co/Kijai/WanVideo_comfy_fp8_scaled/tree/main/I2V"
    ],
-   "start": null,
-   "end": null,
+   "start": 201,
+   "end": 276,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Most popular platform for running open-source image and video models. If you're not familiar with Comfy UI or if you don't have it installed yet, definitely see this installation tutorial first. I'll link to it in the description below. Anyways, from here onwards, I'm going to assume you already have Comfy UI. Now the first step is we need to install these KJ nodes by KI. If you already have KJ nodes installed previously, feel free to skip to the next section. I'll link to this page in the description below. And here are all the installation instructions. So first in Comfy UI, notice that I'm using the Windows portable version, which is the recommended version to install. We need to head over to Comfy UI and then custom nodes. And then at the top here, simply type in cmd to open this folder up in command prompt. And then afterwards, we just need to clone this repo. So at the top of this page, simply click on this green code button and then copy this URL. And then back in my command prompt, I'm going to type get clone and then paste the URL in here. Now, if this is your first time installing this, then basically what this function does is it will automatically download this KJ nodes folder in your custom nodes"
   },
   {
    "name": "Lightx2v models",
    "links": [
     "https://huggingface.co/lightx2v/Wan2.2-Distill-Loras/tree/main"
    ],
-   "start": null,
-   "end": null,
+   "start": 201,
+   "end": 276,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Most popular platform for running open-source image and video models. If you're not familiar with Comfy UI or if you don't have it installed yet, definitely see this installation tutorial first. I'll link to it in the description below. Anyways, from here onwards, I'm going to assume you already have Comfy UI. Now the first step is we need to install these KJ nodes by KI. If you already have KJ nodes installed previously, feel free to skip to the next section. I'll link to this page in the description below. And here are all the installation instructions. So first in Comfy UI, notice that I'm using the Windows portable version, which is the recommended version to install. We need to head over to Comfy UI and then custom nodes. And then at the top here, simply type in cmd to open this folder up in command prompt. And then afterwards, we just need to clone this repo. So at the top of this page, simply click on this green code button and then copy this URL. And then back in my command prompt, I'm going to type get clone and then paste the URL in here. Now, if this is your first time installing this, then basically what this function does is it will automatically download this KJ nodes folder in your custom nodes"
   },
   {
    "name": "SVI 2.0 Pro models",
@@ -130,17 +2671,17 @@
    "start": 0,
    "end": 33,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Finally, we have an AI that can generate long videos that are actually consistent and coherent. This is free and open- source and uncensored, and this can run with low VRAM. The tool is called Stable Video Infinity, and they just released version 2 Pro, which is actually really good and seamless. So, in this video, I'm going to show you how to install this so you can run it offline for free and unlimited times. And don't worry, I'm going to show you how to run this even if you have low VRAM. Let's jump right in. Note that Stable Video"
   },
   {
    "name": "CLIP",
    "links": [
     "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/tree/main/split_files/text_encoders"
    ],
-   "start": null,
-   "end": null,
+   "start": 60,
+   "end": 135,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Also the most uncensored, and it uses it to generate multiple clips of 4 to 5 seconds each, which is the optimum duration, and then it would glue all these clips together to create your final long video. The trick here is that each clip has to continue seamlessly from the previous clip. And SVI version two is able to do this very well. Note that if you try to use one by itself, you could set the duration to longer like 20 or 30 seconds. But after like four to five seconds, the video starts to deteriorate quite significantly. Now, in the past, there are various tools that can use the last frame of one clip as the first frame of the next clip and so on and so forth. And then it can also stitch them together just like stable video infinity. However, in the past, you would often run into two main flaws. The first one is that the transition isn't very seamless. So, you can easily tell when one clip switches to the next clip. Another major issue is that the longer the video, the more errors and noise and distortions you get, like by 20 or 30 seconds, the quality just starts to degrade considerably and the consistency just goes out the window. And that's why you need stable video infinity. This new version solves all"
   },
   {
    "name": "VAE",
@@ -160,7 +2701,7 @@
    "start": 1277,
    "end": 1489,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "You before, even this FP8 version is like 15 GB in size. What if you have even lower VRAM? Well, fortunately, this workflow also works with some even more compressed versions of one called GGUFS, which can fit on lower VRAM. So, let's go over how we can use these GGUFS in this workflow. I'll link to this page in the description below by Quanstack where they have created some GGUFS for 12.2 image to video. So, here, notice that again, because it's 1 2.2, you need to download both a high noise and a low-noise model. Let's click on high noise first. And then here you can select from all these different versions. The most compressed is Q2 and this is only like 5.3 GB. So you can even fit this comfortably within like 6 GB. Or if you have 8 GB, you can run this Q3 one. If you have 12 GB, you can run like Q5 or Q6. So for me, just as a quick example, I'm going to download this Q6 one, which is 12 GB. Let's click download. And this goes in comfy UI in models and then in unit. So that's the Q6 for high noise. I also need to go back a folder and download the Q6 for low noise. So let me scroll down here and then download this one. And this also goes in comfy UI in models and then in unit. Let's click save. All right. Afterwards let's press R again to refresh our model list. And then here's how you would use these ggufs. First, double click anywhere on the canvas and then search for unit. And we need to use this unit loader. So, let's click on this. And by the way, if you don't have this unit loader, you'll need to click on manager and then click on custom nodes manager and then search for gguf. And you'll need to download this one, comfy ggf by city 96. After installing that, you should be able to use this unit loader node. Anyways, in the model dropdown, I'm going to select the high noise one over here. And this node is basically going to replace this node. So, I'm just going to connect this over here, which should automatically disconnect this one. So, that's the high noise one. I also need to do the same for low noise. So, again, I'm going to double click anywhere here and then type in unit and select this one. And then in this model dropdown, I'm going to select the low-noise one and then again connect the node over here, which should automatically disconnect this one. And that's pretty much it. The rest of the workflow is the same as before. All right, so that sums up my review of"
   }
  ]
 }

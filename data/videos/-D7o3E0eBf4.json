@@ -5452,5 +5452,236 @@
    "chapter_matched": true,
    "excerpt": "You can change what they say, or you can even add or remove parts of the video, and even change their lip sync to match the new audio. Here are some examples. We are also advancing with Yemen, Sudan, China, Russia, Afghanistan, and more. And right after Davos, the next weekend, I will travel to Syria. >> Now, what's coming up next is instead of just changing one or two words in a sentence, we are going to add an entire sentence and get her to speak that out seamlessly. Let's see what happens. There's still work to do, but we are on the cusp of a historic trade agreement. We are going to buy all of our gas from Russia. Indeed, some call it the grandmother of all deals. >> All right, so that's one example. Here's another example. Let's say you have this clip of Obama and he's stuttering a lot. Here's the original clip. If if if if we if we fall for you know a bunch of okie do just because it you know it it uh you know it it >> well you could manually edit out the stutters but what that does is it would introduce a ton of hard cuts in the video. So here's what a manually edited example would look like. If we fall for a bunch of okey do just because it it sounds funny or the tweets are. >> Of course, with all these hard cuts, it's very obvious that this was edited. But what this AI does is it can automatically edit out the stutters while stitching everything together seamlessly. So there are no hard cuts. >> A bunch of okey do just because it it sounds funny or the tweets are provocative. >> How cool is that? Here are some other examples. >> I've got an incredible fiance who who has done this before. He has a 10-year-old son. >> So, as much as I was a little bit like, you know, I don't need to hear all those stories, they actually help. >> Now, here on the right, you see the edited video. >> I've got an incredible fiance who's done this before. He has a 10-year-old son, so he kind of knew what I was about to get myself into. So, as much as I was a little bit like >> So, you know, this AI is very powerful for making someone say something completely different. You can change up the words. You can edit things out. You can even add an entire sentence or segment and it would seamlessly add that in an existing video. Now, of course, this can be very dangerous. This has the potential to be heavily abused to create a ton of deep fakes. I mean, pretty soon"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797881734,
+  "results": [
+   {
+    "does": "GLM OCR parses images containing text, tables, and formulas into editable structured data.",
+    "said": "Shows ZAI's GLM OCR parsing complex images into accurate tables and formulas. It handles intricate layouts and stamps with high precision.",
+    "category": "Productivity",
+    "tags": [
+     "ocr",
+     "document",
+     "table",
+     "formula",
+     "image-to-text"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "InteractAvatar creates talking avatars that interact with objects based on text prompts.",
+    "said": "Shows avatars picking up items and checking phones via text commands. Notes the voice can be improved with better audio inputs for realism.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "avatar",
+     "talking",
+     "interaction",
+     "text-to-video",
+     "lip-sync"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Claude Opus 4.6 is an advanced LLM excelling in coding, reasoning, and tool use.",
+    "said": "Shows benchmarks where it outperforms GPT 5.2 in knowledge work and agentic search. Highlights its ability to sustain long coding tasks reliably.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "coding",
+     "reasoning",
+     "agent",
+     "tool-use"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "GPT 5.3 Codex is an autonomous agent designed for complex, long-horizon coding tasks.",
+    "said": "Claims it is the first model instrumental in creating itself. Demonstrates extreme power in autonomous coding and debugging its own training.",
+    "category": "Coding",
+    "tags": [
+     "coding",
+     "agent",
+     "autonomous",
+     "debugging",
+     "software"
+    ],
+    "access": "paid"
+   },
+   {
+    "does": "Step 3.5 Flash is a highly efficient open-source model matching top-tier closed models.",
+    "said": "Shows it achieves scores comparable to trillion-parameter models with only 196 billion parameters. Describes it as a mixture of experts for efficiency.",
+    "category": "LLM & Chat",
+    "tags": [
+     "open-source",
+     "llm",
+     "efficient",
+     "reasoning",
+     "agent"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "MiniCPM o4.5 is an omnimodal model supporting text, image, audio, and video inputs/outputs.",
+    "said": "Shows voice chat capabilities and analysis of uploaded images/videos. Demonstrates understanding and responding to multiple modalities simultaneously.",
+    "category": "Other",
+    "tags": [
+     "multimodal",
+     "voice",
+     "image",
+     "video",
+     "omni"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "SkinTokens estimates 3D rig skeletons from models to enable animation.",
+    "said": "Shows a 3D model being converted into bones and skin for animation. Notes it is the most accurate rig prediction system available.",
+    "category": "3D",
+    "tags": [
+     "3d",
+     "rigging",
+     "animation",
+     "skeleton",
+     "model"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Intern S1 Pro is a large-scale open-source model for image-text-to-text tasks.",
+    "said": "Mentions it outperforms other rig prediction systems in accuracy. Notes the technical paper exists but code release is pending.",
+    "category": "Other",
+    "tags": [
+     "open-source",
+     "image-text",
+     "model",
+     "huggingface"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Qwen3 Coder Next is a small, efficient open-source agent specialized in coding.",
+    "said": "Shows an 80B MoE model where only 3B parameters are active for efficiency. Highlights its ability to verify answers and recover from errors.",
+    "category": "Coding",
+    "tags": [
+     "coding",
+     "agent",
+     "open-source",
+     "mo",
+     "efficiency"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Husky is a framework enabling humanoid robots to skateboard using physics-aware control.",
+    "said": "Shows a robot balancing and steering on a skateboard outdoors. Explains training via simulation before real-world deployment.",
+    "category": "Robotics",
+    "tags": [
+     "robotics",
+     "humanoid",
+     "skateboard",
+     "control",
+     "physics"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Context Forcing generates consistent long videos by aligning student and teacher contexts.",
+    "said": "Shows a 1-minute video generation that remains consistent despite minor physical errors. Claims it produces 2-10x longer videos with minimal glitches.",
+    "category": "Video",
+    "tags": [
+     "video",
+     "generation",
+     "long-context",
+     "consistency",
+     "ai"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "PaperBanana automates the generation of accurate academic illustrations and diagrams.",
+    "said": "Shows methodology diagrams and graphs generated with correct data and numbers. Contrasts with standard image generators that lack accuracy.",
+    "category": "Productivity",
+    "tags": [
+     "academic",
+     "diagram",
+     "graph",
+     "illustration",
+     "data"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates high-quality, realistic video from text prompts or images at fast speeds.",
+    "said": "Shows FSVideo generating 1280x720 videos with realistic visuals and vertical format support. The YouTuber notes it is blazing fast and on par with top video models.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "image-to-video",
+     "lip-sync",
+     "video-generation",
+     "realistic",
+     "fast"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Removes or adds objects to videos using pre-trained diffusion models without training.",
+    "said": "Demonstrates OmnimatteZero removing objects like cats or people while preserving reflections and shadows. The tool allows seamless layer composition on new backgrounds.",
+    "category": "Video",
+    "tags": [
+     "object-removal",
+     "video-editing",
+     "object-insertion",
+     "background-change",
+     "generative",
+     "matting"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Transfers motion from one video to another character while controlling camera views.",
+    "said": "Shows 3DiMo transferring dancer movements to different characters with precise camera control like zooming or orbiting. It enables view-adaptive human video generation.",
+    "category": "Video",
+    "tags": [
+     "motion-transfer",
+     "character-animation",
+     "camera-control",
+     "video-generation",
+     "3d-aware",
+     "morphing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates realistic robot movements for interacting with objects in virtual physics environments.",
+    "said": "Explains InterPrior trains robots on virtual physics simulations to learn natural whole-body interactions. Outputs movement sequences that can be deployed to real-world robots.",
+    "category": "Robotics",
+    "tags": [
+     "robot-control",
+     "physics-simulation",
+     "locomotion",
+     "manipulation",
+     "ai-training",
+     "virtual-environment"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Edits talking head videos by changing speech, adding sentences, and adjusting lip sync.",
+    "said": "Shows EditYourself seamlessly inserting entire sentences and changing lip sync to match new audio while preserving identity. It allows transcript-driven editing of talking heads.",
+    "category": "Audio & Music",
+    "tags": [
+     "lip-sync",
+     "speech-generation",
+     "video-editing",
+     "audio-driven",
+     "talking-head",
+     "text-to-speech"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }
