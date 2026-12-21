@@ -3077,5 +3077,37 @@
    "chapter_matched": false,
    "excerpt": "Which I'll link to in the description below, you can actually download and use Evo 2. So here it contains all the instructions on how to set this up. Now, in addition to just releasing the models, they've also released the data set, excluding human viruses, plus also the training and fine-tuning code. So everything is here. If you have enough compute and infrastructure at home, you could potentially download everything and train or fine-tune your own AI model that understands and can generate DNA. Now, if I click on Hugging Face for the 40 billion parameter model, it is 82 GB in size. You'll need quite a high-end GPU to run this. Anyways, back to Evo 2. This actually opens up a ton of possibilities, and this is just the beginning. You see, if we have an AI that can understand DNA and also generate new DNA, we could use it to design better genetically modified crops, to create plants that are more nutritious or maybe more resilient or more efficient at producing energy for biofuels. The implications for food security and sustainable energy are huge. But it doesn't just stop at plants. If we were to really stretch this out, maybe we could also get this to analyze the human genome at a level much deeper than we currently"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797855689,
+  "results": [
+   {
+    "does": "Predicts functional properties from genomic sequences and provides a generative model for biological researchers.",
+    "said": "Shows how current language models like ChatGPT work with natural language, then explains DNA is the language of life. The paper breaks down this biological foundation model into simple terms for understanding.",
+    "category": "Research & Science",
+    "tags": [
+     "genome",
+     "dna",
+     "biology",
+     "genomic-modeling",
+     "ai-science"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "A state-of-the-art DNA language model for long context modeling and design at single-nucleotide resolution.",
+    "said": "Says users can download the model, dataset, and training code to fine-tune their own AI. Notes the 40 billion parameter model is 82 GB and requires high-end GPUs to run.",
+    "category": "Research & Science",
+    "tags": [
+     "dna",
+     "genome",
+     "open-source",
+     "long-context",
+     "biological-ai"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

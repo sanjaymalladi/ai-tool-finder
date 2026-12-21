@@ -3423,5 +3423,67 @@
    "chapter_matched": true,
    "excerpt": "This does require that you have conda installed first. If you already have conda installed, feel free to skip to the next section. If you don't, here's how to install it. Now Anaconda is a package that installs a ton of different Python libraries for data science and machine learning. And most of these packages are needed to run AI tools like one to GP. However, Anaconda is quite bulky so it takes up a few gigabytes in size. So what I recommend instead is installing Miniconda. This is a bare-bones package of Anaconda which only installs the essential packages and you can always install additional packages later if you want. So this saves you a lot of space and it's faster to install. So I'm going to link to this Miniconda installer page in the description below. And then if you scroll down here, all you need to do is click on this link to sign up for free first, but then afterwards you can download this Miniconda installer. So let's click on this and then you can save this anywhere. All right, after downloading the EXE I'm going to open this up and it's going to launch this installer. So I'm going to click next and then agree and then let's set this to all users. I'm going to go with the default destination folder and then I'm going to check this as well, clear the package cache upon completion. This just gives you back some more disk space without affecting functionality. All right, once that's completed let's click next and then we are finished. Now we aren't done yet. So if you open up the command prompt and you type in conda version, you're still going to see that conda is not recognized. This is because we haven't added Anaconda to our path yet. So let's exit out of this and then to add it to our path, we simply search for this function, edit the system environment variables. We're going to click on this and then click on environment variables and then click on the one that says path and then click edit. And here's where you add in the path of Anaconda. So it depends where you installed Anaconda. For me I installed it in program data. So it's going to be in program data {slash} mini conda. And then if I double click on scripts, you can see that conda is here. So, this is the folder we want to paste in. So, I'm going to right click on this and then copy as path. And then back in the environment variables window, I'm going to click new and then paste in the"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797856269,
+  "results": [
+   {
+    "does": "Generates open-source video with native synchronized audio up to 20 seconds and 4K resolution.",
+    "said": "Shows it runs on low VRAM and generates unlimited offline video. Says it is the best open-source model with audio baked in.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "audio",
+     "open-source",
+     "local",
+     "4k",
+     "low-vram"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A lightweight wrapper that enables running various open-source video models on low-end GPUs.",
+    "said": "Shows how to install via conda and run the Python script. Says it supports models like LTX and Wan for GPU-poor users.",
+    "category": "Video",
+    "tags": [
+     "wrapper",
+     "gpu-poor",
+     "open-source",
+     "local",
+     "video",
+     "install"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A version control system used to manage files and code repositories for software development.",
+    "said": "Shows the Windows installer download and default installation steps. Says it is required to manage the project files for the tools.",
+    "category": "Productivity",
+    "tags": [
+     "version-control",
+     "git",
+     "windows",
+     "install",
+     "code",
+     "repository"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "A lightweight Python distribution providing essential packages for data science and machine learning environments.",
+    "said": "Shows how to install it as an alternative to the bulky Anaconda. Says it saves space and is faster for setting up AI tools.",
+    "category": "Productivity",
+    "tags": [
+     "python",
+     "conda",
+     "environment",
+     "install",
+     "data-science",
+     "lightweight"
+    ],
+    "access": "free"
+   }
+  ]
+ }
 }

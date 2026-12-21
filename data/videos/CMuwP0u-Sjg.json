@@ -3371,5 +3371,109 @@
    "chapter_matched": false,
    "excerpt": "Distortion, phaser, sub bass, upper mids, acid, gritty, wide, dubstep, etc. etc. Plus it's going to be eight bars at 140 BPM in the key of E minor. Let's hear what this sounds like. >> >> So it does have some bass plus mids. There is some phaser effect. Plus there is like medium delay and reverb. Plus it does sound acid and gritty. And I verified that this is indeed eight bars at 140 BPM in the key of E minor. Here's another example. Here's another bass track, so it's going to be sub bass, bass, gritty, small, square. So, you can even like define the shape of the synth, and then dark, digital, thick, etc., etc. Epic, choppy, melody, four bars, 150 bpm in the key of G sharp minor. >> >> And indeed, this does sound like a square shape. It's pretty small, plus it's clean and simple. Or here's a flute example, so it's going to be flute, and then pizzicato, punchy, present, ambient, etc., etc."
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797855636,
+  "results": [
+   {
+    "does": "Foundation-1 is a text-conditioned audio model for generating structured music stems and instruments.",
+    "said": "Shows demos of creating separate stems that fit together for manual mixing. Says it follows tempo, key, and bar count while using low VRAM and running fast.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-audio",
+     "music-production",
+     "stem-generation",
+     "open-source",
+     "low-vram",
+     "tempo-control"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "RC Stable Audio Tools provides training and inference tools for conditional generative audio models.",
+    "said": "Shows how to download the fork and install Git. Says it enables dynamic model swapping and enhances functionality for audio generation.",
+    "category": "Audio & Music",
+    "tags": [
+     "audio-generation",
+     "model-training",
+     "inference-tools",
+     "conditional-audio",
+     "github",
+     "windows"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "ComfyUI nodes allow users to run Foundation-1 with structured text-to-sample diffusion controls.",
+    "said": "Shows integration with ComfyUI for specifying BPM, key, and effects. Says it understands notation, timbre, and generates musically coherent loops.",
+    "category": "Audio & Music",
+    "tags": [
+     "comfyui",
+     "diffusion-model",
+     "music-generation",
+     "workflow",
+     "structured-controls",
+     "bpm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Git is a distributed version control system for managing code repositories.",
+    "said": "Shows the Windows installer download process. Says it is required for cloning the RC Stable Audio Tools repository.",
+    "category": "Coding",
+    "tags": [
+     "version-control",
+     "git",
+     "windows",
+     "repository",
+     "code-management",
+     "installer"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Miniconda is a lightweight package manager for installing Python environments and libraries.",
+    "said": "Shows how to create virtual environments to avoid dependency conflicts. Says it is recommended over the bulky Anaconda distribution for AI tools.",
+    "category": "Productivity",
+    "tags": [
+     "python",
+     "virtual-environment",
+     "conda",
+     "package-manager",
+     "data-science",
+     "installation"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Heartmula is a tool for generating heart rate variability data or related health metrics.",
+    "said": "No transcript provided. The video link is listed but no spoken content or demonstration is available in the source text.",
+    "category": "Other",
+    "tags": [
+     "health",
+     "biometrics",
+     "heart-rate",
+     "data-generation",
+     "unknown",
+     "video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "ACE Step 1.5 is an AI model for generating distorted and gritty audio effects.",
+    "said": "Shows examples of sub bass, phaser, and acid effects. Says it allows defining shape, tempo, key, and bar count for precise audio synthesis.",
+    "category": "Audio & Music",
+    "tags": [
+     "audio-effects",
+     "distortion",
+     "synth",
+     "bass-generation",
+     "tempo-control",
+     "key-control"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

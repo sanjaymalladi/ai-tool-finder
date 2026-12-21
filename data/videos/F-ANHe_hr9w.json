@@ -99,18 +99,2987 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/F-ANHe_hr9w/hqdefault.jpg",
  "view_count": 103569,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "Open-source has caught up again. We have"
+  ],
+  [
+   2.9,
+   "a new number one open-source model, and"
+  ],
+  [
+   5.6,
+   "get this, it's as good or even better"
+  ],
+  [
+   8.2,
+   "than the top closed models out there,"
+  ],
+  [
+   10.4,
+   "including Gemini 3 or Opus 4.5 or GPT"
+  ],
+  [
+   13.9,
+   "5.2. That's pretty insane. So, this"
+  ],
+  [
+   16.7,
+   "model is called Kimikatsu 2.5, and in"
+  ],
+  [
+   19.5,
+   "this video, I'm going to go over all the"
+  ],
+  [
+   21.3,
+   "cool things that it can do. Plus, of"
+  ],
+  [
+   23.4,
+   "course, we're going to go over specs and"
+  ],
+  [
+   24.9,
+   "benchmarks and how you can use it. Let's"
+  ],
+  [
+   27.2,
+   "jump right in. Thanks to HubSpot for"
+  ],
+  [
+   29.3,
+   "sponsoring this video. First of all,"
+  ],
+  [
+   31.1,
+   "this is an open-source multimodal model."
+  ],
+  [
+   34.0,
+   "So, not only can it understand text, but"
+  ],
+  [
+   36.0,
+   "you can also upload images and documents"
+  ],
+  [
+   38.7,
+   "for it to analyze and understand. I'll"
+  ],
+  [
+   40.9,
+   "go over the specs and benchmarks in a"
+  ],
+  [
+   42.5,
+   "second, but first of all, let's go over"
+  ],
+  [
+   44.4,
+   "some insane examples. You can currently"
+  ],
+  [
+   47.3,
+   "use this for free on kimikatsu.com,"
+  ],
+  [
+   49.2,
+   "which I'll link to in the description"
+  ],
+  [
+   50.6,
+   "below. And then, in this model"
+  ],
+  [
+   52.4,
+   "drop-down, we have Kimikatsu Instant,"
+  ],
+  [
+   55.1,
+   "which responds a lot faster, but it"
+  ],
+  [
+   56.7,
+   "doesn't think as much, so you'll use"
+  ],
+  [
+   58.5,
+   "this for like simpler tasks. Whereas,"
+  ],
+  [
+   60.8,
+   "for Kimikatsu Thinking, this allows it"
+  ],
+  [
+   62.8,
+   "to think for longer and handle more"
+  ],
+  [
+   64.6,
+   "complex or multi-step reasoning"
+  ],
+  [
+   66.5,
+   "questions. And then, we also have"
+  ],
+  [
+   68.3,
+   "Kimikatsu Agent, which autonomously"
+  ],
+  [
+   70.8,
+   "helps you analyze or create assets such"
+  ],
+  [
+   73.4,
+   "as websites or slides, reports, etc. And"
+  ],
+  [
+   76.5,
+   "then, we also have this crazy agent"
+  ],
+  [
+   78.3,
+   "swarm, which I'll talk about in a"
+  ],
+  [
+   79.8,
+   "second. Let's try a quick one first with"
+  ],
+  [
+   82.2,
+   "Kimikatsu Thinking, and because it has"
+  ],
+  [
+   84.8,
+   "multimodal abilities, I'm going to"
+  ],
+  [
+   87.1,
+   "upload this image. Now, if you have no"
+  ],
+  [
+   89.6,
+   "idea what this is, it's basically a"
+  ],
+  [
+   91.4,
+   "visual puzzle. If you stare at it for"
+  ],
+  [
+   93.5,
+   "long enough, you'll need to cross your"
+  ],
+  [
+   95.3,
+   "eyes or basically blur your vision,"
+  ],
+  [
+   97.1,
+   "eventually, you'll see another object"
+  ],
+  [
+   99.7,
+   "pop up. If you don't want me to spoil"
+  ],
+  [
+   101.7,
+   "the answer, pause the video now and"
+  ],
+  [
+   103.5,
+   "stare at it till you figure this out."
+  ],
+  [
+   105.2,
+   "I'm going to drag and drop this image"
+  ],
+  [
+   107.2,
+   "onto Kimikatsu, and then, let's write,"
+  ],
+  [
+   109.5,
+   "\"This is a stereogram. Identify the"
+  ],
+  [
+   111.8,
+   "hidden object.\" Let's press run. All"
+  ],
+  [
+   114.0,
+   "right, so it's proceeding to extract the"
+  ],
+  [
+   116.7,
+   "hidden object. You can expand its"
+  ],
+  [
+   118.4,
+   "thinking process over here. So, it needs"
+  ],
+  [
+   120.5,
+   "to either try to view it"
+  ],
+  [
+   121.8,
+   "stereoscopically if vision capabilities"
+  ],
+  [
+   124.5,
+   "allow. If not, then it's going to use"
+  ],
+  [
+   126.6,
+   "some image processing techniques to"
+  ],
+  [
+   128.3,
+   "extract the stereo disparity and"
+  ],
+  [
+   131.2,
+   "reconstruct the depth map. Or, this is"
+  ],
+  [
+   133.5,
+   "pretty sneaky, but if that doesn't work,"
+  ],
+  [
+   135.4,
+   "it'll proceed to actually search for the"
+  ],
+  [
+   137.6,
+   "specific stereogram on the web. Let's"
+  ],
+  [
+   139.9,
+   "hope it doesn't get to this step cuz"
+  ],
+  [
+   141.5,
+   "that's cheating. Anyways, if we scroll"
+  ],
+  [
+   143.6,
+   "down, here it is actually using some"
+  ],
+  [
+   145.5,
+   "Python code to analyze the depth"
+  ],
+  [
+   147.7,
+   "information of this. So, if I click on"
+  ],
+  [
+   149.5,
+   "it to expand what it's doing, it's"
+  ],
+  [
+   151.3,
+   "actually autonomously coding up some"
+  ],
+  [
+   153.2,
+   "Python code to analyze this image. And"
+  ],
+  [
+   155.8,
+   "then it's trying to analyze the"
+  ],
+  [
+   157.2,
+   "repeating pattern to find some stereo"
+  ],
+  [
+   159.4,
+   "disparity. So, it has plotted this"
+  ],
+  [
+   161.5,
+   "autocorrelation graph out, and then it's"
+  ],
+  [
+   163.6,
+   "trying to reconstruct the depth map"
+  ],
+  [
+   165.8,
+   "using this code. So, here is what it"
+  ],
+  [
+   167.6,
+   "got, which doesn't seem to be correct."
+  ],
+  [
+   170.0,
+   "So, next it's trying a different"
+  ],
+  [
+   171.8,
+   "approach. Here, it's trying to use this"
+  ],
+  [
+   173.9,
+   "raw depth map, which gives us something"
+  ],
+  [
+   176.1,
+   "like this, but that's also not really"
+  ],
+  [
+   178.4,
+   "correct. So, let's try a more robust"
+  ],
+  [
+   180.4,
+   "reconstruction technique using OpenCV's"
+  ],
+  [
+   182.7,
+   "stereo SGBM and better preprocessing."
+  ],
+  [
+   186.3,
+   "So, here's all the code for this, and"
+  ],
+  [
+   188.3,
+   "then finally, aha, it's able to generate"
+  ],
+  [
+   191.7,
+   "this depth map. And finally, it has"
+  ],
+  [
+   194.0,
+   "identified that the hidden object is"
+  ],
+  [
+   196.5,
+   "indeed a plane. Very cool. Here's"
+  ],
+  [
+   199.0,
+   "another crazy example. So, if you upload"
+  ],
+  [
+   202.2,
+   "this maze, let's see if Kimikaze 2 can"
+  ],
+  [
+   204.6,
+   "figure out the shortest path from the"
+  ],
+  [
+   206.6,
+   "entrance to the exit. So, here the"
+  ],
+  [
+   208.7,
+   "prompt is find the shortest path from"
+  ],
+  [
+   210.4,
+   "the top left corner to the bottom right"
+  ],
+  [
+   213.3,
+   "corner. And here is how it proceeds to"
+  ],
+  [
+   216.1,
+   "do so. It's first searching for the"
+  ],
+  [
+   217.8,
+   "green and red dots to find the start and"
+  ],
+  [
+   220.1,
+   "end, and then it's using some algorithm,"
+  ],
+  [
+   222.0,
+   "I assume, to find the shortest path"
+  ],
+  [
+   223.6,
+   "through the maze, which gives us this."
+  ],
+  [
+   226.4,
+   "And then here it's giving us a clearer"
+  ],
+  [
+   228.4,
+   "visualization with a green to red"
+  ],
+  [
+   230.6,
+   "gradient. So, I mean, there you go. In"
+  ],
+  [
+   232.6,
+   "just one prompt, Kimiko 2 was able to"
+  ],
+  [
+   234.5,
+   "take this extremely complex maze and"
+  ],
+  [
+   237.0,
+   "figure out the shortest path through the"
+  ],
+  [
+   239.2,
+   "maze. And because the path is quite"
+  ],
+  [
+   241.1,
+   "jumbled here, it even just autonomously"
+  ],
+  [
+   243.4,
+   "added color coding to this, so it's"
+  ],
+  [
+   245.6,
+   "easier for us to follow. Pretty crazy."
+  ],
+  [
+   247.7,
+   "Here, I'm trying to get it to code up an"
+  ],
+  [
+   249.6,
+   "Android OS simulation with a"
+  ],
+  [
+   251.5,
+   "high-resolution lock screen featuring a"
+  ],
+  [
+   253.9,
+   "digital clock and swipe up to unlock"
+  ],
+  [
+   256.3,
+   "gesture. Once unlocked, the screen"
+  ],
+  [
+   258.2,
+   "should reveal a home screen with these"
+  ],
+  [
+   260.3,
+   "app icons including Chrome, Play Store,"
+  ],
+  [
+   262.4,
+   "Photos, and Camera. The bottom of the"
+  ],
+  [
+   264.4,
+   "screen should show a persistent"
+  ],
+  [
+   265.9,
+   "navigation bar with the classic back,"
+  ],
+  [
+   267.7,
+   "home, and recent buttons. Implement a"
+  ],
+  [
+   269.4,
+   "functional notification shade that can"
+  ],
+  [
+   271.6,
+   "be pulled down from the top to reveal"
+  ],
+  [
+   273.4,
+   "buttons for Wi-Fi, Bluetooth, and"
+  ],
+  [
+   275.4,
+   "flashlight. Let's press run. Now, from"
+  ],
+  [
+   277.4,
+   "just the first prompt, here is what I"
+  ],
+  [
+   279.2,
+   "got. You can see the swipe-up screen is"
+  ],
+  [
+   282.0,
+   "just transparent, and I'm trying to"
+  ],
+  [
+   283.5,
+   "click on each of these icons. None of"
+  ],
+  [
+   285.8,
+   "them actually works, so let's prompt it"
+  ],
+  [
+   287.6,
+   "further. Next, I wrote, \"Use actual"
+  ],
+  [
+   290.1,
+   "Chrome and Play Store logos. Make an"
+  ],
+  [
+   292.0,
+   "interface for the phone, messages,"
+  ],
+  [
+   293.8,
+   "camera, and settings page.\" So, next it"
+  ],
+  [
+   296.0,
+   "looks like this. Let's swipe up, and"
+  ],
+  [
+   297.8,
+   "then the Photos icon still looks pretty"
+  ],
+  [
+   299.5,
+   "bad. So, I also prompted it to make the"
+  ],
+  [
+   302.0,
+   "Photos icon better. For the Photos page,"
+  ],
+  [
+   304.1,
+   "add a gallery with random photos. Also,"
+  ],
+  [
+   306.4,
+   "make dummy pages for Chrome and Play"
+  ],
+  [
+   308.4,
+   "Store. It's important to incrementally"
+  ],
+  [
+   310.7,
+   "get it to add pages to each app instead"
+  ],
+  [
+   312.9,
+   "of getting it to add all the pages at"
+  ],
+  [
+   314.4,
+   "once, otherwise it's going to overwhelm"
+  ],
+  [
+   316.3,
+   "it. After a few prompts, here is my"
+  ],
+  [
+   318.8,
+   "result. Here is the home screen, and"
+  ],
+  [
+   320.7,
+   "yes, I can swipe up to unlock this. And"
+  ],
+  [
+   323.5,
+   "then, if I swipe down here, it also has"
+  ],
+  [
+   326.1,
+   "buttons for Wi-Fi, Bluetooth, and"
+  ],
+  [
+   328.4,
+   "flashlights, and also a brightness"
+  ],
+  [
+   330.4,
+   "slider. However, none of these work"
+  ],
+  [
+   331.8,
+   "because I didn't prompt it to make these"
+  ],
+  [
+   333.6,
+   "functional. And then indeed, we have"
+  ],
+  [
+   335.3,
+   "these eight icons. Now, these icons look"
+  ],
+  [
+   338.0,
+   "pretty bad and inconsistent, but let's"
+  ],
+  [
+   340.1,
+   "click on each one. So, phone looks like"
+  ],
+  [
+   342.3,
+   "this. It seems like I can actually dial"
+  ],
+  [
+   344.8,
+   "the numbers here. And what happens if I"
+  ],
+  [
+   346.9,
+   "press call? That's pretty cool. I hope"
+  ],
+  [
+   348.8,
+   "it doesn't actually call this number,"
+  ],
+  [
+   350.3,
+   "but uh here you go. Here is a"
+  ],
+  [
+   351.9,
+   "decent-looking phone interface. Let's go"
+  ],
+  [
+   354.2,
+   "back and then click on messages, and"
+  ],
+  [
+   356.2,
+   "here are the messages. This is just a"
+  ],
+  [
+   358.1,
+   "dummy page, so nothing actually works."
+  ],
+  [
+   360.2,
+   "And then we also have Chrome. This is"
+  ],
+  [
+   362.0,
+   "also a dummy page, so I can't actually"
+  ],
+  [
+   364.4,
+   "press enter and search for anything. And"
+  ],
+  [
+   366.3,
+   "then we have photos. Indeed, it made a"
+  ],
+  [
+   368.5,
+   "gallery with random photos. And then we"
+  ],
+  [
+   370.9,
+   "also have Play Store. This also looks"
+  ],
+  [
+   373.0,
+   "pretty good. We do have that classic"
+  ],
+  [
+   375.1,
+   "blue and purple gradient, which you see"
+  ],
+  [
+   377.4,
+   "in like most vibe-coded apps. Let's go"
+  ],
+  [
+   379.9,
+   "back, and then for settings, this also"
+  ],
+  [
+   382.0,
+   "works. For camera, this also works, so"
+  ],
+  [
+   384.5,
+   "it's actually pulling up my webcam."
+  ],
+  [
+   387.0,
+   "Pretty crazy. And then for clock, that"
+  ],
+  [
+   389.1,
+   "doesn't do anything cuz I didn't prompt"
+  ],
+  [
+   390.8,
+   "it to make this page yet. But there you"
+  ],
+  [
+   392.5,
+   "go. Here is a decent-looking Android"
+  ],
+  [
+   395.4,
+   "interface built with just a few prompts."
+  ],
+  [
+   397.7,
+   "By the way, this isn't difficult. Like"
+  ],
+  [
+   399.6,
+   "I've gotten another top open-source"
+  ],
+  [
+   401.6,
+   "model called GLM 4.7 to vibe code this"
+  ],
+  [
+   404.2,
+   "as well. And actually I prefer GLM's"
+  ],
+  [
+   406.3,
+   "generation. It does look a bit better,"
+  ],
+  [
+   408.4,
+   "and it's less error-prone. All right,"
+  ],
+  [
+   410.3,
+   "let's step up the difficulty. Let's"
+  ],
+  [
+   412.2,
+   "actually get it to code up a"
+  ],
+  [
+   414.4,
+   "hand-tracking game. So, I'm going to"
+  ],
+  [
+   416.6,
+   "make a bubble shooter game, and it's"
+  ],
+  [
+   418.5,
+   "going to use my webcam for hand"
+  ],
+  [
+   420.3,
+   "tracking. Player needs to pinch and pull"
+  ],
+  [
+   422.8,
+   "your hand down to aim, and then release"
+  ],
+  [
+   424.6,
+   "to launch the bubble. Let's press run."
+  ],
+  [
+   426.5,
+   "All right, here is what I got. It is"
+  ],
+  [
+   428.6,
+   "tracking my hand, and if I pinch, the"
+  ],
+  [
+   431.4,
+   "circle is green, but it's not like"
+  ],
+  [
+   433.2,
+   "catapulting the bubble. So, actually"
+  ],
+  [
+   434.8,
+   "what to do apparently is move my hand"
+  ],
+  [
+   436.8,
+   "until it touches the bubble here, and"
+  ],
+  [
+   439.2,
+   "then pinch it, and then squeeze and pull"
+  ],
+  [
+   441.8,
+   "to launch it. But if I place the circle"
+  ],
+  [
+   444.4,
+   "down here, then it's way too low. So,"
+  ],
+  [
+   446.6,
+   "there's some issues with the current"
+  ],
+  [
+   448.2,
+   "interface. Let's prompt it further. So,"
+  ],
+  [
+   450.1,
+   "I wrote, \"It doesn't matter where I"
+  ],
+  [
+   451.4,
+   "pinch, as long as I pinch, it should"
+  ],
+  [
+   452.8,
+   "drag the bubble down and start aiming.\""
+  ],
+  [
+   455.0,
+   "And then I still had some UI issues, so"
+  ],
+  [
+   457.6,
+   "I wrote, \"Remove the circle that tracks"
+  ],
+  [
+   459.2,
+   "my hand. No need to show that.\" And then"
+  ],
+  [
+   461.1,
+   "finally, here is the final version. So,"
+  ],
+  [
+   463.2,
+   "let's press on start game again. And"
+  ],
+  [
+   465.0,
+   "now, if I pinch anywhere, it's going to"
+  ],
+  [
+   467.5,
+   "pinch the bubble and you can see like I"
+  ],
+  [
+   469.5,
+   "can shoot left and right like this. So,"
+  ],
+  [
+   471.6,
+   "let's pinch again and then I can move my"
+  ],
+  [
+   473.8,
+   "hand left and right to aim. Let's see"
+  ],
+  [
+   476.4,
+   "where there is yellow. So, let's aim it"
+  ],
+  [
+   478.8,
+   "here. This is really hard to control."
+  ],
+  [
+   481.0,
+   "It's very janky, but uh I can probably"
+  ],
+  [
+   483.7,
+   "prompt it further to make the aiming"
+  ],
+  [
+   486.4,
+   "smoother. But there you go. Here is a"
+  ],
+  [
+   488.9,
+   "functional bubble shooter game which I"
+  ],
+  [
+   491.0,
+   "can control and aim with just pinching"
+  ],
+  [
+   493.6,
+   "my fingers. All right. Now, here is what"
+  ],
+  [
+   495.4,
+   "I think is an even cooler feature from"
+  ],
+  [
+   497.5,
+   "Kimi which is called Agent Swarm. This"
+  ],
+  [
+   499.7,
+   "is just a research preview, but this"
+  ],
+  [
+   501.5,
+   "basically allows you to use a team of up"
+  ],
+  [
+   504.1,
+   "to 100 agents to carry out tasks in"
+  ],
+  [
+   507.4,
+   "parallel. Here's the architecture on how"
+  ],
+  [
+   509.3,
+   "it works. So, you have like one main"
+  ],
+  [
+   510.8,
+   "orchestrator, but this can assign tasks"
+  ],
+  [
+   513.5,
+   "to different sub-agents which can"
+  ],
+  [
+   515.6,
+   "perform a ton of tasks all at once. And"
+  ],
+  [
+   518.4,
+   "here are some use cases for this. For"
+  ],
+  [
+   520.2,
+   "example, you could get it to identify"
+  ],
+  [
+   522.0,
+   "the top three YouTube creators across"
+  ],
+  [
+   524.3,
+   "100 niche domains. And so, this Agent"
+  ],
+  [
+   527.0,
+   "Swarm can just assign one agent to each"
+  ],
+  [
+   529.5,
+   "niche across 100 niches and each of them"
+  ],
+  [
+   532.0,
+   "can just do research in parallel. And as"
+  ],
+  [
+   534.7,
+   "a result, you get your 300 YouTuber"
+  ],
+  [
+   537.6,
+   "profiles across 100 niches in a matter"
+  ],
+  [
+   539.7,
+   "of minutes. It's like you're controlling"
+  ],
+  [
+   541.6,
+   "an army of AI agents. Or here's another"
+  ],
+  [
+   544.2,
+   "example where you can get Agent Swarm to"
+  ],
+  [
+   546.8,
+   "do a literature review task across 40"
+  ],
+  [
+   549.9,
+   "psychology papers. So, each agent is"
+  ],
+  [
+   552.5,
+   "focused on writing like certain sections"
+  ],
+  [
+   554.7,
+   "of this and then their outputs are"
+  ],
+  [
+   556.3,
+   "synthesized into a huge document of 100"
+  ],
+  [
+   559.6,
+   "pages. The level of productivity from"
+  ],
+  [
+   562.0,
+   "this Agent Swarm is just crazy. Or"
+  ],
+  [
+   564.4,
+   "here's another example where you can get"
+  ],
+  [
+   566.5,
+   "Agent Swarm to organize and summarize"
+  ],
+  [
+   569.0,
+   "over 200 original essays and place them"
+  ],
+  [
+   572.3,
+   "into six different topic-based folders."
+  ],
+  [
+   575.2,
+   "And it's able to do this extremely"
+  ],
+  [
+   577.1,
+   "quickly because I mean you're deploying"
+  ],
+  [
+   578.8,
+   "like 100 agents at once. So here's my"
+  ],
+  [
+   581.4,
+   "own personal demo using this agent swarm"
+  ],
+  [
+   583.8,
+   "feature. Let's say you want to scrape"
+  ],
+  [
+   585.3,
+   "leads across a ton of categories. That's"
+  ],
+  [
+   587.6,
+   "the perfect use case for this agent"
+  ],
+  [
+   589.4,
+   "swarm. So here's my prompt. Find the"
+  ],
+  [
+   591.2,
+   "name, email, phone, and or address of"
+  ],
+  [
+   593.0,
+   "the top 20 of each of the following in"
+  ],
+  [
+   595.4,
+   "California. Plumbers, electricians,"
+  ],
+  [
+   597.3,
+   "roofers, HVAC contractors, locksmiths,"
+  ],
+  [
+   599.3,
+   "pool builders, and solar panel"
+  ],
+  [
+   601.3,
+   "installers. Let's press generate and see"
+  ],
+  [
+   603.9,
+   "what happens. All right. So you can see"
+  ],
+  [
+   606.1,
+   "this orchestrator is now assigning an"
+  ],
+  [
+   608.8,
+   "agent to find leads in each of the"
+  ],
+  [
+   610.8,
+   "categories. Toby is finding plumbers for"
+  ],
+  [
+   613.2,
+   "me, Max is finding electricians, Jasmine"
+  ],
+  [
+   615.9,
+   "is finding roofers, and so on and so"
+  ],
+  [
+   618.2,
+   "forth. So we have like seven of these"
+  ],
+  [
+   620.5,
+   "agents working in parallel, each helping"
+  ],
+  [
+   622.6,
+   "me find 20 leads in a certain category."
+  ],
+  [
+   625.2,
+   "This is wild. All right. So afterwards"
+  ],
+  [
+   627.8,
+   "you can see each agent is done. So here"
+  ],
+  [
+   630.2,
+   "are the top 20 plumbers in California."
+  ],
+  [
+   632.9,
+   "Here are the top 20 electricians,"
+  ],
+  [
+   635.0,
+   "roofers, HVAC contractors, pool"
+  ],
+  [
+   637.4,
+   "builders, solar panel installers, etc.,"
+  ],
+  [
+   639.8,
+   "etc. And I can click on this to view the"
+  ],
+  [
+   642.8,
+   "text files from all of this. And then of"
+  ],
+  [
+   644.4,
+   "course I can prompt it further to just"
+  ],
+  [
+   646.0,
+   "merge everything into a spreadsheet for"
+  ],
+  [
+   648.0,
+   "me. But that's a quick example of how"
+  ],
+  [
+   650.2,
+   "you can use agent swarm to basically get"
+  ],
+  [
+   652.6,
+   "an army of agents to do tasks for you in"
+  ],
+  [
+   655.2,
+   "parallel. Now the cool thing about Kimi"
+  ],
+  [
+   657.8,
+   "K2 is it has agents that can"
+  ],
+  [
+   660.5,
+   "autonomously do stuff for you for a ton"
+  ],
+  [
+   662.6,
+   "of different formats. For example, you"
+  ],
+  [
+   664.0,
+   "can get an agent to create a website, or"
+  ],
+  [
+   666.0,
+   "analyze, or edit documents, create"
+  ],
+  [
+   668.1,
+   "slides, even analyze or edit"
+  ],
+  [
+   670.1,
+   "spreadsheets. And then we also have a"
+  ],
+  [
+   671.6,
+   "deep research agent. For example, let's"
+  ],
+  [
+   674.5,
+   "spice things up by selecting the slide"
+  ],
+  [
+   677.4,
+   "agent, but instead of just prompting it"
+  ],
+  [
+   679.9,
+   "to generate slides, what I'm going to do"
+  ],
+  [
+   681.8,
+   "is upload this spreadsheet of some"
+  ],
+  [
+   684.6,
+   "company financials. I'm just going to"
+  ],
+  [
+   686.5,
+   "drag and drop the spreadsheet into here"
+  ],
+  [
+   688.5,
+   "and then write, \"Make a beautiful"
+  ],
+  [
+   690.2,
+   "presentation based on this financial"
+  ],
+  [
+   691.9,
+   "report.\" Let's press enter. All right,"
+  ],
+  [
+   694.2,
+   "and here is what I got. So, let's expand"
+  ],
+  [
+   696.7,
+   "the thinking process. You can see it's"
+  ],
+  [
+   698.5,
+   "reading my spreadsheet and pulling up"
+  ],
+  [
+   700.6,
+   "these numbers, and then it's proceeding"
+  ],
+  [
+   702.3,
+   "to create the actual presentation file."
+  ],
+  [
+   705.2,
+   "It's planning out the content for each"
+  ],
+  [
+   706.9,
+   "slide, as you can see here, and then"
+  ],
+  [
+   708.8,
+   "finally, it seems to be executing some"
+  ],
+  [
+   711.1,
+   "Python code to generate"
+  ],
+  [
+   713.2,
+   "professional-looking images and data"
+  ],
+  [
+   715.2,
+   "visualizations. And then afterwards,"
+  ],
+  [
+   717.0,
+   "it's proceeding to generate these"
+  ],
+  [
+   718.7,
+   "slides, and finally, here is the"
+  ],
+  [
+   720.9,
+   "presentation. So, if we scroll all the"
+  ],
+  [
+   723.4,
+   "way down here, let's click on this to"
+  ],
+  [
+   725.4,
+   "edit and download. And here is what we"
+  ],
+  [
+   727.8,
+   "get. Here's the second page, executive"
+  ],
+  [
+   729.6,
+   "overview, everything looks very nice."
+  ],
+  [
+   731.6,
+   "Then we have revenue performance"
+  ],
+  [
+   733.2,
+   "overview, it even graphed this out for"
+  ],
+  [
+   735.1,
+   "me. And you know, the really awesome"
+  ],
+  [
+   736.6,
+   "thing about Kim slides, if you use it on"
+  ],
+  [
+   738.8,
+   "their online interface, is you can"
+  ],
+  [
+   740.3,
+   "actually drag and reposition these"
+  ],
+  [
+   742.5,
+   "around. If you want to like manually"
+  ],
+  [
+   744.2,
+   "redesign it, you can do so. Each of"
+  ],
+  [
+   746.2,
+   "these components can be selected and"
+  ],
+  [
+   748.2,
+   "edited further. For example, we can"
+  ],
+  [
+   749.7,
+   "change up the number or the text. And"
+  ],
+  [
+   751.7,
+   "then here is revenue breakdown by"
+  ],
+  [
+   753.4,
+   "business segment. Again, we can edit"
+  ],
+  [
+   755.6,
+   "this around further if we want. Here is"
+  ],
+  [
+   757.9,
+   "operating expense analysis, and then"
+  ],
+  [
+   760.2,
+   "department cost structure, very nice. In"
+  ],
+  [
+   762.7,
+   "fact, just to double-check that it's not"
+  ],
+  [
+   764.7,
+   "making these numbers up, let's pull up"
+  ],
+  [
+   766.9,
+   "the numbers for operations. It should"
+  ],
+  [
+   769.3,
+   "have 510K fixed, 390K variable, and 122K"
+  ],
+  [
+   774.3,
+   "overhead. So, if I pull up my table on"
+  ],
+  [
+   777.0,
+   "operations, indeed, it is 510K fixed,"
+  ],
+  [
+   780.7,
+   "390K variable, and 122 overhead. The"
+  ],
+  [
+   785.1,
+   "total cost is 1.02 million, and that is"
+  ],
+  [
+   788.4,
+   "indeed what it gave me. It's actually"
+  ],
+  [
+   790.7,
+   "using the numbers from my spreadsheet."
+  ],
+  [
+   792.6,
+   "And then next slide here is"
+  ],
+  [
+   794.0,
+   "profitability analysis, and then here is"
+  ],
+  [
+   796.4,
+   "the cash flow statement, balance sheet"
+  ],
+  [
+   798.6,
+   "snapshot, key performance indicators,"
+  ],
+  [
+   801.3,
+   "takeaways, and next steps. So, that is"
+  ],
+  [
+   803.4,
+   "the presentation. As you can see, you"
+  ],
+  [
+   805.4,
+   "can now easily create presentations with"
+  ],
+  [
+   807.6,
+   "Kim AI by just uploading your documents."
+  ],
+  [
+   809.7,
+   "You don't need to manually design or"
+  ],
+  [
+   811.6,
+   "even plan out the content yourself. Or"
+  ],
+  [
+   813.8,
+   "here's another example of the doc agent"
+  ],
+  [
+   816.6,
+   "where you can just upload a document and"
+  ],
+  [
+   818.5,
+   "then get Kimmi to add comments and"
+  ],
+  [
+   820.7,
+   "revise the document for you. Now, on the"
+  ],
+  [
+   822.9,
+   "topic of AI agents, this free resource"
+  ],
+  [
+   825.4,
+   "called Master AI Agents the Strategic"
+  ],
+  [
+   828.1,
+   "Advantage by HubSpot will come in really"
+  ],
+  [
+   830.5,
+   "handy. Inside you'll find the AI Agents"
+  ],
+  [
+   832.9,
+   "Unleashed Playbook for Success. This"
+  ],
+  [
+   835.6,
+   "playbook goes over what are AI agents"
+  ],
+  [
+   837.9,
+   "and how they work. Plus it goes over"
+  ],
+  [
+   840.1,
+   "many use cases for AI agents that"
+  ],
+  [
+   842.2,
+   "actually drive value. This includes"
+  ],
+  [
+   844.6,
+   "detailed applications in marketing,"
+  ],
+  [
+   846.9,
+   "sales, and operations. Finally, it also"
+  ],
+  [
+   850.0,
+   "goes over some common pitfalls and how"
+  ],
+  [
+   852.5,
+   "to avoid them such as over automation"
+  ],
+  [
+   855.0,
+   "and poor implementation. In addition to"
+  ],
+  [
+   857.1,
+   "this playbook, you also get access to"
+  ],
+  [
+   859.6,
+   "this how to use AI Agents Checklist,"
+  ],
+  [
+   862.0,
+   "which is a step-by-step guide on how to"
+  ],
+  [
+   864.6,
+   "assess, implement, and integrate agents"
+  ],
+  [
+   867.8,
+   "for your specific needs, as well as how"
+  ],
+  [
+   870.0,
+   "to measure the results afterwards. You"
+  ],
+  [
+   872.2,
+   "can access these resources completely"
+  ],
+  [
+   874.5,
+   "for free using the link in the"
+  ],
+  [
+   876.4,
+   "description below. This resource was"
+  ],
+  [
+   878.6,
+   "made by HubSpot, the sponsor of this"
+  ],
+  [
+   880.8,
+   "video."
+  ],
+  [
+   882.0,
+   "All right, next let's get it to code"
+  ],
+  [
+   883.6,
+   "some stuff. So here is a drag-and-drop"
+  ],
+  [
+   885.4,
+   "UI builder like Figma include snap to"
+  ],
+  [
+   887.9,
+   "grid and alignment guides. Include an"
+  ],
+  [
+   890.0,
+   "export options to HTML. Now, here's what"
+  ],
+  [
+   893.0,
+   "it gave me in just one shot. Let me drag"
+  ],
+  [
+   895.6,
+   "a container over to here. That works. I"
+  ],
+  [
+   897.8,
+   "can also change the color of this. And"
+  ],
+  [
+   900.6,
+   "then here is a button. That also works."
+  ],
+  [
+   903.1,
+   "Here is some text. So let's change the"
+  ],
+  [
+   905.6,
+   "text to Hello World. That also works."
+  ],
+  [
+   908.8,
+   "And then we have a heading here. This"
+  ],
+  [
+   910.5,
+   "also works. Image, this also works. We"
+  ],
+  [
+   913.2,
+   "also have input and then card, which"
+  ],
+  [
+   916.0,
+   "just looks like this. And then we also"
+  ],
+  [
+   917.6,
+   "have circle, which looks like this. Now,"
+  ],
+  [
+   920.2,
+   "this is too basic. So I also prompted it"
+  ],
+  [
+   922.5,
+   "to add some pre-built templates. And"
+  ],
+  [
+   924.6,
+   "here's what it gave me afterwards. So,"
+  ],
+  [
+   926.5,
+   "now there's this new templates tab up"
+  ],
+  [
+   928.5,
+   "here. So, if I click into this, here's a"
+  ],
+  [
+   930.3,
+   "login form, which looks like this, very"
+  ],
+  [
+   932.4,
+   "nice. Or here's a dashboard, which looks"
+  ],
+  [
+   935.3,
+   "like this. In fact, let me download this"
+  ],
+  [
+   937.2,
+   "code and preview it full screen. So, a"
+  ],
+  [
+   939.4,
+   "dashboard would look something like"
+  ],
+  [
+   941.0,
+   "this. And then we also have pricing"
+  ],
+  [
+   942.7,
+   "cards, which look something like this."
+  ],
+  [
+   945.0,
+   "Let's see what this landing hero page"
+  ],
+  [
+   946.8,
+   "looks like. And here's what it gave me."
+  ],
+  [
+   949.0,
+   "Again, we have the classic blue and"
+  ],
+  [
+   951.1,
+   "purple gradient for Vibecoded apps. If"
+  ],
+  [
+   953.2,
+   "you see this gradient, chances are the"
+  ],
+  [
+   954.9,
+   "app was probably coded by AI. And then"
+  ],
+  [
+   957.0,
+   "we also have a profile card, which looks"
+  ],
+  [
+   959.0,
+   "like this. Not too bad from just two"
+  ],
+  [
+   961.0,
+   "prompts. Here are some of their official"
+  ],
+  [
+   963.2,
+   "demos. You can see it's really good for"
+  ],
+  [
+   965.8,
+   "designing and creating websites. It's"
+  ],
+  [
+   968.0,
+   "especially good at front-end design."
+  ],
+  [
+   969.9,
+   "Here are some other examples for your"
+  ],
+  [
+   971.8,
+   "reference. You know, the really cool"
+  ],
+  [
+   973.8,
+   "thing is, because this is multimodal,"
+  ],
+  [
+   976.3,
+   "you can upload a video recording of you"
+  ],
+  [
+   979.4,
+   "navigating through a website. So, for"
+  ],
+  [
+   981.2,
+   "example, on the left is a recording of"
+  ],
+  [
+   984.0,
+   "the user just scrolling through the Jest"
+  ],
+  [
+   986.2,
+   "Code Jets website. And then you can just"
+  ],
+  [
+   988.2,
+   "plug it through Kimmi to reconstruct the"
+  ],
+  [
+   990.2,
+   "website. Now, of course, the visuals"
+  ],
+  [
+   992.1,
+   "won't look as good as the original"
+  ],
+  [
+   993.7,
+   "website, because it doesn't have these"
+  ],
+  [
+   995.9,
+   "assets. So, for example, for the plane,"
+  ],
+  [
+   998.0,
+   "it's just coding this up using basic"
+  ],
+  [
+   999.7,
+   "shapes. But still, it's really"
+  ],
+  [
+   1001.4,
+   "impressive how it's able to get like the"
+  ],
+  [
+   1003.7,
+   "overall design very similar to the"
+  ],
+  [
+   1005.9,
+   "original website, including the"
+  ],
+  [
+   1007.7,
+   "animations and how things should move."
+  ],
+  [
+   1009.8,
+   "Or here's another example. Let's get it"
+  ],
+  [
+   1011.6,
+   "to make a Trello clone. So, default view"
+  ],
+  [
+   1014.1,
+   "is a Kanban board with multiple columns,"
+  ],
+  [
+   1016.3,
+   "drag and drop cards, let users color tag"
+  ],
+  [
+   1018.8,
+   "tasks, and set priority. Here's what I"
+  ],
+  [
+   1020.8,
+   "got. I can drag the cards around like"
+  ],
+  [
+   1022.5,
+   "this. Or let's move this one over here."
+  ],
+  [
+   1024.9,
+   "I can also click on this and edit the"
+  ],
+  [
+   1027.0,
+   "color tags. So, instead of red and"
+  ],
+  [
+   1028.9,
+   "yellow, let's set this to purple and"
+  ],
+  [
+   1030.8,
+   "then click on save. So, now the tag is"
+  ],
+  [
+   1033.0,
+   "purple. But this is quite basic, so I"
+  ],
+  [
+   1034.8,
+   "prompted it to add additional views."
+  ],
+  [
+   1037.2,
+   "Include multi-view switching, provide a"
+  ],
+  [
+   1039.0,
+   "single-click option to toggle the same"
+  ],
+  [
+   1041.0,
+   "data between a Kanban board, a Gantt"
+  ],
+  [
+   1043.0,
+   "chart timeline, and or a calendar for"
+  ],
+  [
+   1045.8,
+   "deadlines. All right, so finally, here"
+  ],
+  [
+   1047.7,
+   "is what I got, and you can see it has"
+  ],
+  [
+   1050.2,
+   "created this a very beautiful Trello"
+  ],
+  [
+   1052.3,
+   "board. Plus, we also have a timeline of"
+  ],
+  [
+   1055.0,
+   "the same thing. Plus, we also have a"
+  ],
+  [
+   1056.9,
+   "calendar of the same tasks. Very nice."
+  ],
+  [
+   1059.6,
+   "Now, here is a failed example. So, I"
+  ],
+  [
+   1062.2,
+   "uploaded this photo and asked it to find"
+  ],
+  [
+   1065.0,
+   "and circle Waldo. And afterwards, it"
+  ],
+  [
+   1067.2,
+   "pulled up some Python processing, and"
+  ],
+  [
+   1069.2,
+   "then it said it found Waldo, and it"
+  ],
+  [
+   1071.7,
+   "circled over here, which is completely"
+  ],
+  [
+   1074.4,
+   "wrong. So, that's a fail. Notice that"
+  ],
+  [
+   1076.6,
+   "other AI models, like Gemini or GPT-5.2,"
+  ],
+  [
+   1079.8,
+   "can do this much better. Now, finally,"
+  ],
+  [
+   1081.6,
+   "let me also show you an example using"
+  ],
+  [
+   1083.8,
+   "this deep research agent. So, I'm going"
+  ],
+  [
+   1086.4,
+   "to paste in this pretty complex medical"
+  ],
+  [
+   1089.1,
+   "prompt. Investigate the enzymatic"
+  ],
+  [
+   1091.0,
+   "deficiency of aryl sulfatase A in MLT."
+  ],
+  [
+   1094.7,
+   "Detail the differences between late"
+  ],
+  [
+   1096.4,
+   "infantile and juvenile onset. Explore"
+  ],
+  [
+   1098.9,
+   "efficacy of hematopoietic stem cell gene"
+  ],
+  [
+   1102.2,
+   "therapy, and create a comparative report"
+  ],
+  [
+   1104.5,
+   "on current clinical trials versus"
+  ],
+  [
+   1106.5,
+   "palliative standards of care. Let's see"
+  ],
+  [
+   1109.2,
+   "what it gives me. All right, that took"
+  ],
+  [
+   1111.0,
+   "way longer than expected. That took like"
+  ],
+  [
+   1112.9,
+   "over an hour, but it was super thorough."
+  ],
+  [
+   1115.5,
+   "You can see it searched for relevant"
+  ],
+  [
+   1117.4,
+   "information. It actually autonomously"
+  ],
+  [
+   1119.6,
+   "used the browser to browse the web page"
+  ],
+  [
+   1121.8,
+   "and parse out relevant information, and"
+  ],
+  [
+   1124.1,
+   "then it's searching further and further,"
+  ],
+  [
+   1126.1,
+   "and using another browser, and basically"
+  ],
+  [
+   1128.2,
+   "did this again and again until it found"
+  ],
+  [
+   1131.3,
+   "all the information it needed. And then"
+  ],
+  [
+   1133.4,
+   "afterwards, it proceeds to synthesize"
+  ],
+  [
+   1135.6,
+   "all this information into a nice report."
+  ],
+  [
+   1137.8,
+   "So, here are the key requirements."
+  ],
+  [
+   1139.6,
+   "Here's the structure, so it's planning"
+  ],
+  [
+   1141.1,
+   "out how to do this. Afterwards, here is"
+  ],
+  [
+   1143.7,
+   "what it gave me. This is super detailed"
+  ],
+  [
+   1146.6,
+   "and thorough, but instead of just text,"
+  ],
+  [
+   1148.6,
+   "what it did was it also automatically"
+  ],
+  [
+   1151.1,
+   "generated an interactive report. So,"
+  ],
+  [
+   1153.2,
+   "let's click on preview and here's what"
+  ],
+  [
+   1155.3,
+   "we get. So, here's an executive summary."
+  ],
+  [
+   1157.8,
+   "Here is the enzymatic deficiency and"
+  ],
+  [
+   1159.8,
+   "molecular pathophysiology, which is"
+  ],
+  [
+   1162.1,
+   "indeed what I specified in the prompt."
+  ],
+  [
+   1164.3,
+   "Everything is super thorough. And then"
+  ],
+  [
+   1166.4,
+   "here is the clinical phenotype"
+  ],
+  [
+   1168.1,
+   "stratification. And then here's the next"
+  ],
+  [
+   1170.2,
+   "slide, hematopoietic stem cell gene"
+  ],
+  [
+   1172.2,
+   "therapy. Everything is very nicely"
+  ],
+  [
+   1174.0,
+   "designed. Here's a comparative analysis"
+  ],
+  [
+   1176.6,
+   "of these different treatments. And then"
+  ],
+  [
+   1178.6,
+   "afterwards, we have regulatory and"
+  ],
+  [
+   1180.6,
+   "global access. Now, that is just a very"
+  ],
+  [
+   1182.6,
+   "condensed version of its findings. If"
+  ],
+  [
+   1185.2,
+   "you actually look at the text report,"
+  ],
+  [
+   1187.7,
+   "it's a lot more thorough. So, first of"
+  ],
+  [
+   1189.5,
+   "all, here it gives me the enzymatic"
+  ],
+  [
+   1191.7,
+   "deficiency and molecular physiology."
+  ],
+  [
+   1194.2,
+   "This is very concise and technical and"
+  ],
+  [
+   1196.1,
+   "jam-packed with information and"
+  ],
+  [
+   1197.8,
+   "everything contains the appropriate"
+  ],
+  [
+   1199.6,
+   "citation. And then afterwards, here is"
+  ],
+  [
+   1201.8,
+   "the second section, clinical phenotype"
+  ],
+  [
+   1203.5,
+   "stratification and disease progression."
+  ],
+  [
+   1205.6,
+   "And then I'm just going to scroll"
+  ],
+  [
+   1206.6,
+   "through this really quickly, but as you"
+  ],
+  [
+   1208.2,
+   "can see, everything is just incredibly"
+  ],
+  [
+   1210.9,
+   "thorough and detailed. And then"
+  ],
+  [
+   1212.8,
+   "afterwards, here is hematopoietic stem"
+  ],
+  [
+   1215.0,
+   "cell gene therapy. And here is what it"
+  ],
+  [
+   1217.1,
+   "gave me, again just jam-packed with"
+  ],
+  [
+   1219.1,
+   "information. Now, I just scrolled past"
+  ],
+  [
+   1220.9,
+   "this in a few seconds, but this is"
+  ],
+  [
+   1222.1,
+   "actually a very long and detailed"
+  ],
+  [
+   1224.6,
+   "report. If a medical professional were"
+  ],
+  [
+   1226.4,
+   "to do this manually, it would take them"
+  ],
+  [
+   1228.6,
+   "days if not weeks to compile all this"
+  ],
+  [
+   1231.0,
+   "information and synthesize it together"
+  ],
+  [
+   1233.2,
+   "like this. All right, so that sums up"
+  ],
+  [
+   1235.2,
+   "all the cool things you can do with"
+  ],
+  [
+   1236.8,
+   "Chimera 2.5. Now, to be honest,"
+  ],
+  [
+   1238.6,
+   "comparing this to the other top open"
+  ],
+  [
+   1240.2,
+   "source models out there like GLM 4.7 and"
+  ],
+  [
+   1243.2,
+   "DeepSeek and MiniMax, I still do"
+  ],
+  [
+   1245.4,
+   "slightly prefer GLM 4.7. For Chimera"
+  ],
+  [
+   1248.6,
+   "2.5, while it is capable at doing some"
+  ],
+  [
+   1251.3,
+   "really cool stuff, I find that it's a"
+  ],
+  [
+   1253.2,
+   "lot more error-prone and I need to"
+  ],
+  [
+   1254.9,
+   "prompt it a lot more times compared to"
+  ],
+  [
+   1257.0,
+   "GLM 4.7, which just runs a lot smoother."
+  ],
+  [
+   1259.9,
+   "Anyways, next, let's go over its specs"
+  ],
+  [
+   1262.1,
+   "and performance against other AI models."
+  ],
+  [
+   1264.5,
+   "So, first First all, notice that Chimera"
+  ],
+  [
+   1266.2,
+   "2.5 is a mixture of experts model, so"
+  ],
+  [
+   1268.9,
+   "think of this as like a team of agents"
+  ],
+  [
+   1270.8,
+   "working together to help you solve your"
+  ],
+  [
+   1272.9,
+   "task. Now, the total parameter size is 1"
+  ],
+  [
+   1275.4,
+   "trillion parameters, which is huge, but"
+  ],
+  [
+   1278.4,
+   "you're not using like all these experts"
+  ],
+  [
+   1280.6,
+   "at any given time. Only 32 billion of"
+  ],
+  [
+   1283.7,
+   "these 1 trillion parameters are active"
+  ],
+  [
+   1285.9,
+   "when you use it. So, it's very"
+  ],
+  [
+   1287.5,
+   "efficient. And then the context length"
+  ],
+  [
+   1289.4,
+   "is 256k"
+  ],
+  [
+   1291.5,
+   "tokens, which is roughly 200,000 words."
+  ],
+  [
+   1294.6,
+   "This is basically how much information"
+  ],
+  [
+   1296.5,
+   "you can fit into your prompt at once."
+  ],
+  [
+   1298.6,
+   "And 256k tokens is roughly 200,000"
+  ],
+  [
+   1302.3,
+   "words. This isn't particularly huge, so"
+  ],
+  [
+   1304.8,
+   "for example, Gemini 3 Pro has a context"
+  ],
+  [
+   1307.2,
+   "window of 1 million tokens, or basically"
+  ],
+  [
+   1309.4,
+   "around 700,000 words. Now, here are some"
+  ],
+  [
+   1312.3,
+   "benchmark scores comparing Kimi Katsu"
+  ],
+  [
+   1314.5,
+   "thinking [snorts]"
+  ],
+  [
+   1315.2,
+   "with the top closed models out there,"
+  ],
+  [
+   1317.6,
+   "including GPT 5.2 extra high, this is"
+  ],
+  [
+   1321.2,
+   "their best model, and then Opus 4.5"
+  ],
+  [
+   1323.8,
+   "extended thinking. Again, this is"
+  ],
+  [
+   1325.8,
+   "Anthropic's best model, and then Gemini"
+  ],
+  [
+   1328.2,
+   "3 Pro high thinking. This is Google's"
+  ],
+  [
+   1330.8,
+   "flagship model. In terms of agentic"
+  ],
+  [
+   1333.2,
+   "benchmarks, you can see that Kimi Katsu"
+  ],
+  [
+   1335.4,
+   "actually outperforms all the top closed"
+  ],
+  [
+   1338.2,
+   "models out there, which is crazy. And"
+  ],
+  [
+   1340.3,
+   "then for coding, here we have SweeBench"
+  ],
+  [
+   1342.4,
+   "verified, which tests a model's agentic"
+  ],
+  [
+   1344.9,
+   "coding abilities in Python, and then"
+  ],
+  [
+   1346.8,
+   "also SweeBench multilingual, which isn't"
+  ],
+  [
+   1349.3,
+   "just limited to Python, but also other"
+  ],
+  [
+   1351.4,
+   "coding languages. And as you can see,"
+  ],
+  [
+   1353.5,
+   "Kimi isn't the best, but it's pretty"
+  ],
+  [
+   1355.4,
+   "close to the top models out there. And"
+  ],
+  [
+   1357.3,
+   "then for both image and video analysis,"
+  ],
+  [
+   1359.5,
+   "you can see that it's extremely capable"
+  ],
+  [
+   1361.6,
+   "and on par with the top closed models"
+  ],
+  [
+   1364.3,
+   "out there. Now, those are just some of"
+  ],
+  [
+   1366.0,
+   "their reported benchmarks. If you look"
+  ],
+  [
+   1368.2,
+   "at an independent evaluator called"
+  ],
+  [
+   1370.0,
+   "artificial analysis, here is how Kimi"
+  ],
+  [
+   1372.4,
+   "K2.5 ranks overall. You can see it is"
+  ],
+  [
+   1375.5,
+   "indeed the best open-source model out"
+  ],
+  [
+   1378.3,
+   "there. And it's only like one point"
+  ],
+  [
+   1380.1,
+   "below Gemini 3 Pro high, which is very"
+  ],
+  [
+   1383.2,
+   "impressive, especially if you look at"
+  ],
+  [
+   1385.4,
+   "the price. So, this is insanely cheap at"
+  ],
+  [
+   1388.2,
+   "only $1.1 per million tokens on average,"
+  ],
+  [
+   1391.6,
+   "whereas, you know, Gemini 3 Pro costs"
+  ],
+  [
+   1393.7,
+   "$4.5, GPT 5.2 costs $4.8, and then"
+  ],
+  [
+   1398.2,
+   "freaking Opus $4.5 costs $10. So,"
+  ],
+  [
+   1401.8,
+   "Kimiketsu is by far the most efficient"
+  ],
+  [
+   1405.1,
+   "option. Now, one of the most impressive"
+  ],
+  [
+   1406.8,
+   "things about this, which I don't hear a"
+  ],
+  [
+   1408.6,
+   "lot of people talking about, is the low"
+  ],
+  [
+   1410.8,
+   "hallucination rate of Kimiketsu 2.5. So,"
+  ],
+  [
+   1413.6,
+   "here's the Omniscience hallucination"
+  ],
+  [
+   1415.4,
+   "rate, the lower the better, and as you"
+  ],
+  [
+   1417.7,
+   "can see, Kimiketsu 2.5 scores all the"
+  ],
+  [
+   1420.2,
+   "way down here. Now, note that this"
+  ],
+  [
+   1421.8,
+   "doesn't mean it hallucinates 64% of the"
+  ],
+  [
+   1424.2,
+   "time when you use it. This is just 64%"
+  ],
+  [
+   1427.1,
+   "of this extremely challenging benchmark."
+  ],
+  [
+   1429.7,
+   "But, as you can see, GPT 5.2, which is"
+  ],
+  [
+   1432.0,
+   "over here, has a much higher"
+  ],
+  [
+   1433.8,
+   "hallucination rate, same with Gemini 3"
+  ],
+  [
+   1436.0,
+   "Pro, which is over here. So, in terms of"
+  ],
+  [
+   1438.0,
+   "accuracy, Kimiketsu 2.5 is actually very"
+  ],
+  [
+   1440.5,
+   "good. All right, so that sums up the"
+  ],
+  [
+   1442.6,
+   "specs and benchmarks. Next, let's go"
+  ],
+  [
+   1444.3,
+   "over how you can use it. Now, you can"
+  ],
+  [
+   1446.2,
+   "use most of these features for free on"
+  ],
+  [
+   1448.5,
+   "kimi.com, which again, I'll link to in"
+  ],
+  [
+   1450.6,
+   "the description below. This is a basic"
+  ],
+  [
+   1452.1,
+   "chatbot interface, just like ChatGPT,"
+  ],
+  [
+   1454.4,
+   "and here is where you can select from"
+  ],
+  [
+   1456.6,
+   "the different models. Here, you can"
+  ],
+  [
+   1458.2,
+   "choose across a ton of these agents to"
+  ],
+  [
+   1460.3,
+   "help you do certain tasks across"
+  ],
+  [
+   1462.2,
+   "different media types. Note that for"
+  ],
+  [
+   1464.3,
+   "these agents, you only get like a"
+  ],
+  [
+   1465.9,
+   "handful of tries, but it refreshes every"
+  ],
+  [
+   1468.5,
+   "month. And then, you can also use this"
+  ],
+  [
+   1470.8,
+   "agent swarm feature. Again, this is"
+  ],
+  [
+   1472.6,
+   "where you can control up to 100 agents"
+  ],
+  [
+   1475.0,
+   "to carry out a task for you in parallel,"
+  ],
+  [
+   1477.7,
+   "but this feature does require you to"
+  ],
+  [
+   1480.0,
+   "upgrade to a paid plan. Specifically,"
+  ],
+  [
+   1482.6,
+   "you need to upgrade to either the"
+  ],
+  [
+   1484.6,
+   "Allegretto or the Vivace paid plan."
+  ],
+  [
+   1487.4,
+   "Notice that the Moderato one does not"
+  ],
+  [
+   1489.4,
+   "include agent swarm. But, guess what? I"
+  ],
+  [
+   1491.7,
+   "actually have a free invite code, which"
+  ],
+  [
+   1494.6,
+   "you can use to get three free uses of"
+  ],
+  [
+   1497.9,
+   "Agent Swarm. It's only valid for the"
+  ],
+  [
+   1500.0,
+   "first 100 users and it's only valid for"
+  ],
+  [
+   1502.8,
+   "24 hours. So, I'll link to it in the"
+  ],
+  [
+   1504.8,
+   "description below. Hopefully, you are"
+  ],
+  [
+   1506.4,
+   "early enough to this video and can use"
+  ],
+  [
+   1508.0,
+   "the code. So, that's how you can try out"
+  ],
+  [
+   1510.3,
+   "Kimiko 2.5 for free online. But, like I"
+  ],
+  [
+   1513.4,
+   "said at the beginning, this is actually"
+  ],
+  [
+   1514.8,
+   "an open-source model. So, they've also"
+  ],
+  [
+   1517.2,
+   "released Kimiko 2.5 on Hugging Face for"
+  ],
+  [
+   1520.1,
+   "you to download and run locally if you"
+  ],
+  [
+   1522.3,
+   "have enough compute. Now, this is a"
+  ],
+  [
+   1524.2,
+   "trillion parameters in size, so it's"
+  ],
+  [
+   1526.3,
+   "massive. You're not going to be able to"
+  ],
+  [
+   1528.2,
+   "run this on most consumer-grade"
+  ],
+  [
+   1529.8,
+   "hardware. For example, if I click on"
+  ],
+  [
+   1531.4,
+   "files and versions, you can see the"
+  ],
+  [
+   1533.2,
+   "total size of everything is 595"
+  ],
+  [
+   1536.4,
+   "GB in size. OMG. You're going to need"
+  ],
+  [
+   1539.6,
+   "your own like little private data farm"
+  ],
+  [
+   1541.7,
+   "or maybe two or three DGX Sparks to run"
+  ],
+  [
+   1544.3,
+   "this locally. But, here's the advantage"
+  ],
+  [
+   1546.4,
+   "of doing so. I mentioned this a ton of"
+  ],
+  [
+   1548.3,
+   "times, so I might sound like a broken"
+  ],
+  [
+   1549.9,
+   "record, but whenever you prompt"
+  ],
+  [
+   1551.8,
+   "something or send your data to a"
+  ],
+  [
+   1553.8,
+   "closed-source AI model like GPT or"
+  ],
+  [
+   1557.2,
+   "Claude or Gemini, your prompts and"
+  ],
+  [
+   1559.5,
+   "information basically get sent to their"
+  ],
+  [
+   1561.8,
+   "servers for their AI models to process."
+  ],
+  [
+   1564.2,
+   "So, they potentially have access to all"
+  ],
+  [
+   1566.3,
+   "your information. This is a huge"
+  ],
+  [
+   1567.9,
+   "concern, especially if you're working"
+  ],
+  [
+   1569.9,
+   "with very sensitive or private data. If"
+  ],
+  [
+   1572.7,
+   "you want the intelligence of the top"
+  ],
+  [
+   1574.5,
+   "closed models out there, but you also"
+  ],
+  [
+   1576.6,
+   "care about security and data privacy,"
+  ],
+  [
+   1579.0,
+   "then you'll need to run an open-source"
+  ],
+  [
+   1581.5,
+   "model locally. So, that's the advantage"
+  ],
+  [
+   1583.6,
+   "of open-source. And, you know, my hat"
+  ],
+  [
+   1585.9,
+   "off to the Kimiko team for actually"
+  ],
+  [
+   1588.0,
+   "open-sourcing this. They probably spent"
+  ],
+  [
+   1590.3,
+   "millions of dollars to train this. I"
+  ],
+  [
+   1592.4,
+   "mean, this is one of the most"
+  ],
+  [
+   1594.3,
+   "intelligent models we can have right"
+  ],
+  [
+   1596.3,
+   "now. And, the fact that they've made it"
+  ],
+  [
+   1597.9,
+   "free for you to download and use is very"
+  ],
+  [
+   1600.4,
+   "commendable. Anyways, that sums up my"
+  ],
+  [
+   1602.2,
+   "review on Kimiko 2.5. Let me know in the"
+  ],
+  [
+   1604.8,
+   "comments what you think of this and if"
+  ],
+  [
+   1606.7,
+   "you've been playing around with this"
+  ],
+  [
+   1607.8,
+   "already, what impressive things were you"
+  ],
+  [
+   1609.5,
+   "able to get it to do? As always, I will"
+  ],
+  [
+   1611.9,
+   "be on the lookout for the top AI news"
+  ],
+  [
+   1614.6,
+   "and tools to share with you. So, if you"
+  ],
+  [
+   1616.8,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   1618.7,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   1620.8,
+   "more content. Also, there's just so much"
+  ],
+  [
+   1623.4,
+   "happening in the world of AI every week,"
+  ],
+  [
+   1625.3,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   1627.7,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   1629.9,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   1632.2,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   1635.0,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   1636.9,
+   "be in the description below. Thanks for"
+  ],
+  [
+   1638.9,
+   "watching, and I'll see you next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Get free agent swarm",
    "links": [
     "https://www.kimi.com/?invite=okc&code=yY02bnYJ"
    ],
-   "start": null,
-   "end": null,
+   "start": 65,
+   "end": 140,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "And then, we also have Kimikatsu Agent, which autonomously helps you analyze or create assets such as websites or slides, reports, etc. And then, we also have this crazy agent swarm, which I'll talk about in a second. Let's try a quick one first with Kimikatsu Thinking, and because it has multimodal abilities, I'm going to upload this image. Now, if you have no idea what this is, it's basically a visual puzzle. If you stare at it for long enough, you'll need to cross your eyes or basically blur your vision, eventually, you'll see another object pop up. If you don't want me to spoil the answer, pause the video now and stare at it till you figure this out. I'm going to drag and drop this image onto Kimikatsu, and then, let's write, \"This is a stereogram. Identify the hidden object.\" Let's press run. All right, so it's proceeding to extract the hidden object. You can expand its thinking process over here. So, it needs to either try to view it stereoscopically if vision capabilities allow. If not, then it's going to use some image processing techniques to extract the stereo disparity and reconstruct the depth map. Or, this is pretty sneaky, but if that doesn't work, it'll proceed to actually search for the specific stereogram on the web. Let's hope it doesn't get to this step cuz"
   }
  ]
 }

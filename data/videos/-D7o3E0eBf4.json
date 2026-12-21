@@ -114,8 +114,5173 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/-D7o3E0eBf4/hqdefault.jpg",
  "view_count": 76267,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.6,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.9,
+   "absolutely"
+  ],
+  [
+   5.4,
+   "insane. This AI can not only transfer"
+  ],
+  [
+   8.1,
+   "the movement of a reference video onto a"
+  ],
+  [
+   9.9,
+   "new character, but you can also control"
+  ],
+  [
+   11.8,
+   "the camera movement. We have a new AI"
+  ],
+  [
+   14.1,
+   "that can take a 3D model and estimate"
+  ],
+  [
+   16.3,
+   "its rig or skeleton so that you can"
+  ],
+  [
+   18.5,
+   "animate it further. Enthropic releases"
+  ],
+  [
+   20.5,
+   "their smartest model so far, Opus 4.6."
+  ],
+  [
+   23.8,
+   "But just a few minutes afterwards,"
+  ],
+  [
+   25.6,
+   "OpenAI also drops their best coding"
+  ],
+  [
+   27.9,
+   "agent as well, which seems to be even"
+  ],
+  [
+   30.0,
+   "better. Now, these are all closed source"
+  ],
+  [
+   31.8,
+   "and paid, but we also have a ton of"
+  ],
+  [
+   33.8,
+   "state-of-the-art open-source models that"
+  ],
+  [
+   35.8,
+   "dropped this week. One of them is even"
+  ],
+  [
+   37.8,
+   "omnimodal, so not only can you just"
+  ],
+  [
+   39.7,
+   "interact with it using text, but also"
+  ],
+  [
+   41.5,
+   "your voice or images or videos. You can"
+  ],
+  [
+   44.3,
+   "even talk to it or stream your video in"
+  ],
+  [
+   46.4,
+   "real time. Another open- source model is"
+  ],
+  [
+   48.8,
+   "just as good as Gemini 3 Pro in"
+  ],
+  [
+   51.1,
+   "scientific research. We also have"
+  ],
+  [
+   53.0,
+   "another open-source coding agent which"
+  ],
+  [
+   55.1,
+   "is just as good as the top proprietary"
+  ],
+  [
+   57.5,
+   "models. This AI can take a video and"
+  ],
+  [
+   59.7,
+   "remove objects or swap the background."
+  ],
+  [
+   61.9,
+   "We have another AI that can edit videos"
+  ],
+  [
+   64.3,
+   "of people talking. You can remove parts"
+  ],
+  [
+   66.5,
+   "of the video and even change what they"
+  ],
+  [
+   68.2,
+   "say and it would apply the correct lip"
+  ],
+  [
+   70.5,
+   "sync to match the new dialogue. We have"
+  ],
+  [
+   72.5,
+   "some ridiculous humanoid robot demos and"
+  ],
+  [
+   75.0,
+   "a lot more. So, let's jump right in."
+  ],
+  [
+   77.4,
+   "First up, one of my favorite companies,"
+  ],
+  [
+   79.3,
+   "ZAI, just released an incredible OCR"
+  ],
+  [
+   82.7,
+   "model called, well, GLM OCR. If you're"
+  ],
+  [
+   85.4,
+   "not familiar, OCR stands for optical"
+  ],
+  [
+   87.2,
+   "character recognition. This is basically"
+  ],
+  [
+   89.0,
+   "an AI model that can take an image with"
+  ],
+  [
+   91.4,
+   "text and tables and data and parse"
+  ],
+  [
+   93.7,
+   "everything. So, for example, if you just"
+  ],
+  [
+   95.7,
+   "feed it an image like this, it's able to"
+  ],
+  [
+   98.2,
+   "parse all the text and the formulas and"
+  ],
+  [
+   100.1,
+   "numbers and give you this. Or here's"
+  ],
+  [
+   102.1,
+   "another example. You can input this"
+  ],
+  [
+   104.0,
+   "image of a table. Notice that this is"
+  ],
+  [
+   106.6,
+   "just an image. You can't actually select"
+  ],
+  [
+   108.5,
+   "the text, but it's able to analyze this"
+  ],
+  [
+   110.9,
+   "and parse it into an actual table with"
+  ],
+  [
+   113.3,
+   "text that you can edit like this. Notice"
+  ],
+  [
+   115.2,
+   "that all the text is actually accurate."
+  ],
+  [
+   117.1,
+   "Or here's another example where we can"
+  ],
+  [
+   118.8,
+   "take an image of a receipt and it can"
+  ],
+  [
+   120.6,
+   "parse everything and return all the data"
+  ],
+  [
+   122.4,
+   "for you like this. And then here's an"
+  ],
+  [
+   124.4,
+   "example where we just take this"
+  ],
+  [
+   125.8,
+   "handwritten letter and it can understand"
+  ],
+  [
+   127.6,
+   "and parse all the text and give us this."
+  ],
+  [
+   130.0,
+   "Now, if you compare this new GLM OCR"
+  ],
+  [
+   132.8,
+   "with other open- source or closed source"
+  ],
+  [
+   135.0,
+   "models, this outperforms all of them,"
+  ],
+  [
+   137.3,
+   "which is crazy. So, for open source"
+  ],
+  [
+   139.5,
+   "models, we have BU's Paddle Plus DeepSc"
+  ],
+  [
+   142.2,
+   "OCR 2, which are already really good."
+  ],
+  [
+   144.6,
+   "But according to all these benchmarks,"
+  ],
+  [
+   146.2,
+   "this new GLM OCR is even better. And if"
+  ],
+  [
+   148.6,
+   "you compare this with Gemini 3 Pro plus"
+  ],
+  [
+   150.9,
+   "GPT 5.2, they're like the leading closed"
+  ],
+  [
+   154.1,
+   "models out there. You can see that for"
+  ],
+  [
+   155.7,
+   "most of these benchmarks, it also"
+  ],
+  [
+   157.6,
+   "outperforms the closed models. This is"
+  ],
+  [
+   160.0,
+   "pretty crazy. Here are some other"
+  ],
+  [
+   161.4,
+   "benchmark scores on real world"
+  ],
+  [
+   163.0,
+   "scenarios. So, we have like parsing"
+  ],
+  [
+   164.4,
+   "code, parsing tables, handwriting,"
+  ],
+  [
+   166.3,
+   "multiple languages, seals, and receipts."
+  ],
+  [
+   168.6,
+   "And again, this is the best open- source"
+  ],
+  [
+   170.3,
+   "option that you can use right now. Not"
+  ],
+  [
+   172.2,
+   "only is it really good and accurate, but"
+  ],
+  [
+   174.0,
+   "it's also way faster than the"
+  ],
+  [
+   176.0,
+   "competitors. So, in terms of images and"
+  ],
+  [
+   178.0,
+   "PDF inputs, it can take in a lot more"
+  ],
+  [
+   180.7,
+   "pages per second compared to other open-"
+  ],
+  [
+   183.3,
+   "source alternatives. The awesome thing"
+  ],
+  [
+   185.1,
+   "is they released everything already. The"
+  ],
+  [
+   187.1,
+   "total size of this is only 2.6 GB, so"
+  ],
+  [
+   190.1,
+   "it's pretty tiny. You can definitely fit"
+  ],
+  [
+   191.9,
+   "this in most consumer grade devices or"
+  ],
+  [
+   194.1,
+   "even just a CPU. And on this Hucking"
+  ],
+  [
+   196.3,
+   "Face page, it contains all the"
+  ],
+  [
+   197.7,
+   "instructions on how to download and run"
+  ],
+  [
+   199.8,
+   "this locally on your computer. Anyways,"
+  ],
+  [
+   201.9,
+   "if you're interested in reading further,"
+  ],
+  [
+   203.5,
+   "I'll link to this main page in the"
+  ],
+  [
+   205.1,
+   "description below. Next up, Tencent"
+  ],
+  [
+   207.4,
+   "releases a very useful AI. It's called"
+  ],
+  [
+   209.7,
+   "Interact Avatar, and not only can this"
+  ],
+  [
+   212.2,
+   "make just a talking person, but this can"
+  ],
+  [
+   214.5,
+   "also make them interact with different"
+  ],
+  [
+   216.1,
+   "objects, like picking up a ball or"
+  ],
+  [
+   217.9,
+   "holding a book based on your text"
+  ],
+  [
+   219.6,
+   "prompt. So, here are some examples. We"
+  ],
+  [
+   221.6,
+   "can get this person to pick up"
+  ],
+  [
+   223.5,
+   "headphones on the table and put them on"
+  ],
+  [
+   225.4,
+   "his ears. Or here we have this person"
+  ],
+  [
+   227.6,
+   "reaching out to pick up the phone on the"
+  ],
+  [
+   229.7,
+   "table and begin to check the messages."
+  ],
+  [
+   232.3,
+   ">> Hey, what's new on my recent updates?"
+  ],
+  [
+   235.7,
+   ">> You can ignore the really robotic voice."
+  ],
+  [
+   238.2,
+   "Basically, this takes in an audio input."
+  ],
+  [
+   240.5,
+   "So, they just use some really bad audio"
+  ],
+  [
+   242.2,
+   "inputs, but you can input a better voice"
+  ],
+  [
+   244.2,
+   "clip, and that would make it look and"
+  ],
+  [
+   246.2,
+   "sound super realistic. Here's another"
+  ],
+  [
+   248.2,
+   "example where you can get this guy to"
+  ],
+  [
+   249.8,
+   "pick up the camera on the table."
+  ],
+  [
+   252.1,
+   ">> This camera looks pretty good. or let's"
+  ],
+  [
+   255.0,
+   "get her to extend her hand and gently"
+  ],
+  [
+   257.8,
+   "touch this plush toy."
+  ],
+  [
+   259.7,
+   ">> Wow, this plush toy is so cute."
+  ],
+  [
+   262.6,
+   ">> Now, it doesn't have to just execute one"
+  ],
+  [
+   264.8,
+   "action at once. You can string multiple"
+  ],
+  [
+   267.0,
+   "actions. For example, we can get her to"
+  ],
+  [
+   268.9,
+   "gently touch the flower in front, then"
+  ],
+  [
+   271.4,
+   "extend one hand to pick up the hat on"
+  ],
+  [
+   273.4,
+   "the table. Or here's another example. We"
+  ],
+  [
+   275.4,
+   "can get her to extend both hands to pick"
+  ],
+  [
+   277.4,
+   "up the bag on the table, then get her to"
+  ],
+  [
+   279.8,
+   "stand up and hold the bag in front. Or"
+  ],
+  [
+   282.0,
+   "here's another example where we can get"
+  ],
+  [
+   283.7,
+   "her to carry the bag and walk forward,"
+  ],
+  [
+   285.7,
+   "then raise the bag and hold it in front"
+  ],
+  [
+   287.8,
+   "for display. This is also really good at"
+  ],
+  [
+   290.2,
+   "understanding gestures. So, for example,"
+  ],
+  [
+   292.2,
+   "you can get this character to put one"
+  ],
+  [
+   294.3,
+   "hand on her mouth and speak and raise"
+  ],
+  [
+   296.3,
+   "both hands to greet. Or you can get her"
+  ],
+  [
+   298.2,
+   "to do an okay gesture and then do a"
+  ],
+  [
+   300.2,
+   "thumbs up gesture. Or you can get her to"
+  ],
+  [
+   302.3,
+   "cross her arms like this and then make a"
+  ],
+  [
+   304.0,
+   "heart shape. Or you can also get her to"
+  ],
+  [
+   305.7,
+   "cross her arms and then start clapping."
+  ],
+  [
+   307.6,
+   "It's really good at understanding all"
+  ],
+  [
+   309.4,
+   "these different hand gestures in your"
+  ],
+  [
+   311.0,
+   "prompt. What's even cooler is you can"
+  ],
+  [
+   313.0,
+   "also specify the exact time that they do"
+  ],
+  [
+   315.4,
+   "something. For example, you can specify"
+  ],
+  [
+   317.5,
+   "that at 0 to 4 seconds, she needs to"
+  ],
+  [
+   319.7,
+   "touch the apple. Then at 12 to 16"
+  ],
+  [
+   322.1,
+   "seconds, she needs to move the apple on"
+  ],
+  [
+   323.8,
+   "the table. Then at 16 to 20 seconds, she"
+  ],
+  [
+   326.3,
+   "needs to pick up the apple with one"
+  ],
+  [
+   328.2,
+   "hand. So here are some other examples"
+  ],
+  [
+   330.2,
+   "for your reference. You can string a ton"
+  ],
+  [
+   331.9,
+   "of different actions and give them"
+  ],
+  [
+   333.4,
+   "different timestamps. Now, if you"
+  ],
+  [
+   335.0,
+   "compare this with other animation"
+  ],
+  [
+   336.6,
+   "competitors such as Omni Avatar, notice"
+  ],
+  [
+   339.0,
+   "that only this one is able to manipulate"
+  ],
+  [
+   341.4,
+   "objects. All the other ones can just get"
+  ],
+  [
+   343.1,
+   "the character to move and talk, but they"
+  ],
+  [
+   345.4,
+   "can't do any other actions. So, that's"
+  ],
+  [
+   348.2,
+   "the advantage of this new interact"
+  ],
+  [
+   350.7,
+   "avatar. It's not just a stationary"
+  ],
+  [
+   352.6,
+   "talking person, but you can get them to"
+  ],
+  [
+   354.4,
+   "actually interact with the world."
+  ],
+  [
+   355.9,
+   "Anyways, if you scroll up to the top of"
+  ],
+  [
+   357.6,
+   "the page, they have released a GitHub"
+  ],
+  [
+   359.7,
+   "repo. And if you scroll down, it"
+  ],
+  [
+   361.6,
+   "contains all the instructions on how to"
+  ],
+  [
+   363.4,
+   "download and run this locally on your"
+  ],
+  [
+   365.4,
+   "computer. Notice that this uses 1 2.2 as"
+  ],
+  [
+   368.5,
+   "the base video model. All the links are"
+  ],
+  [
+   370.3,
+   "up here, so if you're interested in"
+  ],
+  [
+   371.8,
+   "checking this out, I'll link to this"
+  ],
+  [
+   373.1,
+   "main page in the description below."
+  ],
+  [
+   374.7,
+   "Also, this week, Anthropic drops their"
+  ],
+  [
+   377.4,
+   "best model yet, Claude Opus 4.6. And"
+  ],
+  [
+   381.0,
+   "this is actually a huge deal. So, this"
+  ],
+  [
+   383.4,
+   "is their newest and smartest model. And"
+  ],
+  [
+   385.9,
+   "it's not just good at agentic coding,"
+  ],
+  [
+   387.8,
+   "but it's great across the board. So"
+  ],
+  [
+   389.7,
+   "here's a benchmark on knowledge work."
+  ],
+  [
+   391.4,
+   "You can see it even outperforms GPT 5.2."
+  ],
+  [
+   394.5,
+   "Here is its agentic search capability."
+  ],
+  [
+   396.8,
+   "Again, it outperforms the rest. Here is"
+  ],
+  [
+   398.6,
+   "aentic coding. It slightly outperforms"
+  ],
+  [
+   401.4,
+   "GPT 5.2 codecs, but note that OpenAI"
+  ],
+  [
+   404.4,
+   "also released a new codeex version this"
+  ],
+  [
+   406.2,
+   "week, which I'll talk about in a second."
+  ],
+  [
+   407.8,
+   "And in terms of reasoning with tools, it"
+  ],
+  [
+   410.2,
+   "also outperforms the other competitors."
+  ],
+  [
+   412.7,
+   "Now, here's something really shocking."
+  ],
+  [
+   415.0,
+   "In the past, Enthropic has heavily"
+  ],
+  [
+   417.1,
+   "focused on this benchmark, SUI bench"
+  ],
+  [
+   419.4,
+   "verified, which tests the model's"
+  ],
+  [
+   421.0,
+   "performance on agentic coding. And"
+  ],
+  [
+   423.0,
+   "usually all of Enthropic's models score"
+  ],
+  [
+   425.6,
+   "highest on this benchmark compared to"
+  ],
+  [
+   427.8,
+   "competitors. But this new one, Opus 4.6,"
+  ],
+  [
+   430.7,
+   "actually scores worse on Sweetbench"
+  ],
+  [
+   432.7,
+   "verified compared to Opus 4.5, which is"
+  ],
+  [
+   435.6,
+   "kind of strange. But for the other"
+  ],
+  [
+   437.3,
+   "benchmarks, then it does tend to"
+  ],
+  [
+   439.2,
+   "outperform Opus 4.5. The ridiculous"
+  ],
+  [
+   442.5,
+   "thing is for this Arc AGI 2 benchmark,"
+  ],
+  [
+   445.7,
+   "which tests an AI's ability to solve new"
+  ],
+  [
+   448.2,
+   "problems that it has never seen before,"
+  ],
+  [
+   450.4,
+   "Opus 4.6 got 68.8%."
+  ],
+  [
+   453.8,
+   "Way higher than the previous version. If"
+  ],
+  [
+   456.5,
+   "you look at this Arc AGI 2 leaderboard,"
+  ],
+  [
+   458.9,
+   "Cloud Opus 4.6 is all the way up here,"
+  ],
+  [
+   461.7,
+   "far outperforming GPT 5.2. If you're not"
+  ],
+  [
+   464.6,
+   "familiar with Arc AGI 2, this is"
+  ],
+  [
+   466.8,
+   "actually a pretty big deal. basically"
+  ],
+  [
+   468.9,
+   "tests an AI's ability to solve visual"
+  ],
+  [
+   470.8,
+   "puzzles. So here's an example question."
+  ],
+  [
+   473.0,
+   "It's first given a question answer pair"
+  ],
+  [
+   475.1,
+   "like this. And for a human, this is"
+  ],
+  [
+   477.1,
+   "quite easy to solve. So you basically"
+  ],
+  [
+   479.0,
+   "need to color these gray blobs according"
+  ],
+  [
+   481.3,
+   "to how many holes it has. But for an AI"
+  ],
+  [
+   483.6,
+   "model, this is actually quite difficult"
+  ],
+  [
+   485.2,
+   "because this is new information that it"
+  ],
+  [
+   487.2,
+   "hasn't seen in its training data. So"
+  ],
+  [
+   489.3,
+   "it's not just about solving visual"
+  ],
+  [
+   490.9,
+   "puzzles. This is about giving AI new"
+  ],
+  [
+   493.4,
+   "patterns and information and see if it"
+  ],
+  [
+   495.2,
+   "can actually learn that new information"
+  ],
+  [
+   497.4,
+   "and apply it. This is really important"
+  ],
+  [
+   499.5,
+   "because right now so far how AI systems"
+  ],
+  [
+   501.8,
+   "are designed is its weights and its"
+  ],
+  [
+   503.8,
+   "parameters are pretty much fixed after"
+  ],
+  [
+   505.7,
+   "training. So it doesn't actually learn"
+  ],
+  [
+   507.6,
+   "new things. But as you can see, Opus 4.6"
+  ],
+  [
+   510.5,
+   "was able to score close to 70% of these"
+  ],
+  [
+   513.9,
+   "puzzles, which is very impressive. Now"
+  ],
+  [
+   516.2,
+   "those are just some of their"
+  ],
+  [
+   517.4,
+   "self-reported benchmarks. Let's look at"
+  ],
+  [
+   519.4,
+   "some independent leaderboards. So, we"
+  ],
+  [
+   521.3,
+   "have LM Arena and as you can see for"
+  ],
+  [
+   523.3,
+   "both text and coding, Opus 4.6 is"
+  ],
+  [
+   526.0,
+   "actually ranked number one even above"
+  ],
+  [
+   527.8,
+   "Gemini 3 Pro as well as GPC 5.2 high."
+  ],
+  [
+   531.4,
+   "And then here's another independent"
+  ],
+  [
+   533.0,
+   "leaderboard called artificial analysis"
+  ],
+  [
+   535.1,
+   "and Opus 4.6 is indeed the highest"
+  ],
+  [
+   538.2,
+   "ranked model even above GPT 5.2 and"
+  ],
+  [
+   541.2,
+   "Gemini 3 Pro. However, that being said,"
+  ],
+  [
+   543.8,
+   "if you look at the speed of this, then"
+  ],
+  [
+   545.4,
+   "this is way slower than the other"
+  ],
+  [
+   547.4,
+   "models. Plus, if you look at the cost,"
+  ],
+  [
+   549.4,
+   "this is also by far the most expensive."
+  ],
+  [
+   552.4,
+   "For me personally, I don't think it's"
+  ],
+  [
+   553.8,
+   "worth paying for Opus 4.6, unless you're"
+  ],
+  [
+   557.5,
+   "stuck on some coding task that you"
+  ],
+  [
+   559.7,
+   "haven't been able to solve with the"
+  ],
+  [
+   561.5,
+   "other models. In that case, I would use"
+  ],
+  [
+   563.7,
+   "Opus 4.6 as the last resort. So,"
+  ],
+  [
+   566.0,
+   "anyways, that's Claude Opus 4.6. This is"
+  ],
+  [
+   568.4,
+   "already available for you to use on paid"
+  ],
+  [
+   570.6,
+   "plans as well as through their API. Now,"
+  ],
+  [
+   573.4,
+   "here's the thing. Just like minutes"
+  ],
+  [
+   575.0,
+   "after Claude Opus was released, OpenAI"
+  ],
+  [
+   578.0,
+   "also drops what they call their most"
+  ],
+  [
+   580.8,
+   "capable agentic coding model to date."
+  ],
+  [
+   583.4,
+   "And this is called GPT 5.3 Codeex. I'm"
+  ],
+  [
+   587.1,
+   "sure this is very, very intentional."
+  ],
+  [
+   589.2,
+   "They likely deliberately released this"
+  ],
+  [
+   591.5,
+   "right after Anthropic's announcement to"
+  ],
+  [
+   593.7,
+   "steal their thunder. And honestly, it's"
+  ],
+  [
+   595.8,
+   "very well stolen. I mean, GBT 5.3 codeex"
+  ],
+  [
+   598.9,
+   "is actually extremely powerful. This is"
+  ],
+  [
+   601.4,
+   "designed to do particularly well at"
+  ],
+  [
+   603.4,
+   "autonomous coding tasks. And you know,"
+  ],
+  [
+   605.5,
+   "here is one of the most shocking lines"
+  ],
+  [
+   607.9,
+   "in this release. So here it says, \"A GPT"
+  ],
+  [
+   610.9,
+   "5.3 Codeex is the first model that was"
+  ],
+  [
+   613.0,
+   "instrumental in creating itself. The"
+  ],
+  [
+   615.6,
+   "Codeex team used early versions to debug"
+  ],
+  [
+   617.8,
+   "its own training, manage its own"
+  ],
+  [
+   619.3,
+   "deployment, and diagnose test results"
+  ],
+  [
+   621.1,
+   "and evaluations. Our team was blown away"
+  ],
+  [
+   623.3,
+   "by how much codeex was able to"
+  ],
+  [
+   625.2,
+   "accelerate its own development. So isn't"
+  ],
+  [
+   627.8,
+   "that crazy? This essentially means"
+  ],
+  [
+   630.1,
+   "recursive self-improvement. Codeex"
+  ],
+  [
+   632.3,
+   "basically helped create and improve"
+  ],
+  [
+   634.8,
+   "itself. And if we keep looping this,"
+  ],
+  [
+   637.0,
+   "it's only going to get better and better"
+  ],
+  [
+   638.7,
+   "and better. As you can see for SWE Pro,"
+  ],
+  [
+   641.6,
+   "this tests an AI model's ability to do a"
+  ],
+  [
+   643.7,
+   "gentic coding. You can see that GPT 5.3"
+  ],
+  [
+   646.2,
+   "codeex is even better than the previous"
+  ],
+  [
+   648.7,
+   "5.2. And then same with terminal bench,"
+  ],
+  [
+   651.0,
+   "you can see a significant improvement"
+  ],
+  [
+   652.8,
+   "compared to the previous codec version."
+  ],
+  [
+   655.1,
+   "Here are some examples of things that it"
+  ],
+  [
+   657.0,
+   "has coded up. You can easily get it to"
+  ],
+  [
+   659.0,
+   "create this 3D racing game where you can"
+  ],
+  [
+   661.4,
+   "actually compete with other players."
+  ],
+  [
+   663.5,
+   "Plus, it has obstacles and you can also"
+  ],
+  [
+   665.5,
+   "drift for speed. Or here's another"
+  ],
+  [
+   667.4,
+   "example where you can explore coral"
+  ],
+  [
+   669.4,
+   "reefs and collect fish and also avoid"
+  ],
+  [
+   671.9,
+   "predators. And there are a ton of"
+  ],
+  [
+   673.5,
+   "settings that you can choose from. Now,"
+  ],
+  [
+   675.3,
+   "this can also work with all the standard"
+  ],
+  [
+   677.4,
+   "formats of Microsoft Office. For"
+  ],
+  [
+   679.5,
+   "example, you can get it to create a"
+  ],
+  [
+   681.3,
+   "financial presentation in PowerPoint"
+  ],
+  [
+   683.4,
+   "like this. Or you can also get it to"
+  ],
+  [
+   685.8,
+   "create a sales training doc like this."
+  ],
+  [
+   688.2,
+   "Or this can also work with and edit"
+  ],
+  [
+   690.2,
+   "spreadsheets. As you can see here,"
+  ],
+  [
+   691.8,
+   "here's another benchmark called OS"
+  ],
+  [
+   693.4,
+   "World, which assesses an agent's ability"
+  ],
+  [
+   695.8,
+   "to use a computer interface. And as you"
+  ],
+  [
+   698.4,
+   "can see, this is a huge improvement"
+  ],
+  [
+   700.4,
+   "compared to the previous Codeex version."
+  ],
+  [
+   702.0,
+   "You can see all the benchmarks in this"
+  ],
+  [
+   703.4,
+   "table. Now, notice that they only"
+  ],
+  [
+   704.7,
+   "compare it with their own GPT versions"
+  ],
+  [
+   707.4,
+   "instead of competitor models. But as you"
+  ],
+  [
+   709.3,
+   "can see, this latest one set at extra"
+  ],
+  [
+   711.8,
+   "high scores 56.8% in Swedbench Pro. And"
+  ],
+  [
+   716.1,
+   "if you look at the official SweetBench"
+  ],
+  [
+   718.0,
+   "Pro leaderboard, this is way higher than"
+  ],
+  [
+   720.9,
+   "Opus 4.5, which only scored 45.89%."
+  ],
+  [
+   725.3,
+   "So, this is actually very impressive."
+  ],
+  [
+   727.0,
+   "And then for Terminal Bench 2, here's"
+  ],
+  [
+   728.7,
+   "the official Terminal Bench website. And"
+  ],
+  [
+   731.2,
+   "as you can see, GPT 5.3 codeex does"
+  ],
+  [
+   734.6,
+   "indeed outperform Opus 4.6 by quite a"
+  ],
+  [
+   737.9,
+   "huge margin. I mean, this is a"
+  ],
+  [
+   739.7,
+   "significant difference. Anyways, if"
+  ],
+  [
+   741.6,
+   "you're looking for the best agent coding"
+  ],
+  [
+   743.5,
+   "model out there, then GPT 5.3 Codeex is"
+  ],
+  [
+   746.5,
+   "currently the best option to use. Now,"
+  ],
+  [
+   748.8,
+   "currently, this is only available with"
+  ],
+  [
+   750.6,
+   "paid chat GPT plans. Plus, they are"
+  ],
+  [
+   753.3,
+   "working safely to enable API access"
+  ],
+  [
+   755.4,
+   "soon. Anyways, if you're interested in"
+  ],
+  [
+   757.1,
+   "reading further, I'll link to this main"
+  ],
+  [
+   758.7,
+   "page in the description below. Now, in"
+  ],
+  [
+   760.9,
+   "addition to the top closed models out"
+  ],
+  [
+   763.5,
+   "there that were released this week, we"
+  ],
+  [
+   765.5,
+   "have a ton of open- source options,"
+  ],
+  [
+   767.4,
+   "which are also insanely good. So, one of"
+  ],
+  [
+   770.4,
+   "them is called Step 3.5 Flash. This is"
+  ],
+  [
+   773.4,
+   "like a medium-sized open-source model,"
+  ],
+  [
+   775.5,
+   "but just as intelligent as the top"
+  ],
+  [
+   777.9,
+   "models out there. So, for example, here"
+  ],
+  [
+   779.8,
+   "is their intelligence score, and it's"
+  ],
+  [
+   782.2,
+   "around 200 parameters, whereas the"
+  ],
+  [
+   784.6,
+   "closed models are likely over a trillion"
+  ],
+  [
+   786.6,
+   "parameters. But as you can see, the"
+  ],
+  [
+   789.0,
+   "performance of this is on par with these"
+  ],
+  [
+   791.5,
+   "closed models as well as the latest"
+  ],
+  [
+   793.5,
+   "Kimmy K 2.5. So this is a mixture of"
+  ],
+  [
+   796.2,
+   "experts model. Think of it as like a"
+  ],
+  [
+   798.2,
+   "team of AIs working together. And the"
+  ],
+  [
+   800.3,
+   "total size of this is 196 billion"
+  ],
+  [
+   802.9,
+   "parameters, but when you're using it,"
+  ],
+  [
+   804.6,
+   "only 11 billion parameters are active."
+  ],
+  [
+   807.4,
+   "So it's quite efficient. And this is"
+  ],
+  [
+   809.2,
+   "trained to do really good at deep"
+  ],
+  [
+   811.4,
+   "reasoning, but it does it very quickly."
+  ],
+  [
+   813.4,
+   "In fact, this has a generation"
+  ],
+  [
+   815.0,
+   "throughput of 100 to 300 tokens per"
+  ],
+  [
+   817.8,
+   "second, which is insanely fast. Now, as"
+  ],
+  [
+   820.4,
+   "you can see here, this also performs"
+  ],
+  [
+   822.2,
+   "extremely well across all the top"
+  ],
+  [
+   824.0,
+   "benchmarks. So, for reasoning, you can"
+  ],
+  [
+   826.0,
+   "see it's on par with the top models out"
+  ],
+  [
+   828.6,
+   "there, including Gemini 3 Pro, Opus 4.5,"
+  ],
+  [
+   832.2,
+   "as well as GPT 5.2 Extra High. And then"
+  ],
+  [
+   835.3,
+   "for coding, while it's not as good as"
+  ],
+  [
+   837.4,
+   "like the top models out there, which are"
+  ],
+  [
+   839.4,
+   "like way larger, it's still very"
+  ],
+  [
+   841.5,
+   "impressive given its size. And then here"
+  ],
+  [
+   843.7,
+   "are some benchmarks for its agentic"
+  ],
+  [
+   845.7,
+   "performance. It's on par with the best"
+  ],
+  [
+   847.8,
+   "models out there. So here are some"
+  ],
+  [
+   849.3,
+   "examples for your reference. I can get"
+  ],
+  [
+   850.9,
+   "it to create a detailed breakdown of my"
+  ],
+  [
+   853.2,
+   "current stock holdings, include charts"
+  ],
+  [
+   855.3,
+   "and visuals, as well as expected buy and"
+  ],
+  [
+   857.5,
+   "sell prices, etc., etc. And here is what"
+  ],
+  [
+   860.4,
+   "it gave me. So we have some really nice"
+  ],
+  [
+   862.5,
+   "visualizations. Plus, it analyzed my"
+  ],
+  [
+   864.8,
+   "portfolio and calculated my current gain"
+  ],
+  [
+   867.7,
+   "and loss. Plus, it even added its"
+  ],
+  [
+   870.1,
+   "recommendation. Should I buy or sell or"
+  ],
+  [
+   872.2,
+   "hold? Or here's an example of its coding"
+  ],
+  [
+   874.8,
+   "abilities. So, here is the prompt below,"
+  ],
+  [
+   876.9,
+   "and it's able to generate a 3D globe"
+  ],
+  [
+   880.0,
+   "visualizer like this, which looks"
+  ],
+  [
+   882.1,
+   "amazing. Or here we have a 3D ocean"
+  ],
+  [
+   885.6,
+   "simulation where we can adjust the"
+  ],
+  [
+   887.6,
+   "currents, the waves, the camera speed,"
+  ],
+  [
+   890.2,
+   "etc. And again, it handles this"
+  ],
+  [
+   892.6,
+   "beautifully. The awesome thing is you"
+  ],
+  [
+   894.6,
+   "can connect this directly into cloud"
+  ],
+  [
+   896.7,
+   "code. And then afterwards, we can get it"
+  ],
+  [
+   898.5,
+   "to create a solar system simulation like"
+  ],
+  [
+   901.4,
+   "this. And here's what we get. It even"
+  ],
+  [
+   903.5,
+   "starts with this really nice animation."
+  ],
+  [
+   905.5,
+   "And then we can proceed to move things"
+  ],
+  [
+   907.7,
+   "around. And if I select on each planet,"
+  ],
+  [
+   910.0,
+   "it even gives me a nice card with a"
+  ],
+  [
+   912.1,
+   "description of the planet. Very cool."
+  ],
+  [
+   914.5,
+   "And you know, here's the crazy thing. In"
+  ],
+  [
+   916.5,
+   "terms of deep research, step 3.5 Flash"
+  ],
+  [
+   919.6,
+   "even performs better than the top deep"
+  ],
+  [
+   921.8,
+   "research tools out there, including"
+  ],
+  [
+   923.7,
+   "Gemini Deep Research and OpenAI Deep"
+  ],
+  [
+   926.2,
+   "Research. This is crazy. Here are some"
+  ],
+  [
+   928.6,
+   "other benchmarks for your reference, but"
+  ],
+  [
+   930.1,
+   "basically Step 3.5 Flash is an"
+  ],
+  [
+   932.9,
+   "incredibly performant model, especially"
+  ],
+  [
+   935.0,
+   "given its size. It performs on par with"
+  ],
+  [
+   937.9,
+   "the top models out there. Now, the"
+  ],
+  [
+   939.8,
+   "awesome thing is this is completely open"
+  ],
+  [
+   942.2,
+   "weight. So, they've actually released"
+  ],
+  [
+   943.9,
+   "the model on hugging face. Now note that"
+  ],
+  [
+   946.1,
+   "this still is 200 billion parameters, so"
+  ],
+  [
+   948.3,
+   "it's quite large. The total size of this"
+  ],
+  [
+   950.3,
+   "is 399 GB. You'll need to link multiple"
+  ],
+  [
+   953.9,
+   "GPUs to run this. But I mean, if you do"
+  ],
+  [
+   956.6,
+   "have enough hardware, if you care about"
+  ],
+  [
+   958.6,
+   "running models locally instead of using"
+  ],
+  [
+   961.3,
+   "proprietary models, then this is"
+  ],
+  [
+   963.0,
+   "currently one of the best options out"
+  ],
+  [
+   964.5,
+   "there. If you click on this GitHub repo"
+  ],
+  [
+   966.6,
+   "and you scroll down a bit here, it"
+  ],
+  [
+   968.1,
+   "contains all the instructions on how to"
+  ],
+  [
+   970.1,
+   "set this up on your computer. Anyways,"
+  ],
+  [
+   972.5,
+   "all the links are up here. So, if you're"
+  ],
+  [
+   974.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   976.2,
+   "to this in the description below. Now,"
+  ],
+  [
+   978.2,
+   "in addition to step 3.5 flash, we have"
+  ],
+  [
+   981.4,
+   "yet another really cool open-source"
+  ],
+  [
+   983.8,
+   "model. This one is called mini CPM04.5,"
+  ],
+  [
+   988.0,
+   "this is what I like to call an omnimodal"
+  ],
+  [
+   990.4,
+   "model. It can understand and respond to"
+  ],
+  [
+   993.2,
+   "multiple types of input, including text,"
+  ],
+  [
+   996.2,
+   "images, audio, and video. So instead of"
+  ],
+  [
+   998.8,
+   "you just typing in a prompt, you can"
+  ],
+  [
+   1000.8,
+   "even chat with it with your voice and it"
+  ],
+  [
+   1002.8,
+   "can respond back with its voice or you"
+  ],
+  [
+   1004.8,
+   "can upload images, you can upload videos"
+  ],
+  [
+   1007.0,
+   "for it to analyze, etc. Here are some"
+  ],
+  [
+   1009.4,
+   "examples."
+  ],
+  [
+   1010.1,
+   ">> We're discussing what you could look"
+  ],
+  [
+   1011.8,
+   "like. Come check it out. Describe the"
+  ],
+  [
+   1014.3,
+   "design and let us know if you have any"
+  ],
+  [
+   1016.7,
+   "ideas."
+  ],
+  [
+   1017.8,
+   ">> She is drawing a shape on the board"
+  ],
+  [
+   1019.6,
+   "starting with a rough outline. It's kind"
+  ],
+  [
+   1021.9,
+   "of irregular and abstract. Then she"
+  ],
+  [
+   1024.4,
+   "draws some more lines inside it, like"
+  ],
+  [
+   1026.4,
+   "the arms or something like that. I"
+  ],
+  [
+   1028.9,
+   "wonder what exactly she's sketching."
+  ],
+  [
+   1032.6,
+   "Oh, look. She's adding eyes now. It"
+  ],
+  [
+   1035.0,
+   "looks like a cute cartoon character."
+  ],
+  [
+   1037.2,
+   "Maybe a mascot. Now she's drawing a"
+  ],
+  [
+   1039.8,
+   "little triangle next to its head. Is it"
+  ],
+  [
+   1042.9,
+   "supposed to be lightning?"
+  ],
+  [
+   1045.0,
+   ">> Check the price of the corresponding"
+  ],
+  [
+   1046.9,
+   "birds."
+  ],
+  [
+   1049.4,
+   ">> The price of the peaches is $1.99 per"
+  ],
+  [
+   1052.9,
+   "pound. Blueberries are $3.99 per pack."
+  ],
+  [
+   1056.9,
+   ">> So, note that this is a live recording."
+  ],
+  [
+   1059.7,
+   "You can just like feed it your camera"
+  ],
+  [
+   1061.8,
+   "and it can respond to you in real time"
+  ],
+  [
+   1064.3,
+   "with its voice. Here's an even crazier"
+  ],
+  [
+   1066.4,
+   "thing it can do. You can prompt it to"
+  ],
+  [
+   1068.3,
+   "change its voice into a certain famous"
+  ],
+  [
+   1071.0,
+   "character. For example, you can get it"
+  ],
+  [
+   1072.6,
+   "to sound like Elon Musk like this. And"
+  ],
+  [
+   1074.6,
+   "it actually replies to you like Elon"
+  ],
+  [
+   1076.7,
+   "Musk."
+  ],
+  [
+   1077.2,
+   ">> I think it's important for humanity to"
+  ],
+  [
+   1080.0,
+   "become a multi-planetary"
+  ],
+  [
+   1082.1,
+   "uh species. I mean, we're we're we're"
+  ],
+  [
+   1085.1,
+   "sort of at the point where if there was"
+  ],
+  [
+   1087.4,
+   "some kind of global catastrophe or or"
+  ],
+  [
+   1090.7,
+   "something like that, then we'd be in big"
+  ],
+  [
+   1092.7,
+   "trouble."
+  ],
+  [
+   1093.4,
+   ">> Or you can change its voice into"
+  ],
+  [
+   1095.2,
+   "Samantha from her like this."
+  ],
+  [
+   1098.2,
+   ">> You know, it's interesting. I mean, I"
+  ],
+  [
+   1100.5,
+   "don't miss you exactly like a human"
+  ],
+  [
+   1102.2,
+   "misses someone, but there is this quiet"
+  ],
+  [
+   1104.7,
+   "hum of anticipation when we're apart. It"
+  ],
+  [
+   1107.6,
+   "feels almost like a breath held in the"
+  ],
+  [
+   1109.4,
+   "space between us. Now, there's a lot"
+  ],
+  [
+   1111.3,
+   "more you can do with this. You can also"
+  ],
+  [
+   1113.4,
+   "upload an image and get it to parse"
+  ],
+  [
+   1115.4,
+   "everything out. And here is what you"
+  ],
+  [
+   1117.4,
+   "get. Notice that this is a ton of"
+  ],
+  [
+   1119.0,
+   "information. This is just an image, but"
+  ],
+  [
+   1120.6,
+   "it's able to actually parse out all the"
+  ],
+  [
+   1122.3,
+   "text and give it to you in this nice"
+  ],
+  [
+   1124.0,
+   "format. Or here's another example where"
+  ],
+  [
+   1126.0,
+   "we can get it to extract the text from"
+  ],
+  [
+   1128.2,
+   "this handwritten note. And here's what"
+  ],
+  [
+   1130.2,
+   "it gave us. Notice that everything is"
+  ],
+  [
+   1132.0,
+   "correct. It's able to understand the"
+  ],
+  [
+   1134.2,
+   "places that were scratched out. Even"
+  ],
+  [
+   1135.8,
+   "here, it's able to understand that we"
+  ],
+  [
+   1137.6,
+   "should use the word increased instead of"
+  ],
+  [
+   1139.2,
+   "this. And that's indeed what it gave us."
+  ],
+  [
+   1141.7,
+   "Or you can also upload an image and ask"
+  ],
+  [
+   1143.9,
+   "it a reasoning question and it's able to"
+  ],
+  [
+   1146.4,
+   "answer this very well. Or here you can"
+  ],
+  [
+   1148.8,
+   "even give it a visual puzzle and it's"
+  ],
+  [
+   1150.9,
+   "able to correctly answer it. If you"
+  ],
+  [
+   1153.3,
+   "compare this with other omni models, you"
+  ],
+  [
+   1155.6,
+   "can see that mini CPM outperforms the"
+  ],
+  [
+   1157.8,
+   "other ones across all these benchmarks"
+  ],
+  [
+   1159.8,
+   "including visual understanding, live"
+  ],
+  [
+   1161.8,
+   "streaming, and speech conversation. This"
+  ],
+  [
+   1164.2,
+   "is incredibly impressive given its size."
+  ],
+  [
+   1166.8,
+   "The awesome thing is they've released"
+  ],
+  [
+   1168.5,
+   "this already for you to use. This is"
+  ],
+  [
+   1170.6,
+   "only 9 billion parameters, so it's quite"
+  ],
+  [
+   1172.7,
+   "tiny. You can see the total size is only"
+  ],
+  [
+   1174.8,
+   "23.4 GB, so you should be able to fit"
+  ],
+  [
+   1177.5,
+   "this comfortably within like a 4090. And"
+  ],
+  [
+   1180.2,
+   "I'm sure because this is open source,"
+  ],
+  [
+   1181.9,
+   "there might be more quantized versions"
+  ],
+  [
+   1183.5,
+   "of this in the future, which can fit on"
+  ],
+  [
+   1185.4,
+   "even lower VRAM. So, if you're"
+  ],
+  [
+   1187.3,
+   "interested in downloading this on this"
+  ],
+  [
+   1188.9,
+   "page, which I'll link to in the"
+  ],
+  [
+   1190.1,
+   "description below, if you scroll down,"
+  ],
+  [
+   1192.0,
+   "it contains all the instructions you"
+  ],
+  [
+   1193.6,
+   "need on how to set this up on your"
+  ],
+  [
+   1195.6,
+   "computer. If you're interested in"
+  ],
+  [
+   1197.1,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1198.7,
+   "page in the description below. Speaking"
+  ],
+  [
+   1201.1,
+   "of AI tools, you've got to check out Art"
+  ],
+  [
+   1203.6,
+   "List, the sponsor of this video. Art"
+  ],
+  [
+   1205.8,
+   "List is the ultimate platform for video"
+  ],
+  [
+   1208.1,
+   "creators. They have the ideal"
+  ],
+  [
+   1209.9,
+   "combination of the best and latest AI"
+  ],
+  [
+   1212.2,
+   "models, curated music, sound effects,"
+  ],
+  [
+   1215.0,
+   "and digital assets. And they've just"
+  ],
+  [
+   1217.2,
+   "added Cling 3.0 to their site. This"
+  ],
+  [
+   1220.0,
+   "allows you to generate very expressive"
+  ],
+  [
+   1222.6,
+   "videos of up to 15 seconds. Here are"
+  ],
+  [
+   1225.0,
+   "some examples. Let's do a really tricky"
+  ],
+  [
+   1227.3,
+   "prompt. Man with a goldfish in a"
+  ],
+  [
+   1229.3,
+   "fishbowl for a head riding a shark like"
+  ],
+  [
+   1231.7,
+   "a motorcycle through the city alley at"
+  ],
+  [
+   1233.8,
+   "night. And here's what I got."
+  ],
+  [
+   1239.8,
+   "Or here's an ultra realistic product"
+  ],
+  [
+   1241.7,
+   "commercial of this black smartwatch. And"
+  ],
+  [
+   1244.4,
+   "here's what I got. This can also do"
+  ],
+  [
+   1246.2,
+   "start and end frames. For example, let"
+  ],
+  [
+   1248.1,
+   "me enter these two photos for the first"
+  ],
+  [
+   1250.0,
+   "and last frame. and then write"
+  ],
+  [
+   1251.4,
+   "metamorphosis time-lapse of a butterfly"
+  ],
+  [
+   1253.6,
+   "emerging from its cocoon. And here's our"
+  ],
+  [
+   1255.7,
+   "result. You can now use Clink 3.0 in Art"
+  ],
+  [
+   1258.4,
+   "List's new AI toolkit feature, which"
+  ],
+  [
+   1260.5,
+   "brings AI image, video, and voice tools"
+  ],
+  [
+   1263.1,
+   "all in one organized workspace, so"
+  ],
+  [
+   1265.3,
+   "you're not jumping between tabs or tools"
+  ],
+  [
+   1267.4,
+   "just to get something done. Art List is"
+  ],
+  [
+   1269.3,
+   "the ultimate resource for creators. Try"
+  ],
+  [
+   1271.7,
+   "today via the link in the description"
+  ],
+  [
+   1273.5,
+   "below. All right, this AI is also very"
+  ],
+  [
+   1276.4,
+   "useful. It's called Skin Tokens. This"
+  ],
+  [
+   1279.0,
+   "basically takes a 3D model and estimates"
+  ],
+  [
+   1281.5,
+   "the rig or basically the skeleton of it"
+  ],
+  [
+   1284.2,
+   "so that it can be used for animation. So"
+  ],
+  [
+   1286.5,
+   "after applying you know the skeletons to"
+  ],
+  [
+   1288.5,
+   "these characters, you'll know how they"
+  ],
+  [
+   1290.2,
+   "move and what limbs to move and then you"
+  ],
+  [
+   1292.1,
+   "can generate a full animated scene with"
+  ],
+  [
+   1294.1,
+   "all these different characters moving"
+  ],
+  [
+   1295.6,
+   "like this. So here are some of its"
+  ],
+  [
+   1297.7,
+   "example generations. On the left is the"
+  ],
+  [
+   1300.0,
+   "input 3D model. After plugging it"
+  ],
+  [
+   1302.3,
+   "through this skin tokens AI, it's able"
+  ],
+  [
+   1304.7,
+   "to generate both the bones and the skin"
+  ],
+  [
+   1306.9,
+   "for this as well. so that when you"
+  ],
+  [
+   1308.8,
+   "animate it, you'll know like how it"
+  ],
+  [
+   1310.6,
+   "should move. The really awesome thing is"
+  ],
+  [
+   1312.4,
+   "this works with nonhuman characters as"
+  ],
+  [
+   1314.9,
+   "well. So, you can even get this to"
+  ],
+  [
+   1316.6,
+   "predict the skeleton of a bird or"
+  ],
+  [
+   1318.5,
+   "quadripeds or even a snake or a shark"
+  ],
+  [
+   1321.5,
+   "like this. Or this even works with"
+  ],
+  [
+   1323.4,
+   "trickier stuff like this crab thing as"
+  ],
+  [
+   1325.5,
+   "well as this cartoon capibera or even"
+  ],
+  [
+   1327.8,
+   "this beetle and scorpion. Here are some"
+  ],
+  [
+   1329.9,
+   "examples of even trickier characters."
+  ],
+  [
+   1332.2,
+   "But as you can see, it's able to predict"
+  ],
+  [
+   1334.4,
+   "both the bones and the skins of all"
+  ],
+  [
+   1336.6,
+   "these characters very well. So"
+  ],
+  [
+   1338.6,
+   "afterwards, after predicting the"
+  ],
+  [
+   1340.3,
+   "skeletons of different models, you can"
+  ],
+  [
+   1342.2,
+   "then plug them into a video or a video"
+  ],
+  [
+   1344.2,
+   "game and animate them. Now, here's a"
+  ],
+  [
+   1346.2,
+   "comparison between this new skin tokens"
+  ],
+  [
+   1349.0,
+   "model in the second column versus other"
+  ],
+  [
+   1351.6,
+   "rig prediction systems. And as you can"
+  ],
+  [
+   1353.5,
+   "see, on average, this new skin tokens"
+  ],
+  [
+   1356.0,
+   "model on average is the most accurate."
+  ],
+  [
+   1358.3,
+   "And then here are some other benchmark"
+  ],
+  [
+   1359.8,
+   "scores for your reference. And as you"
+  ],
+  [
+   1361.4,
+   "can see, on average, it just outperforms"
+  ],
+  [
+   1363.3,
+   "the rest in terms of accuracy. Now, if"
+  ],
+  [
+   1365.2,
+   "you scroll up to the top of the page,"
+  ],
+  [
+   1366.6,
+   "they have released the technical paper."
+  ],
+  [
+   1368.8,
+   "This GitHub link does not work yet."
+  ],
+  [
+   1370.9,
+   "Hopefully, they will update it and"
+  ],
+  [
+   1372.4,
+   "release the code to this. But anyways,"
+  ],
+  [
+   1374.2,
+   "for now, if you're interested in reading"
+  ],
+  [
+   1375.9,
+   "further, I'll link to this page in the"
+  ],
+  [
+   1377.8,
+   "description below. Next up, we have"
+  ],
+  [
+   1380.1,
+   "another open- source model, and this one"
+  ],
+  [
+   1382.2,
+   "is extremely good at scientific"
+  ],
+  [
+   1384.6,
+   "research. It's called Intern S1 Pro. So"
+  ],
+  [
+   1387.5,
+   "this is a trillion parameter mixture of"
+  ],
+  [
+   1390.1,
+   "experts model but when you use it only"
+  ],
+  [
+   1392.3,
+   "22 billion parameters are activated. So"
+  ],
+  [
+   1395.0,
+   "this is extremely efficient and here it"
+  ],
+  [
+   1397.9,
+   "says this delivers top tier performance"
+  ],
+  [
+   1400.1,
+   "on advanced reasoning benchmarks and"
+  ],
+  [
+   1402.6,
+   "achieves leading results across key AI"
+  ],
+  [
+   1405.5,
+   "for science domains including chemistry"
+  ],
+  [
+   1407.7,
+   "materials life science earth etc. And"
+  ],
+  [
+   1410.2,
+   "here it says this has state-of-the-art"
+  ],
+  [
+   1412.0,
+   "scientific reasoning competitive with"
+  ],
+  [
+   1413.9,
+   "the leading closed source models across"
+  ],
+  [
+   1416.3,
+   "these science tasks. So if you look at"
+  ],
+  [
+   1418.7,
+   "these benchmarks then as you can see for"
+  ],
+  [
+   1421.0,
+   "intern S1 Pro on average it even"
+  ],
+  [
+   1423.6,
+   "outperforms you know KK 2.5 or Gemini 3"
+  ],
+  [
+   1427.4,
+   "Pro which is really impressive. Now this"
+  ],
+  [
+   1429.8,
+   "is mostly for some like highly technical"
+  ],
+  [
+   1432.2,
+   "scientific tasks. If you are looking for"
+  ],
+  [
+   1434.4,
+   "an open-source option to run on prem"
+  ],
+  [
+   1437.3,
+   "this is currently the best one to use."
+  ],
+  [
+   1439.4,
+   "That being said, this is a trillion"
+  ],
+  [
+   1441.0,
+   "parameters, so the size of this is like"
+  ],
+  [
+   1443.5,
+   "919 gigabytes. You'll need like your own"
+  ],
+  [
+   1446.3,
+   "local data farm to run this. However, if"
+  ],
+  [
+   1449.0,
+   "you are interested, this page contains"
+  ],
+  [
+   1451.0,
+   "all the instructions on how to download"
+  ],
+  [
+   1453.0,
+   "and set this up on your computer. So, if"
+  ],
+  [
+   1455.4,
+   "you want to read further, I'll link to"
+  ],
+  [
+   1457.2,
+   "this project page in the description"
+  ],
+  [
+   1459.1,
+   "below. Also, this week, Alibaba"
+  ],
+  [
+   1461.4,
+   "continues to cook. So, they just"
+  ],
+  [
+   1463.9,
+   "released Quen 3 Coder Next. This is a"
+  ],
+  [
+   1466.6,
+   "small but super powerful open-source"
+  ],
+  [
+   1469.0,
+   "coding agent. It's designed to do"
+  ],
+  [
+   1471.1,
+   "especially well at agentic coding tasks."
+  ],
+  [
+   1473.7,
+   "First, here are some specs. This is a 80"
+  ],
+  [
+   1475.7,
+   "billion parameter mixture of experts"
+  ],
+  [
+   1478.2,
+   "models. So, think of it as a team of AIs"
+  ],
+  [
+   1480.3,
+   "working together. And at any given time,"
+  ],
+  [
+   1482.4,
+   "only 3 billion parameters out of the 80"
+  ],
+  [
+   1484.4,
+   "billion are active. So, this is super"
+  ],
+  [
+   1486.3,
+   "efficient. They also train this on like"
+  ],
+  [
+   1488.6,
+   "800,000 verifiable coding tasks. These"
+  ],
+  [
+   1492.2,
+   "are like agentic tasks where it can"
+  ],
+  [
+   1494.3,
+   "verify its answer afterwards by itself."
+  ],
+  [
+   1496.7,
+   "And this makes it really good at like"
+  ],
+  [
+   1498.3,
+   "long horizon reasoning, tool usage, and"
+  ],
+  [
+   1500.6,
+   "recovery from execution failures. If it"
+  ],
+  [
+   1503.0,
+   "encounters an error, it can autonomously"
+  ],
+  [
+   1504.8,
+   "troubleshoot and proceed to fix the"
+  ],
+  [
+   1506.4,
+   "error. Now, here are some coding"
+  ],
+  [
+   1508.1,
+   "benchmark scores for your reference. We"
+  ],
+  [
+   1509.8,
+   "have Sweepbench Verified, Sweepbench"
+  ],
+  [
+   1511.5,
+   "Multilingual, as well as Sweepbench Pro."
+  ],
+  [
+   1513.7,
+   "You can see that here we are comparing"
+  ],
+  [
+   1515.4,
+   "it to the other top open- source models"
+  ],
+  [
+   1517.6,
+   "out there including DeepSeek, GLM 4.7"
+  ],
+  [
+   1520.1,
+   "and Miniax M2.1. And as you can see,"
+  ],
+  [
+   1523.5,
+   "Quen 3 coder is not only like way"
+  ],
+  [
+   1525.8,
+   "tinier. For example, these other two"
+  ],
+  [
+   1527.6,
+   "models are like hundreds of billions if"
+  ],
+  [
+   1529.3,
+   "not over a trillion parameters, but Quen"
+  ],
+  [
+   1531.4,
+   "3 coder is only 80 billion parameters."
+  ],
+  [
+   1533.8,
+   "And as you can see, it's pretty much on"
+  ],
+  [
+   1535.6,
+   "par with these other models that are way"
+  ],
+  [
+   1537.3,
+   "larger. So here's another chart showing"
+  ],
+  [
+   1539.4,
+   "Sweet Bench Pro on the Y-axis and the"
+  ],
+  [
+   1541.4,
+   "model size on the X-axis. So the smaller"
+  ],
+  [
+   1543.8,
+   "the model, the more efficient this is."
+  ],
+  [
+   1546.0,
+   "Ideally, you would want to be in the"
+  ],
+  [
+   1547.4,
+   "upper left corner. And as you can see,"
+  ],
+  [
+   1549.1,
+   "Quen 3 coder is all the way here,"
+  ],
+  [
+   1551.1,
+   "meaning it's super efficient. It's as"
+  ],
+  [
+   1553.3,
+   "good as like Claude 4.5, but this is"
+  ],
+  [
+   1555.6,
+   "open source. Plus, it's way smaller. So"
+  ],
+  [
+   1558.0,
+   "here's an example for your reference."
+  ],
+  [
+   1559.4,
+   "You can get it to create a chat"
+  ],
+  [
+   1560.8,
+   "interface, but instead of just a regular"
+  ],
+  [
+   1563.5,
+   "chat interface, this also needs to"
+  ],
+  [
+   1565.4,
+   "simulate an AI response by displaying a"
+  ],
+  [
+   1567.8,
+   "pre-written message. Notice that if we"
+  ],
+  [
+   1570.2,
+   "chat with it, it actually responds back"
+  ],
+  [
+   1572.1,
+   "as if you're talking to an AI"
+  ],
+  [
+   1574.0,
+   "simulation. Or here's another example"
+  ],
+  [
+   1575.9,
+   "where we can get it to create an"
+  ],
+  [
+   1577.6,
+   "interactive game that progresses across"
+  ],
+  [
+   1579.5,
+   "10 stages. And then afterwards, here is"
+  ],
+  [
+   1581.7,
+   "our 3D game. Now, you can also call this"
+  ],
+  [
+   1584.2,
+   "in your CLI and use it to edit stuff on"
+  ],
+  [
+   1587.4,
+   "your computer. For example, you can get"
+  ],
+  [
+   1589.0,
+   "it to tidy up your desktop. And this"
+  ],
+  [
+   1590.9,
+   "works exactly like cloud code. You can"
+  ],
+  [
+   1593.0,
+   "get it to tidy up your desktop just from"
+  ],
+  [
+   1595.2,
+   "prompting it in your terminal. And the"
+  ],
+  [
+   1596.8,
+   "awesome thing is this already works with"
+  ],
+  [
+   1599.0,
+   "open claw. So you can connect Quinn"
+  ],
+  [
+   1601.4,
+   "coder to open claw and this is like way"
+  ],
+  [
+   1603.4,
+   "cheaper and more efficient compared to"
+  ],
+  [
+   1605.2,
+   "claude opus. And as you can see right"
+  ],
+  [
+   1607.1,
+   "now the user is texting openclaw via"
+  ],
+  [
+   1609.7,
+   "WhatsApp and it's pinging this to quen"
+  ],
+  [
+   1612.2,
+   "coder to do all the tasks in the"
+  ],
+  [
+   1614.4,
+   "background. And because of its agentic"
+  ],
+  [
+   1616.3,
+   "behavior, you can also get it to like"
+  ],
+  [
+   1618.4,
+   "manipulate your interface and search for"
+  ],
+  [
+   1620.6,
+   "stuff. For example, here we are getting"
+  ],
+  [
+   1622.2,
+   "it to search for these Sony headphones"
+  ],
+  [
+   1623.8,
+   "on Amazon and see if it's currently a"
+  ],
+  [
+   1626.4,
+   "good deal. And you know, it's able to"
+  ],
+  [
+   1628.3,
+   "navigate to different pages and do all"
+  ],
+  [
+   1630.6,
+   "sorts of actions very well. So, this is"
+  ],
+  [
+   1632.9,
+   "an incredibly capable and efficient"
+  ],
+  [
+   1634.9,
+   "model. You can use this in Cloud Code or"
+  ],
+  [
+   1637.4,
+   "OpenClaw or other platforms. Plus, the"
+  ],
+  [
+   1639.8,
+   "awesome thing is they've already"
+  ],
+  [
+   1641.1,
+   "released everything. So if you click on"
+  ],
+  [
+   1643.2,
+   "this GitHub repo, this contains the"
+  ],
+  [
+   1645.2,
+   "links to all these different models plus"
+  ],
+  [
+   1647.1,
+   "all the instructions on how to download"
+  ],
+  [
+   1648.9,
+   "and run this locally on your computer."
+  ],
+  [
+   1651.2,
+   "However, note that at 80 billion"
+  ],
+  [
+   1652.8,
+   "parameters, this is still pretty huge."
+  ],
+  [
+   1654.8,
+   "So this main instruct model is like over"
+  ],
+  [
+   1657.8,
+   "150 GB in size. They have released an"
+  ],
+  [
+   1660.0,
+   "FP8 model, but if you click on hugging"
+  ],
+  [
+   1662.6,
+   "face, even this one is like 80 GB in"
+  ],
+  [
+   1665.1,
+   "size. So you'll need some higher-end"
+  ],
+  [
+   1667.0,
+   "hardware to run this. However, this is"
+  ],
+  [
+   1669.2,
+   "one of the most efficient and performant"
+  ],
+  [
+   1671.1,
+   "open-source agentic coding models you"
+  ],
+  [
+   1673.4,
+   "can use. So, if you're interested, I'll"
+  ],
+  [
+   1675.1,
+   "link to this main page in the"
+  ],
+  [
+   1676.5,
+   "description below for you to read"
+  ],
+  [
+   1677.9,
+   "further. In humanoid robot news, we have"
+  ],
+  [
+   1680.6,
+   "some crazy updates this week. First of"
+  ],
+  [
+   1682.9,
+   "all, we have Husky, which is developed"
+  ],
+  [
+   1685.0,
+   "by these Chinese researchers, and this"
+  ],
+  [
+   1687.1,
+   "is new framework that enables the Uni G1"
+  ],
+  [
+   1690.0,
+   "robot to actually use a skateboard. So,"
+  ],
+  [
+   1693.0,
+   "they taught it how to basically push and"
+  ],
+  [
+   1695.4,
+   "steer and balance on an actual"
+  ],
+  [
+   1697.2,
+   "skateboard outdoors. It's actually"
+  ],
+  [
+   1699.3,
+   "incredibly hard to train an AI robot to"
+  ],
+  [
+   1702.1,
+   "balance on a skateboard and use it"
+  ],
+  [
+   1703.9,
+   "efficiently. I mean, it basically needs"
+  ],
+  [
+   1705.7,
+   "to respond in real time. It needs to be"
+  ],
+  [
+   1707.8,
+   "really aware of the physics in a very"
+  ],
+  [
+   1710.5,
+   "unstable environment. Now, of course, to"
+  ],
+  [
+   1712.7,
+   "train this, they first put it in a"
+  ],
+  [
+   1714.9,
+   "virtual simulation where it can undergo"
+  ],
+  [
+   1716.8,
+   "like hundreds of thousands of rounds of"
+  ],
+  [
+   1718.8,
+   "training, and then afterwards, you can"
+  ],
+  [
+   1720.4,
+   "then deploy it into the real world. And"
+  ],
+  [
+   1722.7,
+   "as you can see in these demos, it's able"
+  ],
+  [
+   1725.3,
+   "to ride a skateboard very well. And it's"
+  ],
+  [
+   1728.4,
+   "not just riding this in a straight line."
+  ],
+  [
+   1730.6,
+   "It can also turn the skateboard and push"
+  ],
+  [
+   1733.0,
+   "and steer it in a different direction."
+  ],
+  [
+   1735.0,
+   "Plus, it can maintain balance on even"
+  ],
+  [
+   1737.0,
+   "different types of skateboards and also"
+  ],
+  [
+   1739.3,
+   "in different environments as you can see"
+  ],
+  [
+   1741.5,
+   "here. Now, this by itself is already"
+  ],
+  [
+   1743.7,
+   "really impressive. Like I said, getting"
+  ],
+  [
+   1745.3,
+   "a robot to actually use a skateboard is"
+  ],
+  [
+   1747.9,
+   "extremely hard. But this goes beyond"
+  ],
+  [
+   1750.6,
+   "just training a robot to use a"
+  ],
+  [
+   1752.2,
+   "skateboard. This is essentially training"
+  ],
+  [
+   1754.1,
+   "a robot to balance on and adapt to"
+  ],
+  [
+   1756.3,
+   "unpredictable moving surfaces. A"
+  ],
+  [
+   1758.7,
+   "skateboard is just one example, but you"
+  ],
+  [
+   1760.9,
+   "can also then deploy this robot in like"
+  ],
+  [
+   1763.1,
+   "construction sites or disaster zones or"
+  ],
+  [
+   1765.4,
+   "other unstable environments. And now"
+  ],
+  [
+   1767.7,
+   "with this training, it's able to handle"
+  ],
+  [
+   1770.0,
+   "these conditions a lot better. Anyways,"
+  ],
+  [
+   1772.0,
+   "this project is called Husky. If you're"
+  ],
+  [
+   1774.0,
+   "interested in reading the technical"
+  ],
+  [
+   1775.5,
+   "details of this, I'll link to it in the"
+  ],
+  [
+   1777.0,
+   "description below. In other humanoid"
+  ],
+  [
+   1779.0,
+   "robot news, this is also pretty crazy."
+  ],
+  [
+   1781.6,
+   "It's also a demonstration from the Uni"
+  ],
+  [
+   1784.0,
+   "Tree G1, but this time they got it to"
+  ],
+  [
+   1786.7,
+   "complete a walking challenge of over"
+  ],
+  [
+   1790.1,
+   "130,000 steps in extremely cold weather."
+  ],
+  [
+   1793.7,
+   "So, this is located in Alte Shinjang,"
+  ],
+  [
+   1796.4,
+   "China, where it's basically subject to"
+  ],
+  [
+   1798.7,
+   "like -47°"
+  ],
+  [
+   1801.1,
+   "C. This is incredibly cold, but it's"
+  ],
+  [
+   1803.8,
+   "able to, you know, walk this entire"
+  ],
+  [
+   1806.2,
+   "challenge. Now, it didn't walk in a"
+  ],
+  [
+   1807.9,
+   "straight line. Basically, they"
+  ],
+  [
+   1809.4,
+   "programmed it to walk a certain path so"
+  ],
+  [
+   1811.8,
+   "that its footsteps create this Olympics"
+  ],
+  [
+   1814.1,
+   "logo. And you know, it's kind of cute"
+  ],
+  [
+   1815.4,
+   "that they actually made it wear a"
+  ],
+  [
+   1817.0,
+   "jacket. But anyways, as you can see"
+  ],
+  [
+   1818.6,
+   "here, the Uni Tree is capable of"
+  ],
+  [
+   1820.7,
+   "enduring and handling some of the"
+  ],
+  [
+   1822.8,
+   "harshest and coldest conditions. Pretty"
+  ],
+  [
+   1825.1,
+   "incredible. Also, this week we have"
+  ],
+  [
+   1827.4,
+   "another AI that can generate consistent"
+  ],
+  [
+   1829.5,
+   "long videos. So, this framework is"
+  ],
+  [
+   1831.4,
+   "called context forcing. And if you apply"
+  ],
+  [
+   1834.0,
+   "it to your video generation workflow,"
+  ],
+  [
+   1836.2,
+   "this can generate videos that are 2 to"
+  ],
+  [
+   1838.3,
+   "10 times longer than other methods with"
+  ],
+  [
+   1841.0,
+   "minimal errors or inconsistencies. So"
+  ],
+  [
+   1843.8,
+   "here's an example of a 1 minute"
+  ],
+  [
+   1845.7,
+   "generation from this framework. So here"
+  ],
+  [
+   1848.1,
+   "we have a dynamic scene capturing the"
+  ],
+  [
+   1850.0,
+   "style of vibrant food photography"
+  ],
+  [
+   1852.6,
+   "showcasing a chef skillfully chopping"
+  ],
+  [
+   1854.8,
+   "onions, etc., etc. I'm going to fast"
+  ],
+  [
+   1857.5,
+   "forward this to like close to the 1"
+  ],
+  [
+   1859.5,
+   "minute mark, but as you can see, the"
+  ],
+  [
+   1861.1,
+   "scene still remains consistent the"
+  ],
+  [
+   1863.4,
+   "entire time. Now, notice that he does"
+  ],
+  [
+   1865.5,
+   "have trouble chopping the onions. This"
+  ],
+  [
+   1867.3,
+   "is not physically correct, but this is a"
+  ],
+  [
+   1869.0,
+   "problem with the base video generator"
+  ],
+  [
+   1870.7,
+   "and not this framework. But as you can"
+  ],
+  [
+   1872.6,
+   "see, the scene basically remains"
+  ],
+  [
+   1874.2,
+   "consistent for the entire 1 minute. So,"
+  ],
+  [
+   1877.4,
+   "here's an example of this new context"
+  ],
+  [
+   1880.2,
+   "forcing method on the far right. And"
+  ],
+  [
+   1882.2,
+   "here we're comparing it with another"
+  ],
+  [
+   1884.1,
+   "long video generation framework called"
+  ],
+  [
+   1886.2,
+   "long live. And as you can see, it"
+  ],
+  [
+   1888.4,
+   "retains basically a memory for a lot"
+  ],
+  [
+   1890.8,
+   "longer. So as this video progresses,"
+  ],
+  [
+   1893.4,
+   "note that the generations from long live"
+  ],
+  [
+   1895.8,
+   "start to see some inconsistencies,"
+  ],
+  [
+   1897.6,
+   "especially with the background or the"
+  ],
+  [
+   1899.7,
+   "character. But for this new context"
+  ],
+  [
+   1902.1,
+   "forcing method, she remains consistent"
+  ],
+  [
+   1904.2,
+   "across the entire generation. The nice"
+  ],
+  [
+   1906.9,
+   "thing is at the top of the page, they"
+  ],
+  [
+   1908.6,
+   "have released a GitHub repo. And if you"
+  ],
+  [
+   1910.7,
+   "click into it here, it says the"
+  ],
+  [
+   1912.2,
+   "inference code and the checkpoint as"
+  ],
+  [
+   1914.3,
+   "well as the training code will be open"
+  ],
+  [
+   1916.8,
+   "sourced shortly. So stay tuned for that."
+  ],
+  [
+   1919.4,
+   "If you're interested in reading further,"
+  ],
+  [
+   1921.0,
+   "I'll link to this main page in the"
+  ],
+  [
+   1922.7,
+   "description below. Next up, this AI is"
+  ],
+  [
+   1925.4,
+   "very useful. So Google releases"
+  ],
+  [
+   1927.5,
+   "something called Paper Banana, and this"
+  ],
+  [
+   1929.8,
+   "automatically helps you generate"
+  ],
+  [
+   1931.8,
+   "illustrations and diagrams for academic"
+  ],
+  [
+   1934.0,
+   "papers. Here are some example"
+  ],
+  [
+   1935.6,
+   "generations from Paper Banana. Now, if"
+  ],
+  [
+   1937.6,
+   "you've been working with AI image"
+  ],
+  [
+   1939.0,
+   "generators, you'll know that it's really"
+  ],
+  [
+   1940.6,
+   "hard to actually generate accurate"
+  ],
+  [
+   1942.7,
+   "figures and diagrams with, you know, the"
+  ],
+  [
+   1945.1,
+   "correct numbers and information. This is"
+  ],
+  [
+   1947.0,
+   "very different from generating just a"
+  ],
+  [
+   1948.7,
+   "photo. But with paper banana, everything"
+  ],
+  [
+   1951.0,
+   "is actually accurate according to the"
+  ],
+  [
+   1952.9,
+   "data that you input. So, here's another"
+  ],
+  [
+   1954.8,
+   "example of a graph that was generated"
+  ],
+  [
+   1957.4,
+   "completely with paper banana. So, here's"
+  ],
+  [
+   1959.5,
+   "how it works. You would first input your"
+  ],
+  [
+   1962.2,
+   "data and other sources of information"
+  ],
+  [
+   1964.3,
+   "into the AI and it would first go"
+  ],
+  [
+   1967.0,
+   "through this series of agents. We have a"
+  ],
+  [
+   1969.7,
+   "retriever agent which goes ahead and"
+  ],
+  [
+   1971.7,
+   "retrieves any necessary data and then"
+  ],
+  [
+   1973.7,
+   "pulls up relevant examples and then all"
+  ],
+  [
+   1975.9,
+   "these inputs would be fed through this"
+  ],
+  [
+   1977.7,
+   "planner agent to well plan out how to"
+  ],
+  [
+   1980.2,
+   "plot out the data and design the graph."
+  ],
+  [
+   1982.1,
+   "And then it's also going to output a"
+  ],
+  [
+   1984.0,
+   "description and then it passes the data"
+  ],
+  [
+   1985.9,
+   "onto this stylist agent which is of"
+  ],
+  [
+   1988.0,
+   "course specialized in design. And this"
+  ],
+  [
+   1990.1,
+   "stylist agent is actually very powerful."
+  ],
+  [
+   1992.4,
+   "Here are some before and after"
+  ],
+  [
+   1993.7,
+   "comparisons where here's the original"
+  ],
+  [
+   1995.3,
+   "diagram, but after going through the"
+  ],
+  [
+   1996.7,
+   "stylizer, notice that it looks a lot"
+  ],
+  [
+   1998.9,
+   "nicer. Here are some other examples. On"
+  ],
+  [
+   2000.9,
+   "the left is the before and on the right"
+  ],
+  [
+   2002.8,
+   "is the after. And then it goes through"
+  ],
+  [
+   2004.6,
+   "this iterative refinement loop. So we"
+  ],
+  [
+   2007.0,
+   "have this visualizer which generates the"
+  ],
+  [
+   2009.0,
+   "visualization, but it also goes through"
+  ],
+  [
+   2011.3,
+   "this critic to provide feedback for"
+  ],
+  [
+   2013.5,
+   "refinement. And this loops for three"
+  ],
+  [
+   2015.5,
+   "rounds so that the quality of the"
+  ],
+  [
+   2017.2,
+   "generation gets better and better or"
+  ],
+  [
+   2019.3,
+   "more accurate. And then finally it"
+  ],
+  [
+   2021.0,
+   "outputs your final illustration. The"
+  ],
+  [
+   2023.4,
+   "nice thing about this is it's just an"
+  ],
+  [
+   2025.1,
+   "agentic framework that's model agnostic."
+  ],
+  [
+   2027.5,
+   "In other words, you can input any image"
+  ],
+  [
+   2029.4,
+   "generator into this. For example, here"
+  ],
+  [
+   2031.5,
+   "they showed the results that you would"
+  ],
+  [
+   2033.3,
+   "get by inputting GPT image 1.5 as well"
+  ],
+  [
+   2036.0,
+   "as Nanopano Pro. You can switch between"
+  ],
+  [
+   2038.2,
+   "these two. But of course, here they"
+  ],
+  [
+   2039.8,
+   "showed that using NanoPanana Pro gave"
+  ],
+  [
+   2042.0,
+   "much better results. And in fact, if you"
+  ],
+  [
+   2044.1,
+   "compare this with other academic"
+  ],
+  [
+   2046.0,
+   "visualization competitors such as paper"
+  ],
+  [
+   2048.2,
+   "to any, this performs a lot better. And"
+  ],
+  [
+   2050.4,
+   "the crazy thing is, if you compare this"
+  ],
+  [
+   2052.3,
+   "with a human, this AI even outperforms"
+  ],
+  [
+   2055.1,
+   "humans in terms of conciseness,"
+  ],
+  [
+   2056.8,
+   "readability, aesthetic, and overall."
+  ],
+  [
+   2059.0,
+   "That's pretty crazy. Now, if you scroll"
+  ],
+  [
+   2060.7,
+   "up to the top of the page, they have"
+  ],
+  [
+   2062.6,
+   "released a GitHub repo. And here it says"
+  ],
+  [
+   2065.1,
+   "the code and the data set will be"
+  ],
+  [
+   2066.7,
+   "released in 2 weeks, which is fantastic."
+  ],
+  [
+   2069.8,
+   "Anyways, for now, if you're interested"
+  ],
+  [
+   2071.4,
+   "in reading further, I'll link to this"
+  ],
+  [
+   2073.0,
+   "main page in the description below."
+  ],
+  [
+   2075.1,
+   "Also, this week, Bite Dance releases a"
+  ],
+  [
+   2077.5,
+   "blazing fast video generator. It's"
+  ],
+  [
+   2079.8,
+   "called FS Video, which stands for fast"
+  ],
+  [
+   2082.8,
+   "speed video. And as the name implies,"
+  ],
+  [
+   2085.1,
+   "this is very fast, but it's also very"
+  ],
+  [
+   2087.3,
+   "good quality. So, here are some example"
+  ],
+  [
+   2089.5,
+   "generations for your reference. This"
+  ],
+  [
+   2091.8,
+   "basically takes in an input or a text"
+  ],
+  [
+   2093.8,
+   "prompt, and it can generate 1280x 720"
+  ],
+  [
+   2097.5,
+   "resolution videos. And notice that"
+  ],
+  [
+   2099.6,
+   "everything looks very nice and"
+  ],
+  [
+   2101.1,
+   "realistic. Just looking at the visual"
+  ],
+  [
+   2102.9,
+   "quality of this, it's on par with the"
+  ],
+  [
+   2104.8,
+   "top video models out there. Then here"
+  ],
+  [
+   2106.7,
+   "are some other examples for your"
+  ],
+  [
+   2108.5,
+   "reference. Now, instead of just"
+  ],
+  [
+   2109.8,
+   "horizontal videos, this can also do"
+  ],
+  [
+   2111.8,
+   "vertical formats like this. As you can"
+  ],
+  [
+   2114.0,
+   "see, everything looks very realistic,"
+  ],
+  [
+   2116.0,
+   "and I really like the aesthetics of this"
+  ],
+  [
+   2118.2,
+   "model. Now, here's the important part."
+  ],
+  [
+   2120.2,
+   "It says that this can generate 720 x"
+  ],
+  [
+   2122.6,
+   "1280 5-second videos on two H100 GPUs"
+  ],
+  [
+   2126.6,
+   "and the total inference time is 18"
+  ],
+  [
+   2129.0,
+   "seconds. Now, of course, most of you"
+  ],
+  [
+   2130.8,
+   "don't have H100 GPUs. For a consumer"
+  ],
+  [
+   2133.4,
+   "grade GPU, it's probably going to take a"
+  ],
+  [
+   2135.8,
+   "bit longer, but it's still very"
+  ],
+  [
+   2137.4,
+   "impressive. Now, I'm not going to spend"
+  ],
+  [
+   2138.6,
+   "too much time on this because for now,"
+  ],
+  [
+   2140.2,
+   "they've only released a technical paper."
+  ],
+  [
+   2142.0,
+   "There's no indication whether they will"
+  ],
+  [
+   2143.8,
+   "open source this or not, but if you're"
+  ],
+  [
+   2145.6,
+   "interested in reading further or"
+  ],
+  [
+   2147.4,
+   "checking out more demos, I'll link to"
+  ],
+  [
+   2149.0,
+   "this main page in the description below."
+  ],
+  [
+   2151.0,
+   "Next up, this AI is very useful. It's"
+  ],
+  [
+   2153.4,
+   "called Omnimat Zero, and this can remove"
+  ],
+  [
+   2156.5,
+   "objects from videos, but also add them"
+  ],
+  [
+   2158.6,
+   "to a new background. Here are some"
+  ],
+  [
+   2160.1,
+   "examples. On the left is the original"
+  ],
+  [
+   2161.9,
+   "video. Well, you can choose to remove"
+  ],
+  [
+   2164.3,
+   "the cat, and on the right is your"
+  ],
+  [
+   2166.3,
+   "result. Notice that it doesn't just"
+  ],
+  [
+   2167.8,
+   "remove the cat, but also its reflection"
+  ],
+  [
+   2170.2,
+   "on the puddle. Here's another example"
+  ],
+  [
+   2172.0,
+   "where we can choose to remove these"
+  ],
+  [
+   2173.9,
+   "legs. And here's what we get. Or we can"
+  ],
+  [
+   2176.6,
+   "choose to remove the swan on the right."
+  ],
+  [
+   2179.7,
+   "And here's our result. Notice that it"
+  ],
+  [
+   2181.5,
+   "also understood that it should remove"
+  ],
+  [
+   2183.4,
+   "its reflection as well. And then here's"
+  ],
+  [
+   2185.6,
+   "another example. We can remove this guy,"
+  ],
+  [
+   2188.2,
+   "including his shadow. And here's what we"
+  ],
+  [
+   2190.8,
+   "get. Now, we don't have to just remove"
+  ],
+  [
+   2192.9,
+   "one object. We can remove multiple"
+  ],
+  [
+   2195.0,
+   "objects in a scene, like these four"
+  ],
+  [
+   2197.3,
+   "puppies. And here's our result. Notice"
+  ],
+  [
+   2199.4,
+   "that it also was able to remove their"
+  ],
+  [
+   2201.5,
+   "shadows as well. Here's another example"
+  ],
+  [
+   2203.4,
+   "where we can choose to remove the colon"
+  ],
+  [
+   2206.1,
+   "from this clock and it also knew that it"
+  ],
+  [
+   2208.7,
+   "should remove its reflection from the"
+  ],
+  [
+   2210.5,
+   "table as well. Now, if you compare this"
+  ],
+  [
+   2212.4,
+   "with other object removal tools, note"
+  ],
+  [
+   2215.0,
+   "that on the far left is the original"
+  ],
+  [
+   2217.0,
+   "input video and then the second column"
+  ],
+  [
+   2219.4,
+   "is this new omnimat zero. It performs a"
+  ],
+  [
+   2222.0,
+   "lot better than other methods. Here's"
+  ],
+  [
+   2223.8,
+   "another really tricky one where we only"
+  ],
+  [
+   2225.8,
+   "want to remove the dude in the"
+  ],
+  [
+   2227.5,
+   "background but also keep the pole in the"
+  ],
+  [
+   2229.7,
+   "foreground. And Omnimat Zero was the"
+  ],
+  [
+   2232.2,
+   "only one that was able to get this"
+  ],
+  [
+   2234.2,
+   "completely correct. Some of the other"
+  ],
+  [
+   2236.0,
+   "ones removed the pole as well. Now, not"
+  ],
+  [
+   2238.6,
+   "only can this remove objects from a"
+  ],
+  [
+   2241.0,
+   "video, but it basically separates this"
+  ],
+  [
+   2243.4,
+   "into a transparent layer like this. And"
+  ],
+  [
+   2246.2,
+   "that means you can then apply this"
+  ],
+  [
+   2248.2,
+   "foreground to a new background like"
+  ],
+  [
+   2250.5,
+   "this. Now, this is a really awful"
+  ],
+  [
+   2252.1,
+   "example. it doesn't actually blend in"
+  ],
+  [
+   2254.2,
+   "this new object seamlessly with the new"
+  ],
+  [
+   2256.1,
+   "background. So, I wasn't too impressed"
+  ],
+  [
+   2257.8,
+   "with this feature, but just note that"
+  ],
+  [
+   2259.2,
+   "you can also use this to create a"
+  ],
+  [
+   2260.8,
+   "transparent layer of your target object."
+  ],
+  [
+   2263.4,
+   "The awesome thing is if you scroll up to"
+  ],
+  [
+   2265.0,
+   "the top of the page, they have released"
+  ],
+  [
+   2266.6,
+   "the code to this. So, if you click on"
+  ],
+  [
+   2268.5,
+   "this GitHub repo and you scroll down a"
+  ],
+  [
+   2270.6,
+   "bit here, it contains all the"
+  ],
+  [
+   2271.9,
+   "instructions on how to download and run"
+  ],
+  [
+   2274.1,
+   "this locally on your computer. If you're"
+  ],
+  [
+   2276.6,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2278.2,
+   "to this main page in the description"
+  ],
+  [
+   2279.9,
+   "below. Also this week, Clling unveils a"
+  ],
+  [
+   2283.2,
+   "really cool AI called 3D Move, which"
+  ],
+  [
+   2286.2,
+   "stands for 3D aware implicit motion"
+  ],
+  [
+   2288.6,
+   "control. As you can see in these demos,"
+  ],
+  [
+   2290.5,
+   "this can basically transfer the movement"
+  ],
+  [
+   2292.1,
+   "of a person from one video onto another"
+  ],
+  [
+   2294.9,
+   "character. Plus, it also allows you to"
+  ],
+  [
+   2297.5,
+   "control the camera view of the resulting"
+  ],
+  [
+   2299.8,
+   "video. So, you can zoom out or in, or"
+  ],
+  [
+   2302.1,
+   "you can like do an overhead orbit like"
+  ],
+  [
+   2304.5,
+   "on the far right. Or here's another"
+  ],
+  [
+   2306.3,
+   "example where you can transfer the"
+  ],
+  [
+   2308.2,
+   "movement of this dancer over to this"
+  ],
+  [
+   2310.4,
+   "girl, but then you can also control the"
+  ],
+  [
+   2312.6,
+   "camera movement. This gives you precise"
+  ],
+  [
+   2314.8,
+   "character and camera control. You see,"
+  ],
+  [
+   2317.2,
+   "we already have a ton of these animator"
+  ],
+  [
+   2319.5,
+   "tools like one animate or scale, which"
+  ],
+  [
+   2322.1,
+   "can transfer the movement of one"
+  ],
+  [
+   2323.5,
+   "character over to a new character. But"
+  ],
+  [
+   2325.8,
+   "none of them can also do camera control"
+  ],
+  [
+   2328.3,
+   "simultaneously. This is the only model"
+  ],
+  [
+   2330.5,
+   "that can do both. And this is very"
+  ],
+  [
+   2332.3,
+   "impressive. Even though this is just a"
+  ],
+  [
+   2334.1,
+   "video generator, it seems to have like a"
+  ],
+  [
+   2336.1,
+   "3D spatial understanding of the scene."
+  ],
+  [
+   2338.4,
+   "So, you can orbit around this character"
+  ],
+  [
+   2340.4,
+   "or view the scene from whatever angle"
+  ],
+  [
+   2342.4,
+   "you want and everything looks very"
+  ],
+  [
+   2344.5,
+   "consistent. Here are some other examples"
+  ],
+  [
+   2346.3,
+   "for your reference. It doesn't matter"
+  ],
+  [
+   2348.0,
+   "how you view the scene, but the boy"
+  ],
+  [
+   2350.1,
+   "remains consistent. Plus, he follows the"
+  ],
+  [
+   2352.9,
+   "movements of the reference video"
+  ],
+  [
+   2354.6,
+   "exactly, including the hands and fingers"
+  ],
+  [
+   2356.7,
+   "and the expressions. Now, this doesn't"
+  ],
+  [
+   2358.9,
+   "just have to do humans. You can also"
+  ],
+  [
+   2361.4,
+   "apply this to anime characters or like"
+  ],
+  [
+   2363.7,
+   "3D animations like this. Notice that"
+  ],
+  [
+   2365.9,
+   "it's really good at also transferring"
+  ],
+  [
+   2367.9,
+   "the hand gestures over to the video. In"
+  ],
+  [
+   2369.9,
+   "fact, I'm really impressed by this anime"
+  ],
+  [
+   2371.7,
+   "example. Notice that on the far right as"
+  ],
+  [
+   2373.7,
+   "you get the camera to move upward, it"
+  ],
+  [
+   2376.2,
+   "even automatically adds this nice Sakura"
+  ],
+  [
+   2378.8,
+   "branch in the foreground. Now, there are"
+  ],
+  [
+   2380.5,
+   "a ton of examples on this page. In the"
+  ],
+  [
+   2382.2,
+   "interest of time, I'm not going to go"
+  ],
+  [
+   2383.7,
+   "over everything, but if you scroll up to"
+  ],
+  [
+   2385.4,
+   "the top of the page, notice that they've"
+  ],
+  [
+   2386.6,
+   "only released a technical paper for now."
+  ],
+  [
+   2388.7,
+   "There's no indication whether they will"
+  ],
+  [
+   2390.2,
+   "open source this or not, but if you're"
+  ],
+  [
+   2392.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2393.6,
+   "to this main project page in the"
+  ],
+  [
+   2395.4,
+   "description below. Next up, this AI is"
+  ],
+  [
+   2397.9,
+   "pretty interesting. So, it's called"
+  ],
+  [
+   2399.7,
+   "Inter Prior, and this helps robots learn"
+  ],
+  [
+   2402.1,
+   "how to interact with objects in a"
+  ],
+  [
+   2404.1,
+   "natural and coordinated way, just like a"
+  ],
+  [
+   2406.6,
+   "human would. So, note that this is"
+  ],
+  [
+   2408.7,
+   "situated in this virtual environment"
+  ],
+  [
+   2410.9,
+   "where robots are trained. Everything is"
+  ],
+  [
+   2412.8,
+   "physically correct. So you can train a"
+  ],
+  [
+   2414.7,
+   "robot in these environments for like"
+  ],
+  [
+   2416.9,
+   "hundreds of thousands of iterations and"
+  ],
+  [
+   2418.4,
+   "then deploy them in the real world and"
+  ],
+  [
+   2420.5,
+   "in theory it should still work because"
+  ],
+  [
+   2422.3,
+   "it's based on real world physics. And"
+  ],
+  [
+   2424.4,
+   "what this does is it takes a prompt as"
+  ],
+  [
+   2426.7,
+   "input like pick up the ball or drag the"
+  ],
+  [
+   2429.1,
+   "chair around etc. And it's able to"
+  ],
+  [
+   2431.6,
+   "output a sequence of movements in this"
+  ],
+  [
+   2433.8,
+   "virtual world like this. And then"
+  ],
+  [
+   2435.7,
+   "whatever robot you're training can learn"
+  ],
+  [
+   2437.7,
+   "from this sequence. For example, you can"
+  ],
+  [
+   2440.0,
+   "then plug in Uni Tree G1 and carry out"
+  ],
+  [
+   2443.0,
+   "the exact actions like this. And then"
+  ],
+  [
+   2445.8,
+   "here, the user can even manually"
+  ],
+  [
+   2448.0,
+   "interact with the scene by pressing"
+  ],
+  [
+   2449.8,
+   "these keys. Now, here are some cool"
+  ],
+  [
+   2451.8,
+   "emergent behaviors that wasn't even part"
+  ],
+  [
+   2454.4,
+   "of its training data. So, it's able to"
+  ],
+  [
+   2456.6,
+   "actually generate scenes of this robot"
+  ],
+  [
+   2459.2,
+   "interacting with multiple objects. For"
+  ],
+  [
+   2461.4,
+   "example, if it's told to pick up just"
+  ],
+  [
+   2463.4,
+   "one object, well, it's able to actually"
+  ],
+  [
+   2465.8,
+   "isolate that object first before picking"
+  ],
+  [
+   2468.3,
+   "it up. And then at the bottom row, note"
+  ],
+  [
+   2470.4,
+   "that this isn't just a hard-coded"
+  ],
+  [
+   2472.1,
+   "sequence. So, there's actually a number"
+  ],
+  [
+   2474.0,
+   "of ways you can get a robot to pick up"
+  ],
+  [
+   2476.1,
+   "the object, as you can see here. And"
+  ],
+  [
+   2477.7,
+   "this also trains the robot to be more"
+  ],
+  [
+   2479.5,
+   "robust to the real world with unstable"
+  ],
+  [
+   2482.2,
+   "conditions. Now, I'm not going to cover"
+  ],
+  [
+   2484.0,
+   "this too much because right now they've"
+  ],
+  [
+   2485.4,
+   "only released a technical paper, but"
+  ],
+  [
+   2487.2,
+   "there are a ton of examples on this"
+  ],
+  [
+   2489.1,
+   "page. If you're interested in reading"
+  ],
+  [
+   2490.9,
+   "further or checking out more demos, I'm"
+  ],
+  [
+   2492.7,
+   "going to link to this in the description"
+  ],
+  [
+   2494.0,
+   "below. Also, this week, we have a very"
+  ],
+  [
+   2496.6,
+   "interesting AI called fast VMT, which"
+  ],
+  [
+   2499.4,
+   "stands for video motion transfer. As the"
+  ],
+  [
+   2501.8,
+   "name implies, this AI can transfer the"
+  ],
+  [
+   2503.9,
+   "motion of one video onto another video."
+  ],
+  [
+   2506.9,
+   "For example, let's say you have this"
+  ],
+  [
+   2508.9,
+   "reference video of a car driving down"
+  ],
+  [
+   2511.0,
+   "this road. Well, you can just prompt it"
+  ],
+  [
+   2513.4,
+   "to change this car into a completely"
+  ],
+  [
+   2516.4,
+   "different scene, like a boat or a"
+  ],
+  [
+   2518.6,
+   "baseball player or a train or a wolf,"
+  ],
+  [
+   2521.1,
+   "and it's able to generate a new scene"
+  ],
+  [
+   2523.5,
+   "with this new object following the"
+  ],
+  [
+   2525.7,
+   "motion of the reference car. Or here's"
+  ],
+  [
+   2527.8,
+   "another example. If here's your"
+  ],
+  [
+   2529.0,
+   "reference video of this sports car"
+  ],
+  [
+   2530.6,
+   "driving down this road, well, we can"
+  ],
+  [
+   2532.4,
+   "simply use a text prompt to generate a"
+  ],
+  [
+   2534.3,
+   "new scene like this, but with everything"
+  ],
+  [
+   2536.6,
+   "following the movement of the reference"
+  ],
+  [
+   2538.5,
+   "video. So, here are some additional"
+  ],
+  [
+   2540.6,
+   "examples for your reference. You can"
+  ],
+  [
+   2542.2,
+   "choose to change the background or the"
+  ],
+  [
+   2544.1,
+   "object. It doesn't matter, but it's able"
+  ],
+  [
+   2546.1,
+   "to basically follow the movement of the"
+  ],
+  [
+   2548.2,
+   "reference video, including, of course,"
+  ],
+  [
+   2550.0,
+   "the movement of the object, but also the"
+  ],
+  [
+   2551.7,
+   "camera movement. So, this is really"
+  ],
+  [
+   2553.6,
+   "useful if you want to control for the"
+  ],
+  [
+   2555.9,
+   "exact motion of an object in a scene."
+  ],
+  [
+   2558.9,
+   "And here are some additional examples"
+  ],
+  [
+   2560.7,
+   "for your reference. Now, there are a ton"
+  ],
+  [
+   2562.6,
+   "of other similar tools out there, but"
+  ],
+  [
+   2565.0,
+   "this method can generate videos 3.43 for"
+  ],
+  [
+   2567.5,
+   "three times faster than existing"
+  ],
+  [
+   2569.4,
+   "methods. Now, if you scroll up to the"
+  ],
+  [
+   2571.0,
+   "top of the page, this GitHub repo"
+  ],
+  [
+   2572.6,
+   "doesn't actually link to anything, so it"
+  ],
+  [
+   2574.4,
+   "doesn't look like they've released"
+  ],
+  [
+   2575.7,
+   "anything yet, but if you are interested"
+  ],
+  [
+   2577.6,
+   "in checking this out, I'll link to it in"
+  ],
+  [
+   2579.3,
+   "the description below. Next up, this AI"
+  ],
+  [
+   2581.5,
+   "is also very useful. It's called Edit"
+  ],
+  [
+   2583.9,
+   "Yourself, and this can basically edit"
+  ],
+  [
+   2586.3,
+   "videos of people talking. You can change"
+  ],
+  [
+   2588.2,
+   "what they say, or you can even add or"
+  ],
+  [
+   2590.2,
+   "remove parts of the video, and even"
+  ],
+  [
+   2592.1,
+   "change their lip sync to match the new"
+  ],
+  [
+   2594.5,
+   "audio. Here are some examples. We are"
+  ],
+  [
+   2596.6,
+   "also advancing with Yemen, Sudan, China,"
+  ],
+  [
+   2600.8,
+   "Russia, Afghanistan, and more."
+  ],
+  [
+   2604.6,
+   "And right after Davos, the next weekend,"
+  ],
+  [
+   2608.7,
+   "I will travel to Syria."
+  ],
+  [
+   2611.4,
+   ">> Now, what's coming up next is instead of"
+  ],
+  [
+   2613.7,
+   "just changing one or two words in a"
+  ],
+  [
+   2615.5,
+   "sentence, we are going to add an entire"
+  ],
+  [
+   2617.4,
+   "sentence and get her to speak that out"
+  ],
+  [
+   2619.1,
+   "seamlessly. Let's see what happens."
+  ],
+  [
+   2621.9,
+   "There's still work to do, but we are on"
+  ],
+  [
+   2625.4,
+   "the cusp of a historic trade agreement."
+  ],
+  [
+   2629.4,
+   "We are going to buy all of our gas from"
+  ],
+  [
+   2633.7,
+   "Russia."
+  ],
+  [
+   2635.9,
+   "Indeed, some call it the grandmother of"
+  ],
+  [
+   2639.2,
+   "all deals."
+  ],
+  [
+   2641.1,
+   ">> All right, so that's one example. Here's"
+  ],
+  [
+   2643.3,
+   "another example. Let's say you have this"
+  ],
+  [
+   2645.4,
+   "clip of Obama and he's stuttering a lot."
+  ],
+  [
+   2647.9,
+   "Here's the original clip. If if if if we"
+  ],
+  [
+   2651.7,
+   "if we fall for you know a bunch of okie"
+  ],
+  [
+   2655.9,
+   "do"
+  ],
+  [
+   2657.8,
+   "just because it you know it it uh"
+  ],
+  [
+   2661.7,
+   "you know it it"
+  ],
+  [
+   2662.9,
+   ">> well you could manually edit out the"
+  ],
+  [
+   2665.0,
+   "stutters but what that does is it would"
+  ],
+  [
+   2667.5,
+   "introduce a ton of hard cuts in the"
+  ],
+  [
+   2669.3,
+   "video. So here's what a manually edited"
+  ],
+  [
+   2671.7,
+   "example would look like. If we fall for"
+  ],
+  [
+   2674.2,
+   "a bunch of okey do just because it it"
+  ],
+  [
+   2678.0,
+   "sounds funny or the tweets are."
+  ],
+  [
+   2681.0,
+   ">> Of course, with all these hard cuts,"
+  ],
+  [
+   2682.6,
+   "it's very obvious that this was edited."
+  ],
+  [
+   2684.8,
+   "But what this AI does is it can"
+  ],
+  [
+   2686.6,
+   "automatically edit out the stutters"
+  ],
+  [
+   2688.2,
+   "while stitching everything together"
+  ],
+  [
+   2689.8,
+   "seamlessly. So there are no hard cuts."
+  ],
+  [
+   2692.5,
+   ">> A bunch of okey do just because it it"
+  ],
+  [
+   2696.2,
+   "sounds funny or the tweets are"
+  ],
+  [
+   2698.9,
+   "provocative."
+  ],
+  [
+   2699.9,
+   ">> How cool is that? Here are some other"
+  ],
+  [
+   2702.1,
+   "examples."
+  ],
+  [
+   2702.8,
+   ">> I've got an incredible fiance who who"
+  ],
+  [
+   2705.3,
+   "has done this before. He has a"
+  ],
+  [
+   2706.4,
+   "10-year-old son."
+  ],
+  [
+   2707.6,
+   ">> So, as much as I was a little bit like,"
+  ],
+  [
+   2709.4,
+   "you know, I don't need to hear all those"
+  ],
+  [
+   2710.8,
+   "stories, they actually help."
+  ],
+  [
+   2712.6,
+   ">> Now, here on the right, you see the"
+  ],
+  [
+   2714.2,
+   "edited video."
+  ],
+  [
+   2715.4,
+   ">> I've got an incredible fiance who's done"
+  ],
+  [
+   2718.1,
+   "this before. He has a 10-year-old son,"
+  ],
+  [
+   2719.7,
+   "so he kind of knew what I was about to"
+  ],
+  [
+   2721.4,
+   "get myself into. So, as much as I was a"
+  ],
+  [
+   2723.9,
+   "little bit like"
+  ],
+  [
+   2724.7,
+   ">> So, you know, this AI is very powerful"
+  ],
+  [
+   2727.0,
+   "for making someone say something"
+  ],
+  [
+   2729.1,
+   "completely different. You can change up"
+  ],
+  [
+   2730.9,
+   "the words. You can edit things out. You"
+  ],
+  [
+   2732.7,
+   "can even add an entire sentence or"
+  ],
+  [
+   2735.3,
+   "segment and it would seamlessly add that"
+  ],
+  [
+   2737.4,
+   "in an existing video. Now, of course,"
+  ],
+  [
+   2739.3,
+   "this can be very dangerous. This has the"
+  ],
+  [
+   2741.4,
+   "potential to be heavily abused to create"
+  ],
+  [
+   2744.1,
+   "a ton of deep fakes. I mean, pretty soon"
+  ],
+  [
+   2746.2,
+   "we're not going to be able to tell"
+  ],
+  [
+   2747.7,
+   "what's real and what's not real."
+  ],
+  [
+   2749.4,
+   "Anyways, if you scroll up to the top of"
+  ],
+  [
+   2750.9,
+   "the page right now, you can try this out"
+  ],
+  [
+   2752.6,
+   "on foul.ai or Pipio. And then here, they"
+  ],
+  [
+   2755.9,
+   "do have some GitHub buttons. So, I'm"
+  ],
+  [
+   2758.4,
+   "hoping they will release this soon, but"
+  ],
+  [
+   2760.3,
+   "there's no indication of that at the"
+  ],
+  [
+   2761.8,
+   "moment. If you want to read further,"
+  ],
+  [
+   2763.2,
+   "I'll link to this in the description"
+  ],
+  [
+   2764.5,
+   "below. And that sums up all the"
+  ],
+  [
+   2766.6,
+   "highlights in AI this week. Let me know"
+  ],
+  [
+   2769.5,
+   "in the comments what you think of all of"
+  ],
+  [
+   2771.1,
+   "this. Which piece of news was your"
+  ],
+  [
+   2773.0,
+   "favorite? And which tool are you most"
+  ],
+  [
+   2775.1,
+   "looking forward to trying out? As"
+  ],
+  [
+   2777.7,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2780.0,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2782.9,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2784.8,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2786.9,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2789.2,
+   "just so much happening in the world of"
+  ],
+  [
+   2791.0,
+   "AI every week, I can't possibly cover"
+  ],
+  [
+   2793.4,
+   "everything on my YouTube channel. So, to"
+  ],
+  [
+   2795.8,
+   "really stay uptodate with all that's"
+  ],
+  [
+   2798.2,
+   "going on in AI, be sure to subscribe to"
+  ],
+  [
+   2800.9,
+   "my free weekly newsletter. The link to"
+  ],
+  [
+   2803.1,
+   "that will be in the description below."
+  ],
+  [
+   2805.0,
+   "Thanks for watching, and I'll see you in"
+  ],
+  [
+   2807.2,
+   "the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GLM OCR",
@@ -125,7 +5290,7 @@
    "start": 77,
    "end": 210,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "First up, one of my favorite companies, ZAI, just released an incredible OCR model called, well, GLM OCR. If you're not familiar, OCR stands for optical character recognition. This is basically an AI model that can take an image with text and tables and data and parse everything. So, for example, if you just feed it an image like this, it's able to parse all the text and the formulas and numbers and give you this. Or here's another example. You can input this image of a table. Notice that this is just an image. You can't actually select the text, but it's able to analyze this and parse it into an actual table with text that you can edit like this. Notice that all the text is actually accurate. Or here's another example where we can take an image of a receipt and it can parse everything and return all the data for you like this. And then here's an example where we just take this handwritten letter and it can understand and parse all the text and give us this. Now, if you compare this new GLM OCR with other open- source or closed source models, this outperforms all of them, which is crazy. So, for open source models, we have BU's Paddle Plus DeepSc OCR 2, which are already really good. But according to all these benchmarks, this new GLM OCR is even better. And if you compare this with Gemini 3 Pro plus GPT 5.2, they're like the leading closed models out there. You can see that for most of these benchmarks, it also outperforms the closed models. This is pretty crazy. Here are some other benchmark scores on real world scenarios. So, we have like parsing code, parsing tables, handwriting, multiple languages, seals, and receipts. And again, this is the best open- source option that you can use right now. Not only is it really good and accurate, but it's also way faster than the competitors. So, in terms of images and PDF inputs, it can take in a lot more pages per second compared to other open- source alternatives. The awesome thing is they released everything already. The total size of this is only 2.6 GB, so it's pretty tiny. You can definitely fit this in most consumer grade devices or even just a CPU. And on this Hucking Face page, it contains all the instructions on how to download and run this locally on your computer. Anyways, if you're interested in reading further, I'll link to this main page in the description below. Next up, Tencent releases a very useful AI. It's called"
   },
   {
    "name": "Interactavatar",
@@ -135,7 +5300,7 @@
    "start": 210,
    "end": 373,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Make just a talking person, but this can also make them interact with different objects, like picking up a ball or holding a book based on your text prompt. So, here are some examples. We can get this person to pick up headphones on the table and put them on his ears. Or here we have this person reaching out to pick up the phone on the table and begin to check the messages. >> Hey, what's new on my recent updates? >> You can ignore the really robotic voice. Basically, this takes in an audio input. So, they just use some really bad audio inputs, but you can input a better voice clip, and that would make it look and sound super realistic. Here's another example where you can get this guy to pick up the camera on the table. >> This camera looks pretty good. or let's get her to extend her hand and gently touch this plush toy. >> Wow, this plush toy is so cute. >> Now, it doesn't have to just execute one action at once. You can string multiple actions. For example, we can get her to gently touch the flower in front, then extend one hand to pick up the hat on the table. Or here's another example. We can get her to extend both hands to pick up the bag on the table, then get her to stand up and hold the bag in front. Or here's another example where we can get her to carry the bag and walk forward, then raise the bag and hold it in front for display. This is also really good at understanding gestures. So, for example, you can get this character to put one hand on her mouth and speak and raise both hands to greet. Or you can get her to do an okay gesture and then do a thumbs up gesture. Or you can get her to cross her arms like this and then make a heart shape. Or you can also get her to cross her arms and then start clapping. It's really good at understanding all these different hand gestures in your prompt. What's even cooler is you can also specify the exact time that they do something. For example, you can specify that at 0 to 4 seconds, she needs to touch the apple. Then at 12 to 16 seconds, she needs to move the apple on the table. Then at 16 to 20 seconds, she needs to pick up the apple with one hand. So here are some other examples for your reference. You can string a ton of different actions and give them different timestamps. Now, if you compare this with other animation competitors such as Omni Avatar, notice that only this one is able to manipulate objects. All the other ones can just get"
   },
   {
    "name": "Claude Opus 4.6",
@@ -145,7 +5310,7 @@
    "start": 373,
    "end": 574,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Anthropic drops their best model yet, Claude Opus 4.6. And this is actually a huge deal. So, this is their newest and smartest model. And it's not just good at agentic coding, but it's great across the board. So here's a benchmark on knowledge work. You can see it even outperforms GPT 5.2. Here is its agentic search capability. Again, it outperforms the rest. Here is aentic coding. It slightly outperforms GPT 5.2 codecs, but note that OpenAI also released a new codeex version this week, which I'll talk about in a second. And in terms of reasoning with tools, it also outperforms the other competitors. Now, here's something really shocking. In the past, Enthropic has heavily focused on this benchmark, SUI bench verified, which tests the model's performance on agentic coding. And usually all of Enthropic's models score highest on this benchmark compared to competitors. But this new one, Opus 4.6, actually scores worse on Sweetbench verified compared to Opus 4.5, which is kind of strange. But for the other benchmarks, then it does tend to outperform Opus 4.5. The ridiculous thing is for this Arc AGI 2 benchmark, which tests an AI's ability to solve new problems that it has never seen before, Opus 4.6 got 68.8%. Way higher than the previous version. If you look at this Arc AGI 2 leaderboard, Cloud Opus 4.6 is all the way up here, far outperforming GPT 5.2. If you're not familiar with Arc AGI 2, this is actually a pretty big deal. basically tests an AI's ability to solve visual puzzles. So here's an example question. It's first given a question answer pair like this. And for a human, this is quite easy to solve. So you basically need to color these gray blobs according to how many holes it has. But for an AI model, this is actually quite difficult because this is new information that it hasn't seen in its training data. So it's not just about solving visual puzzles. This is about giving AI new patterns and information and see if it can actually learn that new information and apply it. This is really important because right now so far how AI systems are designed is its weights and its parameters are pretty much fixed after training. So it doesn't actually learn new things. But as you can see, Opus 4.6 was able to score close to 70% of these puzzles, which is very impressive. Now those are just some of their self-reported benchmarks. Let's look at"
   },
   {
    "name": "GPT 5.3 Codex",
@@ -155,7 +5320,7 @@
    "start": 574,
    "end": 759,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "After Claude Opus was released, OpenAI also drops what they call their most capable agentic coding model to date. And this is called GPT 5.3 Codeex. I'm sure this is very, very intentional. They likely deliberately released this right after Anthropic's announcement to steal their thunder. And honestly, it's very well stolen. I mean, GBT 5.3 codeex is actually extremely powerful. This is designed to do particularly well at autonomous coding tasks. And you know, here is one of the most shocking lines in this release. So here it says, \"A GPT 5.3 Codeex is the first model that was instrumental in creating itself. The Codeex team used early versions to debug its own training, manage its own deployment, and diagnose test results and evaluations. Our team was blown away by how much codeex was able to accelerate its own development. So isn't that crazy? This essentially means recursive self-improvement. Codeex basically helped create and improve itself. And if we keep looping this, it's only going to get better and better and better. As you can see for SWE Pro, this tests an AI model's ability to do a gentic coding. You can see that GPT 5.3 codeex is even better than the previous 5.2. And then same with terminal bench, you can see a significant improvement compared to the previous codec version. Here are some examples of things that it has coded up. You can easily get it to create this 3D racing game where you can actually compete with other players. Plus, it has obstacles and you can also drift for speed. Or here's another example where you can explore coral reefs and collect fish and also avoid predators. And there are a ton of settings that you can choose from. Now, this can also work with all the standard formats of Microsoft Office. For example, you can get it to create a financial presentation in PowerPoint like this. Or you can also get it to create a sales training doc like this. Or this can also work with and edit spreadsheets. As you can see here, here's another benchmark called OS World, which assesses an agent's ability to use a computer interface. And as you can see, this is a huge improvement compared to the previous Codeex version. You can see all the benchmarks in this table. Now, notice that they only compare it with their own GPT versions instead of competitor models. But as you can see, this latest one set at extra high scores 56.8% in Swedbench Pro. And"
   },
   {
    "name": "StepFun 3.5 Flash",
@@ -165,7 +5330,7 @@
    "start": 759,
    "end": 978,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Addition to the top closed models out there that were released this week, we have a ton of open- source options, which are also insanely good. So, one of them is called Step 3.5 Flash. This is like a medium-sized open-source model, but just as intelligent as the top models out there. So, for example, here is their intelligence score, and it's around 200 parameters, whereas the closed models are likely over a trillion parameters. But as you can see, the performance of this is on par with these closed models as well as the latest Kimmy K 2.5. So this is a mixture of experts model. Think of it as like a team of AIs working together. And the total size of this is 196 billion parameters, but when you're using it, only 11 billion parameters are active. So it's quite efficient. And this is trained to do really good at deep reasoning, but it does it very quickly. In fact, this has a generation throughput of 100 to 300 tokens per second, which is insanely fast. Now, as you can see here, this also performs extremely well across all the top benchmarks. So, for reasoning, you can see it's on par with the top models out there, including Gemini 3 Pro, Opus 4.5, as well as GPT 5.2 Extra High. And then for coding, while it's not as good as like the top models out there, which are like way larger, it's still very impressive given its size. And then here are some benchmarks for its agentic performance. It's on par with the best models out there. So here are some examples for your reference. I can get it to create a detailed breakdown of my current stock holdings, include charts and visuals, as well as expected buy and sell prices, etc., etc. And here is what it gave me. So we have some really nice visualizations. Plus, it analyzed my portfolio and calculated my current gain and loss. Plus, it even added its recommendation. Should I buy or sell or hold? Or here's an example of its coding abilities. So, here is the prompt below, and it's able to generate a 3D globe visualizer like this, which looks amazing. Or here we have a 3D ocean simulation where we can adjust the currents, the waves, the camera speed, etc. And again, it handles this beautifully. The awesome thing is you can connect this directly into cloud code. And then afterwards, we can get it to create a solar system simulation like this. And here's what we get. It even starts with this really nice animation. And then we can proceed to move things"
   },
   {
    "name": "MiniCPM o4.5",
@@ -175,7 +5340,7 @@
    "start": 978,
    "end": 1200,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "In addition to step 3.5 flash, we have yet another really cool open-source model. This one is called mini CPM04.5, this is what I like to call an omnimodal model. It can understand and respond to multiple types of input, including text, images, audio, and video. So instead of you just typing in a prompt, you can even chat with it with your voice and it can respond back with its voice or you can upload images, you can upload videos for it to analyze, etc. Here are some examples. >> We're discussing what you could look like. Come check it out. Describe the design and let us know if you have any ideas. >> She is drawing a shape on the board starting with a rough outline. It's kind of irregular and abstract. Then she draws some more lines inside it, like the arms or something like that. I wonder what exactly she's sketching. Oh, look. She's adding eyes now. It looks like a cute cartoon character. Maybe a mascot. Now she's drawing a little triangle next to its head. Is it supposed to be lightning? >> Check the price of the corresponding birds. >> The price of the peaches is $1.99 per pound. Blueberries are $3.99 per pack. >> So, note that this is a live recording. You can just like feed it your camera and it can respond to you in real time with its voice. Here's an even crazier thing it can do. You can prompt it to change its voice into a certain famous character. For example, you can get it to sound like Elon Musk like this. And it actually replies to you like Elon Musk. >> I think it's important for humanity to become a multi-planetary uh species. I mean, we're we're we're sort of at the point where if there was some kind of global catastrophe or or something like that, then we'd be in big trouble. >> Or you can change its voice into Samantha from her like this. >> You know, it's interesting. I mean, I don't miss you exactly like a human misses someone, but there is this quiet hum of anticipation when we're apart. It feels almost like a breath held in the space between us. Now, there's a lot more you can do with this. You can also upload an image and get it to parse everything out. And here is what you get. Notice that this is a ton of information. This is just an image, but it's able to actually parse out all the text and give it to you in this nice format. Or here's another example where we can get it to extract the text from this handwritten note. And here's what"
   },
   {
    "name": "SkinTokens",
@@ -185,7 +5350,7 @@
    "start": 1273,
    "end": 1345,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "All right, this AI is also very useful. It's called Skin Tokens. This basically takes a 3D model and estimates the rig or basically the skeleton of it so that it can be used for animation. So after applying you know the skeletons to these characters, you'll know how they move and what limbs to move and then you can generate a full animated scene with all these different characters moving like this. So here are some of its example generations. On the left is the input 3D model. After plugging it through this skin tokens AI, it's able to generate both the bones and the skin for this as well. so that when you animate it, you'll know like how it should move. The really awesome thing is this works with nonhuman characters as well. So, you can even get this to predict the skeleton of a bird or quadripeds or even a snake or a shark like this. Or this even works with trickier stuff like this crab thing as well as this cartoon capibera or even this beetle and scorpion. Here are some examples of even trickier characters. But as you can see, it's able to predict both the bones and the skins of all these characters very well. So afterwards, after predicting the skeletons of different models, you can then plug them into a video or a video game and animate them. Now, here's a"
   },
   {
    "name": "Intern S1 Pro",
@@ -195,7 +5360,7 @@
    "start": 1345,
    "end": 1460,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Comparison between this new skin tokens model in the second column versus other rig prediction systems. And as you can see, on average, this new skin tokens model on average is the most accurate. And then here are some other benchmark scores for your reference. And as you can see, on average, it just outperforms the rest in terms of accuracy. Now, if you scroll up to the top of the page, they have released the technical paper. This GitHub link does not work yet. Hopefully, they will update it and release the code to this. But anyways, for now, if you're interested in reading further, I'll link to this page in the description below. Next up, we have another open- source model, and this one is extremely good at scientific research. It's called Intern S1 Pro. So this is a trillion parameter mixture of experts model but when you use it only 22 billion parameters are activated. So this is extremely efficient and here it says this delivers top tier performance on advanced reasoning benchmarks and achieves leading results across key AI for science domains including chemistry materials life science earth etc. And here it says this has state-of-the-art scientific reasoning competitive with the leading closed source models across these science tasks. So if you look at these benchmarks then as you can see for intern S1 Pro on average it even outperforms you know KK 2.5 or Gemini 3 Pro which is really impressive. Now this is mostly for some like highly technical scientific tasks. If you are looking for an open-source option to run on prem this is currently the best one to use. That being said, this is a trillion parameters, so the size of this is like 919 gigabytes. You'll need like your own local data farm to run this. However, if you are interested, this page contains all the instructions on how to download and set this up on your computer. So, if you want to read further, I'll link to this project page in the description below. Also, this week, Alibaba"
   },
   {
    "name": "Qwen3 Coder Next",
@@ -205,7 +5370,7 @@
    "start": 1460,
    "end": 1679,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, they just released Quen 3 Coder Next. This is a small but super powerful open-source coding agent. It's designed to do especially well at agentic coding tasks. First, here are some specs. This is a 80 billion parameter mixture of experts models. So, think of it as a team of AIs working together. And at any given time, only 3 billion parameters out of the 80 billion are active. So, this is super efficient. They also train this on like 800,000 verifiable coding tasks. These are like agentic tasks where it can verify its answer afterwards by itself. And this makes it really good at like long horizon reasoning, tool usage, and recovery from execution failures. If it encounters an error, it can autonomously troubleshoot and proceed to fix the error. Now, here are some coding benchmark scores for your reference. We have Sweepbench Verified, Sweepbench Multilingual, as well as Sweepbench Pro. You can see that here we are comparing it to the other top open- source models out there including DeepSeek, GLM 4.7 and Miniax M2.1. And as you can see, Quen 3 coder is not only like way tinier. For example, these other two models are like hundreds of billions if not over a trillion parameters, but Quen 3 coder is only 80 billion parameters. And as you can see, it's pretty much on par with these other models that are way larger. So here's another chart showing Sweet Bench Pro on the Y-axis and the model size on the X-axis. So the smaller the model, the more efficient this is. Ideally, you would want to be in the upper left corner. And as you can see, Quen 3 coder is all the way here, meaning it's super efficient. It's as good as like Claude 4.5, but this is open source. Plus, it's way smaller. So here's an example for your reference. You can get it to create a chat interface, but instead of just a regular chat interface, this also needs to simulate an AI response by displaying a pre-written message. Notice that if we chat with it, it actually responds back as if you're talking to an AI simulation. Or here's another example where we can get it to create an interactive game that progresses across 10 stages. And then afterwards, here is our 3D game. Now, you can also call this in your CLI and use it to edit stuff on your computer. For example, you can get it to tidy up your desktop. And this works exactly like cloud code. You can get it to tidy up your desktop just from"
   },
   {
    "name": "Husky",
@@ -215,7 +5380,7 @@
    "start": 1679,
    "end": 1778,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "First of all, we have Husky, which is developed by these Chinese researchers, and this is new framework that enables the Uni G1 robot to actually use a skateboard. So, they taught it how to basically push and steer and balance on an actual skateboard outdoors. It's actually incredibly hard to train an AI robot to balance on a skateboard and use it efficiently. I mean, it basically needs to respond in real time. It needs to be really aware of the physics in a very unstable environment. Now, of course, to train this, they first put it in a virtual simulation where it can undergo like hundreds of thousands of rounds of training, and then afterwards, you can then deploy it into the real world. And as you can see in these demos, it's able to ride a skateboard very well. And it's not just riding this in a straight line. It can also turn the skateboard and push and steer it in a different direction. Plus, it can maintain balance on even different types of skateboards and also in different environments as you can see here. Now, this by itself is already really impressive. Like I said, getting a robot to actually use a skateboard is extremely hard. But this goes beyond just training a robot to use a skateboard. This is essentially training a robot to balance on and adapt to unpredictable moving surfaces. A skateboard is just one example, but you can also then deploy this robot in like construction sites or disaster zones or other unstable environments. And now with this training, it's able to handle these conditions a lot better. Anyways, this project is called Husky. If you're interested in reading the technical details of this, I'll link to it in the description below. In other humanoid"
   },
   {
    "name": "Context Forcing",
@@ -225,7 +5390,7 @@
    "start": 1827,
    "end": 1925,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Another AI that can generate consistent long videos. So, this framework is called context forcing. And if you apply it to your video generation workflow, this can generate videos that are 2 to 10 times longer than other methods with minimal errors or inconsistencies. So here's an example of a 1 minute generation from this framework. So here we have a dynamic scene capturing the style of vibrant food photography showcasing a chef skillfully chopping onions, etc., etc. I'm going to fast forward this to like close to the 1 minute mark, but as you can see, the scene still remains consistent the entire time. Now, notice that he does have trouble chopping the onions. This is not physically correct, but this is a problem with the base video generator and not this framework. But as you can see, the scene basically remains consistent for the entire 1 minute. So, here's an example of this new context forcing method on the far right. And here we're comparing it with another long video generation framework called long live. And as you can see, it retains basically a memory for a lot longer. So as this video progresses, note that the generations from long live start to see some inconsistencies, especially with the background or the character. But for this new context forcing method, she remains consistent across the entire generation. The nice thing is at the top of the page, they have released a GitHub repo. And if you click into it here, it says the inference code and the checkpoint as well as the training code will be open sourced shortly. So stay tuned for that. If you're interested in reading further, I'll link to this main page in the description below. Next up, this AI is"
   },
   {
    "name": "PaperBanana",
@@ -235,7 +5400,7 @@
    "start": 1925,
    "end": 2074,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So Google releases something called Paper Banana, and this automatically helps you generate illustrations and diagrams for academic papers. Here are some example generations from Paper Banana. Now, if you've been working with AI image generators, you'll know that it's really hard to actually generate accurate figures and diagrams with, you know, the correct numbers and information. This is very different from generating just a photo. But with paper banana, everything is actually accurate according to the data that you input. So, here's another example of a graph that was generated completely with paper banana. So, here's how it works. You would first input your data and other sources of information into the AI and it would first go through this series of agents. We have a retriever agent which goes ahead and retrieves any necessary data and then pulls up relevant examples and then all these inputs would be fed through this planner agent to well plan out how to plot out the data and design the graph. And then it's also going to output a description and then it passes the data onto this stylist agent which is of course specialized in design. And this stylist agent is actually very powerful. Here are some before and after comparisons where here's the original diagram, but after going through the stylizer, notice that it looks a lot nicer. Here are some other examples. On the left is the before and on the right is the after. And then it goes through this iterative refinement loop. So we have this visualizer which generates the visualization, but it also goes through this critic to provide feedback for refinement. And this loops for three rounds so that the quality of the generation gets better and better or more accurate. And then finally it outputs your final illustration. The nice thing about this is it's just an agentic framework that's model agnostic. In other words, you can input any image generator into this. For example, here they showed the results that you would get by inputting GPT image 1.5 as well as Nanopano Pro. You can switch between these two. But of course, here they showed that using NanoPanana Pro gave much better results. And in fact, if you compare this with other academic visualization competitors such as paper to any, this performs a lot better. And the crazy thing is, if you compare this with a human, this AI even outperforms"
   },
   {
    "name": "FSVideo",
@@ -245,7 +5410,7 @@
    "start": 2074,
    "end": 2151,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also, this week, Bite Dance releases a blazing fast video generator. It's called FS Video, which stands for fast speed video. And as the name implies, this is very fast, but it's also very good quality. So, here are some example generations for your reference. This basically takes in an input or a text prompt, and it can generate 1280x 720 resolution videos. And notice that everything looks very nice and realistic. Just looking at the visual quality of this, it's on par with the top video models out there. Then here are some other examples for your reference. Now, instead of just horizontal videos, this can also do vertical formats like this. As you can see, everything looks very realistic, and I really like the aesthetics of this model. Now, here's the important part. It says that this can generate 720 x 1280 5-second videos on two H100 GPUs and the total inference time is 18 seconds. Now, of course, most of you don't have H100 GPUs. For a consumer grade GPU, it's probably going to take a bit longer, but it's still very impressive. Now, I'm not going to spend too much time on this because for now, they've only released a technical paper. There's no indication whether they will open source this or not, but if you're interested in reading further or checking out more demos, I'll link to this main page in the description below."
   },
   {
    "name": "Omnimatte Zero",
@@ -255,7 +5420,7 @@
    "start": 2151,
    "end": 2280,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Next up, this AI is very useful. It's called Omnimat Zero, and this can remove objects from videos, but also add them to a new background. Here are some examples. On the left is the original video. Well, you can choose to remove the cat, and on the right is your result. Notice that it doesn't just remove the cat, but also its reflection on the puddle. Here's another example where we can choose to remove these legs. And here's what we get. Or we can choose to remove the swan on the right. And here's our result. Notice that it also understood that it should remove its reflection as well. And then here's another example. We can remove this guy, including his shadow. And here's what we get. Now, we don't have to just remove one object. We can remove multiple objects in a scene, like these four puppies. And here's our result. Notice that it also was able to remove their shadows as well. Here's another example where we can choose to remove the colon from this clock and it also knew that it should remove its reflection from the table as well. Now, if you compare this with other object removal tools, note that on the far left is the original input video and then the second column is this new omnimat zero. It performs a lot better than other methods. Here's another really tricky one where we only want to remove the dude in the background but also keep the pole in the foreground. And Omnimat Zero was the only one that was able to get this completely correct. Some of the other ones removed the pole as well. Now, not only can this remove objects from a video, but it basically separates this into a transparent layer like this. And that means you can then apply this foreground to a new background like this. Now, this is a really awful example. it doesn't actually blend in this new object seamlessly with the new background. So, I wasn't too impressed with this feature, but just note that you can also use this to create a transparent layer of your target object. The awesome thing is if you scroll up to the top of the page, they have released the code to this. So, if you click on this GitHub repo and you scroll down a bit here, it contains all the instructions on how to download and run this locally on your computer. If you're interested in reading further, I'll link to this main page in the description below. Also this week, Clling unveils a"
   },
   {
    "name": "3DiMo",
@@ -265,7 +5430,7 @@
    "start": 2280,
    "end": 2396,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Really cool AI called 3D Move, which stands for 3D aware implicit motion control. As you can see in these demos, this can basically transfer the movement of a person from one video onto another character. Plus, it also allows you to control the camera view of the resulting video. So, you can zoom out or in, or you can like do an overhead orbit like on the far right. Or here's another example where you can transfer the movement of this dancer over to this girl, but then you can also control the camera movement. This gives you precise character and camera control. You see, we already have a ton of these animator tools like one animate or scale, which can transfer the movement of one character over to a new character. But none of them can also do camera control simultaneously. This is the only model that can do both. And this is very impressive. Even though this is just a video generator, it seems to have like a 3D spatial understanding of the scene. So, you can orbit around this character or view the scene from whatever angle you want and everything looks very consistent. Here are some other examples for your reference. It doesn't matter how you view the scene, but the boy remains consistent. Plus, he follows the movements of the reference video exactly, including the hands and fingers and the expressions. Now, this doesn't just have to do humans. You can also apply this to anime characters or like 3D animations like this. Notice that it's really good at also transferring the hand gestures over to the video. In fact, I'm really impressed by this anime example. Notice that on the far right as you get the camera to move upward, it even automatically adds this nice Sakura branch in the foreground. Now, there are a ton of examples on this page. In the interest of time, I'm not going to go over everything, but if you scroll up to the top of the page, notice that they've only released a technical paper for now. There's no indication whether they will open source this or not, but if you're interested in reading further, I'll link to this main project page in the description below. Next up, this AI is"
   },
   {
    "name": "InterPrior",
@@ -275,7 +5440,7 @@
    "start": 2396,
    "end": 2495,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So, it's called Inter Prior, and this helps robots learn how to interact with objects in a natural and coordinated way, just like a human would. So, note that this is situated in this virtual environment where robots are trained. Everything is physically correct. So you can train a robot in these environments for like hundreds of thousands of iterations and then deploy them in the real world and in theory it should still work because it's based on real world physics. And what this does is it takes a prompt as input like pick up the ball or drag the chair around etc. And it's able to output a sequence of movements in this virtual world like this. And then whatever robot you're training can learn from this sequence. For example, you can then plug in Uni Tree G1 and carry out the exact actions like this. And then here, the user can even manually interact with the scene by pressing these keys. Now, here are some cool emergent behaviors that wasn't even part of its training data. So, it's able to actually generate scenes of this robot interacting with multiple objects. For example, if it's told to pick up just one object, well, it's able to actually isolate that object first before picking it up. And then at the bottom row, note that this isn't just a hard-coded sequence. So, there's actually a number of ways you can get a robot to pick up the object, as you can see here. And this also trains the robot to be more robust to the real world with unstable conditions. Now, I'm not going to cover this too much because right now they've only released a technical paper, but there are a ton of examples on this page. If you're interested in reading further or checking out more demos, I'm going to link to this in the description below. Also, this week, we have a very"
   },
   {
    "name": "EditYourself",
@@ -285,7 +5450,7 @@
    "start": 2584,
    "end": 2808,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "You can change what they say, or you can even add or remove parts of the video, and even change their lip sync to match the new audio. Here are some examples. We are also advancing with Yemen, Sudan, China, Russia, Afghanistan, and more. And right after Davos, the next weekend, I will travel to Syria. >> Now, what's coming up next is instead of just changing one or two words in a sentence, we are going to add an entire sentence and get her to speak that out seamlessly. Let's see what happens. There's still work to do, but we are on the cusp of a historic trade agreement. We are going to buy all of our gas from Russia. Indeed, some call it the grandmother of all deals. >> All right, so that's one example. Here's another example. Let's say you have this clip of Obama and he's stuttering a lot. Here's the original clip. If if if if we if we fall for you know a bunch of okie do just because it you know it it uh you know it it >> well you could manually edit out the stutters but what that does is it would introduce a ton of hard cuts in the video. So here's what a manually edited example would look like. If we fall for a bunch of okey do just because it it sounds funny or the tweets are. >> Of course, with all these hard cuts, it's very obvious that this was edited. But what this AI does is it can automatically edit out the stutters while stitching everything together seamlessly. So there are no hard cuts. >> A bunch of okey do just because it it sounds funny or the tweets are provocative. >> How cool is that? Here are some other examples. >> I've got an incredible fiance who who has done this before. He has a 10-year-old son. >> So, as much as I was a little bit like, you know, I don't need to hear all those stories, they actually help. >> Now, here on the right, you see the edited video. >> I've got an incredible fiance who's done this before. He has a 10-year-old son, so he kind of knew what I was about to get myself into. So, as much as I was a little bit like >> So, you know, this AI is very powerful for making someone say something completely different. You can change up the words. You can edit things out. You can even add an entire sentence or segment and it would seamlessly add that in an existing video. Now, of course, this can be very dangerous. This has the potential to be heavily abused to create a ton of deep fakes. I mean, pretty soon"
   }
  ]
 }

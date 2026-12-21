@@ -99,8 +99,1553 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/fnMAIa2PEAk/hqdefault.jpg",
  "view_count": 97030,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.6,
+   "insane. We have a new realtime video generator"
+  ],
+  [
+   9.0,
+   "a real-time texttospech generator that's super"
+  ],
+  [
+   14.9,
+   "just your mobile phone. Bite Dance continues"
+  ],
+  [
+   19.7,
+   "state-of-the-art AI model. We have an open-"
+  ],
+  [
+   24.5,
+   "brain waves and figure out what you're thinking."
+  ],
+  [
+   29.8,
+   "are 2K or even 4K in resolution. Alibaba releases"
+  ],
+  [
+   36.2,
+   "their best model, Gemini 3.1 Pro. Plus, they also"
+  ],
+  [
+   43.5,
+   "This AI can turn your prompt into a full 4D scene."
+  ],
+  [
+   50.0,
+   "a lot more. So, let's jump right in. First up,"
+  ],
+  [
+   56.0,
+   "Quen 3.5. This is a multimodal model that has 397"
+  ],
+  [
+   64.8,
+   "17 billion parameters are active, so it's quite"
+  ],
+  [
+   69.6,
+   "this is especially good at reasoning, coding,"
+  ],
+  [
+   74.9,
+   "The really awesome thing is this has a million"
+  ],
+  [
+   80.2,
+   "information you can fit into your prompt at once."
+  ],
+  [
+   84.9,
+   "industry. You can fit like over 700,000 words or"
+  ],
+  [
+   91.0,
+   "video into your prompt at once. And if you"
+  ],
+  [
+   96.1,
+   "So, it's really good at instruction following,"
+  ],
+  [
+   100.8,
+   "agentic abilities. And also, it's really good at"
+  ],
+  [
+   106.7,
+   "overall it's as good as some of the top closed"
+  ],
+  [
+   112.6,
+   "The awesome thing is because this is multimodal,"
+  ],
+  [
+   118.0,
+   "can also take in images and video. So you can just"
+  ],
+  [
+   122.5,
+   "the video or even get it to create a PowerPoint"
+  ],
+  [
+   127.0,
+   "racing game that it has coded up. This is actually"
+  ],
+  [
+   132.5,
+   "far. like the other models aren't able to get this"
+  ],
+  [
+   137.9,
+   "at front-end design. For example, we can get it"
+  ],
+  [
+   142.9,
+   "the result. And of course, you can also link this"
+  ],
+  [
+   148.6,
+   "prompt it to do stuff via WhatsApp or Telegram."
+  ],
+  [
+   154.4,
+   "good at spatial awareness and understanding. So,"
+  ],
+  [
+   159.9,
+   "telephone booth on the left or right side of the"
+  ],
+  [
+   165.3,
+   "because the yellow van is pointing north. So,"
+  ],
+  [
+   171.8,
+   "of the yellow van even though the rest of the"
+  ],
+  [
+   176.4,
+   "to reason a lot, but eventually it does end up"
+  ],
+  [
+   182.1,
+   "this maze and get it to find the shortest path"
+  ],
+  [
+   187.1,
+   "algorithm to find the shortest path. And here's"
+  ],
+  [
+   192.9,
+   "get it to solve sudoku puzzles which a lot of"
+  ],
+  [
+   198.1,
+   "just upload this image of a Sudoku puzzle and"
+  ],
+  [
+   203.4,
+   "awesome thing is they've actually open sourced"
+  ],
+  [
+   207.9,
+   "you scroll down a bit here, it contains all"
+  ],
+  [
+   212.8,
+   "locally on your computer. Now note that with 397"
+  ],
+  [
+   219.8,
+   "GB in size. So you're not going to be able to run"
+  ],
+  [
+   226.0,
+   "own data farm. But that being said, this is one of"
+  ],
+  [
+   231.3,
+   "now. Even if you can't download this locally,"
+  ],
+  [
+   235.7,
+   "Quen chat platform. So on this model dropdown,"
+  ],
+  [
+   241.3,
+   "if you're interested in reading further, I'll"
+  ],
+  [
+   246.4,
+   "Also, this week we have an open-source Genie 3. So"
+  ],
+  [
+   252.6,
+   "interactive world videos. In other words, this is"
+  ],
+  [
+   257.9,
+   "and move around this 3D world. So, it just takes a"
+  ],
+  [
+   265.2,
+   "3D world from that where you can move around. Now,"
+  ],
+  [
+   271.1,
+   "81 frames, which is roughly a few seconds,"
+  ],
+  [
+   276.8,
+   "a longer video. The really impressive thing is it"
+  ],
+  [
+   281.9,
+   "period of time. Here are some other examples for"
+  ],
+  [
+   287.5,
+   "than previous interactive world generators in that"
+  ],
+  [
+   292.6,
+   "So even if you look away and then you look back,"
+  ],
+  [
+   298.4,
+   "here are a few other examples. And as you can see,"
+  ],
+  [
+   304.1,
+   "view. You can also upload a thirderson perspective"
+  ],
+  [
+   309.8,
+   "video of this character moving around. The key to"
+  ],
+  [
+   314.9,
+   "called local geometric memories to generate the"
+  ],
+  [
+   320.0,
+   "smaller parts and uses these parts to create a"
+  ],
+  [
+   324.6,
+   "the overall 3D configuration of the scene. It"
+  ],
+  [
+   330.7,
+   "controller to help combine these parts coherently"
+  ],
+  [
+   336.7,
+   "Anchorwave with other 3D scene generators, notice"
+  ],
+  [
+   342.2,
+   "compared to the other methods. So, here's one"
+  ],
+  [
+   347.9,
+   "right. Anchorwave is actually very similar to the"
+  ],
+  [
+   353.4,
+   "reference. The awesome thing is if you scroll up"
+  ],
+  [
+   357.8,
+   "the code to this. So, if you click on this GitHub"
+  ],
+  [
+   362.9,
+   "download and run this locally on your computer."
+  ],
+  [
+   368.4,
+   "off of an older video generator called Cogvideo X,"
+  ],
+  [
+   374.0,
+   "example in the future as well, which should be"
+  ],
+  [
+   379.1,
+   "in reading further, I'll link to this main page in"
+  ],
+  [
+   383.7,
+   "useful. It's called Tiny A by Coher Labs. And like"
+  ],
+  [
+   390.8,
+   "weights model which can help you translate stuff"
+  ],
+  [
+   396.3,
+   "this is incredibly tiny. This is only like 3.35"
+  ],
+  [
+   403.5,
+   "to run on consumer hardware or even your mobile"
+  ],
+  [
+   409.1,
+   "that's the base model. And then they fine-tuned it"
+  ],
+  [
+   415.0,
+   "And this can support 67 languages. Here are"
+  ],
+  [
+   420.7,
+   "global from five regions of the world. So here's"
+  ],
+  [
+   426.6,
+   "comparing tiny AA with other similarsized models"
+  ],
+  [
+   432.6,
+   "And as you can see on average, tiny AA performs"
+  ],
+  [
+   437.4,
+   "this graph the y-axis is the generation quality."
+  ],
+  [
+   443.2,
+   "number of parameters. So the smaller the better."
+  ],
+  [
+   448.8,
+   "And as you can see, tiny aa is over here. Now,"
+  ],
+  [
+   454.2,
+   "free right now. So, it looks like this. Here"
+  ],
+  [
+   458.2,
+   "example of a Spanish prompt. And as you can see,"
+  ],
+  [
+   462.3,
+   "tiny. Or here's another example where the prompt"
+  ],
+  [
+   467.5,
+   "incredibly fast. Or here's a Chinese example. And"
+  ],
+  [
+   473.4,
+   "a sentence from Basque to French and it's able"
+  ],
+  [
+   478.9,
+   "is open weight. So they've already released the"
+  ],
+  [
+   483.9,
+   "at least for the tiny AA global model, this is"
+  ],
+  [
+   488.9,
+   "fit comfortably on most consumer GPUs. Anyways,"
+  ],
+  [
+   496.2,
+   "link to this main page in the description below."
+  ],
+  [
+   501.0,
+   "texttospech generator called Kitten TTS. This"
+  ],
+  [
+   507.1,
+   "megabytes and it's only 15 million parameters,"
+  ],
+  [
+   513.8,
+   "essentially allows you to even run this"
+  ],
+  [
+   518.4,
+   "phone. You don't even need a GPU to run this."
+  ],
+  [
+   524.0,
+   "this in real time with just mediocre hardware."
+  ],
+  [
+   528.8,
+   "source models are back with an upgrade. This time"
+  ],
+  [
+   536.0,
+   "40 million, and the smallest one with just 14"
+  ],
+  [
+   543.6,
+   "than 25 megabytes and can run on minimal hardware."
+  ],
+  [
+   551.0,
+   "built with love by a tiny team of kittens. We're"
+  ],
+  [
+   557.2,
+   "models. Check it out on GitHub and connect with us"
+  ],
+  [
+   562.9,
+   "released a free online demo on hugging face for"
+  ],
+  [
+   568.7,
+   "these two tricky sentences. And here we can choose"
+  ],
+  [
+   574.3,
+   "the largest one. Let's just go with the default"
+  ],
+  [
+   579.8,
+   "from a list of different voices. Notice that right"
+  ],
+  [
+   584.6,
+   "only choose from their preset voices. And then"
+  ],
+  [
+   589.6,
+   "And that's pretty much it. So let's click on"
+  ],
+  [
+   594.3,
+   "producer refused to record the band's new single."
+  ],
+  [
+   599.6,
+   "around the spool. All right. So it's not bad"
+  ],
+  [
+   604.6,
+   "awesome thing is they've released all the models"
+  ],
+  [
+   610.0,
+   "only 80 megabytes in size. though even this can"
+  ],
+  [
+   615.2,
+   "this just on your phone. And then the smallest one"
+  ],
+  [
+   620.7,
+   "down here it contains all the instructions on how"
+  ],
+  [
+   626.8,
+   "if you're interested in reading further,"
+  ],
+  [
+   631.4,
+   "below. Next up, this news is pretty insane. So,"
+  ],
+  [
+   637.5,
+   "unveiled this chip which is incredibly fast"
+  ],
+  [
+   643.3,
+   "second. If you don't know what that means,"
+  ],
+  [
+   649.0,
+   "or basically the output rate of this Talis HC1"
+  ],
+  [
+   655.4,
+   "there. This includes Cerebrus or Gro or even"
+  ],
+  [
+   662.1,
+   "way down here. So, this is like 40 times faster"
+  ],
+  [
+   669.5,
+   "this, not only is it faster, but it also costs 20"
+  ],
+  [
+   676.5,
+   "power. So, how exactly does this work? You see,"
+  ],
+  [
+   683.2,
+   "is currently made of code and this code lives in"
+  ],
+  [
+   688.9,
+   "this PyTorch code. Now, this software needs to be"
+  ],
+  [
+   694.8,
+   "of this disconnect between software and hardware,"
+  ],
+  [
+   699.9,
+   "done is they've basically hardcoded the AI model,"
+  ],
+  [
+   705.4,
+   "So this AI model that lives inside this chip can"
+  ],
+  [
+   711.5,
+   "speed of thought. You don't even need to wait"
+  ],
+  [
+   716.7,
+   "would be the future of AI models. We need custom"
+  ],
+  [
+   722.5,
+   "models so that they can be hard-coded into these"
+  ],
+  [
+   728.3,
+   "together all on just one chip which unifies the"
+  ],
+  [
+   735.2,
+   "or complicated components. And this helps cut"
+  ],
+  [
+   740.0,
+   "faster. But here's the main problem I have with"
+  ],
+  [
+   745.9,
+   "3.1. It's not going to work if you add DeepSeek"
+  ],
+  [
+   752.3,
+   "currently the technology is that you need to build"
+  ],
+  [
+   758.2,
+   "this is definitely going to be the future where"
+  ],
+  [
+   763.0,
+   "software and this is just the beginning. Anyways,"
+  ],
+  [
+   769.0,
+   "link to this main release page in the description"
+  ],
+  [
+   773.4,
+   "So, of course, China hosted their annual spring"
+  ],
+  [
+   781.0,
+   "insane abilities from the Unitere G1 robot. This"
+  ],
+  [
+   788.7,
+   "Here you can see some clips of the rehearsal"
+  ],
+  [
+   793.9,
+   "performance. And as you can see, it's able to do"
+  ],
+  [
+   799.4,
+   "robots are able to jump like two to 3 m into"
+  ],
+  [
+   805.9,
+   "sequential flips. Some of them can even perform"
+  ],
+  [
+   812.5,
+   "wall and flip. This is crazy. This is actually"
+  ],
+  [
+   819.4,
+   "requires some explosive actuator torque that"
+  ],
+  [
+   825.4,
+   "And the hardest part actually isn't even the jump,"
+  ],
+  [
+   830.5,
+   "mid-air orientation in real time and anticipate"
+  ],
+  [
+   836.0,
+   "absorb the massive kinetic force through its leg"
+  ],
+  [
+   841.8,
+   "So, not only does this require explosive power,"
+  ],
+  [
+   847.5,
+   "they've programmed the Uni Tree robot to do this"
+  ],
+  [
+   853.8,
+   "intentionally wobble and act like it's drunk"
+  ],
+  [
+   859.6,
+   "second, it was able to spring back up like this."
+  ],
+  [
+   864.8,
+   "we have some demos of multiple robots using"
+  ],
+  [
+   870.0,
+   "hard. So this fundamentally alters the robot's"
+  ],
+  [
+   875.6,
+   "So the robot needs to constantly recalculate and"
+  ],
+  [
+   881.4,
+   "And then here's another demo from Unree of"
+  ],
+  [
+   886.6,
+   "robots. And this is another really impressive"
+  ],
+  [
+   892.0,
+   "dozens of robots are controlled by one system."
+  ],
+  [
+   898.2,
+   "tight coordinations to spell out specific"
+  ],
+  [
+   903.0,
+   "is hard enough, but networking dozens of them"
+  ],
+  [
+   908.2,
+   "system with near zero latency. So, here they're"
+  ],
+  [
+   914.1,
+   "robot, but multiple robots in large synchronized"
+  ],
+  [
+   920.2,
+   "operations. A pretty crazy demo. Also this week,"
+  ],
+  [
+   927.0,
+   "this can generate ultra highresolution videos. So,"
+  ],
+  [
+   933.8,
+   "can see, this can generate some really detailed"
+  ],
+  [
+   938.5,
+   "other top open- source alternatives we have like"
+  ],
+  [
+   944.4,
+   "a flower. And this is just a 2K example. I'm also"
+  ],
+  [
+   951.5,
+   "As you can see here, even like each strand of hair"
+  ],
+  [
+   956.9,
+   "video is. Or here's another example of a lion fish"
+  ],
+  [
+   963.3,
+   "this whole video is. Super impressive. Right now,"
+  ],
+  [
+   970.3,
+   "some 4K examples. Look how crisp and clear"
+  ],
+  [
+   976.9,
+   "water if you look closely. This isn't just like a"
+  ],
+  [
+   982.6,
+   "actually look like 4K. And then here's another"
+  ],
+  [
+   988.6,
+   "walking in the desert. Here's another example for"
+  ],
+  [
+   994.6,
+   "minute details of the waves hitting the shoreline."
+  ],
+  [
+   1000.3,
+   "other video generators or upscaling methods,"
+  ],
+  [
+   1005.6,
+   "rest across all these different benchmarks. Now,"
+  ],
+  [
+   1011.8,
+   "some buttons for a GitHub repo and data,"
+  ],
+  [
+   1016.2,
+   "they will open source this for now. If you're"
+  ],
+  [
+   1020.6,
+   "this main page in the description below. I've"
+  ],
+  [
+   1024.6,
+   "There's Cling 3 and now Seed Dance. And just to"
+  ],
+  [
+   1029.4,
+   "more crazier models coming soon. If you're feeling"
+  ],
+  [
+   1033.9,
+   "week, then Higsfield, the sponsor of this video,"
+  ],
+  [
+   1038.9,
+   "best image and video generators all in one place."
+  ],
+  [
+   1044.6,
+   "3, and of course, the legendary Seed Dance 2.0"
+  ],
+  [
+   1050.0,
+   "favorite things about Higsfield is their preset"
+  ],
+  [
+   1054.9,
+   "right out of the box and start creating. Some"
+  ],
+  [
+   1059.2,
+   "this clothes swapper or this relighting preset."
+  ],
+  [
+   1064.9,
+   "which you can easily use to make your generations"
+  ],
+  [
+   1069.8,
+   "Motion feature which allows you to easily generate"
+  ],
+  [
+   1074.3,
+   "you can optionally add a reference image or a"
+  ],
+  [
+   1078.6,
+   "polished motion design right away. If you're"
+  ],
+  [
+   1083.5,
+   "best image and video generators, so you can easily"
+  ],
+  [
+   1088.5,
+   "Higsfield is one of the best options to use."
+  ],
+  [
+   1093.3,
+   "below and stay tuned for Seed Dance 2.0. They're"
+  ],
+  [
+   1098.6,
+   "comes out. Next up, this AI is pretty wacky. So,"
+  ],
+  [
+   1103.7,
+   "it can scan your thoughts or basically your"
+  ],
+  [
+   1110.3,
+   "actually thinking. Here are the specs. This is"
+  ],
+  [
+   1116.0,
+   "EEG data. So, EEG stands for electrophalogram and"
+  ],
+  [
+   1125.9,
+   "activity of the brain using small sensors or"
+  ],
+  [
+   1131.0,
+   "basically an AI model that's able to analyze and"
+  ],
+  [
+   1137.2,
+   "these electrodes to your scalp and generate"
+  ],
+  [
+   1142.8,
+   "looks like. And this data by itself, it's really"
+  ],
+  [
+   1148.2,
+   "these signals can be very messy and noisy. Plus,"
+  ],
+  [
+   1154.1,
+   "different subjects and different places. Plus,"
+  ],
+  [
+   1158.7,
+   "all this data is really messy. So, the point of"
+  ],
+  [
+   1163.9,
+   "data. In other words, clean it up and also"
+  ],
+  [
+   1170.6,
+   "new channel signals based on current data. Now,"
+  ],
+  [
+   1177.0,
+   "into text. So, it's not that good yet. It can't"
+  ],
+  [
+   1183.4,
+   "from this graph. The point of this currently is"
+  ],
+  [
+   1188.1,
+   "and also add higher resolution to this data. So"
+  ],
+  [
+   1194.4,
+   "foundation model for brain signals. This is"
+  ],
+  [
+   1199.8,
+   "this is to eventually of course just take"
+  ],
+  [
+   1204.2,
+   "text on what the person is thinking. Anyways,"
+  ],
+  [
+   1209.1,
+   "weights already. So, if you click on this GitHub"
+  ],
+  [
+   1213.7,
+   "download and run this locally on your computer."
+  ],
+  [
+   1219.3,
+   "model is less than 2 GB in size, so you can"
+  ],
+  [
+   1224.0,
+   "Anyways, if you're interested in reading further,"
+  ],
+  [
+   1229.2,
+   "below. Next up, this AI is super powerful. It's"
+  ],
+  [
+   1234.8,
+   "that can generate audio and music from a ton"
+  ],
+  [
+   1240.8,
+   "or even videos and get it to generate audio from"
+  ],
+  [
+   1246.6,
+   "here are some text to audio examples. So, you"
+  ],
+  [
+   1252.1,
+   "Here is Thunder and Rain during a sad piano solo."
+  ],
+  [
+   1268.2,
+   "some ocean waves crashing."
+  ],
+  [
+   1279.0,
+   "prompt. For example, a machine gun fires twice"
+  ],
+  [
+   1283.8,
+   "waves and surf. Let's hear what this sounds like."
+  ],
+  [
+   1299.2,
+   "here's another example. Fireworks"
+  ],
+  [
+   1303.0,
+   "silence before a clock begins ticking."
+  ],
+  [
+   1316.2,
+   "is just simple stuff. Here we also have"
+  ],
+  [
+   1320.6,
+   "a suspenseful scene in a haunted mansion."
+  ],
+  [
+   1337.2,
+   "an uplifting ukulele tune for a travel vlog."
+  ],
+  [
+   1351.5,
+   "probably get away with using this"
+  ],
+  [
+   1354.7,
+   "smooth urban R&B beat with a mellow groove."
+  ],
+  [
+   1371.4,
+   "stuff. We already have some really good"
+  ],
+  [
+   1375.4,
+   "that wasn't too impressive. But in addition,"
+  ],
+  [
+   1380.1,
+   "and generate audio from that. So,"
+  ],
+  [
+   1384.6,
+   "plus its generated audio stitched together."
+  ],
+  [
+   1399.5,
+   "exact time when there was a cut in the video"
+  ],
+  [
+   1404.5,
+   "for that. Here's another tricky example."
+  ],
+  [
+   1419.2,
+   "Or here's another example."
+  ],
+  [
+   1429.8,
+   "you can also input audio and get it to"
+  ],
+  [
+   1434.6,
+   "if we have this original audio clip where"
+  ],
+  [
+   1440.1,
+   "what this sounds like first. Thank you."
+  ],
+  [
+   1454.1,
+   "middle. Well, we can just inpaint this middle"
+  ],
+  [
+   1459.1,
+   "applause and cheering. And here is our result."
+  ],
+  [
+   1474.4,
+   "can barely tell like when it's actually"
+  ],
+  [
+   1478.9,
+   "instead of filling in the middle,"
+  ],
+  [
+   1482.5,
+   "So, for example, here is the original audio."
+  ],
+  [
+   1492.1,
+   "And then let's get it to continue this. The prompt"
+  ],
+  [
+   1494.6,
+   "music. And here's the result."
+  ],
+  [
+   1510.8,
+   "audio quality isn't great, to be honest,"
+  ],
+  [
+   1515.4,
+   "take in so many different types of inputs."
+  ],
+  [
+   1520.1,
+   "compare this with other competitors, notice that"
+  ],
+  [
+   1526.1,
+   "not only performance, but the amount of abilities"
+  ],
+  [
+   1532.0,
+   "from text to audio, text to music, video to music,"
+  ],
+  [
+   1537.4,
+   "thing is they've released this already. So if you"
+  ],
+  [
+   1543.4,
+   "the instructions on how to download and run"
+  ],
+  [
+   1547.8,
+   "small model. So, the model size is less than 6 GB,"
+  ],
+  [
+   1554.6,
+   "with most consumer GPUs. Anyways, if you're"
+  ],
+  [
+   1559.1,
+   "main page in the description below. Next up, this"
+  ],
+  [
+   1564.3,
+   "this is a quite unique way of editing images. So,"
+  ],
+  [
+   1572.3,
+   "your image into vector shapes like this and then"
+  ],
+  [
+   1578.6,
+   "then from that it would reconstruct the final"
+  ],
+  [
+   1583.9,
+   "control the shape or composition of certain things"
+  ],
+  [
+   1590.9,
+   "so. So here's another example where we can stretch"
+  ],
+  [
+   1595.8,
+   "that we want and regenerate the image from this"
+  ],
+  [
+   1601.2,
+   "change the shape of stuff. You can also select"
+  ],
+  [
+   1606.6,
+   "the vector and it would apply the color change"
+  ],
+  [
+   1611.4,
+   "convert this image into a vector and then move"
+  ],
+  [
+   1617.0,
+   "results. So, this is really good for like moving"
+  ],
+  [
+   1622.0,
+   "thing about working with vectors is you can also"
+  ],
+  [
+   1627.4,
+   "for example, we can add this vector of sunglasses"
+  ],
+  [
+   1633.5,
+   "also remove anything from an image. For example,"
+  ],
+  [
+   1639.2,
+   "our result. Or you can just add any other image"
+  ],
+  [
+   1645.0,
+   "still work. It can seamlessly add that object"
+  ],
+  [
+   1650.2,
+   "Nano Banana Pro and also Quinn ImageEdit and other"
+  ],
+  [
+   1655.4,
+   "simply edit any image you want with a text prompt,"
+  ],
+  [
+   1659.6,
+   "really want to microedit something in the image to"
+  ],
+  [
+   1665.4,
+   "of interest to you, then at the top of the page,"
+  ],
+  [
+   1670.3,
+   "this doesn't link to anything yet, but if you"
+  ],
+  [
+   1675.5,
+   "the description below for you to read further."
+  ],
+  [
+   1680.3,
+   "can generate 4D scenes, in other words,"
+  ],
+  [
+   1685.7,
+   "description. So, it's basically a chatbot"
+  ],
+  [
+   1690.3,
+   "create an entire 3D scene which you can edit"
+  ],
+  [
+   1694.9,
+   "have a breeze stirs through the autumn forest,"
+  ],
+  [
+   1699.6,
+   "in the wind. And here's our result. Here is a"
+  ],
+  [
+   1705.5,
+   "another example. Here's a 10-second time-lapse"
+  ],
+  [
+   1710.7,
+   "sunrise followed by a midday sunlight through"
+  ],
+  [
+   1716.9,
+   "etc., etc., and it's able to generate this"
+  ],
+  [
+   1721.9,
+   "here's lush green forest with heavy rainstorm."
+  ],
+  [
+   1727.4,
+   "a translucent jellyfish, etc., etc. Pretty cool."
+  ],
+  [
+   1733.4,
+   "trees burning fiercely in this dark forest. Now,"
+  ],
+  [
+   1739.7,
+   "scenes with different actions. For example,"
+  ],
+  [
+   1744.2,
+   "on its side, spilling water and flooding the"
+  ],
+  [
+   1749.9,
+   "down. Or here's another indoor example. Here we"
+  ],
+  [
+   1755.1,
+   "that everything in the scene is 3D. You can edit"
+  ],
+  [
+   1760.6,
+   "like Blender. Or here we have a brown glass bottle"
+  ],
+  [
+   1766.6,
+   "you click on this GitHub repo and you scroll down"
+  ],
+  [
+   1771.8,
+   "to this soon. And then here it contains all the"
+  ],
+  [
+   1776.3,
+   "you're interested in reading further, I'll link"
+  ],
+  [
+   1781.2,
+   "All right, next up. This AI is pretty crazy."
+  ],
+  [
+   1786.3,
+   "video generation on just a single RTX 1590? Well,"
+  ],
+  [
+   1793.0,
+   "can generate true realtime video at 16 frames per"
+  ],
+  [
+   1800.9,
+   "the RTX 5090. Now, I know this is still a pretty"
+  ],
+  [
+   1807.1,
+   "like a data farm to run this. It's still pretty"
+  ],
+  [
+   1812.3,
+   "5090, I'm actually doing a giveaway of this. So,"
+  ],
+  [
+   1817.8,
+   "full details of the giveaway. Now, if you compare"
+  ],
+  [
+   1822.5,
+   "attention, notice that Monarch RT is almost four"
+  ],
+  [
+   1828.7,
+   "a fast generator, you might see some degradation"
+  ],
+  [
+   1834.6,
+   "if you compare this with dense attention which"
+  ],
+  [
+   1839.4,
+   "the same prompt here it says it's able to reach"
+  ],
+  [
+   1844.8,
+   "is this new monarch real time and as you can see"
+  ],
+  [
+   1851.4,
+   "examples for your reference. The awesome thing is"
+  ],
+  [
+   1857.3,
+   "the code to this. So, if you click on this GitHub"
+  ],
+  [
+   1861.8,
+   "all the instructions on how to download and run"
+  ],
+  [
+   1866.8,
+   "interested in reading further, I'll link to this"
+  ],
+  [
+   1871.6,
+   "week, Google releases their best and latest model,"
+  ],
+  [
+   1877.3,
+   "upgrade. It's just 3.1. It's not Gemini 4,"
+  ],
+  [
+   1883.4,
+   "it already tops independent leaderboards, as you"
+  ],
+  [
+   1889.2,
+   "compared to other closed source competitors. And"
+  ],
+  [
+   1894.6,
+   "Not only can it understand text, but also images,"
+  ],
+  [
+   1899.9,
+   "video on it, so I'm not going to repeat too much"
+  ],
+  [
+   1905.3,
+   "But in addition to Gemini 3 Pro, Google also"
+  ],
+  [
+   1911.4,
+   "3. This is completely free to use. You can use it"
+  ],
+  [
+   1917.8,
+   "Gemini app, simply click on create music and then"
+  ],
+  [
+   1923.8,
+   "track or you can even upload an image to guide"
+  ],
+  [
+   1929.4,
+   "uploaded this image of a barbecue and then asked"
+  ],
+  [
+   1934.4,
+   "composed this. Let me play this for you. Sun's"
+  ],
+  [
+   1940.0,
+   "the whole dang lot. Got that blueg grass blasting"
+  ],
+  [
+   1948.1,
+   "feeling proud. Yeah, this is what it's all about."
+  ],
+  [
+   1956.6,
+   "Everything is feeling right. Yeah, feeling right."
+  ],
+  [
+   1970.3,
+   "image. Let me know in the comments below"
+  ],
+  [
+   1974.4,
+   "example where I uploaded this image and"
+  ],
+  [
+   1978.7,
+   "this image. And here is what I got."
+  ],
+  [
+   1990.8,
+   "Going"
+  ],
+  [
+   1995.4,
+   "racers."
+  ],
+  [
+   2000.6,
+   "precious time."
+  ],
+  [
+   2004.5,
+   "We are the winding road racers."
+  ],
+  [
+   2014.2,
+   "Here's a high energy J-pop example based on this"
+  ],
+  [
+   2019.8,
+   "So, for example, here is some retro synth wave"
+  ],
+  [
+   2031.3,
+   "tonight. Oh, the neon dreams."
+  ],
+  [
+   2039.7,
+   "It seems"
+  ],
+  [
+   2043.8,
+   "or here are some Hindi lyrics in pop ballad style."
+  ],
+  [
+   2050.6,
+   "Amen."
+  ],
+  [
+   2062.1,
+   "Make me"
+  ],
+  [
+   2075.6,
+   "and city pop style. Fore! Foreign! Foreign!"
+  ],
+  [
+   2110.2,
+   "styles for your reference."
+  ],
+  [
+   2120.2,
+   "The wind is up and the sail is set. Give away"
+  ],
+  [
+   2130.2,
+   "the rain. We're dancing in the memories behind."
+  ],
+  [
+   2143.0,
+   "generated from different images."
+  ],
+  [
+   2151.4,
+   "Pain salt on your skin in the snow."
+  ],
+  [
+   2171.0,
+   "Everything"
+  ],
+  [
+   2174.6,
+   "be available on the Gemini platform or app. You"
+  ],
+  [
+   2182.2,
+   "Anyways, if you're interested in checking this"
+  ],
+  [
+   2186.6,
+   "the description below. Now, last week, Bite Dance"
+  ],
+  [
+   2192.0,
+   "Seed Dance 2.0. This is by far the best video"
+  ],
+  [
+   2198.6,
+   "this week, they've continued to cook by releasing"
+  ],
+  [
+   2204.5,
+   "This is a large language model. So, just like the"
+  ],
+  [
+   2210.2,
+   "terms of multimodal understanding, reasoning, and"
+  ],
+  [
+   2215.7,
+   "your reference comparing CE2 Pro on the far left"
+  ],
+  [
+   2222.2,
+   "GPT 5.2, and Gemini 3. Here are some benchmarks on"
+  ],
+  [
+   2228.5,
+   "outperforms the other closed models in most cases."
+  ],
+  [
+   2235.0,
+   "instruction following, it's not as good. It's like"
+  ],
+  [
+   2239.8,
+   "because this is so good at visual understanding,"
+  ],
+  [
+   2245.3,
+   "this out and make it as similar as possible."
+  ],
+  [
+   2251.2,
+   "And then here is the final result. It looks very"
+  ],
+  [
+   2257.1,
+   "basically getting C 2.0 to autonomously click"
+  ],
+  [
+   2263.4,
+   "it to operate this free CAD platform to edit and"
+  ],
+  [
+   2270.9,
+   "actually doing all of this autonomously step by"
+  ],
+  [
+   2275.8,
+   "almost 100 steps sequentially. So this is really"
+  ],
+  [
+   2281.6,
+   "scanning some independent leaderboards to see if"
+  ],
+  [
+   2287.1,
+   "Arena, they have. So in terms of text, Ced 2.0"
+  ],
+  [
+   2293.2,
+   "2.0 is especially good at, this ranks number four,"
+  ],
+  [
+   2299.8,
+   "you can only use this via this Volcano Engine API,"
+  ],
+  [
+   2306.9,
+   "further, I'll link to it in the description"
+  ],
+  [
+   2310.6,
+   "in AI this week. Let me know in the comments"
+  ],
+  [
+   2316.4,
+   "news was your favorite? And which tool are you"
+  ],
+  [
+   2321.2,
+   "for watching and if you enjoyed this video,"
+  ],
+  [
+   2325.9,
+   "made it to here, I've got a treat for you. I'm"
+  ],
+  [
+   2330.8,
+   "GPU around their GTC 2026 event. With this, you"
+  ],
+  [
+   2339.0,
+   "Here's how to enter. Simply click the link in the"
+  ],
+  [
+   2344.6,
+   "GTC 2026 session, which will be on March 16th to"
+  ],
+  [
+   2352.2,
+   "are some of my favorites. Jensen Huang's keynote"
+  ],
+  [
+   2357.5,
+   "at scale as well as this one on openw world models"
+  ],
+  [
+   2364.5,
+   "sign up for GTC using the link in the description"
+  ],
+  [
+   2370.2,
+   "and you're good to go. It's totally free to"
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Gemini 3.1 Pro",
@@ -112,7 +1657,7 @@
    "start": 1873,
    "end": 1907,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's just 3.1. It's not Gemini 4, it already tops independent leaderboards, as you compared to other closed source competitors. And Not only can it understand text, but also images, video on it, so I'm not going to repeat too much But in addition to Gemini 3 Pro, Google also"
   }
  ]
 }

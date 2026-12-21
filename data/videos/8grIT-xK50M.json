@@ -5136,5 +5136,221 @@
    "chapter_matched": true,
    "excerpt": "Next up, Nvidia releases their own image editor, which is quite unique. So, it functions just like Nano Banana where you can input images to edit, but instead of inputting one image, this actually requires you to input three images. Here's an example. First, you need to give it a before and after example of an image. So, for example, here is the before and then here's the after, and then you need to upload a third image which you want to edit. So, given these three inputs, it's able to know that, all right, I need to convert this image into an architectural sketch like this, and that's indeed what it does. Or here's another example. Again, we need to input three photos. We need to input an example of a before and after. So, here we are turning this photo of a bird into Ghibli style, and then next we need to apply the same style transfer to this photo of a cat, and that's indeed what it does. Or here's another example, where if we want to turn a photo into clay, well, we need to input a before and after example first, and then we can input this photo and get it to turn him into clay as well. So, there are a lot more steps involved, so you need to prepare three photos, but the results of this are really good. Like, if you have before and after shots of something and you want to clone the exact style of it, then this is quite a useful tool to use. Here's another nice example, where if we want to convert this photo into this comic style, well, plugging it through this AI would ensure that it follows the exact style, including this red, yellow, and blue background. If you're interested in the technical details, here's how it works. It basically uses a modular framework called LoR web, which learns to mix and match different editing modules, which here they call LoRAs, to help you achieve the desired edit. And this is designed to be more flexible and generalizable compared to other methods. Now, the awesome thing is, at the top here, they've already released the GitHub repo to this, and here it contains all the instructions on how to download and run this locally on your computer. Anyways, if you're interested in reading further, I'll link to this page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite and which tool are you most looking forward to trying out? Thanks for"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797856709,
+  "results": [
+   {
+    "does": "VideoMT uses a lightweight vision transformer to track and segment objects within video footage.",
+    "said": "Shows the model segmenting sheep and people in background videos. It treats a Vision Transformer as a video segmentation tool.",
+    "category": "Video",
+    "tags": [
+     "video",
+     "segmentation",
+     "vision",
+     "tracking",
+     "object",
+     "lightweight"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "tttLRM converts photos of a scene into realistic, detailed 3D models using test-time training.",
+    "said": "Says it captures subtle details like text and fabric designs from temple photos. It renders scenes with linear computational complexity.",
+    "category": "3D",
+    "tags": [
+     "3d",
+     "reconstruction",
+     "photogrammetry",
+     "scene",
+     "texture",
+     "autoregressive"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "DreamID Omni generates controllable human-centric audio and video from text, images, and voice references.",
+    "said": "Shows generating a video of Anne Hathaway speaking a specific script using her voice reference. It combines text, image, and audio inputs.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "video",
+     "audio",
+     "avatar",
+     "lip-sync",
+     "generation",
+     "controllable"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Quiver generates clean, editable SVG vector graphics and animations from text prompts or images.",
+    "said": "Shows diverse icons and logos generated from text. It creates mathematical paths that scale infinitely without pixelation.",
+    "category": "Productivity",
+    "tags": [
+     "svg",
+     "vector",
+     "design",
+     "logo",
+     "animation",
+     "editable"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Solaris generates synthetic multiplayer Minecraft gameplay from the perspectives of two simultaneous players.",
+    "said": "Shows two first-person video streams of the same generated scene. It creates consistent observations for two agents without actual game data.",
+    "category": "World Models & Games",
+    "tags": [
+     "game",
+     "minecraft",
+     "multiplayer",
+     "video",
+     "synthetic",
+     "world-model"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "VideoMT uses a lightweight vision transformer to track and segment objects within video footage.",
+    "said": "Shows the model segmenting sheep and people in background videos. It treats a Vision Transformer as a video segmentation tool.",
+    "category": "Video",
+    "tags": [
+     "video",
+     "segmentation",
+     "vision",
+     "tracking",
+     "object",
+     "lightweight"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "VecGlypher creates vector fonts and character outlines from text descriptions or reference images.",
+    "said": "Shows generating full alphabets from a single character image or text prompts. It outputs valid SVG paths for custom fonts.",
+    "category": "Productivity",
+    "tags": [
+     "vector",
+     "font",
+     "glyph",
+     "svg",
+     "design",
+     "text-to-image"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "LavaSR enhances low-quality noisy audio into clean speech at extremely high speeds.",
+    "said": "Shows noisy input audio becoming crisp output. It runs 5000x realtime on GPU and 60x on CPU.",
+    "category": "Audio & Music",
+    "tags": [
+     "audio",
+     "enhancement",
+     "speech",
+     "noise",
+     "realtime",
+     "denoise"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Qwen 3.5 is an open-source large language model available in various parameter sizes.",
+    "said": "Says the full version needs hundreds of gigabytes of VRAM. It offers smaller variants like 122B, 35B, and 27B parameters.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "chat",
+     "open-source",
+     "qwen",
+     "reasoning",
+     "multimodal"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "EgoScale trains robots to perform complex dexterous tasks by learning from human video data.",
+    "said": "Shows robots folding clothes, opening bottles, and using tools after watching human videos. It enables human-to-robot transfer.",
+    "category": "Robotics",
+    "tags": [
+     "robot",
+     "learning",
+     "dexterity",
+     "video",
+     "manipulation",
+     "egocentric"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Doc-to-LoRA compresses documents into efficient updates for LLMs to maintain long-term memory.",
+    "said": "Shows how it avoids copy-pasting long documents into prompts. It solves LLM forgetting issues by creating LoRA adapters.",
+    "category": "Productivity",
+    "tags": [
+     "llm",
+     "memory",
+     "compression",
+     "adapter",
+     "document",
+     "long-term"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Statics2Dynamics edits static images to create physically plausible dynamic scenes with correct material deformation.",
+    "said": "Shows physics-aware editing where objects move realistically. It handles complex dynamics like refraction and deformation.",
+    "category": "Video",
+    "tags": [
+     "image",
+     "video",
+     "editing",
+     "physics",
+     "dynamics",
+     "deformation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates interactive first-person videos from hand and head tracking data using text prompts.",
+    "said": "Shows a demo where the AI creates videos of waving flags or playing with cats based on VR hand movements. Currently runs at 11 frames per second.",
+    "category": "World Models & Games",
+    "tags": [
+     "interactive-video",
+     "vr",
+     "hand-tracking",
+     "first-person-view",
+     "simulation",
+     "generative-video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Research paper proposing length generalization for video-to-audio generation models.",
+    "said": "Says the paper unlocks the ability to generate audio for long videos. Code is coming soon.",
+    "category": "Research & Science",
+    "tags": [
+     "video-to-audio",
+     "research",
+     "length-generalization",
+     "audio-generation",
+     "long-video",
+     "machine-learning"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Edits images by comparing a before/after pair with a third source image.",
+    "said": "Shows how it converts photos into architectural sketches by analyzing three inputs. Functions like an image editor requiring specific triple-image inputs.",
+    "category": "Image",
+    "tags": [
+     "image-editing",
+     "style-transfer",
+     "image-to-image",
+     "nvidia",
+     "prompt-based",
+     "visual-editing"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

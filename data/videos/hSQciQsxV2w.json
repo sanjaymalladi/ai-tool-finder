@@ -89,8 +89,2245 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/hSQciQsxV2w/hqdefault.jpg",
  "view_count": 126409,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.2,
+   "Google just released their best and most"
+  ],
+  [
+   3.0,
+   "performant AI model, Gemini 3.1 Pro, and"
+  ],
+  [
+   6.9,
+   "this is incredibly powerful all across"
+  ],
+  [
+   9.4,
+   "the board. So, in this video, I'm going"
+  ],
+  [
+   11.0,
+   "to go over how and where to use it, some"
+  ],
+  [
+   13.1,
+   "cool stuff it can do, and of course,"
+  ],
+  [
+   14.9,
+   "we're going to review its specs,"
+  ],
+  [
+   16.2,
+   "performance, and benchmarks compared"
+  ],
+  [
+   17.7,
+   "with other models. Let's jump right in."
+  ],
+  [
+   20.1,
+   "Thanks to HubSpot for sponsoring this"
+  ],
+  [
+   21.9,
+   "video. All right. Now, at the time of"
+  ],
+  [
+   23.6,
+   "this recording, 3.1 should already be"
+  ],
+  [
+   26.0,
+   "available in the Gemini app. So, if you"
+  ],
+  [
+   28.3,
+   "select Pro, notice that it says it uses"
+  ],
+  [
+   30.7,
+   "3.1 Pro over here. So, let's try out a"
+  ],
+  [
+   34.2,
+   "few prompts. First, let's test out its"
+  ],
+  [
+   36.4,
+   "creativity and generating new ideas. So,"
+  ],
+  [
+   38.9,
+   "I'm going to get it to develop an OS for"
+  ],
+  [
+   40.8,
+   "mobile that's even better than Android"
+  ],
+  [
+   43.1,
+   "or iOS. Include eight apps on the home"
+  ],
+  [
+   45.7,
+   "screen. Explain what you designed, how"
+  ],
+  [
+   47.6,
+   "things work, and your rationale behind"
+  ],
+  [
+   49.0,
+   "it. And then under tools, I'm going to"
+  ],
+  [
+   51.1,
+   "select canvas so that we can preview"
+  ],
+  [
+   53.3,
+   "what it built in a side window. Let's"
+  ],
+  [
+   55.1,
+   "press run. All right. So, here's what it"
+  ],
+  [
+   57.2,
+   "built. It's called Fluid OS. Here are"
+  ],
+  [
+   59.9,
+   "the eight core apps of this OS. So,"
+  ],
+  [
+   62.6,
+   "there's this omni or top banner, which"
+  ],
+  [
+   65.0,
+   "is the brain of the phone. I guess it's"
+  ],
+  [
+   67.2,
+   "this one over here. So, if I click into"
+  ],
+  [
+   69.5,
+   "it, it's basically your unified AI"
+  ],
+  [
+   72.0,
+   "agent. It reads your calendar, emails,"
+  ],
+  [
+   74.2,
+   "location proactively, displaying exactly"
+  ],
+  [
+   76.4,
+   "what you need to know right now, such as"
+  ],
+  [
+   78.4,
+   "when your next meeting is. And then the"
+  ],
+  [
+   80.4,
+   "next one is thread. This is where it"
+  ],
+  [
+   82.9,
+   "unifies all your messages, emails and"
+  ],
+  [
+   84.7,
+   "DMs and calls in one place. So here it"
+  ],
+  [
+   87.3,
+   "says why have separate apps for SMS,"
+  ],
+  [
+   89.4,
+   "WhatsApp and email thread unifies all"
+  ],
+  [
+   91.6,
+   "your communications. And then next we"
+  ],
+  [
+   93.7,
+   "have the sense app which aggregates all"
+  ],
+  [
+   96.0,
+   "your biometric data from your"
+  ],
+  [
+   98.1,
+   "smartwatch, phone sensors, etc. And then"
+  ],
+  [
+   100.4,
+   "we also have flow which is like a"
+  ],
+  [
+   102.2,
+   "universal media player. And then we also"
+  ],
+  [
+   104.7,
+   "have prism which I guess is this one. So"
+  ],
+  [
+   107.4,
+   "this is not just a camera but an AR lens"
+  ],
+  [
+   109.5,
+   "for real-time translation, text copying,"
+  ],
+  [
+   111.7,
+   "visual search. And then we have shift"
+  ],
+  [
+   113.6,
+   "which is this one which is navigation."
+  ],
+  [
+   115.4,
+   "So this is like Google maps I guess but"
+  ],
+  [
+   117.6,
+   "it knows when you leave for work and"
+  ],
+  [
+   119.5,
+   "proactively shows the traffic delay"
+  ],
+  [
+   121.5,
+   "without you asking. And then we also"
+  ],
+  [
+   123.3,
+   "have this vault icon which I guess is"
+  ],
+  [
+   125.9,
+   "for security and keys, credit cards,"
+  ],
+  [
+   128.3,
+   "passwords. And then we have this home"
+  ],
+  [
+   130.4,
+   "icon which is for controlling your smart"
+  ],
+  [
+   133.5,
+   "home. Now there's no correct answer to"
+  ],
+  [
+   135.4,
+   "this. This is just what it designed, but"
+  ],
+  [
+   137.4,
+   "let me know how good this is. Do you"
+  ],
+  [
+   139.2,
+   "think it's better than Android or iOS?"
+  ],
+  [
+   141.7,
+   "All right, here's another one of my"
+  ],
+  [
+   143.0,
+   "standard tests. So, I'm going to upload"
+  ],
+  [
+   145.0,
+   "this image and let's get it to create a"
+  ],
+  [
+   147.4,
+   "beautiful 3D animation from this image."
+  ],
+  [
+   150.3,
+   "Let's see how good it is at coding this"
+  ],
+  [
+   152.3,
+   "up. All right, and here is what I got."
+  ],
+  [
+   155.2,
+   "This pigota actually looks really nice"
+  ],
+  [
+   157.4,
+   "and detailed compared to other models."
+  ],
+  [
+   159.8,
+   "I've been testing out this prompt with"
+  ],
+  [
+   161.4,
+   "all the other top models and by far"
+  ],
+  [
+   163.4,
+   "Gemini 3.1 generates the most detailed"
+  ],
+  [
+   166.2,
+   "version of this pagota so far. Now, it's"
+  ],
+  [
+   168.6,
+   "not perfect. It's still lacking like the"
+  ],
+  [
+   170.5,
+   "rails and the windows and the roof tiles"
+  ],
+  [
+   172.6,
+   "plus, you know, the cherry blossoms"
+  ],
+  [
+   174.2,
+   "could look more detailed, but just from"
+  ],
+  [
+   176.3,
+   "one prompt, this is already very good."
+  ],
+  [
+   179.1,
+   "In fact, Gemini 3.1 Pro is way better at"
+  ],
+  [
+   181.9,
+   "3D and spatial understanding. So, here"
+  ],
+  [
+   184.6,
+   "are some additional 3D generations from"
+  ],
+  [
+   187.8,
+   "Gemini 3.1 Pro versus the previous"
+  ],
+  [
+   190.6,
+   "Gemini 3. And as you can see for all"
+  ],
+  [
+   193.0,
+   "these examples, it's way more detailed"
+  ],
+  [
+   195.6,
+   "and better quality. If you get it to"
+  ],
+  [
+   197.8,
+   "create some SVG animations of different"
+  ],
+  [
+   200.5,
+   "things, you can see that Gemini 3 Pro"
+  ],
+  [
+   202.9,
+   "does these a lot better. Everything just"
+  ],
+  [
+   205.0,
+   "looks a lot smoother and more detailed"
+  ],
+  [
+   207.4,
+   "and more accurate compared to the"
+  ],
+  [
+   209.1,
+   "previous version. All right, next let's"
+  ],
+  [
+   211.0,
+   "see how good it is at composing music."
+  ],
+  [
+   213.2,
+   "But first, we need to make an interface"
+  ],
+  [
+   215.6,
+   "for it to create the music. So, first,"
+  ],
+  [
+   217.4,
+   "let's get it to make a piano roll"
+  ],
+  [
+   219.5,
+   "interface where I can drag and draw"
+  ],
+  [
+   221.1,
+   "notes on the timeline. Let's press run."
+  ],
+  [
+   223.4,
+   "All right. So, here's what I got at"
+  ],
+  [
+   225.0,
+   "first. Let's play this to make sure it"
+  ],
+  [
+   227.0,
+   "works."
+  ],
+  [
+   228.6,
+   "[music]"
+  ],
+  [
+   231.8,
+   "All right. So, the first version works,"
+  ],
+  [
+   233.8,
+   "but of course, the real test is to get"
+  ],
+  [
+   236.1,
+   "it to actually compose some really"
+  ],
+  [
+   238.6,
+   "insane music. So next I wrote, \"Show a"
+  ],
+  [
+   241.3,
+   "powerful, expressive 32 bar piano opus"
+  ],
+  [
+   243.8,
+   "rich in complexity capturing the final"
+  ],
+  [
+   246.0,
+   "performance of a master pianist.\" And"
+  ],
+  [
+   248.0,
+   "then afterwards, here's my result. Let's"
+  ],
+  [
+   250.2,
+   "play this. Actually, you can't really"
+  ],
+  [
+   251.9,
+   "see this. Let me actually zoom out a bit"
+  ],
+  [
+   253.5,
+   "so you can see all the notes. And then"
+  ],
+  [
+   255.8,
+   "let's play this."
+  ],
+  [
+   259.4,
+   "[music]"
+  ],
+  [
+   266.6,
+   "[music]"
+  ],
+  [
+   278.4,
+   ">> [music]"
+  ],
+  [
+   297.4,
+   "[music]"
+  ],
+  [
+   303.9,
+   "[music]"
+  ],
+  [
+   308.5,
+   "[music]"
+  ],
+  [
+   316.4,
+   "[music]"
+  ],
+  [
+   329.5,
+   "[music]"
+  ],
+  [
+   333.5,
+   ">> That was actually really good."
+  ],
+  [
+   335.8,
+   "Everything sounds like pretty"
+  ],
+  [
+   337.1,
+   "harmonious. There's no dissonance"
+  ],
+  [
+   338.8,
+   "involved here. I tried the same test"
+  ],
+  [
+   340.6,
+   "with another state-of-the-art model"
+  ],
+  [
+   342.0,
+   "called JLM5, and it's a lot more"
+  ],
+  [
+   344.3,
+   "incoherent. So, this one actually sounds"
+  ],
+  [
+   346.4,
+   "really good. It has some inherent music"
+  ],
+  [
+   348.9,
+   "composition knowledge built into it. All"
+  ],
+  [
+   351.1,
+   "right. Next, let's test how good it is"
+  ],
+  [
+   352.7,
+   "at lighting physics. So here I'm getting"
+  ],
+  [
+   355.0,
+   "it to develop this simulation featuring"
+  ],
+  [
+   357.2,
+   "three metallic spheres because two"
+  ],
+  [
+   359.2,
+   "spheres is already too easy. We have"
+  ],
+  [
+   361.0,
+   "some other AI models that can already do"
+  ],
+  [
+   362.8,
+   "this. And then it's going to be"
+  ],
+  [
+   363.9,
+   "suspended above a street scene. Use any"
+  ],
+  [
+   366.2,
+   "publicly available 3D street view and"
+  ],
+  [
+   368.7,
+   "allow adjustable parameters such as"
+  ],
+  [
+   370.6,
+   "reflectivity, roughness, and other"
+  ],
+  [
+   372.2,
+   "material properties. Let's see what it"
+  ],
+  [
+   374.4,
+   "generates. All right, so here's my first"
+  ],
+  [
+   376.5,
+   "result. And the real test here is to see"
+  ],
+  [
+   379.0,
+   "if the spheres are actually reflected"
+  ],
+  [
+   380.8,
+   "within each other. So for the first"
+  ],
+  [
+   382.6,
+   "iteration, it did not get this correct."
+  ],
+  [
+   384.6,
+   "So I put the spheres don't reflect in"
+  ],
+  [
+   386.7,
+   "each other. And then afterwards, here is"
+  ],
+  [
+   388.8,
+   "the final iteration. And as you can see,"
+  ],
+  [
+   391.1,
+   "the spheres are indeed reflected within"
+  ],
+  [
+   393.8,
+   "each other. So let's test out each"
+  ],
+  [
+   396.1,
+   "sphere to make sure everything works."
+  ],
+  [
+   398.2,
+   "For this gold sphere, let's play around"
+  ],
+  [
+   401.1,
+   "with the reflectivity. So that works."
+  ],
+  [
+   403.4,
+   "Let's also do roughness. So roughness"
+  ],
+  [
+   405.8,
+   "also works. And then reflection"
+  ],
+  [
+   407.7,
+   "brightness. That also works. We can also"
+  ],
+  [
+   410.2,
+   "change the color. So let's change this"
+  ],
+  [
+   411.9,
+   "to blue for example, that also works."
+  ],
+  [
+   414.8,
+   "And then let's play with this chrome one"
+  ],
+  [
+   417.0,
+   "in the middle. So reflectivity of this"
+  ],
+  [
+   419.6,
+   "also works. Roughness also works. And"
+  ],
+  [
+   422.2,
+   "notice that as I change the roughness,"
+  ],
+  [
+   424.1,
+   "the reflections of this in the other"
+  ],
+  [
+   426.2,
+   "spheres also change. And then"
+  ],
+  [
+   428.4,
+   "afterwards, let's also play with"
+  ],
+  [
+   430.4,
+   "reflection brightness. And that also"
+  ],
+  [
+   432.4,
+   "works. Very nice. And then finally,"
+  ],
+  [
+   434.5,
+   "let's play with the red metallic sphere"
+  ],
+  [
+   436.3,
+   "to make sure that one works as well. And"
+  ],
+  [
+   438.6,
+   "yes, all the settings do work. So, in"
+  ],
+  [
+   441.3,
+   "just two prompts, I made this fully"
+  ],
+  [
+   443.5,
+   "functional, you know, floating sphere"
+  ],
+  [
+   445.4,
+   "simulation where I can change all these"
+  ],
+  [
+   447.6,
+   "different parameters and it looks great."
+  ],
+  [
+   449.7,
+   "Now, here are some really cool use cases"
+  ],
+  [
+   451.5,
+   "of Gemini 3.1 Pro. I can upload a ton of"
+  ],
+  [
+   454.8,
+   "these receipts and then ask it to parse"
+  ],
+  [
+   457.3,
+   "all these receipts and add them to a"
+  ],
+  [
+   459.0,
+   "spreadsheet with these columns: date,"
+  ],
+  [
+   461.2,
+   "item, total, and currency. Let's press"
+  ],
+  [
+   463.4,
+   "run. All right. And here's what I got."
+  ],
+  [
+   465.8,
+   "Indeed, it has given me all these items"
+  ],
+  [
+   467.6,
+   "and the currency is correct. And it even"
+  ],
+  [
+   470.1,
+   "got the one trick receipt that was in"
+  ],
+  [
+   472.1,
+   "Canadian instead of HKD. Very"
+  ],
+  [
+   474.1,
+   "impressive. And then afterwards, we can"
+  ],
+  [
+   476.1,
+   "click on export to sheets. And if I open"
+  ],
+  [
+   478.2,
+   "this up, here is the result. Very nice."
+  ],
+  [
+   481.0,
+   "Now, because this can analyze images,"
+  ],
+  [
+   483.0,
+   "let's input this where's Waldo photo and"
+  ],
+  [
+   485.6,
+   "ask it to find and circle Waldo in this"
+  ],
+  [
+   488.2,
+   "photo. And yes, I'm going to use the pro"
+  ],
+  [
+   490.2,
+   "mode and then press run. Now,"
+  ],
+  [
+   492.2,
+   "unfortunately, this was a very"
+  ],
+  [
+   494.1,
+   "disappointing answer. It says that he's"
+  ],
+  [
+   496.3,
+   "not actually in this picture, which is"
+  ],
+  [
+   498.6,
+   "wrong. He is in the picture. So, that's"
+  ],
+  [
+   500.7,
+   "disappointing. And this is a classic"
+  ],
+  [
+   502.3,
+   "hallucination example where it's just"
+  ],
+  [
+   504.2,
+   "making this up. It got it completely"
+  ],
+  [
+   506.3,
+   "wrong. Now, the really awesome thing"
+  ],
+  [
+   507.8,
+   "about Gemini 3.1 is not only can it"
+  ],
+  [
+   509.8,
+   "analyze images, but also video and"
+  ],
+  [
+   512.6,
+   "audio. So, what I'm going to do first is"
+  ],
+  [
+   515.3,
+   "upload this explainer video of an"
+  ],
+  [
+   517.8,
+   "earthquake simulation for Japan and then"
+  ],
+  [
+   520.3,
+   "ask it to create an app based on this"
+  ],
+  [
+   522.6,
+   "video. Let me play you the video first."
+  ],
+  [
+   524.4,
+   "I want you to create an interactive"
+  ],
+  [
+   527.4,
+   "earthquake visualization of Japan. So,"
+  ],
+  [
+   530.0,
+   "let's say we have a map of Japan like"
+  ],
+  [
+   532.1,
+   "this. First, I want you to list or show"
+  ],
+  [
+   535.3,
+   "me all the major cities in Japan on the"
+  ],
+  [
+   538.5,
+   "map. And then there's going to be a left"
+  ],
+  [
+   540.1,
+   "sidebar where I can adjust various"
+  ],
+  [
+   542.6,
+   "settings like earthquake, magnitude,"
+  ],
+  [
+   545.7,
+   "etc., etc. So, these are the settings"
+  ],
+  [
+   547.9,
+   "that I can adjust. And whenever I click"
+  ],
+  [
+   550.6,
+   "somewhere on the map, so let's say I"
+  ],
+  [
+   552.8,
+   "click here, then you would start to"
+  ],
+  [
+   555.2,
+   "create an earthquake. So it's going to"
+  ],
+  [
+   557.3,
+   "be an animation effect that slowly"
+  ],
+  [
+   560.0,
+   "ripples and ripples all the way until it"
+  ],
+  [
+   563.4,
+   "hits one of these cities. And based on"
+  ],
+  [
+   566.1,
+   "the magnitude of the earthquake, I want"
+  ],
+  [
+   568.2,
+   "you to calculate how severe the impact"
+  ],
+  [
+   571.2,
+   "would be for each major city. So note"
+  ],
+  [
+   573.8,
+   "that in my prompt, I did not specify"
+  ],
+  [
+   575.8,
+   "with text any details of the app. I"
+  ],
+  [
+   578.2,
+   "didn't specify Japan or earthquakes or"
+  ],
+  [
+   579.9,
+   "anything like that. It needs to figure"
+  ],
+  [
+   581.4,
+   "out everything by itself from actually"
+  ],
+  [
+   583.3,
+   "watching the video. Let's press run and"
+  ],
+  [
+   585.5,
+   "see what it generates. All right, and"
+  ],
+  [
+   587.5,
+   "here is what I got. How cool is that?"
+  ],
+  [
+   590.4,
+   "Let's actually see if this works. I can"
+  ],
+  [
+   592.5,
+   "click anywhere on the map to trigger a"
+  ],
+  [
+   594.6,
+   "simulated earthquake. So, let's click on"
+  ],
+  [
+   596.2,
+   "here. And here we go. Notice that it"
+  ],
+  [
+   599.4,
+   "even like automatically pulled up a map"
+  ],
+  [
+   601.3,
+   "of Japan for me. Next, let's increase"
+  ],
+  [
+   603.2,
+   "the magnitude of this. Very nice. Let's"
+  ],
+  [
+   605.7,
+   "make the magnitude lighter. And you can"
+  ],
+  [
+   607.8,
+   "see that doesn't really affect any of"
+  ],
+  [
+   609.2,
+   "the major cities. Let's increase this to"
+  ],
+  [
+   611.2,
+   "a whopping magnitude of 9. And then"
+  ],
+  [
+   614.0,
+   "let's set it somewhere over here. And"
+  ],
+  [
+   616.4,
+   "here is what happens. How cool is that?"
+  ],
+  [
+   618.9,
+   "So indeed, it followed exactly what I"
+  ],
+  [
+   621.4,
+   "specified from my video. Really cool."
+  ],
+  [
+   624.2,
+   "Speaking of Google's Gemini, if you find"
+  ],
+  [
+   626.5,
+   "yourself spending hours manually"
+  ],
+  [
+   628.6,
+   "researching topics but only scratching"
+  ],
+  [
+   630.6,
+   "the surface, I've got something that"
+  ],
+  [
+   632.7,
+   "will completely transform how you"
+  ],
+  [
+   634.7,
+   "approach research and information"
+  ],
+  [
+   636.6,
+   "gathering. Take a look at how to do 10"
+  ],
+  [
+   638.8,
+   "hours of research in 20 minutes. The"
+  ],
+  [
+   641.2,
+   "marketer's guide to Google Gemini and"
+  ],
+  [
+   643.3,
+   "Notebook LM by HubSpot. I put it in the"
+  ],
+  [
+   646.6,
+   "description below for you to download"
+  ],
+  [
+   648.2,
+   "for free. This guide will help you"
+  ],
+  [
+   650.5,
+   "become a top 10% expert in any topic in"
+  ],
+  [
+   653.9,
+   "days instead of months by leveraging AI"
+  ],
+  [
+   656.7,
+   "research tools that compress what used"
+  ],
+  [
+   658.7,
+   "to take hours into just minutes of work."
+  ],
+  [
+   661.9,
+   "You'll be able to process more sources"
+  ],
+  [
+   664.1,
+   "than your entire team and spot patterns"
+  ],
+  [
+   667.0,
+   "across information that humans typically"
+  ],
+  [
+   669.5,
+   "miss. Inside, you'll find step-by-step"
+  ],
+  [
+   672.2,
+   "instructions for using Gemini's deep"
+  ],
+  [
+   674.3,
+   "research capability to gather"
+  ],
+  [
+   676.2,
+   "comprehensive information from dozens of"
+  ],
+  [
+   678.8,
+   "sources, plus how to use Notebook LM to"
+  ],
+  [
+   682.2,
+   "transform that raw data into actionable"
+  ],
+  [
+   685.2,
+   "intelligence through AI powered"
+  ],
+  [
+   687.3,
+   "summaries and even personalized audio"
+  ],
+  [
+   690.0,
+   "overviews. My favorite section is where"
+  ],
+  [
+   692.2,
+   "they outline 11 practical applications"
+  ],
+  [
+   694.9,
+   "for this research stack, including"
+  ],
+  [
+   696.8,
+   "everything from content creation to"
+  ],
+  [
+   698.9,
+   "competitive intelligence and crisis"
+  ],
+  [
+   701.3,
+   "communication planning. The examples"
+  ],
+  [
+   703.5,
+   "show exactly how to implement these"
+  ],
+  [
+   705.5,
+   "tools in real marketing scenarios. This"
+  ],
+  [
+   708.3,
+   "resource was made by HubSpot, who's"
+  ],
+  [
+   710.3,
+   "sponsoring this video, and download it"
+  ],
+  [
+   711.9,
+   "for free via the link in the description"
+  ],
+  [
+   713.8,
+   "below. All right, here's another"
+  ],
+  [
+   715.2,
+   "example. You can easily get this to"
+  ],
+  [
+   717.1,
+   "create personalized educational content"
+  ],
+  [
+   719.1,
+   "for you or your kids. For example, let's"
+  ],
+  [
+   721.2,
+   "get it to make a fun educational course"
+  ],
+  [
+   723.4,
+   "on chemistry for kids consisting of"
+  ],
+  [
+   725.8,
+   "multiple lessons. Include real images"
+  ],
+  [
+   728.2,
+   "and interactive visual exercises. All"
+  ],
+  [
+   730.3,
+   "right, here is what we got. So, it"
+  ],
+  [
+   732.8,
+   "included three lessons and it does use"
+  ],
+  [
+   735.4,
+   "real images. Let's start the first"
+  ],
+  [
+   737.3,
+   "lesson. So, here we need to add some"
+  ],
+  [
+   740.0,
+   "hydrogen and oxygen to build a water"
+  ],
+  [
+   742.0,
+   "molecule. So, let me do this really"
+  ],
+  [
+   743.9,
+   "quickly. And here we go. Here is a water"
+  ],
+  [
+   746.9,
+   "molecule created. So everything is very"
+  ],
+  [
+   749.8,
+   "smooth. The animation is very seamless."
+  ],
+  [
+   751.8,
+   "Next, let's try the next lesson, which"
+  ],
+  [
+   754.2,
+   "is solid, liquid, gas. Here, it failed"
+  ],
+  [
+   757.0,
+   "to load the image. And then here, we"
+  ],
+  [
+   759.4,
+   "need to select the appropriate state of"
+  ],
+  [
+   762.0,
+   "matter. So, let me just randomly fill"
+  ],
+  [
+   764.3,
+   "this out. And that works. And then"
+  ],
+  [
+   766.4,
+   "finally, the next lesson is on crazy"
+  ],
+  [
+   768.5,
+   "reactions. So, let's mix some"
+  ],
+  [
+   770.8,
+   "ingredients in the beaker. And here's"
+  ],
+  [
+   773.0,
+   "what happens. Let's click mix again."
+  ],
+  [
+   775.0,
+   "This time let's mix vinegar with dish"
+  ],
+  [
+   777.0,
+   "soap. And nothing happened. And then"
+  ],
+  [
+   779.0,
+   "let's try dish soap and food color. You"
+  ],
+  [
+   781.3,
+   "get magical colorful bubbles. So that's"
+  ],
+  [
+   783.5,
+   "just one quick example. This is just"
+  ],
+  [
+   785.1,
+   "from one prompt, but of course you can"
+  ],
+  [
+   786.6,
+   "prompt it further to make more lessons"
+  ],
+  [
+   788.9,
+   "or make things more detailed for"
+  ],
+  [
+   790.7,
+   "whatever you want to learn. All right,"
+  ],
+  [
+   792.2,
+   "next let's see how good it is at coding"
+  ],
+  [
+   794.0,
+   "up games. So I'm going to write make a"
+  ],
+  [
+   795.7,
+   "2D platformer game similar to Super"
+  ],
+  [
+   797.8,
+   "Mario. Make it look amazing. Put"
+  ],
+  [
+   799.8,
+   "everything in a standalone HTML file."
+  ],
+  [
+   801.6,
+   "Use publicly available assets, models,"
+  ],
+  [
+   803.5,
+   "and effects for the game. All right, and"
+  ],
+  [
+   805.9,
+   "here's what I got. Let's press start"
+  ],
+  [
+   807.8,
+   "game. And you know, this looks really"
+  ],
+  [
+   809.4,
+   "similar to Super Mario. It even has"
+  ],
+  [
+   811.6,
+   "sound effects. What happens if I fall"
+  ],
+  [
+   813.7,
+   "down here? And I do get a game over. So"
+  ],
+  [
+   816.4,
+   "everything works as expected. So, you"
+  ],
+  [
+   818.8,
+   "know, in just one prompt, it can create"
+  ],
+  [
+   820.6,
+   "a fully functional 2D platformer game"
+  ],
+  [
+   823.0,
+   "with enemies, with coin collection, with"
+  ],
+  [
+   825.1,
+   "sound effects, and of course, I can"
+  ],
+  [
+   826.6,
+   "prompt it further to add multiple levels"
+  ],
+  [
+   828.7,
+   "or to customize how the game works. Now,"
+  ],
+  [
+   831.2,
+   "as I'll talk about in a second, Gemini"
+  ],
+  [
+   832.8,
+   "3.1 is incredibly good at scientific"
+  ],
+  [
+   835.8,
+   "knowledge and reasoning. So, here's a"
+  ],
+  [
+   837.9,
+   "medical example. Analyze the molecular"
+  ],
+  [
+   840.2,
+   "pathology of distrophen loss in this"
+  ],
+  [
+   842.2,
+   "muscular distrophe. Compare therapies."
+  ],
+  [
+   844.8,
+   "Evaluate long-term functional outcomes"
+  ],
+  [
+   846.9,
+   "from recent trials. Include nice tables"
+  ],
+  [
+   849.4,
+   "and charts. And this time, I'm going to"
+  ],
+  [
+   851.4,
+   "turn off canvas. And let's just press"
+  ],
+  [
+   853.4,
+   "run and see what it gives us. And here"
+  ],
+  [
+   855.7,
+   "is what I got. So here it gives me the"
+  ],
+  [
+   858.3,
+   "molecular pathology of this distrophen"
+  ],
+  [
+   861.0,
+   "loss etc etc and then here is a"
+  ],
+  [
+   863.2,
+   "comparative analysis of DMD therapies"
+  ],
+  [
+   866.1,
+   "with a very nice and thorough table"
+  ],
+  [
+   868.5,
+   "jam-packed with information. You can"
+  ],
+  [
+   870.3,
+   "even export this to sheets. And then"
+  ],
+  [
+   872.1,
+   "here we have some long-term functional"
+  ],
+  [
+   873.8,
+   "outcomes. What I like about Gemini 3.1"
+  ],
+  [
+   876.2,
+   "is it's quite concise. There's no BS."
+  ],
+  [
+   879.0,
+   "There's no filler stuff. It just answers"
+  ],
+  [
+   881.2,
+   "my question very directly and gives me"
+  ],
+  [
+   883.4,
+   "the information that I need. And then"
+  ],
+  [
+   885.2,
+   "here's another table visualizing the"
+  ],
+  [
+   887.2,
+   "functional divergence. You can also"
+  ],
+  [
+   889.0,
+   "export this to Sheets. And that's pretty"
+  ],
+  [
+   890.9,
+   "much it. So very short and concise."
+  ],
+  [
+   893.2,
+   "There's no correct answer to this. Every"
+  ],
+  [
+   895.2,
+   "top AI model out there can help you, you"
+  ],
+  [
+   897.2,
+   "know, synthesize information. So it"
+  ],
+  [
+   899.0,
+   "really depends on what vibe you're"
+  ],
+  [
+   900.6,
+   "looking for. It seems like Gemini 3.1 is"
+  ],
+  [
+   903.4,
+   "a lot more concise, whereas some other"
+  ],
+  [
+   905.5,
+   "AI models are a lot more detailed and"
+  ],
+  [
+   907.8,
+   "thorough. So those are some of my quick"
+  ],
+  [
+   909.5,
+   "demos. Next, here are some specs on"
+  ],
+  [
+   911.4,
+   "Gemini 3 Pro. As you can see here, it"
+  ],
+  [
+   913.7,
+   "can take in text, images, audio, and"
+  ],
+  [
+   916.2,
+   "video. Plus, it has a context window of"
+  ],
+  [
+   918.1,
+   "up to a million tokens. This is"
+  ],
+  [
+   920.1,
+   "basically how much information you can"
+  ],
+  [
+   921.8,
+   "fit into your prompt at once. And Gemini"
+  ],
+  [
+   924.3,
+   "has by far the widest window of a"
+  ],
+  [
+   926.8,
+   "million tokens, which is roughly 700,000"
+  ],
+  [
+   929.1,
+   "words or a medium-sized codebase or over"
+  ],
+  [
+   931.5,
+   "an hour of video. Many of the other top"
+  ],
+  [
+   933.9,
+   "AI models have a much smaller context"
+  ],
+  [
+   936.6,
+   "window. And then here it says the"
+  ],
+  [
+   938.2,
+   "architecture of 3.1 is based on Gemini"
+  ],
+  [
+   940.9,
+   "3. This is just like a marginal"
+  ],
+  [
+   942.5,
+   "improvement. It's nothing huge. And then"
+  ],
+  [
+   944.3,
+   "here it says, \"Currently, you can access"
+  ],
+  [
+   945.9,
+   "this via the Gemini app, which is where"
+  ],
+  [
+   948.2,
+   "I showed you most of my demos in this"
+  ],
+  [
+   950.0,
+   "video. Plus, you can also already access"
+  ],
+  [
+   952.1,
+   "it in Notebook LM, which is a really"
+  ],
+  [
+   955.0,
+   "helpful platform for you to learn things"
+  ],
+  [
+   957.1,
+   "and generate study notes. And then for"
+  ],
+  [
+   959.1,
+   "developers, this is also available via"
+  ],
+  [
+   961.4,
+   "Google's AI studio, Gemini CLI, as well"
+  ],
+  [
+   964.4,
+   "as Google's IDE, which is called"
+  ],
+  [
+   966.6,
+   "Anti-gravity, which is very similar to"
+  ],
+  [
+   968.9,
+   "Cursor, but it's just powered by Gemini."
+  ],
+  [
+   971.1,
+   "And then it's also available in Android"
+  ],
+  [
+   973.0,
+   "Studio and these other enterprise"
+  ],
+  [
+   975.4,
+   "platforms. Next, let's look at how good"
+  ],
+  [
+   978.0,
+   "this actually is. So, here are some"
+  ],
+  [
+   979.9,
+   "benchmarks here. They're comparing it"
+  ],
+  [
+   981.7,
+   "with the top models out there, including"
+  ],
+  [
+   984.3,
+   "Opus 4.6, Thinking Max, plus GPT 5.2X."
+  ],
+  [
+   987.9,
+   "to extra high plus GBT 5.3 codeex extra"
+  ],
+  [
+   991.6,
+   "high. But as you can see across most of"
+  ],
+  [
+   993.4,
+   "these benchmarks, Gemini 3.1 Pro is just"
+  ],
+  [
+   996.0,
+   "better. So for humanity's last exam, it"
+  ],
+  [
+   998.6,
+   "scored the highest without any tool use."
+  ],
+  [
+   1001.4,
+   "This is a benchmark that tests an AI's"
+  ],
+  [
+   1003.3,
+   "knowledge on some really obscure stuff."
+  ],
+  [
+   1005.5,
+   "For example, here are like a few sample"
+  ],
+  [
+   1007.6,
+   "questions from this humanity's last exam"
+  ],
+  [
+   1010.2,
+   "benchmark. Most people won't know the"
+  ],
+  [
+   1012.2,
+   "answer to this. It's some really deep"
+  ],
+  [
+   1013.8,
+   "and obscure scientific knowledge. But as"
+  ],
+  [
+   1016.2,
+   "you can see, Gemini 3.1 Pro without any"
+  ],
+  [
+   1019.0,
+   "tool use, without, you know, doing web"
+  ],
+  [
+   1020.9,
+   "search or anything like that, scored by"
+  ],
+  [
+   1023.0,
+   "far the highest. So, this has a lot of"
+  ],
+  [
+   1025.4,
+   "world knowledge jam-packed into it. And"
+  ],
+  [
+   1027.4,
+   "then for Arc AGI 2, this is a crazy"
+  ],
+  [
+   1030.0,
+   "lead. I don't think this table does it"
+  ],
+  [
+   1031.8,
+   "justice. So, here's another table of the"
+  ],
+  [
+   1034.2,
+   "ARC AGI 2 leaderboard for your"
+  ],
+  [
+   1035.8,
+   "reference. And the Y-axis is the score"
+  ],
+  [
+   1038.2,
+   "or how good it is. You can see Gemini"
+  ],
+  [
+   1040.0,
+   "3.1 Pro is all the way up here, even"
+  ],
+  [
+   1042.6,
+   "beating Opus 4.6, six, which is covered"
+  ],
+  [
+   1045.5,
+   "by this label. It's like somewhere over"
+  ],
+  [
+   1047.5,
+   "here. And then the rest of the models"
+  ],
+  [
+   1049.2,
+   "are just like way down here. Now, why is"
+  ],
+  [
+   1051.6,
+   "this so important? If you're not"
+  ],
+  [
+   1053.2,
+   "familiar with the ARC AGI2 benchmark,"
+  ],
+  [
+   1055.4,
+   "this is basically how good an AI is at"
+  ],
+  [
+   1057.9,
+   "solving visual puzzles. But it's more"
+  ],
+  [
+   1059.6,
+   "than that. So, here are some examples."
+  ],
+  [
+   1061.3,
+   "It's first given a question answer pair."
+  ],
+  [
+   1063.1,
+   "For example, here the correct answer is"
+  ],
+  [
+   1065.2,
+   "all the blue squares should gravitate to"
+  ],
+  [
+   1067.8,
+   "the left, whereas all the red squares"
+  ],
+  [
+   1069.9,
+   "should gravitate to the right like this."
+  ],
+  [
+   1072.2,
+   "and then it's given a new question and"
+  ],
+  [
+   1074.8,
+   "it needs to figure out the answer from"
+  ],
+  [
+   1076.7,
+   "this pattern. Now, this isn't just about"
+  ],
+  [
+   1078.6,
+   "solving visual puzzles because for an AI"
+  ],
+  [
+   1080.6,
+   "model, it can't really learn new things."
+  ],
+  [
+   1083.1,
+   "So, after training its configuration of"
+  ],
+  [
+   1085.2,
+   "weights and parameters are fixed, so"
+  ],
+  [
+   1087.4,
+   "it's really hard for an AI model to"
+  ],
+  [
+   1089.3,
+   "actually learn and absorb new patterns"
+  ],
+  [
+   1091.9,
+   "and then apply it to its answers like"
+  ],
+  [
+   1094.2,
+   "this. And that's why most models rank"
+  ],
+  [
+   1096.7,
+   "pretty poorly on this benchmark. But as"
+  ],
+  [
+   1098.7,
+   "you can see, GPT3.1"
+  ],
+  [
+   1100.9,
+   "scored all the way up here. So it seems"
+  ],
+  [
+   1103.0,
+   "like it has some emergent ability to"
+  ],
+  [
+   1105.6,
+   "actually learn and absorb new patterns"
+  ],
+  [
+   1107.7,
+   "that it has never seen before in its"
+  ],
+  [
+   1109.4,
+   "training data. In addition, it just"
+  ],
+  [
+   1111.5,
+   "absolutely dominated this GPQA diamond"
+  ],
+  [
+   1114.1,
+   "benchmark. This is like graduate level"
+  ],
+  [
+   1115.8,
+   "scientific knowledge. It's also"
+  ],
+  [
+   1117.6,
+   "incredibly good at terminal bench and"
+  ],
+  [
+   1119.8,
+   "other agent coding benchmarks. And it's"
+  ],
+  [
+   1121.9,
+   "also really good at long context"
+  ],
+  [
+   1123.8,
+   "performance. In other words, if you feed"
+  ],
+  [
+   1125.4,
+   "it a ton of stuff up to like 700,000"
+  ],
+  [
+   1128.1,
+   "words, it's still able to analyze"
+  ],
+  [
+   1130.5,
+   "everything and give you the information"
+  ],
+  [
+   1132.2,
+   "you're looking for very accurately. Now,"
+  ],
+  [
+   1134.2,
+   "these are just some of their"
+  ],
+  [
+   1135.3,
+   "self-reported benchmarks. Next, let's"
+  ],
+  [
+   1137.4,
+   "look at some independent evaluators as"
+  ],
+  [
+   1139.8,
+   "well. So, here's an independent"
+  ],
+  [
+   1141.4,
+   "leaderboard, and as you can see, Gemini"
+  ],
+  [
+   1143.7,
+   "3.1 Pro is by far the most intelligent"
+  ],
+  [
+   1147.3,
+   "model according to their intelligence"
+  ],
+  [
+   1149.4,
+   "index. It far surpasses Opus 4.6 6 max"
+  ],
+  [
+   1153.1,
+   "as well as GPT 5.2 extra high, making it"
+  ],
+  [
+   1156.3,
+   "currently the best model out there you"
+  ],
+  [
+   1158.6,
+   "can use. Not only that, but it's also"
+  ],
+  [
+   1160.5,
+   "very costefficient. So even though it's"
+  ],
+  [
+   1163.1,
+   "smarter than Claude Opus or GPT 5.2 or"
+  ],
+  [
+   1166.3,
+   "Gro 4, notice that it's even cheaper in"
+  ],
+  [
+   1168.6,
+   "price, making it the most performant and"
+  ],
+  [
+   1170.7,
+   "the most costefficient closed model out"
+  ],
+  [
+   1173.1,
+   "there. Now, interestingly, if you look"
+  ],
+  [
+   1174.9,
+   "at this other leaderboard called LM"
+  ],
+  [
+   1177.0,
+   "Marina, then Gemini 3.1 Pro does not"
+  ],
+  [
+   1179.8,
+   "perform as well as Opus 4.6 in terms of"
+  ],
+  [
+   1183.1,
+   "text. And then in terms of coding, it's"
+  ],
+  [
+   1185.0,
+   "actually ranked all the way down here,"
+  ],
+  [
+   1186.7,
+   "even below GPT 5.2. Same with Vision. It"
+  ],
+  [
+   1190.1,
+   "even underperforms the previous Gemini 3"
+  ],
+  [
+   1192.6,
+   "Pro. So, I'm getting some mixed results"
+  ],
+  [
+   1194.5,
+   "between different leaderboards. And"
+  ],
+  [
+   1196.0,
+   "that's why it's important to look at"
+  ],
+  [
+   1197.6,
+   "multiple leaderboards to get a good"
+  ],
+  [
+   1199.5,
+   "sense of how good a model actually is."
+  ],
+  [
+   1201.4,
+   "for other leaderboards like Swebench and"
+  ],
+  [
+   1203.8,
+   "Livebench. Unfortunately, they haven't"
+  ],
+  [
+   1206.5,
+   "released Gemini 3.1 Pro yet at the time"
+  ],
+  [
+   1209.0,
+   "of this recording. But, you know,"
+  ],
+  [
+   1210.6,
+   "another really awesome feature about"
+  ],
+  [
+   1212.7,
+   "Gemini 3.1 is that it has a really low"
+  ],
+  [
+   1215.8,
+   "hallucination rate. So, here is the"
+  ],
+  [
+   1218.0,
+   "artificial intelligence omniscience"
+  ],
+  [
+   1220.2,
+   "hallucination rate. And as you can see,"
+  ],
+  [
+   1222.6,
+   "Gemini 3.1 hallucinates way less than"
+  ],
+  [
+   1225.7,
+   "some of the other top models out there"
+  ],
+  [
+   1227.8,
+   "like Claude Opus 4.6 6 as well as GBT"
+  ],
+  [
+   1231.0,
+   "5.2. So, it's less likely to make stuff"
+  ],
+  [
+   1234.0,
+   "up and give you the wrong answer."
+  ],
+  [
+   1235.8,
+   "Although, this still happens like a"
+  ],
+  [
+   1237.8,
+   "certain percentage of the time. If you"
+  ],
+  [
+   1239.6,
+   "do want a model with the lowest"
+  ],
+  [
+   1241.4,
+   "hallucination rate, then the best one to"
+  ],
+  [
+   1243.3,
+   "use is the open- source GLM5, which was"
+  ],
+  [
+   1245.8,
+   "released last week. This is really good."
+  ],
+  [
+   1248.5,
+   "One thing to note is that this score of"
+  ],
+  [
+   1250.9,
+   "50% does not mean it hallucinates 50% of"
+  ],
+  [
+   1254.1,
+   "the time. This just means it got 50%"
+  ],
+  [
+   1256.6,
+   "wrong on this benchmark. All right, so"
+  ],
+  [
+   1258.3,
+   "that sums up my review of Gemini 3.1"
+  ],
+  [
+   1261.4,
+   "Pro. This is currently one of the most"
+  ],
+  [
+   1263.7,
+   "intelligent and performant models that"
+  ],
+  [
+   1265.8,
+   "you can use right now, and it's already"
+  ],
+  [
+   1267.7,
+   "available in the Gemini app. So, try it"
+  ],
+  [
+   1270.1,
+   "out and let me know what you think of"
+  ],
+  [
+   1271.3,
+   "it. As always, I will be on the lookout"
+  ],
+  [
+   1273.8,
+   "for the top AI news and tools to share"
+  ],
+  [
+   1276.6,
+   "with you. So, if you enjoyed this video,"
+  ],
+  [
+   1278.8,
+   "remember to like, share, subscribe, and"
+  ],
+  [
+   1280.8,
+   "stay tuned for more content. Also,"
+  ],
+  [
+   1283.2,
+   "there's just so much happening in the"
+  ],
+  [
+   1284.9,
+   "world of AI every week. I can't possibly"
+  ],
+  [
+   1287.2,
+   "cover everything on my YouTube channel."
+  ],
+  [
+   1289.5,
+   "So, to really stay up to date with all"
+  ],
+  [
+   1292.2,
+   "that's going on in AI, be sure to"
+  ],
+  [
+   1294.4,
+   "subscribe to my free weekly newsletter."
+  ],
+  [
+   1296.9,
+   "The link to that will be in the"
+  ],
+  [
+   1298.2,
+   "description below. Thanks for watching"
+  ],
+  [
+   1300.2,
+   "and I'll see you in the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "Gemini 3.1 Pro",
@@ -100,7 +2337,7 @@
    "start": 0,
    "end": 22,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Google just released their best and most performant AI model, Gemini 3.1 Pro, and this is incredibly powerful all across the board. So, in this video, I'm going to go over how and where to use it, some cool stuff it can do, and of course, we're going to review its specs, performance, and benchmarks compared with other models. Let's jump right in. Thanks to HubSpot for sponsoring this video. All right. Now, at the time of"
   }
  ]
 }

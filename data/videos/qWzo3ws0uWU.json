@@ -5122,5 +5122,227 @@
    "chapter_matched": true,
    "excerpt": "Next up, I think this might be the future of advertising. So, this is called Brand Fusion, and this basically allows you to seamlessly integrate ads within videos, and you can use this framework on any video generator, including Vio, Sora, Cling, Juan, and more. So, here's how it works. Now, in a simplest sense, this brand Fusion takes your original prompt and just reformats it to inject various elements from the advertiser. For example, instead of just this person working at a modern office desk, after plugging it through brand Fusion, now it injects the prompt with a ton of different Apple devices such as iPad, using an Apple Pencil, including a MacBook Pro, etc., etc. And here's the final video. So, you can see this person is indeed using an Apple Pencil on an iPad. Plus, it has a MacBook Pro in the background. Or here's an example of a Coca-Cola commercial. So, the original prompt is just a group of friends having a barbecue. But after plugging it through this brand fusion, now it injects the prompt with a ton of different Coca-Cola elements. And then afterwards, here is the final generation. This does turn into more of a Coca-Cola ad with a ton of Coca-Cola products within the video. Or here's an IKEA example. Here's the original prompt, just someone decorating her new apartment. And then here, this brand fusion agent basically does research on some IKEA products. And then it injects all these IKEA products into the prompt. And here's our results. It even includes a nice IKEA box. Plus, you know, all this furniture is also from IKEA. Or here's a cool Starbucks example. Again, here's the original prompt, but Brand Fusion spices this up by adding a ton of Starbucks elements in the video. And here's what we get from that. Pretty cool. Now, how this works is actually pretty cool. You can think of this as like an automated marketing agency where it would have a ton of these different brands and sponsors in its knowledge base. And then afterwards, the user would enter a prompt to generate a certain video. And this would automatically be plugged through this brand selection agent to select the most suitable brand that can be placed within this video from its brand knowledge base. And then afterwards it goes through this strategy generation agent plus prompt rewriting agent plus critic agent which work together to enhance the original prompt with the sponsored"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797856170,
+  "results": [
+   {
+    "does": "Separates people from video backgrounds with high accuracy, even in complex motion.",
+    "said": "Shows the tool cleanly separates characters from backgrounds in tricky shots with fast motion and difficult hair. The YouTuber demonstrates accurate alpha channel generation on dancing subjects.",
+    "category": "Other",
+    "tags": [
+     "video matting",
+     "segmentation",
+     "human extraction"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Edits 3D scenes using text prompts while maintaining geometric consistency across views.",
+    "said": "Says you can edit 3D scenes with text to change objects, swap characters, or alter styles. The YouTuber demonstrates adding walls, changing backgrounds to deserts, and transforming people into different characters.",
+    "category": "3D",
+    "tags": [
+     "3d editing",
+     "scene manipulation",
+     "multi-view"
+    ],
+    "access": "research-only"
+   },
+   {
+    "does": "Generates interactive 3D worlds from a single image or prompt in real-time.",
+    "said": "Shows the tool builds interactive 3D scenes from one photo that can be explored in real-time. The YouTuber notes the quality has considerable noise but is impressive for real-time generation.",
+    "category": "World Models & Games",
+    "tags": [
+     "3d world",
+     "spatial intelligence",
+     "real-time"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates consistent identity-preserving videos of any person or character doing actions.",
+    "said": "Shows the tool creates realistic videos of specific people or cartoon characters performing actions. The YouTuber highlights consistent facial features and outfits across diverse shots and viewpoint transitions.",
+    "category": "Video",
+    "tags": [
+     "video generation",
+     "identity preservation",
+     "human video"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Converts complex ComfyUI workflows into simple, shareable no-install applications.",
+    "said": "Says this new App Mode turns messy node graphs into clean input/output interfaces. The YouTuber demonstrates converting a complex workflow into an easy-to-use app without dragging nodes.",
+    "category": "Productivity",
+    "tags": [
+     "workflow",
+     "ui design",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Generates high-quality anime images and illustrations with a compact 2 billion parameter model.",
+    "said": "Shows the model creates various anime styles, sketches, and character-consistent images. The YouTuber notes it is small (4.18 GB) and fits comfortably on most consumer GPUs.",
+    "category": "Image",
+    "tags": [
+     "anime",
+     "text-to-image",
+     "illustration"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Maps text, images, video, and audio into a single multimodal embedding space.",
+    "said": "Says this model converts different media types into unified numbers for language models. The YouTuber explains it replaces the need for separate models to handle text, images, and audio embeddings.",
+    "category": "Research & Science",
+    "tags": [
+     "embedding",
+     "multimodal",
+     "representation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Analyzes first-person videos to build full 3D understanding of objects and depth.",
+    "said": "Shows the tool detects, segments, and labels objects while estimating depth in a scene. The YouTuber demonstrates object detection and depth estimation on uploaded video clips.",
+    "category": "Research & Science",
+    "tags": [
+     "3d understanding",
+     "depth estimation",
+     "video analysis"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Aims to build world models as an alternative to large language models.",
+    "said": "Says the CEO wants to move beyond scaling LLMs to build world models for reasoning. The YouTuber discusses the startup's funding and the founder's philosophy against pure LLM scaling.",
+    "category": "Research & Science",
+    "tags": [
+     "world model",
+     "llm alternative",
+     "reasoning"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Generates cinematic multi-shot videos with smooth camera movements and consistent characters.",
+    "said": "Shows the tool creates seamless scene transitions and consistent character appearances across shots. The YouTuber demonstrates pro-looking camera cuts that resemble movie drama.",
+    "category": "Video",
+    "tags": [
+     "multi-shot",
+     "camera control",
+     "cinematic"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Accelerates video generation speeds by over 270 times while streaming results.",
+    "said": "Shows the tool streams video generation instantly, completing a 5-second video in 2.6 seconds. The YouTuber demonstrates rapid streaming output and decent video coherence.",
+    "category": "Video",
+    "tags": [
+     "video generation",
+     "speed",
+     "streaming"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Enables real-time 3D Gaussian Splatting rendering on mobile devices.",
+    "said": "Shows the tool renders 3D scenes on a phone at over 120 FPS. The YouTuber highlights the tiny 4.8 MB model size and potential for 1,000 FPS on GPUs.",
+    "category": "3D",
+    "tags": [
+     "3d gaussian",
+     "mobile",
+     "real-time rendering"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Nemotron 3 Super is a large open-source hybrid Mamba-Transformer model designed for agentic reasoning and long-context analysis.",
+    "said": "Shows it uses a team-of-experts architecture with only 12B active parameters out of 120B total. Says it features a massive 1 million token context window to handle entire codebases.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "reasoning",
+     "agentic",
+     "long-context",
+     "mixture-of-experts",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "EffectMaker copies visual effects from one video and applies them to a new target video.",
+    "said": "Shows examples of transferring glowing wings, robot faces, and pizza drops between different characters and scenes. Says it unifies reasoning and generation for customized VFX creation.",
+    "category": "Video",
+    "tags": [
+     "visual-effects",
+     "video-transfer",
+     "style-transfer",
+     "aigc",
+     "vfx",
+     "copy-paste"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "TADA is an open-source text-to-speech model that synchronizes text and audio one-to-one for natural speech generation.",
+    "said": "Shows a demo cloning a voice from 10 seconds of audio to generate speech. Says it is fast and reliable, avoiding common TTS quirks like hallucinated words.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-speech",
+     "voice-cloning",
+     "tts",
+     "speech-generation",
+     "open-source",
+     "natural-speech"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "FishAudio S2 is an open-source text-to-speech model allowing fine-grained control via tags for emotions and actions.",
+    "said": "Shows adding tags like inhale, emphasis, and pause to a transcript to control the voice output. Says it supports voice cloning and is built for voice agents.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-speech",
+     "voice-control",
+     "emotion-tags",
+     "tts",
+     "open-source",
+     "voice-agent"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "LoGeR reconstructs long videos into accurate 3D models using Gaussian splats without losing frame details.",
+    "said": "Shows converting thousands of frames into clean 3D reconstructions. Says it fills in filmed data but leaves unobserved areas blank, yet remains impressive for long-context geometry.",
+    "category": "3D",
+    "tags": [
+     "3d-reconstruction",
+     "video-to-3d",
+     "gaussian-splats",
+     "long-context",
+     "geometry",
+     "deepmind"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "BrandFusion is a multi-agent framework that seamlessly integrates advertiser brands into text-to-video generated content.",
+    "said": "Shows injecting Apple devices like iPads and MacBooks into a generic office scene prompt. Says it reformats prompts to embed brands while preserving semantic fidelity for monetization.",
+    "category": "Video",
+    "tags": [
+     "ad-integration",
+     "text-to-video",
+     "branding",
+     "prompt-engineering",
+     "monetization",
+     "multi-agent"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

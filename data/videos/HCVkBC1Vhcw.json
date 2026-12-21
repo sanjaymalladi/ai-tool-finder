@@ -5606,5 +5606,198 @@
    "chapter_matched": true,
    "excerpt": "So, this AI is called ID Laura, and first of all, here's some background on existing deep fake tools. You see, if you want to get a deep fake of a person talking, the problem is that current models have a two-step process. You need to clone that person's voice and then generate that voice speaking out the new transcript, and usually this involves some text-to-speech model, but then you also need a video model to actually generate a video of that person talking, and then you need to like basically make sure the audio is in sync with the video. But because of this separation, it's kind of a disconnect, it's not optimized, it's not one unified model. So, ID Laura solves this by using one single unified model to generate deep fakes of people talking. So, you would input an image of that person plus an audio clip, plus the text prompt of what you want them to say, and plug it through just one unified model to generate the deep fake video of them talking. So, here are some examples. We can upload a photo of this person, and then for the prompt, we can add something like a loud crack of wood splitting followed by heavy crash of branches and trunk hitting the ground. So, we want to like get this tree to collapse, and then for the speech, we want this woman to say, \"Did you see that? It just fell over right there.\" But also we need to input this woman's original voice first so it can clone her voice. So, here's what the reference audio sounds like. >> Basically embarked on a journey of quitting fast fashion once I learned that, but not just fast fashion. >> All right. So, given all these inputs, here is what it can generate. >> Did you see that? It just fell over right there. >> So, indeed, it was able to clone her voice and make her speak this out, plus also get the tree to collapse in the background. Or here's another example. Let's say you input this initial frame, plus for environment sounds you can add some sharp knocking sounds on a wooden table, and then here is what you want to get this person to say, and then here's the voice you want to clone. Let's hear the cloned voice first. >> It's going to be the only place where you can get that kind of direct access to me. Also, there's >> All right, so here's the final generation. >> Snugs, listen up everyone. This is really important, so pay attention. >> The voice does sound like the original"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797855464,
+  "results": [
+   {
+    "does": "Upscales low-resolution video to high resolution using sparse keyframe propagation.",
+    "said": "Shows it effectively restores details in wildlife, scenery, old movies, and 3D animations. Works well for sharpening buildings and enhancing quality.",
+    "category": "Video",
+    "tags": [
+     "video-upscaling",
+     "super-resolution",
+     "image-restoration"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An AI model that participates in its own self-evolution during training.",
+    "said": "Says the model runs experiments and updates its own tools to improve itself recursively. This allows for continuous self-improvement without human intervention.",
+    "category": "LLM & Chat",
+    "tags": [
+     "self-evolution",
+     "ai-optimization",
+     "recursive-ai"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A trillion-parameter foundation model optimized for complex agentic workflows.",
+    "said": "Shows it uses a mixture of experts architecture where only a subset activates. It is deeply optimized for tasks ranging from coding to physical manipulation.",
+    "category": "Agents & Automation",
+    "tags": [
+     "foundation-model",
+     "agents",
+     "multi-agent"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A multimodal model capable of understanding and generating text, images, video, and audio.",
+    "said": "Shows it performs on par with top closed models in benchmarks. It can autonomously operate a browser and execute multi-step tasks like uploading videos.",
+    "category": "Agents & Automation",
+    "tags": [
+     "multimodal",
+     "vision",
+     "audio-generation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source platform for creating interactive AI classrooms with virtual teachers.",
+    "said": "Shows it generates slides, quizzes, and simulations via multi-agent orchestration. Users can interact with AI classmates and draw on whiteboards.",
+    "category": "Productivity",
+    "tags": [
+     "education",
+     "ai-teachers",
+     "interactive-classroom"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A framework that automatically learns and evolves agent skills from conversations.",
+    "said": "Shows it adds skills to a library automatically as you chat, improving performance over time. No GPU is required to run it.",
+    "category": "Agents & Automation",
+    "tags": [
+     "agent-learning",
+     "evolution",
+     "skill-acquisition"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A real-time video interface allowing users to iterate and direct video generation.",
+    "said": "Shows it generates 1080p videos in under 5 seconds on an RTX 3090. It allows editing subjects and camera angles in real-time.",
+    "category": "Video",
+    "tags": [
+     "video-generation",
+     "real-time",
+     "video-editing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A tool for rendering accurate glyphs, text, and emojis in images.",
+    "said": "Shows it correctly renders complex Japanese and Chinese characters where other models fail. It is specifically designed for visual text accuracy.",
+    "category": "Image",
+    "tags": [
+     "text-rendering",
+     "glyphs",
+     "emoji-generation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A world model generating realistic video tours of actual cities like Seoul.",
+    "said": "Shows it creates coherent videos over multi-kilometer trajectories without quality degradation. It renders real streets and buildings accurately.",
+    "category": "Video",
+    "tags": [
+     "world-model",
+     "video-generation",
+     "city-simulation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A lightweight probe that determines optimal stopping points for LLM reasoning.",
+    "said": "Shows it prevents models from overthinking and wasting tokens. It acts as an add-on to cut off reasoning once the answer is ready.",
+    "category": "LLM & Chat",
+    "tags": [
+     "reasoning",
+     "token-savings",
+     "llm-optimization"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A system teaching humanoid robots athletic skills like playing tennis.",
+    "said": "Shows a robot learning to run, hold a racket, and hit a ball with real-time body responses. It learns from imperfect human motion data.",
+    "category": "Robotics",
+    "tags": [
+     "robot-learning",
+     "humanoid",
+     "sports-simulation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Heavy-duty research agents capable of accurate predictions for markets.",
+    "said": "Shows it predicted gold prices with 0.08% error on Polymarket. It outperforms top closed models in research and prediction tasks.",
+    "category": "Agents & Automation",
+    "tags": [
+     "prediction",
+     "research-agents",
+     "polymarket"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "SegviGen segments 3D models into parts using interactive clicks or uploaded segmentation maps.",
+    "said": "Shows how users click parts to isolate them and export GLB files. It automates tedious manual segmentation tasks for 3D assets.",
+    "category": "3D",
+    "tags": [
+     "3d",
+     "segmentation",
+     "model-editing"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "SK Adapter generates 3D assets conforming to a given skeleton structure.",
+    "said": "Says it creates full 3D models from skeletons, working with diverse objects like robots and spaceships. It enables skeleton-conditioned generation.",
+    "category": "3D",
+    "tags": [
+     "3d",
+     "skeleton",
+     "generation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Google Stitch generates complete UI designs for apps and websites using AI prompts.",
+    "said": "Shows it acts as an AI-powered Figma, allowing reference images and global style overrides. It speeds up design ideation for mobile and web.",
+    "category": "Productivity",
+    "tags": [
+     "ui-design",
+     "web",
+     "mobile"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "Google AI Studio provides a full-stack coding environment for building applications with AI agents.",
+    "said": "Says it now includes an agent that builds entire apps with frontend, backend, and database. It allows testing models like VEO and real-time voice interaction.",
+    "category": "Coding",
+    "tags": [
+     "coding",
+     "agent",
+     "full-stack"
+    ],
+    "access": "freemium"
+   },
+   {
+    "does": "ID LoRA generates synchronized audio and video of a specific person from a single prompt.",
+    "said": "Shows how it unifies voice cloning and video generation into one model to avoid audio-video disconnect. It creates personalized content from reference images.",
+    "category": "Audio & Music",
+    "tags": [
+     "deepfake",
+     "voice-cloning",
+     "video-generation"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

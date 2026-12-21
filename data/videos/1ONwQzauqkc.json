@@ -3020,5 +3020,25 @@
    "chapter_matched": false,
    "excerpt": "Which was, you know, the model behind the original ChatGPT explosion, it was shown to hallucinate 40% of citation-based factuality evaluations. 40%. And even the next best model, GPT-4, hallucinated 28.6% of the time. More than a quarter. Think about what that means when you're using these tools for research. More than a quarter of the time you ask an advanced model for factual cited information, it's just making stuff up. You might be thinking that more recent models hallucinate less, right? You might assume that scaling of the models, making them larger or training them on more data, or focusing them on more complex reasoning would organically solve this issue. Or what if you throw more compute at it? Maybe that would solve hallucinations? Well, the paper specifically highlights DeepSeekR1, which is a new generation of thinking models. This is built specifically to think longer before they speak. They possess incredible complex problem-solving skills, and yet they still show very high hallucination rates. So, it turns out that larger models or thinking models don't reduce this hallucination problem. The persistence of hallucinations across all state-of-the-art models tells us something critical. Hallucinations"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797856363,
+  "results": [
+   {
+    "does": "Analyzes neuron-level mechanisms behind hallucinations in large language models to identify specific faulty neurons.",
+    "said": "Shows that original ChatGPT hallucinated 40% of citations and GPT-4 hallucinated 28.6%. The YouTuber notes scaling models or adding data hasn't solved this issue yet.",
+    "category": "Research & Science",
+    "tags": [
+     "llm",
+     "hallucination",
+     "neurons",
+     "research",
+     "fact-checking",
+     "ai-safety"
+    ],
+    "access": "research-only"
+   }
+  ]
+ }
 }

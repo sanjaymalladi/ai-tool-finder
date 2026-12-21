@@ -94,8 +94,3557 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/x9e4D-t_Dfo/hqdefault.jpg",
  "view_count": 99627,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.2,
+   "We have a new number one open-source"
+  ],
+  [
+   2.4,
+   "model. This is incredibly intelligent"
+  ],
+  [
+   4.8,
+   "and performant, and it's as good as the"
+  ],
+  [
+   7.2,
+   "top closed models out there. So, in this"
+  ],
+  [
+   9.5,
+   "video, I'm going to go over all the cool"
+  ],
+  [
+   11.0,
+   "things you can do with it, and I'm going"
+  ],
+  [
+   12.7,
+   "to show you how to use it. Plus, we're"
+  ],
+  [
+   14.3,
+   "going to go over its specs and"
+  ],
+  [
+   15.9,
+   "performance benchmarks. Let's jump right"
+  ],
+  [
+   18.1,
+   "in. Thanks to HubSpot for sponsoring"
+  ],
+  [
+   20.1,
+   "this video. The model is called GLM5 by"
+  ],
+  [
+   23.5,
+   "Z AI, and this is currently the best"
+  ],
+  [
+   25.9,
+   "open- source model you can use right"
+  ],
+  [
+   27.6,
+   "now. Best of all, it's free for you to"
+  ],
+  [
+   29.5,
+   "try out. So, simply go to Z.AI and"
+  ],
+  [
+   32.6,
+   "you'll see this chat interface just like"
+  ],
+  [
+   34.8,
+   "Gemini and ChatgPT. And then at the top"
+  ],
+  [
+   37.4,
+   "here, you should be able to access the"
+  ],
+  [
+   39.8,
+   "latest GLM5. Let's jump right in with"
+  ],
+  [
+   42.4,
+   "some demos. The really cool thing is it"
+  ],
+  [
+   44.8,
+   "also has this agent capability which can"
+  ],
+  [
+   47.3,
+   "help you do a really complex multi-step"
+  ],
+  [
+   49.4,
+   "task all autonomously. It can do web"
+  ],
+  [
+   51.6,
+   "search. It can use multiple tools at its"
+  ],
+  [
+   53.8,
+   "disposal to carry out a plan step by"
+  ],
+  [
+   56.4,
+   "step. Let me just show you a quick"
+  ],
+  [
+   58.0,
+   "example here. Let's make a fun"
+  ],
+  [
+   60.0,
+   "educational course on chemistry for kids"
+  ],
+  [
+   62.5,
+   "consisting of multiple lessons. Include"
+  ],
+  [
+   64.6,
+   "real images and interactive visual"
+  ],
+  [
+   66.4,
+   "exercises. And yes, we are going to"
+  ],
+  [
+   68.4,
+   "select agent and then press generate."
+  ],
+  [
+   70.6,
+   "And here's what we get. Now, let's go"
+  ],
+  [
+   72.6,
+   "over the agent process first. It first"
+  ],
+  [
+   75.4,
+   "makes a to-do list. So, first it needs"
+  ],
+  [
+   77.7,
+   "to plan the chemistry course structure"
+  ],
+  [
+   79.5,
+   "with multiple kid-friendly lessons and"
+  ],
+  [
+   82.1,
+   "then generate engaging chemistry images"
+  ],
+  [
+   84.3,
+   "and then build out the lessons and"
+  ],
+  [
+   85.8,
+   "exercises, add interactive visual"
+  ],
+  [
+   87.8,
+   "exercises and then test and finalize the"
+  ],
+  [
+   90.3,
+   "application. So, it's planning out"
+  ],
+  [
+   92.1,
+   "everything and then proceeding to do all"
+  ],
+  [
+   94.2,
+   "these tasks. So, it has done the first"
+  ],
+  [
+   96.1,
+   "two, now it's moving on to this one. And"
+  ],
+  [
+   98.0,
+   "then it's building all these files in"
+  ],
+  [
+   99.8,
+   "the sandbox environment with all these"
+  ],
+  [
+   102.0,
+   "pages. And finally, it has done"
+  ],
+  [
+   103.8,
+   "everything and now it's testing for any"
+  ],
+  [
+   105.7,
+   "issues. And then afterwards, here is our"
+  ],
+  [
+   108.2,
+   "result. Now, if you don't use this agent"
+  ],
+  [
+   110.0,
+   "and you use the regular chat, then you"
+  ],
+  [
+   111.8,
+   "can only create like one page at a time."
+  ],
+  [
+   113.8,
+   "But with the agent feature, it can"
+  ],
+  [
+   115.6,
+   "create multiple pages in a sandbox"
+  ],
+  [
+   117.4,
+   "environment. So, that's the advantage of"
+  ],
+  [
+   119.5,
+   "agent. Let's actually go through this."
+  ],
+  [
+   121.6,
+   "I'm going to click on this button to"
+  ],
+  [
+   123.0,
+   "open this in a new tab. All right,"
+  ],
+  [
+   125.0,
+   "here's lesson one. And note that the"
+  ],
+  [
+   126.3,
+   "other lessons are locked. So, I need to"
+  ],
+  [
+   128.5,
+   "complete lesson one before I can move on"
+  ],
+  [
+   130.3,
+   "to the next lesson. Let's click on"
+  ],
+  [
+   131.8,
+   "start. And here's what lesson one looks"
+  ],
+  [
+   134.0,
+   "like. It even creates some really nice"
+  ],
+  [
+   136.0,
+   "images for us. And here, if I click on"
+  ],
+  [
+   138.8,
+   "like the image generation step, I"
+  ],
+  [
+   140.9,
+   "believe this is actually using ZI's own"
+  ],
+  [
+   143.7,
+   "image model called GLM image. So, here's"
+  ],
+  [
+   146.1,
+   "what I got from that. Next, let's click"
+  ],
+  [
+   147.8,
+   "on start exercise. And then we got to"
+  ],
+  [
+   149.9,
+   "complete this quiz. So, let me complete"
+  ],
+  [
+   151.6,
+   "this really quickly. You can see that"
+  ],
+  [
+   153.0,
+   "the quiz works. Plus, everything is very"
+  ],
+  [
+   155.1,
+   "interactive. The animations and the"
+  ],
+  [
+   156.8,
+   "visuals look beautiful. And check out"
+  ],
+  [
+   159.0,
+   "this really nice popup as well."
+  ],
+  [
+   160.9,
+   "Everything is very welldesigned. Let's"
+  ],
+  [
+   162.7,
+   "click on next lesson. And then here's"
+  ],
+  [
+   164.9,
+   "the next lesson. We are going to learn"
+  ],
+  [
+   166.6,
+   "about atoms. And then here I can build"
+  ],
+  [
+   169.3,
+   "my own atoms. So let's build a hydrogen"
+  ],
+  [
+   171.6,
+   "atom. I believe I need to add one"
+  ],
+  [
+   174.0,
+   "neutron, one electron, and then one"
+  ],
+  [
+   175.9,
+   "proton. Let's see if that is correct."
+  ],
+  [
+   178.3,
+   "Looks like there are zero neutrons. So"
+  ],
+  [
+   181.1,
+   "let's try again. Let's do this. All"
+  ],
+  [
+   183.8,
+   "right, perfect. Next atom. Let's build"
+  ],
+  [
+   185.9,
+   "helium. I believe it's two protons, two"
+  ],
+  [
+   189.1,
+   "electrons. As you can see, I suck at"
+  ],
+  [
+   191.4,
+   "chemistry. It's supposed to be 2, two,"
+  ],
+  [
+   193.3,
+   "and two. All right, next atom. Let's"
+  ],
+  [
+   195.7,
+   "build lithium. I have no idea what this"
+  ],
+  [
+   197.9,
+   "is, so I'm just going to click randomly."
+  ],
+  [
+   199.8,
+   "I think it's 3, three, and three. Oh my"
+  ],
+  [
+   202.1,
+   "god. By the way, I failed chemistry in"
+  ],
+  [
+   204.2,
+   "high school. Anyways, we have completed"
+  ],
+  [
+   206.2,
+   "the lesson. So, let's move on to the"
+  ],
+  [
+   208.1,
+   "next lesson. Here we are going to learn"
+  ],
+  [
+   210.3,
+   "about elements. And as you can see, it"
+  ],
+  [
+   212.5,
+   "generated some nice images. However,"
+  ],
+  [
+   214.6,
+   "it's in Chinese and the periodic table"
+  ],
+  [
+   216.7,
+   "is kind of messed up. Let's start our"
+  ],
+  [
+   218.6,
+   "exercise. And then here, this is an"
+  ],
+  [
+   221.3,
+   "element matching game. So we need to"
+  ],
+  [
+   223.0,
+   "click on each element and then match the"
+  ],
+  [
+   225.2,
+   "correct symbol. So I'm just going to do"
+  ],
+  [
+   226.8,
+   "this really quickly. Oxygen is O, gold"
+  ],
+  [
+   229.4,
+   "is AU, carbon is C, and sodium is NA."
+  ],
+  [
+   233.4,
+   "Very nice. Everything works and it's"
+  ],
+  [
+   235.6,
+   "designed very well, including the"
+  ],
+  [
+   237.3,
+   "transitions and animations. Let's move"
+  ],
+  [
+   239.3,
+   "on to the next lesson. Next, we are"
+  ],
+  [
+   241.0,
+   "going to learn about molecules and then"
+  ],
+  [
+   242.9,
+   "let's build water. So we need two"
+  ],
+  [
+   245.5,
+   "hydrogens and one oxygen, I believe. And"
+  ],
+  [
+   248.5,
+   "then let's click on check molecule. And"
+  ],
+  [
+   250.6,
+   "that is correct. Next molecule is salt."
+  ],
+  [
+   253.8,
+   "And so on and so forth. Let me just"
+  ],
+  [
+   255.9,
+   "complete this really quickly. Now we're"
+  ],
+  [
+   257.5,
+   "going to learn about states of matter."
+  ],
+  [
+   259.0,
+   "Start exercise. And now we need to"
+  ],
+  [
+   261.5,
+   "assign each item to the correct state."
+  ],
+  [
+   263.8,
+   "So pencil would be solid. Rock is solid."
+  ],
+  [
+   267.1,
+   "Juice would be liquid. You can see"
+  ],
+  [
+   268.7,
+   "everything works. Like it created this"
+  ],
+  [
+   270.6,
+   "entire course from just one prompt. I"
+  ],
+  [
+   273.2,
+   "didn't need to even prompt it further."
+  ],
+  [
+   275.1,
+   "That's how good this is. And that's it."
+  ],
+  [
+   277.5,
+   "All right. Right, moving on to the last"
+  ],
+  [
+   279.4,
+   "and final lesson. Now we have cool"
+  ],
+  [
+   282.4,
+   "chemical reactions. So here's the"
+  ],
+  [
+   284.7,
+   "lesson. Let's start exercise. Let's just"
+  ],
+  [
+   287.1,
+   "randomly guess. All right. And there you"
+  ],
+  [
+   289.8,
+   "go. And notice that after I completed"
+  ],
+  [
+   292.4,
+   "the course, it also marks my progress"
+  ],
+  [
+   294.4,
+   "here plus course completed at the top."
+  ],
+  [
+   296.5,
+   "So your progress is tracked. Everything"
+  ],
+  [
+   298.3,
+   "is designed beautifully. And again, it"
+  ],
+  [
+   300.2,
+   "created all of this in just one prompt."
+  ],
+  [
+   302.4,
+   "Now, of course, you can prompt it"
+  ],
+  [
+   303.9,
+   "further to add even more information and"
+  ],
+  [
+   306.0,
+   "more courses. But now you can just"
+  ],
+  [
+   308.1,
+   "prompt this AI to create educational"
+  ],
+  [
+   310.6,
+   "content for your kids or yourself to"
+  ],
+  [
+   312.3,
+   "learn. This can be customized and"
+  ],
+  [
+   314.1,
+   "personalized to make you learn a lot"
+  ],
+  [
+   316.2,
+   "faster. All right, let me start a new"
+  ],
+  [
+   318.1,
+   "chat. And this time we are going to use"
+  ],
+  [
+   320.1,
+   "agent again. Now I've already gotten the"
+  ],
+  [
+   322.8,
+   "last version of GLM to code up an"
+  ],
+  [
+   325.4,
+   "Android OS. That was way too easy. So"
+  ],
+  [
+   328.5,
+   "this time let's actually test its"
+  ],
+  [
+   330.3,
+   "creativity. I wanted to develop an OS"
+  ],
+  [
+   332.6,
+   "for mobile that's even better than"
+  ],
+  [
+   334.8,
+   "Android or iOS. include eight apps on"
+  ],
+  [
+   337.4,
+   "the home screen. Explain what you"
+  ],
+  [
+   339.4,
+   "designed, how things work, and your"
+  ],
+  [
+   341.2,
+   "rationale behind it. Let's press"
+  ],
+  [
+   343.1,
+   "generate. And here's what we get. If we"
+  ],
+  [
+   345.4,
+   "turn on this agent feature, then it"
+  ],
+  [
+   347.3,
+   "first creates a to-do list. And then it"
+  ],
+  [
+   349.7,
+   "goes through each of these steps. So the"
+  ],
+  [
+   351.2,
+   "first step is to design and plan this"
+  ],
+  [
+   353.5,
+   "mobile OS concept with eight unique"
+  ],
+  [
+   355.6,
+   "apps. Then it's going to create the"
+  ],
+  [
+   357.3,
+   "page. Then it's going to implement"
+  ],
+  [
+   359.0,
+   "interactive app screens and smooth"
+  ],
+  [
+   360.6,
+   "animations. Then it's going to document"
+  ],
+  [
+   362.5,
+   "the rationale behind this. So first it"
+  ],
+  [
+   365.0,
+   "plans out the design and then it codes"
+  ],
+  [
+   367.1,
+   "everything up and then now it's working"
+  ],
+  [
+   368.8,
+   "on this enhance and polish UI with"
+  ],
+  [
+   371.1,
+   "additional features and after that's"
+  ],
+  [
+   372.9,
+   "done it's now documenting the design"
+  ],
+  [
+   374.8,
+   "rationale. So let's go through this"
+  ],
+  [
+   377.7,
+   "first. Here is what our mobile interface"
+  ],
+  [
+   380.3,
+   "looks like. And here it has the smart"
+  ],
+  [
+   382.6,
+   "summary at the top. Its rationale behind"
+  ],
+  [
+   384.7,
+   "that is notification badges create"
+  ],
+  [
+   387.0,
+   "anxiety. Instead we should just have a"
+  ],
+  [
+   388.8,
+   "smart summary which gives us an"
+  ],
+  [
+   390.3,
+   "intelligent overview instead of all"
+  ],
+  [
+   392.2,
+   "those notifications. And then let's"
+  ],
+  [
+   394.1,
+   "check out each of these apps. So we have"
+  ],
+  [
+   395.6,
+   "Pulse, which basically tracks our health"
+  ],
+  [
+   398.5,
+   "like this. Very cool. And then here it"
+  ],
+  [
+   401.0,
+   "says it combines Apple Health and Fitbit"
+  ],
+  [
+   403.7,
+   "into one dashboard. Why it's better?"
+  ],
+  [
+   406.2,
+   "It's because Android or iOS health apps"
+  ],
+  [
+   408.4,
+   "are fragmented. Pulse gives a unified"
+  ],
+  [
+   410.6,
+   "health narrative. This includes like"
+  ],
+  [
+   412.2,
+   "heart rate, sleep, weekly activity, etc."
+  ],
+  [
+   414.8,
+   "And then we also have this canvas"
+  ],
+  [
+   416.5,
+   "feature. This is for drawing stuff."
+  ],
+  [
+   418.7,
+   "Okay. And then we have Nexus. So this is"
+  ],
+  [
+   421.5,
+   "like your chatbot that lives inside your"
+  ],
+  [
+   424.2,
+   "phone. Let's see if this actually works."
+  ],
+  [
+   426.1,
+   "So let's type in something like what's"
+  ],
+  [
+   427.8,
+   "my schedule today. All right, so this is"
+  ],
+  [
+   429.7,
+   "just a dummy interface. It doesn't work."
+  ],
+  [
+   431.7,
+   "But here it says Nexus is your AI"
+  ],
+  [
+   433.7,
+   "assistant. Kind of like Siri or Google"
+  ],
+  [
+   435.5,
+   "Assistant. But unlike those two, Nexus"
+  ],
+  [
+   438.0,
+   "can act across all apps with full"
+  ],
+  [
+   440.0,
+   "context. So it's kind of like what Apple"
+  ],
+  [
+   441.9,
+   "promised but never actually did. And"
+  ],
+  [
+   444.1,
+   "then we also have this flow feature."
+  ],
+  [
+   446.2,
+   "This is like unified communications. So,"
+  ],
+  [
+   448.6,
+   "this groups all messages in one place,"
+  ],
+  [
+   450.8,
+   "including SMS, email, calls, and"
+  ],
+  [
+   453.2,
+   "socials. So, I actually really like this"
+  ],
+  [
+   455.4,
+   "idea. I hate having to switch between"
+  ],
+  [
+   458.0,
+   "different platforms and apps and"
+  ],
+  [
+   459.5,
+   "websites to see my communications from"
+  ],
+  [
+   461.5,
+   "different people. But flow just unifies"
+  ],
+  [
+   463.8,
+   "everything together, my email, my DMs,"
+  ],
+  [
+   466.5,
+   "my SMS, etc. And then we also have"
+  ],
+  [
+   469.3,
+   "vault, which is privacy and security."
+  ],
+  [
+   471.7,
+   "So, let's click on this. And here's what"
+  ],
+  [
+   473.7,
+   "we get. So here it says iOS privacy is"
+  ],
+  [
+   475.8,
+   "good but vault makes it visual and"
+  ],
+  [
+   477.4,
+   "actionable. And then we have horizon"
+  ],
+  [
+   480.1,
+   "which is a smart context engine. So this"
+  ],
+  [
+   482.6,
+   "has like today's weather and then the"
+  ],
+  [
+   484.6,
+   "events that are scheduled today and then"
+  ],
+  [
+   486.5,
+   "smart suggestions. So it's kind of like"
+  ],
+  [
+   488.4,
+   "your agenda for today which again I"
+  ],
+  [
+   490.6,
+   "would actually find very useful. And"
+  ],
+  [
+   492.3,
+   "then we also have this mirror one which"
+  ],
+  [
+   495.0,
+   "is for digital well-being. So you can"
+  ],
+  [
+   497.4,
+   "also turn on this focus mode to pause"
+  ],
+  [
+   499.8,
+   "notifications. This tracks your usage"
+  ],
+  [
+   501.9,
+   "for today and how much time you spent on"
+  ],
+  [
+   504.4,
+   "each app. And then we also have this"
+  ],
+  [
+   506.2,
+   "bridge one which allows you to connect"
+  ],
+  [
+   508.6,
+   "seamlessly to other devices. So it's"
+  ],
+  [
+   510.6,
+   "kind of like AirDrop or iCloud. Very"
+  ],
+  [
+   512.6,
+   "cool. So that was the overall design."
+  ],
+  [
+   514.8,
+   "And of course I can prompt this further"
+  ],
+  [
+   516.8,
+   "to add more features, but overall this"
+  ],
+  [
+   519.1,
+   "is a pretty good design and I do like"
+  ],
+  [
+   521.1,
+   "the rationale. Let me know in the"
+  ],
+  [
+   522.6,
+   "comments what you think. All right. Now"
+  ],
+  [
+   524.0,
+   "those were two examples of agents. Now"
+  ],
+  [
+   526.0,
+   "let's just use the regular chat. So this"
+  ],
+  [
+   528.2,
+   "is supposed to be faster. You can use"
+  ],
+  [
+   530.0,
+   "this if the task doesn't require like"
+  ],
+  [
+   532.2,
+   "multiple steps or really long thinking."
+  ],
+  [
+   534.7,
+   "So here let's test its ability to"
+  ],
+  [
+   537.1,
+   "generate accurate physics and lighting."
+  ],
+  [
+   539.1,
+   "So we are going to develop a real-time"
+  ],
+  [
+   541.2,
+   "simulation of two metallic spheres"
+  ],
+  [
+   543.6,
+   "suspended above a street scene. Allow"
+  ],
+  [
+   546.0,
+   "adjustable parameters such as"
+  ],
+  [
+   547.4,
+   "reflectivity, roughness, and other"
+  ],
+  [
+   549.4,
+   "material properties of the sphere. Put"
+  ],
+  [
+   551.8,
+   "everything in a standalone HTML file."
+  ],
+  [
+   554.2,
+   "Make sure it loads efficiently on a"
+  ],
+  [
+   556.2,
+   "regular browser. Let's press generate."
+  ],
+  [
+   558.2,
+   "All right. So, here's what it gave me at"
+  ],
+  [
+   560.6,
+   "first, but you can see this background"
+  ],
+  [
+   562.8,
+   "is fake. It's still pretty cool how it's"
+  ],
+  [
+   565.3,
+   "able to just code up this city night"
+  ],
+  [
+   567.9,
+   "scene using basic shapes like this. But"
+  ],
+  [
+   570.2,
+   "that's not what I want. So, here I asked"
+  ],
+  [
+   572.2,
+   "it to use a real background that's"
+  ],
+  [
+   573.8,
+   "publicly available. And afterwards,"
+  ],
+  [
+   575.5,
+   "here's what I got. But you can see that"
+  ],
+  [
+   577.9,
+   "I specifically asked it to generate two"
+  ],
+  [
+   580.8,
+   "spheres to see if the sphere would"
+  ],
+  [
+   582.8,
+   "reflect in each other, which it did not."
+  ],
+  [
+   585.1,
+   "So I had to prompt it to make sure the"
+  ],
+  [
+   587.4,
+   "spheres reflect in each other. And then"
+  ],
+  [
+   589.4,
+   "afterwards, here is my final result. So"
+  ],
+  [
+   591.9,
+   "let me click on this button to expand"
+  ],
+  [
+   594.9,
+   "this full width. All right, here's what"
+  ],
+  [
+   596.7,
+   "we get. Let's play with sphere a. So"
+  ],
+  [
+   599.8,
+   "let's play with the settings. Let's"
+  ],
+  [
+   601.4,
+   "decrease metaleness. So this is what"
+  ],
+  [
+   603.4,
+   "happens. Very nice. And then let's play"
+  ],
+  [
+   605.4,
+   "with roughness. So this is what happens."
+  ],
+  [
+   607.8,
+   "So that also works. And then let's play"
+  ],
+  [
+   609.7,
+   "with clear coat. That also works. Very"
+  ],
+  [
+   612.6,
+   "nice. And then we can also play with"
+  ],
+  [
+   614.2,
+   "clear coat roughness which does"
+  ],
+  [
+   616.2,
+   "something like this. Very nice. And then"
+  ],
+  [
+   618.3,
+   "what does I do? I have no idea what I"
+  ],
+  [
+   621.5,
+   "does. And then let's test out"
+  ],
+  [
+   623.1,
+   "reflectivity. Reflectivity also works."
+  ],
+  [
+   625.7,
+   "Very nice. And then down here we can"
+  ],
+  [
+   627.9,
+   "actually select some presets. So let's"
+  ],
+  [
+   629.8,
+   "turn this into gold. And here's what we"
+  ],
+  [
+   632.0,
+   "get. Notice that as I change this to"
+  ],
+  [
+   634.0,
+   "yellow, its reflection on the other"
+  ],
+  [
+   636.1,
+   "sphere is also changed. Very nice. And"
+  ],
+  [
+   639.1,
+   "then let's change this to chrome. That"
+  ],
+  [
+   641.2,
+   "also works. copper, titanium, glass, and"
+  ],
+  [
+   645.0,
+   "then obsidian. Now, instead of this"
+  ],
+  [
+   647.7,
+   "street scene, I can also change this to"
+  ],
+  [
+   650.5,
+   "other backgrounds. So, let's try sunset."
+  ],
+  [
+   652.8,
+   "It has a very nice loading screen like"
+  ],
+  [
+   655.0,
+   "this. And here's my result. Very nice."
+  ],
+  [
+   657.8,
+   "And then let's try the other sphere to"
+  ],
+  [
+   660.6,
+   "make sure it works as well. So, let's"
+  ],
+  [
+   662.6,
+   "play with the metalness. So, that also"
+  ],
+  [
+   664.5,
+   "works. And then roughness. That also"
+  ],
+  [
+   666.9,
+   "works. Very nice. Clear coat. That also"
+  ],
+  [
+   669.8,
+   "works. And then clear coat roughness"
+  ],
+  [
+   671.8,
+   "also works again for iOS."
+  ],
+  [
+   674.8,
+   "And then reflectivity also works. Very"
+  ],
+  [
+   677.7,
+   "cool. And then let's change this to"
+  ],
+  [
+   679.6,
+   "something like red. And you can see the"
+  ],
+  [
+   682.3,
+   "color is also applied to its reflection"
+  ],
+  [
+   685.2,
+   "over here. So everything works in just"
+  ],
+  [
+   687.2,
+   "three prompts. Very nice. All right. Now"
+  ],
+  [
+   689.8,
+   "GLM5 is multimodal. So you can even"
+  ],
+  [
+   692.7,
+   "input different types of documents for"
+  ],
+  [
+   695.0,
+   "it to analyze and output in different"
+  ],
+  [
+   697.0,
+   "formats. For example, let's write you"
+  ],
+  [
+   699.6,
+   "are a senior Wall Street analyst. From"
+  ],
+  [
+   701.6,
+   "these earnings reports, make a"
+  ],
+  [
+   703.2,
+   "consolidated spreadsheet of multiple"
+  ],
+  [
+   705.2,
+   "tabs with financials, charts, growth"
+  ],
+  [
+   707.4,
+   "forecasts, and recommendations. And then"
+  ],
+  [
+   709.4,
+   "I'm going to upload these Q4 earnings"
+  ],
+  [
+   711.6,
+   "reports from Google, Nvidia, and Amazon."
+  ],
+  [
+   714.6,
+   "And then I'm going to turn on this agent"
+  ],
+  [
+   716.2,
+   "mode because I think this will require"
+  ],
+  [
+   718.3,
+   "multiple steps. Let's press generate."
+  ],
+  [
+   720.6,
+   "All right. And here's what we get. Now,"
+  ],
+  [
+   722.6,
+   "since this is kind of squashed in this"
+  ],
+  [
+   725.0,
+   "side window, I'm going to download the"
+  ],
+  [
+   726.9,
+   "spreadsheet and open it on my computer."
+  ],
+  [
+   729.2,
+   "So, first it gives us a nice executive"
+  ],
+  [
+   731.7,
+   "summary. I did check that all the"
+  ],
+  [
+   733.4,
+   "numbers are correct. And then here is a"
+  ],
+  [
+   736.1,
+   "financials tab like I specified with a"
+  ],
+  [
+   738.8,
+   "ton of different key metrics as you can"
+  ],
+  [
+   741.0,
+   "see here. And then here are some charts."
+  ],
+  [
+   743.4,
+   "Here is the revenue and margin"
+  ],
+  [
+   745.2,
+   "comparison, etc., etc. Note that"
+  ],
+  [
+   747.5,
+   "everything is editable. I can move these"
+  ],
+  [
+   749.5,
+   "charts around. I can change the numbers"
+  ],
+  [
+   751.4,
+   "because this is well an Excel"
+  ],
+  [
+   753.0,
+   "spreadsheet. And then here is some"
+  ],
+  [
+   755.0,
+   "growth projections and forecast. And"
+  ],
+  [
+   757.2,
+   "then finally here are some"
+  ],
+  [
+   758.8,
+   "recommendations with price target,"
+  ],
+  [
+   760.6,
+   "upside potential, risk level, etc. It"
+  ],
+  [
+   763.1,
+   "also gives us the bull case and bare"
+  ],
+  [
+   765.1,
+   "case for each company. It even does like"
+  ],
+  [
+   767.4,
+   "valuation metrics comparison, SWAT"
+  ],
+  [
+   769.8,
+   "analysis. This is really good. And then"
+  ],
+  [
+   772.3,
+   "for Alphabet, it does recommend strong"
+  ],
+  [
+   774.5,
+   "buy. Note that this was like Q4 of 2024."
+  ],
+  [
+   778.4,
+   "And indeed, since that time, Google has"
+  ],
+  [
+   781.1,
+   "gone up an insane amount. So anyways,"
+  ],
+  [
+   783.8,
+   "you can easily just input any PDFs and"
+  ],
+  [
+   786.7,
+   "get it to analyze it and convert that"
+  ],
+  [
+   788.6,
+   "into like a document or a spreadsheet or"
+  ],
+  [
+   791.1,
+   "a PowerPoint presentation or anything"
+  ],
+  [
+   793.0,
+   "else. This is a super flexible tool that"
+  ],
+  [
+   795.8,
+   "works with different types of files. Or"
+  ],
+  [
+   798.0,
+   "instead of getting it to analyze"
+  ],
+  [
+   799.6,
+   "financials, let's get it to actually"
+  ],
+  [
+   801.8,
+   "create a stock chart viewer. So let's"
+  ],
+  [
+   804.6,
+   "write create a stock price chart"
+  ],
+  [
+   806.3,
+   "visualizer with data from the attached"
+  ],
+  [
+   808.2,
+   "file. And I'm going to attach this file"
+  ],
+  [
+   810.5,
+   "from Yahoo Finance. These are the prices"
+  ],
+  [
+   813.3,
+   "of Apple throughout all these years. And"
+  ],
+  [
+   815.4,
+   "then allow me to set different ways to"
+  ],
+  [
+   817.4,
+   "visualize like line chart and"
+  ],
+  [
+   819.2,
+   "candlesticks. Allow me to select a past"
+  ],
+  [
+   821.4,
+   "date and replay it. Add, moving average,"
+  ],
+  [
+   824.0,
+   "RSI, and other indicators. And this is"
+  ],
+  [
+   826.6,
+   "pretty simple, so I'm just going to use"
+  ],
+  [
+   828.3,
+   "chat and then press send. All right,"
+  ],
+  [
+   830.5,
+   "here's what I got. Now, this is quite"
+  ],
+  [
+   832.2,
+   "compact. So, let me expand this in a new"
+  ],
+  [
+   835.0,
+   "tab. And let's play around with this."
+  ],
+  [
+   836.9,
+   "Let's see if the line chart works. So,"
+  ],
+  [
+   838.6,
+   "that works. Candlestick also works. And"
+  ],
+  [
+   840.8,
+   "then here's the moving average. It even"
+  ],
+  [
+   842.7,
+   "includes like the 5, 10, 20, and 60-day"
+  ],
+  [
+   845.8,
+   "moving averages as you can see here."
+  ],
+  [
+   847.8,
+   "Very nice. And then for exponential"
+  ],
+  [
+   850.4,
+   "moving average, this is also included."
+  ],
+  [
+   853.0,
+   "Very nice. And then we also have"
+  ],
+  [
+   854.6,
+   "Ballinger bands. Very nice. And then RSI"
+  ],
+  [
+   857.4,
+   "is at the bottom here. This also looks"
+  ],
+  [
+   859.9,
+   "very nice. And then let's try to replay"
+  ],
+  [
+   862.2,
+   "this. So let's just use the default"
+  ],
+  [
+   864.7,
+   "start date and then press play. So as"
+  ],
+  [
+   867.2,
+   "you can see it is indeed playing from"
+  ],
+  [
+   870.2,
+   "that date. Very nice. And then I can"
+  ],
+  [
+   872.7,
+   "pause this. I can skip to the next day"
+  ],
+  [
+   874.9,
+   "like this. This is very interactive and"
+  ],
+  [
+   877.0,
+   "everything just works. AI agents used to"
+  ],
+  [
+   879.5,
+   "sound like science fiction. But in 2026"
+  ],
+  [
+   882.2,
+   "this has already become a reality. If"
+  ],
+  [
+   884.7,
+   "you have been hearing about AI agents"
+  ],
+  [
+   886.2,
+   "everywhere, but you're not sure what"
+  ],
+  [
+   888.2,
+   "they really are, how they work, or where"
+  ],
+  [
+   890.3,
+   "to even start, this playbook is exactly"
+  ],
+  [
+   893.3,
+   "what you need. It's called AI Agents"
+  ],
+  [
+   895.7,
+   "Unleashed Playbook for 2026 Success by"
+  ],
+  [
+   899.2,
+   "HubSpot. This guide breaks down what AI"
+  ],
+  [
+   901.9,
+   "agents really are beyond the hype. Not"
+  ],
+  [
+   904.1,
+   "just chat bots, but systems that can"
+  ],
+  [
+   906.1,
+   "think, plan, use tools, and run"
+  ],
+  [
+   908.2,
+   "multi-step workflows on your behalf. One"
+  ],
+  [
+   911.0,
+   "of the most useful parts is how it"
+  ],
+  [
+   912.6,
+   "clearly explains the difference between"
+  ],
+  [
+   914.9,
+   "chat bots and true agents. A chatbot"
+  ],
+  [
+   917.5,
+   "answers questions, an agent takes a goal"
+  ],
+  [
+   919.7,
+   "and delivers a result, like pulling"
+  ],
+  [
+   921.6,
+   "analytics data, drafting content, and"
+  ],
+  [
+   923.4,
+   "scheduling it automatically. The"
+  ],
+  [
+   925.4,
+   "playbook also walks through the state of"
+  ],
+  [
+   927.4,
+   "AI agents in 2026, where they already"
+  ],
+  [
+   930.2,
+   "excel today, and where human oversight"
+  ],
+  [
+   932.7,
+   "still matters. It shows why the real"
+  ],
+  [
+   935.4,
+   "power isn't replacement, but"
+  ],
+  [
+   937.2,
+   "partnership. You'll get concrete real"
+  ],
+  [
+   939.7,
+   "world use cases across content"
+  ],
+  [
+   941.5,
+   "generation, lead genen, customer"
+  ],
+  [
+   943.4,
+   "support, and internal operations,"
+  ],
+  [
+   945.4,
+   "especially for creators, solo founders,"
+  ],
+  [
+   947.5,
+   "and small teams. There's also a super"
+  ],
+  [
+   950.0,
+   "practical section on how to get started,"
+  ],
+  [
+   952.2,
+   "including how to identify low precision"
+  ],
+  [
+   954.4,
+   "tasks that are perfect for automation,"
+  ],
+  [
+   956.6,
+   "how to avoid overengineering agents too"
+  ],
+  [
+   959.0,
+   "early, and how to scale responsibly with"
+  ],
+  [
+   961.4,
+   "human oversight. They even cover the"
+  ],
+  [
+   963.5,
+   "most common mistakes people make like"
+  ],
+  [
+   965.5,
+   "overautomating too fast and exactly how"
+  ],
+  [
+   968.0,
+   "to avoid them. My favorite part is the"
+  ],
+  [
+   970.2,
+   "future focused section on how AI agents"
+  ],
+  [
+   972.8,
+   "are changing careers. Instead of doing"
+  ],
+  [
+   975.1,
+   "all the work yourself, the winning skill"
+  ],
+  [
+   977.1,
+   "in 2026 is becoming an agent"
+  ],
+  [
+   979.4,
+   "orchestrator. Directing AI systems while"
+  ],
+  [
+   982.2,
+   "you focus on judgment, creativity, and"
+  ],
+  [
+   984.6,
+   "strategy. You can read the full guide"
+  ],
+  [
+   986.8,
+   "completely for free using the link in"
+  ],
+  [
+   989.2,
+   "the description below. This resource was"
+  ],
+  [
+   991.4,
+   "made by HubSpot, the sponsor of this"
+  ],
+  [
+   993.6,
+   "video. All right. Now, next, because"
+  ],
+  [
+   995.8,
+   "this is multimodal, I'm going to upload"
+  ],
+  [
+   998.6,
+   "this image and see if it can create a 3D"
+  ],
+  [
+   1001.3,
+   "animated scene from that. Use a single"
+  ],
+  [
+   1004.0,
+   "HTML file. Let's press generate. All"
+  ],
+  [
+   1006.3,
+   "right. So, here's what it gave me from"
+  ],
+  [
+   1008.3,
+   "just one prompt. This is pretty good."
+  ],
+  [
+   1010.3,
+   "However, it decided to turn this into"
+  ],
+  [
+   1012.4,
+   "nighttime for some reason. And then the"
+  ],
+  [
+   1014.3,
+   "time up here, you can see it is like"
+  ],
+  [
+   1016.6,
+   "turning from dawn to morning to midday,"
+  ],
+  [
+   1019.8,
+   "but it's not actually changing the"
+  ],
+  [
+   1021.7,
+   "lighting. So, that's something we need"
+  ],
+  [
+   1023.8,
+   "to fix. But, as you can see, the cherry"
+  ],
+  [
+   1025.9,
+   "blossoms and the pigota is not bad for"
+  ],
+  [
+   1028.7,
+   "just one prompt, especially if you"
+  ],
+  [
+   1030.6,
+   "compare this to the other"
+  ],
+  [
+   1032.0,
+   "state-of-the-art models. Now,"
+  ],
+  [
+   1033.5,
+   "interestingly, it decided to give me"
+  ],
+  [
+   1035.1,
+   "everything in Chinese, even though my"
+  ],
+  [
+   1037.1,
+   "prompt is completely in English. But"
+  ],
+  [
+   1039.0,
+   "anyways, next I just added allow me to"
+  ],
+  [
+   1041.3,
+   "change the time of day and make sure the"
+  ],
+  [
+   1043.0,
+   "lighting actually works. So here's what"
+  ],
+  [
+   1045.0,
+   "I got from that. Here is noon. Let's"
+  ],
+  [
+   1047.2,
+   "change this to dawn. Very nice. So dawn"
+  ],
+  [
+   1049.9,
+   "looks like this. And then I can adjust"
+  ],
+  [
+   1052.2,
+   "this all the way until dusk and night."
+  ],
+  [
+   1055.1,
+   "And here is what we get. Very cool. And"
+  ],
+  [
+   1058.1,
+   "I can move this around. Everything"
+  ],
+  [
+   1059.8,
+   "works. It's not bad. Now, of course, the"
+  ],
+  [
+   1061.9,
+   "pigota can look better. I can prompt it"
+  ],
+  [
+   1064.6,
+   "further to add more details to the"
+  ],
+  [
+   1066.3,
+   "pigota and also fix the top that is"
+  ],
+  [
+   1068.7,
+   "disconnected up here. But I mean with"
+  ],
+  [
+   1070.8,
+   "just two prompts, this is already very"
+  ],
+  [
+   1072.9,
+   "good. All right, here's a fun example."
+  ],
+  [
+   1074.9,
+   "Let's see if it can actually compose"
+  ],
+  [
+   1077.0,
+   "music. Now the first step is I need to"
+  ],
+  [
+   1079.0,
+   "get it to create a piano roll interface"
+  ],
+  [
+   1081.7,
+   "before I can get it to create a song. So"
+  ],
+  [
+   1084.2,
+   "let's write create a piano roll"
+  ],
+  [
+   1086.2,
+   "interface where I can drag and drop"
+  ],
+  [
+   1087.7,
+   "notes on the timeline, add play, pause,"
+  ],
+  [
+   1089.6,
+   "and other settings. Put everything in a"
+  ],
+  [
+   1091.6,
+   "standalone HTML file. make sure it loads"
+  ],
+  [
+   1094.2,
+   "efficiently on a regular web browser."
+  ],
+  [
+   1096.7,
+   "Let's press run. And here's what I got"
+  ],
+  [
+   1098.8,
+   "from just one prompt. So, let me expand"
+  ],
+  [
+   1101.5,
+   "this. And here's the piano roll. It"
+  ],
+  [
+   1103.5,
+   "already added something by default. So,"
+  ],
+  [
+   1105.7,
+   "let's play this."
+  ],
+  [
+   1108.9,
+   "[music]"
+  ],
+  [
+   1110.6,
+   "Now, I can add additional notes here."
+  ],
+  [
+   1112.6,
+   "So, for example, let's add a few more"
+  ],
+  [
+   1114.4,
+   "notes like this just as an example. And"
+  ],
+  [
+   1117.3,
+   "then let's press play."
+  ],
+  [
+   1120.7,
+   ">> [music]"
+  ],
+  [
+   1127.0,
+   ">> All right, so that works. But that's not"
+  ],
+  [
+   1128.8,
+   "the point of this prompt. I want to see"
+  ],
+  [
+   1130.6,
+   "if it can actually compose something by"
+  ],
+  [
+   1132.6,
+   "itself. So next, I asked it to by"
+  ],
+  [
+   1135.6,
+   "default show a powerful expressive 32"
+  ],
+  [
+   1138.0,
+   "bar piano opus rich in complexity"
+  ],
+  [
+   1140.7,
+   "capturing the final performance of a"
+  ],
+  [
+   1142.7,
+   "master pianist. Let's see what it gives"
+  ],
+  [
+   1145.4,
+   "us. And so afterwards, let's expand this"
+  ],
+  [
+   1148.2,
+   "and see what it composed. [music]"
+  ],
+  [
+   1154.8,
+   "[music]"
+  ],
+  [
+   1160.0,
+   "[music]"
+  ],
+  [
+   1174.4,
+   ">> [music]"
+  ],
+  [
+   1192.8,
+   "[music]"
+  ],
+  [
+   1200.6,
+   "[music]"
+  ],
+  [
+   1213.4,
+   ">> All right, I'm just going to pause it"
+  ],
+  [
+   1215.0,
+   "there. It doesn't sound too good. I"
+  ],
+  [
+   1216.9,
+   "guess there's a ton of dissonance in the"
+  ],
+  [
+   1219.0,
+   "track. It's not very harmonious. It"
+  ],
+  [
+   1221.5,
+   "sounds like the dude is dying or"
+  ],
+  [
+   1223.0,
+   "something. But let me know in the"
+  ],
+  [
+   1225.0,
+   "comments below. Does this sound like a"
+  ],
+  [
+   1226.7,
+   "powerful expressive piano opus capturing"
+  ],
+  [
+   1229.1,
+   "the final performance of a master"
+  ],
+  [
+   1231.0,
+   "pianist? Maybe this is actually good,"
+  ],
+  [
+   1232.8,
+   "but it's just a lot deeper than I can"
+  ],
+  [
+   1235.0,
+   "perceive. All right, here's another fun"
+  ],
+  [
+   1237.0,
+   "example. Let's get it to create infinite"
+  ],
+  [
+   1239.3,
+   "terrain maps using this plland simplex"
+  ],
+  [
+   1241.7,
+   "noise. Users can share seeds to recreate"
+  ],
+  [
+   1244.2,
+   "worlds. Toggle biomes, rivers,"
+  ],
+  [
+   1246.6,
+   "mountains, and climate simulation. Let's"
+  ],
+  [
+   1249.0,
+   "press generate and see what it gives us."
+  ],
+  [
+   1251.0,
+   "How cool is that? It just built this in"
+  ],
+  [
+   1253.1,
+   "one prompt. I didn't need to prompt it"
+  ],
+  [
+   1254.6,
+   "further. But here we have this infinite"
+  ],
+  [
+   1257.2,
+   "map which we can play around with. So"
+  ],
+  [
+   1259.8,
+   "here's just one seed. I can shuffle the"
+  ],
+  [
+   1262.0,
+   "seed for it to generate a completely"
+  ],
+  [
+   1264.2,
+   "different map. In fact, let me full"
+  ],
+  [
+   1265.8,
+   "screen this first and let's play with"
+  ],
+  [
+   1267.5,
+   "the settings. So here is one seed"
+  ],
+  [
+   1269.7,
+   "number. I can set this to another random"
+  ],
+  [
+   1272.2,
+   "seed and it would generate a completely"
+  ],
+  [
+   1274.1,
+   "different map for me. Very cool. And"
+  ],
+  [
+   1276.1,
+   "then let's adjust these toggles. So"
+  ],
+  [
+   1278.1,
+   "let's turn off biomes. And here's what"
+  ],
+  [
+   1280.3,
+   "we get. Let's turn off rivers. So, that"
+  ],
+  [
+   1283.0,
+   "removes the rivers. Let's turn off the"
+  ],
+  [
+   1284.6,
+   "mountains, which gives us that. And then"
+  ],
+  [
+   1286.6,
+   "let's turn off climate. Not sure what"
+  ],
+  [
+   1288.6,
+   "that does. So, I can probably prompt it"
+  ],
+  [
+   1290.5,
+   "further to fix some of those issues, but"
+  ],
+  [
+   1293.0,
+   "there you go. Here's an infinite map"
+  ],
+  [
+   1295.1,
+   "creator that it made with just one"
+  ],
+  [
+   1297.3,
+   "prompt. I can also use my mouse to zoom"
+  ],
+  [
+   1299.7,
+   "in and out. Really cool. All right."
+  ],
+  [
+   1301.8,
+   "Next, let's also see if it can code up"
+  ],
+  [
+   1304.0,
+   "some games. So, I'm going to get it to"
+  ],
+  [
+   1306.1,
+   "create a 2D platformer game similar to"
+  ],
+  [
+   1308.4,
+   "Super Mario. Make it look amazing. put"
+  ],
+  [
+   1311.2,
+   "everything in a standalone HTML file."
+  ],
+  [
+   1313.4,
+   "Use publicly available assets, models,"
+  ],
+  [
+   1315.8,
+   "and effects for the game. All right, so"
+  ],
+  [
+   1318.2,
+   "it gave me this in just one prompt. I"
+  ],
+  [
+   1320.7,
+   "actually don't even need to prompt it"
+  ],
+  [
+   1322.6,
+   "further. And it added some really cool"
+  ],
+  [
+   1324.2,
+   "features like this parallax background,"
+  ],
+  [
+   1326.3,
+   "a dynamic sky gradient, procedurally"
+  ],
+  [
+   1328.6,
+   "drawn character, plus particle effects"
+  ],
+  [
+   1330.7,
+   "everywhere, smooth physics, two enemy"
+  ],
+  [
+   1333.0,
+   "types, bouncing slimes, and flying bats"
+  ],
+  [
+   1335.4,
+   "with wing animations, stomping"
+  ],
+  [
+   1337.3,
+   "mechanics. I'll try to stomp on some"
+  ],
+  [
+   1339.0,
+   "enemies when I play the game. So you can"
+  ],
+  [
+   1340.8,
+   "see what this looks like. It even has"
+  ],
+  [
+   1342.2,
+   "coin collection. It has a live system."
+  ],
+  [
+   1344.6,
+   "Infinite procedurally generated levels."
+  ],
+  [
+   1347.3,
+   "Wow. And it did all of this in just one"
+  ],
+  [
+   1349.8,
+   "prompt. Okay, I didn't need to prompt it"
+  ],
+  [
+   1351.6,
+   "further. So let's press on start game."
+  ],
+  [
+   1353.8,
+   "And here is my character with a cape."
+  ],
+  [
+   1355.7,
+   "Let's collect some coins. So the coin"
+  ],
+  [
+   1357.8,
+   "collection works. And let's try to stomp"
+  ],
+  [
+   1359.8,
+   "a character. So that also works. Let me"
+  ],
+  [
+   1362.4,
+   "try to stomp some additional characters."
+  ],
+  [
+   1364.8,
+   "All right. Now next, let me try to jump"
+  ],
+  [
+   1367.4,
+   "across this. So that also works. Now, if"
+  ],
+  [
+   1370.5,
+   "I fall down, then I die and I lose a"
+  ],
+  [
+   1372.8,
+   "life up here. There you go. Here is a 2D"
+  ],
+  [
+   1376.2,
+   "platformer game which it just created in"
+  ],
+  [
+   1379.1,
+   "one prompt. It includes multiple enemies"
+  ],
+  [
+   1381.3,
+   "and infinite levels and everything"
+  ],
+  [
+   1383.8,
+   "works. It keeps track of my lives. It"
+  ],
+  [
+   1386.1,
+   "keeps track of the coins that I get. And"
+  ],
+  [
+   1387.9,
+   "you know, even the background looks"
+  ],
+  [
+   1389.4,
+   "pretty cool with this parallax effect."
+  ],
+  [
+   1391.4,
+   "Now, of course, I can prompt it further"
+  ],
+  [
+   1393.0,
+   "to make the visuals even better to add"
+  ],
+  [
+   1395.5,
+   "even more complexity to the game. But as"
+  ],
+  [
+   1397.8,
+   "you can see from just one prompt, this"
+  ],
+  [
+   1399.4,
+   "is already extremely good. This is"
+  ],
+  [
+   1401.9,
+   "definitely one of the best models out"
+  ],
+  [
+   1403.8,
+   "there in terms of agentic coding. Now,"
+  ],
+  [
+   1405.9,
+   "instead of coding up cool stuff, this"
+  ],
+  [
+   1407.8,
+   "can also help you with everyday tasks"
+  ],
+  [
+   1409.5,
+   "and help you do deep research. So, for"
+  ],
+  [
+   1411.5,
+   "example, let's give it this pretty"
+  ],
+  [
+   1413.3,
+   "tricky medical prompt. Analyze the"
+  ],
+  [
+   1416.0,
+   "molecular pathology of distrophen loss"
+  ],
+  [
+   1419.4,
+   "in this molecular distrophe. Compare"
+  ],
+  [
+   1422.1,
+   "therapies and evaluate long-term"
+  ],
+  [
+   1424.4,
+   "functional outcomes from recent trials."
+  ],
+  [
+   1426.6,
+   "include nice tables and charts. And"
+  ],
+  [
+   1429.0,
+   "here's what I got just from the chat"
+  ],
+  [
+   1430.7,
+   "feature. So, it's very concise and"
+  ],
+  [
+   1432.9,
+   "straightforward. Here is the molecular"
+  ],
+  [
+   1435.4,
+   "pathology of this distroofen loss. Here"
+  ],
+  [
+   1438.2,
+   "is the mechanism of everything. And then"
+  ],
+  [
+   1440.2,
+   "here, it gives me a nice table of the"
+  ],
+  [
+   1441.8,
+   "molecular consequences of this. It's"
+  ],
+  [
+   1444.3,
+   "jam-packed with information. Next, it"
+  ],
+  [
+   1446.3,
+   "gives me a comparative analysis of"
+  ],
+  [
+   1448.4,
+   "therapies. And it even gave me this nice"
+  ],
+  [
+   1451.4,
+   "flowchart which I can move around. And"
+  ],
+  [
+   1454.0,
+   "then here's a comparison of all these"
+  ],
+  [
+   1456.1,
+   "therapeutic modalities. It's really"
+  ],
+  [
+   1458.6,
+   "thorough and jam-packed with"
+  ],
+  [
+   1460.5,
+   "information. All right. And then"
+  ],
+  [
+   1461.9,
+   "afterwards, here is long-term functional"
+  ],
+  [
+   1464.6,
+   "outcomes. And then here is some more"
+  ],
+  [
+   1466.8,
+   "data on some recent trials. Now, here's"
+  ],
+  [
+   1469.5,
+   "another chart, but it looks like it"
+  ],
+  [
+   1471.2,
+   "couldn't really code this up, so it just"
+  ],
+  [
+   1473.3,
+   "decided to give me this chart, but in"
+  ],
+  [
+   1475.5,
+   "raw text format, like this, which is"
+  ],
+  [
+   1477.7,
+   "pretty cute. And then afterwards, it"
+  ],
+  [
+   1479.2,
+   "gives me a summary of the outcomes of"
+  ],
+  [
+   1481.2,
+   "all these recent trials. And then here's"
+  ],
+  [
+   1483.3,
+   "a conclusion and future outlook. So,"
+  ],
+  [
+   1485.4,
+   "it's also great at handling like science"
+  ],
+  [
+   1487.1,
+   "and research related prompts as I'll"
+  ],
+  [
+   1489.4,
+   "show you in a second from some"
+  ],
+  [
+   1490.6,
+   "benchmarks. All right, final prompt."
+  ],
+  [
+   1492.6,
+   "This is just a fun trick prompt that"
+  ],
+  [
+   1494.3,
+   "even trips up GPT. So, the prompt is I"
+  ],
+  [
+   1497.1,
+   "need to wash my car. The nearest car"
+  ],
+  [
+   1498.7,
+   "wash is 50 m from my house. Should I"
+  ],
+  [
+   1501.0,
+   "just walk or drive there? And you know,"
+  ],
+  [
+   1502.6,
+   "the funny thing is for chat GPT, it"
+  ],
+  [
+   1505.2,
+   "actually told me to just walk there."
+  ],
+  [
+   1507.1,
+   "But, of course, the answer is I should"
+  ],
+  [
+   1508.7,
+   "drive there because I need to wash the"
+  ],
+  [
+   1510.4,
+   "damn car. But if I plug this into GLM5,"
+  ],
+  [
+   1513.8,
+   "it was able to answer this correctly. It"
+  ],
+  [
+   1516.0,
+   "says, \"You should drive. The primary"
+  ],
+  [
+   1517.8,
+   "goal is to wash the car. If you walk,"
+  ],
+  [
+   1519.7,
+   "your car remains dirty in the driveway."
+  ],
+  [
+   1521.8,
+   "The car needs to be present to be"
+  ],
+  [
+   1523.6,
+   "washed.\" So, that sums up some of my"
+  ],
+  [
+   1525.7,
+   "quick tests with GLM5. As you can see,"
+  ],
+  [
+   1528.5,
+   "this is an incredibly powerful and"
+  ],
+  [
+   1530.6,
+   "capable model, and GLM has always been"
+  ],
+  [
+   1532.9,
+   "my long-term favorite open- source"
+  ],
+  [
+   1534.6,
+   "model. It's the one with the least"
+  ],
+  [
+   1536.3,
+   "amount of errors. It usually just gets"
+  ],
+  [
+   1538.6,
+   "everything correct in one or two"
+  ],
+  [
+   1540.3,
+   "prompts. Next, let's go over its specs."
+  ],
+  [
+   1542.7,
+   "So, compared to the previous version,"
+  ],
+  [
+   1545.4,
+   "GLM 4.5, GLM5 is actually a lot larger."
+  ],
+  [
+   1549.3,
+   "So, they increased the parameter count"
+  ],
+  [
+   1551.1,
+   "from 355 to 744 billion parameters. So,"
+  ],
+  [
+   1556.1,
+   "it's more than double the size. Now,"
+  ],
+  [
+   1558.2,
+   "this is a mixture of experts models. So,"
+  ],
+  [
+   1560.2,
+   "think of it as like a team of agents"
+  ],
+  [
+   1562.1,
+   "working together at once. So when you"
+  ],
+  [
+   1564.2,
+   "use it at any given time only 40 billion"
+  ],
+  [
+   1567.0,
+   "parameters of these 744 billion"
+  ],
+  [
+   1569.8,
+   "parameters are actually active and used."
+  ],
+  [
+   1572.5,
+   "So even though it's huge this is very"
+  ],
+  [
+   1574.4,
+   "efficient. Now here it says they also"
+  ],
+  [
+   1576.5,
+   "integrated this deepseek sparse"
+  ],
+  [
+   1578.6,
+   "attention mechanism which was introduced"
+  ],
+  [
+   1581.0,
+   "by deepseek and this lets it handle"
+  ],
+  [
+   1583.2,
+   "really long prompts or documents without"
+  ],
+  [
+   1585.7,
+   "needing as much computing power. Note"
+  ],
+  [
+   1587.7,
+   "that the context window of GLM5 is"
+  ],
+  [
+   1591.0,
+   "200,000 tokens. And this is like how"
+  ],
+  [
+   1593.6,
+   "much information you can fit into your"
+  ],
+  [
+   1595.2,
+   "prompt at once. 200,000 tokens is"
+  ],
+  [
+   1597.5,
+   "roughly 150,000 words. Note that this is"
+  ],
+  [
+   1600.6,
+   "the same context window as Claude Opus,"
+  ],
+  [
+   1603.5,
+   "but this isn't the largest context"
+  ],
+  [
+   1605.3,
+   "window out there. For example, Gemini 3"
+  ],
+  [
+   1607.4,
+   "Pro has a 1 million token context"
+  ],
+  [
+   1610.0,
+   "window. That means you can fit like"
+  ],
+  [
+   1611.7,
+   "around 700,000 words into the prompt."
+  ],
+  [
+   1614.0,
+   "whereas GLM5 you can only fit like"
+  ],
+  [
+   1616.6,
+   "150,000 words. Now, similar to Deepseek,"
+  ],
+  [
+   1619.4,
+   "in addition to just training the models,"
+  ],
+  [
+   1622.2,
+   "they've also added reinforcement"
+  ],
+  [
+   1624.2,
+   "learning after this initial training"
+  ],
+  [
+   1626.0,
+   "stage to get even better. Right? This is"
+  ],
+  [
+   1628.9,
+   "basically learning from feedback to"
+  ],
+  [
+   1631.0,
+   "improve its answers even more. However,"
+  ],
+  [
+   1633.4,
+   "this reinforcement learning training is"
+  ],
+  [
+   1635.4,
+   "quite inefficient. So, they also"
+  ],
+  [
+   1637.0,
+   "developed a new system called Slime,"
+  ],
+  [
+   1639.0,
+   "which basically speeds up reinforcement"
+  ],
+  [
+   1641.0,
+   "learning training so it can improve"
+  ],
+  [
+   1642.8,
+   "faster. so it can improve even faster."
+  ],
+  [
+   1645.4,
+   "Next, let's move on to its performance"
+  ],
+  [
+   1647.1,
+   "benchmarks. So, here are some of the top"
+  ],
+  [
+   1649.3,
+   "the most widely used benchmarks to rank"
+  ],
+  [
+   1652.0,
+   "LLMs. And as you can see, GLM5, which is"
+  ],
+  [
+   1655.0,
+   "the blue bar, is pretty much on par with"
+  ],
+  [
+   1657.8,
+   "the top closed models out there. So,"
+  ],
+  [
+   1660.0,
+   "humanity's last exam tests NEI's ability"
+  ],
+  [
+   1662.7,
+   "to answer questions from some really"
+  ],
+  [
+   1664.6,
+   "obscure scientific domains. These are"
+  ],
+  [
+   1667.2,
+   "questions that most people don't know"
+  ],
+  [
+   1668.8,
+   "the answer to, but as you can see, GLM5"
+  ],
+  [
+   1671.4,
+   "even outperforms the leading closed"
+  ],
+  [
+   1674.0,
+   "models out there. And then for SWEBench,"
+  ],
+  [
+   1676.6,
+   "verified and multilingual, and terminal"
+  ],
+  [
+   1678.7,
+   "bench, this basically test an AI's"
+  ],
+  [
+   1680.9,
+   "ability to do a gentic coding. And as"
+  ],
+  [
+   1683.2,
+   "you can see, GLM5 performs pretty much"
+  ],
+  [
+   1685.8,
+   "on par with the top closed models out"
+  ],
+  [
+   1687.9,
+   "there. And then here are some other"
+  ],
+  [
+   1689.4,
+   "benchmarks for your reference. And then"
+  ],
+  [
+   1690.8,
+   "browse comp is a benchmark that tests an"
+  ],
+  [
+   1692.9,
+   "AI's ability to browse the web. And as"
+  ],
+  [
+   1695.4,
+   "you can see, it outperforms the rest of"
+  ],
+  [
+   1697.1,
+   "the models by quite a large margin. Here"
+  ],
+  [
+   1699.5,
+   "we're comparing GLM5 head-to-head with"
+  ],
+  [
+   1702.1,
+   "Claude Opus 4.5. And as you can see, for"
+  ],
+  [
+   1704.9,
+   "most of these tasks, it's pretty much on"
+  ],
+  [
+   1706.5,
+   "par with Claude Opus. Here's another"
+  ],
+  [
+   1708.6,
+   "really cool benchmark called Vending"
+  ],
+  [
+   1710.5,
+   "Bench 2. This is a benchmark used to"
+  ],
+  [
+   1712.8,
+   "measure how effectively an AI model can"
+  ],
+  [
+   1715.3,
+   "run in a simulated vending machine"
+  ],
+  [
+   1717.4,
+   "business over a long period of time, up"
+  ],
+  [
+   1720.0,
+   "to a year. So, this tests how good an AI"
+  ],
+  [
+   1722.4,
+   "is at like running and operating a"
+  ],
+  [
+   1724.3,
+   "business. It's given a balance, usually"
+  ],
+  [
+   1726.6,
+   "like $500, and it needs to make as much"
+  ],
+  [
+   1729.5,
+   "money as possible by performing all the"
+  ],
+  [
+   1731.8,
+   "tasks required to run a business,"
+  ],
+  [
+   1733.4,
+   "including like managing inventory,"
+  ],
+  [
+   1735.3,
+   "ordering products, pricing strategy,"
+  ],
+  [
+   1737.3,
+   "financial management, and of course, a"
+  ],
+  [
+   1738.9,
+   "ton of other business problem solving"
+  ],
+  [
+   1740.6,
+   "and decision-making. But, as you can"
+  ],
+  [
+   1742.2,
+   "see, GLM5 even beats GBT, and it's"
+  ],
+  [
+   1745.6,
+   "almost as good as Opus and Gemini 3 Pro."
+  ],
+  [
+   1748.9,
+   "And then here are some other benchmarks"
+  ],
+  [
+   1750.6,
+   "for your reference. If you compare this"
+  ],
+  [
+   1752.2,
+   "with the other leading open- source"
+  ],
+  [
+   1754.2,
+   "models out there, including Kim K 2.5,"
+  ],
+  [
+   1757.0,
+   "it's not even close. Like for most of"
+  ],
+  [
+   1758.8,
+   "these benchmarks, GLM5 just performs way"
+  ],
+  [
+   1761.7,
+   "better than Kim K 2.5, which by the way"
+  ],
+  [
+   1764.1,
+   "only came out, I think like 2 weeks ago."
+  ],
+  [
+   1766.1,
+   "So I hope you can feel the acceleration."
+  ],
+  [
+   1768.2,
+   "Now those are just some of their"
+  ],
+  [
+   1769.6,
+   "self-reported benchmarks. Let's look at"
+  ],
+  [
+   1771.5,
+   "how this ranks in a third-party"
+  ],
+  [
+   1773.3,
+   "leaderboard called Artificial Analysis."
+  ],
+  [
+   1775.6,
+   "So here you can see that indeed GLM is"
+  ],
+  [
+   1778.8,
+   "currently the top open- source model out"
+  ],
+  [
+   1781.0,
+   "there beating Kim K 2.5 and it's almost"
+  ],
+  [
+   1784.1,
+   "as good as GPT 5.2 extra high as well as"
+  ],
+  [
+   1788.0,
+   "Claude Opus 4.6. It's only like three"
+  ],
+  [
+   1791.1,
+   "points away and it even beats Gemini 3"
+  ],
+  [
+   1793.2,
+   "Pro high. So this is incredibly"
+  ],
+  [
+   1795.4,
+   "impressive for an open- source model."
+  ],
+  [
+   1797.4,
+   "Now what I find is even more attractive"
+  ],
+  [
+   1799.8,
+   "is the price. So with that level of"
+  ],
+  [
+   1802.2,
+   "intelligence, it's actually insanely"
+  ],
+  [
+   1804.5,
+   "cheap. Notice that Gemini is over three"
+  ],
+  [
+   1806.9,
+   "times more expensive. Same with GPT. Gro"
+  ],
+  [
+   1809.9,
+   "4 is even more expensive and Claude Opus"
+  ],
+  [
+   1812.3,
+   "will just make you broke. So, I mean, in"
+  ],
+  [
+   1814.2,
+   "terms of efficiency, GLM5 is the best"
+  ],
+  [
+   1817.0,
+   "bang for your buck. And you know, this"
+  ],
+  [
+   1818.9,
+   "is actually the best feature of GLM5"
+  ],
+  [
+   1822.0,
+   "that I haven't heard anyone talk about"
+  ],
+  [
+   1824.1,
+   "yet. It has by far the lowest"
+  ],
+  [
+   1826.5,
+   "hallucination rate out of all the models"
+  ],
+  [
+   1828.7,
+   "out there. So, here is the artificial"
+  ],
+  [
+   1831.2,
+   "analysis omniscience hallucination rate."
+  ],
+  [
+   1833.8,
+   "And the lower the score, the better."
+  ],
+  [
+   1835.5,
+   "This means it hallucinates less. So, as"
+  ],
+  [
+   1837.8,
+   "you can see, GLM5 out of all these"
+  ],
+  [
+   1840.0,
+   "models has by far the lowest"
+  ],
+  [
+   1842.1,
+   "hallucination rate. You can see like GPT"
+  ],
+  [
+   1844.4,
+   "5.2 or Claude Opus is like more than"
+  ],
+  [
+   1847.4,
+   "double this amount, which means it"
+  ],
+  [
+   1849.5,
+   "hallucinates a lot more. Now, note that"
+  ],
+  [
+   1851.7,
+   "this 34% means it got 34% of the answers"
+  ],
+  [
+   1855.8,
+   "wrong on this benchmark. This doesn't"
+  ],
+  [
+   1857.8,
+   "mean that it hallucinates 34% of the"
+  ],
+  [
+   1860.3,
+   "time when you use it. So I think this is"
+  ],
+  [
+   1862.4,
+   "actually the most powerful feature of"
+  ],
+  [
+   1864.4,
+   "GLM5. This is especially useful if you"
+  ],
+  [
+   1866.9,
+   "need to deal with very factually"
+  ],
+  [
+   1869.0,
+   "accurate information like for law or"
+  ],
+  [
+   1871.0,
+   "medical research. All right, finally"
+  ],
+  [
+   1872.7,
+   "let's go over where you can use this."
+  ],
+  [
+   1874.6,
+   "Like I said, GLM5 is currently available"
+  ],
+  [
+   1877.1,
+   "for you to try for free on ZI's chat"
+  ],
+  [
+   1880.3,
+   "platform. And of course, they've already"
+  ],
+  [
+   1882.2,
+   "open sourced this. So if you click on"
+  ],
+  [
+   1883.6,
+   "hugging face, the models are already"
+  ],
+  [
+   1885.7,
+   "out. However, note that this is like 1.5"
+  ],
+  [
+   1888.5,
+   "terb in size. So, no, you're not going"
+  ],
+  [
+   1890.9,
+   "to be able to run this on consumer"
+  ],
+  [
+   1892.6,
+   "hardware, but it's mostly for"
+  ],
+  [
+   1894.3,
+   "enterprises who really care about data"
+  ],
+  [
+   1896.9,
+   "security and privacy and running an AI"
+  ],
+  [
+   1899.8,
+   "locally on prim. This is especially"
+  ],
+  [
+   1902.3,
+   "important because if you use any closed"
+  ],
+  [
+   1904.4,
+   "proprietary model like GPT or claude or"
+  ],
+  [
+   1907.5,
+   "whatever, all your chats are sent to"
+  ],
+  [
+   1909.6,
+   "their servers. So, they potentially have"
+  ],
+  [
+   1911.4,
+   "access to all your information. And"
+  ],
+  [
+   1913.4,
+   "that's the power of open source is that"
+  ],
+  [
+   1915.6,
+   "you can run it privately and locally."
+  ],
+  [
+   1918.0,
+   "Now if you can run this and this is of"
+  ],
+  [
+   1920.1,
+   "interest to you then on their GitHub it"
+  ],
+  [
+   1922.2,
+   "contains all the instructions on how to"
+  ],
+  [
+   1924.2,
+   "download and run this locally. Now in"
+  ],
+  [
+   1926.4,
+   "addition to this you can also just"
+  ],
+  [
+   1928.8,
+   "subscribe to use GLM through their own"
+  ],
+  [
+   1931.7,
+   "API and this is actually insanely cheap."
+  ],
+  [
+   1934.5,
+   "The cheapest plan is like only 27 bucks"
+  ],
+  [
+   1937.0,
+   "per quarter. So that's like just 9 bucks"
+  ],
+  [
+   1939.6,
+   "a month which is way cheaper than"
+  ],
+  [
+   1941.7,
+   "Claude. Now note that for API usage"
+  ],
+  [
+   1944.6,
+   "currently they are rolling this out"
+  ],
+  [
+   1946.5,
+   "gradually to coding plan subscribers but"
+  ],
+  [
+   1949.2,
+   "afterwards you would be able to use this"
+  ],
+  [
+   1951.1,
+   "in all these coding agents including"
+  ],
+  [
+   1953.4,
+   "claude code. For those of you who aren't"
+  ],
+  [
+   1955.4,
+   "aware you don't actually need to use"
+  ],
+  [
+   1957.0,
+   "claude in claude code. You can switch to"
+  ],
+  [
+   1959.2,
+   "a much cheaper model and then this also"
+  ],
+  [
+   1961.3,
+   "supports openclaw as well which is like"
+  ],
+  [
+   1963.4,
+   "an agent that runs 24/7 on your"
+  ],
+  [
+   1965.6,
+   "computer. If you're not familiar with"
+  ],
+  [
+   1967.4,
+   "openclaw see this video. Anyways, that"
+  ],
+  [
+   1969.8,
+   "sums up my review on GLM5. This is"
+  ],
+  [
+   1973.1,
+   "currently my favorite open- source"
+  ],
+  [
+   1974.7,
+   "model. It's just so good at coding"
+  ],
+  [
+   1976.5,
+   "things with the least amount of errors."
+  ],
+  [
+   1978.2,
+   "Plus, it has the lowest hallucination"
+  ],
+  [
+   1980.2,
+   "rate out of all the other models. And I"
+  ],
+  [
+   1982.6,
+   "personally use GLM in Claude Code and"
+  ],
+  [
+   1985.0,
+   "OpenClaw myself. Anyways, let me know"
+  ],
+  [
+   1987.0,
+   "what you think of this. If you've had a"
+  ],
+  [
+   1988.8,
+   "chance to play around with GLM5"
+  ],
+  [
+   1990.6,
+   "yourself, what's the vibe that you got"
+  ],
+  [
+   1992.2,
+   "from it so far? As always, I will be on"
+  ],
+  [
+   1995.0,
+   "the lookout for the top AI news and"
+  ],
+  [
+   1997.6,
+   "tools to share with you. So, if you"
+  ],
+  [
+   1999.5,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   2001.5,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   2003.6,
+   "more content. Also, there's just so much"
+  ],
+  [
+   2006.2,
+   "happening in the world of AI every week."
+  ],
+  [
+   2008.1,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   2010.6,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   2012.6,
+   "uptodate with all that's going on in AI,"
+  ],
+  [
+   2015.6,
+   "be sure to subscribe to my free weekly"
+  ],
+  [
+   2018.2,
+   "newsletter. The link to that will be in"
+  ],
+  [
+   2020.0,
+   "the description below. Thanks for"
+  ],
+  [
+   2021.7,
+   "watching and I'll see you in the next"
+  ],
+  [
+   2023.6,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "GLM 5",
@@ -105,17 +3654,17 @@
    "start": 0,
    "end": 47,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a new number one open-source model. This is incredibly intelligent and performant, and it's as good as the top closed models out there. So, in this video, I'm going to go over all the cool things you can do with it, and I'm going to show you how to use it. Plus, we're going to go over its specs and performance benchmarks. Let's jump right in. Thanks to HubSpot for sponsoring this video. The model is called GLM5 by Z AI, and this is currently the best open- source model you can use right now. Best of all, it's free for you to try out. So, simply go to Z.AI and you'll see this chat interface just like Gemini and ChatgPT. And then at the top here, you should be able to access the latest GLM5. Let's jump right in with some demos. The really cool thing is it also has this agent capability which can"
   },
   {
    "name": "Also see my Kimi K2.5 review",
    "links": [
     "https://youtu.be/F-ANHe_hr9w"
    ],
-   "start": null,
-   "end": null,
+   "start": 1966,
+   "end": 2024,
    "chapter_matched": false,
-   "excerpt": ""
+   "excerpt": "Anyways, that sums up my review on GLM5. This is currently my favorite open- source model. It's just so good at coding things with the least amount of errors. Plus, it has the lowest hallucination rate out of all the other models. And I personally use GLM in Claude Code and OpenClaw myself. Anyways, let me know what you think of this. If you've had a chance to play around with GLM5 yourself, what's the vibe that you got from it so far? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week. I can't possibly cover everything on my YouTube channel. So, to really stay uptodate with all that's going on in AI, be sure to subscribe to my free weekly newsletter. The link to that will be in the description below. Thanks for watching and I'll see you in the next one."
   }
  ]
 }
