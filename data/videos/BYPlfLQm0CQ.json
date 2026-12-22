@@ -99,8 +99,4385 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/BYPlfLQm0CQ/hqdefault.jpg",
  "view_count": 91575,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.0,
+   "AI never sleeps and this week has been"
+  ],
+  [
+   3.8,
+   "absolutely insane. We have not one, not"
+  ],
+  [
+   7.7,
+   "two, but four new voice AIs that are"
+  ],
+  [
+   10.6,
+   "incredibly powerful. Some of these can"
+  ],
+  [
+   12.6,
+   "instantly clone your voice and others"
+  ],
+  [
+   14.8,
+   "can even run real-time on just a CPU."
+  ],
+  [
+   17.7,
+   "This AI makes super realistic videos of"
+  ],
+  [
+   20.3,
+   "people talking. Like it's really hard to"
+  ],
+  [
+   22.3,
+   "tell that this was made with AI. We have"
+  ],
+  [
+   24.9,
+   "a new real-time interactive world"
+  ],
+  [
+   26.9,
+   "generator which you can run offline and"
+  ],
+  [
+   29.2,
+   "the latency is super low. This AI can"
+  ],
+  [
+   31.5,
+   "create a 4D scene from a single video."
+  ],
+  [
+   34.2,
+   "We have another AI that can generate"
+  ],
+  [
+   35.9,
+   "very realistic and smooth human"
+  ],
+  [
+   38.0,
+   "movements. This AI is crazy. It can"
+  ],
+  [
+   40.6,
+   "transfer anything from a reference video"
+  ],
+  [
+   42.8,
+   "over to a new video including VFX or"
+  ],
+  [
+   45.6,
+   "camera control, characters and more."
+  ],
+  [
+   48.2,
+   "This AI can turn an image into a 3D"
+  ],
+  [
+   50.4,
+   "scene which you can edit further in"
+  ],
+  [
+   52.2,
+   "Blender. We have a new AI that's"
+  ],
+  [
+   54.0,
+   "extremely good at masking and segmenting"
+  ],
+  [
+   56.6,
+   "things in a video and a lot more. So"
+  ],
+  [
+   59.1,
+   "let's jump right in. First up, this AI"
+  ],
+  [
+   61.7,
+   "is really useful. It's called Vega which"
+  ],
+  [
+   64.1,
+   "stands for vision as inverse graphics"
+  ],
+  [
+   66.4,
+   "agent and this can basically take a"
+  ],
+  [
+   68.3,
+   "picture and recreate it as a 3D scene"
+  ],
+  [
+   70.9,
+   "that can be edited in Blender. This is"
+  ],
+  [
+   73.4,
+   "basically an AI agent that can"
+  ],
+  [
+   75.0,
+   "autonomously do multiple tasks for you."
+  ],
+  [
+   77.5,
+   "So for example, you can take this image"
+  ],
+  [
+   80.0,
+   "and then prompt the agent to generate an"
+  ],
+  [
+   82.4,
+   "interactive 3D version of this and then"
+  ],
+  [
+   84.6,
+   "throw a ball into it. This agent would"
+  ],
+  [
+   87.0,
+   "then proceed to reconstruct this 3D"
+  ],
+  [
+   89.2,
+   "scene in Blender and here's what you"
+  ],
+  [
+   91.5,
+   "get. By the way, it looks really similar"
+  ],
+  [
+   93.9,
+   "to the painting which is very"
+  ],
+  [
+   95.6,
+   "impressive. And then afterwards, you can"
+  ],
+  [
+   97.9,
+   "throw a ball at the scene like this."
+  ],
+  [
+   100.2,
+   "Super cool. Or here's another example"
+  ],
+  [
+   102.2,
+   "where we can input this photo and it can"
+  ],
+  [
+   104.6,
+   "reconstruct it very well. And then here"
+  ],
+  [
+   106.9,
+   "are some other examples. It's also"
+  ],
+  [
+   109.1,
+   "really good at handling even reflective"
+  ],
+  [
+   111.1,
+   "materials and if you throw a ball at the"
+  ],
+  [
+   113.2,
+   "mirror, it also knows to smash it like"
+  ],
+  [
+   115.2,
+   "this. It also understands how each"
+  ],
+  [
+   118.0,
+   "individual object should move and what"
+  ],
+  [
+   120.1,
+   "would happen if you messed around with"
+  ],
+  [
+   121.8,
+   "it like this. Super cool. Now if you"
+  ],
+  [
+   124.3,
+   "compare Vega with other AI Blender"
+  ],
+  [
+   127.2,
+   "agents, you can see that Vega on average"
+  ],
+  [
+   129.8,
+   "gets the best score. And then here are"
+  ],
+  [
+   131.5,
+   "some other benchmarks for your"
+  ],
+  [
+   132.8,
+   "reference. The awesome thing is if you"
+  ],
+  [
+   134.7,
+   "scroll up to the top of the page, they"
+  ],
+  [
+   136.2,
+   "have released a GitHub repo and here it"
+  ],
+  [
+   138.6,
+   "contains all the instructions on how to"
+  ],
+  [
+   140.6,
+   "download and run this locally on your"
+  ],
+  [
+   142.8,
+   "computer. Note that here you do need to"
+  ],
+  [
+   145.3,
+   "have a CUDA GPU. Anyways, if you're"
+  ],
+  [
+   147.9,
+   "interested in reading further, I'll link"
+  ],
+  [
+   149.7,
+   "to this main page in the description"
+  ],
+  [
+   151.4,
+   "below. Next up, this AI is super useful."
+  ],
+  [
+   154.7,
+   "It's called Video Mama, a pretty fun"
+  ],
+  [
+   156.8,
+   "name, and this can basically separate"
+  ],
+  [
+   159.0,
+   "objects from the background in videos."
+  ],
+  [
+   161.6,
+   "So here's how it works. You would input"
+  ],
+  [
+   163.8,
+   "your video and then input a rough"
+  ],
+  [
+   166.0,
+   "outline or mask of the object you want"
+  ],
+  [
+   168.1,
+   "to separate and this AI would basically"
+  ],
+  [
+   170.5,
+   "output a very precise outline of this"
+  ],
+  [
+   174.0,
+   "object with a transparent background. So"
+  ],
+  [
+   176.3,
+   "here you can see it added to a green"
+  ],
+  [
+   177.9,
+   "screen, but you can also turn this into"
+  ],
+  [
+   180.1,
+   "an alpha channel like this. Notice that"
+  ],
+  [
+   182.4,
+   "this video is really tricky because her"
+  ],
+  [
+   184.5,
+   "hair is flying all over the place and"
+  ],
+  [
+   186.8,
+   "this type of hair is just extremely hard"
+  ],
+  [
+   189.4,
+   "to segment accurately especially in a"
+  ],
+  [
+   192.1,
+   "fast-moving video like this. But as you"
+  ],
+  [
+   194.0,
+   "can see, Video Mama is able to handle"
+  ],
+  [
+   196.0,
+   "this very well. Here's another super"
+  ],
+  [
+   198.2,
+   "challenging example where let's say we"
+  ],
+  [
+   200.1,
+   "have this reference video and we want to"
+  ],
+  [
+   202.8,
+   "segment the leaves only. So we can just"
+  ],
+  [
+   205.8,
+   "input a very rough outline like this and"
+  ],
+  [
+   208.2,
+   "it would proceed to segment these leaves"
+  ],
+  [
+   210.6,
+   "very accurately. It's able to mask all"
+  ],
+  [
+   213.2,
+   "these details. And then here is the"
+  ],
+  [
+   215.3,
+   "alpha channel for your reference as"
+  ],
+  [
+   217.0,
+   "well. Very impressive. Here's yet"
+  ],
+  [
+   219.1,
+   "another insanely hard example with this"
+  ],
+  [
+   222.2,
+   "dandelion and any like feathery texture"
+  ],
+  [
+   224.5,
+   "like this is just super hard to mask out"
+  ],
+  [
+   226.9,
+   "with traditional methods. But after"
+  ],
+  [
+   228.6,
+   "plugging it through this AI, look how"
+  ],
+  [
+   230.8,
+   "good the segmentation is. And then here"
+  ],
+  [
+   233.4,
+   "is the alpha channel for your reference."
+  ],
+  [
+   235.4,
+   "This is very impressive. Here are some"
+  ],
+  [
+   237.4,
+   "even harder examples of the cigarette"
+  ],
+  [
+   239.8,
+   "with smoke and it's still able to, you"
+  ],
+  [
+   242.8,
+   "know, segment the cigarette plus the"
+  ],
+  [
+   244.6,
+   "smoke very well. And then here's the"
+  ],
+  [
+   246.8,
+   "alpha channel. You can see it can also"
+  ],
+  [
+   248.8,
+   "do translucency where it's not just"
+  ],
+  [
+   250.6,
+   "completely black and white. Very"
+  ],
+  [
+   252.2,
+   "impressive. Here's another tricky"
+  ],
+  [
+   253.9,
+   "example with hair flying all over the"
+  ],
+  [
+   256.0,
+   "place. And if you look at some"
+  ],
+  [
+   257.4,
+   "quantitative results in terms of all"
+  ],
+  [
+   259.6,
+   "these different benchmark scores,"
+  ],
+  [
+   261.2,
+   "basically this new Video Mama performs"
+  ],
+  [
+   264.0,
+   "the best. The awesome thing is if you"
+  ],
+  [
+   266.0,
+   "scroll up to the top of the page,"
+  ],
+  [
+   267.3,
+   "they've already released the code to"
+  ],
+  [
+   269.5,
+   "this. So if you click on this GitHub"
+  ],
+  [
+   271.2,
+   "repo and you scroll down a bit, here it"
+  ],
+  [
+   273.3,
+   "contains all the instructions on how to"
+  ],
+  [
+   275.4,
+   "download and run this locally on your"
+  ],
+  [
+   277.5,
+   "computer. Plus they've also released the"
+  ],
+  [
+   279.8,
+   "code on how to generate your own"
+  ],
+  [
+   282.0,
+   "training data set and how to train it."
+  ],
+  [
+   284.4,
+   "If you're interested in reading further,"
+  ],
+  [
+   286.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   287.6,
+   "description below. Next up, this AI is"
+  ],
+  [
+   290.1,
+   "super powerful. This is called Light on"
+  ],
+  [
+   292.8,
+   "OCR and this is a super tiny 1 billion"
+  ],
+  [
+   296.0,
+   "parameter model that's incredibly good"
+  ],
+  [
+   298.7,
+   "at optical character recognition. In"
+  ],
+  [
+   300.7,
+   "other words, it can take a really"
+  ],
+  [
+   302.1,
+   "complicated image and parse all the text"
+  ],
+  [
+   304.4,
+   "from the image. Here are some examples."
+  ],
+  [
+   306.8,
+   "For example, here is a super complicated"
+  ],
+  [
+   309.4,
+   "table on the left with all these"
+  ],
+  [
+   311.2,
+   "different columns and items plus some"
+  ],
+  [
+   313.3,
+   "notes on the right plus a legend at the"
+  ],
+  [
+   315.6,
+   "bottom, but you can just plug this"
+  ],
+  [
+   318.1,
+   "entire screenshot into this OCR and it's"
+  ],
+  [
+   321.2,
+   "able to parse everything as you can see"
+  ],
+  [
+   323.7,
+   "here. And all these numbers are actually"
+  ],
+  [
+   326.0,
+   "accurate. Or here's another example"
+  ],
+  [
+   328.2,
+   "where you can just plug in a screenshot"
+  ],
+  [
+   330.7,
+   "of this paper and it can parse"
+  ],
+  [
+   332.8,
+   "everything into raw text on the right."
+  ],
+  [
+   335.5,
+   "Here's another example where we can take"
+  ],
+  [
+   337.1,
+   "a screenshot of this post and it's able"
+  ],
+  [
+   339.8,
+   "to parse it very nicely like this."
+  ],
+  [
+   342.4,
+   "However, note that it can't do emojis as"
+  ],
+  [
+   345.1,
+   "you can see here. Or you can also feed"
+  ],
+  [
+   347.2,
+   "it a scan of this book and it's able to"
+  ],
+  [
+   349.8,
+   "transcribe it very well. The crazy thing"
+  ],
+  [
+   352.5,
+   "is this is only like 1 billion"
+  ],
+  [
+   354.5,
+   "parameters so it's super lightweight."
+  ],
+  [
+   356.4,
+   "You can even run this on consumer grade"
+  ],
+  [
+   358.2,
+   "hardware and it's state of the art"
+  ],
+  [
+   360.5,
+   "across many different benchmarks"
+  ],
+  [
+   362.6,
+   "including handling archive papers or old"
+  ],
+  [
+   365.2,
+   "scans or tables. You can see it even"
+  ],
+  [
+   367.6,
+   "beats Deep Seek OCR which is way larger"
+  ],
+  [
+   370.8,
+   "plus Baidu's Paddle OCR, both of which"
+  ],
+  [
+   373.7,
+   "are state of the art, but this new Light"
+  ],
+  [
+   375.8,
+   "on OCR is even better at least according"
+  ],
+  [
+   378.5,
+   "to this table. Here's another chart"
+  ],
+  [
+   380.6,
+   "showing the performance of Light on OCR"
+  ],
+  [
+   382.8,
+   "versus the speed. And as you can see,"
+  ],
+  [
+   384.8,
+   "this is not only better but also way"
+  ],
+  [
+   387.4,
+   "faster than the other competitors. The"
+  ],
+  [
+   389.6,
+   "awesome thing is they've released"
+  ],
+  [
+   391.4,
+   "everything already. So here are the"
+  ],
+  [
+   393.5,
+   "links to all the models. If I just click"
+  ],
+  [
+   396.0,
+   "on this base one, the total size of"
+  ],
+  [
+   398.0,
+   "everything is only 2 gigabytes in size."
+  ],
+  [
+   400.3,
+   "So you can comfortably fit this within"
+  ],
+  [
+   402.2,
+   "like most consumer grade GPUs. Anyways,"
+  ],
+  [
+   404.7,
+   "if you're interested in reading further,"
+  ],
+  [
+   406.5,
+   "I'll link to this main announcement page"
+  ],
+  [
+   408.7,
+   "in the description below. Also this"
+  ],
+  [
+   410.8,
+   "week, Nvidia releases a real-time"
+  ],
+  [
+   413.6,
+   "conversational AI which you can talk to."
+  ],
+  [
+   416.4,
+   "Best of all, this is free and open"
+  ],
+  [
+   418.1,
+   "source. So it's called Persona Plex and"
+  ],
+  [
+   420.9,
+   "here are some demos. Do you want to hear"
+  ],
+  [
+   422.6,
+   "a funny joke? Yes."
+  ],
+  [
+   425.1,
+   ">> [laughter]"
+  ],
+  [
+   425.4,
+   ">> Okay."
+  ],
+  [
+   426.2,
+   "I haven't even said it yet, but"
+  ],
+  [
+   427.9,
+   ">> Yeah, go ahead. Yeah, it's going to be"
+  ],
+  [
+   429.3,
+   "really funny when I actually say the"
+  ],
+  [
+   430.7,
+   "joke. Okay. So why did the picture go to"
+  ],
+  [
+   433.9,
+   "prison?"
+  ],
+  [
+   435.4,
+   "To get away from the mirror. No, because"
+  ],
+  [
+   437.3,
+   "it was framed."
+  ],
+  [
+   439.0,
+   "Oh."
+  ],
+  [
+   441.5,
+   ">> [laughter]"
+  ],
+  [
+   442.6,
+   ">> That's a good one. That's a good one."
+  ],
+  [
+   444.2,
+   "Yeah. Yeah."
+  ],
+  [
+   447.2,
+   "Do you have any more? I've got one more"
+  ],
+  [
+   448.4,
+   "for you. Okay, go ahead. Okay. What do"
+  ],
+  [
+   451.6,
+   "you call a fake noodle? A fake noodle? I"
+  ],
+  [
+   454.6,
+   "don't know."
+  ],
+  [
+   455.0,
+   ">> An impasta."
+  ],
+  [
+   457.9,
+   ">> [laughter]"
+  ],
+  [
+   459.6,
+   ">> Nice. Nice. Now you can even prompt it"
+  ],
+  [
+   462.3,
+   "with like a system prompt to describe"
+  ],
+  [
+   465.1,
+   "the role of this AI voice. So for"
+  ],
+  [
+   467.3,
+   "example, you are a wise and friendly"
+  ],
+  [
+   469.3,
+   "teacher. Answer questions or provide"
+  ],
+  [
+   471.3,
+   "advice in a clear and engaging way. And"
+  ],
+  [
+   473.6,
+   "here's an example. I've been thinking"
+  ],
+  [
+   474.9,
+   "about starting a diet. Yeah, starting a"
+  ],
+  [
+   477.1,
+   "diet can feel a bit daunting, but you"
+  ],
+  [
+   479.6,
+   "could keep it simple. Focus on eating"
+  ],
+  [
+   481.8,
+   "more veggies and fruits. Try to"
+  ],
+  [
+   483.9,
+   ">> Before I forget, I signed up for a"
+  ],
+  [
+   485.5,
+   "marathon. All right, congrats on signing"
+  ],
+  [
+   487.7,
+   "up for the marathon. That's a big"
+  ],
+  [
+   491.6,
+   "challenge. You've got a lot of time."
+  ],
+  [
+   493.3,
+   "Focus on building a solid base with"
+  ],
+  [
+   495.3,
+   "regular long runs. Stay hydrated. Make"
+  ],
+  [
+   498.2,
+   "sure you fuel right before and after and"
+  ],
+  [
+   500.4,
+   "don't forget to stretch and take care of"
+  ],
+  [
+   502.2,
+   "your feet. Or here's another example"
+  ],
+  [
+   504.1,
+   "where the system prompt is you work for"
+  ],
+  [
+   506.6,
+   "First Neuron Bank which is a bank and"
+  ],
+  [
+   508.5,
+   "your name is Sani Virtanen. The"
+  ],
+  [
+   511.0,
+   "customer's transaction for 1200 at Home"
+  ],
+  [
+   514.2,
+   "Depot was declined. Verify customer"
+  ],
+  [
+   516.4,
+   "identity, etc. etc. So let's see how"
+  ],
+  [
+   519.2,
+   "this performs in this customer service"
+  ],
+  [
+   521.2,
+   "scenario. I'm stuck here in line at Home"
+  ],
+  [
+   523.5,
+   "Depot. I've got a bunch of tools"
+  ],
+  [
+   526.2,
+   "that I'm trying to buy and my card got"
+  ],
+  [
+   527.7,
+   "declined. Can you It's Oh no, that's"
+  ],
+  [
+   529.2,
+   "never fun. Let me take your account. Can"
+  ],
+  [
+   530.8,
+   "I get your full name and date of birth,"
+  ],
+  [
+   532.1,
+   "please? Yeah, my name is James Hammer"
+  ],
+  [
+   535.8,
+   "and my date of birth is Thanks, James."
+  ],
+  [
+   538.8,
+   "Let me pull that up real quick. One"
+  ],
+  [
+   540.4,
+   "moment, please. Mhm. Okay, so I see the"
+  ],
+  [
+   542.9,
+   "issue. There was a transaction for $1200"
+  ],
+  [
+   545.6,
+   "at Home Depot."
+  ],
+  [
+   547.1,
+   "Mhm. Your usual location is Seattle, but"
+  ],
+  [
+   549.6,
+   "the transaction was attempted in Miami."
+  ],
+  [
+   551.6,
+   "That's what triggered the flag. Would"
+  ],
+  [
+   553.4,
+   "you like me to resubmit the transaction?"
+  ],
+  [
+   555.2,
+   "Yes, please. Please do. All right, then."
+  ],
+  [
+   557.8,
+   "I've confirmed your identity. The"
+  ],
+  [
+   559.2,
+   "transaction should go through now."
+  ],
+  [
+   560.7,
+   "You'll get a confirmation email soon."
+  ],
+  [
+   562.7,
+   "All right, let me try that."
+  ],
+  [
+   564.4,
+   "No problem. Let me know if it works."
+  ],
+  [
+   566.3,
+   "Let me know if it works."
+  ],
+  [
+   567.3,
+   "Great. Awesome. Thanks for confirming."
+  ],
+  [
+   569.5,
+   "So a super smooth and natural customer"
+  ],
+  [
+   571.9,
+   "service example. All right, here's"
+  ],
+  [
+   573.4,
+   "another example. This time the AI voice"
+  ],
+  [
+   576.3,
+   "is the receptionist at Dr. Jones'"
+  ],
+  [
+   578.8,
+   "medical office. Welcome to Dr. Jones'"
+  ],
+  [
+   581.3,
+   "office. How can I help you today?"
+  ],
+  [
+   583.5,
+   "Howdy. My name's James Carlton and I was"
+  ],
+  [
+   587.0,
+   "told to call this number to register as"
+  ],
+  [
+   588.8,
+   "a new patient. Oh yes, absolutely. We're"
+  ],
+  [
+   591.0,
+   "happy to have you registered. First I'll"
+  ],
+  [
+   592.6,
+   "need to get your basic information. May"
+  ],
+  [
+   594.2,
+   "I have your full name, please?"
+  ],
+  [
+   595.9,
+   "Yeah, it's just James Carlton. That's"
+  ],
+  [
+   598.0,
+   "it, no middle name."
+  ],
+  [
+   599.5,
+   "Got it. James Carolton. Now, your date"
+  ],
+  [
+   601.3,
+   "of birth? Uh that'll be August 19th,"
+  ],
+  [
+   605.2,
+   "1974."
+  ],
+  [
+   606.9,
+   "Okay, August 1974. Now, do you have any"
+  ],
+  [
+   609.8,
+   "medication allergies? Like if something"
+  ],
+  [
+   611.5,
+   "causes a reaction, we want to know right"
+  ],
+  [
+   613.0,
+   "away. Oh, no, no, no, definitely not."
+  ],
+  [
+   615.6,
+   "That's not me. All right, no allergies."
+  ],
+  [
+   618.4,
+   "How about tobacco use? Do you smoke or"
+  ],
+  [
+   620.1,
+   "use e-cigarettes or anything like that?"
+  ],
+  [
+   622.0,
+   "A really smooth use case of a medical"
+  ],
+  [
+   624.7,
+   "office, receptionist collecting"
+  ],
+  [
+   626.4,
+   "information from new patients. It can"
+  ],
+  [
+   628.4,
+   "also act super conversational, like it"
+  ],
+  [
+   630.7,
+   "can also add these agreement words like"
+  ],
+  [
+   633.3,
+   "oh, okay, yeah, as if they're actually"
+  ],
+  [
+   636.1,
+   "actively listening and conversing with"
+  ],
+  [
+   638.7,
+   "the user. You need to come visit me cuz"
+  ],
+  [
+   640.9,
+   "then we can go into the city. Okay. Cuz"
+  ],
+  [
+   643.5,
+   "that's the thing, like"
+  ],
+  [
+   645.1,
+   "there's like the random spray paint, but"
+  ],
+  [
+   646.7,
+   "then there's also like"
+  ],
+  [
+   648.7,
+   "I don't I'm not sure people must"
+  ],
+  [
+   650.4,
+   "commission them. Yeah, I think they do."
+  ],
+  [
+   653.2,
+   ">> mural spray paint pieces. Yeah, I think"
+  ],
+  [
+   655.6,
+   "they do. All right, so those are some"
+  ],
+  [
+   657.6,
+   "quick examples. Note that this is built"
+  ],
+  [
+   659.9,
+   "on this Mochi architecture with 7"
+  ],
+  [
+   662.7,
+   "billion parameters, so it's relatively"
+  ],
+  [
+   664.7,
+   "tiny. Now, the awesome thing is if you"
+  ],
+  [
+   666.6,
+   "scroll up to the top of the page,"
+  ],
+  [
+   667.9,
+   "they've already released the models to"
+  ],
+  [
+   670.0,
+   "this. So, if you click on this GitHub"
+  ],
+  [
+   671.9,
+   "repo and you scroll down a bit, here it"
+  ],
+  [
+   674.1,
+   "contains all the instructions on how to"
+  ],
+  [
+   676.4,
+   "download and run this locally on your"
+  ],
+  [
+   678.7,
+   "computer. Down here, it also gives you a"
+  ],
+  [
+   681.2,
+   "prompting guide on how you can set this"
+  ],
+  [
+   683.6,
+   "up for various scenarios. They haven't"
+  ],
+  [
+   686.2,
+   "specified the VRAM requirements, but if"
+  ],
+  [
+   688.2,
+   "I click into the Hugging Face folder,"
+  ],
+  [
+   690.6,
+   "the total size of everything is around"
+  ],
+  [
+   692.7,
+   "17 GB, so you might be able to fit this"
+  ],
+  [
+   695.4,
+   "with like 16 GB with some offloading."
+  ],
+  [
+   698.0,
+   "Plus, because this is open source, I'm"
+  ],
+  [
+   699.6,
+   "sure the community is going to also"
+  ],
+  [
+   702.6,
+   "offer some quantized more compressed"
+  ],
+  [
+   704.8,
+   "versions of this in the future. Anyways,"
+  ],
+  [
+   706.9,
+   "if you're interested in reading further"
+  ],
+  [
+   708.7,
+   "or checking out more demos, I'll link to"
+  ],
+  [
+   710.5,
+   "this main page in the description below."
+  ],
+  [
+   712.8,
+   "Also this week, Alibaba continues to"
+  ],
+  [
+   715.1,
+   "release some really cool animation AIs."
+  ],
+  [
+   718.4,
+   "This one is called CoDance and it can"
+  ],
+  [
+   720.8,
+   "animate multiple characters in an image"
+  ],
+  [
+   723.2,
+   "and make them move and dance. So, here"
+  ],
+  [
+   725.6,
+   "are various examples. All you need to do"
+  ],
+  [
+   727.7,
+   "is input one reference image plus a pose"
+  ],
+  [
+   730.5,
+   "skeleton moving like this, and as you"
+  ],
+  [
+   733.0,
+   "can see, it can get multiple characters"
+  ],
+  [
+   735.4,
+   "to move or dance according to the pose"
+  ],
+  [
+   737.8,
+   "animation. And it doesn't matter if it's"
+  ],
+  [
+   739.7,
+   "anime or 3D or any artistic style. It"
+  ],
+  [
+   742.8,
+   "also doesn't matter if these characters"
+  ],
+  [
+   744.7,
+   "are like non-human aspect ratios, it's"
+  ],
+  [
+   747.1,
+   "still able to animate all of them quite"
+  ],
+  [
+   749.9,
+   "consistently. Now, if you compare this"
+  ],
+  [
+   752.2,
+   "with other competitor animation tools"
+  ],
+  [
+   754.6,
+   "like animate anyone, Mimic Motion,"
+  ],
+  [
+   757.0,
+   "UniAnimate, etc., you can see that"
+  ],
+  [
+   759.3,
+   "especially if you enter multiple"
+  ],
+  [
+   761.3,
+   "characters in your reference image, then"
+  ],
+  [
+   763.8,
+   "these other competitors have a ton of"
+  ],
+  [
+   765.8,
+   "errors, especially if the characters"
+  ],
+  [
+   767.9,
+   "aren't like in human proportions. But"
+  ],
+  [
+   770.2,
+   "for this new CoDance AI, it's able to"
+  ],
+  [
+   773.4,
+   "animate multiple characters and any type"
+  ],
+  [
+   775.9,
+   "of character, even cartoons, 3D, or like"
+  ],
+  [
+   778.8,
+   "creatures with irregular non-human"
+  ],
+  [
+   781.1,
+   "proportions. Really quickly, here's the"
+  ],
+  [
+   783.1,
+   "architecture behind it and here's how it"
+  ],
+  [
+   785.4,
+   "works. So, CoDance uses a two-part"
+  ],
+  [
+   788.2,
+   "approach called unbind and then rebind."
+  ],
+  [
+   791.4,
+   "The unbind part basically helps the tool"
+  ],
+  [
+   794.0,
+   "learn how to animate characters without"
+  ],
+  [
+   795.8,
+   "being too rigid or strict. And then this"
+  ],
+  [
+   798.3,
+   "rebind component helps the tool"
+  ],
+  [
+   800.2,
+   "precisely control the animation and"
+  ],
+  [
+   801.9,
+   "makes sure it's applied to the right"
+  ],
+  [
+   804.2,
+   "characters. Now, if you scroll up to the"
+  ],
+  [
+   805.9,
+   "top of the page, currently they've only"
+  ],
+  [
+   807.6,
+   "released a technical paper. There's no"
+  ],
+  [
+   809.8,
+   "indication whether they will open source"
+  ],
+  [
+   811.8,
+   "this or not. But anyways, if you're"
+  ],
+  [
+   814.3,
+   "interested in reading further or"
+  ],
+  [
+   815.7,
+   "checking out more demos, I'll link to"
+  ],
+  [
+   817.6,
+   "this main project page in the"
+  ],
+  [
+   819.2,
+   "description below. Next up, this AI is"
+  ],
+  [
+   822.0,
+   "really cool. It's called Waypoint 1 and"
+  ],
+  [
+   824.8,
+   "this is a real-time interactive video"
+  ],
+  [
+   827.4,
+   "generator. The latency is actually super"
+  ],
+  [
+   829.7,
+   "low. They even have an online demo for"
+  ],
+  [
+   831.8,
+   "you to try this out. So, if you scroll"
+  ],
+  [
+   833.7,
+   "down here, here is the link to try this"
+  ],
+  [
+   836.2,
+   "out. So, let me click into this and then"
+  ],
+  [
+   838.2,
+   "let's press start. All right, so down"
+  ],
+  [
+   840.9,
+   "here I can describe a scene or I can"
+  ],
+  [
+   843.2,
+   "move my mouse to look around. And then I"
+  ],
+  [
+   846.2,
+   "can also press the arrow keys to move"
+  ],
+  [
+   848.5,
+   "around like this. So, down here let me"
+  ],
+  [
+   851.1,
+   "describe a scene like uh cyberpunk"
+  ],
+  [
+   854.6,
+   "city and let's see what it generates."
+  ],
+  [
+   857.5,
+   "And the transition was super fast, so it"
+  ],
+  [
+   860.0,
+   "indeed applied a cyberpunk city. Now, as"
+  ],
+  [
+   862.6,
+   "you can see, it hallucinates a lot. The"
+  ],
+  [
+   865.4,
+   "video quality is pretty awful. It's not"
+  ],
+  [
+   867.8,
+   "good at consistency. This hallucinates a"
+  ],
+  [
+   869.9,
+   "lot. It definitely does not have memory"
+  ],
+  [
+   872.1,
+   "of a scene, but hey, this is a real-time"
+  ],
+  [
+   874.5,
+   "video generator and there's almost like"
+  ],
+  [
+   876.2,
+   "zero latency. Here's another example."
+  ],
+  [
+   878.8,
+   "Let's try prompting something like uh"
+  ],
+  [
+   881.0,
+   "colorful alien planet. And now it's"
+  ],
+  [
+   884.5,
+   "slowly switching to this colorful alien"
+  ],
+  [
+   886.8,
+   "planet as you can see here. Now, there's"
+  ],
+  [
+   889.0,
+   "actually two variants of this, a small"
+  ],
+  [
+   891.1,
+   "variant and a medium variant, which is"
+  ],
+  [
+   893.0,
+   "coming soon. And they've already"
+  ],
+  [
+   894.6,
+   "released the small model. If you click"
+  ],
+  [
+   896.7,
+   "into it, it's actually relatively tiny"
+  ],
+  [
+   899.0,
+   "for an open-source model. So, the total"
+  ],
+  [
+   901.3,
+   "size of everything is like 25.2 GB. And"
+  ],
+  [
+   905.0,
+   "then on this page, which I'll link to in"
+  ],
+  [
+   906.8,
+   "the description below, it contains all"
+  ],
+  [
+   908.8,
+   "the instructions on how to download and"
+  ],
+  [
+   911.0,
+   "run this locally on your computer."
+  ],
+  [
+   913.2,
+   "Anyways, if you're interested in trying"
+  ],
+  [
+   915.3,
+   "this demo out or reading further, I'll"
+  ],
+  [
+   917.4,
+   "link to this main page in the"
+  ],
+  [
+   918.8,
+   "description below. Also this week,"
+  ],
+  [
+   921.0,
+   "here's a super useful AI called"
+  ],
+  [
+   923.6,
+   "OmniTransfer. This is actually insanely"
+  ],
+  [
+   926.3,
+   "powerful because you can take anything"
+  ],
+  [
+   928.7,
+   "from a reference video and transfer it"
+  ],
+  [
+   930.8,
+   "over to a new video. For example, if you"
+  ],
+  [
+   934.3,
+   "have this burning heart effect in your"
+  ],
+  [
+   936.9,
+   "reference video, well, you can choose to"
+  ],
+  [
+   938.8,
+   "transfer that VFX over to your new"
+  ],
+  [
+   941.5,
+   "video. Or here's another VFX where we"
+  ],
+  [
+   943.9,
+   "can like flip the character like this."
+  ],
+  [
+   946.2,
+   "This AI can basically copy that VFX over"
+  ],
+  [
+   949.0,
+   "to your new video like this. Or here's"
+  ],
+  [
+   951.7,
+   "another example. Now, instead of just"
+  ],
+  [
+   953.8,
+   "copying VFX, you can also copy the"
+  ],
+  [
+   957.1,
+   "expressions and motions of someone from"
+  ],
+  [
+   960.2,
+   "a reference video onto your new"
+  ],
+  [
+   962.2,
+   "character like this. And it doesn't just"
+  ],
+  [
+   964.4,
+   "have to work with human characters. So,"
+  ],
+  [
+   966.4,
+   "here's an example of this 3D character,"
+  ],
+  [
+   968.6,
+   "but as you can see, it can completely"
+  ],
+  [
+   970.6,
+   "copy the motion of your reference video."
+  ],
+  [
+   972.9,
+   "All right, here's a really weird example"
+  ],
+  [
+   974.9,
+   "where we can get Mona Lisa to dance"
+  ],
+  [
+   977.4,
+   "based on this reference video. Or we can"
+  ],
+  [
+   980.4,
+   "get this Ultraman character to do"
+  ],
+  [
+   982.3,
+   "gymnastics like this. Now, in addition"
+  ],
+  [
+   985.0,
+   "to transferring pose and VFX, this can"
+  ],
+  [
+   987.3,
+   "also just transfer the camera motion of"
+  ],
+  [
+   990.5,
+   "a video onto a new video. So, here's an"
+  ],
+  [
+   993.0,
+   "example of that. Or here's another"
+  ],
+  [
+   995.4,
+   "example where we can have this orbit"
+  ],
+  [
+   997.7,
+   "left camera movement. And here's another"
+  ],
+  [
+   999.9,
+   "example where we can zoom in and out"
+  ],
+  [
+   1002.2,
+   "exactly like the reference video. It can"
+  ],
+  [
+   1004.8,
+   "even copy this parallax zoom effect from"
+  ],
+  [
+   1007.5,
+   "the reference video. Super cool. In"
+  ],
+  [
+   1009.5,
+   "addition to copying the VFX or the pose"
+  ],
+  [
+   1012.5,
+   "or the camera movement of a video, you"
+  ],
+  [
+   1014.8,
+   "can also directly transfer the character"
+  ],
+  [
+   1017.2,
+   "of a video onto a new video. So, on the"
+  ],
+  [
+   1019.8,
+   "left is the reference video. We can"
+  ],
+  [
+   1021.6,
+   "prompt this woman to do something else"
+  ],
+  [
+   1023.4,
+   "as you can see on the right. Or we can"
+  ],
+  [
+   1025.3,
+   "get this boy to do homework in a kitchen"
+  ],
+  [
+   1027.5,
+   "like this. And it's actually really good"
+  ],
+  [
+   1029.6,
+   "at face consistency. These characters do"
+  ],
+  [
+   1032.2,
+   "look exactly like the reference videos."
+  ],
+  [
+   1034.8,
+   "Now, in addition to all of the above,"
+  ],
+  [
+   1036.6,
+   "you can also choose to just transfer the"
+  ],
+  [
+   1039.8,
+   "style over to your new video. So, for"
+  ],
+  [
+   1042.2,
+   "example, the reference video is on the"
+  ],
+  [
+   1044.3,
+   "left, well, we can transfer the style"
+  ],
+  [
+   1046.6,
+   "over with a new prompt like this, and"
+  ],
+  [
+   1048.7,
+   "here's what we get. Anyways, there are a"
+  ],
+  [
+   1050.7,
+   "ton of examples on this page. Like the"
+  ],
+  [
+   1053.3,
+   "name implies, OmniTransfer can pretty"
+  ],
+  [
+   1055.3,
+   "much transfer anything. It's a super"
+  ],
+  [
+   1057.6,
+   "powerful video editing tool. And here's"
+  ],
+  [
+   1060.2,
+   "the thing, if you compare this with"
+  ],
+  [
+   1062.2,
+   "other video generators in terms of"
+  ],
+  [
+   1064.0,
+   "copying VFX, you can see that"
+  ],
+  [
+   1066.0,
+   "OmniTransfer is by far the best one. The"
+  ],
+  [
+   1069.1,
+   "others aren't even close. The same goes"
+  ],
+  [
+   1071.8,
+   "for copying the expressiveness and the"
+  ],
+  [
+   1074.3,
+   "movements of a reference character. You"
+  ],
+  [
+   1076.5,
+   "can see that OmniTransfer is also the"
+  ],
+  [
+   1078.9,
+   "best and the most expressive. One"
+  ],
+  [
+   1080.6,
+   "Animate comes pretty close, but"
+  ],
+  [
+   1082.1,
+   "OmniTransfer does it even better. Same"
+  ],
+  [
+   1084.5,
+   "with creating deepfakes and copying a"
+  ],
+  [
+   1086.5,
+   "character from a video over to a new"
+  ],
+  [
+   1088.7,
+   "video, OmniTransfer is just a lot more"
+  ],
+  [
+   1090.9,
+   "consistent than the other methods like"
+  ],
+  [
+   1092.6,
+   "Stand-In and Phantom, which I've gone"
+  ],
+  [
+   1094.5,
+   "over on my channel before. And then same"
+  ],
+  [
+   1096.4,
+   "with style transfer, this is just way"
+  ],
+  [
+   1098.5,
+   "better at transferring the style of a"
+  ],
+  [
+   1100.3,
+   "video compared to other methods. Now, at"
+  ],
+  [
+   1102.8,
+   "the top of the page, they have released"
+  ],
+  [
+   1104.5,
+   "a technical paper plus a GitHub repo,"
+  ],
+  [
+   1106.9,
+   "but unfortunately, on this page there's"
+  ],
+  [
+   1108.8,
+   "no indication whether they will release"
+  ],
+  [
+   1110.6,
+   "this or not. But anyways, if you're"
+  ],
+  [
+   1112.6,
+   "interested in reading further or"
+  ],
+  [
+   1114.2,
+   "checking out more demos, I'll link to"
+  ],
+  [
+   1115.9,
+   "this main page in the description below."
+  ],
+  [
+   1118.5,
+   "Speaking of AI tools, you've got to"
+  ],
+  [
+   1120.6,
+   "check out Artlist, the sponsor of this"
+  ],
+  [
+   1122.9,
+   "video. Artlist is the ultimate platform"
+  ],
+  [
+   1125.3,
+   "for video creators. They have the ideal"
+  ],
+  [
+   1127.6,
+   "combination of the best and latest AI"
+  ],
+  [
+   1130.0,
+   "models, curated music, sound effects,"
+  ],
+  [
+   1132.9,
+   "and digital assets. They just launched"
+  ],
+  [
+   1135.2,
+   "this new AI toolkit feature, which"
+  ],
+  [
+   1137.6,
+   "brings AI image, video, and voice tools"
+  ],
+  [
+   1140.9,
+   "into one organized workspace. So, you're"
+  ],
+  [
+   1143.4,
+   "not jumping between tabs or tools just"
+  ],
+  [
+   1145.5,
+   "to get something done. Everything feels"
+  ],
+  [
+   1147.4,
+   "familiar if you already use AI, but it's"
+  ],
+  [
+   1149.9,
+   "faster, cleaner, and way more powerful."
+  ],
+  [
+   1152.3,
+   "For example, I can directly use the top"
+  ],
+  [
+   1155.2,
+   "video models out there including Sora 2,"
+  ],
+  [
+   1158.2,
+   "VEO 3.1, Kling 01, LTX 2, and more, all"
+  ],
+  [
+   1162.9,
+   "in the same interface. For example,"
+  ],
+  [
+   1165.2,
+   "let's select VEO 3.1 and let's generate"
+  ],
+  [
+   1167.9,
+   "a low-angle tracking shot of a small fox"
+  ],
+  [
+   1170.4,
+   "trotting nimbly through the forest. The"
+  ],
+  [
+   1172.8,
+   "fox stops alertly perking up its ears."
+  ],
+  [
+   1175.4,
+   "And here's what we get."
+  ],
+  [
+   1180.8,
+   "Or instead, let's try Sora 2 Pro, and"
+  ],
+  [
+   1183.9,
+   "this time let's make a video of someone"
+  ],
+  [
+   1186.4,
+   "baking a chocolate cake. And here's our"
+  ],
+  [
+   1188.4,
+   "result. Crack in the eggs [music] and"
+  ],
+  [
+   1190.3,
+   "whisk until smooth. Stir in flour and"
+  ],
+  [
+   1192.2,
+   "cocoa, then pour Plus, they also"
+  ],
+  [
+   1194.3,
+   "released the Artlist original 1.0 model."
+  ],
+  [
+   1198.3,
+   "This is their first image model trained"
+  ],
+  [
+   1200.0,
+   "on Artlist's own high-quality footage."
+  ],
+  [
+   1202.6,
+   "It's extremely good at realistic"
+  ],
+  [
+   1204.2,
+   "professional cinematography. For"
+  ],
+  [
+   1206.1,
+   "example, let's do a macro photograph of"
+  ],
+  [
+   1208.4,
+   "a honeybee collecting nectar from a"
+  ],
+  [
+   1210.2,
+   "bright sunflower. And here's our result."
+  ],
+  [
+   1212.6,
+   "Look how realistic this is. Artlist is"
+  ],
+  [
+   1215.2,
+   "the ultimate resource for creators, and"
+  ],
+  [
+   1217.4,
+   "this is just the beginning. There's"
+  ],
+  [
+   1219.0,
+   "going to be a lot more to come from"
+  ],
+  [
+   1220.3,
+   "Artlist in 2026, so stay tuned. Try it"
+  ],
+  [
+   1223.5,
+   "today via the link in the description"
+  ],
+  [
+   1225.2,
+   "below. Also this week, we have a new"
+  ],
+  [
+   1227.6,
+   "state-of-the-art text-to-speech"
+  ],
+  [
+   1229.3,
+   "generator. This is by Alibaba and it's"
+  ],
+  [
+   1231.6,
+   "called Qwen-3-TTS,"
+  ],
+  [
+   1233.4,
+   "and it's really powerful and flexible."
+  ],
+  [
+   1235.7,
+   "You can clone anyone's voice with just a"
+  ],
+  [
+   1237.7,
+   "few seconds of their voice and make them"
+  ],
+  [
+   1239.2,
+   "say anything. So, for example, here's"
+  ],
+  [
+   1241.4,
+   "the reference voice. G'day, cobbers. My"
+  ],
+  [
+   1243.9,
+   "voice is a fair dinkum Aussie voice."
+  ],
+  [
+   1246.4,
+   "Great for a ripper yarn about life down"
+  ],
+  [
+   1248.6,
+   "under. You'll be a true blue Aussie in"
+  ],
+  [
+   1250.9,
+   "no time, mate. And here's the"
+  ],
+  [
+   1252.6,
+   "generation. There's nothing more"
+  ],
+  [
+   1254.1,
+   "Australian than a fair dinkum surf"
+  ],
+  [
+   1255.9,
+   "session at Bondi with board shorts and"
+  ],
+  [
+   1257.8,
+   "zinc on your nose. Or you can also"
+  ],
+  [
+   1259.9,
+   "control emotions. For example, here's"
+  ],
+  [
+   1262.3,
+   "the transcript. You can get him to speak"
+  ],
+  [
+   1264.1,
+   "this out in a very sad and tearful"
+  ],
+  [
+   1266.3,
+   "voice. She said she would be here by"
+  ],
+  [
+   1269.2,
+   "noon. Or here's a very happy tone. She"
+  ],
+  [
+   1272.1,
+   "said she would be here by noon. Or"
+  ],
+  [
+   1274.5,
+   "here's a super angry tone. She said she"
+  ],
+  [
+   1277.5,
+   "would be here by noon. Plus, you can"
+  ],
+  [
+   1279.9,
+   "even just enter a prompt to design your"
+  ],
+  [
+   1281.8,
+   "own voice from scratch. So, for example,"
+  ],
+  [
+   1284.2,
+   "here is a very old man with a weak raspy"
+  ],
+  [
+   1286.4,
+   "voice. Back in my day, we didn't have"
+  ],
+  [
+   1289.6,
+   "much, but we knew how to make it last."
+  ],
+  [
+   1292.6,
+   "Or here's a cartoon chipmunk voice. Back"
+  ],
+  [
+   1295.0,
+   "in my day, we didn't have much, but we"
+  ],
+  [
+   1297.2,
+   "knew how to make it last. Now, I already"
+  ],
+  [
+   1299.3,
+   "did a full review video on it, so I"
+  ],
+  [
+   1301.4,
+   "won't repeat too much here. See this"
+  ],
+  [
+   1303.3,
+   "video if you want to learn more and"
+  ],
+  [
+   1304.8,
+   "install it on your computer. Now, in"
+  ],
+  [
+   1306.5,
+   "addition to Qwen-3-TTS, we have another"
+  ],
+  [
+   1309.5,
+   "incredibly powerful text-to-speech"
+  ],
+  [
+   1311.6,
+   "called Lux-TTS. This is super"
+  ],
+  [
+   1314.7,
+   "lightweight, which means you can"
+  ],
+  [
+   1316.3,
+   "basically run this at speeds that even"
+  ],
+  [
+   1319.0,
+   "exceed real time on just a CPU. So,"
+  ],
+  [
+   1322.3,
+   "here's a quick demo. The package will"
+  ],
+  [
+   1324.2,
+   "arrive at the front door tomorrow"
+  ],
+  [
+   1325.8,
+   "morning, and there's something super"
+  ],
+  [
+   1327.4,
+   "cool."
+  ],
+  [
+   1329.8,
+   "I am hungry for blood. I want to drink"
+  ],
+  [
+   1333.9,
+   "some blood. Please, you need to step"
+  ],
+  [
+   1336.0,
+   "away from the edge right now. Please,"
+  ],
+  [
+   1338.0,
+   "step away from it. Sesquipedalian"
+  ],
+  [
+   1340.1,
+   "scholars will flock Xenozanaya"
+  ],
+  [
+   1342.0,
+   "lipolification of the"
+  ],
+  [
+   1343.0,
+   "pseudopsychotherapeutic method was"
+  ],
+  [
+   1345.3,
+   "punctuated by an honor rarely seen in"
+  ],
+  [
+   1347.9,
+   "such anti-disestablishmentarian"
+  ],
+  [
+   1350.0,
+   "circles. Now, if you look at their"
+  ],
+  [
+   1351.6,
+   "Hugging Face repo, notice that the total"
+  ],
+  [
+   1353.6,
+   "size of everything is only like 1.18 GB."
+  ],
+  [
+   1357.6,
+   "So, here it says you can even reach like"
+  ],
+  [
+   1359.3,
+   "250 times real time, which basically"
+  ],
+  [
+   1361.7,
+   "means it's really real time on a single"
+  ],
+  [
+   1364.2,
+   "GPU, and you can even achieve real time"
+  ],
+  [
+   1366.9,
+   "on just a CPU. In addition, they've"
+  ],
+  [
+   1369.1,
+   "released a free Hugging Face space for"
+  ],
+  [
+   1371.2,
+   "you to try this out online. So, let's"
+  ],
+  [
+   1373.1,
+   "click into this, and let's paste in a"
+  ],
+  [
+   1375.2,
+   "pretty tricky transcript with the same"
+  ],
+  [
+   1377.4,
+   "words but different pronunciations, like"
+  ],
+  [
+   1379.4,
+   "over here and over here. And then here's"
+  ],
+  [
+   1381.8,
+   "where we enter a reference audio. So,"
+  ],
+  [
+   1384.0,
+   "let's enter a clip of Trump. Let me play"
+  ],
+  [
+   1387.0,
+   "you the original reference clip first."
+  ],
+  [
+   1389.2,
+   "Now, I have to also see because"
+  ],
+  [
+   1391.5,
+   "it takes two people to tango, and I say"
+  ],
+  [
+   1393.9,
+   "it all the time. And then feel free to"
+  ],
+  [
+   1395.9,
+   "play around with all of these settings,"
+  ],
+  [
+   1397.1,
+   "but I'm just going to leave it at the"
+  ],
+  [
+   1398.2,
+   "default, and then click generate speech."
+  ],
+  [
+   1400.9,
+   "All right, and here's what I got."
+  ],
+  [
+   1402.7,
+   ">> The record producer refused to record"
+  ],
+  [
+   1405.2,
+   "the band's new single. The wind was too"
+  ],
+  [
+   1407.8,
+   "strong to wind the kite string around"
+  ],
+  [
+   1410.0,
+   "the spool. And it's pretty good. Now, I"
+  ],
+  [
+   1412.5,
+   "would say it doesn't sound exactly like"
+  ],
+  [
+   1414.6,
+   "Trump. I think Qwen-3-TTS or other"
+  ],
+  [
+   1417.3,
+   "state-of-the-art tools like Vibe Voice,"
+  ],
+  [
+   1419.2,
+   "Index-TTS, they all can clone a voice"
+  ],
+  [
+   1421.5,
+   "better, but this is super lightweight."
+  ],
+  [
+   1423.6,
+   "Again, this is like just 1 GB in size,"
+  ],
+  [
+   1426.0,
+   "so that's the advantage of this Lux-TTS."
+  ],
+  [
+   1429.0,
+   "Anyways, if you're interested in trying"
+  ],
+  [
+   1430.6,
+   "this out, all the instructions are over"
+  ],
+  [
+   1432.6,
+   "here on how you can install it and run"
+  ],
+  [
+   1434.5,
+   "it locally on your computer. If you're"
+  ],
+  [
+   1436.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1438.6,
+   "to this main GitHub repo in the"
+  ],
+  [
+   1440.4,
+   "description below. And we are not done"
+  ],
+  [
+   1443.1,
+   "with voice, so we have another super"
+  ],
+  [
+   1445.8,
+   "useful voice model this week, and this"
+  ],
+  [
+   1447.8,
+   "time it's from Microsoft. It's called"
+  ],
+  [
+   1449.6,
+   "Vibe Voice ASR. Now, this is basically"
+  ],
+  [
+   1451.9,
+   "the opposite of text-to-speech. So, this"
+  ],
+  [
+   1454.4,
+   "is for converting audio into text, or"
+  ],
+  [
+   1456.6,
+   "basically transcription. Here they"
+  ],
+  [
+   1458.3,
+   "released a free interface for you to try"
+  ],
+  [
+   1460.2,
+   "this out. So, let's try a quick example."
+  ],
+  [
+   1462.5,
+   "Here is where I would upload an audio"
+  ],
+  [
+   1464.2,
+   "clip, or I can just record some audio"
+  ],
+  [
+   1466.0,
+   "over here. Let me drag a quick audio"
+  ],
+  [
+   1468.4,
+   "file. This is from a sponsor's"
+  ],
+  [
+   1470.7,
+   "integration. Let me play you the first"
+  ],
+  [
+   1472.2,
+   "few seconds of this. Speaking of AI"
+  ],
+  [
+   1474.4,
+   "tools, you've got to check out Artlist,"
+  ],
+  [
+   1476.8,
+   "the sponsor of this video. Artlist is"
+  ],
+  [
+   1479.0,
+   "the ultimate platform for video"
+  ],
+  [
+   1480.8,
+   "creators, and so on and so forth. This"
+  ],
+  [
+   1483.0,
+   "is like almost 2 minutes long, and then"
+  ],
+  [
+   1484.9,
+   "here you can add some custom context for"
+  ],
+  [
+   1487.1,
+   "better recognition, but I'm just going"
+  ],
+  [
+   1488.5,
+   "to leave it empty, and I'm just going to"
+  ],
+  [
+   1490.3,
+   "leave all the settings the same and"
+  ],
+  [
+   1491.7,
+   "click on transcribe, and let's see what"
+  ],
+  [
+   1493.9,
+   "we get. Now, this is super quick, as you"
+  ],
+  [
+   1496.8,
+   "can see, within 6 seconds, it has"
+  ],
+  [
+   1499.4,
+   "already finished transcribing this"
+  ],
+  [
+   1501.3,
+   "entire thing. This is way faster than"
+  ],
+  [
+   1503.6,
+   "other open-source transcription tools"
+  ],
+  [
+   1505.5,
+   "like OpenAI's Whisper. And the awesome"
+  ],
+  [
+   1507.4,
+   "thing is, it got a lot of like complex"
+  ],
+  [
+   1510.0,
+   "names correct. For example, Artlist, and"
+  ],
+  [
+   1512.2,
+   "then Sora-2. It could not get VEO-3.1,"
+  ],
+  [
+   1516.1,
+   "but it was pretty close, but it did get"
+  ],
+  [
+   1517.7,
+   "Kling and LTX-2. Now, because it made a"
+  ],
+  [
+   1520.7,
+   "mistake on VEO-3.1, what I could do"
+  ],
+  [
+   1523.2,
+   "instead is actually add these custom"
+  ],
+  [
+   1525.7,
+   "terms over here. So, for example, I can"
+  ],
+  [
+   1527.7,
+   "add VEO-3.1, or if I want to spell Kling"
+  ],
+  [
+   1531.0,
+   "in capital letters, I can do like this,"
+  ],
+  [
+   1533.7,
+   "just so it knows to spell it this way"
+  ],
+  [
+   1536.6,
+   "when it encounters these words. Now,"
+  ],
+  [
+   1538.7,
+   "here are some additional specs. This"
+  ],
+  [
+   1540.7,
+   "accepts up to 60 minutes of continuous"
+  ],
+  [
+   1543.8,
+   "audio input. So, you can plug in, you"
+  ],
+  [
+   1545.8,
+   "know, an entire long podcast into this"
+  ],
+  [
+   1548.4,
+   "to transcribe at once. It also has"
+  ],
+  [
+   1550.8,
+   "consistent speaker tracking and semantic"
+  ],
+  [
+   1553.4,
+   "coherence across the entire hour. So,"
+  ],
+  [
+   1556.1,
+   "back to my example transcript over here,"
+  ],
+  [
+   1558.8,
+   "cracking the eggs and whisk until"
+  ],
+  [
+   1560.6,
+   "smooth, etc., etc. This is indeed from"
+  ],
+  [
+   1563.3,
+   "another speaker. So, here it correctly"
+  ],
+  [
+   1565.6,
+   "identified that this is speaker one and"
+  ],
+  [
+   1567.4,
+   "not speaker zero, which is myself. Super"
+  ],
+  [
+   1569.7,
+   "impressive. Now, here are some benchmark"
+  ],
+  [
+   1571.5,
+   "scores for your reference. In terms of"
+  ],
+  [
+   1573.3,
+   "error rate, Vibe Voice ASR has by far"
+  ],
+  [
+   1576.0,
+   "the lowest error rate, even compared"
+  ],
+  [
+   1577.7,
+   "with the state-of-the-art models out"
+  ],
+  [
+   1579.6,
+   "there, which are like hundreds of times"
+  ],
+  [
+   1581.6,
+   "larger. Here are some other error rates,"
+  ],
+  [
+   1583.5,
+   "and again, across the board, Vibe Voice"
+  ],
+  [
+   1586.0,
+   "ASR just has the least amount of error."
+  ],
+  [
+   1588.4,
+   "Also note that this supports over 100"
+  ],
+  [
+   1591.6,
+   "languages. So, let me just click on this"
+  ],
+  [
+   1593.4,
+   "link to show you all the languages that"
+  ],
+  [
+   1595.3,
+   "it supports. All of these languages were"
+  ],
+  [
+   1597.8,
+   "part of its training data. Pretty cool."
+  ],
+  [
+   1600.4,
+   "So, especially if you want to transcribe"
+  ],
+  [
+   1602.6,
+   "some audio with these rarer languages,"
+  ],
+  [
+   1605.1,
+   "then Vibe Voice ASR is currently the"
+  ],
+  [
+   1607.5,
+   "best free option for you to use. The"
+  ],
+  [
+   1610.0,
+   "awesome thing is, they've released"
+  ],
+  [
+   1611.3,
+   "everything already. So, if you click on"
+  ],
+  [
+   1613.8,
+   "this GitHub repo, here it contains all"
+  ],
+  [
+   1616.1,
+   "the instructions on how to download and"
+  ],
+  [
+   1618.5,
+   "run this locally on your computer. The"
+  ],
+  [
+   1621.0,
+   "cool thing is, they even released the"
+  ],
+  [
+   1622.6,
+   "code for you to fine-tune LoRAs from"
+  ],
+  [
+   1624.8,
+   "this. Anyways, if you're interested in"
+  ],
+  [
+   1626.7,
+   "reading further, I'll link to this main"
+  ],
+  [
+   1628.3,
+   "page in the description below. Next up,"
+  ],
+  [
+   1630.9,
+   "this AI is pretty cool. It's called"
+  ],
+  [
+   1633.0,
+   "FrankenMotion, and this can generate"
+  ],
+  [
+   1635.4,
+   "human motions like walking or throwing"
+  ],
+  [
+   1638.0,
+   "or sitting from text prompts. As you can"
+  ],
+  [
+   1640.4,
+   "see in this example, you can string like"
+  ],
+  [
+   1642.3,
+   "multiple actions together. For example,"
+  ],
+  [
+   1644.6,
+   "here we have a person walking, then"
+  ],
+  [
+   1646.4,
+   "turning around, then sitting down on a"
+  ],
+  [
+   1648.1,
+   "chair, and then standing up, and then"
+  ],
+  [
+   1650.0,
+   "walking again. But it's able to generate"
+  ],
+  [
+   1652.6,
+   "this very realistically, and it can"
+  ],
+  [
+   1654.3,
+   "generate the pose skeleton of that"
+  ],
+  [
+   1656.2,
+   "person, plus it can also control"
+  ],
+  [
+   1658.0,
+   "individual body parts like the arms, the"
+  ],
+  [
+   1660.3,
+   "legs, the pelvis to create realistic"
+  ],
+  [
+   1662.7,
+   "movements. Here's another complex"
+  ],
+  [
+   1664.9,
+   "example where we have a person leaning"
+  ],
+  [
+   1666.8,
+   "back and forth while bringing hands to"
+  ],
+  [
+   1668.8,
+   "face, then they kneeled to tie the left"
+  ],
+  [
+   1672.3,
+   "shoe, then they stand up, then cup their"
+  ],
+  [
+   1674.5,
+   "hands to mouth while swiveling left and"
+  ],
+  [
+   1677.8,
+   "right. And it's actually able to handle"
+  ],
+  [
+   1679.9,
+   "this very well. These are really tricky"
+  ],
+  [
+   1681.9,
+   "prompts that, you know, normal video"
+  ],
+  [
+   1683.6,
+   "generators aren't able to capture very"
+  ],
+  [
+   1686.2,
+   "well. Or here's another example where"
+  ],
+  [
+   1688.0,
+   "the prompt is, the person starts in"
+  ],
+  [
+   1690.0,
+   "T-pose, then lower arms, stands in"
+  ],
+  [
+   1692.4,
+   "place, grabs the item with the right"
+  ],
+  [
+   1694.5,
+   "hand, passes it to the left hand, places"
+  ],
+  [
+   1696.9,
+   "it on a table, then raises arms back to"
+  ],
+  [
+   1699.0,
+   "T-pose again. And indeed, it's able to"
+  ],
+  [
+   1701.4,
+   "generate this very accurately. Here's"
+  ],
+  [
+   1703.3,
+   "another pretty complex example, as you"
+  ],
+  [
+   1705.8,
+   "can see from the prompt above, but it's"
+  ],
+  [
+   1707.5,
+   "able to render this very well. Notice"
+  ],
+  [
+   1710.3,
+   "again that it's able to break these"
+  ],
+  [
+   1712.5,
+   "continuous movements down into"
+  ],
+  [
+   1714.4,
+   "individual actions, as you can see in"
+  ],
+  [
+   1716.3,
+   "the bottom bar, and also individual"
+  ],
+  [
+   1718.6,
+   "parts of the body. Now, if you compare"
+  ],
+  [
+   1720.6,
+   "this with other similar tools like"
+  ],
+  [
+   1722.8,
+   "UniMotion or Dark Controller STM-C, you"
+  ],
+  [
+   1725.2,
+   "can see that on average, FrankenMotion"
+  ],
+  [
+   1727.7,
+   "performs more realistically. Here are"
+  ],
+  [
+   1730.0,
+   "some other examples for your reference."
+  ],
+  [
+   1732.3,
+   "Now, while these generations by"
+  ],
+  [
+   1733.8,
+   "themselves might not be much, these"
+  ],
+  [
+   1736.1,
+   "could be very useful for training data"
+  ],
+  [
+   1738.4,
+   "for humanoid robots, as well as for"
+  ],
+  [
+   1741.0,
+   "video generators to learn how to create"
+  ],
+  [
+   1742.8,
+   "more realistic movements. Now, if you"
+  ],
+  [
+   1744.9,
+   "scroll up to the top of the page, they"
+  ],
+  [
+   1746.3,
+   "have released a GitHub repo, and here it"
+  ],
+  [
+   1748.8,
+   "says that they will release the full"
+  ],
+  [
+   1750.6,
+   "code plus pre-trained models and the"
+  ],
+  [
+   1752.8,
+   "entire data set, which is fantastic. For"
+  ],
+  [
+   1755.8,
+   "now, if you're interested in reading"
+  ],
+  [
+   1757.2,
+   "further or checking out more examples,"
+  ],
+  [
+   1759.2,
+   "I'll link to this main page in the"
+  ],
+  [
+   1760.6,
+   "description below. Next up, this AI is"
+  ],
+  [
+   1762.9,
+   "pretty crazy. It's called Flow Act-R1,"
+  ],
+  [
+   1765.8,
+   "and this can create streaming and"
+  ],
+  [
+   1767.6,
+   "infinite length videos of people"
+  ],
+  [
+   1770.0,
+   "talking. You can even generate this in"
+  ],
+  [
+   1772.3,
+   "real time at a stable 25 frames per"
+  ],
+  [
+   1775.1,
+   "second and 480p resolution with a"
+  ],
+  [
+   1777.7,
+   "startup latency of only around 1.5"
+  ],
+  [
+   1780.2,
+   "seconds. So, you just need to input some"
+  ],
+  [
+   1782.8,
+   "audio. This could be just yourself"
+  ],
+  [
+   1784.3,
+   "talking in real time, plus you would"
+  ],
+  [
+   1786.1,
+   "enter a reference image of the character"
+  ],
+  [
+   1788.3,
+   "and the background, and then you can"
+  ],
+  [
+   1789.7,
+   "also add in an optional text prompt to"
+  ],
+  [
+   1791.9,
+   "condition this further. But afterwards,"
+  ],
+  [
+   1793.7,
+   "you get a very realistic video of"
+  ],
+  [
+   1796.1,
+   "someone talking in real time. Here are"
+  ],
+  [
+   1798.2,
+   "some examples."
+  ],
+  [
+   1804.5,
+   ">> [music]"
+  ],
+  [
+   1834.0,
+   "[music]"
+  ],
+  [
+   1849.7,
+   "[snorts]"
+  ],
+  [
+   1854.1,
+   ">> So, as you can see, all of these look"
+  ],
+  [
+   1855.9,
+   "super realistic. It's getting harder and"
+  ],
+  [
+   1858.1,
+   "harder to tell that these videos are"
+  ],
+  [
+   1860.2,
+   "generated with AI. The really cool thing"
+  ],
+  [
+   1862.7,
+   "is, it's not just a head that talks,"
+  ],
+  [
+   1864.8,
+   "right? It's actually able to generate"
+  ],
+  [
+   1866.2,
+   "some really natural and expressive"
+  ],
+  [
+   1868.3,
+   "behaviors. Like sometimes they move"
+  ],
+  [
+   1870.2,
+   "their head around, sometimes they move"
+  ],
+  [
+   1871.6,
+   "their hands, etc., which makes it super"
+  ],
+  [
+   1873.9,
+   "realistic."
+  ],
+  [
+   1879.2,
+   ">> [music]"
+  ],
+  [
+   1889.8,
+   ">> You can see this girl's like brushing"
+  ],
+  [
+   1891.2,
+   "her hair. She's like kind of looking at"
+  ],
+  [
+   1892.9,
+   "the screen. I mean, everything looks way"
+  ],
+  [
+   1894.6,
+   "more realistic and human-like compared"
+  ],
+  [
+   1896.9,
+   "to other AI talking videos that you"
+  ],
+  [
+   1898.8,
+   "might be familiar with from before."
+  ],
+  [
+   1900.7,
+   "Here's some other crazy demos."
+  ],
+  [
+   1902.5,
+   ">> exactly what's going on and what is"
+  ],
+  [
+   1904.8,
+   "expected as part of that clinical"
+  ],
+  [
+   1907.2,
+   "supervision."
+  ],
+  [
+   1908.9,
+   "Mhm. And so, for some folks that are"
+  ],
+  [
+   1910.9,
+   "doing only clinical supervision, but not"
+  ],
+  [
+   1912.8,
+   "doing the second part, which is"
+  ],
+  [
+   1914.0,
+   "administrative supervision, clinical"
+  ],
+  [
+   1916.2,
+   "supervisors tend to find themselves as"
+  ],
+  [
+   1917.9,
+   "we're staffing cases, we're looking at"
+  ],
+  [
+   1919.4,
+   "countertransference and transference,"
+  ],
+  [
+   1921.2,
+   "we're looking at self of therapist work,"
+  ],
+  [
+   1923.5,
+   "like we're doing the meat of what most"
+  ],
+  [
+   1925.3,
+   "of us as supervisors love to do, which"
+  ],
+  [
+   1927.0,
+   "is this clinical component of tell me"
+  ],
+  [
+   1929.3,
+   "about your clients and how you're"
+  ],
+  [
+   1930.5,
+   "feeling about them and the work that"
+  ],
+  [
+   1931.8,
+   "you're doing. toned down version than"
+  ],
+  [
+   1934.3,
+   "dimmer"
+  ],
+  [
+   1935.7,
+   "than in the US. Like how did you find"
+  ],
+  [
+   1937.0,
+   "that out?"
+  ],
+  [
+   1938.8,
+   "Yeah, so we with that with that"
+  ],
+  [
+   1941.4,
+   "specific campaign, it was performing"
+  ],
+  [
+   1943.4,
+   "really well in the US. Same offer, same"
+  ],
+  [
+   1945.8,
+   "type of targeting,"
+  ],
+  [
+   1947.5,
+   "and then we took the same script."
+  ],
+  [
+   1949.4,
+   "And this doesn't just have to work with"
+  ],
+  [
+   1951.2,
+   "humans. So, here are some examples with"
+  ],
+  [
+   1953.2,
+   "some different artistic styles. And"
+  ],
+  [
+   1955.6,
+   "here's the thing, if you compare the win"
+  ],
+  [
+   1957.7,
+   "rate of this new FlowAct R1 with other"
+  ],
+  [
+   1960.5,
+   "competitors like Kling Avatar or Live"
+  ],
+  [
+   1962.7,
+   "Avatar or OmniHuman 1.5, which I've gone"
+  ],
+  [
+   1965.5,
+   "over on my channel before, by far"
+  ],
+  [
+   1967.7,
+   "FlowAct R1 wins the majority of the"
+  ],
+  [
+   1970.5,
+   "time. And I mean, qualitatively speaking"
+  ],
+  [
+   1972.6,
+   "just from these demos, it does seem to"
+  ],
+  [
+   1974.6,
+   "be like insanely realistic. So, here are"
+  ],
+  [
+   1977.2,
+   "some comparisons for your reference."
+  ],
+  [
+   1978.8,
+   "FlowAct is the second column, and as you"
+  ],
+  [
+   1981.1,
+   "can see, this dude just moves a lot more"
+  ],
+  [
+   1983.4,
+   "realistically, as if he's like an actual"
+  ],
+  [
+   1985.8,
+   "live streamer. You know, the other tools"
+  ],
+  [
+   1987.4,
+   "are not bad, but as you can see, like"
+  ],
+  [
+   1989.3,
+   "for Live Avatar, his face kind of"
+  ],
+  [
+   1991.6,
+   "changes, and then for OmniHuman 1.5, it"
+  ],
+  [
+   1994.4,
+   "can't really do longer durations. Kling"
+  ],
+  [
+   1996.6,
+   "Avatar 2.0 is actually really good, but"
+  ],
+  [
+   1999.0,
+   "he doesn't really move. He just stays at"
+  ],
+  [
+   2000.8,
+   "that one position, so it's not as"
+  ],
+  [
+   2002.4,
+   "natural, whereas you can see for FlowAct"
+  ],
+  [
+   2004.3,
+   "R1, the dude is moving all over the"
+  ],
+  [
+   2005.8,
+   "place. He's moving his hands and"
+  ],
+  [
+   2007.3,
+   "fingers. This looks way more natural."
+  ],
+  [
+   2009.2,
+   "Now, if you scroll up to the top of the"
+  ],
+  [
+   2010.5,
+   "page, right now they've only released a"
+  ],
+  [
+   2012.6,
+   "technical report. This is quite"
+  ],
+  [
+   2014.5,
+   "groundbreaking, so there's no indication"
+  ],
+  [
+   2016.4,
+   "whether they will actually open source"
+  ],
+  [
+   2018.1,
+   "this or not. But if you're interested in"
+  ],
+  [
+   2020.4,
+   "reading further or checking out more"
+  ],
+  [
+   2021.8,
+   "demos, I'll link to this main page in"
+  ],
+  [
+   2023.9,
+   "the description below. Also this week,"
+  ],
+  [
+   2026.0,
+   "we have a new open-source video"
+  ],
+  [
+   2027.9,
+   "generator. It's called Linum V2, and the"
+  ],
+  [
+   2030.8,
+   "really crazy thing is, this wasn't made"
+  ],
+  [
+   2033.3,
+   "by some huge AI company with a lot of"
+  ],
+  [
+   2035.8,
+   "funding or with a ton of GPUs. This was"
+  ],
+  [
+   2038.4,
+   "just made by a team of two brothers. And"
+  ],
+  [
+   2040.9,
+   "apparently, they trained this model"
+  ],
+  [
+   2042.4,
+   "completely from scratch, starting with"
+  ],
+  [
+   2044.5,
+   "text to video. Now, here are some sample"
+  ],
+  [
+   2046.7,
+   "generations for your reference. You can"
+  ],
+  [
+   2048.7,
+   "see the quality of this isn't as good as"
+  ],
+  [
+   2051.1,
+   "the leading open-source video generators"
+  ],
+  [
+   2053.3,
+   "out there, such as 1 2.2 or LTX2, which"
+  ],
+  [
+   2056.9,
+   "has audio natively built in. And the"
+  ],
+  [
+   2059.2,
+   "limitation of this is this can only"
+  ],
+  [
+   2061.0,
+   "generate like two to five-second clips,"
+  ],
+  [
+   2063.1,
+   "whereas for 1 2.2, we already have like"
+  ],
+  [
+   2065.7,
+   "Stable Video Infinity, which can"
+  ],
+  [
+   2067.2,
+   "generate much longer clips. And for"
+  ],
+  [
+   2069.1,
+   "LTX2, it can also generate like clips of"
+  ],
+  [
+   2071.4,
+   "up to 20 seconds or even longer. But"
+  ],
+  [
+   2073.7,
+   "nevertheless, this is still very"
+  ],
+  [
+   2075.3,
+   "impressive considering that it's just a"
+  ],
+  [
+   2076.8,
+   "team of two who trained this from"
+  ],
+  [
+   2078.6,
+   "scratch. So, here are some additional"
+  ],
+  [
+   2080.6,
+   "specs. This is a 2 billion parameter"
+  ],
+  [
+   2082.8,
+   "text to video model, so it can only do"
+  ],
+  [
+   2085.2,
+   "text to video. It can't do like image to"
+  ],
+  [
+   2086.9,
+   "video or capabilities yet. And they"
+  ],
+  [
+   2089.5,
+   "released two different versions. One can"
+  ],
+  [
+   2091.2,
+   "generate 720p, and the other can"
+  ],
+  [
+   2093.2,
+   "generate 360p. If I click into this 720"
+  ],
+  [
+   2095.9,
+   "one, even though this is like 2 billion"
+  ],
+  [
+   2097.8,
+   "parameters, this is still pretty huge"
+  ],
+  [
+   2099.6,
+   "with a total size of 18 gigabytes."
+  ],
+  [
+   2102.0,
+   "Anyways, on these Hugging Face repos, it"
+  ],
+  [
+   2104.4,
+   "contains all the instructions on how to"
+  ],
+  [
+   2106.5,
+   "download and run this locally on your"
+  ],
+  [
+   2108.6,
+   "computer. If you're interested in"
+  ],
+  [
+   2110.6,
+   "checking out more demos or reading their"
+  ],
+  [
+   2112.3,
+   "story, I'll link to this main page in"
+  ],
+  [
+   2114.2,
+   "the description below. Next up, this AI"
+  ],
+  [
+   2116.6,
+   "is also super fascinating. It's called"
+  ],
+  [
+   2118.8,
+   "Motion 3 to 4, and this can basically"
+  ],
+  [
+   2121.2,
+   "take a character from a video and turn"
+  ],
+  [
+   2123.8,
+   "them into 4D. In other words, a 3D"
+  ],
+  [
+   2126.6,
+   "video. So, for example, let's say we"
+  ],
+  [
+   2128.4,
+   "have this video of a boxing hamster."
+  ],
+  [
+   2130.8,
+   "Well, we can turn this character into 4D"
+  ],
+  [
+   2133.3,
+   "like this. It's basically a 3D scene,"
+  ],
+  [
+   2135.9,
+   "but the fourth dimension is time. Or"
+  ],
+  [
+   2138.0,
+   "here's another example of this dancing"
+  ],
+  [
+   2139.9,
+   "panda. Now, in addition to like"
+  ],
+  [
+   2141.7,
+   "fictional characters, this can also take"
+  ],
+  [
+   2143.8,
+   "in a real video and segment the"
+  ],
+  [
+   2145.6,
+   "character from that and generate it in"
+  ],
+  [
+   2147.2,
+   "3D, as you can see in this example. Or"
+  ],
+  [
+   2149.9,
+   "here's another example for your"
+  ],
+  [
+   2151.6,
+   "reference. Now, it's not perfect. There"
+  ],
+  [
+   2153.6,
+   "are some errors with the segmentation"
+  ],
+  [
+   2155.3,
+   "and the bunny's face in this example."
+  ],
+  [
+   2157.1,
+   "This can also transfer the motion of one"
+  ],
+  [
+   2159.8,
+   "4D scene onto another object. So, for"
+  ],
+  [
+   2162.3,
+   "example, if the source is on the left,"
+  ],
+  [
+   2163.8,
+   "well, we can transfer this motion onto"
+  ],
+  [
+   2165.7,
+   "this chicken or this dinosaur like this."
+  ],
+  [
+   2168.4,
+   "Anyways, if you scroll up to the top of"
+  ],
+  [
+   2170.0,
+   "the page, the awesome thing is they've"
+  ],
+  [
+   2171.7,
+   "released the code to this already. If"
+  ],
+  [
+   2174.1,
+   "you scroll down a bit, here it contains"
+  ],
+  [
+   2175.7,
+   "all the instructions on how to download"
+  ],
+  [
+   2177.9,
+   "and run this locally on your computer."
+  ],
+  [
+   2180.4,
+   "Plus, they've also released the training"
+  ],
+  [
+   2182.4,
+   "code to this, as well as the code on how"
+  ],
+  [
+   2184.6,
+   "to evaluate it. Anyways, if you're"
+  ],
+  [
+   2186.4,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2188.2,
+   "to this main page in the description"
+  ],
+  [
+   2189.9,
+   "below. Also this week, we have a new"
+  ],
+  [
+   2192.4,
+   "state-of-the-art vision model, which is"
+  ],
+  [
+   2194.2,
+   "called Step 3 VL 10B. This is basically"
+  ],
+  [
+   2198.1,
+   "a language model with vision"
+  ],
+  [
+   2199.8,
+   "capabilities, which means it can analyze"
+  ],
+  [
+   2202.0,
+   "images or even potentially video. Here"
+  ],
+  [
+   2204.5,
+   "are some impressive use cases. You can"
+  ],
+  [
+   2206.5,
+   "give it this image and get it to"
+  ],
+  [
+   2208.4,
+   "generate the Morse code for Step Fun,"
+  ],
+  [
+   2211.5,
+   "and it would think through the process"
+  ],
+  [
+   2213.4,
+   "and give you this final answer. So, this"
+  ],
+  [
+   2215.7,
+   "is the Morse code for Step Fun. Or you"
+  ],
+  [
+   2217.9,
+   "can just feed it this screenshot. It's"
+  ],
+  [
+   2219.8,
+   "quite complex with this sidebar plus a"
+  ],
+  [
+   2222.2,
+   "lot of code plus this diagram, and then"
+  ],
+  [
+   2224.8,
+   "ask it what's the minimum number of"
+  ],
+  [
+   2227.3,
+   "chapter text files the student has"
+  ],
+  [
+   2229.6,
+   "opened, and it's actually reasoning"
+  ],
+  [
+   2231.4,
+   "through the screenshot and trying to"
+  ],
+  [
+   2233.8,
+   "count the number of text files. And here"
+  ],
+  [
+   2236.4,
+   "it gives us the final answer, which is"
+  ],
+  [
+   2238.3,
+   "indeed five. It's also pretty good at"
+  ],
+  [
+   2241.2,
+   "graph reasoning. So, here's a pretty"
+  ],
+  [
+   2242.7,
+   "complex graph, and then you can ask it"
+  ],
+  [
+   2244.7,
+   "how many edges have the shortest length."
+  ],
+  [
+   2247.0,
+   "And so, it's analyzing the image and"
+  ],
+  [
+   2248.5,
+   "reasoning through everything and giving"
+  ],
+  [
+   2250.2,
+   "you the answer of four, which is indeed"
+  ],
+  [
+   2252.8,
+   "correct. If you compare Step Fun VL with"
+  ],
+  [
+   2255.9,
+   "other larger state-of-the-art models,"
+  ],
+  [
+   2258.0,
+   "I'm not sure why they're still using"
+  ],
+  [
+   2259.5,
+   "Gemini 2.5 and not Gemini 3, but"
+  ],
+  [
+   2262.3,
+   "anyways, you can see that Step Fun is"
+  ],
+  [
+   2264.9,
+   "way smaller at only 10 billion"
+  ],
+  [
+   2266.9,
+   "parameters, whereas the other ones are"
+  ],
+  [
+   2268.4,
+   "like hundreds of billions of parameters"
+  ],
+  [
+   2270.5,
+   "in size. But as you can see, the average"
+  ],
+  [
+   2272.9,
+   "score is pretty much on par with these"
+  ],
+  [
+   2275.5,
+   "larger models. Here are some other"
+  ],
+  [
+   2277.4,
+   "benchmark scores for your reference. And"
+  ],
+  [
+   2279.4,
+   "again, this tiny 10 billion parameter"
+  ],
+  [
+   2281.6,
+   "model performs pretty close to the"
+  ],
+  [
+   2283.6,
+   "flagship models out there. Here are some"
+  ],
+  [
+   2285.6,
+   "other scores on like STEM and multimodal"
+  ],
+  [
+   2287.7,
+   "reasoning, recognition, and general"
+  ],
+  [
+   2289.7,
+   "visual questions, counting, 2D and 3D"
+  ],
+  [
+   2292.7,
+   "spatial understanding, and basically on"
+  ],
+  [
+   2294.8,
+   "average, it either scored the best or is"
+  ],
+  [
+   2297.1,
+   "pretty close to the state-of-the-art"
+  ],
+  [
+   2298.6,
+   "larger models out there. The awesome"
+  ],
+  [
+   2300.6,
+   "thing is this is open source. So, if you"
+  ],
+  [
+   2303.2,
+   "click on this GitHub repo, here it"
+  ],
+  [
+   2305.1,
+   "contains all the instructions on how to"
+  ],
+  [
+   2307.1,
+   "download and run this locally on your"
+  ],
+  [
+   2309.2,
+   "computer. And you know, this is actually"
+  ],
+  [
+   2311.0,
+   "pretty small for a state-of-the-art"
+  ],
+  [
+   2312.8,
+   "visual model out there. It's only 10"
+  ],
+  [
+   2314.9,
+   "billion parameters, and if I click on"
+  ],
+  [
+   2316.8,
+   "the Hugging Face repo, the total size of"
+  ],
+  [
+   2318.6,
+   "everything is only 20 gigabytes in size."
+  ],
+  [
+   2321.2,
+   "So, you can even fit this with a 4090."
+  ],
+  [
+   2323.6,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   2325.4,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2327.2,
+   "the description below. Also this week,"
+  ],
+  [
+   2329.4,
+   "Nvidia releases a very interesting AI"
+  ],
+  [
+   2332.5,
+   "called Motive. This helps improve the"
+  ],
+  [
+   2334.9,
+   "quality of AI videos by figuring out"
+  ],
+  [
+   2338.0,
+   "which parts of the training data are"
+  ],
+  [
+   2339.4,
+   "most important for creating realistic"
+  ],
+  [
+   2341.7,
+   "motion in videos. For example, if you"
+  ],
+  [
+   2344.6,
+   "want to generate a video of a foam cube"
+  ],
+  [
+   2347.4,
+   "floating on water, this is quite a"
+  ],
+  [
+   2349.6,
+   "physically tricky motion for the AI"
+  ],
+  [
+   2352.2,
+   "generator to get correctly. So, in the"
+  ],
+  [
+   2354.6,
+   "training data, how this works is they"
+  ],
+  [
+   2356.8,
+   "have this score called I, and it applies"
+  ],
+  [
+   2359.9,
+   "it to relevant clips. For example,"
+  ],
+  [
+   2362.3,
+   "things related to water or things"
+  ],
+  [
+   2364.4,
+   "floating in water. Basically, here are"
+  ],
+  [
+   2366.3,
+   "some examples of clips with high motion"
+  ],
+  [
+   2369.1,
+   "similarity. Now, in contrast, it also"
+  ],
+  [
+   2371.6,
+   "has clips which are completely"
+  ],
+  [
+   2373.6,
+   "irrelevant or they have like a negative"
+  ],
+  [
+   2375.8,
+   "influence. So, you can see like all"
+  ],
+  [
+   2377.4,
+   "these clips are completely irrelevant or"
+  ],
+  [
+   2379.3,
+   "they can even harm the understanding of"
+  ],
+  [
+   2381.9,
+   "how a foam cube floats on water. Here's"
+  ],
+  [
+   2384.2,
+   "another example. If the goal is to"
+  ],
+  [
+   2386.2,
+   "understand how an orange rolls on a"
+  ],
+  [
+   2388.2,
+   "counter, here are all the videos from"
+  ],
+  [
+   2390.0,
+   "the training data that it has selected,"
+  ],
+  [
+   2392.2,
+   "which are the most important or"
+  ],
+  [
+   2394.1,
+   "relevant, and then conversely here are"
+  ],
+  [
+   2396.0,
+   "all the clips that have a negative"
+  ],
+  [
+   2397.7,
+   "influence or they have like conflicting"
+  ],
+  [
+   2399.7,
+   "dynamics. And basically what they found"
+  ],
+  [
+   2402.3,
+   "is that if you add this motive framework"
+  ],
+  [
+   2405.0,
+   "during training to selectively choose"
+  ],
+  [
+   2407.8,
+   "the clips to train the AI on certain"
+  ],
+  [
+   2410.5,
+   "tricky actions, then it actually"
+  ],
+  [
+   2412.3,
+   "improves the quality of generated videos"
+  ],
+  [
+   2414.2,
+   "by 8%. And for all these benchmarks like"
+  ],
+  [
+   2417.1,
+   "background consistency, motion"
+  ],
+  [
+   2418.8,
+   "smoothness, dynamic degree, aesthetic"
+  ],
+  [
+   2420.9,
+   "quality, it performs much better than"
+  ],
+  [
+   2422.8,
+   "just the base model or just fine-tuning."
+  ],
+  [
+   2425.2,
+   "It also has a 74% win rate versus just"
+  ],
+  [
+   2428.8,
+   "the base model. Now, if you scroll up to"
+  ],
+  [
+   2430.5,
+   "the top of the page, they have released"
+  ],
+  [
+   2432.0,
+   "a technical paper and they say the code"
+  ],
+  [
+   2434.3,
+   "is coming soon, which is fantastic. For"
+  ],
+  [
+   2436.9,
+   "now, if you're interested in reading"
+  ],
+  [
+   2438.5,
+   "further, I'll link to this main page in"
+  ],
+  [
+   2440.2,
+   "the description below. And that sums up"
+  ],
+  [
+   2442.4,
+   "all the highlights in AI this week. Let"
+  ],
+  [
+   2445.5,
+   "me know in the comments what you think"
+  ],
+  [
+   2446.8,
+   "of all of this. Which piece of news was"
+  ],
+  [
+   2448.9,
+   "your favorite and which tool are you"
+  ],
+  [
+   2451.0,
+   "most looking forward to trying out? As"
+  ],
+  [
+   2453.9,
+   "always, I will be on the lookout for the"
+  ],
+  [
+   2456.2,
+   "top AI news and tools to share with you."
+  ],
+  [
+   2459.0,
+   "So, if you enjoyed this video, remember"
+  ],
+  [
+   2461.1,
+   "to like, share, subscribe, and stay"
+  ],
+  [
+   2463.0,
+   "tuned for more content. Also, there's"
+  ],
+  [
+   2465.4,
+   "just so much happening in the world of"
+  ],
+  [
+   2467.2,
+   "AI every week, I can't possibly cover"
+  ],
+  [
+   2469.6,
+   "everything"
+  ],
+  [
+   2471.4,
+   "So, to really stay up-to-date with all"
+  ],
+  [
+   2474.2,
+   "that's going on in AI, be sure to"
+  ],
+  [
+   2476.3,
+   "subscribe to my free weekly newsletter."
+  ],
+  [
+   2478.9,
+   "The link to that will be in the"
+  ],
+  [
+   2480.1,
+   "description below. Thanks for watching"
+  ],
+  [
+   2482.2,
+   "and I'll see you in the next one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "VIGA",
@@ -110,7 +4487,7 @@
    "start": 60,
    "end": 152,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Vega which stands for vision as inverse graphics agent and this can basically take a picture and recreate it as a 3D scene that can be edited in Blender. This is basically an AI agent that can autonomously do multiple tasks for you. So for example, you can take this image and then prompt the agent to generate an interactive 3D version of this and then throw a ball into it. This agent would then proceed to reconstruct this 3D scene in Blender and here's what you get. By the way, it looks really similar to the painting which is very impressive. And then afterwards, you can throw a ball at the scene like this. Super cool. Or here's another example where we can input this photo and it can reconstruct it very well. And then here are some other examples. It's also really good at handling even reflective materials and if you throw a ball at the mirror, it also knows to smash it like this. It also understands how each individual object should move and what would happen if you messed around with it like this. Super cool. Now if you compare Vega with other AI Blender agents, you can see that Vega on average gets the best score. And then here are some other benchmarks for your reference. The awesome thing is if you scroll up to the top of the page, they have released a GitHub repo and here it contains all the instructions on how to download and run this locally on your computer. Note that here you do need to have a CUDA GPU. Anyways, if you're interested in reading further, I'll link to this main page in the description below. Next up, this AI is super useful."
   },
   {
    "name": "VideoMama",
@@ -120,7 +4497,7 @@
    "start": 152,
    "end": 288,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Video Mama, a pretty fun name, and this can basically separate objects from the background in videos. So here's how it works. You would input your video and then input a rough outline or mask of the object you want to separate and this AI would basically output a very precise outline of this object with a transparent background. So here you can see it added to a green screen, but you can also turn this into an alpha channel like this. Notice that this video is really tricky because her hair is flying all over the place and this type of hair is just extremely hard to segment accurately especially in a fast-moving video like this. But as you can see, Video Mama is able to handle this very well. Here's another super challenging example where let's say we have this reference video and we want to segment the leaves only. So we can just input a very rough outline like this and it would proceed to segment these leaves very accurately. It's able to mask all these details. And then here is the alpha channel for your reference as well. Very impressive. Here's yet another insanely hard example with this dandelion and any like feathery texture like this is just super hard to mask out with traditional methods. But after plugging it through this AI, look how good the segmentation is. And then here is the alpha channel for your reference. This is very impressive. Here are some even harder examples of the cigarette with smoke and it's still able to, you know, segment the cigarette plus the smoke very well. And then here's the alpha channel. You can see it can also do translucency where it's not just completely black and white. Very impressive. Here's another tricky example with hair flying all over the place. And if you look at some quantitative results in terms of all these different benchmark scores, basically this new Video Mama performs the best. The awesome thing is if you scroll up to the top of the page, they've already released the code to this. So if you click on this GitHub repo and you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Plus they've also released the code on how to generate your own training data set and how to train it. If you're interested in reading further, I'll link to this main page in the description below. Next up, this AI is"
   },
   {
    "name": "LightOnOCR",
@@ -130,7 +4507,7 @@
    "start": 288,
    "end": 410,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is called Light on OCR and this is a super tiny 1 billion parameter model that's incredibly good at optical character recognition. In other words, it can take a really complicated image and parse all the text from the image. Here are some examples. For example, here is a super complicated table on the left with all these different columns and items plus some notes on the right plus a legend at the bottom, but you can just plug this entire screenshot into this OCR and it's able to parse everything as you can see here. And all these numbers are actually accurate. Or here's another example where you can just plug in a screenshot of this paper and it can parse everything into raw text on the right. Here's another example where we can take a screenshot of this post and it's able to parse it very nicely like this. However, note that it can't do emojis as you can see here. Or you can also feed it a scan of this book and it's able to transcribe it very well. The crazy thing is this is only like 1 billion parameters so it's super lightweight. You can even run this on consumer grade hardware and it's state of the art across many different benchmarks including handling archive papers or old scans or tables. You can see it even beats Deep Seek OCR which is way larger plus Baidu's Paddle OCR, both of which are state of the art, but this new Light on OCR is even better at least according to this table. Here's another chart showing the performance of Light on OCR versus the speed. And as you can see, this is not only better but also way faster than the other competitors. The awesome thing is they've released everything already. So here are the links to all the models. If I just click on this base one, the total size of everything is only 2 gigabytes in size. So you can comfortably fit this within like most consumer grade GPUs. Anyways, if you're interested in reading further, I'll link to this main announcement page in the description below. Also this"
   },
   {
    "name": "PersonaPlex",
@@ -140,7 +4517,7 @@
    "start": 410,
    "end": 712,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Nvidia releases a real-time conversational AI which you can talk to. Best of all, this is free and open source. So it's called Persona Plex and here are some demos. Do you want to hear a funny joke? Yes. >> >> Okay. I haven't even said it yet, but >> Yeah, go ahead. Yeah, it's going to be really funny when I actually say the joke. Okay. So why did the picture go to prison? To get away from the mirror. No, because it was framed. Oh. >> >> That's a good one. That's a good one. Yeah. Yeah. Do you have any more? I've got one more for you. Okay, go ahead. Okay. What do you call a fake noodle? A fake noodle? I don't know. >> An impasta. >> >> Nice. Nice. Now you can even prompt it with like a system prompt to describe the role of this AI voice. So for example, you are a wise and friendly teacher. Answer questions or provide advice in a clear and engaging way. And here's an example. I've been thinking about starting a diet. Yeah, starting a diet can feel a bit daunting, but you could keep it simple. Focus on eating more veggies and fruits. Try to >> Before I forget, I signed up for a marathon. All right, congrats on signing up for the marathon. That's a big challenge. You've got a lot of time. Focus on building a solid base with regular long runs. Stay hydrated. Make sure you fuel right before and after and don't forget to stretch and take care of your feet. Or here's another example where the system prompt is you work for First Neuron Bank which is a bank and your name is Sani Virtanen. The customer's transaction for 1200 at Home Depot was declined. Verify customer identity, etc. etc. So let's see how this performs in this customer service scenario. I'm stuck here in line at Home Depot. I've got a bunch of tools that I'm trying to buy and my card got declined. Can you It's Oh no, that's never fun. Let me take your account. Can I get your full name and date of birth, please? Yeah, my name is James Hammer and my date of birth is Thanks, James. Let me pull that up real quick. One moment, please. Mhm. Okay, so I see the issue. There was a transaction for $1200 at Home Depot. Mhm. Your usual location is Seattle, but the transaction was attempted in Miami. That's what triggered the flag. Would you like me to resubmit the transaction? Yes, please. Please do. All right, then. I've confirmed your identity. The transaction should go through now."
   },
   {
    "name": "CoDance",
@@ -150,7 +4527,7 @@
    "start": 712,
    "end": 820,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Alibaba continues to release some really cool animation AIs. This one is called CoDance and it can animate multiple characters in an image and make them move and dance. So, here are various examples. All you need to do is input one reference image plus a pose skeleton moving like this, and as you can see, it can get multiple characters to move or dance according to the pose animation. And it doesn't matter if it's anime or 3D or any artistic style. It also doesn't matter if these characters are like non-human aspect ratios, it's still able to animate all of them quite consistently. Now, if you compare this with other competitor animation tools like animate anyone, Mimic Motion, UniAnimate, etc., you can see that especially if you enter multiple characters in your reference image, then these other competitors have a ton of errors, especially if the characters aren't like in human proportions. But for this new CoDance AI, it's able to animate multiple characters and any type of character, even cartoons, 3D, or like creatures with irregular non-human proportions. Really quickly, here's the architecture behind it and here's how it works. So, CoDance uses a two-part approach called unbind and then rebind. The unbind part basically helps the tool learn how to animate characters without being too rigid or strict. And then this rebind component helps the tool precisely control the animation and makes sure it's applied to the right characters. Now, if you scroll up to the top of the page, currently they've only released a technical paper. There's no indication whether they will open source this or not. But anyways, if you're interested in reading further or checking out more demos, I'll link to this main project page in the description below. Next up, this AI is"
   },
   {
    "name": "Waypoint",
@@ -160,7 +4537,7 @@
    "start": 820,
    "end": 919,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Waypoint 1 and this is a real-time interactive video generator. The latency is actually super low. They even have an online demo for you to try this out. So, if you scroll down here, here is the link to try this out. So, let me click into this and then let's press start. All right, so down here I can describe a scene or I can move my mouse to look around. And then I can also press the arrow keys to move around like this. So, down here let me describe a scene like uh cyberpunk city and let's see what it generates. And the transition was super fast, so it indeed applied a cyberpunk city. Now, as you can see, it hallucinates a lot. The video quality is pretty awful. It's not good at consistency. This hallucinates a lot. It definitely does not have memory of a scene, but hey, this is a real-time video generator and there's almost like zero latency. Here's another example. Let's try prompting something like uh colorful alien planet. And now it's slowly switching to this colorful alien planet as you can see here. Now, there's actually two variants of this, a small variant and a medium variant, which is coming soon. And they've already released the small model. If you click into it, it's actually relatively tiny for an open-source model. So, the total size of everything is like 25.2 GB. And then on this page, which I'll link to in the description below, it contains all the instructions on how to download and run this locally on your computer. Anyways, if you're interested in trying this demo out or reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "OmniTransfer",
@@ -170,7 +4547,7 @@
    "start": 919,
    "end": 1118,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Here's a super useful AI called OmniTransfer. This is actually insanely powerful because you can take anything from a reference video and transfer it over to a new video. For example, if you have this burning heart effect in your reference video, well, you can choose to transfer that VFX over to your new video. Or here's another VFX where we can like flip the character like this. This AI can basically copy that VFX over to your new video like this. Or here's another example. Now, instead of just copying VFX, you can also copy the expressions and motions of someone from a reference video onto your new character like this. And it doesn't just have to work with human characters. So, here's an example of this 3D character, but as you can see, it can completely copy the motion of your reference video. All right, here's a really weird example where we can get Mona Lisa to dance based on this reference video. Or we can get this Ultraman character to do gymnastics like this. Now, in addition to transferring pose and VFX, this can also just transfer the camera motion of a video onto a new video. So, here's an example of that. Or here's another example where we can have this orbit left camera movement. And here's another example where we can zoom in and out exactly like the reference video. It can even copy this parallax zoom effect from the reference video. Super cool. In addition to copying the VFX or the pose or the camera movement of a video, you can also directly transfer the character of a video onto a new video. So, on the left is the reference video. We can prompt this woman to do something else as you can see on the right. Or we can get this boy to do homework in a kitchen like this. And it's actually really good at face consistency. These characters do look exactly like the reference videos. Now, in addition to all of the above, you can also choose to just transfer the style over to your new video. So, for example, the reference video is on the left, well, we can transfer the style over with a new prompt like this, and here's what we get. Anyways, there are a ton of examples on this page. Like the name implies, OmniTransfer can pretty much transfer anything. It's a super powerful video editing tool. And here's the thing, if you compare this with other video generators in terms of copying VFX, you can see that OmniTransfer is by far the best one. The others aren't even close. The same goes"
   },
   {
    "name": "Qwen3 TTS tutorial",
@@ -180,7 +4557,7 @@
    "start": 1226,
    "end": 1316,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This is by Alibaba and it's called Qwen-3-TTS, and it's really powerful and flexible. You can clone anyone's voice with just a few seconds of their voice and make them say anything. So, for example, here's the reference voice. G'day, cobbers. My voice is a fair dinkum Aussie voice. Great for a ripper yarn about life down under. You'll be a true blue Aussie in no time, mate. And here's the generation. There's nothing more Australian than a fair dinkum surf session at Bondi with board shorts and zinc on your nose. Or you can also control emotions. For example, here's the transcript. You can get him to speak this out in a very sad and tearful voice. She said she would be here by noon. Or here's a very happy tone. She said she would be here by noon. Or here's a super angry tone. She said she would be here by noon. Plus, you can even just enter a prompt to design your own voice from scratch. So, for example, here is a very old man with a weak raspy voice. Back in my day, we didn't have much, but we knew how to make it last. Or here's a cartoon chipmunk voice. Back in my day, we didn't have much, but we knew how to make it last. Now, I already did a full review video on it, so I won't repeat too much here. See this video if you want to learn more and install it on your computer. Now, in addition to Qwen-3-TTS, we have another incredibly powerful text-to-speech called Lux-TTS. This is super lightweight, which means you can"
   },
   {
    "name": "LuxTTS",
@@ -190,7 +4567,7 @@
    "start": 1316,
    "end": 1441,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Basically run this at speeds that even exceed real time on just a CPU. So, here's a quick demo. The package will arrive at the front door tomorrow morning, and there's something super cool. I am hungry for blood. I want to drink some blood. Please, you need to step away from the edge right now. Please, step away from it. Sesquipedalian scholars will flock Xenozanaya lipolification of the pseudopsychotherapeutic method was punctuated by an honor rarely seen in such anti-disestablishmentarian circles. Now, if you look at their Hugging Face repo, notice that the total size of everything is only like 1.18 GB. So, here it says you can even reach like 250 times real time, which basically means it's really real time on a single GPU, and you can even achieve real time on just a CPU. In addition, they've released a free Hugging Face space for you to try this out online. So, let's click into this, and let's paste in a pretty tricky transcript with the same words but different pronunciations, like over here and over here. And then here's where we enter a reference audio. So, let's enter a clip of Trump. Let me play you the original reference clip first. Now, I have to also see because it takes two people to tango, and I say it all the time. And then feel free to play around with all of these settings, but I'm just going to leave it at the default, and then click generate speech. All right, and here's what I got. >> The record producer refused to record the band's new single. The wind was too strong to wind the kite string around the spool. And it's pretty good. Now, I would say it doesn't sound exactly like Trump. I think Qwen-3-TTS or other state-of-the-art tools like Vibe Voice, Index-TTS, they all can clone a voice better, but this is super lightweight. Again, this is like just 1 GB in size, so that's the advantage of this Lux-TTS. Anyways, if you're interested in trying this out, all the instructions are over here on how you can install it and run it locally on your computer. If you're interested in reading further, I'll link to this main GitHub repo in the description below. And we are not done"
   },
   {
    "name": "VibeVoice ASR",
@@ -200,7 +4577,7 @@
    "start": 1441,
    "end": 1630,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "With voice, so we have another super useful voice model this week, and this time it's from Microsoft. It's called Vibe Voice ASR. Now, this is basically the opposite of text-to-speech. So, this is for converting audio into text, or basically transcription. Here they released a free interface for you to try this out. So, let's try a quick example. Here is where I would upload an audio clip, or I can just record some audio over here. Let me drag a quick audio file. This is from a sponsor's integration. Let me play you the first few seconds of this. Speaking of AI tools, you've got to check out Artlist, the sponsor of this video. Artlist is the ultimate platform for video creators, and so on and so forth. This is like almost 2 minutes long, and then here you can add some custom context for better recognition, but I'm just going to leave it empty, and I'm just going to leave all the settings the same and click on transcribe, and let's see what we get. Now, this is super quick, as you can see, within 6 seconds, it has already finished transcribing this entire thing. This is way faster than other open-source transcription tools like OpenAI's Whisper. And the awesome thing is, it got a lot of like complex names correct. For example, Artlist, and then Sora-2. It could not get VEO-3.1, but it was pretty close, but it did get Kling and LTX-2. Now, because it made a mistake on VEO-3.1, what I could do instead is actually add these custom terms over here. So, for example, I can add VEO-3.1, or if I want to spell Kling in capital letters, I can do like this, just so it knows to spell it this way when it encounters these words. Now, here are some additional specs. This accepts up to 60 minutes of continuous audio input. So, you can plug in, you know, an entire long podcast into this to transcribe at once. It also has consistent speaker tracking and semantic coherence across the entire hour. So, back to my example transcript over here, cracking the eggs and whisk until smooth, etc., etc. This is indeed from another speaker. So, here it correctly identified that this is speaker one and not speaker zero, which is myself. Super impressive. Now, here are some benchmark scores for your reference. In terms of error rate, Vibe Voice ASR has by far the lowest error rate, even compared with the state-of-the-art models out there, which are like hundreds of times larger. Here are some other error rates,"
   },
   {
    "name": "FrankenMotion",
@@ -210,7 +4587,7 @@
    "start": 1630,
    "end": 1764,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called FrankenMotion, and this can generate human motions like walking or throwing or sitting from text prompts. As you can see in this example, you can string like multiple actions together. For example, here we have a person walking, then turning around, then sitting down on a chair, and then standing up, and then walking again. But it's able to generate this very realistically, and it can generate the pose skeleton of that person, plus it can also control individual body parts like the arms, the legs, the pelvis to create realistic movements. Here's another complex example where we have a person leaning back and forth while bringing hands to face, then they kneeled to tie the left shoe, then they stand up, then cup their hands to mouth while swiveling left and right. And it's actually able to handle this very well. These are really tricky prompts that, you know, normal video generators aren't able to capture very well. Or here's another example where the prompt is, the person starts in T-pose, then lower arms, stands in place, grabs the item with the right hand, passes it to the left hand, places it on a table, then raises arms back to T-pose again. And indeed, it's able to generate this very accurately. Here's another pretty complex example, as you can see from the prompt above, but it's able to render this very well. Notice again that it's able to break these continuous movements down into individual actions, as you can see in the bottom bar, and also individual parts of the body. Now, if you compare this with other similar tools like UniMotion or Dark Controller STM-C, you can see that on average, FrankenMotion performs more realistically. Here are some other examples for your reference. Now, while these generations by themselves might not be much, these could be very useful for training data for humanoid robots, as well as for video generators to learn how to create more realistic movements. Now, if you scroll up to the top of the page, they have released a GitHub repo, and here it says that they will release the full code plus pre-trained models and the entire data set, which is fantastic. For now, if you're interested in reading further or checking out more examples, I'll link to this main page in the description below. Next up, this AI is pretty crazy. It's called Flow Act-R1,"
   },
   {
    "name": "FlowAct R1",
@@ -220,7 +4597,7 @@
    "start": 1764,
    "end": 2025,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "And this can create streaming and infinite length videos of people talking. You can even generate this in real time at a stable 25 frames per second and 480p resolution with a startup latency of only around 1.5 seconds. So, you just need to input some audio. This could be just yourself talking in real time, plus you would enter a reference image of the character and the background, and then you can also add in an optional text prompt to condition this further. But afterwards, you get a very realistic video of someone talking in real time. Here are some examples. >> [snorts] >> So, as you can see, all of these look super realistic. It's getting harder and harder to tell that these videos are generated with AI. The really cool thing is, it's not just a head that talks, right? It's actually able to generate some really natural and expressive behaviors. Like sometimes they move their head around, sometimes they move their hands, etc., which makes it super realistic. >> >> You can see this girl's like brushing her hair. She's like kind of looking at the screen. I mean, everything looks way more realistic and human-like compared to other AI talking videos that you might be familiar with from before. Here's some other crazy demos. >> exactly what's going on and what is expected as part of that clinical supervision. Mhm. And so, for some folks that are doing only clinical supervision, but not doing the second part, which is administrative supervision, clinical supervisors tend to find themselves as we're staffing cases, we're looking at countertransference and transference, we're looking at self of therapist work, like we're doing the meat of what most of us as supervisors love to do, which is this clinical component of tell me about your clients and how you're feeling about them and the work that you're doing. toned down version than dimmer than in the US. Like how did you find that out? Yeah, so we with that with that specific campaign, it was performing really well in the US. Same offer, same type of targeting, and then we took the same script. And this doesn't just have to work with humans. So, here are some examples with some different artistic styles. And here's the thing, if you compare the win rate of this new FlowAct R1 with other competitors like Kling Avatar or Live Avatar or OmniHuman 1.5, which I've gone over on my channel before, by far"
   },
   {
    "name": "Linum V2",
@@ -230,7 +4607,7 @@
    "start": 2025,
    "end": 2115,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "We have a new open-source video generator. It's called Linum V2, and the really crazy thing is, this wasn't made by some huge AI company with a lot of funding or with a ton of GPUs. This was just made by a team of two brothers. And apparently, they trained this model completely from scratch, starting with text to video. Now, here are some sample generations for your reference. You can see the quality of this isn't as good as the leading open-source video generators out there, such as 1 2.2 or LTX2, which has audio natively built in. And the limitation of this is this can only generate like two to five-second clips, whereas for 1 2.2, we already have like Stable Video Infinity, which can generate much longer clips. And for LTX2, it can also generate like clips of up to 20 seconds or even longer. But nevertheless, this is still very impressive considering that it's just a team of two who trained this from scratch. So, here are some additional specs. This is a 2 billion parameter text to video model, so it can only do text to video. It can't do like image to video or capabilities yet. And they released two different versions. One can generate 720p, and the other can generate 360p. If I click into this 720 one, even though this is like 2 billion parameters, this is still pretty huge with a total size of 18 gigabytes. Anyways, on these Hugging Face repos, it contains all the instructions on how to download and run this locally on your computer. If you're interested in checking out more demos or reading their story, I'll link to this main page in the description below. Next up, this AI"
   },
   {
    "name": "Motion 3to4",
@@ -240,7 +4617,7 @@
    "start": 2115,
    "end": 2190,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Motion 3 to 4, and this can basically take a character from a video and turn them into 4D. In other words, a 3D video. So, for example, let's say we have this video of a boxing hamster. Well, we can turn this character into 4D like this. It's basically a 3D scene, but the fourth dimension is time. Or here's another example of this dancing panda. Now, in addition to like fictional characters, this can also take in a real video and segment the character from that and generate it in 3D, as you can see in this example. Or here's another example for your reference. Now, it's not perfect. There are some errors with the segmentation and the bunny's face in this example. This can also transfer the motion of one 4D scene onto another object. So, for example, if the source is on the left, well, we can transfer this motion onto this chicken or this dinosaur like this. Anyways, if you scroll up to the top of the page, the awesome thing is they've released the code to this already. If you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Plus, they've also released the training code to this, as well as the code on how to evaluate it. Anyways, if you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a new"
   },
   {
    "name": "Step3 VL",
@@ -250,7 +4627,7 @@
    "start": 2190,
    "end": 2328,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "State-of-the-art vision model, which is called Step 3 VL 10B. This is basically a language model with vision capabilities, which means it can analyze images or even potentially video. Here are some impressive use cases. You can give it this image and get it to generate the Morse code for Step Fun, and it would think through the process and give you this final answer. So, this is the Morse code for Step Fun. Or you can just feed it this screenshot. It's quite complex with this sidebar plus a lot of code plus this diagram, and then ask it what's the minimum number of chapter text files the student has opened, and it's actually reasoning through the screenshot and trying to count the number of text files. And here it gives us the final answer, which is indeed five. It's also pretty good at graph reasoning. So, here's a pretty complex graph, and then you can ask it how many edges have the shortest length. And so, it's analyzing the image and reasoning through everything and giving you the answer of four, which is indeed correct. If you compare Step Fun VL with other larger state-of-the-art models, I'm not sure why they're still using Gemini 2.5 and not Gemini 3, but anyways, you can see that Step Fun is way smaller at only 10 billion parameters, whereas the other ones are like hundreds of billions of parameters in size. But as you can see, the average score is pretty much on par with these larger models. Here are some other benchmark scores for your reference. And again, this tiny 10 billion parameter model performs pretty close to the flagship models out there. Here are some other scores on like STEM and multimodal reasoning, recognition, and general visual questions, counting, 2D and 3D spatial understanding, and basically on average, it either scored the best or is pretty close to the state-of-the-art larger models out there. The awesome thing is this is open source. So, if you click on this GitHub repo, here it contains all the instructions on how to download and run this locally on your computer. And you know, this is actually pretty small for a state-of-the-art visual model out there. It's only 10 billion parameters, and if I click on the Hugging Face repo, the total size of everything is only 20 gigabytes in size. So, you can even fit this with a 4090. Anyways, if you're interested in reading further, I'll link to this main page in the description below. Also this week,"
   },
   {
    "name": "Motive",
@@ -260,8 +4637,234 @@
    "start": 2328,
    "end": 2485,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Nvidia releases a very interesting AI called Motive. This helps improve the quality of AI videos by figuring out which parts of the training data are most important for creating realistic motion in videos. For example, if you want to generate a video of a foam cube floating on water, this is quite a physically tricky motion for the AI generator to get correctly. So, in the training data, how this works is they have this score called I, and it applies it to relevant clips. For example, things related to water or things floating in water. Basically, here are some examples of clips with high motion similarity. Now, in contrast, it also has clips which are completely irrelevant or they have like a negative influence. So, you can see like all these clips are completely irrelevant or they can even harm the understanding of how a foam cube floats on water. Here's another example. If the goal is to understand how an orange rolls on a counter, here are all the videos from the training data that it has selected, which are the most important or relevant, and then conversely here are all the clips that have a negative influence or they have like conflicting dynamics. And basically what they found is that if you add this motive framework during training to selectively choose the clips to train the AI on certain tricky actions, then it actually improves the quality of generated videos by 8%. And for all these benchmarks like background consistency, motion smoothness, dynamic degree, aesthetic quality, it performs much better than just the base model or just fine-tuning. It also has a 74% win rate versus just the base model. Now, if you scroll up to the top of the page, they have released a technical paper and they say the code is coming soon, which is fantastic. For now, if you're interested in reading further, I'll link to this main page in the description below. And that sums up all the highlights in AI this week. Let me know in the comments what you think of all of this. Which piece of news was your favorite and which tool are you most looking forward to trying out? As always, I will be on the lookout for the top AI news and tools to share with you. So, if you enjoyed this video, remember to like, share, subscribe, and stay tuned for more content. Also, there's just so much happening in the world of AI every week, I can't possibly cover everything So, to really stay up-to-date with all"
   }
  ],
- "transcript_blocked": 2
+ "transcript_blocked": 2,
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797940945,
+  "results": [
+   {
+    "does": "VIGA converts 2D images into editable 3D scenes within Blender using multimodal reasoning.",
+    "said": "Shows an AI agent autonomously reconstructing a 2D image into an interactive 3D scene in Blender. It allows throwing objects into the scene and handles complex artistic styles effectively.",
+    "category": "3D",
+    "tags": [
+     "image-to-3d",
+     "blender",
+     "scene-generation",
+     "multimodal-ai",
+     "interactive-3d",
+     "automated-workflow"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "VideoMaMa performs precise video matting to separate objects from backgrounds using generative priors.",
+    "said": "Says it takes a rough mask and outputs a precise transparent background, handling tricky hair and fast motion better than standard tools.",
+    "category": "Video",
+    "tags": [
+     "video-matting",
+     "object-segmentation",
+     "alpha-channel",
+     "green-screen",
+     "generative-prior",
+     "in-the-wild"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "LightOnOCR is a tiny 1B parameter model that accurately parses text from complex images and tables.",
+    "said": "Shows the model parsing complicated tables, legends, and papers into raw text with high accuracy despite its small size.",
+    "category": "Productivity",
+    "tags": [
+     "ocr",
+     "text-extraction",
+     "image-to-text",
+     "table-parsing",
+     "lightweight-model",
+     "screenshot-analysis"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "PersonaPlex is an open-source conversational AI model supporting customizable voices and real-time interaction.",
+    "said": "Says it is free, open-source, and handles interruptions and backchannels naturally while maintaining specific personas.",
+    "category": "LLM & Chat",
+    "tags": [
+     "conversational-ai",
+     "voice-cloning",
+     "role-playing",
+     "real-time-chat",
+     "nvidia",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "CoDance animates multiple characters in a single image based on a moving pose skeleton.",
+    "said": "Shows multiple diverse characters (anime, 3D, non-human) dancing consistently to a single pose skeleton input.",
+    "category": "Avatars & Animation",
+    "tags": [
+     "character-animation",
+     "multi-subject",
+     "pose-transfer",
+     "image-animation",
+     "dance-generation",
+     "robust-animation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Waypoint-1 generates real-time interactive video diffusion scenes controllable via mouse or text prompts.",
+    "said": "Shows low-latency generation of cyberpunk scenes but notes high hallucination rates and poor video quality.",
+    "category": "Video",
+    "tags": [
+     "video-generation",
+     "interactive-video",
+     "real-time-diffusion",
+     "scene-generation",
+     "mouse-control",
+     "hallucination"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "OmniTransfer transfers spatial appearance, VFX, expressions, and motion from a reference video to a new one.",
+    "said": "Shows copying burning heart effects, flips, and facial expressions from one video to another character seamlessly.",
+    "category": "Video",
+    "tags": [
+     "video-transfer",
+     "vfx-transfer",
+     "expression-mapping",
+     "motion-transfer",
+     "spatio-temporal",
+     "style-transfer"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Qwen3-TTS is a flexible text-to-speech model capable of voice cloning and emotion control.",
+    "said": "Shows cloning an Australian accent and controlling emotions to produce sad or tearful speech outputs.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-speech",
+     "voice-cloning",
+     "emotion-control",
+     "alibaba",
+     "voice-synthesis",
+     "accent-cloning"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "LuxTTS is a lightweight voice cloning model that achieves extremely fast generation speeds on CPU.",
+    "said": "Shows generation speeds exceeding 150x real-time (up to 250x) on a CPU with high quality and low latency.",
+    "category": "Audio & Music",
+    "tags": [
+     "text-to-speech",
+     "voice-cloning",
+     "fast-generation",
+     "cpu-inference",
+     "real-time-speech",
+     "voice-synthesis"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "VibeVoice ASR is a high-performance automatic speech recognition model for accurate audio transcription.",
+    "said": "Shows a free interface for uploading audio clips to convert speech into text with high accuracy.",
+    "category": "Productivity",
+    "tags": [
+     "speech-to-text",
+     "transcription",
+     "audio-recognition",
+     "microsoft",
+     "automatic-assembly",
+     "voice-transcription"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "FrankenMotion generates realistic human motions and allows fine-grained control over individual body parts.",
+    "said": "Shows chaining multiple actions like walking, turning, and sitting while controlling specific limbs like arms and legs.",
+    "category": "Video",
+    "tags": [
+     "human-motion",
+     "motion-generation",
+     "pose-generation",
+     "body-part-control",
+     "action-chaining",
+     "realistic-animation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "FlowAct R1 generates lifelike, real-time interactive humanoid videos from audio and reference images.",
+    "said": "Shows stable 25fps generation with low startup latency, creating realistic talking heads from audio inputs.",
+    "category": "Video",
+    "tags": [
+     "humanoid-video",
+     "real-time-video",
+     "talking-head",
+     "audio-driven",
+     "interactive-video",
+     "lifelike-animation"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Open-source text-to-video model generating short clips up to 720p resolution.",
+    "said": "Shows sample generations of a baby goat. Says it was trained from scratch by two brothers without major funding. Notes quality is lower than competitors like LTXV and clips are limited to 2-5 seconds.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "open-source",
+     "local-generation",
+     "short-clips",
+     "2b-parameters"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Framework for reconstructing 3D motion from single monocular video to create 4D synthesis.",
+    "said": "Shows a boxing hamster and dancing panda transformed into 3D scenes with time as the fourth dimension. Says it can segment real characters from videos. Notes segmentation errors and face artifacts in some examples.",
+    "category": "Video",
+    "tags": [
+     "3d-reconstruction",
+     "video-to-3d",
+     "motion-synthesis",
+     "monocular",
+     "4d-synthesis"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Compact 10B parameter multimodal model for visual perception and complex reasoning.",
+    "said": "Shows the model generating Morse code from an image and reasoning about code files in a screenshot. Says it outperforms larger open models and rivals top closed-source models despite its small size.",
+    "category": "LLM & Chat",
+    "tags": [
+     "multimodal",
+     "vision-language",
+     "reasoning",
+     "10b-parameters",
+     "image-analysis"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Framework for attributing motion in video generation to specific training data clips.",
+    "said": "Shows how it identifies clips relevant to physically tricky motions like floating cubes. Says it helps improve video quality by understanding which data drives realistic temporal dynamics. Notes it is a research framework for analysis.",
+    "category": "Research & Science",
+    "tags": [
+     "video-generation",
+     "motion-attribution",
+     "data-analysis",
+     "research-tool",
+     "temporal-dynamics"
+    ],
+    "access": "research-only"
+   }
+  ]
+ }
 }
