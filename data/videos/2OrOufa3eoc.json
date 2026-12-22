@@ -3855,5 +3855,89 @@
    "chapter_matched": false,
    "excerpt": "This is super lightweight. And yes, GGUFS are optimized for non-CUDA devices. So, you can even potentially run this on like AMD devices or CPU, although it's going to be a bit slower. So, anyways, I'll link to this page as well. And if you click on files and versions, here are all the different types of GGUFS that you can use. These are all pretty tiny, so you would choose the one that would fit within your VRAM. For example, if I have 4 GB of VRAM, I could probably go with this one, 4B Q6. So, let me click on download. And this goes in Comfy UI in models and then in unit. Let's click save. All right. Afterwards, back in Comfy UI, let me just load up the default text to image workflow and show you how to load the GGUF onto there. So, let me drag this text to image workflow again onto the interface, which should look like this. And again, we are not going to use the full model, which takes a bit longer. So, I'm just going to hold control, drag across these nodes, and then press Ctrl +B to deactivate them. And then down here, I'm going to hold down control again, and then press Ctrl +B to unbypass these nodes. Now, it's the same workflow as before. So, here's where you would enter a text prompt. In fact, let me just leave the text prompt as is. So,"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797896998,
+  "results": [
+   {
+    "does": "A 4-billion parameter distilled image generation model optimized for speed and flexibility.",
+    "said": "Shows performance of ~1.2 seconds on RTX 5090 with 8.4GB VRAM. Verdict: Best for speed-first deployments sacrificing some quality.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "distilled",
+     "4b",
+     "speed",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A 9-billion parameter image generation model offering maximum flexibility and fine-tuning capabilities.",
+    "said": "Shows performance of ~17 seconds on RTX 5090 with 9.2GB VRAM. Verdict: Use for training LoRAs or maximum output diversity.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "undistilled",
+     "9b",
+     "flexibility",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "An official collection of Flux.2 model variants including fp8 and fp4 quantizations.",
+    "said": "Shows how to update Comfy UI to the latest version via a portable Windows installer. Verdict: Recommended for standalone, conflict-free setups.",
+    "category": "Image",
+    "tags": [
+     "flux2",
+     "update",
+     "fp8",
+     "fp4",
+     "comfyui"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Official documentation and templates for running Flux.2 Klein workflows in ComfyUI.",
+    "said": "Shows two workflows: undistilled for flexibility/training and distilled for speed. Verdict: Distilled is faster but less flexible.",
+    "category": "Image",
+    "tags": [
+     "workflows",
+     "templates",
+     "flux2",
+     "comfyui",
+     "tutorial"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A quantized 4-billion parameter image model optimized for non-CUDA devices like AMD and CPUs.",
+    "said": "Shows GGUF files are tiny and can run on 4GB VRAM. Verdict: Slower on non-NVIDIA hardware but highly portable.",
+    "category": "Image",
+    "tags": [
+     "gguf",
+     "amd",
+     "cpu",
+     "4b",
+     "quantized"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A quantized 9-billion parameter image model optimized for non-CUDA devices like AMD and CPUs.",
+    "said": "Shows GGUF files are tiny and can run on 4GB VRAM. Verdict: Slower on non-NVIDIA hardware but highly portable.",
+    "category": "Image",
+    "tags": [
+     "gguf",
+     "amd",
+     "cpu",
+     "9b",
+     "quantized"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

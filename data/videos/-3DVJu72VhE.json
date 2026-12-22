@@ -2703,5 +2703,141 @@
    "chapter_matched": true,
    "excerpt": "You before, even this FP8 version is like 15 GB in size. What if you have even lower VRAM? Well, fortunately, this workflow also works with some even more compressed versions of one called GGUFS, which can fit on lower VRAM. So, let's go over how we can use these GGUFS in this workflow. I'll link to this page in the description below by Quanstack where they have created some GGUFS for 12.2 image to video. So, here, notice that again, because it's 1 2.2, you need to download both a high noise and a low-noise model. Let's click on high noise first. And then here you can select from all these different versions. The most compressed is Q2 and this is only like 5.3 GB. So you can even fit this comfortably within like 6 GB. Or if you have 8 GB, you can run this Q3 one. If you have 12 GB, you can run like Q5 or Q6. So for me, just as a quick example, I'm going to download this Q6 one, which is 12 GB. Let's click download. And this goes in comfy UI in models and then in unit. So that's the Q6 for high noise. I also need to go back a folder and download the Q6 for low noise. So let me scroll down here and then download this one. And this also goes in comfy UI in models and then in unit. Let's click save. All right. Afterwards let's press R again to refresh our model list. And then here's how you would use these ggufs. First, double click anywhere on the canvas and then search for unit. And we need to use this unit loader. So, let's click on this. And by the way, if you don't have this unit loader, you'll need to click on manager and then click on custom nodes manager and then search for gguf. And you'll need to download this one, comfy ggf by city 96. After installing that, you should be able to use this unit loader node. Anyways, in the model dropdown, I'm going to select the high noise one over here. And this node is basically going to replace this node. So, I'm just going to connect this over here, which should automatically disconnect this one. So, that's the high noise one. I also need to do the same for low noise. So, again, I'm going to double click anywhere here and then type in unit and select this one. And then in this model dropdown, I'm going to select the low-noise one and then again connect the node over here, which should automatically disconnect this one. And that's pretty much it. The rest of the workflow is the same as before. All right, so that sums up my review of"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797897698,
+  "results": [
+   {
+    "does": "Generates infinitely long, seamless video clips by recycling errors to maintain consistency.",
+    "said": "Shows how it solves transition flaws and noise degradation seen in previous versions. The YouTuber demonstrates seamless clip switching.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "long-video",
+     "open-source",
+     "iclr-2026",
+     "error-recycling"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A tutorial demonstrating how to use Alibaba's Wan 2.2 model to generate long videos via ComfyUI.",
+    "said": "Says the model generates 4-5 second clips that are glued together seamlessly. Notes it is uncensored and currently the best open-source option.",
+    "category": "Video",
+    "tags": [
+     "tutorial",
+     "comfyui",
+     "wan-2.2",
+     "long-video",
+     "open-source"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "A collection of custom utility and optimization nodes to enhance ComfyUI workflows.",
+    "said": "Shows installation instructions via command prompt cloning. The YouTuber emphasizes keeping dependencies minimal for better performance.",
+    "category": "Productivity",
+    "tags": [
+     "comfyui",
+     "custom-nodes",
+     "optimization",
+     "workflow",
+     "installation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A pre-configured JSON workflow file for running Stable Video Infinity 2 Pro in ComfyUI.",
+    "said": "Shows how to download and save the JSON file into the ComfyUI root folder. The YouTuber explains the setup steps.",
+    "category": "Video",
+    "tags": [
+     "workflow",
+     "comfyui",
+     "json",
+     "stable-video-infinity",
+     "setup"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A HuggingFace repository hosting FP8 scaled versions of WanVideo models for ComfyUI.",
+    "said": "Shows the file structure for image-to-video models. The YouTuber assumes users have ComfyUI installed before proceeding.",
+    "category": "Video",
+    "tags": [
+     "huggingface",
+     "fp8",
+     "wanvideo",
+     "image-to-video",
+     "model-weights"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A HuggingFace repository containing LoRA adapters for distilling Wan 2.2 models.",
+    "said": "Shows available LoRA files for high and low noise settings. The YouTuber mentions these are used to optimize the main model.",
+    "category": "Video",
+    "tags": [
+     "lora",
+     "distillation",
+     "wan-2.2",
+     "optimization",
+     "huggingface"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A HuggingFace repository hosting LoRA adapters specifically for Stable Video Infinity v2.0.",
+    "said": "Shows the specific LoRA file for v2.0 integration. The YouTuber highlights that the tool is free, uncensored, and runs on low VRAM.",
+    "category": "Video",
+    "tags": [
+     "lora",
+     "stable-video-infinity",
+     "v2.0",
+     "low-vram",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A HuggingFace repository containing text encoder files for the Wan 2.2 ComfyUI repackaged model.",
+    "said": "Shows various text encoder formats like FP16 and INT8. The YouTuber explains the model's uncensored nature and clip duration limits.",
+    "category": "Video",
+    "tags": [
+     "text-encoder",
+     "comfyui",
+     "wan-2.2",
+     "huggingface",
+     "model-components"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A HuggingFace repository containing VAE files for Wan 2.2 image-to-video models.",
+    "said": "Shows the VAE file structure and different model versions. The YouTuber assumes ComfyUI is installed for the next steps.",
+    "category": "Video",
+    "tags": [
+     "vae",
+     "comfyui",
+     "wan-2.2",
+     "model-components",
+     "huggingface"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A HuggingFace repository hosting GGUF quantized versions of Wan 2.2 image-to-video models.",
+    "said": "Shows high and low noise GGUF files for lower VRAM usage. The YouTuber notes the most compressed version is only 5.3 GB.",
+    "category": "Video",
+    "tags": [
+     "gguf",
+     "quantization",
+     "wan-2.2",
+     "low-vram",
+     "open-source"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

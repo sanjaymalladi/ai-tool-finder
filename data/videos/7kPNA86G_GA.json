@@ -4742,5 +4742,37 @@
    "chapter_matched": true,
    "excerpt": "Release some really cool stuff this week. So, last week they dropped Quen ImageEdit 2511, which is currently the best open-source image editor you can use right now. This is like a free and offline version of Nano Banana. Well, this week they released Quinn image 2512, which is not an image editor, but an image generator. So, you can basically generate images with a text prompt. And compared to the previous version of Quinn image, this produces a lot more realistic images. Plus, it's also better at text rendering and it's better with prompt following. And as you can see from this leaderboard, Quinn image 2512 even beats Z image which is down here. Here are some of their examples comparing the previous version of Quen image with the newest one using the same prompt. So as you can see for the previous one, it looks way too fake and AI. The skin looks way too soft and plasticky. Whereas for this new one, it looks way more realistic. Same with over here. You can see that this new one just looks a lot more realistic and hard to tell that it was AI. Here's another example. And again, this new one is just a lot more realistic, whereas for the old one, this just looks too polished and perfect. And at least if you've been playing around with AI for a while, you can clearly tell that this was AI generated. Here's another example of a landscape photo, and you can see that this new Quinn image adds a lot more detail and definition to the image. Here's another example for your reference. I mean, everything just looks a lot nicer and sharper and more realistic. So, those are some of their examples. I also ran a few tests myself. So, here's the prompt below. I ran this on the latest Quen image versus Zimage Turbo versus Quinn image old. So, the first prompt is a young woman taking a selfie in a cafe. She's doing a cute expression with pursed lips, winking, one hand doing a peace sign, amateur lowquality photo. And as you can see, Quinn image looks very realistic. We don't have that fake plastic vibe that you get with the older Quinn image. Now, both of these photos look like lowquality amateur photos. I would say that Quinn image has a bit more detail and definition, whereas for Z image, it looks less defined. Let me know in the comments which one you prefer. Here's another test on how good it is at rendering long snippets of text. So here we have a hand holding a pen writing in"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797897354,
+  "results": [
+   {
+    "does": "Generates photorealistic images from text prompts with improved human realism and text layout accuracy.",
+    "said": "Shows that Qwen Image 2512 produces more realistic images than previous versions and beats Z-Image. The YouTuber notes it is better at text rendering and prompt following.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "photorealism",
+     "comfyui",
+     "image-generation",
+     "open-source"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "Provides GGUF quantized versions of Qwen Image 2512 for running locally on consumer hardware.",
+    "said": "Shows links to download 20B parameter GGUF files on Hugging Face for local inference. The YouTuber mentions this allows running the model offline.",
+    "category": "Image",
+    "tags": [
+     "text-to-image",
+     "gguf",
+     "local-ai",
+     "quantization",
+     "huggingface"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

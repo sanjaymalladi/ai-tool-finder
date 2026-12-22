@@ -3342,5 +3342,50 @@
    "chapter_matched": true,
    "excerpt": "Something called Triton in your computer, this is an extra step that you need to do. For example, if I paste in this script to run the music generation right now, which I'm going to explain in a second. But right now, if I do this here, you'll see that we get this import error. No module named Triton. So, what we have to do is actually install Triton first. If you already have Triton installed, feel free to skip to the next section. Now, if like me, you're using Windows, then the best thing to do is to install a pre-built version of Triton. So, I'm going to link to this page in the description below. And what I'm going to do is install this Triton 2.1. And since we are using Python 3.10 in our environment, I'm going to click on this one. Now, you can download this wheel wherever you want. I'm going to download this in my heart liibb folder. Let's click save. So, this is around 300 megabytes in size. All right. Afterwards, I'm going to click on the downloaded file and then rightclick and then click on copy as path. And then back in my terminal within the virtual environment, I'm going to type pip install and then paste in the path in quotations like this. So, let's press enter. And then afterwards, it will proceed to install Triton. Now, what you could do instead is just use pip install triton equals 2.1.0. But at least on Windows, for most users, it takes an eternity for it to actually compile the wheel. So, that's why I'm showing you this method instead where you install a pre-ompiled wheel. And this would install Triton way faster. Notice that this only works for Triton version 2.1. I tried installing Triton 3 and it doesn't work. All right, after that's done, we can start generating some"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797896828,
+  "results": [
+   {
+    "does": "Git is a distributed version control system for tracking changes in source code.",
+    "said": "Shows how to download and install the latest Git for Windows executable. The YouTuber demonstrates clicking the download link for the 64-bit version and running the installer.",
+    "category": "Coding",
+    "tags": [
+     "version control",
+     "git",
+     "code management",
+     "windows",
+     "software installation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Conda is a package and environment management system for Python and other languages.",
+    "said": "Says Miniconda is a minimalist version of Anaconda that saves space and install time. The YouTuber recommends it over the full Anaconda distribution for users who know their package needs.",
+    "category": "Coding",
+    "tags": [
+     "python",
+     "conda",
+     "environment management",
+     "package manager",
+     "data science"
+    ],
+    "access": "free"
+   },
+   {
+    "does": "Triton is a high-performance inference library for machine learning models.",
+    "said": "Shows an import error when running the music generation script without Triton installed. The YouTuber explains installing a pre-built Windows version to resolve the missing module error.",
+    "category": "Audio & Music",
+    "tags": [
+     "inference",
+     "machine learning",
+     "python",
+     "windows",
+     "library"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }

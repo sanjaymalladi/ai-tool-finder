@@ -4153,5 +4153,89 @@
    "chapter_matched": false,
    "excerpt": "For running open-source image and video generators offline. And this tutorial assumes you already have Comfy UI installed. If you don't, see this video for a full installation tutorial. Anyways, back to here. They very conveniently released this repo called Comfy UI LTX video, which contains all the instructions and some pre-built workflows. So, you don't need to build anything out from scratch. So, let's jump right in with installing this here. It says you need a CUDA GPU with at least 32 GB of VRAM, which is not actually true. In this video, I'm going to show you how to run this. Even if you have as low as like 2 GB of VRAM, as long as you have enough RAM on your computer to run this, it's still going to work just fine. All right, so here are all the instructions. First, before we even open up Comfy UI, it's worth updating to the latest version first. So, as you can see here, I'm using the Comfy Windows portable version, which is the recommended version because it keeps all your packages and dependencies contained in this separate folder so it doesn't conflict with existing Python stuff you have on your computer. Anyways, I'm going to double click into this update folder. So, you can either click on this one, update Comfy UI, which will update it to the latest version, or you can also double click on this one, update Comfy UI stable, which"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797897277,
+  "results": [
+   {
+    "does": "LTX-2 is a DiT-based open-source foundation model generating synchronized audio and video.",
+    "said": "Shows the official GitHub repo for inference and LoRA training. Says it requires Comfy UI for an intuitive graphical interface rather than raw code.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "audio-video",
+     "open-source",
+     "low-vram",
+     "4k-generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Provides Comfy UI custom nodes and workflows to run the LTX-2 video generation model.",
+    "said": "Shows how to download safe tensors and optional LoRAs into Comfy UI. Says a distilled LoRA reduces steps for faster generation.",
+    "category": "Video",
+    "tags": [
+     "comfy-ui",
+     "workflow",
+     "lora",
+     "inference",
+     "video-generation"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Hosts the official LTX-2 model weights, including audio VAEs and text encoders.",
+    "said": "Shows the Hugging Face page listing all available model components. Says users must download these tensors to use the model in Comfy UI.",
+    "category": "Video",
+    "tags": [
+     "model-weights",
+     "hugging-face",
+     "audio-vae",
+     "text-encoder",
+     "open-source"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A lightweight Gemma LLM optimized for running on consumer hardware with low VRAM.",
+    "said": "Shows the unsloth repository for the 12B model. Says it is significantly smaller than other versions to fit on low-end GPUs.",
+    "category": "LLM & Chat",
+    "tags": [
+     "llm",
+     "gemma",
+     "low-vram",
+     "quantization",
+     "unsloth"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A collection of LoRAs and IC-LoRAs for fine-tuning the LTX-2 model.",
+    "said": "Shows how to use LoRAs for specific styles and ControlNet for composition. Says the model natively supports character speech and sound effects.",
+    "category": "Video",
+    "tags": [
+     "lora",
+     "fine-tuning",
+     "controlnet",
+     "character-speech",
+     "audio"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A tutorial video teaching how to install and run Comfy UI for offline AI generation.",
+    "said": "Shows the YouTube link for installation. Says the tutorial proves the tool works on as low as 2GB VRAM if system RAM is sufficient.",
+    "category": "Productivity",
+    "tags": [
+     "tutorial",
+     "comfy-ui",
+     "installation",
+     "hardware-requirements",
+     "guide"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }

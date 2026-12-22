@@ -3804,5 +3804,39 @@
    "chapter_matched": false,
    "excerpt": ""
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1797897076,
+  "results": [
+   {
+    "does": "Kijai released smaller GGUF versions of LTX-2 optimized for AMD CPUs and non-CUDA hardware.",
+    "said": "Shows a 12.7 GB distilled model suitable for weaker devices. Says ComfyUI setup is error-prone and recommends using Wan2GP as a simpler alternative for running LTX-2.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "ltx-2",
+     "gpu-poor",
+     "amd-support",
+     "open-source",
+     "llm"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "Wan2GP is a lightweight platform to run various open-source video generation models on weak GPUs.",
+    "said": "Shows support for LTX-2, Wan, and other video models. Says it solves the difficulty of running heavy models on poor hardware.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "gpu-poor",
+     "open-source",
+     "model-runner",
+     "ltx-2",
+     "video-generation"
+    ],
+    "access": "open-source"
+   }
+  ]
+ }
 }
