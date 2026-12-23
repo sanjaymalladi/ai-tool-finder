@@ -84,8 +84,3841 @@
  ],
  "thumbnail": "https://i.ytimg.com/vi/eHMVifFMq0Q/hqdefault.jpg",
  "view_count": 97192,
- "transcript": null,
- "transcript_tries": 0,
+ "transcript": [
+  [
+   0.3,
+   "AI never sleeps, and this week has been"
+  ],
+  [
+   3.7,
+   "absolutely insane. We have a new"
+  ],
+  [
+   7.1,
+   "open-source music generator. This can"
+  ],
+  [
+   9.4,
+   "create entire songs just from a text"
+  ],
+  [
+   11.7,
+   "prompt and some lyrics. This AI agent"
+  ],
+  [
+   14.2,
+   "learns how to use a computer by watching"
+  ],
+  [
+   16.5,
+   "a human do a task, and then it can do"
+  ],
+  [
+   18.6,
+   "similar tasks on its own. We have a new"
+  ],
+  [
+   21.1,
+   "real-time video generator. You can add"
+  ],
+  [
+   23.3,
+   "prompts on the fly, and it would"
+  ],
+  [
+   24.9,
+   "instantly apply them to the video. This"
+  ],
+  [
+   27.4,
+   "AI agent can do smooth mouse movements"
+  ],
+  [
+   30.1,
+   "on your interface. For example, it can"
+  ],
+  [
+   32.4,
+   "solve these slider captchas, as well as"
+  ],
+  [
+   35.0,
+   "draw stuff or drag clips around in your"
+  ],
+  [
+   37.4,
+   "video editor. Meta releases an AI that"
+  ],
+  [
+   39.9,
+   "can create a 3D render of a scene, but"
+  ],
+  [
+   42.2,
+   "it's not just one model. This can create"
+  ],
+  [
+   44.2,
+   "individual 3D models of each object."
+  ],
+  [
+   46.7,
+   "Plus, they are metric accurate. Flux 2"
+  ],
+  [
+   49.2,
+   "Klein was released, which is a"
+  ],
+  [
+   50.6,
+   "super-fast image generator and editor,"
+  ],
+  [
+   53.1,
+   "just like Nano Banana. But did you know"
+  ],
+  [
+   54.9,
+   "that we have another open-source image"
+  ],
+  [
+   57.2,
+   "editor, which is also blazing fast? This"
+  ],
+  [
+   59.9,
+   "one can generate 2K images in just like"
+  ],
+  [
+   62.4,
+   "4 seconds. This AI allows you to take an"
+  ],
+  [
+   65.0,
+   "image and drag anything around, and it"
+  ],
+  [
+   67.5,
+   "would generate a video of those"
+  ],
+  [
+   69.1,
+   "movements. We have a new tiny"
+  ],
+  [
+   70.8,
+   "text-to-speech generator that can run in"
+  ],
+  [
+   73.0,
+   "real time on just a CPU. We have another"
+  ],
+  [
+   75.9,
+   "even tinier AI that can enhance the"
+  ],
+  [
+   78.5,
+   "quality of an audio clip in real time,"
+  ],
+  [
+   81.1,
+   "and a lot more. So let's jump right in."
+  ],
+  [
+   83.8,
+   "First up, this AI is super useful. It's"
+  ],
+  [
+   86.8,
+   "called Show UI Aloha, and this is an AI"
+  ],
+  [
+   89.8,
+   "agent that learns how to do something by"
+  ],
+  [
+   92.4,
+   "watching a human do a task, and then it"
+  ],
+  [
+   95.1,
+   "can do similar tasks on its own. So how"
+  ],
+  [
+   97.4,
+   "this works is it takes a recording of a"
+  ],
+  [
+   99.6,
+   "human doing a task on a computer. So for"
+  ],
+  [
+   102.2,
+   "example, this could be like booking a"
+  ],
+  [
+   103.9,
+   "flight or editing a spreadsheet, and"
+  ],
+  [
+   106.0,
+   "then all these actions in the recording"
+  ],
+  [
+   108.6,
+   "would be parsed and merged into this"
+  ],
+  [
+   111.6,
+   "code, which would be sent to the agent"
+  ],
+  [
+   114.0,
+   "to learn how to do the task. The agent"
+  ],
+  [
+   116.4,
+   "would then interpret this code, and you"
+  ],
+  [
+   118.7,
+   "know, track all the things that were"
+  ],
+  [
+   120.6,
+   "done in this workflow, including clicks,"
+  ],
+  [
+   122.8,
+   "drags, typing, scrolling, etc., so that"
+  ],
+  [
+   125.8,
+   "it would learn how to do a similar"
+  ],
+  [
+   127.7,
+   "workflow by itself in the future. So for"
+  ],
+  [
+   129.9,
+   "example, here, after teaching the agent"
+  ],
+  [
+   132.2,
+   "how to book a flight, it can now"
+  ],
+  [
+   134.0,
+   "autonomously search on Google and then"
+  ],
+  [
+   135.9,
+   "book a flight for you. Or here, after"
+  ],
+  [
+   138.2,
+   "you've shown it how to transpose a"
+  ],
+  [
+   140.0,
+   "matrix in Excel, it's able to do this"
+  ],
+  [
+   143.2,
+   "autonomously. Here, it has learned how"
+  ],
+  [
+   145.1,
+   "to do batch background editing in"
+  ],
+  [
+   147.3,
+   "PowerPoint. So here's the architecture"
+  ],
+  [
+   149.3,
+   "behind it. It would first take a"
+  ],
+  [
+   151.1,
+   "recording of a human doing a task, and"
+  ],
+  [
+   153.4,
+   "then it would be sent through this"
+  ],
+  [
+   154.6,
+   "recorder component to record all the"
+  ],
+  [
+   156.8,
+   "events that happened. This would then be"
+  ],
+  [
+   158.8,
+   "parsed into some code, and then sent"
+  ],
+  [
+   161.4,
+   "through the learner to actually learn"
+  ],
+  [
+   163.8,
+   "what to do. Afterwards, it would create"
+  ],
+  [
+   165.9,
+   "a teach trajectory, which would be like"
+  ],
+  [
+   168.0,
+   "all the actions it should carry out"
+  ],
+  [
+   169.5,
+   "sequentially, and this would be sent"
+  ],
+  [
+   171.2,
+   "through the actor and the executor to"
+  ],
+  [
+   173.4,
+   "actually do the task. And if you compare"
+  ],
+  [
+   176.0,
+   "this with other leading AI agents out"
+  ],
+  [
+   178.4,
+   "there, including UI T Wars and Claude 4"
+  ],
+  [
+   181.2,
+   "Sonnet, etc., etc., you can see that"
+  ],
+  [
+   184.0,
+   "this new one, which has been taught some"
+  ],
+  [
+   186.0,
+   "human-guided workflows, performs a lot"
+  ],
+  [
+   188.5,
+   "better. The awesome thing is they've"
+  ],
+  [
+   190.2,
+   "released everything already. So if you"
+  ],
+  [
+   192.0,
+   "click on this button, it takes you to"
+  ],
+  [
+   194.1,
+   "their GitHub repo, and if you scroll"
+  ],
+  [
+   196.1,
+   "down a bit, here it contains all the"
+  ],
+  [
+   197.8,
+   "instructions on how to download and run"
+  ],
+  [
+   199.8,
+   "this locally on your computer. Note that"
+  ],
+  [
+   202.5,
+   "here you do need an API key from an LLM"
+  ],
+  [
+   205.3,
+   "provider in order to actually use this."
+  ],
+  [
+   208.0,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   209.7,
+   "further, I'll link to this main page in"
+  ],
+  [
+   211.4,
+   "the description below. Next up, we have"
+  ],
+  [
+   214.0,
+   "an incredibly tiny and lightweight AI"
+  ],
+  [
+   217.0,
+   "that can help improve the quality of"
+  ],
+  [
+   219.3,
+   "audio recordings in real time. So it's"
+  ],
+  [
+   221.6,
+   "called Nova SR, and the crazy thing is"
+  ],
+  [
+   224.4,
+   "this is only a tiny 50 kilobyte audio"
+  ],
+  [
+   227.4,
+   "model that can basically upscale your"
+  ],
+  [
+   230.0,
+   "audio at speeds of over 3,500 times real"
+  ],
+  [
+   233.4,
+   "time. So it's like really real time."
+  ],
+  [
+   235.7,
+   "Here are some examples. You made a"
+  ],
+  [
+   237.4,
+   "promise. Maybe it's broken? Okay, let's"
+  ],
+  [
+   240.0,
+   "go rescue Cloud. You made a promise."
+  ],
+  [
+   242.2,
+   "Maybe it's broken? Okay, let's go rescue"
+  ],
+  [
+   244.6,
+   "Cloud. So you can hear the quality is"
+  ],
+  [
+   246.4,
+   "just a bit better, and it has upsampled"
+  ],
+  [
+   248.8,
+   "the original audio. Here are some other"
+  ],
+  [
+   250.7,
+   "examples for your reference. So here's"
+  ],
+  [
+   252.6,
+   "the clip before. An undertaker's helper"
+  ],
+  [
+   255.3,
+   "who collected the coffins of little And"
+  ],
+  [
+   257.3,
+   "then here's the after. An undertaker's"
+  ],
+  [
+   259.4,
+   "helper who collected the coffins of"
+  ],
+  [
+   261.2,
+   "little All right, here's another"
+  ],
+  [
+   262.4,
+   "example. Here's the before."
+  ],
+  [
+   264.4,
+   "Oh my dear, you must And here's the"
+  ],
+  [
+   267.4,
+   "after."
+  ],
+  [
+   268.5,
+   "Oh my dear, you must And finally, here's"
+  ],
+  [
+   272.2,
+   "an example with music. Which means it"
+  ],
+  [
+   274.8,
+   "really doesn't matter what you write."
+  ],
+  [
+   276.9,
+   "And here's the after. Which means it"
+  ],
+  [
+   279.1,
+   "really doesn't matter what you write. So"
+  ],
+  [
+   281.5,
+   "as you can hear, the audio just sounds a"
+  ],
+  [
+   283.4,
+   "lot more crisp and clear. Here it says"
+  ],
+  [
+   286.1,
+   "it can reach like beyond real-time speed"
+  ],
+  [
+   288.2,
+   "on a single H100, but you don't even"
+  ],
+  [
+   290.1,
+   "need an H100. You can just fit this on a"
+  ],
+  [
+   292.0,
+   "consumer GPU, and it would still be"
+  ],
+  [
+   294.1,
+   "either real time or take just a few"
+  ],
+  [
+   295.8,
+   "seconds. And they say that this is on"
+  ],
+  [
+   297.6,
+   "par with models that are 5,000 times"
+  ],
+  [
+   300.4,
+   "larger, which is crazy. So for your"
+  ],
+  [
+   302.5,
+   "comparison, here are some other"
+  ],
+  [
+   304.0,
+   "competitors, and note that they are a"
+  ],
+  [
+   306.5,
+   "bit slower, plus a lot larger. Now the"
+  ],
+  [
+   309.1,
+   "awesome thing is this is open source, so"
+  ],
+  [
+   311.4,
+   "on this GitHub repo, it contains all the"
+  ],
+  [
+   313.7,
+   "instructions on how you can download and"
+  ],
+  [
+   315.8,
+   "run this locally on your computer. Plus"
+  ],
+  [
+   318.4,
+   "at the top here, they also released a"
+  ],
+  [
+   320.2,
+   "free Hugging Face Space for you to try"
+  ],
+  [
+   322.6,
+   "this out online. Anyways, if you're"
+  ],
+  [
+   324.5,
+   "interested in reading further, I'll link"
+  ],
+  [
+   326.3,
+   "to this main page in the description"
+  ],
+  [
+   328.0,
+   "below. Also this week, Tencent releases"
+  ],
+  [
+   330.5,
+   "something super interesting. It's called"
+  ],
+  [
+   332.6,
+   "Verse Crafter, and this can generate"
+  ],
+  [
+   334.5,
+   "videos from a single image while"
+  ],
+  [
+   336.8,
+   "allowing you to control the camera"
+  ],
+  [
+   338.8,
+   "movements and how objects move in the"
+  ],
+  [
+   341.0,
+   "video. So here's an example for your"
+  ],
+  [
+   343.1,
+   "reference. Let's say you take this input"
+  ],
+  [
+   346.2,
+   "image. Well, this AI can basically"
+  ],
+  [
+   348.6,
+   "generate a 3D point cloud, which you can"
+  ],
+  [
+   351.1,
+   "then manipulate in Blender. So for"
+  ],
+  [
+   353.3,
+   "example, you can then drag the camera to"
+  ],
+  [
+   356.4,
+   "move along this trajectory, plus you can"
+  ],
+  [
+   358.8,
+   "move all these different objects to"
+  ],
+  [
+   360.9,
+   "different places like this. And"
+  ],
+  [
+   363.0,
+   "basically, here's what you get. So this"
+  ],
+  [
+   365.3,
+   "gives you like total 3D control over how"
+  ],
+  [
+   367.8,
+   "you want the video to look like, how the"
+  ],
+  [
+   370.0,
+   "camera should move, and how the objects"
+  ],
+  [
+   371.8,
+   "should move in a video. Here are some"
+  ],
+  [
+   373.8,
+   "other camera trajectory examples. So as"
+  ],
+  [
+   376.6,
+   "you can see, on the left here, we are"
+  ],
+  [
+   378.4,
+   "dragging the camera to move along this"
+  ],
+  [
+   380.2,
+   "trajectory, and that's exactly how it"
+  ],
+  [
+   382.2,
+   "renders the video. Now here's an example"
+  ],
+  [
+   384.1,
+   "where we keep the camera still, but we"
+  ],
+  [
+   386.4,
+   "move the people slightly, plus we move"
+  ],
+  [
+   388.4,
+   "the vehicles a lot faster, as you can"
+  ],
+  [
+   390.3,
+   "see on the left, and here's the"
+  ],
+  [
+   392.0,
+   "resulting video on the right. It's able"
+  ],
+  [
+   394.2,
+   "to render this very accurately. Here's"
+  ],
+  [
+   396.3,
+   "another example where you can get these"
+  ],
+  [
+   398.7,
+   "three people to walk forward like this."
+  ],
+  [
+   401.2,
+   "Or here's another example where we can"
+  ],
+  [
+   403.2,
+   "get these two people to walk away from"
+  ],
+  [
+   405.3,
+   "each other. And then here's an example"
+  ],
+  [
+   407.0,
+   "of combining both how the camera should"
+  ],
+  [
+   409.2,
+   "move, plus how the objects should move"
+  ],
+  [
+   411.3,
+   "in the video. And here's what you get."
+  ],
+  [
+   413.1,
+   "Then here's another example where we"
+  ],
+  [
+   414.6,
+   "move both the camera and the people"
+  ],
+  [
+   416.6,
+   "forward. So here's how it works. It"
+  ],
+  [
+   418.9,
+   "would first take your input image, and"
+  ],
+  [
+   420.8,
+   "then using Moji and SAM 2, which I've"
+  ],
+  [
+   423.7,
+   "gone over on my channel before, Moji is"
+  ],
+  [
+   425.9,
+   "used to estimate the depth of an image,"
+  ],
+  [
+   428.1,
+   "and then SAM 2 is used to detect objects"
+  ],
+  [
+   431.4,
+   "in an image. These two are basically"
+  ],
+  [
+   433.1,
+   "combined, and it creates a 3D point"
+  ],
+  [
+   435.3,
+   "cloud of the scene. Afterwards, you can"
+  ],
+  [
+   437.2,
+   "manipulate this in Blender, for example,"
+  ],
+  [
+   439.2,
+   "and determine how to move both the"
+  ],
+  [
+   441.1,
+   "camera and the objects, and then these"
+  ],
+  [
+   443.0,
+   "trajectories would then be sent through"
+  ],
+  [
+   445.8,
+   "this component, where it uses this Geo"
+  ],
+  [
+   448.7,
+   "Adapter to basically allow for precise"
+  ],
+  [
+   451.5,
+   "control over the camera and object"
+  ],
+  [
+   453.6,
+   "movements, and then it uses this One"
+  ],
+  [
+   456.2,
+   "Transformer to generate the video. And"
+  ],
+  [
+   458.1,
+   "afterwards, here is your final result."
+  ],
+  [
+   460.5,
+   "Now if you compare this with other"
+  ],
+  [
+   462.2,
+   "competitors on changing the camera"
+  ],
+  [
+   464.4,
+   "perspective of a video, such as U May"
+  ],
+  [
+   467.0,
+   "and Uni 3C, which I've gone over on my"
+  ],
+  [
+   469.1,
+   "channel before, you can see that this"
+  ],
+  [
+   471.2,
+   "new one, which is on the bottom right,"
+  ],
+  [
+   473.3,
+   "is a lot more coherent and better in"
+  ],
+  [
+   475.3,
+   "quality. Here's another example for your"
+  ],
+  [
+   477.4,
+   "reference, and again, this new one just"
+  ],
+  [
+   479.2,
+   "seems to be a lot better and more"
+  ],
+  [
+   481.1,
+   "coherent. Whereas for the other scenes,"
+  ],
+  [
+   483.2,
+   "there's a lot of errors or janky stuff"
+  ],
+  [
+   485.0,
+   "going on. Here it's comparing it to"
+  ],
+  [
+   486.8,
+   "other competitors like View Crafter,"
+  ],
+  [
+   488.8,
+   "Voyager, and Flash World, but again,"
+  ],
+  [
+   490.8,
+   "this new one just performs a lot better"
+  ],
+  [
+   492.9,
+   "and is a lot more consistent. The"
+  ],
+  [
+   494.7,
+   "awesome thing is if you scroll up to the"
+  ],
+  [
+   496.3,
+   "top of the page, they have released a"
+  ],
+  [
+   498.1,
+   "GitHub repo, and on this page, it"
+  ],
+  [
+   500.3,
+   "contains all the instructions on how to"
+  ],
+  [
+   502.3,
+   "download and run this locally on your"
+  ],
+  [
+   504.4,
+   "computer. Plus they've included a"
+  ],
+  [
+   506.2,
+   "Blender add-on for you to directly"
+  ],
+  [
+   508.5,
+   "import the 3D point cloud and edit"
+  ],
+  [
+   510.6,
+   "objects in Blender. Anyways, if you're"
+  ],
+  [
+   512.5,
+   "interested in reading further, I'll link"
+  ],
+  [
+   514.4,
+   "to this main page in the description"
+  ],
+  [
+   516.1,
+   "below. Also this week, we have another"
+  ],
+  [
+   518.5,
+   "super useful tool called UniSH."
+  ],
+  [
+   521.6,
+   "This can basically create 3D models of a"
+  ],
+  [
+   523.9,
+   "scene with a person in it from just a"
+  ],
+  [
+   526.3,
+   "video. So here's an example for your"
+  ],
+  [
+   528.2,
+   "reference. It's a very tricky scene, but"
+  ],
+  [
+   530.4,
+   "after plugging it through this AI, it's"
+  ],
+  [
+   531.8,
+   "able to figure out a 3D model of the"
+  ],
+  [
+   534.2,
+   "scene, plus where the camera should be,"
+  ],
+  [
+   536.0,
+   "plus the shape of the human across this"
+  ],
+  [
+   538.8,
+   "entire video, including their pose and"
+  ],
+  [
+   541.1,
+   "position. This essentially takes a video"
+  ],
+  [
+   543.4,
+   "and can render it in 3D. So here's an"
+  ],
+  [
+   545.5,
+   "example where we have that 3D render. I"
+  ],
+  [
+   548.3,
+   "can view the scene however I want. I can"
+  ],
+  [
+   550.2,
+   "zoom in or out, or drag my mouse around"
+  ],
+  [
+   552.5,
+   "to view the scene at a different angle."
+  ],
+  [
+   554.6,
+   "As you can see, not only is this able to"
+  ],
+  [
+   557.3,
+   "turn the human into a 3D model, but it's"
+  ],
+  [
+   560.0,
+   "also able to generate a point cloud of"
+  ],
+  [
+   562.1,
+   "the human as well. Here's another"
+  ],
+  [
+   563.6,
+   "example where the camera is quite shaky,"
+  ],
+  [
+   565.5,
+   "plus the human's movements are quite"
+  ],
+  [
+   567.9,
+   "complicated, but it's able to predict"
+  ],
+  [
+   570.2,
+   "everything quite well. Now if you scroll"
+  ],
+  [
+   572.5,
+   "up to the top of the page, they have"
+  ],
+  [
+   574.0,
+   "released a GitHub repo, and here if you"
+  ],
+  [
+   576.3,
+   "scroll down a bit, the awesome thing is"
+  ],
+  [
+   578.0,
+   "they've already released all the code on"
+  ],
+  [
+   580.4,
+   "how you can use this. So here are all"
+  ],
+  [
+   581.9,
+   "the instructions on how to install this"
+  ],
+  [
+   584.0,
+   "and use it offline on your computer."
+  ],
+  [
+   586.4,
+   "Anyways, if you're interested in reading"
+  ],
+  [
+   588.2,
+   "further or checking out more demos, I'll"
+  ],
+  [
+   590.1,
+   "link to this main project page in the"
+  ],
+  [
+   591.8,
+   "description below. Next up, this AI is"
+  ],
+  [
+   594.5,
+   "super useful. So if you've been playing"
+  ],
+  [
+   596.8,
+   "around with some existing AI agents that"
+  ],
+  [
+   599.7,
+   "can operate on your computer, such as"
+  ],
+  [
+   601.7,
+   "computer use or UI TARS, they can click"
+  ],
+  [
+   604.4,
+   "on elements, they can type just fine,"
+  ],
+  [
+   606.3,
+   "but you'll find that they have quite a"
+  ],
+  [
+   608.0,
+   "hard time actually clicking and dragging"
+  ],
+  [
+   610.0,
+   "the mouse to move things around. They"
+  ],
+  [
+   611.9,
+   "can't really generate smooth mouse"
+  ],
+  [
+   613.6,
+   "movements. Well, this new AI called Show"
+  ],
+  [
+   616.2,
+   "UI Pi is designed to do exactly that."
+  ],
+  [
+   619.2,
+   "It's able to control a computer's"
+  ],
+  [
+   621.7,
+   "graphical interface by generating smooth"
+  ],
+  [
+   624.2,
+   "mouse movements. So, you can even get it"
+  ],
+  [
+   626.2,
+   "to like draw out text in Microsoft Paint"
+  ],
+  [
+   629.5,
+   "like this. No other AI agent is able to"
+  ],
+  [
+   632.0,
+   "do this very well. Or you can get it to"
+  ],
+  [
+   634.2,
+   "move clips around in a video editor like"
+  ],
+  [
+   636.6,
+   "this. Again, it's really hard or pretty"
+  ],
+  [
+   638.8,
+   "much impossible for other existing AI"
+  ],
+  [
+   641.0,
+   "agents to do this well. Or here's an"
+  ],
+  [
+   643.1,
+   "example where you can drag a file onto a"
+  ],
+  [
+   646.7,
+   "folder or you can resize an element in"
+  ],
+  [
+   649.2,
+   "PowerPoint like this. And one of the"
+  ],
+  [
+   651.3,
+   "best use cases for this is to solve"
+  ],
+  [
+   653.8,
+   "CAPTCHAs. Specifically, slider CAPTCHAs"
+  ],
+  [
+   656.6,
+   "or CAPTCHAs which require you to drag"
+  ],
+  [
+   658.9,
+   "and drop stuff or rotate stuff. This AI"
+  ],
+  [
+   661.8,
+   "was trained to solve these. Now, here if"
+  ],
+  [
+   664.0,
+   "you compare the performance of other"
+  ],
+  [
+   666.3,
+   "computer use agents, including"
+  ],
+  [
+   668.2,
+   "proprietary models like Gemini, you can"
+  ],
+  [
+   670.6,
+   "see that this new Show UI performs even"
+  ],
+  [
+   673.9,
+   "better. It's especially good at"
+  ],
+  [
+   675.7,
+   "PowerPoint tasks and also editing videos"
+  ],
+  [
+   678.2,
+   "in Adobe Premiere. Plus, look at how"
+  ],
+  [
+   680.3,
+   "good it is at solving these CAPTCHAs."
+  ],
+  [
+   682.2,
+   "The other AI agents don't even come"
+  ],
+  [
+   684.1,
+   "close. And here, it's also pretty good"
+  ],
+  [
+   686.2,
+   "at handwriting. So, you can even get it"
+  ],
+  [
+   687.8,
+   "to sign documents or something. The"
+  ],
+  [
+   689.6,
+   "awesome thing is, if you scroll up to"
+  ],
+  [
+   691.0,
+   "the top of the page, they have released"
+  ],
+  [
+   692.6,
+   "a GitHub repo and on it it says they"
+  ],
+  [
+   695.3,
+   "have released the code. I don't see any"
+  ],
+  [
+   697.9,
+   "instructions here, so it's missing some"
+  ],
+  [
+   700.0,
+   "documentation on how this works."
+  ],
+  [
+   701.8,
+   "However, it seems like they have"
+  ],
+  [
+   703.4,
+   "uploaded like most of the files to get"
+  ],
+  [
+   705.6,
+   "this to work. So, it looks like they do"
+  ],
+  [
+   707.4,
+   "intend to open source this. If you're"
+  ],
+  [
+   709.3,
+   "interested in reading further, I'll link"
+  ],
+  [
+   711.3,
+   "to this main project page in the"
+  ],
+  [
+   713.2,
+   "description below. Also this week, we we"
+  ],
+  [
+   715.5,
+   "have a new depth estimator which is"
+  ],
+  [
+   717.8,
+   "really good. So, it's called AnyDepth"
+  ],
+  [
+   720.4,
+   "and this is able to estimate the depth"
+  ],
+  [
+   722.6,
+   "of objects in an image or a video. So,"
+  ],
+  [
+   725.3,
+   "here are some examples for your"
+  ],
+  [
+   727.0,
+   "reference. On the left is the original"
+  ],
+  [
+   729.5,
+   "video, the second column is the ground"
+  ],
+  [
+   731.5,
+   "truth, and the last column is this new"
+  ],
+  [
+   734.2,
+   "AnyDepth model. And as you can see, this"
+  ],
+  [
+   736.6,
+   "new one is just a bit higher resolution"
+  ],
+  [
+   738.6,
+   "and higher fidelity compared to"
+  ],
+  [
+   741.2,
+   "competitors. This one also runs a lot"
+  ],
+  [
+   743.8,
+   "faster, so the latency is way lower than"
+  ],
+  [
+   746.4,
+   "competitors. Note that this is basically"
+  ],
+  [
+   748.4,
+   "a framework which you add on top of a"
+  ],
+  [
+   750.9,
+   "depth model called Depth Anything to"
+  ],
+  [
+   753.3,
+   "enhance the details even more. Here are"
+  ],
+  [
+   755.6,
+   "some other examples for your reference."
+  ],
+  [
+   757.7,
+   "Instead of just video, you can also"
+  ],
+  [
+   759.5,
+   "apply AnyDepth to estimate the depth of"
+  ],
+  [
+   762.0,
+   "images like this. And as you can see, if"
+  ],
+  [
+   764.5,
+   "you compare this with another tool"
+  ],
+  [
+   765.8,
+   "called DPTB, this AnyDepth one is a lot"
+  ],
+  [
+   769.4,
+   "more accurate. So, for example, here the"
+  ],
+  [
+   771.6,
+   "competitor has a hard time detecting"
+  ],
+  [
+   773.5,
+   "these hills and these people, but"
+  ],
+  [
+   775.8,
+   "AnyDepth was able to predict this a lot"
+  ],
+  [
+   777.8,
+   "clearer. Same with this part over here"
+  ],
+  [
+   780.6,
+   "and this bird over here. And same with"
+  ],
+  [
+   783.0,
+   "this object over here. It's a lot more"
+  ],
+  [
+   785.2,
+   "accurate compared to this. And if you"
+  ],
+  [
+   787.1,
+   "look at this table and you compare this"
+  ],
+  [
+   789.2,
+   "to other competitors like Dino, which I"
+  ],
+  [
+   791.5,
+   "featured on my channel before, you can"
+  ],
+  [
+   793.0,
+   "see that this new one, AnyDepth, on"
+  ],
+  [
+   795.1,
+   "average got the best scores for these"
+  ],
+  [
+   797.2,
+   "benchmarks. And if you compare this new"
+  ],
+  [
+   799.5,
+   "method, SDT, with another competitor"
+  ],
+  [
+   801.8,
+   "framework called DPT, you can see that"
+  ],
+  [
+   804.6,
+   "this new one runs a lot faster, so the"
+  ],
+  [
+   806.8,
+   "latency is a lot lower, plus it requires"
+  ],
+  [
+   809.2,
+   "less memory to run. So, it's a lot more"
+  ],
+  [
+   811.2,
+   "efficient. Here are some additional"
+  ],
+  [
+   812.8,
+   "charts showing how adding AnyDepth can"
+  ],
+  [
+   815.5,
+   "help reduce the compute and inference"
+  ],
+  [
+   817.4,
+   "time required. Really quickly, here's"
+  ],
+  [
+   819.7,
+   "the architecture behind it. So, AnyDepth"
+  ],
+  [
+   821.9,
+   "uses quite a simple and efficient"
+  ],
+  [
+   823.8,
+   "architecture called a simple depth"
+  ],
+  [
+   825.7,
+   "transformer, which processes the image"
+  ],
+  [
+   828.0,
+   "and generates a depth estimation. The"
+  ],
+  [
+   830.1,
+   "awesome thing is, if you scroll up to"
+  ],
+  [
+   831.7,
+   "the top of the page, they have released"
+  ],
+  [
+   833.4,
+   "a GitHub repo and here it contains all"
+  ],
+  [
+   835.6,
+   "the instructions on how you can try this"
+  ],
+  [
+   837.5,
+   "out. They've also prepared the data set"
+  ],
+  [
+   839.5,
+   "for you as well. Anyways, if you're"
+  ],
+  [
+   841.1,
+   "interested in reading further, I'll link"
+  ],
+  [
+   842.9,
+   "to this main page in the description"
+  ],
+  [
+   844.5,
+   "below. Also this week, we have a new"
+  ],
+  [
+   847.2,
+   "image generator and editor built into"
+  ],
+  [
+   849.8,
+   "just one model. It's called"
+  ],
+  [
+   851.2,
+   "Flux-2-Client and this is actually"
+  ],
+  [
+   853.4,
+   "pretty good for certain use cases. Now,"
+  ],
+  [
+   856.2,
+   "for its image generation abilities, I"
+  ],
+  [
+   858.1,
+   "would say it's a pretty close call"
+  ],
+  [
+   859.9,
+   "between this and Z Image. So, here Z"
+  ],
+  [
+   863.7,
+   "Image is on the left and Flux-Client is"
+  ],
+  [
+   866.6,
+   "on the right. Now, I do prefer Z Image"
+  ],
+  [
+   869.0,
+   "just for image generation. It is more"
+  ],
+  [
+   871.2,
+   "realistic, but Flux does tend to listen"
+  ],
+  [
+   873.8,
+   "to my prompt a bit more, plus it"
+  ],
+  [
+   875.4,
+   "generates a few seconds faster. But the"
+  ],
+  [
+   877.8,
+   "really awesome thing about Flux-2-Client"
+  ],
+  [
+   879.8,
+   "is it's not only an image generator."
+  ],
+  [
+   882.2,
+   "This can edit images just like Nano"
+  ],
+  [
+   884.2,
+   "Banana. In fact, I find that for some"
+  ],
+  [
+   886.7,
+   "use cases, it's even better than the"
+  ],
+  [
+   888.6,
+   "best open source image editor we have"
+  ],
+  [
+   890.6,
+   "right now, Kwan Image Edit 2511. And"
+  ],
+  [
+   893.6,
+   "again, Flux-Client is just way faster."
+  ],
+  [
+   896.0,
+   "The only downside is it's really bad at"
+  ],
+  [
+   899.0,
+   "anatomy. Now, I already did a full"
+  ],
+  [
+   901.4,
+   "installation tutorial right when it came"
+  ],
+  [
+   903.2,
+   "out, so I'm not going to repeat too much"
+  ],
+  [
+   904.9,
+   "here. But did you know that in addition"
+  ],
+  [
+   906.6,
+   "to Flux-2-Client, we have yet another"
+  ],
+  [
+   909.3,
+   "super fast open source image editor?"
+  ],
+  [
+   912.2,
+   "This one is called Vibe and here's the"
+  ],
+  [
+   914.5,
+   "crazy thing. This can generate up to 2K"
+  ],
+  [
+   917.0,
+   "resolution images in just 4 seconds on"
+  ],
+  [
+   919.7,
+   "an Nvidia H100. Now, this does require"
+  ],
+  [
+   922.3,
+   "24 gigabytes of VRAM, but because this"
+  ],
+  [
+   924.6,
+   "is open source, I'm sure there's going"
+  ],
+  [
+   926.1,
+   "to be more quantized versions of this in"
+  ],
+  [
+   928.1,
+   "the future. And even if you don't have"
+  ],
+  [
+   929.8,
+   "an Nvidia H100, even on just a consumer"
+  ],
+  [
+   932.4,
+   "grade GPU, this should be able to"
+  ],
+  [
+   934.3,
+   "generate images in just a few seconds as"
+  ],
+  [
+   936.6,
+   "well. So, here are some editing examples"
+  ],
+  [
+   938.9,
+   "for your reference. For example, you can"
+  ],
+  [
+   940.7,
+   "add a scarf to this woman like this or"
+  ],
+  [
+   943.0,
+   "you can change this to night time and"
+  ],
+  [
+   945.0,
+   "add some lights along these rails or you"
+  ],
+  [
+   947.2,
+   "can easily change the background of an"
+  ],
+  [
+   948.9,
+   "image or also turn this into a different"
+  ],
+  [
+   951.2,
+   "artistic style. Here are some other"
+  ],
+  [
+   952.8,
+   "examples and you can see overall, this"
+  ],
+  [
+   954.8,
+   "is a pretty competent image editor just"
+  ],
+  [
+   957.4,
+   "like Nano Banana. And it's quite good at"
+  ],
+  [
+   959.4,
+   "preserving the original details of the"
+  ],
+  [
+   961.6,
+   "image. For example, notice the"
+  ],
+  [
+   963.3,
+   "background stuff and the clock here are"
+  ],
+  [
+   965.2,
+   "all consistent. Now, here's the"
+  ],
+  [
+   966.9,
+   "architecture behind it. This isn't like"
+  ],
+  [
+   968.9,
+   "a completely new model, but what they"
+  ],
+  [
+   970.6,
+   "did is they combined Nvidia's Sauna 1.5,"
+  ],
+  [
+   974.6,
+   "which is a super tiny image model with"
+  ],
+  [
+   976.4,
+   "1.6 billion parameters, plus they used"
+  ],
+  [
+   978.9,
+   "Kwan 3VL as the encoder. This is also"
+  ],
+  [
+   981.8,
+   "quite small at 2 billion parameters. And"
+  ],
+  [
+   984.2,
+   "after fine-tuning it a bit, it's able to"
+  ],
+  [
+   986.8,
+   "edit up to 2K resolution images in just"
+  ],
+  [
+   989.9,
+   "a few seconds. So, this is super"
+  ],
+  [
+   991.6,
+   "lightweight and efficient. And then on"
+  ],
+  [
+   993.7,
+   "this Hugging Face page, it contains all"
+  ],
+  [
+   995.6,
+   "the instructions on how you can download"
+  ],
+  [
+   997.4,
+   "and run this locally on your computer."
+  ],
+  [
+   999.8,
+   "In addition, they've also added a free"
+  ],
+  [
+   1002.1,
+   "Hugging Face demo where you can try this"
+  ],
+  [
+   1004.0,
+   "out online. So, it's pretty intuitive."
+  ],
+  [
+   1006.0,
+   "Here is where you would upload an image."
+  ],
+  [
+   1007.9,
+   "Let's try a quick example. I'm going to"
+  ],
+  [
+   1009.8,
+   "upload this image and then write, \"Make"
+  ],
+  [
+   1012.1,
+   "it night time.\" And then here are"
+  ],
+  [
+   1013.6,
+   "various settings you can choose from."
+  ],
+  [
+   1015.2,
+   "So, sample steps is like how many steps"
+  ],
+  [
+   1017.4,
+   "you want it to take to generate the"
+  ],
+  [
+   1018.6,
+   "image. The more steps you have, the"
+  ],
+  [
+   1020.3,
+   "higher the quality would be, but it'll"
+  ],
+  [
+   1022.0,
+   "take a bit longer and vice versa."
+  ],
+  [
+   1024.2,
+   "Guidance scale is how literally you want"
+  ],
+  [
+   1026.2,
+   "the AI to follow your prompt and this"
+  ],
+  [
+   1028.6,
+   "image guidance scale is how closely you"
+  ],
+  [
+   1030.4,
+   "want the AI to follow your image. Let's"
+  ],
+  [
+   1032.9,
+   "press submit and see what we get. And"
+  ],
+  [
+   1035.2,
+   "you can see it's blazing fast. It"
+  ],
+  [
+   1036.9,
+   "generated this in like less than 10"
+  ],
+  [
+   1038.8,
+   "seconds and here's my result. Very nice."
+  ],
+  [
+   1041.7,
+   "Anyways, all the links are up here, so"
+  ],
+  [
+   1043.6,
+   "if you're interested in reading further,"
+  ],
+  [
+   1045.3,
+   "I'll link to this main page in the"
+  ],
+  [
+   1046.8,
+   "description below. I've reviewed a ton"
+  ],
+  [
+   1049.2,
+   "of AI creation tools, but the best and"
+  ],
+  [
+   1051.4,
+   "easiest platform for content creation is"
+  ],
+  [
+   1054.0,
+   "definitely Love Art, the sponsor of this"
+  ],
+  [
+   1056.2,
+   "video. Love Art is the ultimate AI"
+  ],
+  [
+   1058.4,
+   "design agent. For example, I can drag"
+  ],
+  [
+   1060.7,
+   "and drop these product images onto here"
+  ],
+  [
+   1063.2,
+   "and get it to create some flash sale"
+  ],
+  [
+   1065.1,
+   "posters and here's what I got. I could"
+  ],
+  [
+   1067.4,
+   "also select any poster and then upload"
+  ],
+  [
+   1070.1,
+   "an additional image of a model and get"
+  ],
+  [
+   1072.2,
+   "her to hold the handbags in another"
+  ],
+  [
+   1074.2,
+   "poster. The coolest thing about Love Art"
+  ],
+  [
+   1076.1,
+   "is they have this exclusive edit"
+  ],
+  [
+   1078.3,
+   "elements feature. I can click on this"
+  ],
+  [
+   1080.4,
+   "edit elements feature and this allows me"
+  ],
+  [
+   1082.4,
+   "to segment the image into meaningful"
+  ],
+  [
+   1084.9,
+   "parts like the text and the objects and"
+  ],
+  [
+   1087.6,
+   "the background. Afterwards, I can easily"
+  ],
+  [
+   1089.6,
+   "change the text like this without"
+  ],
+  [
+   1091.8,
+   "affecting the rest of the poster. Or I"
+  ],
+  [
+   1093.9,
+   "can drag out the background and change"
+  ],
+  [
+   1095.6,
+   "it to black like this. They also have a"
+  ],
+  [
+   1098.4,
+   "very handy edit text feature, which uses"
+  ],
+  [
+   1100.9,
+   "AI to detect all the text in the image"
+  ],
+  [
+   1103.0,
+   "and allows me to micro edit any specific"
+  ],
+  [
+   1106.4,
+   "text. For example, instead of foodie,"
+  ],
+  [
+   1108.6,
+   "let's write fresh. And then instead of"
+  ],
+  [
+   1111.0,
+   "chef's choice, let's write best choice."
+  ],
+  [
+   1113.1,
+   "And then instead of simply delicious,"
+  ],
+  [
+   1115.0,
+   "let's write simply amazing. And here's"
+  ],
+  [
+   1117.8,
+   "what I got. Here's another cool example."
+  ],
+  [
+   1120.0,
+   "I can paste in this image of a floor map"
+  ],
+  [
+   1122.5,
+   "and get it to generate realistic images"
+  ],
+  [
+   1124.6,
+   "of these rooms. This is an absolute"
+  ],
+  [
+   1127.2,
+   "game-changer for interior design. Or"
+  ],
+  [
+   1129.5,
+   "here's another example. I can paste in a"
+  ],
+  [
+   1131.4,
+   "photo of anyone and extract their outfit"
+  ],
+  [
+   1133.7,
+   "on a white background. And then"
+  ],
+  [
+   1135.2,
+   "afterwards, I can plug in a new person"
+  ],
+  [
+   1137.6,
+   "and then let's get her to wear this"
+  ],
+  [
+   1140.2,
+   "outfit and walk down the catwalk of a"
+  ],
+  [
+   1142.4,
+   "fashion show. Love Art can also generate"
+  ],
+  [
+   1144.5,
+   "videos. So, let's make a video of her"
+  ],
+  [
+   1146.3,
+   "walking down this runway. And here's"
+  ],
+  [
+   1148.1,
+   "what we get. Love Art is the ultimate AI"
+  ],
+  [
+   1150.8,
+   "platform for design. Try it for free via"
+  ],
+  [
+   1153.4,
+   "the link in the description below. Also"
+  ],
+  [
+   1155.3,
+   "this week, Meta dropped something pretty"
+  ],
+  [
+   1157.3,
+   "cool. It's called Shape-R and this can"
+  ],
+  [
+   1159.8,
+   "take a video or a sequence of photos of"
+  ],
+  [
+   1162.8,
+   "a scene and turn it into a very accurate"
+  ],
+  [
+   1165.7,
+   "3D model. But it's not just one model."
+  ],
+  [
+   1168.2,
+   "This is able to turn all the objects"
+  ],
+  [
+   1170.9,
+   "individually into 3D models. And these"
+  ],
+  [
+   1174.1,
+   "are metric accurate, so it's also able"
+  ],
+  [
+   1176.8,
+   "to like estimate the correct size and"
+  ],
+  [
+   1179.1,
+   "position and shape of each object. You"
+  ],
+  [
+   1181.7,
+   "see, the problem with traditional 3D"
+  ],
+  [
+   1183.9,
+   "model generators is that they just"
+  ],
+  [
+   1185.3,
+   "generate one entire model and so you"
+  ],
+  [
+   1188.0,
+   "can't really edit individual objects"
+  ],
+  [
+   1190.0,
+   "further like place them around in"
+  ],
+  [
+   1191.6,
+   "different places as you can see here."
+  ],
+  [
+   1193.5,
+   "But, this new method, Shape-R, allows"
+  ],
+  [
+   1196.2,
+   "you to actually generate each object"
+  ],
+  [
+   1198.9,
+   "separately, so you can then move them"
+  ],
+  [
+   1201.0,
+   "around, interact with it, and edit them"
+  ],
+  [
+   1203.2,
+   "further. And the awesome thing is this"
+  ],
+  [
+   1205.5,
+   "can just use images or videos taken with"
+  ],
+  [
+   1208.4,
+   "a regular phone. You don't need any"
+  ],
+  [
+   1210.3,
+   "special equipment. So, how this works is"
+  ],
+  [
+   1212.9,
+   "it uses a combination of techniques like"
+  ],
+  [
+   1215.0,
+   "SLAM, which stands for simultaneous"
+  ],
+  [
+   1217.0,
+   "localization and mapping, to create"
+  ],
+  [
+   1219.7,
+   "these 3D models. It also uses something"
+  ],
+  [
+   1222.2,
+   "called multimodal conditioning, which"
+  ],
+  [
+   1224.0,
+   "means it looks at the object from many"
+  ],
+  [
+   1225.9,
+   "different angles, and it uses that"
+  ],
+  [
+   1228.0,
+   "information to create a more accurate"
+  ],
+  [
+   1230.3,
+   "model. The awesome thing is they've"
+  ],
+  [
+   1232.3,
+   "released everything already. So, if you"
+  ],
+  [
+   1234.3,
+   "click on code and model, this takes you"
+  ],
+  [
+   1236.7,
+   "to their GitHub repo, which contains all"
+  ],
+  [
+   1239.6,
+   "the instructions on how to download and"
+  ],
+  [
+   1241.8,
+   "run this locally on your computer. They"
+  ],
+  [
+   1244.1,
+   "also released this evaluation data set"
+  ],
+  [
+   1246.9,
+   "and a detailed walk-through of the data"
+  ],
+  [
+   1248.8,
+   "format. The link is up here, plus there"
+  ],
+  [
+   1250.9,
+   "are more demos on this page. So, if"
+  ],
+  [
+   1252.8,
+   "you're interested in reading further,"
+  ],
+  [
+   1254.4,
+   "I'll link to this main page in the"
+  ],
+  [
+   1256.0,
+   "description below. Also this week, after"
+  ],
+  [
+   1258.7,
+   "a few months of no news, we finally have"
+  ],
+  [
+   1261.9,
+   "a new open-source music generator. This"
+  ],
+  [
+   1264.9,
+   "one is called Heart Moola, and at least"
+  ],
+  [
+   1267.1,
+   "compared to the open-source models, this"
+  ],
+  [
+   1269.3,
+   "is really good. It's really simple to"
+  ],
+  [
+   1271.3,
+   "use. You just enter a prompt describing"
+  ],
+  [
+   1274.2,
+   "the style or genre of the music, what"
+  ],
+  [
+   1276.2,
+   "you want the song to sound like, plus"
+  ],
+  [
+   1278.3,
+   "you can input lyrics over here. And"
+  ],
+  [
+   1280.9,
+   "here's the generation from Heart Moola."
+  ],
+  [
+   1285.1,
+   ">> [music]"
+  ],
+  [
+   1293.0,
+   ">> Sunlight spills across [singing] the"
+  ],
+  [
+   1294.8,
+   "scratched [music]"
+  ],
+  [
+   1295.5,
+   "oak floor."
+  ],
+  [
+   1298.3,
+   "I'm not checking on the time anymore."
+  ],
+  [
+   1303.4,
+   "Just watching [music] steam spiral"
+  ],
+  [
+   1304.8,
+   "[singing]"
+  ],
+  [
+   1305.8,
+   "up from the tea."
+  ],
+  [
+   1308.6,
+   "A quiet moment, [music] meant only for"
+  ],
+  [
+   1312.0,
+   "me."
+  ],
+  [
+   1313.7,
+   "It's a slow-motion"
+  ],
+  [
+   1315.8,
+   "kind of afternoon."
+  ],
+  [
+   1319.4,
+   "Humming along to a coffee [music] shop"
+  ],
+  [
+   1322.7,
+   "tune."
+  ],
+  [
+   1324.4,
+   "Let the traffic spin [singing] outside"
+  ],
+  [
+   1326.8,
+   "the glass"
+  ],
+  [
+   1328.7,
+   "while I let"
+  ],
+  [
+   1330.3,
+   ">> [music]"
+  ],
+  [
+   1330.7,
+   ">> the heavy hours pass."
+  ],
+  [
+   1335.6,
+   ">> [music]"
+  ],
+  [
+   1335.7,
+   ">> A stranger smiles as they turn a fresh"
+  ],
+  [
+   1338.7,
+   "page."
+  ],
+  [
+   1341.0,
+   "We're all [music] taking a break from"
+  ],
+  [
+   1343.7,
+   "the stage."
+  ],
+  [
+   1346.0,
+   "The scent of roasted beans fills [music]"
+  ],
+  [
+   1348.8,
+   "up the air."
+  ],
+  [
+   1351.2,
+   "All right, so I'll pause it there, but"
+  ],
+  [
+   1352.8,
+   "as you can see, it can create a full"
+  ],
+  [
+   1355.0,
+   "song, and both the vocals and the"
+  ],
+  [
+   1357.5,
+   "background instrumentals are quite crisp"
+  ],
+  [
+   1359.8,
+   "and high quality. It's definitely a lot"
+  ],
+  [
+   1361.7,
+   "better than the other older open-source"
+  ],
+  [
+   1364.0,
+   "music generators out there. It does"
+  ],
+  [
+   1365.8,
+   "follow the lyrics quite well, plus you"
+  ],
+  [
+   1368.1,
+   "can hear that the first verse is very"
+  ],
+  [
+   1370.2,
+   "consistent with the second verse. So,"
+  ],
+  [
+   1372.6,
+   "it's able to, you know, remember the"
+  ],
+  [
+   1374.5,
+   "melody and actually generate a"
+  ],
+  [
+   1376.2,
+   "consistent song. So, that's just a warm"
+  ],
+  [
+   1378.7,
+   "pop example. Next, here's an energetic"
+  ],
+  [
+   1381.3,
+   "electronic example."
+  ],
+  [
+   1383.4,
+   ">> [music]"
+  ],
+  [
+   1389.3,
+   "[music]"
+  ],
+  [
+   1389.7,
+   ">> What did I do to the grid? I was playing"
+  ],
+  [
+   1392.1,
+   "a part, just a steady signal"
+  ],
+  [
+   1395.2,
+   "with a hollow bell,"
+  ],
+  [
+   1397.0,
+   "but the neon [music] lights are flashing"
+  ],
+  [
+   1399.0,
+   "in my eyes, cutting through the static"
+  ],
+  [
+   1401.5,
+   "in the old disguise. [music]"
+  ],
+  [
+   1405.4,
+   "Turn the voltage up, watch the meters"
+  ],
+  [
+   1407.9,
+   "redline. [singing]"
+  ],
+  [
+   1408.9,
+   ">> [music]"
+  ],
+  [
+   1409.2,
+   ">> I am stepping out of the rigid design."
+  ],
+  [
+   1413.1,
+   "The bass is kicking in, shaking off the"
+  ],
+  [
+   1415.8,
+   "rust, turning all the shadows [music]"
+  ],
+  [
+   1418.4,
+   "into diamond dust."
+  ],
+  [
+   1421.0,
+   "I'm finding my frequency loud and clear."
+  ],
+  [
+   1424.6,
+   "[music] Nothing left to hide, nothing"
+  ],
+  [
+   1427.2,
+   "left to fear. The rhythm is"
+  ],
+  [
+   1430.5,
+   "a [music] mirror showing who I am,"
+  ],
+  [
+   1433.2,
+   "breaking through the walls of the"
+  ],
+  [
+   1435.1,
+   "hologram. [music] Yeah, I'm electric."
+  ],
+  [
+   1439.6,
+   "I'm finally me."
+  ],
+  [
+   1448.5,
+   "Dancing [music] on the edge of reality."
+  ],
+  [
+   1450.8,
+   "[singing]"
+  ],
+  [
+   1456.4,
+   "Synthesized horizons glowing in the"
+  ],
+  [
+   1459.6,
+   "dark. [singing]"
+  ],
+  [
+   1461.3,
+   ">> [music]"
+  ],
+  [
+   1462.9,
+   ">> Every single beat is a brand new spark."
+  ],
+  [
+   1466.7,
+   "I don't need All right, so I'm going to"
+  ],
+  [
+   1469.0,
+   "pause it there. The song does sound very"
+  ],
+  [
+   1471.5,
+   "clean and nice. I think it's mostly the"
+  ],
+  [
+   1473.8,
+   "problem with the lyrics. So, for"
+  ],
+  [
+   1475.6,
+   "example, the chorus is way too long. So,"
+  ],
+  [
+   1478.0,
+   "here it kind of started messing up, and"
+  ],
+  [
+   1480.3,
+   "then it didn't really know what to do"
+  ],
+  [
+   1481.7,
+   "with this line, and then it kind of"
+  ],
+  [
+   1483.4,
+   "merged the chorus into this line as"
+  ],
+  [
+   1485.5,
+   "well. But, yeah, I think it's mostly a"
+  ],
+  [
+   1487.4,
+   "problem with the lyrics here. If we"
+  ],
+  [
+   1489.4,
+   "enter some more symmetrical and"
+  ],
+  [
+   1491.6,
+   "structured lyrics, then I think it would"
+  ],
+  [
+   1493.4,
+   "generate the song a lot better. Anyways,"
+  ],
+  [
+   1495.2,
+   "there are a ton of examples on this"
+  ],
+  [
+   1496.9,
+   "page, and they also compare this with"
+  ],
+  [
+   1499.6,
+   "other open-source music generators out"
+  ],
+  [
+   1501.8,
+   "there, including Yeah Diff Rhythm and A"
+  ],
+  [
+   1504.4,
+   "Step. But, in the interest of time, I'm"
+  ],
+  [
+   1506.4,
+   "not going to go over everything."
+  ],
+  [
+   1508.0,
+   "Basically, in a nutshell, this new Heart"
+  ],
+  [
+   1509.9,
+   "Moola sounds the cleanest and the best"
+  ],
+  [
+   1512.4,
+   "compared to the other open-source"
+  ],
+  [
+   1513.8,
+   "models. I wouldn't say it's at the level"
+  ],
+  [
+   1516.6,
+   "or quality of Suno yet, but it's pretty"
+  ],
+  [
+   1519.2,
+   "close. By the way, in addition to"
+  ],
+  [
+   1521.2,
+   "English, this can also do other"
+  ],
+  [
+   1523.2,
+   "languages. So, here's an acoustic guitar"
+  ],
+  [
+   1525.6,
+   "example with Chinese lyrics."
+  ],
+  [
+   1531.4,
+   ">> [music]"
+  ],
+  [
+   1536.6,
+   "[music]"
+  ],
+  [
+   1542.5,
+   "[singing]"
+  ],
+  [
+   1545.8,
+   "[music]"
+  ],
+  [
+   1553.0,
+   "[music]"
+  ],
+  [
+   1556.3,
+   "[singing]"
+  ],
+  [
+   1559.6,
+   "[music]"
+  ],
+  [
+   1564.2,
+   "[music]"
+  ],
+  [
+   1566.8,
+   ">> And then, in addition, here is a"
+  ],
+  [
+   1568.2,
+   "Japanese example."
+  ],
+  [
+   1572.7,
+   ">> [music]"
+  ],
+  [
+   1579.9,
+   "[music]"
+  ],
+  [
+   1585.8,
+   "[music and singing]"
+  ],
+  [
+   1591.7,
+   "[music]"
+  ],
+  [
+   1602.8,
+   "[music]"
+  ],
+  [
+   1608.7,
+   "[music]"
+  ],
+  [
+   1614.6,
+   "[music]"
+  ],
+  [
+   1617.2,
+   "[singing]"
+  ],
+  [
+   1621.1,
+   "[music]"
+  ],
+  [
+   1625.7,
+   "[music]"
+  ],
+  [
+   1627.3,
+   ">> Again, the vocals and instrumentals are"
+  ],
+  [
+   1629.6,
+   "just really good quality, especially if"
+  ],
+  [
+   1631.8,
+   "you compare this with the other"
+  ],
+  [
+   1633.0,
+   "open-source music models out there. This"
+  ],
+  [
+   1635.5,
+   "is a huge improvement. And then, it also"
+  ],
+  [
+   1638.1,
+   "can do Korean. So, let's play a few"
+  ],
+  [
+   1640.0,
+   "seconds of this."
+  ],
+  [
+   1642.8,
+   ">> [music]"
+  ],
+  [
+   1655.9,
+   "[music]"
+  ],
+  [
+   1663.7,
+   "[music]"
+  ],
+  [
+   1670.3,
+   "[music]"
+  ],
+  [
+   1670.9,
+   "[singing]"
+  ],
+  [
+   1671.8,
+   ">> All right, I'll pause it there. I can't"
+  ],
+  [
+   1673.9,
+   "read Korean, so let me know in the"
+  ],
+  [
+   1675.2,
+   "comments if it sung this correctly, but"
+  ],
+  [
+   1677.4,
+   "it does sound like a decent K-pop song."
+  ],
+  [
+   1680.4,
+   "And then, finally, here is another"
+  ],
+  [
+   1681.8,
+   "example, this time with Spanish lyrics."
+  ],
+  [
+   1684.7,
+   "Let's play the first few seconds of"
+  ],
+  [
+   1686.4,
+   "this."
+  ],
+  [
+   1693.8,
+   ">> [music]"
+  ],
+  [
+   1698.4,
+   "[music]"
+  ],
+  [
+   1705.0,
+   "[music]"
+  ],
+  [
+   1708.3,
+   "[singing]"
+  ],
+  [
+   1710.9,
+   "[music]"
+  ],
+  [
+   1717.4,
+   "[music and singing]"
+  ],
+  [
+   1723.3,
+   "[singing]"
+  ],
+  [
+   1724.3,
+   ">> All right, so that was just the first"
+  ],
+  [
+   1725.7,
+   "few seconds, and at least to me, the"
+  ],
+  [
+   1727.7,
+   "Spanish sounds pretty good. Now, here"
+  ],
+  [
+   1729.6,
+   "are some other benchmark scores for your"
+  ],
+  [
+   1731.4,
+   "reference. They compared this with the"
+  ],
+  [
+   1733.3,
+   "top music generators out there,"
+  ],
+  [
+   1735.0,
+   "including closed models like Suno"
+  ],
+  [
+   1737.2,
+   "version 5 and Udio. In terms of lyric"
+  ],
+  [
+   1740.0,
+   "error rate, it's actually the most"
+  ],
+  [
+   1741.6,
+   "accurate, even beating Suno 5. And then,"
+  ],
+  [
+   1744.3,
+   "in terms of overall quality, it's also"
+  ],
+  [
+   1746.9,
+   "as good as Suno. Same with style"
+  ],
+  [
+   1749.3,
+   "consistency, audio quality, musicality,"
+  ],
+  [
+   1751.9,
+   "structure coherence, it scores very"
+  ],
+  [
+   1753.9,
+   "close to Suno version 5, which is like"
+  ],
+  [
+   1756.2,
+   "the industry leader. So, it's super"
+  ],
+  [
+   1758.0,
+   "impressive for an open-source model."
+  ],
+  [
+   1760.1,
+   "Now, if you scroll up page, the awesome"
+  ],
+  [
+   1762.6,
+   "thing is they've released everything"
+  ],
+  [
+   1764.0,
+   "already. So, here's their GitHub repo,"
+  ],
+  [
+   1766.9,
+   "and if you click into it, here it"
+  ],
+  [
+   1768.4,
+   "contains all the instructions on how you"
+  ],
+  [
+   1770.6,
+   "can download and run this locally on"
+  ],
+  [
+   1772.8,
+   "your computer. Note that currently,"
+  ],
+  [
+   1774.8,
+   "they've released the 3 billion parameter"
+  ],
+  [
+   1777.2,
+   "version, but there's also a better"
+  ],
+  [
+   1779.3,
+   "quality, also open-source, 7 billion"
+  ],
+  [
+   1782.3,
+   "parameter version coming soon. Now, if I"
+  ],
+  [
+   1784.4,
+   "click on the Hugging Face repo, notice"
+  ],
+  [
+   1786.6,
+   "that the total size of everything is"
+  ],
+  [
+   1788.0,
+   "only like 16 GB. This should fit within"
+  ],
+  [
+   1790.8,
+   "16 GB or even a bit lower with some"
+  ],
+  [
+   1793.7,
+   "offloading. Anyways, if you're"
+  ],
+  [
+   1795.0,
+   "interested in reading further, I'll link"
+  ],
+  [
+   1796.7,
+   "to this main page in the description"
+  ],
+  [
+   1798.2,
+   "below. Also, let me know in the comments"
+  ],
+  [
+   1800.2,
+   "if you want me to do a full tutorial on"
+  ],
+  [
+   1802.3,
+   "this. All right, next up, this AI is"
+  ],
+  [
+   1804.6,
+   "also very interesting. It's called"
+  ],
+  [
+   1806.6,
+   "Rigmo, and this can basically take a"
+  ],
+  [
+   1809.0,
+   "sequence of 3D models like this, and it"
+  ],
+  [
+   1811.8,
+   "can figure out the skeleton or basically"
+  ],
+  [
+   1814.5,
+   "the rig of the model and figure out how"
+  ],
+  [
+   1817.0,
+   "3D model can move. So, afterwards, this"
+  ],
+  [
+   1819.2,
+   "can turn them into models which you can"
+  ],
+  [
+   1821.0,
+   "fully animate. So, this AI is basically"
+  ],
+  [
+   1823.8,
+   "designed to automate the rigging"
+  ],
+  [
+   1825.9,
+   "process. In other words, adding a"
+  ],
+  [
+   1827.6,
+   "skeleton inside a 3D model so it can"
+  ],
+  [
+   1830.3,
+   "move. The cool thing is this doesn't"
+  ],
+  [
+   1832.3,
+   "have to just work with human-like"
+  ],
+  [
+   1834.1,
+   "characters. This can also work with"
+  ],
+  [
+   1835.9,
+   "other animals like a bird or quadrupeds"
+  ],
+  [
+   1838.5,
+   "or even this fan. Rigmo can create these"
+  ],
+  [
+   1841.1,
+   "smooth and realistic animations even"
+  ],
+  [
+   1843.2,
+   "with limited input data. And this can"
+  ],
+  [
+   1845.5,
+   "output a 3D model which you can fully"
+  ],
+  [
+   1848.1,
+   "animate. And if you compare this with"
+  ],
+  [
+   1850.0,
+   "another AI rigging method called Unirig,"
+  ],
+  [
+   1853.4,
+   "you can see that this new one, Rigmo,"
+  ],
+  [
+   1855.1,
+   "just performs a lot better, especially"
+  ],
+  [
+   1857.6,
+   "if you look at this bear here. Like this"
+  ],
+  [
+   1859.8,
+   "other competitor completely messes it"
+  ],
+  [
+   1862.0,
+   "up, whereas for this one, it's able to"
+  ],
+  [
+   1863.8,
+   "correctly predict how this bear should"
+  ],
+  [
+   1865.7,
+   "move over time. Now, currently, they've"
+  ],
+  [
+   1867.6,
+   "only released a technical paper on this,"
+  ],
+  [
+   1870.0,
+   "but it does say both the code and the"
+  ],
+  [
+   1872.4,
+   "data are coming soon, which is"
+  ],
+  [
+   1874.2,
+   "fantastic. Anyways, if you're interested"
+  ],
+  [
+   1876.6,
+   "in reading further, I'll link to this"
+  ],
+  [
+   1878.2,
+   "main page in the description below. All"
+  ],
+  [
+   1880.2,
+   "right, next up, we have a new"
+  ],
+  [
+   1882.0,
+   "text-to-speech generator, and this time"
+  ],
+  [
+   1883.8,
+   "it's super tiny. You can even run this"
+  ],
+  [
+   1886.4,
+   "almost in real time on just a CPU. So,"
+  ],
+  [
+   1889.4,
+   "here are some specs for your reference."
+  ],
+  [
+   1891.4,
+   "This is a really small model with only"
+  ],
+  [
+   1893.2,
+   "100 million parameters. This is not even"
+  ],
+  [
+   1895.4,
+   "a billion parameters. Plus, it has"
+  ],
+  [
+   1897.5,
+   "ultra-low latency, and it only takes"
+  ],
+  [
+   1899.6,
+   "like 200 milliseconds to get the first"
+  ],
+  [
+   1902.4,
+   "chunk. And if you have a decent enough"
+  ],
+  [
+   1904.2,
+   "CPU, then it's even faster than real"
+  ],
+  [
+   1906.4,
+   "time. This is like six times real time"
+  ],
+  [
+   1908.8,
+   "on the CPU of a MacBook Air M4. Plus, it"
+  ],
+  [
+   1912.2,
+   "also offers the ability to do voice"
+  ],
+  [
+   1914.4,
+   "cloning, and it can handle infinitely"
+  ],
+  [
+   1916.8,
+   "long text input. So, you can potentially"
+  ],
+  [
+   1919.2,
+   "get this to read like an entire"
+  ],
+  [
+   1921.0,
+   "audiobook if you want. Now,"
+  ],
+  [
+   1922.6,
+   "unfortunately, right now this can only"
+  ],
+  [
+   1924.5,
+   "handle English, but because this is open"
+  ],
+  [
+   1926.6,
+   "source, I'm sure the community can"
+  ],
+  [
+   1928.2,
+   "fine-tune additional models that can"
+  ],
+  [
+   1930.2,
+   "handle other languages. Anyways, let's"
+  ],
+  [
+   1932.2,
+   "give this a try so I can click on this"
+  ],
+  [
+   1934.4,
+   "demo link here for me to try it online."
+  ],
+  [
+   1937.2,
+   "Now, for this online demo, I can't clone"
+  ],
+  [
+   1939.6,
+   "my own voice, but I can select from"
+  ],
+  [
+   1942.4,
+   "these voices. So, let's just choose Alba"
+  ],
+  [
+   1944.6,
+   "first, and then"
+  ],
+  [
+   1946.4,
+   "let's paste in this transcript and see"
+  ],
+  [
+   1948.4,
+   "what we get. Oh, wow. What an incredible"
+  ],
+  [
+   1950.8,
+   "idea. No, really. Let's I'll ignore"
+  ],
+  [
+   1953.8,
+   "logic and common sense and just do"
+  ],
+  [
+   1956.0,
+   "whatever you think is best because,"
+  ],
+  [
+   1957.9,
+   "obviously, that's never gone wrong"
+  ],
+  [
+   1959.8,
+   "before. And it's pretty good. You can"
+  ],
+  [
+   1962.0,
+   "see it kind of even inferred a sarcastic"
+  ],
+  [
+   1965.5,
+   "tone just from my transcript, even"
+  ],
+  [
+   1967.4,
+   "though I didn't explicitly say this"
+  ],
+  [
+   1969.6,
+   "anywhere. Next, let's try another"
+  ],
+  [
+   1971.3,
+   "example. I'm going to paste in this"
+  ],
+  [
+   1973.1,
+   "prompt, and then this time let's try a"
+  ],
+  [
+   1975.7,
+   "Zelma and press play. Hello."
+  ],
+  [
+   1978.8,
+   "Is someone there?"
+  ],
+  [
+   1980.3,
+   "I swear I just heard something."
+  ],
+  [
+   1982.6,
+   "Footsteps? No, no, this isn't funny."
+  ],
+  [
+   1986.0,
+   "If you were trying to scare me, you've"
+  ],
+  [
+   1987.5,
+   "already done it."
+  ],
+  [
+   1989.1,
+   "Please,"
+  ],
+  [
+   1990.9,
+   "just come out and say something."
+  ],
+  [
+   1993.3,
+   "All right, so it's not bad. It did mess"
+  ],
+  [
+   1995.8,
+   "up over here when it's trying to say the"
+  ],
+  [
+   1997.8,
+   "word \"isn't\", but other than that, it's"
+  ],
+  [
+   1999.6,
+   "pretty good. Like it did know to pause"
+  ],
+  [
+   2002.2,
+   "over here, and she also paused over"
+  ],
+  [
+   2004.6,
+   "here. Now, unlike other text-to-speech"
+  ],
+  [
+   2006.9,
+   "generators, you can't specify the tone"
+  ],
+  [
+   2009.6,
+   "like scared or laughing or anything like"
+  ],
+  [
+   2012.9,
+   "that. It's not as dynamic or expressive"
+  ],
+  [
+   2015.4,
+   "yet, but it's still pretty good. Now, I"
+  ],
+  [
+   2017.0,
+   "know in the GitHub it says it can only"
+  ],
+  [
+   2018.7,
+   "handle English, but here, let me just"
+  ],
+  [
+   2020.5,
+   "try an example with four different other"
+  ],
+  [
+   2022.8,
+   "languages and see if it can handle that."
+  ],
+  [
+   2025.1,
+   "Let's try Fantine this time, and then"
+  ],
+  [
+   2027.7,
+   "press play."
+  ],
+  [
+   2047.6,
+   "Oh my god, that was absolutely awful."
+  ],
+  [
+   2050.6,
+   "So, as you can hear, it's not able to do"
+  ],
+  [
+   2052.9,
+   "any language except for English, at"
+  ],
+  [
+   2055.0,
+   "least for now. This still is a really"
+  ],
+  [
+   2056.9,
+   "powerful tool. Like I said, this can run"
+  ],
+  [
+   2058.8,
+   "real time on just a CPU. So, if you're"
+  ],
+  [
+   2061.3,
+   "interested, here's their official GitHub"
+  ],
+  [
+   2063.5,
+   "repo, and here it contains all the"
+  ],
+  [
+   2065.5,
+   "instructions on how to download and run"
+  ],
+  [
+   2067.6,
+   "this locally on your computer. If you're"
+  ],
+  [
+   2069.8,
+   "interested in reading further, I'll link"
+  ],
+  [
+   2071.5,
+   "to this main page in the description"
+  ],
+  [
+   2073.3,
+   "below. Also this week, we have a new"
+  ],
+  [
+   2076.0,
+   "real-time AI video generator. This is"
+  ],
+  [
+   2078.7,
+   "from PixVerse. It's called PixVerse R1."
+  ],
+  [
+   2081.4,
+   "And first, let me give you some specs."
+  ],
+  [
+   2083.1,
+   "So, this is a real-time world model that"
+  ],
+  [
+   2086.0,
+   "can generate interactive scenes"
+  ],
+  [
+   2087.9,
+   "instantly just from your input. This is"
+  ],
+  [
+   2090.8,
+   "basically a continuous video, and you"
+  ],
+  [
+   2093.2,
+   "can add prompts to it to control how the"
+  ],
+  [
+   2095.4,
+   "video moves or control elements in the"
+  ],
+  [
+   2097.5,
+   "video with ultra-low latency. So, let's"
+  ],
+  [
+   2100.2,
+   "try this out. I'm going to create my own"
+  ],
+  [
+   2102.6,
+   "custom world, and then sure, let's allow"
+  ],
+  [
+   2105.4,
+   "my microphone. And then here, let's just"
+  ],
+  [
+   2108.2,
+   "write a woman walking in the city. And"
+  ],
+  [
+   2111.6,
+   "then for the style, I can choose point"
+  ],
+  [
+   2113.4,
+   "of view, and then press start"
+  ],
+  [
+   2115.6,
+   "experience. And you can see, even if I"
+  ],
+  [
+   2117.4,
+   "don't prompt it to do anything, it just"
+  ],
+  [
+   2119.0,
+   "keeps streaming continuously like this."
+  ],
+  [
+   2121.6,
+   "So, let's prompt for a red car to appear"
+  ],
+  [
+   2126.7,
+   "on the road. So, I pressed send, and"
+  ],
+  [
+   2129.6,
+   "this does take a while for it to Oh my"
+  ],
+  [
+   2132.8,
+   "god."
+  ],
+  [
+   2133.4,
+   ">> [laughter]"
+  ],
+  [
+   2134.2,
+   ">> Did she just fall to the ground and"
+  ],
+  [
+   2135.5,
+   "disappear? But anyways, we do have a red"
+  ],
+  [
+   2137.6,
+   "car. Everything is just becoming really"
+  ],
+  [
+   2139.8,
+   "inconsistent right now, and then this"
+  ],
+  [
+   2141.6,
+   "woman appears again out of nowhere. So,"
+  ],
+  [
+   2143.7,
+   "I guess she's all fine. She didn't smash"
+  ],
+  [
+   2145.8,
+   "her face and have to be admitted to the"
+  ],
+  [
+   2147.2,
+   "hospital. And then let's prompt it to do"
+  ],
+  [
+   2149.5,
+   "something else, a massive"
+  ],
+  [
+   2151.9,
+   "explosion in the background. And let's"
+  ],
+  [
+   2155.3,
+   "see what happens. And again, it's not"
+  ],
+  [
+   2157.3,
+   "really real time, so I do have to wait a"
+  ],
+  [
+   2159.9,
+   "few seconds for this to play out, for it"
+  ],
+  [
+   2162.5,
+   "to actually add a massive explosion in"
+  ],
+  [
+   2165.3,
+   "the background. But eventually, we do"
+  ],
+  [
+   2167.4,
+   "get some explosions. Oh my gosh,"
+  ],
+  [
+   2170.0,
+   ">> [laughter]"
+  ],
+  [
+   2170.4,
+   ">> what is going on? I've created some"
+  ],
+  [
+   2172.5,
+   "pretty crazy nightmare fuel here. Here's"
+  ],
+  [
+   2175.2,
+   "where it just gets worse and worse."
+  ],
+  [
+   2177.1,
+   "Everything is just super inconsistent."
+  ],
+  [
+   2179.1,
+   "The dude transforms into some completely"
+  ],
+  [
+   2181.7,
+   "different person. It doesn't really have"
+  ],
+  [
+   2183.6,
+   "memory of the world, unlike other world"
+  ],
+  [
+   2186.2,
+   "models which I've shown you on this"
+  ],
+  [
+   2187.6,
+   "channel before. This has just become"
+  ],
+  [
+   2189.7,
+   "super weird, so let's stop the video"
+  ],
+  [
+   2192.5,
+   "here. But uh yeah, that's PixVerse R1."
+  ],
+  [
+   2195.2,
+   "This is a real-time world model, and"
+  ],
+  [
+   2197.6,
+   "some of you might be laughing at the"
+  ],
+  [
+   2199.1,
+   "awful quality of this, but this is the"
+  ],
+  [
+   2201.5,
+   "worst it's going to get. It's already"
+  ],
+  [
+   2203.5,
+   "very impressive that they were able to"
+  ],
+  [
+   2205.1,
+   "generate this continuous video, which"
+  ],
+  [
+   2207.4,
+   "you can prompt and change in real time."
+  ],
+  [
+   2209.6,
+   "It's only going to get better and more"
+  ],
+  [
+   2211.0,
+   "consistent from here. If you want to"
+  ],
+  [
+   2212.6,
+   "give this a try, this is PixVerse R1."
+  ],
+  [
+   2215.0,
+   "I'll link to it in the description"
+  ],
+  [
+   2216.4,
+   "below."
+  ],
+  [
+   2217.5,
+   "And that sums up all the highlights in"
+  ],
+  [
+   2219.5,
+   "AI this week. Let me know in the"
+  ],
+  [
+   2221.8,
+   "comments what you think of all of this."
+  ],
+  [
+   2223.7,
+   "Which piece of news was your favorite,"
+  ],
+  [
+   2225.7,
+   "and which tool are you most looking"
+  ],
+  [
+   2227.6,
+   "forward to trying out? As always, I will"
+  ],
+  [
+   2230.6,
+   "be on the lookout for the top AI news"
+  ],
+  [
+   2233.3,
+   "and tools to share with you. So, if you"
+  ],
+  [
+   2235.5,
+   "enjoyed this video, remember to like,"
+  ],
+  [
+   2237.4,
+   "share, subscribe, and stay tuned for"
+  ],
+  [
+   2239.5,
+   "more content. Also, there's just so much"
+  ],
+  [
+   2242.2,
+   "happening in the world of AI every week."
+  ],
+  [
+   2244.0,
+   "I can't possibly cover everything on my"
+  ],
+  [
+   2246.4,
+   "YouTube channel. So, to really stay"
+  ],
+  [
+   2248.6,
+   "up-to-date with all that's going on in"
+  ],
+  [
+   2251.0,
+   "AI, be sure to subscribe to my free"
+  ],
+  [
+   2253.6,
+   "weekly newsletter. The link to that will"
+  ],
+  [
+   2255.6,
+   "be in the description below. Thanks for"
+  ],
+  [
+   2257.6,
+   "watching, and I'll see you in the next"
+  ],
+  [
+   2259.6,
+   "one."
+  ]
+ ],
+ "transcript_tries": 1,
  "mentions": [
   {
    "name": "ShowUI-Aloha",
@@ -95,7 +3928,7 @@
    "start": 83,
    "end": 212,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "First up, this AI is super useful. It's called Show UI Aloha, and this is an AI agent that learns how to do something by watching a human do a task, and then it can do similar tasks on its own. So how this works is it takes a recording of a human doing a task on a computer. So for example, this could be like booking a flight or editing a spreadsheet, and then all these actions in the recording would be parsed and merged into this code, which would be sent to the agent to learn how to do the task. The agent would then interpret this code, and you know, track all the things that were done in this workflow, including clicks, drags, typing, scrolling, etc., so that it would learn how to do a similar workflow by itself in the future. So for example, here, after teaching the agent how to book a flight, it can now autonomously search on Google and then book a flight for you. Or here, after you've shown it how to transpose a matrix in Excel, it's able to do this autonomously. Here, it has learned how to do batch background editing in PowerPoint. So here's the architecture behind it. It would first take a recording of a human doing a task, and then it would be sent through this recorder component to record all the events that happened. This would then be parsed into some code, and then sent through the learner to actually learn what to do. Afterwards, it would create a teach trajectory, which would be like all the actions it should carry out sequentially, and this would be sent through the actor and the executor to actually do the task. And if you compare this with other leading AI agents out there, including UI T Wars and Claude 4 Sonnet, etc., etc., you can see that this new one, which has been taught some human-guided workflows, performs a lot better. The awesome thing is they've released everything already. So if you click on this button, it takes you to their GitHub repo, and if you scroll down a bit, here it contains all the instructions on how to download and run this locally on your computer. Note that here you do need an API key from an LLM provider in order to actually use this. Anyways, if you're interested in reading further, I'll link to this main page in the description below. Next up, we have"
   },
   {
    "name": "NovaSR",
@@ -105,7 +3938,7 @@
    "start": 212,
    "end": 328,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "An incredibly tiny and lightweight AI that can help improve the quality of audio recordings in real time. So it's called Nova SR, and the crazy thing is this is only a tiny 50 kilobyte audio model that can basically upscale your audio at speeds of over 3,500 times real time. So it's like really real time. Here are some examples. You made a promise. Maybe it's broken? Okay, let's go rescue Cloud. You made a promise. Maybe it's broken? Okay, let's go rescue Cloud. So you can hear the quality is just a bit better, and it has upsampled the original audio. Here are some other examples for your reference. So here's the clip before. An undertaker's helper who collected the coffins of little And then here's the after. An undertaker's helper who collected the coffins of little All right, here's another example. Here's the before. Oh my dear, you must And here's the after. Oh my dear, you must And finally, here's an example with music. Which means it really doesn't matter what you write. And here's the after. Which means it really doesn't matter what you write. So as you can hear, the audio just sounds a lot more crisp and clear. Here it says it can reach like beyond real-time speed on a single H100, but you don't even need an H100. You can just fit this on a consumer GPU, and it would still be either real time or take just a few seconds. And they say that this is on par with models that are 5,000 times larger, which is crazy. So for your comparison, here are some other competitors, and note that they are a bit slower, plus a lot larger. Now the awesome thing is this is open source, so on this GitHub repo, it contains all the instructions on how you can download and run this locally on your computer. Plus at the top here, they also released a free Hugging Face Space for you to try this out online. Anyways, if you're interested in reading further, I'll link to this main page in the description"
   },
   {
    "name": "VerseCrafter",
@@ -115,7 +3948,7 @@
    "start": 328,
    "end": 516,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, Tencent releases something super interesting. It's called Verse Crafter, and this can generate videos from a single image while allowing you to control the camera movements and how objects move in the video. So here's an example for your reference. Let's say you take this input image. Well, this AI can basically generate a 3D point cloud, which you can then manipulate in Blender. So for example, you can then drag the camera to move along this trajectory, plus you can move all these different objects to different places like this. And basically, here's what you get. So this gives you like total 3D control over how you want the video to look like, how the camera should move, and how the objects should move in a video. Here are some other camera trajectory examples. So as you can see, on the left here, we are dragging the camera to move along this trajectory, and that's exactly how it renders the video. Now here's an example where we keep the camera still, but we move the people slightly, plus we move the vehicles a lot faster, as you can see on the left, and here's the resulting video on the right. It's able to render this very accurately. Here's another example where you can get these three people to walk forward like this. Or here's another example where we can get these two people to walk away from each other. And then here's an example of combining both how the camera should move, plus how the objects should move in the video. And here's what you get. Then here's another example where we move both the camera and the people forward. So here's how it works. It would first take your input image, and then using Moji and SAM 2, which I've gone over on my channel before, Moji is used to estimate the depth of an image, and then SAM 2 is used to detect objects in an image. These two are basically combined, and it creates a 3D point cloud of the scene. Afterwards, you can manipulate this in Blender, for example, and determine how to move both the camera and the objects, and then these trajectories would then be sent through this component, where it uses this Geo Adapter to basically allow for precise control over the camera and object movements, and then it uses this One Transformer to generate the video. And afterwards, here is your final result. Now if you compare this with other competitors on changing the camera perspective of a video, such as U May"
   },
   {
    "name": "UniSH",
@@ -125,7 +3958,7 @@
    "start": 516,
    "end": 592,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have another super useful tool called UniSH. This can basically create 3D models of a scene with a person in it from just a video. So here's an example for your reference. It's a very tricky scene, but after plugging it through this AI, it's able to figure out a 3D model of the scene, plus where the camera should be, plus the shape of the human across this entire video, including their pose and position. This essentially takes a video and can render it in 3D. So here's an example where we have that 3D render. I can view the scene however I want. I can zoom in or out, or drag my mouse around to view the scene at a different angle. As you can see, not only is this able to turn the human into a 3D model, but it's also able to generate a point cloud of the human as well. Here's another example where the camera is quite shaky, plus the human's movements are quite complicated, but it's able to predict everything quite well. Now if you scroll up to the top of the page, they have released a GitHub repo, and here if you scroll down a bit, the awesome thing is they've already released all the code on how you can use this. So here are all the instructions on how to install this and use it offline on your computer. Anyways, if you're interested in reading further or checking out more demos, I'll link to this main project page in the description below. Next up, this AI is"
   },
   {
    "name": "ShowUI-pi",
@@ -135,7 +3968,7 @@
    "start": 592,
    "end": 714,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "So if you've been playing around with some existing AI agents that can operate on your computer, such as computer use or UI TARS, they can click on elements, they can type just fine, but you'll find that they have quite a hard time actually clicking and dragging the mouse to move things around. They can't really generate smooth mouse movements. Well, this new AI called Show UI Pi is designed to do exactly that. It's able to control a computer's graphical interface by generating smooth mouse movements. So, you can even get it to like draw out text in Microsoft Paint like this. No other AI agent is able to do this very well. Or you can get it to move clips around in a video editor like this. Again, it's really hard or pretty much impossible for other existing AI agents to do this well. Or here's an example where you can drag a file onto a folder or you can resize an element in PowerPoint like this. And one of the best use cases for this is to solve CAPTCHAs. Specifically, slider CAPTCHAs or CAPTCHAs which require you to drag and drop stuff or rotate stuff. This AI was trained to solve these. Now, here if you compare the performance of other computer use agents, including proprietary models like Gemini, you can see that this new Show UI performs even better. It's especially good at PowerPoint tasks and also editing videos in Adobe Premiere. Plus, look at how good it is at solving these CAPTCHAs. The other AI agents don't even come close. And here, it's also pretty good at handwriting. So, you can even get it to sign documents or something. The awesome thing is, if you scroll up to the top of the page, they have released a GitHub repo and on it it says they have released the code. I don't see any instructions here, so it's missing some documentation on how this works. However, it seems like they have uploaded like most of the files to get this to work. So, it looks like they do intend to open source this. If you're interested in reading further, I'll link to this main project page in the description below. Also this week, we we"
   },
   {
    "name": "AnyDepth",
@@ -145,7 +3978,7 @@
    "start": 714,
    "end": 846,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Have a new depth estimator which is really good. So, it's called AnyDepth and this is able to estimate the depth of objects in an image or a video. So, here are some examples for your reference. On the left is the original video, the second column is the ground truth, and the last column is this new AnyDepth model. And as you can see, this new one is just a bit higher resolution and higher fidelity compared to competitors. This one also runs a lot faster, so the latency is way lower than competitors. Note that this is basically a framework which you add on top of a depth model called Depth Anything to enhance the details even more. Here are some other examples for your reference. Instead of just video, you can also apply AnyDepth to estimate the depth of images like this. And as you can see, if you compare this with another tool called DPTB, this AnyDepth one is a lot more accurate. So, for example, here the competitor has a hard time detecting these hills and these people, but AnyDepth was able to predict this a lot clearer. Same with this part over here and this bird over here. And same with this object over here. It's a lot more accurate compared to this. And if you look at this table and you compare this to other competitors like Dino, which I featured on my channel before, you can see that this new one, AnyDepth, on average got the best scores for these benchmarks. And if you compare this new method, SDT, with another competitor framework called DPT, you can see that this new one runs a lot faster, so the latency is a lot lower, plus it requires less memory to run. So, it's a lot more efficient. Here are some additional charts showing how adding AnyDepth can help reduce the compute and inference time required. Really quickly, here's the architecture behind it. So, AnyDepth uses quite a simple and efficient architecture called a simple depth transformer, which processes the image and generates a depth estimation. The awesome thing is, if you scroll up to the top of the page, they have released a GitHub repo and here it contains all the instructions on how you can try this out. They've also prepared the data set for you as well. Anyways, if you're interested in reading further, I'll link to this main page in the description below. Also this week, we have a new"
   },
   {
    "name": "Flux2 Klein tutorial",
@@ -155,7 +3988,7 @@
    "start": 846,
    "end": 908,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Image generator and editor built into just one model. It's called Flux-2-Client and this is actually pretty good for certain use cases. Now, for its image generation abilities, I would say it's a pretty close call between this and Z Image. So, here Z Image is on the left and Flux-Client is on the right. Now, I do prefer Z Image just for image generation. It is more realistic, but Flux does tend to listen to my prompt a bit more, plus it generates a few seconds faster. But the really awesome thing about Flux-2-Client is it's not only an image generator. This can edit images just like Nano Banana. In fact, I find that for some use cases, it's even better than the best open source image editor we have right now, Kwan Image Edit 2511. And again, Flux-Client is just way faster. The only downside is it's really bad at anatomy. Now, I already did a full installation tutorial right when it came out, so I'm not going to repeat too much here. But did you know that in addition to Flux-2-Client, we have yet another"
   },
   {
    "name": "VIBE",
@@ -165,7 +3998,7 @@
    "start": 908,
    "end": 1047,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "This one is called Vibe and here's the crazy thing. This can generate up to 2K resolution images in just 4 seconds on an Nvidia H100. Now, this does require 24 gigabytes of VRAM, but because this is open source, I'm sure there's going to be more quantized versions of this in the future. And even if you don't have an Nvidia H100, even on just a consumer grade GPU, this should be able to generate images in just a few seconds as well. So, here are some editing examples for your reference. For example, you can add a scarf to this woman like this or you can change this to night time and add some lights along these rails or you can easily change the background of an image or also turn this into a different artistic style. Here are some other examples and you can see overall, this is a pretty competent image editor just like Nano Banana. And it's quite good at preserving the original details of the image. For example, notice the background stuff and the clock here are all consistent. Now, here's the architecture behind it. This isn't like a completely new model, but what they did is they combined Nvidia's Sauna 1.5, which is a super tiny image model with 1.6 billion parameters, plus they used Kwan 3VL as the encoder. This is also quite small at 2 billion parameters. And after fine-tuning it a bit, it's able to edit up to 2K resolution images in just a few seconds. So, this is super lightweight and efficient. And then on this Hugging Face page, it contains all the instructions on how you can download and run this locally on your computer. In addition, they've also added a free Hugging Face demo where you can try this out online. So, it's pretty intuitive. Here is where you would upload an image. Let's try a quick example. I'm going to upload this image and then write, \"Make it night time.\" And then here are various settings you can choose from. So, sample steps is like how many steps you want it to take to generate the image. The more steps you have, the higher the quality would be, but it'll take a bit longer and vice versa. Guidance scale is how literally you want the AI to follow your prompt and this image guidance scale is how closely you want the AI to follow your image. Let's press submit and see what we get. And you can see it's blazing fast. It generated this in like less than 10 seconds and here's my result. Very nice. Anyways, all the links are up here, so"
   },
   {
    "name": "ShapeR",
@@ -175,7 +4008,7 @@
    "start": 1154,
    "end": 1256,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Meta dropped something pretty cool. It's called Shape-R and this can take a video or a sequence of photos of a scene and turn it into a very accurate 3D model. But it's not just one model. This is able to turn all the objects individually into 3D models. And these are metric accurate, so it's also able to like estimate the correct size and position and shape of each object. You see, the problem with traditional 3D model generators is that they just generate one entire model and so you can't really edit individual objects further like place them around in different places as you can see here. But, this new method, Shape-R, allows you to actually generate each object separately, so you can then move them around, interact with it, and edit them further. And the awesome thing is this can just use images or videos taken with a regular phone. You don't need any special equipment. So, how this works is it uses a combination of techniques like SLAM, which stands for simultaneous localization and mapping, to create these 3D models. It also uses something called multimodal conditioning, which means it looks at the object from many different angles, and it uses that information to create a more accurate model. The awesome thing is they've released everything already. So, if you click on code and model, this takes you to their GitHub repo, which contains all the instructions on how to download and run this locally on your computer. They also released this evaluation data set and a detailed walk-through of the data format. The link is up here, plus there are more demos on this page. So, if you're interested in reading further, I'll link to this main page in the"
   },
   {
    "name": "HeartMula",
@@ -185,7 +4018,7 @@
    "start": 1256,
    "end": 1803,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, after a few months of no news, we finally have a new open-source music generator. This one is called Heart Moola, and at least compared to the open-source models, this is really good. It's really simple to use. You just enter a prompt describing the style or genre of the music, what you want the song to sound like, plus you can input lyrics over here. And here's the generation from Heart Moola. >> >> Sunlight spills across [singing] the scratched oak floor. I'm not checking on the time anymore. Just watching steam spiral [singing] up from the tea. A quiet moment, meant only for me. It's a slow-motion kind of afternoon. Humming along to a coffee shop tune. Let the traffic spin [singing] outside the glass while I let >> >> the heavy hours pass. >> >> A stranger smiles as they turn a fresh page. We're all taking a break from the stage. The scent of roasted beans fills up the air. All right, so I'll pause it there, but as you can see, it can create a full song, and both the vocals and the background instrumentals are quite crisp and high quality. It's definitely a lot better than the other older open-source music generators out there. It does follow the lyrics quite well, plus you can hear that the first verse is very consistent with the second verse. So, it's able to, you know, remember the melody and actually generate a consistent song. So, that's just a warm pop example. Next, here's an energetic electronic example. >> >> What did I do to the grid? I was playing a part, just a steady signal with a hollow bell, but the neon lights are flashing in my eyes, cutting through the static in the old disguise. Turn the voltage up, watch the meters redline. [singing] >> >> I am stepping out of the rigid design. The bass is kicking in, shaking off the rust, turning all the shadows into diamond dust. I'm finding my frequency loud and clear. Nothing left to hide, nothing left to fear. The rhythm is a mirror showing who I am, breaking through the walls of the hologram. Yeah, I'm electric. I'm finally me. Dancing on the edge of reality. [singing] Synthesized horizons glowing in the dark. [singing] >> >> Every single beat is a brand new spark. I don't need All right, so I'm going to pause it there. The song does sound very"
   },
   {
    "name": "RigMo",
@@ -195,7 +4028,7 @@
    "start": 1803,
    "end": 1881,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "It's called Rigmo, and this can basically take a sequence of 3D models like this, and it can figure out the skeleton or basically the rig of the model and figure out how 3D model can move. So, afterwards, this can turn them into models which you can fully animate. So, this AI is basically designed to automate the rigging process. In other words, adding a skeleton inside a 3D model so it can move. The cool thing is this doesn't have to just work with human-like characters. This can also work with other animals like a bird or quadrupeds or even this fan. Rigmo can create these smooth and realistic animations even with limited input data. And this can output a 3D model which you can fully animate. And if you compare this with another AI rigging method called Unirig, you can see that this new one, Rigmo, just performs a lot better, especially if you look at this bear here. Like this other competitor completely messes it up, whereas for this one, it's able to correctly predict how this bear should move over time. Now, currently, they've only released a technical paper on this, but it does say both the code and the data are coming soon, which is fantastic. Anyways, if you're interested in reading further, I'll link to this main page in the description below. All right, next up, we have a new"
   },
   {
    "name": "Pocket TTS",
@@ -205,7 +4038,7 @@
    "start": 1881,
    "end": 2073,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Text-to-speech generator, and this time it's super tiny. You can even run this almost in real time on just a CPU. So, here are some specs for your reference. This is a really small model with only 100 million parameters. This is not even a billion parameters. Plus, it has ultra-low latency, and it only takes like 200 milliseconds to get the first chunk. And if you have a decent enough CPU, then it's even faster than real time. This is like six times real time on the CPU of a MacBook Air M4. Plus, it also offers the ability to do voice cloning, and it can handle infinitely long text input. So, you can potentially get this to read like an entire audiobook if you want. Now, unfortunately, right now this can only handle English, but because this is open source, I'm sure the community can fine-tune additional models that can handle other languages. Anyways, let's give this a try so I can click on this demo link here for me to try it online. Now, for this online demo, I can't clone my own voice, but I can select from these voices. So, let's just choose Alba first, and then let's paste in this transcript and see what we get. Oh, wow. What an incredible idea. No, really. Let's I'll ignore logic and common sense and just do whatever you think is best because, obviously, that's never gone wrong before. And it's pretty good. You can see it kind of even inferred a sarcastic tone just from my transcript, even though I didn't explicitly say this anywhere. Next, let's try another example. I'm going to paste in this prompt, and then this time let's try a Zelma and press play. Hello. Is someone there? I swear I just heard something. Footsteps? No, no, this isn't funny. If you were trying to scare me, you've already done it. Please, just come out and say something. All right, so it's not bad. It did mess up over here when it's trying to say the word \"isn't\", but other than that, it's pretty good. Like it did know to pause over here, and she also paused over here. Now, unlike other text-to-speech generators, you can't specify the tone like scared or laughing or anything like that. It's not as dynamic or expressive yet, but it's still pretty good. Now, I know in the GitHub it says it can only handle English, but here, let me just try an example with four different other languages and see if it can handle that. Let's try Fantine this time, and then press play. Oh my god, that was absolutely awful."
   },
   {
    "name": "PixVerse R1",
@@ -215,8 +4048,184 @@
    "start": 2073,
    "end": 2261,
    "chapter_matched": true,
-   "excerpt": ""
+   "excerpt": "Also this week, we have a new real-time AI video generator. This is from PixVerse. It's called PixVerse R1. And first, let me give you some specs. So, this is a real-time world model that can generate interactive scenes instantly just from your input. This is basically a continuous video, and you can add prompts to it to control how the video moves or control elements in the video with ultra-low latency. So, let's try this out. I'm going to create my own custom world, and then sure, let's allow my microphone. And then here, let's just write a woman walking in the city. And then for the style, I can choose point of view, and then press start experience. And you can see, even if I don't prompt it to do anything, it just keeps streaming continuously like this. So, let's prompt for a red car to appear on the road. So, I pressed send, and this does take a while for it to Oh my god. >> >> Did she just fall to the ground and disappear? But anyways, we do have a red car. Everything is just becoming really inconsistent right now, and then this woman appears again out of nowhere. So, I guess she's all fine. She didn't smash her face and have to be admitted to the hospital. And then let's prompt it to do something else, a massive explosion in the background. And let's see what happens. And again, it's not really real time, so I do have to wait a few seconds for this to play out, for it to actually add a massive explosion in the background. But eventually, we do get some explosions. Oh my gosh, >> >> what is going on? I've created some pretty crazy nightmare fuel here. Here's where it just gets worse and worse. Everything is just super inconsistent. The dude transforms into some completely different person. It doesn't really have memory of the world, unlike other world models which I've shown you on this channel before. This has just become super weird, so let's stop the video here. But uh yeah, that's PixVerse R1. This is a real-time world model, and some of you might be laughing at the awful quality of this, but this is the worst it's going to get. It's already very impressive that they were able to generate this continuous video, which you can prompt and change in real time. It's only going to get better and more consistent from here. If you want to give this a try, this is PixVerse R1. I'll link to it in the description below. And that sums up all the highlights in"
   }
  ],
- "transcript_blocked": 5
+ "transcript_blocked": 5,
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1798026645,
+  "results": [
+   {
+    "does": "An AI agent that learns computer workflows by observing human actions and executes similar tasks autonomously.",
+    "said": "Shows how it records human clicks and drags to parse code, then navigates folders correctly without getting stuck in loops.",
+    "category": "Agents & Automation",
+    "tags": [
+     "ui-automation",
+     "workflow-learning",
+     "computer-use",
+     "agent",
+     "screen-recognition"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A tiny audio upsampler that increases sample rates at extreme speeds with low-medium quality.",
+    "said": "Says the 50KB model upsamples audio over 3,500x real-time, improving clarity on broken promises or rescue clips.",
+    "category": "Audio & Music",
+    "tags": [
+     "audio-upsampling",
+     "super-resolution",
+     "realtime",
+     "lightweight",
+     "noise-reduction"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A video world model that generates realistic videos from single images with explicit 4D geometric camera control.",
+    "said": "Shows how it creates 3D point clouds from input images, allowing users to drag cameras and move objects in Blender.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "image-to-video",
+     "3d-generation",
+     "camera-control",
+     "geometric-ai"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A feed-forward framework that reconstructs 3D scenes and human poses from a single video.",
+    "said": "Demonstrates converting tricky video footage into editable 3D models where users can zoom, rotate, and view angles freely.",
+    "category": "3D",
+    "tags": [
+     "3d-reconstruction",
+     "human-pose",
+     "scene-scanning",
+     "video-to-3d",
+     "metric-3d"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A generative model that creates smooth mouse movements for UI tasks like dragging and free-form drawing.",
+    "said": "Shows it drawing text in Paint and moving video clips smoothly, solving the limitation of existing agents that struggle with dragging.",
+    "category": "Agents & Automation",
+    "tags": [
+     "ui-automation",
+     "mouse-control",
+     "drag-and-drop",
+     "computer-use",
+     "smooth-motion"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A simple training framework for zero-shot monocular depth estimation with high resolution and low latency.",
+    "said": "Displays examples where AnyDepth outperforms competitors in fidelity and speed, enhancing details on top of Depth Anything.",
+    "category": "Productivity",
+    "tags": [
+     "depth-estimation",
+     "3d-vision",
+     "monocular-depth",
+     "computer-vision",
+     "realtime"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "An open-source image generator and editor capable of both creation and editing within a single model.",
+    "said": "Shows a comparison where Flux-2-Client listens better to prompts and edits images faster than Z Image or Nano Banana.",
+    "category": "Image",
+    "tags": [
+     "image-generation",
+     "image-editing",
+     "inpainting",
+     "open-source",
+     "flux"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "An open-source image editor that generates high-resolution edited images in seconds using visual instructions.",
+    "said": "Says it produces 2K images in 4 seconds on an H100 (24GB VRAM) but works on consumer GPUs too, showing scarf and lighting edits.",
+    "category": "Image",
+    "tags": [
+     "image-editing",
+     "inpainting",
+     "open-source",
+     "high-resolution",
+     "visual-instruction"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A metric-accurate 3D shape generator that reconstructs individual objects from casual video or photo sequences.",
+    "said": "Shows how it separates objects into distinct 3D models with correct sizes and positions, unlike traditional single-model generators.",
+    "category": "3D",
+    "tags": [
+     "3d-reconstruction",
+     "shape-generation",
+     "metric-3d",
+     "object-segmentation",
+     "slam"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "An open-source family of music foundation models for generating songs from text prompts and lyrics.",
+    "said": "Shows a generated song with lyrics about a quiet afternoon, noting it is simple to use and performs well compared to other open-source models.",
+    "category": "Audio & Music",
+    "tags": [
+     "music-generation",
+     "text-to-song",
+     "lyrics",
+     "open-source",
+     "foundation-model"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "A generative framework that automatically discovers rig structures and motion dynamics for animating 3D models.",
+    "said": "Demonstrates turning static meshes into fully animatable assets with skeletons, working on animals, birds, and fans without ground-truth rigs.",
+    "category": "3D",
+    "tags": [
+     "3d-animation",
+     "rigging",
+     "motion-generation",
+     "mesh-animation",
+     "generative-ai"
+    ],
+    "access": "unknown"
+   },
+   {
+    "does": "A lightweight text-to-speech model that runs on CPUs with ultra-low latency and supports voice cloning.",
+    "said": "Shows it generates audio in 200ms on a MacBook Air M4 (6x realtime), handling long texts and voice cloning without GPUs.",
+    "category": "Voice & Speech",
+    "tags": [
+     "text-to-speech",
+     "voice-cloning",
+     "cpu-inference",
+     "low-latency",
+     "tts"
+    ],
+    "access": "open-source"
+   },
+   {
+    "does": "PixVerse R1 is a real-time AI video generator that creates interactive scenes from text or photos with ultra-low latency.",
+    "said": "Shows a demo where the user creates a custom world and generates a video of a woman walking in the city. The YouTuber highlights the ability to control video movement and elements instantly via prompts with minimal delay.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "real-time",
+     "world-model",
+     "interactive",
+     "low-latency",
+     "prompt-control"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }
