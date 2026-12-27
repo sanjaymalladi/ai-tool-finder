@@ -3035,5 +3035,22 @@
    "chapter_matched": false,
    "excerpt": "This year in AI has been absolutely wild. We've seen massive improvements across pretty much every field, from image and video generation to autonomous agents and robotics. What's even crazier is that we've had genuine breakthroughs in math and science which no human was ever able to come up with. AI is now even able to hack government websites and find weaknesses in cryptography systems. So now that the year is coming to an end, I thought I'd do a recap of the ridiculous progress of AI so far, especially in the past few weeks where we've seen even more acceleration. Let's jump right in. I think a nice place to start would be video. Back in the early days, AI videos looked pretty awful, as if you're high on some psychedelics. And one of the most popular benchmarks was Will Smith eating spaghetti, which looked like this early on. Keep in mind, this is just a few seconds long and it doesn't even have sound. Well, fast forward to this year, here's what we have. [snorts] >> I like the 2026 version of me a hell of a lot better than this slop. We've come a long way. I suppose you want me to eat spaghetti now. Pasta la vista, baby. >> Now, this was from SeaDance by ByteDance, which was released earlier this year. Not only does this have audio built in, but this is probably the biggest jump in video quality. Like no other video model came close to how good this is. This is the first model that can actually generate incredibly complex fight scenes, gymnastics, dancing, and other high action scenes. Plus, this has editing abilities, so you can input a video and just edit anything with natural language. You can easily do things like inserting or replacing objects, swapping backgrounds, adding VFX, and so on. It can pretty much generate whatever you imagine. Or you can also upload things for it to use as reference, including images, audio, and video. Now, that was just the beginning of this year. Recently, we had even more insane improvements. In the past few weeks alone, we had like six new frontier video models, including Kling 4.5, Seeddance 2.6, Pixverse V7, and Happy Wan. The crazy thing is some of these can generate up to 60 seconds of video in one go. And within these 60 seconds, you can have multiple scenes and actions and steps, but everything including the characters, the objects, and the background stays consistent the whole time. Plus, they're now even better at handling fight scenes and"
   }
- ]
+ ],
+ "llm": {
+  "model": "qwen3.5-4b",
+  "at": 1798407136,
+  "results": [
+   {
+    "does": "Generates realistic video content from text prompts, advancing beyond early low-quality outputs.",
+    "said": "Shows the massive leap from early awful AI videos to current high-quality generation. Notes that the year has seen wild progress across all fields including video.",
+    "category": "Video",
+    "tags": [
+     "text-to-video",
+     "generative-ai",
+     "video-generation"
+    ],
+    "access": "unknown"
+   }
+  ]
+ }
 }
